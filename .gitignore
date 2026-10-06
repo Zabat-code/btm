@@ -1,0 +1,19 @@
+# Solo se versiona jh/ y el plan de sprites
+*
+!jh/
+!jh/**
+!BRAVIESTALE_PLAN_SPRITES_BATALLA_2D_v1.md
+!Ren-Py-SDK.desktop
+!.gitignore
+!.gitattributes
+
+# Exclusiones globales
+__pycache__/
+*.pyc
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+node_modules/
+*.log

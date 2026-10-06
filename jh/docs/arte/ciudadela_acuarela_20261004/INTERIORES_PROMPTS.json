@@ -1,0 +1,74 @@
+{
+  "mode": "image_gen integrado",
+  "region": "Ciudadela",
+  "symbols": "omitidos por usuario",
+  "source": "biblia BG; game/30_ciudadela_nodos.rpy",
+  "assets": [
+    {
+      "id": "bg_taberna",
+      "name": "taberna de Marta",
+      "description": "Ciudadela: taberna de Marta. Mantener identidad espacial de la fuente existente y espacio para sprites, sin personas pintadas. Día/noche; tarde con filtro global.",
+      "refs": [
+        "game/images/bg/bg_taberna.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png"
+      ],
+      "prompt": "Use case: style-transfer. Edit image1 taberna de Marta game background, preserving camera, composition, wood bar, tables, stools, fireplace, windows and clear central floor. Remove ALL flags, standards, banners, heraldic symbols, coats of arms, decorative emblem fabric and hanging poles. Replace heraldic tablecloths, carpets and blankets with plain cloth; actual sacred sculpture and functional weapons may remain, remove emblems on them. Image2 is ONLY approved watercolor/anime brushwork reference. Match broad organic strokes, luminous watercolor washes, simplified forms, medium-low detail, clear silhouettes; reduce fine surface texture and clutter, no photoreal microdetail. Soft DAYTIME light. Empty scene, no people. Do not import architecture or blue heraldry from image2. 1672x941 landscape full bleed, no text/watermark.",
+      "night": "Use case: lighting-weather. Derive a NIGHT version of this approved watercolor background. Preserve exact scene, composition, camera, objects and simplified broad watercolor/anime brushwork. Change only lighting: dark navy sky through windows or open courtyard, dim cool moonlight, warm localized existing lanterns/candles/fireplace/forge/braziers if present. Remove all sunlight and daylight patches. Readable gentle shadows. No people, flags, banners, coats of arms, text or watermark. 1672x941 landscape full bleed, genuine painted night lighting rather than overall blue filter."
+    },
+    {
+      "id": "bg_herreria_thrain",
+      "name": "herrería de Thrain",
+      "description": "Ciudadela: herrería de Thrain. Mantener identidad espacial de la fuente existente y espacio para sprites, sin personas pintadas. Día/noche; tarde con filtro global.",
+      "refs": [
+        "game/images/bg/bg_herreria_thrain.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png"
+      ],
+      "prompt": "Use case: style-transfer. Edit image1 herrería de Thrain game background, preserving camera, composition, central anvil, tools, glowing forge, workbenches, windows and clear foreground. Remove ALL flags, standards, banners, heraldic symbols, coats of arms, decorative emblem fabric and hanging poles. Replace heraldic tablecloths, carpets and blankets with plain cloth; actual sacred sculpture and functional weapons may remain, remove emblems on them. Image2 is ONLY approved watercolor/anime brushwork reference. Match broad organic strokes, luminous watercolor washes, simplified forms, medium-low detail, clear silhouettes; reduce fine surface texture and clutter, no photoreal microdetail. Soft DAYTIME light. Empty scene, no people. Do not import architecture or blue heraldry from image2. 1672x941 landscape full bleed, no text/watermark.",
+      "night": "Use case: lighting-weather. Derive a NIGHT version of this approved watercolor background. Preserve exact scene, composition, camera, objects and simplified broad watercolor/anime brushwork. Change only lighting: dark navy sky through windows or open courtyard, dim cool moonlight, warm localized existing lanterns/candles/fireplace/forge/braziers if present. Remove all sunlight and daylight patches. Readable gentle shadows. No people, flags, banners, coats of arms, text or watermark. 1672x941 landscape full bleed, genuine painted night lighting rather than overall blue filter."
+    },
+    {
+      "id": "bg_templo_refugio",
+      "name": "templo de refugio",
+      "description": "Ciudadela: templo de refugio. Mantener identidad espacial de la fuente existente y espacio para sprites, sin personas pintadas. Día/noche; tarde con filtro global.",
+      "refs": [
+        "game/images/bg/bg_templo_refugio.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png"
+      ],
+      "prompt": "Use case: style-transfer. Edit image1 templo de refugio game background, preserving camera, composition, beds, privacy curtains, healing supplies, central sacred statue and altar, clear central aisle. Remove ALL flags, standards, banners, heraldic symbols, coats of arms, decorative emblem fabric and hanging poles. Replace heraldic tablecloths, carpets and blankets with plain cloth; actual sacred sculpture and functional weapons may remain, remove emblems on them. Image2 is ONLY approved watercolor/anime brushwork reference. Match broad organic strokes, luminous watercolor washes, simplified forms, medium-low detail, clear silhouettes; reduce fine surface texture and clutter, no photoreal microdetail. Soft DAYTIME light. Empty scene, no people. Do not import architecture or blue heraldry from image2. 1672x941 landscape full bleed, no text/watermark.",
+      "night": "Use case: lighting-weather. Derive a NIGHT version of this approved watercolor background. Preserve exact scene, composition, camera, objects and simplified broad watercolor/anime brushwork. Change only lighting: dark navy sky through windows or open courtyard, dim cool moonlight, warm localized existing lanterns/candles/fireplace/forge/braziers if present. Remove all sunlight and daylight patches. Readable gentle shadows. No people, flags, banners, coats of arms, text or watermark. 1672x941 landscape full bleed, genuine painted night lighting rather than overall blue filter."
+    },
+    {
+      "id": "bg_biblioteca",
+      "name": "biblioteca",
+      "description": "Ciudadela: biblioteca. Mantener identidad espacial de la fuente existente y espacio para sprites, sin personas pintadas. Día/noche; tarde con filtro global.",
+      "refs": [
+        "game/images/bg/bg_biblioteca.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png"
+      ],
+      "prompt": "Use case: style-transfer. Edit image1 biblioteca game background, preserving camera, composition, tall bookshelves, pointed windows, study tables, archive drawers and clear central floor. Remove ALL flags, standards, banners, heraldic symbols, coats of arms, decorative emblem fabric and hanging poles. Replace heraldic tablecloths, carpets and blankets with plain cloth; actual sacred sculpture and functional weapons may remain, remove emblems on them. Image2 is ONLY approved watercolor/anime brushwork reference. Match broad organic strokes, luminous watercolor washes, simplified forms, medium-low detail, clear silhouettes; reduce fine surface texture and clutter, no photoreal microdetail. Soft DAYTIME light. Empty scene, no people. Do not import architecture or blue heraldry from image2. 1672x941 landscape full bleed, no text/watermark.",
+      "night": "Use case: lighting-weather. Derive a NIGHT version of this approved watercolor background. Preserve exact scene, composition, camera, objects and simplified broad watercolor/anime brushwork. Change only lighting: dark navy sky through windows or open courtyard, dim cool moonlight, warm localized existing lanterns/candles/fireplace/forge/braziers if present. Remove all sunlight and daylight patches. Readable gentle shadows. No people, flags, banners, coats of arms, text or watermark. 1672x941 landscape full bleed, genuine painted night lighting rather than overall blue filter."
+    },
+    {
+      "id": "bg_monasterio",
+      "name": "monasterio",
+      "description": "Ciudadela: monasterio. Mantener identidad espacial de la fuente existente y espacio para sprites, sin personas pintadas. Día/noche; tarde con filtro global.",
+      "refs": [
+        "game/images/bg/bg_monasterio.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png"
+      ],
+      "prompt": "Use case: style-transfer. Edit image1 monasterio game background, preserving camera, composition, vaulted cloister, garden courtyard, benches, books, pale stone columns and clear walkway. Remove ALL flags, standards, banners, heraldic symbols, coats of arms, decorative emblem fabric and hanging poles. Replace heraldic tablecloths, carpets and blankets with plain cloth; actual sacred sculpture and functional weapons may remain, remove emblems on them. Image2 is ONLY approved watercolor/anime brushwork reference. Match broad organic strokes, luminous watercolor washes, simplified forms, medium-low detail, clear silhouettes; reduce fine surface texture and clutter, no photoreal microdetail. Soft DAYTIME light. Empty scene, no people. Do not import architecture or blue heraldry from image2. 1672x941 landscape full bleed, no text/watermark.",
+      "night": "Use case: lighting-weather. Derive a NIGHT version of this approved watercolor background. Preserve exact scene, composition, camera, objects and simplified broad watercolor/anime brushwork. Change only lighting: dark navy sky through windows or open courtyard, dim cool moonlight, warm localized existing lanterns/candles/fireplace/forge/braziers if present. Remove all sunlight and daylight patches. Readable gentle shadows. No people, flags, banners, coats of arms, text or watermark. 1672x941 landscape full bleed, genuine painted night lighting rather than overall blue filter."
+    },
+    {
+      "id": "bg_coliseo",
+      "name": "coliseo",
+      "description": "Ciudadela: coliseo. Mantener identidad espacial de la fuente existente y espacio para sprites, sin personas pintadas. Día/noche; tarde con filtro global.",
+      "refs": [
+        "game/images/bg/bg_coliseo.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png"
+      ],
+      "prompt": "Use case: style-transfer. Edit image1 coliseo game background, preserving camera, composition, semicircular tiers of empty seats, stone arches, main barred arena gate, stone statues, braziers and clear sandy arena. Remove ALL flags, standards, banners, heraldic symbols, coats of arms, decorative emblem fabric and hanging poles. Replace heraldic tablecloths, carpets and blankets with plain cloth; actual sacred sculpture and functional weapons may remain, remove emblems on them. Image2 is ONLY approved watercolor/anime brushwork reference. Match broad organic strokes, luminous watercolor washes, simplified forms, medium-low detail, clear silhouettes; reduce fine surface texture and clutter, no photoreal microdetail. Soft DAYTIME light. Empty scene, no people. Do not import architecture or blue heraldry from image2. 1672x941 landscape full bleed, no text/watermark.",
+      "night": "Use case: lighting-weather. Derive a NIGHT version of this approved watercolor background. Preserve exact scene, composition, camera, objects and simplified broad watercolor/anime brushwork. Change only lighting: dark navy sky through windows or open courtyard, dim cool moonlight, warm localized existing lanterns/candles/fireplace/forge/braziers if present. Remove all sunlight and daylight patches. Readable gentle shadows. No people, flags, banners, coats of arms, text or watermark. 1672x941 landscape full bleed, genuine painted night lighting rather than overall blue filter."
+    }
+  ]
+}

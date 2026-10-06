@@ -1,0 +1,1 @@
+PASS: pausa modal no consume tiempo; al continuar el cronómetro vuelve a descontar.

@@ -1,0 +1,1122 @@
+[
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_academia.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_bahia_wyndmere.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_barrio_refugiados.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_biblioteca.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_bosque_gris.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_botica.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_boticaria_interior.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_boticaria_revision.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_caleta_rovena.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_camino_ciudadela.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_casa_dorian.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_casa_karmilla_exterior.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_casa_karmilla_interior.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_casa_mira.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_ciudadela_plaza.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_claro_entrenamiento.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_coliseo.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_coliseo_revision.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_combate_bosque.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_combate_ciudadela.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_combate_cueva.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_combate_final.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_combate_puertas.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_continente_olvidado.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_cuartel_ballenar.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_escuela_interior.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_extenia.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_forja_interior.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_gremio_aventureros.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_habitacion_kael.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_herreria_thrain.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_huerto_plantacion.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_lumenia.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_mercado_ballenar.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_monasterio.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_muelle_ballenar.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_muralla_ciudadela.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_playa_ballenar.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_plaza_aldenbrock.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_puente_troll.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_puerta_norte.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_puerto_ballenar.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_quazelia.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_quazelia_bunker_entrada.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_slevferia.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_sotano_bram.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_taberna.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_taberna_ballenar.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_templo.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_templo_ballenar.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "fondo",
+    "ruta": "game/images/bg/bg_templo_refugio.png",
+    "ancho": 1672,
+    "alto": 941,
+    "modo": "RGB",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/alraune1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/arpia_negra1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/automata_guardia1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/bandido_costero1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/basilisco_ceniza1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/caballero_extenia1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/cangrejo_colosal1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/centauro_bosque1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/ciclope_mutado1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/destigio1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/dragontino_militar1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/dron_quazelia1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/ent_joven1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/espiritu_raiz1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/goblin1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/goblin_arquero1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/gorrak1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/harpia_salina1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/jabali_acorazado1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/karmilla1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/karmilla_alterada.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/ladron_muelle1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/loba1.png",
+    "ancho": 215,
+    "alto": 645,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/lobo_salvaje1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/mago_corte1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/manticora_costera1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/morwena1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/occam1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/orco_pescador1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/quimera_miasma1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/satiro_errante1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/sectario_sombra1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/sirena_errante1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/soldado_extenia1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/sombra_humana1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/tiburon_arena_menor1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/torreta_veltes1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/triton_costero1.png",
+    "ancho": 1122,
+    "alto": 1402,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "monstruo",
+    "ruta": "game/images/enemigos/troll1.png",
+    "ancho": 1086,
+    "alto": 1448,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/aldous1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/aldric1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/alindras1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/bram1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/bram_joven1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/cedric1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/coral1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/doriam.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/dorian1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/elric1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/elyra1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/forastero1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/geras1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/granjero1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/greta1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/hector1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/hector_medieval.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/irene1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/ivo1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/karmilla_civil.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/lia1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/lia_quazelia1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/lothar1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/lyanwe1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/maese_ferro1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/marek1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/marta1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/mira1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/miranda1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/miro1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/nadia1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/old_nessa1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/orin1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/perrin1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/predicadora1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/prota1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/ralf1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/ree1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/sable1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/sargento_kael1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/soldado1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/theron.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/theron1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/thrain1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/tobbin1..png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/tobbin1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/tomas1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/varin1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/wren1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  },
+  {
+    "categoria": "personaje",
+    "ruta": "game/images/sprites/ysolda1.png",
+    "ancho": 1024,
+    "alto": 1536,
+    "modo": "RGBA",
+    "estado": "recurso_actual_no_certifica_referencia_maestra"
+  }
+]

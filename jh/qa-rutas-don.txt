@@ -1,0 +1,4 @@
+PASS: luz, cuatro pruebas desde 0/4, costes aplicados, progreso sin duplicar y Don recibido.
+PASS: sombra, cuatro pruebas desde 0/4, costes aplicados, progreso sin duplicar y Don recibido.
+PASS: luz, cuatro acciones civiles recuperadas retroactivamente, misión sincronizada y bloqueo por otro Don.
+PASS: sombra, cuatro acciones civiles recuperadas retroactivamente, misión sincronizada y bloqueo por otro Don.

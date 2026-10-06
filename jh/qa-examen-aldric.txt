@@ -1,0 +1,1 @@
+PASS: diez preguntas reales; espera hasta el día siguiente; pistas con catorce NPC; Tomás en escuela y diálogo tras reprobar; 6/10 reprueba y permite reintento; 7/10 aprueba; seis pociones reciben cuatro más; siete pociones reciben cuatro antídotos; +1 Intelecto; recompensa única; exceso reservado y entregado sin duplicación; compatibilidad con intento antiguo.

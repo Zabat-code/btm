@@ -1,0 +1,1 @@
+PASS: aviso anterior oculto al iniciar; panel con fondo opaco y espacio delimitado; aviso actualizado sin superposición; temporizador viejo no borra aviso nuevo; mensaje y avisos limpios al cambiar de encuentro. Capturas: qa-combate-panel.png y qa-combate-panel-nuevo.png.

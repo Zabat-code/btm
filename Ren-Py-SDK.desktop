@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Ren'Py SDK
+Comment=Ren'Py Visual Novel Engine
+Exec=/home/gerardo/renpy-8.5.3-sdk/renpy.sh
+Icon=/home/gerardo/renpy-8.5.3-sdk/launcher/game/gui/icon.png
+Type=Application
+Terminal=false
+Categories=Game;Development;
+StartupNotify=true

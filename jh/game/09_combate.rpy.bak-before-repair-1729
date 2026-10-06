@@ -1,0 +1,536 @@
+# renpy
+# ════════════════════════════════════════════════════════════════
+#  BRAVIESTALE — 09_combate.rpy
+#  CTB: orden visible, sin reloj en tiempo real y coste distinto por acción.
+# ════════════════════════════════════════════════════════════════
+
+init python:
+    import random
+
+    CTB_ACTION_COST = {
+        "atacar": 1.00,
+        "skill": 1.30,
+        "objeto": 0.85,
+        "defender": 0.70,
+        "cambiar": 0.80,
+        "huir": 1.00,
+    }
+
+    class Combatiente:
+        def __init__(self, nombre, hp, mp, atk, df, agi,
+                     elemento="tierra", arma="impacto",
+                     es_jefe=False, es_enemigo=False, img=None,
+                     pid=None, mag=1, mdef=1, sab=1, per=1, sue=1):
+            self.nombre = nombre
+            self.hp = hp
+            self.hp_max = hp
+            self.mp = mp
+            self.mp_max = mp
+            self.atk = atk
+            self.df = df
+            self.agi = agi
+            self.elemento = elemento
+            self.arma = arma
+            self.es_jefe = es_jefe
+            self.es_enemigo = es_enemigo
+            self.img = img
+            self.pid = pid or nombre.lower()
+            self.mag = mag
+            self.mdef = mdef
+            self.sab = sab
+            self.per = per
+            self.sue = sue
+            self.estados = {}
+            self.evasion_bonus = 0.0
+            self.afinidades_elementales = {}
+            self.defendiendo = False
+            self.vivo = True
+            self.dano_flotante = 0
+            self.ctb = 0
+            self.ctb_mod = 1.0   # <1 más rápido, >1 más lento
+
+        def recibir_dano(self, dano):
+            if self.defendiendo:
+                dano = max(1, dano // 2)
+                self.defendiendo = False
+            self.hp = max(0, self.hp - dano)
+            if self.hp == 0:
+                self.vivo = False
+                if not self.es_enemigo:
+                    nombre = self.nombre.lower()
+                    if nombre not in store.caidos:
+                        store.caidos[nombre] = 1
+            self.dano_flotante = dano
+            return dano
+
+        def curar(self, cant):
+            self.hp = min(self.hp_max, self.hp + cant)
+
+        def usar_mp(self, costo):
+            if self.mp >= costo:
+                self.mp -= costo
+                return True
+            return False
+
+    def crear_heroe(nombre, hp, mp, atk, df, agi, elemento, arma, img=None,
+                     pid=None, mag=1, mdef=1, sab=1, per=1, sue=1):
+        return Combatiente(nombre,hp,mp,atk,df,agi,elemento,arma,False,False,img,pid,mag,mdef,sab,per,sue)
+
+    def crear_enemigo(nombre,hp,mp,atk,df,agi,elemento,arma,es_jefe=False,img=None):
+        e=Combatiente(nombre,hp,mp,atk,df,agi,elemento,arma,es_jefe,True,img,bestiario_id(nombre))
+        # No hay rueda de daño. Esto solo controla estados/anulación/absorción.
+        e.afinidades_elementales = {
+            "fuego":"normal", "agua":"normal", "tierra":"normal",
+            "aire":"normal", "luz":"normal", "sombra":"normal",
+        }
+        if elemento == "sombra":
+            e.afinidades_elementales["sombra"] = "resiste"
+        if es_jefe:
+            # Jefes: los estados siguen funcionando, pero son menos fiables.
+            for _el in list(e.afinidades_elementales.keys()):
+                e.afinidades_elementales[_el] = "resiste"
+        _dm = mult_dificultad_enemigo() if "mult_dificultad_enemigo" in globals() else {"atk":1.0,"hp":1.0}
+        e.atk = max(1, int(e.atk * _dm.get("atk",1.0)))
+        e.agi = max(1, int(e.agi * _dm.get("agi",1.0)))
+        e.hp_max = max(1, int(e.hp_max * _dm.get("hp",1.0)))
+        e.hp = e.hp_max
+        descubrir_bestiario(nombre)
+        return e
+
+    class BattleState:
+        def __init__(self):
+            self.heroes = []
+            self.enemies = []
+            self.turno = None
+            self.target = None
+            self.mensaje = ""
+            self.fase = "fight"
+            self.ganada = False
+            self.perdida = False
+            self.exp_ganada = 0
+            self.bg_combate = "bg_combate_bosque"
+
+    def ctb_delay(actor, accion="atacar"):
+        # AGI importa, pero con rendimientos controlados para evitar romper el juego.
+        base=max(18,int(105-(actor.agi**0.72)*4.1))
+        mod_estado=1.0
+        if "prisa" in getattr(actor,"estados",{}): mod_estado*=.70
+        if "fangoso" in getattr(actor,"estados",{}): mod_estado*=1.20
+        return max(12,int(base*CTB_ACTION_COST.get(accion,1.0)*actor.ctb_mod*mod_estado))
+
+    def ctb_inicial(actor):
+        return max(0,int(70-(actor.agi**0.70)*3.0))+random.randint(0,6)
+
+    def preparar_batalla(lista_enemigos, bg="bg_combate_bosque"):
+        b = BattleState()
+        b.bg_combate = bg
+        b.enemies = list(lista_enemigos)
+        b.heroes = []
+
+        pid = store.player_name or "Kael"
+        elem = store.player_don or "tierra"
+        arma = store.arma_elegida or "impacto"
+
+        pvit=stat_prota("vit"); psab=stat_prota("sab")
+        prota=crear_heroe(pid,35+pvit*5+store.nivel*4,12+psab*3+store.nivel,
+            int((5+stat_prota("fue"))*mult_fatiga()),int((3+stat_prota("def"))*mult_fatiga()*bonus_defensa_adaptativa()),int(stat_prota("agi")*mult_fatiga()),
+            elem,arma,"prota1","prota",int((5+stat_prota("int"))*mult_fatiga()),int((3+stat_prota("vol"))*mult_fatiga()),
+            stat_prota("sab"),stat_prota("per"),stat_prota("sue"))
+        _rp, _hpmax, _mpmax = asegurar_recursos("prota")
+        prota.hp = min(prota.hp_max, _rp["hp"])
+        prota.mp = min(prota.mp_max, _rp["mp"])
+        prota.vivo = prota.hp > 0
+        b.heroes.append(prota)
+
+        for p in store.party_activa:
+            datos=ARMAS_PERSONAJE.get(p)
+            if not datos or p not in ARQUETIPOS: continue
+            elem_p,arma_p=datos
+            s=stats_companero(p)
+            h=crear_heroe(p.capitalize(),35+s["vit"]*5+store.nivel*4,12+s["sab"]*3+store.nivel,
+                int((5+s["fue"])*mult_fatiga()),int((3+s["def"])*mult_fatiga()*bonus_defensa_adaptativa()),int(s["agi"]*mult_fatiga()),elem_p,arma_p,p+"1",p,
+                int((5+s["int"])*mult_fatiga()),int((3+s["vol"])*mult_fatiga()),s["sab"],s["per"],s["sue"])
+            _rp, _hpmax, _mpmax = asegurar_recursos(p)
+            h.hp = min(h.hp_max, _rp["hp"])
+            h.mp = min(h.mp_max, _rp["mp"])
+            h.vivo = h.hp > 0
+            b.heroes.append(h)
+
+        # Seguridad: protagonista + máximo dos aliados activos.
+        b.heroes = b.heroes[:3]
+
+        for c in b.heroes + b.enemies:
+            c.ctb = ctb_inicial(c)
+
+        store.combate_actual = b
+        return b
+
+    def elegir_actor():
+        b = store.combate_actual
+        vivos = [c for c in (b.heroes + b.enemies) if c.vivo]
+        if not vivos:
+            return None
+        return min(vivos, key=lambda c: (c.ctb, 1 if c.es_enemigo else 0, -c.agi))
+
+    def consumir_turno(actor, accion):
+        actor.ctb += ctb_delay(actor, accion)
+
+    def preview_ctb(cantidad=6):
+        b = store.combate_actual
+        if not b:
+            return []
+        vivos = [c for c in (b.heroes + b.enemies) if c.vivo]
+        sim = [(c, c.ctb) for c in vivos]
+        salida = []
+        for _ in range(cantidad):
+            if not sim:
+                break
+            idx = min(range(len(sim)), key=lambda i: (sim[i][1], 1 if sim[i][0].es_enemigo else 0, -sim[i][0].agi))
+            actor, tick = sim[idx]
+            salida.append(actor)
+            sim[idx] = (actor, tick + ctb_delay(actor, "atacar"))
+        return salida
+
+    def fin_batalla_check():
+        b = store.combate_actual
+        if b is None:
+            return False
+        if all(not e.vivo for e in b.enemies):
+            b.ganada = True
+            b.fase = "ended"
+            b.exp_ganada = sum(10 + e.hp_max // 5 for e in b.enemies)
+            return True
+        if all(not h.vivo for h in b.heroes):
+            b.perdida = True
+            b.fase = "ended"
+            return True
+        return False
+
+    def enemigos_vivos():
+        return [e for e in store.combate_actual.enemies if e.vivo]
+
+    def heroes_vivos():
+        return [h for h in store.combate_actual.heroes if h.vivo]
+
+    def color_porcentaje(actual, maximo):
+        if maximo <= 0:
+            return "#ff0000"
+        p = float(actual) / maximo
+        if p > 0.8: return "#7ea66a"
+        if p > 0.6: return "#b7b56a"
+        if p > 0.4: return "#c99b58"
+        if p > 0.2: return "#bd714f"
+        return "#a94c4c"
+
+screen battle_hud():
+    modal False
+    zorder 10
+    $ b = store.combate_actual
+    if b:
+        add b.bg_combate
+
+        # Lista CTB: el jugador puede planear antes de elegir.
+        frame:
+            xpos 1040
+            ypos 18
+            xsize 220
+            background Solid("#16130ddd")
+            padding (12, 10)
+            vbox:
+                spacing 4
+                text "ORDEN" size 18 color "#d8c39a"
+                for c in preview_ctb(6):
+                    text ("◆ " + c.nombre):
+                        size 15
+                        color ("#c46b61" if c.es_enemigo else "#e6dfcf")
+
+        for i, e in enumerate(b.enemies):
+            if e.vivo:
+                frame:
+                    xpos 60 + i * 180
+                    ypos 80
+                    xsize 160
+                    ysize 260
+                    background Solid("#17130dbb")
+                    vbox:
+                        xalign 0.5
+                        yalign 1.0
+                        spacing 4
+                        if e.img:
+                            add e.img at sprite_batalla_enemigo
+                        else:
+                            null height 100
+                        text e.nombre xalign 0.5 color "#d8c39a" size 16
+                        text "[e.hp]/[e.hp_max]" xalign 0.5 color color_porcentaje(e.hp, e.hp_max) size 17
+
+        for i, h in enumerate(b.heroes):
+            if h.vivo:
+                frame:
+                    xpos 700 + i * 170
+                    ypos 360
+                    xsize 155
+                    ysize 205
+                    background Solid("#17130dbb")
+                    vbox:
+                        xalign 0.5
+                        yalign 1.0
+                        spacing 3
+                        if h.img:
+                            add h.img at sprite_batalla_heroe
+                        text h.nombre xalign 0.5 color "#d8c39a" size 16
+                        text "HP [h.hp]/[h.hp_max]" xalign 0.5 color color_porcentaje(h.hp, h.hp_max) size 16
+                        text "MP [h.mp]/[h.mp_max]" xalign 0.5 color "#8ca6c0" size 14
+
+        if b.mensaje:
+            frame:
+                xalign 0.5
+                ypos 20
+                background Solid("#17130dee")
+                padding (16, 10)
+                text b.mensaje color "#f2eadb" size 19
+
+screen battle_menu(actor):
+    modal True
+    zorder 20
+    key "game_menu" action NullAction()
+    frame:
+        xpos 20
+        ypos 575
+        xsize 670
+        ysize 125
+        background Solid("#17130dee")
+        padding (16, 12)
+        vbox:
+            spacing 8
+            text "[actor.nombre] — elige acción" color "#d8c39a" size 18
+            hbox:
+                spacing 9
+                textbutton "Atacar"    action Return("atacar")
+                textbutton "Magia/Técnica" action Return("magic")
+                textbutton "Combo" action Return("combo") sensitive bool(combos_disponibles(actor))
+                textbutton "Objeto"    action Return("objeto")
+                textbutton "Defender"  action Return("defender")
+                textbutton "Huir"      action Return("huir")
+
+
+
+screen battle_item_menu(actor):
+    modal True
+    zorder 25
+    frame:
+        xpos 18
+        ypos 390
+        xsize 620
+        ysize 280
+        background Solid("#17130df2")
+        padding (14,12)
+        vbox:
+            spacing 7
+            text "OBJETOS — [actor.nombre]" size 18 color "#d8c39a"
+            textbutton "Poción x[inventario.get('pocion',0)]" action Return("pocion") sensitive (inventario.get("pocion",0)>0)
+            textbutton "Antídoto x[inventario.get('antidoto',0)]" action Return("antidoto") sensitive (inventario.get("antidoto",0)>0)
+            textbutton "Batería / Desfibrilador x[inventario.get('bateria',0)]" action Return("bateria") sensitive (inventario.get("bateria",0)>0)
+            textbutton "Cancelar" action Return(None)
+
+screen battle_magic_menu(actor):
+    modal True
+    zorder 25
+    $ lista = magias_actor(actor)
+    frame:
+        xpos 18
+        ypos 390
+        xsize 730
+        ysize 300
+        background Solid("#17130df2")
+        padding (14, 12)
+        vbox:
+            spacing 7
+            text "Magia / Técnicas — [actor.nombre]" size 18 color "#d8c39a"
+            viewport:
+                ysize 220
+                scrollbars "vertical"
+                mousewheel True
+                vbox:
+                    spacing 4
+                    if not lista:
+                        text "No hay técnicas disponibles." color "#888888"
+                    for m in lista:
+                        $ _mp = m.get("mp", 0)
+                        $ _txt = "%s  MP:%d" % (m["nombre"], _mp)
+                        textbutton _txt action Return(m) sensitive (actor.mp >= _mp)
+            textbutton "Cancelar" action Return(None)
+
+screen battle_target(enemigos):
+    modal True
+    zorder 20
+    frame:
+        xpos 20
+        ypos 575
+        xsize 670
+        ysize 125
+        background Solid("#17130dee")
+        padding (16, 12)
+        vbox:
+            spacing 8
+            text "Elige objetivo:" color "#d8c39a" size 18
+            hbox:
+                spacing 10
+                for e in enemigos:
+                    if e.vivo:
+                        textbutton e.nombre action Return(e)
+
+label iniciar_batalla(lista_enemigos, bg="bg_combate_bosque"):
+    $ b = preparar_batalla(lista_enemigos, bg)
+    $ renpy.show_screen("battle_hud")
+
+    while True:
+        if fin_batalla_check():
+            jump battle_end
+
+        $ actor = elegir_actor()
+        $ b.turno = actor
+        $ _estado_msgs = tick_estados(actor)
+        if _estado_msgs:
+            $ b.mensaje = actor.nombre + ": " + ", ".join(_estado_msgs)
+        if not actor.vivo:
+            $ consumir_turno(actor, "atacar")
+            $ renpy.pause(0.2, hard=True)
+            continue
+        if estado_impide_turno(actor):
+            $ b.mensaje = actor.nombre + " no puede actuar."
+            $ consumir_turno(actor, "atacar")
+            $ renpy.pause(0.2, hard=True)
+            continue
+
+        if actor in b.heroes:
+            $ accion = renpy.call_screen("battle_menu", actor=actor)
+
+            if accion == "atacar":
+                $ vivos = enemigos_vivos()
+                if len(vivos) == 1:
+                    $ b.target = vivos[0]
+                elif vivos:
+                    $ b.target = renpy.call_screen("battle_target", enemigos=vivos)
+                else:
+                    $ b.target = None
+
+                if b.target is not None:
+                    $ d = calcular_dano(actor, b.target)
+                    $ b.target.recibir_dano(d)
+                    $ b.mensaje = "[actor.nombre] ataca a [b.target.nombre] por [d]"
+                $ consumir_turno(actor, "atacar")
+
+            elif accion == "defender":
+                $ actor.defendiendo = True
+                $ b.mensaje = "[actor.nombre] se defiende"
+                $ consumir_turno(actor, "defender")
+
+            elif accion == "huir":
+                $ b.mensaje = "Escapaste"
+                $ b.fase = "ended"
+                $ b.ganada = False
+                $ b.perdida = False
+                jump battle_end
+
+            elif accion == "objeto":
+                $ _item = renpy.call_screen("battle_item_menu", actor=actor)
+                if _item is None:
+                    $ b.mensaje = "Acción cancelada."
+                elif _item == "pocion":
+                    $ inventario["pocion"] -= 1
+                    $ actor.curar(30)
+                    $ b.mensaje = "[actor.nombre] usa Poción (+30 HP)"
+                    $ consumir_turno(actor, "objeto")
+                elif _item == "antidoto":
+                    $ inventario["antidoto"] -= 1
+                    $ curar_estados_obj(actor, "remedio")
+                    $ b.mensaje = "[actor.nombre] usa Antídoto."
+                    $ consumir_turno(actor, "objeto")
+                elif _item == "bateria":
+                    $ _caidos_batalla = [h for h in b.heroes if not h.vivo]
+                    if _caidos_batalla:
+                        $ inventario["bateria"] -= 1
+                        $ _rev = _caidos_batalla[0]
+                        $ _rev.vivo = True
+                        $ _rev.hp = max(1, int(_rev.hp_max*.25))
+                        $ caidos.pop(_rev.pid, None)
+                        $ b.mensaje = "El desfibrilador revive a " + _rev.nombre + "."
+                        $ consumir_turno(actor, "objeto")
+                    else:
+                        $ b.mensaje = "No hay nadie que reanimar."
+
+            elif accion == "magic":
+                $ _magia = renpy.call_screen("battle_magic_menu", actor=actor)
+                if _magia is None:
+                    $ b.mensaje = "Acción cancelada."
+                else:
+                    $ _tipo = _magia.get("tipo")
+                    $ _objetivo = None
+                    if _tipo in ("ofensiva", "analizar", "debuff", "debuff_fisico") and not _magia.get("area"):
+                        $ _vivos = enemigos_vivos()
+                        if len(_vivos) == 1:
+                            $ _objetivo = _vivos[0]
+                        elif _vivos:
+                            $ _objetivo = renpy.call_screen("battle_target", enemigos=_vivos)
+                    elif _tipo in ("cura", "limpia"):
+                        # Por ahora la cura individual se aplica al lanzador;
+                        # las curas grupales y resurrección tienen su propia lógica.
+                        $ _objetivo = actor
+                    $ b.mensaje = ejecutar_magia(actor, _magia, _objetivo)
+                    $ consumir_turno(actor, "skill")
+
+            elif accion == "combo":
+                $ _combos = combos_disponibles(actor)
+                if _combos:
+                    $ _combo = _combos[0]
+                    $ b.mensaje = ejecutar_combo(_combo, actor)
+                    if _combo["id"] not in tecnicas_desbloqueadas:
+                        $ tecnicas_desbloqueadas.append(_combo["id"])
+                else:
+                    $ b.mensaje = "No hay técnica combinada disponible."
+                $ consumir_turno(actor, "skill")
+
+            $ renpy.pause(0.25, hard=True)
+
+        else:
+            $ b.mensaje = ejecutar_ia_enemigo(actor)
+            $ consumir_turno(actor, "atacar")
+            $ renpy.pause(0.35, hard=True)
+
+label battle_end:
+    $ b = store.combate_actual
+    hide screen battle_hud
+
+    python:
+        for _h in b.heroes:
+            guardar_recursos_combate(_h)
+            _h.estados = {}
+            store.estados_party[_h.pid] = {}
+
+    if b.ganada:
+        $ combates_ganados += 1
+        $ registrar_victoria()
+        $ _oro_batalla = 0
+        $ _loot_txt = []
+        python:
+            for _e in b.enemies:
+                _items, _oro = recompensa_enemigo(_e) if "recompensa_enemigo" in globals() else ([],1)
+                _oro_batalla += _oro
+                for _item, _cant, _valor in _items:
+                    _real = agregar_item_limitado(_item, _cant)
+                    if _real:
+                        _loot_txt.append("%s x%d" % (_item, _real))
+        $ oro += _oro_batalla
+        $ ultima_recompensa_oro = _oro_batalla
+        "¡Victoria! +[b.exp_ganada] EXP / +[_oro_batalla] oro"
+        if _loot_txt:
+            "Botín: [_loot_txt]"
+        $ ganar_exp(b.exp_ganada)
+    elif b.perdida:
+        $ registrar_derrota()
+        "Has caído..."
+        $ store.combate_actual = None
+        jump game_over
+
+    $ store.combate_actual = None
+    return b.ganada

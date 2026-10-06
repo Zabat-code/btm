@@ -1,0 +1,19 @@
+BRAVIESTALE — Ajustes de Aldenbrock
+
+- Kael ahora es tratado como habitante de toda la vida de Aldenbrock.
+- Eliminadas las referencias a una Ceremonia del Don.
+- Los Dones se presentan como transmisión de un portador existente.
+- Otorgantes activos: Bram/Fuego, Aldric/Agua, Nadia/Tierra, Ysolda/Luz, Soldado/Aire y Destigio/Sombra.
+- Bram entrega el arma inicial independientemente del Don elegido.
+- Diario reorganizado en Objetivo principal, Objetivos secundarios y Registro.
+- Las pruebas de Don aparecen como misiones con prosa, objetivo y progreso.
+- Agua queda conectada a Aldric.
+- Tierra queda conectada a Nadia mediante su propia prueba del huerto.
+- Aire muestra la misión antes de reunir las 200 monedas.
+- Luz y Sombra muestran sus pruebas antes de cumplir la afinidad requerida.
+- Sombra es otorgada por Destigio; el Forastero funciona como su identidad encubierta hasta la revelación.
+- Misión del Ent: tres lobos, seguimiento 0/3 a 3/3 y regreso correcto al cuidador del huerto.
+- Nueva misión de Dorian: carrera de goblins.
+  * Si Kael consigue 5, Dorian termina con 4 y Kael gana.
+  * Si Kael se queda en 4 o falla el quinto, Dorian llega a 5 y gana.
+- Primer pase de diálogos naturales para Bram, Mira, Dorian, Miranda, Aldric, Ysolda y Soldado.

@@ -1,0 +1,11 @@
+ID,category,filename,usage,priority,status,bpm,loop,direction
+MUS_001,music,main_theme.mid,Main Menu,P0,accepted,96,loop,"Adventure + melancholy, human scale"
+MUS_002,music,aldenbrock_day.mid,Aldenbrock day,P0,accepted,72,loop,"Very subtle, ambient-first village exploration"
+MUS_003,music,aldenbrock_night.mid,Aldenbrock night,P0,new,64,loop,"Quiet, intimate night variant, sparse melody"
+MUS_004,music,bram_memory.mid,Bram / memory scenes,P0,new,72,loop/scene,"Intimate, metal-memory without industrial percussion"
+MUS_005,music,gray_forest.mid,Gray Forest,P0,accepted,76,loop,"Organic tension, nature first"
+MUS_006,music,battle_early.mid,Early battles,P0,accepted,160,loop,"Aggressive, fast, alert and heroic"
+MUS_007,music,battle_hunt.mid,Mission/hunt battle,P0,new,168,loop,More primal and relentless than heroic
+MUS_008,music,victory_sting.mid,Battle victory,P0,new,140,sting,Short triumphant resolution
+MUS_009,music,defeat_sting.mid,Defeat,P0,new,66,sting,"Brief loss cue, restrained"
+MUS_010,music,rest_sting.mid,Rest / sleep,P0,new,60,sting,Warm short transition
