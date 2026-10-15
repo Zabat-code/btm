@@ -1,0 +1,1302 @@
+{
+  "version": 1,
+  "enemigos": {
+    "goblin_ratero": {
+      "nombre": "Goblin Ratero",
+      "zona": "aldenbrock",
+      "job": "ladron",
+      "elemento": "tierra",
+      "nivel": 1,
+      "afin": {},
+      "drops": [
+        {
+          "item": "chatarra",
+          "probabilidad": 0.2,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 2
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "goblin1",
+      "jefe": false
+    },
+    "lobo_ceniza": {
+      "nombre": "Lobo de Ceniza",
+      "zona": "aldenbrock",
+      "job": "bestia",
+      "elemento": "tierra",
+      "nivel": 4,
+      "afin": {
+        "fuego": "debil",
+        "agua": "normal",
+        "tierra": "normal",
+        "aire": "normal",
+        "luz": "normal",
+        "sombra": "normal"
+      },
+      "drops": [
+        {
+          "item": "piel_gris",
+          "probabilidad": 0.55,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 4
+        },
+        {
+          "item": "colmillo_lobo",
+          "probabilidad": 0.3,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 8
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "lobo_salvaje1",
+      "jefe": false
+    },
+    "jabalí_acorazado": {
+      "nombre": "Jabalí Acorazado",
+      "zona": "aldenbrock",
+      "job": "tanque",
+      "elemento": "tierra",
+      "nivel": 5,
+      "afin": {
+        "fuego": "normal",
+        "agua": "normal",
+        "tierra": "resiste",
+        "aire": "normal",
+        "luz": "normal",
+        "sombra": "normal"
+      },
+      "drops": [
+        {
+          "item": "placa_osea",
+          "probabilidad": 0.45,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 7
+        },
+        {
+          "item": "cuero_duro",
+          "probabilidad": 0.35,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 6
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "jabali_acorazado1",
+      "jefe": false
+    },
+    "goblin_merodeador": {
+      "nombre": "Goblin Merodeador",
+      "zona": "aldenbrock",
+      "job": "ladron",
+      "elemento": "tierra",
+      "nivel": 4,
+      "afin": {},
+      "drops": [
+        {
+          "item": "daga_oxidada",
+          "probabilidad": 0.18,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 12
+        },
+        {
+          "item": "chatarra",
+          "probabilidad": 0.45,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "goblin1",
+      "jefe": false
+    },
+    "ent_joven": {
+      "nombre": "Ent Joven",
+      "zona": "aldenbrock",
+      "job": "curandero",
+      "elemento": "tierra",
+      "nivel": 6,
+      "afin": {
+        "fuego": "debil",
+        "agua": "resiste",
+        "tierra": "resiste"
+      },
+      "drops": [
+        {
+          "item": "savia_viva",
+          "probabilidad": 0.45,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 9
+        },
+        {
+          "item": "madera_dura",
+          "probabilidad": 0.5,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 5
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "ent_joven1",
+      "jefe": false
+    },
+    "troll_bosque": {
+      "nombre": "Troll del Bosque",
+      "zona": "aldenbrock",
+      "job": "berserker",
+      "elemento": "tierra",
+      "nivel": 8,
+      "afin": {
+        "fuego": "normal",
+        "tierra": "resiste",
+        "aire": "resiste"
+      },
+      "drops": [
+        {
+          "item": "hueso_troll",
+          "probabilidad": 0.5,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 14
+        },
+        {
+          "item": "mineral_bruto",
+          "probabilidad": 0.3,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 10
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "troll1",
+      "jefe": false
+    },
+    "triton_costero": {
+      "nombre": "Tritón Costero",
+      "zona": "caleta_rovena",
+      "job": "guerrero",
+      "elemento": "agua",
+      "nivel": 16,
+      "afin": {
+        "fuego": "normal",
+        "agua": "resiste",
+        "aire": "normal",
+        "tierra": "normal"
+      },
+      "drops": [
+        {
+          "item": "tridente_triton",
+          "probabilidad": 0.15,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 28
+        },
+        {
+          "item": "escama_azul",
+          "probabilidad": 0.5,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 8
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "triton_costero1",
+      "jefe": false
+    },
+    "cangrejo_colosal": {
+      "nombre": "Cangrejo Colosal",
+      "zona": "caleta_rovena",
+      "job": "tanque",
+      "elemento": "agua",
+      "nivel": 17,
+      "afin": {
+        "fuego": "resiste",
+        "agua": "resiste",
+        "tierra": "normal",
+        "aire": "normal"
+      },
+      "drops": [
+        {
+          "item": "caparazon_duro",
+          "probabilidad": 0.6,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 11
+        },
+        {
+          "item": "pinza_gigante",
+          "probabilidad": 0.3,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 14
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "cangrejo_colosal1",
+      "jefe": false
+    },
+    "harpia_salina": {
+      "nombre": "Harpía Salina",
+      "zona": "caleta_rovena",
+      "job": "arquero",
+      "elemento": "aire",
+      "nivel": 18,
+      "afin": {
+        "aire": "resiste",
+        "tierra": "debil"
+      },
+      "drops": [
+        {
+          "item": "pluma_salina",
+          "probabilidad": 0.55,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 9
+        },
+        {
+          "item": "arco_curvo",
+          "probabilidad": 0.12,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 26
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "harpia_salina1",
+      "jefe": false
+    },
+    "sirena_errante": {
+      "nombre": "Sirena Errante",
+      "zona": "caleta_rovena",
+      "job": "mago",
+      "elemento": "agua",
+      "nivel": 19,
+      "afin": {
+        "agua": "resiste",
+        "aire": "normal"
+      },
+      "drops": [
+        {
+          "item": "perla_turbia",
+          "probabilidad": 0.35,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 18
+        },
+        {
+          "item": "cristal_marino",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 22
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "sirena_errante1",
+      "jefe": false
+    },
+    "bandido_costero": {
+      "nombre": "Bandido Costero",
+      "zona": "puerto_ballenar",
+      "job": "guerrero",
+      "elemento": "tierra",
+      "nivel": 22,
+      "afin": {},
+      "drops": [
+        {
+          "item": "espada_bandido",
+          "probabilidad": 0.12,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 32
+        },
+        {
+          "item": "tela_gruesa",
+          "probabilidad": 0.45,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 7
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "bandido_costero1",
+      "jefe": false
+    },
+    "ladron_muelle": {
+      "nombre": "Ladrón del Muelle",
+      "zona": "puerto_ballenar",
+      "job": "ladron",
+      "elemento": "aire",
+      "nivel": 22,
+      "afin": {},
+      "drops": [
+        {
+          "item": "daga_fina",
+          "probabilidad": 0.14,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 30
+        },
+        {
+          "item": "bolsa_robada",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 20
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "ladron_muelle1",
+      "jefe": false
+    },
+    "sectario_sombra": {
+      "nombre": "Sectario de Sombra",
+      "zona": "puerto_ballenar",
+      "job": "saboteador",
+      "elemento": "sombra",
+      "nivel": 24,
+      "afin": {
+        "sombra": "resiste",
+        "luz": "normal"
+      },
+      "drops": [
+        {
+          "item": "polvo_sombra",
+          "probabilidad": 0.45,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 14
+        },
+        {
+          "item": "runa_rota",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 16
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "sectario_sombra1",
+      "jefe": false
+    },
+    "arpia_negra": {
+      "nombre": "Arpía Negra",
+      "zona": "puerto_ballenar",
+      "job": "mago",
+      "elemento": "aire",
+      "nivel": 25,
+      "afin": {
+        "aire": "resiste",
+        "tierra": "debil"
+      },
+      "drops": [
+        {
+          "item": "pluma_negra",
+          "probabilidad": 0.5,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 12
+        },
+        {
+          "item": "cristal_viento",
+          "probabilidad": 0.2,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 24
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "arpia_negra1",
+      "jefe": false
+    },
+    "orco_pescador": {
+      "nombre": "Orco Pescador",
+      "zona": "bahia_wyndmere",
+      "job": "monje",
+      "elemento": "tierra",
+      "nivel": 27,
+      "afin": {
+        "tierra": "resiste"
+      },
+      "drops": [
+        {
+          "item": "guante_orco",
+          "probabilidad": 0.15,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 36
+        },
+        {
+          "item": "cuero_salado",
+          "probabilidad": 0.45,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 10
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "orco_pescador1",
+      "jefe": false
+    },
+    "manticora_costera": {
+      "nombre": "Mantícora Costera",
+      "zona": "bahia_wyndmere",
+      "job": "bestia",
+      "elemento": "sombra",
+      "nivel": 29,
+      "afin": {
+        "fuego": "debil",
+        "sombra": "resiste"
+      },
+      "drops": [
+        {
+          "item": "aguijon_manticora",
+          "probabilidad": 0.35,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 24
+        },
+        {
+          "item": "piel_manchada",
+          "probabilidad": 0.45,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 14
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "manticora_costera1",
+      "jefe": false
+    },
+    "tiburon_arena_menor": {
+      "nombre": "Tiburón de Arena Menor",
+      "zona": "bahia_wyndmere",
+      "job": "berserker",
+      "elemento": "agua",
+      "nivel": 30,
+      "afin": {
+        "agua": "resiste",
+        "tierra": "debil"
+      },
+      "drops": [
+        {
+          "item": "diente_arena",
+          "probabilidad": 0.55,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 13
+        },
+        {
+          "item": "aleta_dura",
+          "probabilidad": 0.3,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 20
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "tiburon_arena_menor1",
+      "jefe": false
+    },
+    "alraune_joven": {
+      "nombre": "Alraune Joven",
+      "zona": "lumenia",
+      "job": "curandero",
+      "elemento": "tierra",
+      "nivel": 33,
+      "afin": {
+        "fuego": "debil",
+        "agua": "resiste",
+        "tierra": "resiste"
+      },
+      "drops": [
+        {
+          "item": "petalo_alraune",
+          "probabilidad": 0.55,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 16
+        },
+        {
+          "item": "raiz_viva",
+          "probabilidad": 0.4,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 18
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "alraune1",
+      "jefe": false
+    },
+    "centauro_bosque": {
+      "nombre": "Centauro del Bosque",
+      "zona": "lumenia",
+      "job": "arquero",
+      "elemento": "aire",
+      "nivel": 34,
+      "afin": {
+        "aire": "resiste",
+        "tierra": "normal"
+      },
+      "drops": [
+        {
+          "item": "arco_centauro",
+          "probabilidad": 0.12,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 44
+        },
+        {
+          "item": "madera_elfica",
+          "probabilidad": 0.32,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 22
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "centauro_bosque1",
+      "jefe": false
+    },
+    "satiro_errante": {
+      "nombre": "Sátiro Errante",
+      "zona": "lumenia",
+      "job": "saboteador",
+      "elemento": "aire",
+      "nivel": 35,
+      "afin": {
+        "aire": "resiste"
+      },
+      "drops": [
+        {
+          "item": "cuerno_satiro",
+          "probabilidad": 0.4,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 20
+        },
+        {
+          "item": "hierba_lunar",
+          "probabilidad": 0.35,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 18
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "satiro_errante1",
+      "jefe": false
+    },
+    "espiritu_raiz": {
+      "nombre": "Espíritu de Raíz",
+      "zona": "slevferia",
+      "job": "mago",
+      "elemento": "tierra",
+      "nivel": 37,
+      "afin": {
+        "fuego": "debil",
+        "luz": "resiste",
+        "sombra": "normal"
+      },
+      "drops": [
+        {
+          "item": "cristal_espiritual",
+          "probabilidad": 0.3,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 32
+        },
+        {
+          "item": "savia_eterea",
+          "probabilidad": 0.4,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 24
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "espiritu_raiz1",
+      "jefe": false
+    },
+    "soldado_extenia": {
+      "nombre": "Soldado de Extenia",
+      "zona": "extenia",
+      "job": "guerrero",
+      "elemento": "tierra",
+      "nivel": 40,
+      "afin": {},
+      "drops": [
+        {
+          "item": "acero_extenia",
+          "probabilidad": 0.45,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 22
+        },
+        {
+          "item": "espada_militar",
+          "probabilidad": 0.1,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 52
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "soldado_extenia1",
+      "jefe": false
+    },
+    "caballero_extenia": {
+      "nombre": "Caballero de Extenia",
+      "zona": "extenia",
+      "job": "tanque",
+      "elemento": "tierra",
+      "nivel": 42,
+      "afin": {
+        "tierra": "resiste"
+      },
+      "drops": [
+        {
+          "item": "placa_acero",
+          "probabilidad": 0.45,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 28
+        },
+        {
+          "item": "escudo_roto",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 20
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "caballero_extenia1",
+      "jefe": false
+    },
+    "mago_corte": {
+      "nombre": "Mago de la Corte",
+      "zona": "extenia",
+      "job": "mago",
+      "elemento": "fuego",
+      "nivel": 43,
+      "afin": {
+        "fuego": "resiste"
+      },
+      "drops": [
+        {
+          "item": "cristal_fuego",
+          "probabilidad": 0.35,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 30
+        },
+        {
+          "item": "tela_arcana",
+          "probabilidad": 0.3,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 26
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "mago_corte1",
+      "jefe": false
+    },
+    "dragontino_militar": {
+      "nombre": "Dragontino Militar",
+      "zona": "extenia",
+      "job": "berserker",
+      "elemento": "fuego",
+      "nivel": 44,
+      "afin": {
+        "fuego": "resiste",
+        "agua": "normal"
+      },
+      "drops": [
+        {
+          "item": "escama_dragon",
+          "probabilidad": 0.3,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 38
+        },
+        {
+          "item": "lanza_pesada",
+          "probabilidad": 0.12,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 56
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "dragontino_militar1",
+      "jefe": false
+    },
+    "quimera_miasma": {
+      "nombre": "Quimera de Miasma",
+      "zona": "continente_olvidado",
+      "job": "oscuro",
+      "elemento": "sombra",
+      "nivel": 52,
+      "afin": {
+        "sombra": "resiste",
+        "luz": "normal"
+      },
+      "drops": [
+        {
+          "item": "nucleo_miasma",
+          "probabilidad": 0.35,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 48
+        },
+        {
+          "item": "carne_mutada",
+          "probabilidad": 0.35,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 12
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "quimera_miasma1",
+      "jefe": false
+    },
+    "basilisco_ceniza": {
+      "nombre": "Basilisco de Ceniza",
+      "zona": "continente_olvidado",
+      "job": "saboteador",
+      "elemento": "sombra",
+      "nivel": 53,
+      "afin": {
+        "fuego": "resiste",
+        "sombra": "resiste"
+      },
+      "drops": [
+        {
+          "item": "ojo_basilisco",
+          "probabilidad": 0.3,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 42
+        },
+        {
+          "item": "escama_ceniza",
+          "probabilidad": 0.45,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 24
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "basilisco_ceniza1",
+      "jefe": false
+    },
+    "ciclope_mutado": {
+      "nombre": "Cíclope Mutado",
+      "zona": "continente_olvidado",
+      "job": "tanque",
+      "elemento": "tierra",
+      "nivel": 55,
+      "afin": {
+        "tierra": "resiste",
+        "aire": "debil"
+      },
+      "drops": [
+        {
+          "item": "hueso_ciclope",
+          "probabilidad": 0.45,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 36
+        },
+        {
+          "item": "mineral_miasma",
+          "probabilidad": 0.28,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 50
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "ciclope_mutado1",
+      "jefe": false
+    },
+    "sombra_humana": {
+      "nombre": "Sombra Humana",
+      "zona": "continente_olvidado",
+      "job": "oscuro",
+      "elemento": "sombra",
+      "nivel": 56,
+      "afin": {
+        "sombra": "resiste",
+        "luz": "normal"
+      },
+      "drops": [
+        {
+          "item": "polvo_miasma",
+          "probabilidad": 0.55,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 28
+        },
+        {
+          "item": "fragmento_alma",
+          "probabilidad": 0.2,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 60
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "sombra_humana1",
+      "jefe": false
+    },
+    "dron_quazelia": {
+      "nombre": "Dron de Quazelia",
+      "zona": "quazelia",
+      "job": "maquinista",
+      "elemento": "aire",
+      "nivel": 58,
+      "afin": {
+        "tierra": "debil",
+        "aire": "resiste",
+        "sombra": "nulo"
+      },
+      "drops": [
+        {
+          "item": "circuito_antiguo",
+          "probabilidad": 0.55,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 42
+        },
+        {
+          "item": "aleacion_ligera",
+          "probabilidad": 0.35,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 46
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "dron_quazelia1",
+      "jefe": false
+    },
+    "automata_guardia": {
+      "nombre": "Autómata Guardia",
+      "zona": "quazelia",
+      "job": "tanque",
+      "elemento": "tierra",
+      "nivel": 59,
+      "afin": {
+        "tierra": "resiste",
+        "aire": "normal",
+        "sombra": "nulo"
+      },
+      "drops": [
+        {
+          "item": "placa_cerberus",
+          "probabilidad": 0.45,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 54
+        },
+        {
+          "item": "servo_reforzado",
+          "probabilidad": 0.35,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 48
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "automata_guardia1",
+      "jefe": false
+    },
+    "torreta_veltes": {
+      "nombre": "Torreta Veltes",
+      "zona": "quazelia",
+      "job": "arquero",
+      "elemento": "fuego",
+      "nivel": 60,
+      "afin": {
+        "fuego": "resiste",
+        "sombra": "nulo"
+      },
+      "drops": [
+        {
+          "item": "lente_precision",
+          "probabilidad": 0.35,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 58
+        },
+        {
+          "item": "cañon_compacto",
+          "probabilidad": 0.2,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 72
+        }
+      ],
+      "arma": "impacto",
+      "sprite": "torreta_veltes1",
+      "jefe": false
+    },
+    "alraune_medicinal": {
+      "nombre": "Alraune Medicinal",
+      "zona": "ciudadela",
+      "job": "curandero",
+      "elemento": "tierra",
+      "nivel": 6,
+      "arma": "corte",
+      "sprite": "alraune1",
+      "jefe": false,
+      "afin": {
+        "fuego": "debil",
+        "agua": "resiste"
+      },
+      "drops": [
+        {
+          "item": "planta_alraune",
+          "probabilidad": 1.0,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 0,
+          "requiere_flag": "mision_alraune",
+          "excluye_flag": "wren_medicina_preparada"
+        }
+      ],
+      "oro_min": 0,
+      "oro_max": 0,
+      "encuentro_aleatorio": false
+    },
+    "guardian_codice": {
+      "nombre": "Guardián del Códice",
+      "zona": "ciudadela",
+      "job": "tanque",
+      "elemento": "tierra",
+      "nivel": 7,
+      "arma": "corte",
+      "sprite": "goblin1",
+      "jefe": false,
+      "afin": {},
+      "drops": [],
+      "oro_min": 0,
+      "oro_max": 0,
+      "encuentro_aleatorio": false
+    },
+    "arena_novato": {
+      "nombre": "Aspirante del Coliseo",
+      "zona": "ciudadela",
+      "job": "guerrero",
+      "elemento": "tierra",
+      "nivel": 3,
+      "arma": "corte",
+      "sprite": "soldado1",
+      "jefe": false,
+      "afin": {},
+      "drops": [],
+      "oro_min": 0,
+      "oro_max": 0,
+      "encuentro_aleatorio": false
+    },
+    "arena_dupla": {
+      "nombre": "Guardián de Arena",
+      "zona": "ciudadela",
+      "job": "tanque",
+      "elemento": "tierra",
+      "nivel": 5,
+      "arma": "corte",
+      "sprite": "soldado1",
+      "jefe": false,
+      "afin": {},
+      "drops": [],
+      "oro_min": 0,
+      "oro_max": 0,
+      "encuentro_aleatorio": false
+    },
+    "arena_veterano": {
+      "nombre": "Veterano del Coliseo",
+      "zona": "ciudadela",
+      "job": "guerrero",
+      "elemento": "tierra",
+      "nivel": 7,
+      "arma": "corte",
+      "sprite": "soldado1",
+      "jefe": false,
+      "afin": {},
+      "drops": [],
+      "oro_min": 0,
+      "oro_max": 0,
+      "encuentro_aleatorio": false
+    },
+    "manticora_alfa": {
+      "nombre": "Mantícora Alfa",
+      "zona": "gremio",
+      "job": "saboteador",
+      "elemento": "sombra",
+      "arma": "impacto",
+      "nivel": 1,
+      "hp": 1900,
+      "mp": 60,
+      "atk": 55,
+      "df": 34,
+      "agi": 58,
+      "mag": 1,
+      "mdef": 1,
+      "jefe": true,
+      "sprite": "manticora_costera1",
+      "drops": [],
+      "afin": {
+        "fuego": "resiste",
+        "agua": "resiste",
+        "tierra": "resiste",
+        "aire": "resiste",
+        "luz": "resiste",
+        "sombra": "resiste"
+      },
+      "encuentro_aleatorio": false,
+      "oro_min": 1,
+      "oro_max": 1
+    },
+    "ciclope_acorazado": {
+      "nombre": "Cíclope Acorazado",
+      "zona": "gremio",
+      "job": "tanque",
+      "elemento": "tierra",
+      "arma": "impacto",
+      "nivel": 1,
+      "hp": 2600,
+      "mp": 30,
+      "atk": 64,
+      "df": 78,
+      "agi": 24,
+      "mag": 1,
+      "mdef": 1,
+      "jefe": true,
+      "sprite": "ciclope_mutado1",
+      "drops": [],
+      "afin": {
+        "fuego": "resiste",
+        "agua": "resiste",
+        "tierra": "resiste",
+        "aire": "resiste",
+        "luz": "resiste",
+        "sombra": "resiste"
+      },
+      "encuentro_aleatorio": false,
+      "oro_min": 1,
+      "oro_max": 1
+    },
+    "sirena_matriarca": {
+      "nombre": "Sirena Matriarca",
+      "zona": "gremio",
+      "job": "curandero",
+      "elemento": "agua",
+      "arma": "impacto",
+      "nivel": 1,
+      "hp": 2100,
+      "mp": 180,
+      "atk": 38,
+      "df": 36,
+      "agi": 54,
+      "mag": 70,
+      "mdef": 1,
+      "jefe": true,
+      "sprite": "sirena_errante1",
+      "drops": [],
+      "afin": {
+        "fuego": "resiste",
+        "agua": "resiste",
+        "tierra": "resiste",
+        "aire": "resiste",
+        "luz": "resiste",
+        "sombra": "resiste"
+      },
+      "encuentro_aleatorio": false,
+      "oro_min": 1,
+      "oro_max": 1
+    },
+    "sable": {
+      "nombre": "Sable",
+      "zona": "coliseo",
+      "job": "guerrero",
+      "elemento": null,
+      "arma": "corte",
+      "nivel": 1,
+      "hp": 520,
+      "mp": 20,
+      "atk": 24,
+      "df": 16,
+      "agi": 32,
+      "mag": 1,
+      "mdef": 7,
+      "jefe": false,
+      "sprite": "sable1",
+      "drops": [],
+      "afin": {
+        "fuego": "normal",
+        "agua": "normal",
+        "tierra": "normal",
+        "aire": "normal",
+        "luz": "normal",
+        "sombra": "normal"
+      },
+      "encuentro_aleatorio": false,
+      "oro_min": 1,
+      "oro_max": 1
+    },
+    "gorrak": {
+      "nombre": "Gorrak",
+      "zona": "coliseo",
+      "job": "guerrero",
+      "elemento": "tierra",
+      "arma": "impacto",
+      "nivel": 1,
+      "hp": 700,
+      "mp": 30,
+      "atk": 30,
+      "df": 24,
+      "agi": 28,
+      "mag": 1,
+      "mdef": 1,
+      "jefe": true,
+      "sprite": "gorrak1",
+      "drops": [],
+      "afin": {
+        "fuego": "resiste",
+        "agua": "resiste",
+        "tierra": "resiste",
+        "aire": "resiste",
+        "luz": "resiste",
+        "sombra": "resiste"
+      },
+      "encuentro_aleatorio": false,
+      "oro_min": 100,
+      "oro_max": 100,
+      "exp": 300
+    },
+    "cuervo_del_bosque": {
+      "nombre": "Cuervo del Bosque",
+      "zona": "aldenbrock",
+      "job": "bestia",
+      "elemento": "aire",
+      "nivel": 2,
+      "hp": 24,
+      "mp": 0,
+      "atk": 6,
+      "df": 2,
+      "agi": 11,
+      "mag": 2,
+      "mdef": 3,
+      "exp": 6,
+      "oro_min": 0,
+      "oro_max": 0,
+      "afin": {
+        "aire": "resiste"
+      },
+      "drops": [],
+      "arma": "corte",
+      "sprite": "cuervo_bosque1",
+      "jefe": false,
+      "encuentro_aleatorio": false
+    },
+    "arena_guerrero": {
+      "nombre": "Guerrero del Coliseo",
+      "zona": "ciudadela",
+      "job": "guerrero",
+      "elemento": "tierra",
+      "nivel": 6,
+      "afin": {},
+      "drops": [],
+      "arma": "corte",
+      "sprite": "soldado1",
+      "jefe": false
+    }
+  },
+  "items": {
+    "eter": "Tónico",
+    "piel_gris": "Piel gris",
+    "colmillo_lobo": "Colmillo de lobo",
+    "flor_azul_montana": "Flor azul de la montaña",
+    "manzana_corven": "Manzana golpeada",
+    "pagina_apuntes_aldric": "Página de apuntes corregida",
+    "cinta_azul_iglesia": "Cinta azul de ofrenda",
+    "frasco_miranda": "Frasco de Miranda",
+    "herramienta_granjero": "Herramienta del granjero",
+    "placa_osea": "Placa ósea",
+    "cuero_duro": "Cuero duro",
+    "daga_oxidada": "Daga oxidada",
+    "chatarra": "Chatarra",
+    "savia_viva": "Savia viva",
+    "madera_dura": "Madera dura",
+    "hueso_troll": "Hueso de troll",
+    "mineral_bruto": "Mineral bruto",
+    "tridente_triton": "Tridente de tritón",
+    "escama_azul": "Escama azul",
+    "caparazon_duro": "Caparazón duro",
+    "pinza_gigante": "Pinza gigante",
+    "pluma_salina": "Pluma salina",
+    "arco_curvo": "Arco curvo",
+    "perla_turbia": "Perla turbia",
+    "cristal_marino": "Cristal marino",
+    "espada_bandido": "Espada de bandido",
+    "tela_gruesa": "Tela gruesa",
+    "daga_fina": "Daga fina",
+    "bolsa_robada": "Bolsa robada",
+    "polvo_sombra": "Polvo de sombra",
+    "runa_rota": "Runa rota",
+    "guante_orco": "Guante de orco",
+    "cuero_salado": "Cuero salado",
+    "aguijon_manticora": "Aguijón de mantícora",
+    "piel_manchada": "Piel manchada",
+    "diente_arena": "Diente de arena",
+    "aleta_dura": "Aleta dura",
+    "petalo_alraune": "Pétalo de alraune",
+    "raiz_viva": "Raíz viva",
+    "arco_centauro": "Arco de centauro",
+    "madera_elfica": "Madera élfica",
+    "cuerno_satiro": "Cuerno de sátiro",
+    "hierba_lunar": "Hierba lunar",
+    "cristal_espiritual": "Cristal espiritual",
+    "savia_eterea": "Savia etérea",
+    "acero_extenia": "Acero de Extenia",
+    "espada_militar": "Espada militar",
+    "placa_acero": "Placa de acero",
+    "escudo_roto": "Escudo roto",
+    "cristal_fuego": "Cristal de fuego",
+    "tela_arcana": "Tela arcana",
+    "escama_dragon": "Escama de dragón",
+    "lanza_pesada": "Lanza pesada",
+    "nucleo_miasma": "Núcleo de Miasma",
+    "carne_mutada": "Carne mutada",
+    "ojo_basilisco": "Ojo de basilisco",
+    "escama_ceniza": "Escama de ceniza",
+    "hueso_ciclope": "Hueso de cíclope",
+    "mineral_miasma": "Mineral de Miasma",
+    "polvo_miasma": "Polvo de Miasma",
+    "fragmento_alma": "Fragmento de alma",
+    "circuito_antiguo": "Circuito antiguo",
+    "aleacion_ligera": "Aleación ligera",
+    "placa_cerberus": "Placa de Cerberus",
+    "servo_reforzado": "Servo reforzado",
+    "lente_precision": "Lente de precisión",
+    "cañon_compacto": "Cañón compacto",
+    "planta_alraune": "Esencia medicinal de Alraune",
+    "diario_occam": "Diario codificado de Occam",
+    "codice_theron": "Códice de traducción",
+    "pluma_negra": "Pluma negra",
+    "cristal_viento": "Cristal viento"
+  }
+}
