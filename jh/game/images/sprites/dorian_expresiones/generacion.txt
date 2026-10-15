@@ -1,6 +1,0 @@
-Herramienta: image_gen integrada, edición de dorian1.png.
-Neutral: copia del original.
-Prompts: cambiar solo la expresión facial a sonrisa confiada, tristeza, enojo o sorpresa; conservar identidad, cabello, posición de cabeza, brazos cruzados, cuerpo, armadura, ropa, botas, proporciones, encuadre, iluminación y fondo marrón/negro; lienzo 1024x1536, sin texto.
-Integración: cinco imágenes completas con atributos RenPy dorian neutral/feliz/triste/enojado/sorprendido.
-Acceso: hablar con Dorian > Probar las cinco expresiones (prueba visual).
-No incluye animación de boca ni parpadeo.

@@ -1,7 +1,0 @@
-Nivel 1, goblin_ratero, aliados []: 20/20 victorias, 5.7 acciones promedio (solo ataques, sin curas).
-Nivel 3, lobo_ceniza, aliados ['mira']: 20/20 victorias, 7.8 acciones promedio (solo ataques, sin curas).
-Nivel 8, troll_bosque, aliados ['mira', 'dorian']: 20/20 victorias, 3.1 acciones promedio (solo ataques, sin curas).
-Nivel 3, lobo_ceniza, aliados []: 20/20 victorias, 9.0 acciones promedio (solo ataques, sin curas).
-Nivel 16, triton_costero, aliados ['mira', 'dorian']: 20/20 victorias, 11.0 acciones promedio (solo ataques, sin curas).
-Nivel 35, satiro_errante, aliados ['mira', 'dorian']: 20/20 victorias, 7.8 acciones promedio (solo ataques, sin curas).
-Nivel 60, torreta_veltes, aliados ['mira', 'dorian']: 20/20 victorias, 11.4 acciones promedio (solo ataques, sin curas).

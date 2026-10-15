@@ -1,1 +1,0 @@
-PASS: 32 OGG encontrados por Ren'Py y reproducidos; selección por nodo, primera visita, jefe y Coliseo; contextos narrativos anidados y retorno al diálogo/mundo.

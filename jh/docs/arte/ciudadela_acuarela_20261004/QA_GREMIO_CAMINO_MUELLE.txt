@@ -1,9 +1,0 @@
-PASS: bg_gremio_aventureros-acuarela-dia-v1.png: (1671, 941), RGB
-PASS: bg_gremio_aventureros-acuarela-noche-v1.png: (1672, 941), RGB
-PASS: bg_camino_ciudadela-acuarela-dia-v1.png: (1672, 941), RGB
-PASS: bg_camino_ciudadela-acuarela-noche-v1.png: (1672, 941), RGB
-PASS: bg_muelle_ballenar-acuarela-dia-v1.png: (1672, 941), RGB
-PASS: bg_muelle_ballenar-acuarela-noche-v1.png: (1672, 941), RGB
-PASS: lint sin errores; avisos antiguos im.Crop.
-PASS: regresión nativa octubre, salida 0.
-PASS: nueve capturas mañana/tarde/noche; seis capturas día/noche revisadas visualmente.

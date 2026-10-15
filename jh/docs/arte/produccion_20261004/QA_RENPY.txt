@@ -1,9 +1,0 @@
-PASS: carga, ataque, defensa, daño y limpieza: prota
-PASS: carga, ataque, defensa, daño y limpieza: mira
-PASS: carga, ataque, defensa, daño y limpieza: dorian
-PASS: carga, ataque, defensa, daño y limpieza: sable
-PASS: carga, ataque, defensa, daño y limpieza: wren
-PASS: carga, ataque, defensa, daño y limpieza: elyra
-PASS: carga, ataque, defensa, daño y limpieza: theron
-PASS: personaje sin nuevas poses conserva su imagen
-PASS: once capturas nativas guardadas.

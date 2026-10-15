@@ -1,1 +1,0 @@
-PASS: encargo, combate real y retirada con vida; el asalto reconoce su regreso.

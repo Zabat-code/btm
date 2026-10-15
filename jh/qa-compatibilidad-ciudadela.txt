@@ -1,1 +1,0 @@
-PASS: entrada desde nodo_loop antiguo redirige a Ciudadela, ejecuta migración de permiso y visita del bardo; Aldenbrock y Extenia no se redirigen.

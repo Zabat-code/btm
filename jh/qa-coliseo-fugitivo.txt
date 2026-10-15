@@ -1,1 +1,0 @@
-PASS: entrada con showman y dos soldadas; combates por diálogo; aceptación en gremio; identidad/disfraz; ruta bloqueada antes de aceptar; campamento con avance de día; entrega 50 única; reencuentro Extenia único; delación mediante diálogo 200 única; desenlaces excluyentes; inocencia y hostilidad posterior.

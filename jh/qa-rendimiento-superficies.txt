@@ -1,1 +1,0 @@
-30 consultas de sprite en el motor: sin cache 2.259716s / con cache 0.000053s. Mide el recorte de superficies, no FPS de una partida completa.
