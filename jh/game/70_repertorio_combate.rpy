@@ -261,7 +261,7 @@ init 920 python:
         if objetivo is not None and objetivo not in candidatos:
             return "Objetivo inválido. No se gastan PM ni turno."
         objetivos=candidatos if magia.get("area") or tipo in ("cura_grupo","apoyo_grupo") else [objetivo or candidatos[0]]
-        if renpy.get_screen('battle_hud'):
+        if renpy.get_screen('battle_hud') and persistent.ritmo_rituales != 'instantanea':
             color={'fuego':'#f2a16d','agua':'#7bc9df','tierra':'#cfb775','aire':'#a3dccb','luz':'#f4e4a3','sombra':'#b195d0'}.get(magia.get('elemento') or getattr(actor,'elemento',None),'#dbc79d')
             renpy.show_screen('repertorio_efecto_magia',actor=actor,objetivos=objetivos,color=color)
         if tipo.startswith('ultimate_'):

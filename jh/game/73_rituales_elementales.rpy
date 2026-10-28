@@ -153,6 +153,7 @@ init 970 python:
         def __init__(self,actor,objetivos,magia,duracion,**kwargs):
             super(RitualVisual,self).__init__(**kwargs)
             self.actor=actor;self.objetivos=objetivos;self.magia=magia;self.duracion=duracion
+            self.paso_pose=None
         def render(self,width,height,st,at):
             r=renpy.Render(1280,720);p=min(.999,st/self.duracion);b=store.combate_actual
             if not b:return r
@@ -181,7 +182,8 @@ init 970 python:
                 r.blit(rr,(int(x-w/2) if anchor else int(x),int(y-h) if anchor else int(y)))
             if a.pid=='sable' and self.magia.get('fisica'):
                 ax-=260*max(0,ritual_math.sin((p-.25)*ritual_math.pi/.65)) if .25<p<.9 else 0
-            if ritual_pose_disponible(a) and not (self.magia.get('invocacion') and p>.34):pegar(ritual_pose(a,min(5,int(p*6))),ax,540,limitar=True)
+            paso_pose=self.paso_pose if self.paso_pose is not None else min(5,int(p*6))
+            if ritual_pose_disponible(a) and not (self.magia.get('invocacion') and p>.34):pegar(ritual_pose(a,paso_pose),ax,540,limitar=True)
             fisica=a.pid=='sable' or self.magia.get('fisica')
             if not fisica:
                 if p<.5 and magia_aura_permitida(a):
@@ -304,11 +306,22 @@ init 970 python:
         try:
             store.ritual_actor_activo=actor
             if visible:
-                renpy.show_screen('ritual_secuencia',visual=RitualVisual(actor,objetivos,magia,duracion))
+                visual=RitualVisual(actor,objetivos,magia,duracion)
+                # A slow frame must not skip Dorian's preparation/release poses.
+                # Keep the existing timing, spell rules and other rituals intact.
+                if actor.pid=='dorian' and not actor.es_enemigo and not magia.get('invocacion'):
+                    visual.paso_pose=2
+                renpy.show_screen('ritual_secuencia',visual=visual)
                 renpy.pause(duracion*.34,hard=True)
+                if visual.paso_pose is not None:
+                    visual.paso_pose=3
+                    renpy.redraw(visual,0)
                 if magia.get('invocacion'):
                     el=magia['invocacion'];store.ritual_bg_activo='ritual_bg_'+el if el!='sombra' else 'ritual_bg_sombra_continente'
                 renpy.pause(duracion*.44,hard=True)
+                if visual.paso_pose is not None:
+                    visual.paso_pose=4
+                    renpy.redraw(visual,0)
             mensaje=_ritual_ejecutar_original(actor,magia,objetivo)
             renpy.hide_screen('repertorio_efecto_magia')
             if ritual_es_invocacion_wren(actor,magia) and store.combate_actual.magia_ejecutada:
@@ -337,13 +350,7 @@ screen ritual_secuencia(visual):
 screen ritual_ritmo():
     zorder 12
     add RitualEstados()
-    textbutton ("Animación: " + persistent.ritmo_rituales):
-        style_prefix "combate_don"
-        xpos 1090 ypos 18 xsize 160 ysize 36 text_size 13 text_xalign .5
-        background marco_combate_don(160, 36, "boton")
-        hover_background marco_combate_don(160, 36, "activo")
-        action Function(ritual_cambiar_ritmo)
-        sensitive (ritual_actor_activo is None)
+    # Controls live above battle modals in herramientas_turno_combate.
 
 label ritual_diario_elemental:
     if not flags.get("regreso_aldenbrock", False):

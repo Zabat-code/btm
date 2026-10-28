@@ -372,14 +372,14 @@ screen battle_hud():
             padding (34, 14)
             vbox:
                 spacing 4
-                text ("COMBATE · " + (b.turno.nombre if b.turno else "Preparación")) color acento_interfaz_combate() size 14
+                text ("COMBATE · " + (b.turno.nombre if b.turno else "Preparación")) color acento_interfaz_combate() size 14 xmaximum 360
                 viewport:
                     xsize 576 ysize 68
                     mousewheel True draggable True
                     scrollbars "vertical"
                     vbox:
                         spacing 4
-                        text (b.mensaje or "Elige tu próxima acción.") color "#fff1d4" size 17 xmaximum 550
+                        text mensaje_visible_combate(b) id 'mensaje-combate-texto' color "#fff1d4" size 17 xmaximum 550
                         if getattr(b, "aviso", ""):
                             text ("Aviso: " + b.aviso) color "#efc58f" size 15 xmaximum 595
             if getattr(b, "aviso", ""):
