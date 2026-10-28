@@ -127,7 +127,7 @@ screen tinte_mundo():
     if not main_menu and combate_actual is None:
         if bloque == "noche" and not fondo_nocturno_pintado_activo():
             add Solid("#08112f66")
-        elif bloque == "tarde" and not fondo_luz_constante_activo():
+        elif bloque == "tarde" and not fondo_luz_constante_activo() and not fondo_horario_preprocesado_activo():
             add Solid("#b7671815")
 
 label despertar_por_alcohol:
