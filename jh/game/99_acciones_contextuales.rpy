@@ -29,7 +29,7 @@ init 1260 python:
         for text,label in acciones_arcos_nodo(nodo):
             add(text,('historia',label))
         if nodo in ('habitacion_kael','casa_wren','casa_elyra','taberna_marta'):
-            add('Dormir',('dormir',None),important=True)
+            add(texto_dormir_actual(),('dormir',None),important=True)
         if accion_historia_visible(nodo):
             text,label=info['accion_historia']
             add(text,('historia',label),'accion-historia-nodo')

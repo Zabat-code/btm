@@ -16,7 +16,8 @@ label gremio_minijefes:
 label miniboss_manticora:
     $ qsave_prejefe("Mantícora Alfa")
     $ _e = crear_enemigo_db("manticora_alfa")
-    call iniciar_batalla([_e])
+    $ _fondo_encargo = fondo_objetivo_encargo("manticora")
+    call iniciar_batalla([_e], _fondo_encargo)
     if _return:
         $ flags["gremio_manticora"]=True
         $ resolver_encargo_gremio("manticora")
@@ -25,7 +26,8 @@ label miniboss_manticora:
 label miniboss_ciclope:
     $ qsave_prejefe("Cíclope Acorazado")
     $ _e = crear_enemigo_db("ciclope_acorazado")
-    call iniciar_batalla([_e], "bg_montana_cantera")
+    $ _fondo_encargo = fondo_objetivo_encargo("ciclope")
+    call iniciar_batalla([_e], _fondo_encargo)
     if _return:
         $ flags["gremio_ciclope"]=True
         $ resolver_encargo_gremio("ciclope")
@@ -34,7 +36,8 @@ label miniboss_ciclope:
 label miniboss_sirena:
     $ qsave_prejefe("Sirena Matriarca")
     $ _e = crear_enemigo_db("sirena_matriarca")
-    call iniciar_batalla([_e])
+    $ _fondo_encargo = fondo_objetivo_encargo("sirena")
+    call iniciar_batalla([_e], _fondo_encargo)
     if _return:
         $ flags["gremio_sirena"]=True
         $ resolver_encargo_gremio("sirena")

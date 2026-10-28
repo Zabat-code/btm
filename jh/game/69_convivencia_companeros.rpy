@@ -28,6 +28,8 @@ init 975 python:
     ]
 
     def convivencia_contexto_noche(nodo):
+        if nodo in ('taberna_marta','posada_marta'):
+            return 'posada'
         if nodo == "lum_casa_elyra" and store.flags.get("elyra_casa_visitada") and campana_disponible("elyra"):
             return "casa_elyra"
         if nodo == "rov_casa_wren" and store.flags.get("ralf_traslado_rovena") and campana_disponible("wren"):
@@ -41,7 +43,7 @@ init 975 python:
         return None
 
     def convivencia_elegible(escena, contexto):
-        if not campana_activa() or asalto_en_curso() or store.combate_actual is not None:
+        if asalto_en_curso() or store.combate_actual is not None:
             return False
         contextos = escena["contexto"]
         if isinstance(contextos, str): contextos = (contextos,)
@@ -397,3 +399,15 @@ label convivencia_momento(contexto, nocturno=False):
         $ convivencia_ultima_noche = dia
     scene expression NODOS[current_node]["bg"]
     return True
+
+# Without Kael, two companions share the full scene instead of stacking left.
+init 1275 python:
+    _conv_posiciones_antes=posiciones_reparto_dialogo
+    def posiciones_reparto_dialogo(reparto):
+        if (getattr(store,'_conv_id',None) and not store.kael_presente_dialogo
+                and 'p' not in reparto and len(reparto)>1
+                and all(pid in ('mira','dorian','theron','wren','elyra','sable') for pid in reparto)):
+            posiciones={pid:config.screen_width*(i+.5)/len(reparto) for i,pid in enumerate(reparto)}
+            posiciones.update(store.puesta_dialogo)
+            return posiciones
+        return _conv_posiciones_antes(reparto)

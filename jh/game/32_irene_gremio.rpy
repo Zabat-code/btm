@@ -223,6 +223,8 @@ label irene_tablon:
     return
 
 label ejecutar_encargo_gremio(mid):
+    if mid in OBJETIVOS_ENCARGO_UNICOS and current_node != ENCARGOS_GREMIO[mid]["nodo"]:
+        return
     if estado_encargo_gremio(mid) != "aceptado":
         return
     if mid == "escolta":

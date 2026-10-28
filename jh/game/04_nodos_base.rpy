@@ -149,6 +149,8 @@ screen nodo_screen(nodo_id):
     modal True
     $ nodo_id = ciudadela_nodo_actual(nodo_id)
     $ node_info = NODOS[nodo_id]
+    if encargo_presentacion_pendiente(nodo_id):
+        timer .02 action Return(("historia","presentar_objetivos_encargo"))
 
     # Filtro nocturno provisional: conserva el mismo escenario y oscurece el
     # mundo sin afectar la legibilidad de NPCs y controles.
@@ -177,6 +179,8 @@ screen nodo_screen(nodo_id):
                     text_color "#efe2c2"
                     text_hover_color "#ffffff"
                     action Return(("npc", npc_id))
+
+    use objetivos_encargo(nodo_id)
 
     for dir_key, destino in node_info.get("conexiones", {}).items():
         if destino is not None:
@@ -458,6 +462,7 @@ label dormir:
     # Dormir recupera al grupo y lleva a la mañana siguiente.
     if current_node == "habitacion_kael":
         $ restaurar_grupo()
+        call convivencia_momento(convivencia_contexto_noche(current_node), nocturno=True)
         $ audio_sfx("sleep", .48)
         $ avanzar_hasta_manana()
         $ renpy.save("auto-1")
@@ -467,6 +472,7 @@ label dormir:
         "Necesitas 1 moneda para descansar aquí."
         return
     $ _ok = dormir_pagando(False)
+    call convivencia_momento(convivencia_contexto_noche(current_node), nocturno=True)
     $ audio_sfx("sleep", .48)
     $ _audio_play("music", AUDIO_MUSIC["rest"], False, .20, .05, .55)
     $ renpy.pause(0.35, hard=False)

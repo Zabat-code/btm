@@ -1033,6 +1033,7 @@ label dormir_ciudadela:
         marta "Arriba, segunda puerta. Si escuchas a Tobbin roncar, la tercera."
     else:
         $ restaurar_grupo()
+    call convivencia_momento(convivencia_contexto_noche(current_node), nocturno=True)
     $ avanzar_hasta_manana()
     $ dia_ciudadela += 1
     call evento_dia_ciudadela
