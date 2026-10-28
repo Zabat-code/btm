@@ -1,0 +1,283 @@
+{
+  "mira": [
+    [
+      "_",
+      "Mira sigue alisando una venda que ya no tiene ninguna arruga.",
+      "Mira keeps smoothing a bandage that has no creases left."
+    ],
+    [
+      "mira",
+      "Le he revisado esas heridas más veces de las que hacían falta.",
+      "I have checked those wounds more times than I needed to."
+    ],
+    [
+      "p",
+      "¿Están mal?",
+      "Are they bad?"
+    ],
+    [
+      "mira",
+      "Están cerrando. Soy yo la que todavía busca otra cosa que revisar.",
+      "They are healing. I am the one still looking for something else to check."
+    ],
+    [
+      "p",
+      "No tienes que estar bien de golpe porque lo hayamos encontrado.",
+      "Finding him does not mean you have to be all right at once."
+    ],
+    [
+      "mira",
+      "Bien. Porque puedo alegrarme y seguir enfadada con todo. Las dos cosas.",
+      "Good. Because I can be happy and still be angry at everything. Both at once."
+    ],
+    [
+      "_",
+      "Por fin deja la venda sobre la mesa.",
+      "At last, she puts the bandage down."
+    ],
+    [
+      "mira",
+      "Gracias por no darlo por perdido. Esa parte sí quería decirla.",
+      "Thank you for not giving up on him. I did want to say that."
+    ]
+  ],
+  "dorian": [
+    [
+      "dorian",
+      "Cuando dejé de oír pasos, empecé a contar los míos. Como si seguir ocupado fuera lo mismo que tener una salida.",
+      "When I stopped hearing footsteps, I started counting my own. As if keeping busy meant I had a way out."
+    ],
+    [
+      "p",
+      "Ya estás fuera.",
+      "You are out now."
+    ],
+    [
+      "dorian",
+      "Lo sé. Mi cabeza va más despacio que mis piernas.",
+      "I know. My head is taking longer to catch up than my legs."
+    ],
+    [
+      "p",
+      "Pues esperamos a que se pongan de acuerdo.",
+      "Then we will wait for them to agree."
+    ],
+    [
+      "_",
+      "Dorian intenta sonreír. Esta vez no se apresura a llenar el silencio.",
+      "Dorian tries to smile. This time, he does not rush to fill the silence."
+    ],
+    [
+      "dorian",
+      "Iba a aprovechar eso para pedirte que hicieras mi parte de la guardia.",
+      "I was going to use that to get you to take my watch."
+    ],
+    [
+      "p",
+      "La cabeza ya va alcanzando a las piernas.",
+      "Your head is catching up already."
+    ],
+    [
+      "dorian",
+      "Gracias por volver. Ésa era la parte sin broma.",
+      "Thank you for coming back. That was the part without a joke."
+    ]
+  ],
+  "wren": [
+    [
+      "wren",
+      "Ahora que está a salvo, todos quieren que vuelva a ser el de antes.",
+      "Now that he is safe, everyone wants him to be his old self again."
+    ],
+    [
+      "p",
+      "¿Eso te preocupa?",
+      "Does that worry you?"
+    ],
+    [
+      "wren",
+      "Me preocupa que tenga que demostrarlo antes de estar listo.",
+      "I worry that he will feel he has to prove it before he is ready."
+    ],
+    [
+      "wren",
+      "Puedo revisar cómo cierran sus heridas. No puedo decidir por él cuándo deja de tener miedo.",
+      "I can check how his wounds are healing. I cannot decide when he stops being afraid."
+    ],
+    [
+      "p",
+      "No le vamos a pedir una actuación.",
+      "We are not going to make him put on a show."
+    ],
+    [
+      "wren",
+      "Bien. Tampoco conviertas eso en otra promesa enorme. Empieza por preguntarle qué necesita.",
+      "Good. Do not turn that into another grand promise, either. Start by asking what he needs."
+    ],
+    [
+      "_",
+      "Ajusta el cierre de su bolsa, pero ya no parece tener tanta prisa por dar la conversación por terminada.",
+      "She adjusts the clasp on her bag, but no longer seems in such a hurry to end the conversation."
+    ]
+  ],
+  "elyra": [
+    [
+      "p",
+      "Con tantos asuntos pendientes, todavía no te había contado bien cómo terminó lo de Dorian. Lo encontramos y lo trajimos de vuelta.",
+      "With everything going on, I never properly told you how things ended with Dorian. We found him and brought him back."
+    ],
+    [
+      "elyra",
+      "Me alegro. De que esté aquí y de que su vuelta no se convierta en una deuda que deba pagarle a nadie.",
+      "I am glad. That he is here, and that coming back does not have to leave him owing anyone."
+    ],
+    [
+      "p",
+      "No fuimos a buscarlo para cobrarle.",
+      "We did not go looking for him to collect a debt."
+    ],
+    [
+      "elyra",
+      "Lo sé. Hay personas que sólo entienden la ayuda si después pueden decidir por ti.",
+      "I know. Some people only understand helping if it lets them make your choices afterwards."
+    ],
+    [
+      "p",
+      "Dorian podrá volver a elegir cuando esté listo.",
+      "Dorian can make his own choices when he is ready."
+    ],
+    [
+      "elyra",
+      "Eso es lo que quería oír.",
+      "That is what I wanted to hear."
+    ],
+    [
+      "_",
+      "Se queda en silencio, sin usarlo como despedida.",
+      "She falls quiet, but does not use the silence as a goodbye."
+    ]
+  ],
+  "sable": [
+    [
+      "sable",
+      "Cuando alguien no vuelve, la gente se acostumbra muy rápido a hablar de él en pasado.",
+      "When someone does not come back, people are very quick to start talking about them in the past tense."
+    ],
+    [
+      "p",
+      "Esta vez no.",
+      "Not this time."
+    ],
+    [
+      "sable",
+      "Ya. Lo estoy disfrutando un poco.",
+      "Yes. I am enjoying that a little."
+    ],
+    [
+      "_",
+      "La sonrisa dura apenas un instante, pero no intenta disimularla.",
+      "The smile lasts only a moment, but she does not try to hide it."
+    ],
+    [
+      "sable",
+      "Y si empiezas a decirle que ahora te debe la vida, te doy un golpe.",
+      "And if you start telling him he owes you his life now, I will hit you."
+    ],
+    [
+      "p",
+      "No pensaba llevar una cuenta.",
+      "I was not planning to keep score."
+    ],
+    [
+      "sable",
+      "Entonces sigue así.",
+      "Then keep it that way."
+    ]
+  ],
+  "theron": [
+    [
+      "theron",
+      "Me cuesta no buscar otra cosa que verificar, incluso después de oír una buena noticia. Con Dorian no quiero que eso me impida alegrarme.",
+      "I find it hard not to look for something else to check, even after hearing good news. With Dorian, I do not want that to stop me being glad."
+    ],
+    [
+      "p",
+      "Sigue vivo. Ésa es la parte importante.",
+      "He is alive. That is the important part."
+    ],
+    [
+      "theron",
+      "Sí. Y no mejora porque consiga explicarla con más precisión.",
+      "Yes. And explaining it more precisely does not make it any better."
+    ],
+    [
+      "_",
+      "Alinea sus papeles. Los deja ligeramente torcidos y esta vez no vuelve a tocarlos.",
+      "He straightens his papers. They are still slightly crooked, and this time he leaves them alone."
+    ],
+    [
+      "p",
+      "¿Vas a decírselo a él?",
+      "Are you going to tell him?"
+    ],
+    [
+      "theron",
+      "Preferiría que no interpretara mi alivio como una recomendación para volver a meterse en una cueva.",
+      "I would rather he did not take my relief as a recommendation to get himself trapped in another cave."
+    ],
+    [
+      "p",
+      "Puedes empezar por la parte del alivio.",
+      "You could start with the part about being relieved."
+    ],
+    [
+      "theron",
+      "Puedo intentarlo. Sin notas.",
+      "I can try. Without notes."
+    ]
+  ],
+  "templo_saludo": [
+    [
+      "mira",
+      "Aquí intento que el silencio sirva para descansar, no para que nadie se quede sin pedir ayuda.",
+      "Here I try to make sure the quiet helps people rest, rather than making them afraid to ask for help."
+    ]
+  ],
+  "templo": [
+    [
+      "mira",
+      "Una cura puede cerrar una herida. No te dice si esa persona ha comido, si tiene dónde dormir o si le da vergüenza pedir otra manta.",
+      "A healing spell can close a wound. It does not tell you whether that person has eaten, has somewhere to sleep, or is too embarrassed to ask for another blanket."
+    ],
+    [
+      "p",
+      "Esas cosas también podríamos preguntar.",
+      "We could ask about those things too."
+    ],
+    [
+      "mira",
+      "Antes de prometer que vas a resolverlas. Que ya te conozco.",
+      "Before promising to fix them. I do know you."
+    ],
+    [
+      "p",
+      "Sólo iba a preguntar cómo ayudar.",
+      "I was only going to ask how to help."
+    ],
+    [
+      "mira",
+      "Entonces empieza por escuchar lo que te dicen. No lo que te gustaría arreglar.",
+      "Then start by listening to what they tell you. Not what you would like to fix."
+    ],
+    [
+      "_",
+      "Le hace una seña a alguien que esperaba junto a la puerta, sin dar por terminada la conversación.",
+      "She gestures to someone waiting by the door, without dismissing you."
+    ],
+    [
+      "mira",
+      "Aquí no necesito que todos sean valientes. Necesito que puedan decir cuándo les duele algo.",
+      "I do not need everyone here to be brave. I need them to be able to say when something hurts."
+    ]
+  ]
+}

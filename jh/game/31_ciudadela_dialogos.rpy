@@ -150,10 +150,15 @@ label dialogo_mira_ciudadela:
         else:
             "Mira está entre cajas de vendas, frascos y listas de nombres."
             mira "Si vienes a ayudar, primero mira qué estoy haciendo. Esa parte suele ahorrar accidentes."
+    elif current_node == "templo_refugio":
+        call dialogos_contexto_companeros("templo_saludo")
     else:
         mira "Estoy ayudando donde haga falta. Hoy parece que hace falta en todas partes."
 
     menu:
+        "¿Qué cambia al atender en el templo?" if current_node == "templo_refugio":
+            call mira_templo_atencion
+
         "Disculparme por insistir" if flags.get("mira_refugio_forzado_desastre", False) and not flags.get("mira_refugio_disculpa", False):
             $ flags["mira_refugio_disculpa"] = True
             p "Lo del frasco fue culpa mía. Dijiste que era delicado y seguí insistiendo."
@@ -935,6 +940,7 @@ label conversacion_npc_ciudadela(npc):
         return
     $ audio_dialogue_mode(True, npc)
     $ iniciar_conversacion_nodo(npc)
+    call reaccion_rescate_dorian(npc)
     if npc in ("old_nessa", "thrain", "marta"):
         call pista_anillo_cliente(npc)
     if npc == "lyanwe":

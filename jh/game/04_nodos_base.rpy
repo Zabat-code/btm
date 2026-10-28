@@ -505,6 +505,7 @@ label conversacion_npc(npc):
     # Los horarios mueven NPCs entre escenas, pero nunca cambian el fondo a mitad del diálogo.
     $ dialog_node = current_node
     $ iniciar_conversacion_nodo(npc)
+    call reaccion_rescate_dorian(npc)
 
     call ejecutar_conversacion_estandar(npc, "interactuar_npc")
     $ sincronizar_rutas_don()
