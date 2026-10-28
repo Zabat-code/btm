@@ -17,7 +17,7 @@ init 975 python:
         {"id":"casa_silla", "contexto":"casa_elyra", "reparto":("elyra","theron")},
         {"id":"casa_cucharas", "contexto":"casa_wren", "reparto":("mira","wren","dorian"), "flag":"dorian_formacion_regreso"},
         {"id":"posada_pastel", "contexto":"posada", "reparto":("mira","sable","elyra")},
-        {"id":"refugio_ronquidos", "contexto":"refugio_aldea", "reparto":("dorian","theron")},
+        {"id":"refugio_ronquidos", "contexto":("refugio_aldea","posada"), "reparto":("dorian","theron")},
         {"id":"familia_remo", "contexto":"familia_sable", "reparto":("sable","marek"), "etapas":{"sable":4}},
         {"id":"madre_escucha", "contexto":"familia_elyra", "reparto":("elyra","alindras"), "etapas":{"elyra":4}},
         {"id":"cena_cocineros", "contexto":("casa_elyra","casa_wren","posada","refugio_aldea"), "reparto":("sable","wren","dorian","theron","elyra")},
@@ -278,7 +278,10 @@ label convivencia_momento(contexto, nocturno=False):
         mira "¿Mañana vas a repetir la investigación?"
         elyra "Si aparecen resultados nuevos."
     elif _conv_id == "refugio_ronquidos":
-        "Dorian levanta la cabeza de su manta. Theron sigue despierto, mirando el techo de la escuela."
+        if contexto == "posada":
+            $ renpy.say(None, ayuda_idioma("Dorian levanta la cabeza de su manta. Theron sigue despierto, mirando el techo de la habitación.","Dorian lifts his head from his blanket. Theron is still awake, staring at the ceiling of the room."))
+        else:
+            "Dorian levanta la cabeza de su manta. Theron sigue despierto, mirando el techo de la escuela."
         dorian "¿Escuchaste ese ruido?"
         theron "Sí. Se repetía a intervalos bastante regulares."
         dorian "¿Una puerta?"
