@@ -1,0 +1,58 @@
+REY DE LOS LADRONES · REVISIÓN 2 DEL AUTOR
+12 octubre 2026 · SOLO DOCUMENTACIÓN, SIN IMPLEMENTACIÓN
+Fuente: últimos mensajes de Gerardo sobre Ren, cautiverio, acompañantes e intercambio.
+
+AUTORIDAD
+Esta revisión sustituye el borrador anterior en lo relativo a revolución, objetivo del golpe, captura del grupo, primer encargo y desenlace. PROPUESTA.txt conserva la versión previa para comparar; no es la versión vigente de esos puntos. Se conservan los gobiernos definidos en docs/politica_autor_20261011/SISTEMAS_POLITICOS.txt. Un plan clandestino de la banda no cambia quién gobierna Ciudadela antes de los acontecimientos.
+
+DIRECCIÓN CONFIRMADA PARA DESARROLLAR, TODAVÍA NO JUGABLE
+1. Ren no pertenece al gremio de ladrones ni conoce al grupo. Al intentar robar, presencia a uno de los dirigentes torturando a un ladrón capturado. Por el objetivo y la localización descritos, el escenario es el monasterio, no el Gremio de Aventureros. El texto actual del guion de Ren habla de experimentos con personas: esta revisión pediría cambiar ese testimonio en una implementación posterior, sin hacerlo ahora. No se identifica automáticamente al torturador como Occam ni como su superior.
+2. El monasterio guarda las reservas de dinero de Ciudadela. Este emplazamiento de la reserva es una nueva definición del autor. La banda mandó a un miembro a explorar para preparar un gran robo, y lo capturaron.
+3. La Cabaña del barranco aparenta estar abandonada. Hay un pasadizo abierto mediante una clave. Los jóvenes deciden descansar; al dormir, la banda los toma prisioneros y los lleva abajo con la cabeza cubierta.
+4. Al retirar la bolsa a Elyra, ella reconoce a algunos presentes. Sable ya ha peleado con algunos en el Coliseo. No se convierte por ello a toda la banda en amiga íntima de ambas. La presentación debe contemplar la disponibilidad de estas compañeras en una implementación; la forma de la escena sin ellas sigue abierta.
+5. El rey sabe que la mayoría son forasteros. Libera a Kael y le permite llevarse a UNA persona del grupo. Retiene a los demás como garantía. Si traen a su compañero capturado, libera al resto. Da UNA SEMANA para hacerlo.
+6. Los liberados conocen la casa, pero no saben dónde está la entrada secreta. Haber visto la sala inferior no les revela el acceso desde arriba.
+7. El rey cuenta que su amigo fue capturado injustamente. Oculta el reconocimiento previo para robar y el destino del dinero. Su relato de revolución para ayudar a los pobres es una mentira dirigida al grupo de Kael, no un programa político sincero. La banda ya estaba formada.
+8. El rey posee un barco. Tras el robo pretende marcharse con algunos de sus ladrones. No se presume que embarquen todos; queda abierta la situación de quienes excluya.
+9. Si rescatan al ladrón y van al intercambio, este revela allí que lo quieren de vuelta por el plan del robo, no simplemente por amistad. La verdad no justifica que lo torturen: haber participado en la preparación de un robo y sufrir ese trato son hechos distintos.
+10. Al producirse el intercambio, el equipo queda libre. Kael puede PELEAR contra la banda o ESCAPAR. No se vuelve a capturar automáticamente al equipo después de cumplir el rescate.
+11. Pelear conduce a un combate de jefe difícil. Escapar permite que al día siguiente los ladrones hagan el gran robo y se marchen, dejando libre el lugar.
+12. Si no se pelea, la banda reaparece varias veces en su barco intentando actuar como piratas. Este contenido marítimo es futuro, no encuentros ya activos.
+
+PLANES POR ACOMPAÑANTE · DIRECCIÓN DEL AUTOR
+ELYRA: acude con guardias a realizar una inspección. Llega a donde está el prisionero; la inspección no autoriza que simplemente lo libere. Kael debe sacarlo mientras ella distrae a los guardias que conoce. No convertir sus contactos en una orden de liberación automática.
+SABLE: Kael y ella se infiltran de noche en el monasterio y sacan al prisionero. Su vía pone el foco en sigilo e infiltración; no exige recuperar un Don.
+THERON: vuelve alegando que dejó algo. Provoca que algo prenda en una habitación, produce humo y pánico; aprovechan la salida de las personas que detectaron humo para sacar al prisionero. El tratamiento debe definir más adelante riesgos y consecuencias; no se da por inocuo un incendio en un lugar ocupado. En la documentación no se crea una técnica nueva ni se fijan procedimientos reales.
+WREN: desconfía del trato y busca rescatar DIRECTAMENTE a los compañeros retenidos. Propone una magia de disipación en la casa para desactivar la ilusión que oculta la puerta.
+MIRA: también desconfía y prefiere el rescate directo. Propone observar la casa desde fuera durante la noche, descubrir por dónde entra alguien y reconocer así el acceso. Su plan se basa en paciencia y observación.
+DORIAN: no se ha definido un plan en estos mensajes. No excluirlo ni inventarle una misión definitiva sin revisar esta elección.
+
+Las tres primeras rutas buscan al prisionero del monasterio; Wren y Mira buscan a los compañeros en la base. Son objetivos distintos que una implementación debe registrar por separado. No basta sustituir los diálogos de un único camino.
+
+ENCAJE DE MAGIA COMPROBADO
+Game/01_config.rpy asigna Agua a Mira y Luz a Wren. La referencia del autor a «estas dos» usando Luz se interpreta junto a su detalle posterior: Wren disipa; Mira observa. No se cambia el Don de Mira.
+El repertorio actual sí contiene w_disipa/Disipar de Wren, nivel 38, 8 PM, para estados y preparaciones de combate (game/data/repertorio_20261011.json). Eso no prueba una interacción ya existente para revelar puertas ni que Wren lo haya aprendido al ocurrir esta trama.
+También existe True Dispel enseñado a Wren/Mira por Alindras en campana_alindras_cura (game/68_campana_arcos.rpy), con flags propios y otra finalidad. No se adelanta ese aprendizaje ni se redefine para resolver el escondite.
+En una implementación habrá que escoger si la intervención de Wren es un uso narrativo básico nuevo, si requiere su Disipar ya aprendido o si la historia se sitúa cuando esté disponible. Son alternativas técnicas pendientes, no un requisito de nivel que el autor haya impuesto.
+
+PUNTOS QUE NECESITAN RESOLUCIÓN ANTES DE ESCRIBIR EL GUION JUGABLE
+— Ilusión y clave: quitar la ilusión revela la puerta; aún debe establecerse cómo Wren obtiene o supera la clave que la abre. Mira puede observar una entrada, pero ver su posición no equivale automáticamente a conocer la contraseña. Propuesta opcional: observar también la activación o conseguir la clave dentro de la escena de rescate. No queda aprobado por este documento.
+— Verdad por las rutas directas: sin rescatar al ladrón del monasterio, falta la fuente que cuenta el engaño durante el intercambio. Posibilidad propuesta: evidencias en la base o conversación de un miembro de la banda; no imponer otro rescate obligatorio para darles el mismo final. Contenido concreto pendiente.
+— Semana: se ha confirmado la duración, no qué pasa al agotarse. Registrar fecha de inicio y siete días del mundo en el diseño futuro, sin confundir dia_ciudadela con otro reloj ni inventar muertes automáticas. Captura, entrega, plazo, día del robo y viajes deben compartir una referencia temporal. Qué cuenta como «dentro de una semana» y la consecuencia del vencimiento quedan abiertos.
+— Asalto existente: si la semana cruza el día 30, puede coincidir con el ataque de Destigio y sus rescates. Requiere elegir cronología o una regla expresa; no suspender ni cancelar ese ataque por defecto. No se inventa un vínculo causal entre banda y Destigio.
+— Cautivos: definir si «equipo» es grupo activo, reserva presente o comitiva narrativa. Evitar encerrar NPC que no viajaron, muertos o personajes ausentes. La propuesta no obliga a que todos estén reclutados ni fija cuántos miembros tiene la banda. Caso de Kael con un único acompañante: hay que concretar qué garantía queda al liberar a ambos.
+— Inspección de Elyra: quién permite inspeccionar y qué comprende su autorización. El secreto del cautiverio no debe hacer que los guardias conozcan de repente el plan del rey. No se precisa convertir a todos en cómplices.
+— Theron: el riesgo de fuego y evacuación debe dar lugar a reacciones coherentes y una salida legible para el jugador. Alternativa sugerida: una alarma por humo breve y contenida, si el autor prefiere limitar daños; no sustituye todavía su propuesta de que algo prenda.
+— Combate: dificultad anunciada antes de confirmar, retirada/cancelación y consecuencia de vencer o perder. El autor confirmó pelea difícil, no muerte del rey ni exterminio de la banda. Una victoria podría dar acceso a la base y detener el golpe, pero eso sigue siendo propuesta.
+— Escape: precisar si el robo del día siguiente también ocurre tras un rescate DIRECTO con Wren/Mira o únicamente tras el intercambio descrito. No usar el rescate directo como castigo con desenlace peor por defecto.
+— Base vacía: el autor confirma que la banda se marcha y deja el lugar libre tras escapar. Para convertirlo en base utilizable hace falta conocer el acceso y acordar qué objetos quedan. No se concede automáticamente la reserva del monasterio, que viaja con los ladrones, ni propiedad legal por entrar en una casa vacía.
+— Piratas: persistencia del barco, encuentros espaciados, reconocimiento y resolución final. No se fijan número de apariciones ni recompensas infinitas. Las rutas marítimas y su balance no se modifican ahora.
+
+VALORACIÓN NARRATIVA · INTERPRETACIÓN
+La elección de un acompañante ya tiene peso: cambia acceso, información y objetivo. Wren aporta sospecha y lectura de magia; Mira paciencia y observación; Elyra contactos; Sable infiltración; Theron improvisación. No hace falta volver más cruel a Mira/Wren para justificar que rechacen a los captores.
+El engaño del rey es sobre fines y pertenencia, mientras el intercambio puede cumplirse de verdad. Resulta más creíble que conservar una traición automática después de cualquier respuesta. Devolver a los cautivos no borra la extorsión ni obliga al protagonista a combatir.
+La amenaza recurrente en el mar permite que escapar tenga continuidad sin exigir una matanza para cerrar esta escena. El robo debe dejar consecuencias visibles en Ciudadela porque se llevaron fondos de la ciudad; eso no convierte a los sabios en buenos por sufrir una pérdida ni demuestra que todo impuesto sea justo.
+La banda usa la idea de revolución como cobertura para estos jóvenes; ya no corresponde presentar al rey como reformador sincero que necesita apoyos civiles para gobernar. La variante de toma política real del borrador anterior queda archivada.
+
+ESTADO DEL PROYECTO
+Nada de esta revisión fue aplicado a Ren, al monasterio, a costa_cabana, a los compañeros ni a las tablas de viajes. No existen aún captura, semana, ruta de inspección, nueva puerta, boss o piratas como resultado de este encargo. Se conserva el guion jugable actual y el canon político registrado.

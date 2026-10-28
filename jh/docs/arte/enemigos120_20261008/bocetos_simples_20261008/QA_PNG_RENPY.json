@@ -1,0 +1,146 @@
+{
+  "png_cargados": {
+    "goblin_ratero": [
+      1024,
+      1536
+    ],
+    "lobo_ceniza": [
+      1373,
+      1145
+    ],
+    "jabalí_acorazado": [
+      1374,
+      1145
+    ],
+    "goblin_merodeador": [
+      1024,
+      1536
+    ],
+    "ent_joven": [
+      1122,
+      1402
+    ],
+    "troll_bosque": [
+      1086,
+      1448
+    ],
+    "alraune_medicinal": [
+      1024,
+      1536
+    ],
+    "guardian_codice": [
+      1024,
+      1536
+    ],
+    "arena_novato": [
+      1024,
+      1536
+    ],
+    "arena_dupla": [
+      1024,
+      1536
+    ],
+    "arena_veterano": [
+      1024,
+      1536
+    ],
+    "manticora_alfa": [
+      1536,
+      1024
+    ],
+    "ciclope_acorazado": [
+      1122,
+      1402
+    ],
+    "sirena_matriarca": [
+      1024,
+      1536
+    ],
+    "sable": [
+      1024,
+      1536
+    ],
+    "gorrak": [
+      1024,
+      1536
+    ],
+    "cuervo_del_bosque": [
+      1536,
+      1024
+    ],
+    "karmilla": [
+      1024,
+      1536
+    ],
+    "karmilla_arpia": [
+      1024,
+      1536
+    ],
+    "destigio": [
+      1024,
+      1536
+    ],
+    "echidna": [
+      1024,
+      1536
+    ],
+    "lobo_lider_huerto": [
+      1304,
+      1206
+    ],
+    "cuervo_karmilla": [
+      1536,
+      1024
+    ],
+    "sabueso_brasas": [
+      1536,
+      1024
+    ],
+    "serpiente_mareal": [
+      1536,
+      1024
+    ],
+    "coloso_raiz": [
+      1024,
+      1536
+    ],
+    "grifo_tormenta": [
+      1536,
+      1024
+    ],
+    "dragon_ceniza": [
+      1536,
+      1024
+    ],
+    "caballero_zombi": [
+      1024,
+      1536
+    ],
+    "berto": [
+      1024,
+      1536
+    ],
+    "forastero": [
+      1024,
+      1536
+    ],
+    "troll_rocas": [
+      1086,
+      1448
+    ]
+  },
+  "alias_comprobados": {
+    "goblin": "goblin_ratero",
+    "lobo": "lobo_ceniza",
+    "troll": "troll_bosque",
+    "asalto_sabueso": "sabueso_brasas",
+    "asalto_serpiente": "serpiente_mareal",
+    "asalto_coloso": "coloso_raiz",
+    "asalto_grifo": "grifo_tormenta",
+    "asalto_grifo_avanzada": "grifo_tormenta",
+    "asalto_dragon": "dragon_ceniza"
+  },
+  "entradas_ocultas": true,
+  "otras_regiones_conservadas": true,
+  "enemigos_runtime": 49
+}

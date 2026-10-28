@@ -1,0 +1,11 @@
+Correcciones JH · 13 octubre 2026
+
+Kael a mano limpia: el atlas contiene cinco siluetas de anchuras diferentes, no cinco celdas iguales. La división434px cortaba el puño desdex383 y metía manos/capas vecinas. Recortes por componente real y máscaras vectoriales del contorno separan cada silueta; PNG original intacto. Cinco poses renderizadas completas, sin fragmentos vecinos, conservando un zoom común. Máscara aplicada en motor, no arte nuevo.
+
+Dorian: ritual_accion_fisica antes excluía a todos salvo Kael/Sable. Ahora incluye a Dorian si lleva arma cuerpo a cuerpo. Usa la pose de ataque existente, se acerca, da impacto y regresa; arco no usa desplazamiento. Función termina restaurando ritual_actor_activo y ritual_punos_activo. Capturas inicial/impacto/regreso y llamada real pasan en QA aislada. Daño/coste/turnos sin cambios.
+
+Menús: corregida regresión introducida por yalign+ypos0 del último ajuste. Resto de menús vuelve exactamente a yalign.5; Bram/Miranda usan cuadrícula inferior de dos columnas sin scroll. Suprimidas acciones antiguas sobre Bram en nodo forja; comprar/fabricar disponibles en conversación. Capturas reales de ambos caminos, test accionesduplicadas y lint pasan. Battle Lab hereda menú general restaurado; no prueba interactiva completa del laboratorio por este parche.
+
+Sin afirmación de todos los errores del juego resueltos. JH y copia nueva demo-v017 preparados; paquetes publicados0.1.6 aún NO incluyen estos cambios. Proyecto optimizado0.1.7 conserva originales0.1.6/firma/namespace guardados. Falta compilar/verificar/subir cuatro plataformas. Hosting0.1.6 sí tiene recuperación de descarga ya publicada, independiente de estos cambios.
+
+Extensión solicitada al equipo: predicado avance_cuerpo_a_cuerpo para aliados salvo Mira/Elyra, arma proyectil excluida. Usa poses existentes compatibles con arma y animación compartida de avance/impacto/regreso. Sable/Theron/Wren render y llamadas reales PASS, cleanup estado comprobado; ninguna modificación daño/turnos. Personajes/arco conservan rango. Demo-v017 también sincronizada con esta extensión.

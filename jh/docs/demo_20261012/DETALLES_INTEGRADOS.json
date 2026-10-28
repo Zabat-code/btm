@@ -1,0 +1,62 @@
+{
+  "81_reanimacion_alquimia.rpy": {
+    "fuente_sha256": "56b28639b377300b05b471c807cec9c4f3df2358f778a569266dbb873c987470",
+    "demo_sha256": "56b28639b377300b05b471c807cec9c4f3df2358f778a569266dbb873c987470"
+  },
+  "09_combate.rpy": {
+    "fuente_sha256": "edfb0f0c365d8c3755acd49199fab5afa67a508f4900918b62625292bc6293f7",
+    "demo_sha256": "edfb0f0c365d8c3755acd49199fab5afa67a508f4900918b62625292bc6293f7"
+  },
+  "11_mochila.rpy": {
+    "fuente_sha256": "9647ea61e93cab66ba24b4ced9c10725f15b54d0b0411451290f5d2c5e28845e",
+    "demo_sha256": "d45c607fa38aca35a2cd26d044be01de45d6e975ae105944c39b211f93449ba9"
+  },
+  "23_recursos_manual.rpy": {
+    "fuente_sha256": "913124bc0c561f185d676b2225688aa691b8be5dd9937573e6a2ce086a26630b",
+    "demo_sha256": "913124bc0c561f185d676b2225688aa691b8be5dd9937573e6a2ce086a26630b"
+  },
+  "29_examen_aldric.rpy": {
+    "fuente_sha256": "adf7f8cd8e2c2435d7f947e8e721868cf6db71e8f16a277b61aa70e757cafa58",
+    "demo_sha256": "adf7f8cd8e2c2435d7f947e8e721868cf6db71e8f16a277b61aa70e757cafa58"
+  },
+  "21_aldenbrock_dialogos.rpy": {
+    "fuente_sha256": "4726c13d11e58cf26a38312124b7918a5fd11b6f9eafdc931319213bd5f312fa",
+    "demo_sha256": "4726c13d11e58cf26a38312124b7918a5fd11b6f9eafdc931319213bd5f312fa"
+  },
+  "31_ciudadela_dialogos.rpy": {
+    "fuente_sha256": "47fb998e8293bdcd12624c2011d79cbbec5a6f12b2747be1677487916a99cfc1",
+    "demo_sha256": "47fb998e8293bdcd12624c2011d79cbbec5a6f12b2747be1677487916a99cfc1"
+  },
+  "59_karmilla_auxilio.rpy": {
+    "fuente_sha256": "d2754eca8a57782f5fc9895bf41b62a66cd8f3694e7f71a586655e171f3e36e8",
+    "demo_sha256": "d2754eca8a57782f5fc9895bf41b62a66cd8f3694e7f71a586655e171f3e36e8"
+  },
+  "65_campana_nodos.rpy": {
+    "fuente_sha256": "573ae943c437b20cf35a85ac2ea680ca96fcfcba8d7bb29ad8a5d1174737f889",
+    "demo_sha256": "573ae943c437b20cf35a85ac2ea680ca96fcfcba8d7bb29ad8a5d1174737f889"
+  },
+  "66_campana_historia.rpy": {
+    "fuente_sha256": "57969826d0433f7edb120ce2d0ba7cd6bb6a0ae7007205d1b899cf227886d28c",
+    "demo_sha256": "57969826d0433f7edb120ce2d0ba7cd6bb6a0ae7007205d1b899cf227886d28c"
+  },
+  "67_campana_viajes.rpy": {
+    "fuente_sha256": "903067d728e3620b608b8ef108894c0633dc8326d95425c3447e88c0b552e7e2",
+    "demo_sha256": "903067d728e3620b608b8ef108894c0633dc8326d95425c3447e88c0b552e7e2"
+  },
+  "69_campana_final.rpy": {
+    "fuente_sha256": "a2b575cb33b3612439ca98a2f590c13a251afb9ab99eef14e1c750e15456982d",
+    "demo_sha256": "56c176080795189084a76954a316f0ef76876daaba00dea63814d9cae8f35b77"
+  },
+  "80_interfaz_combate_dones.rpy": {
+    "fuente_sha256": "2d12d27882c63f8609b156fcc09edd3b021f37b17160fae18639d8db2bd162d3",
+    "demo_sha256": "2d12d27882c63f8609b156fcc09edd3b021f37b17160fae18639d8db2bd162d3"
+  },
+  "screens.rpy": {
+    "fuente_sha256": "83fc3703f2da79cd1e8266d9e9aff406b6b2fb8de34e35919e583ce0f9b5d3e0",
+    "demo_sha256": "2acb90407ddee62804ebe7ab9fe7c0a25c1abb601cb3ed9465bc151bef06f8a7"
+  },
+  "29_visual_entrenamiento.rpy": {
+    "fuente_sha256": "f6bfd882b33245433e04a305c96e7e84bfab125f9967d19bec934d53ae4c7a57",
+    "demo_sha256": "f6bfd882b33245433e04a305c96e7e84bfab125f9967d19bec934d53ae4c7a57"
+  }
+}

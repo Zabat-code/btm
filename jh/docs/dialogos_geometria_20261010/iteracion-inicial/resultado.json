@@ -1,0 +1,209 @@
+{
+  "resultado": "PASS",
+  "ancho_virtual": 1280,
+  "regla": "Centros equidistantes dentro de cada mitad, con márgenes iguales. El hablante cambia de capa, no de punto.",
+  "carga": "guardar/cargar real conserva centros y orden",
+  "salida": "ocultar un participante lo retira y redistribuye el grupo",
+  "puesta": "el puente conserva sus posiciones explícitas",
+  "capturas": [
+    {
+      "archivo": "uno-mira.png",
+      "habla": "mira",
+      "centros": {
+        "mira": 320.0,
+        "p": 960.0
+      },
+      "capas": {
+        "bg_gremio_aventureros": 0,
+        "prota": 9,
+        "mira": 20
+      }
+    },
+    {
+      "archivo": "dos-dorian.png",
+      "habla": "dorian",
+      "centros": {
+        "mira": 213.33333333333334,
+        "p": 960.0,
+        "dorian": 426.6666666666667
+      },
+      "capas": {
+        "bg_gremio_aventureros": 0,
+        "mira": 8,
+        "prota": 9,
+        "dorian": 20
+      }
+    },
+    {
+      "archivo": "trio-theron.png",
+      "habla": "theron",
+      "centros": {
+        "mira": 160.0,
+        "p": 960.0,
+        "dorian": 320.0,
+        "theron": 480.0
+      },
+      "capas": {
+        "bg_gremio_aventureros": 0,
+        "mira": 8,
+        "prota": 9,
+        "dorian": 10,
+        "theron": 20
+      }
+    },
+    {
+      "archivo": "trio-mira.png",
+      "habla": "mira",
+      "centros": {
+        "mira": 160.0,
+        "p": 960.0,
+        "dorian": 320.0,
+        "theron": 480.0
+      },
+      "capas": {
+        "bg_gremio_aventureros": 0,
+        "prota": 9,
+        "dorian": 10,
+        "theron": 11,
+        "mira": 20
+      }
+    },
+    {
+      "archivo": "trio-dorian.png",
+      "habla": "dorian",
+      "centros": {
+        "mira": 160.0,
+        "p": 960.0,
+        "dorian": 320.0,
+        "theron": 480.0
+      },
+      "capas": {
+        "bg_gremio_aventureros": 0,
+        "mira": 8,
+        "prota": 9,
+        "theron": 11,
+        "dorian": 20
+      }
+    },
+    {
+      "archivo": "trio-kael.png",
+      "habla": "p",
+      "centros": {
+        "mira": 160.0,
+        "p": 960.0,
+        "dorian": 320.0,
+        "theron": 480.0
+      },
+      "capas": {
+        "bg_gremio_aventureros": 0,
+        "mira": 8,
+        "dorian": 10,
+        "theron": 11,
+        "prota": 20
+      }
+    },
+    {
+      "archivo": "trio-tras-carga.png",
+      "habla": "theron",
+      "centros": {
+        "mira": 160.0,
+        "p": 960.0,
+        "dorian": 320.0,
+        "theron": 480.0
+      },
+      "capas": {
+        "bg_gremio_aventureros": 0,
+        "mira": 8,
+        "prota": 9,
+        "dorian": 10,
+        "theron": 20
+      }
+    },
+    {
+      "archivo": "salida-dorian.png",
+      "habla": "mira",
+      "centros": {
+        "mira": 213.33333333333334,
+        "p": 960.0,
+        "theron": 426.6666666666667
+      },
+      "capas": {
+        "bg_gremio_aventureros": 0,
+        "prota": 9,
+        "theron": 10,
+        "mira": 20
+      }
+    },
+    {
+      "archivo": "karmilla.png",
+      "habla": "karmilla",
+      "centros": {
+        "karmilla": 320.0,
+        "p": 1066.6666666666667,
+        "mira": 853.3333333333334
+      },
+      "capas": {
+        "bg_casa_karmilla_exterior": 0,
+        "prota": 9,
+        "mira": 10,
+        "karmilla_civil": 20
+      }
+    },
+    {
+      "archivo": "karmilla-habla-mira.png",
+      "habla": "mira",
+      "centros": {
+        "karmilla": 320.0,
+        "p": 1066.6666666666667,
+        "mira": 853.3333333333334
+      },
+      "capas": {
+        "bg_casa_karmilla_exterior": 0,
+        "karmilla_civil": 8,
+        "prota": 9,
+        "mira": 20
+      }
+    },
+    {
+      "archivo": "puesta-puente.png",
+      "habla": "mira",
+      "centros": {
+        "mira": 850,
+        "p": 1060,
+        "dorian": 650
+      },
+      "capas": {
+        "bg_puente_troll": 0,
+        "prota": 9,
+        "dorian": 10,
+        "mira": 20
+      }
+    },
+    {
+      "archivo": "nino.png",
+      "habla": "milo_orfanato",
+      "centros": {
+        "milo_orfanato": 320.0,
+        "p": 960.0
+      },
+      "capas": {
+        "bg_orfanato": 0,
+        "prota": 9,
+        "milo_orfanato1": 20
+      }
+    },
+    {
+      "archivo": "enano.png",
+      "habla": "thrain",
+      "centros": {
+        "thrain": 320.0,
+        "p": 960.0
+      },
+      "capas": {
+        "bg_herreria_thrain": 0,
+        "prota": 9,
+        "thrain1": 20
+      }
+    }
+  ]
+}

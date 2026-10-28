@@ -1,0 +1,36 @@
+{
+  "fecha": "2026-10-08",
+  "alcance": "Solo arte en JH, sin activar el siguiente capítulo",
+  "archivos": [
+    {
+      "ruta": "game/images/bg/bg_barco_proa-v1.png",
+      "bytes": 2835089,
+      "sha256": "de452b09b0e280c571812084ab9ab1e06a980a8dbb96ef892164fe9a12b8352f"
+    },
+    {
+      "ruta": "game/images/bg/bg_barco_camarotes-v1.png",
+      "bytes": 2550796,
+      "sha256": "bfdffb40e1273ffdac4e2f4db89d9fe74857c32391e0357ca6f1e9bea22920cd"
+    },
+    {
+      "ruta": "game/images/bg/bg_barco_combate-v1.png",
+      "bytes": 2760691,
+      "sha256": "c964a786536cd55379336ba57f87b7ba03e8caeda5520a0dad1d45991054c076"
+    },
+    {
+      "ruta": "game/48_arte_barco.rpy",
+      "bytes": 488,
+      "sha256": "6716edeb76272bf87199bec3be47c5d0d0d8a05b65e73fc655f1ada64a69d5c6"
+    },
+    {
+      "ruta": "docs/arte/barco_20261008/FICHAS_Y_PROMPTS.json",
+      "bytes": 17565,
+      "sha256": "c2c10c66ab5dd66ed68414f7a6ff6a8316f79c2b39e0078ed09af6fa1bd29d6f"
+    },
+    {
+      "ruta": "docs/arte/barco_20261008/PROPUESTA_CAPITULO.md",
+      "bytes": 4181,
+      "sha256": "0d7c985aef36f8e2dcbc479356891e0f68be70a3e39b23f8df1aa6a74da99e40"
+    }
+  ]
+}

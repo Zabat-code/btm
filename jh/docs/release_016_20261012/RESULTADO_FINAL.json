@@ -1,0 +1,31 @@
+{
+  "estado": "PASS",
+  "version": "0.1.6",
+  "release": "https://github.com/Zabat-code/Braviestale-demo/releases/tag/v0.1.6",
+  "pagina": "https://zabat-code.github.io/Braviestale-demo/",
+  "commit_web": "ed8c573e7cd7171b248e7c194931b7cb8218def5",
+  "paquetes": 4,
+  "archivos_release": 9,
+  "recursos_identicos": 633,
+  "scripts_verificados": 23,
+  "enlaces_publicos": 17,
+  "web_guardar_cargar": true,
+  "linux_arranque_real": true,
+  "apk_firma_compatible": true,
+  "originales_conservados": true,
+  "limites": [
+    "Sin ejecución en Windows físico ni Android físico.",
+    "Balance y recorrido completo no certificados."
+  ],
+  "qa_pagina": [
+    "idiomas ES/EN",
+    "personajes por hover",
+    "carrusel y ampliación",
+    "música y pausa",
+    "manual y guía",
+    "lanzamiento y pantalla completa",
+    "móvil sin desborde",
+    "motor WebAssembly inicia y cuatro partes SHA256 verificadas",
+    "nueva partida, guardar y cargar"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "estado": "PASS",
+  "enlaces": [
+    {
+      "archivo": "Braviestale-demo-20261012-v016-win.zip",
+      "estado_http": 200
+    },
+    {
+      "archivo": "Braviestale-demo-20261012-v016-linux64.tar.bz2",
+      "estado_http": 200
+    },
+    {
+      "archivo": "Braviestale-demo-20261012-v016-android.apk",
+      "estado_http": 200
+    },
+    {
+      "archivo": "Braviestale-demo-20261012-v016-web.zip",
+      "estado_http": 200
+    },
+    {
+      "recurso": "manual.html",
+      "estado_http": 200
+    },
+    {
+      "recurso": "guia.html",
+      "estado_http": 200
+    },
+    {
+      "recurso": "jugar/index.html",
+      "estado_http": 200
+    },
+    {
+      "recurso": "jugar/hosting-chunks.json",
+      "estado_http": 200
+    },
+    {
+      "recurso": "assets/coliseo.webp",
+      "estado_http": 200
+    },
+    {
+      "recurso": "assets/forja.webp",
+      "estado_http": 200
+    },
+    {
+      "recurso": "assets/bestiario.webp",
+      "estado_http": 200
+    },
+    {
+      "recurso": "assets/mapa.webp",
+      "estado_http": 200
+    },
+    {
+      "recurso": "game.zip.part000",
+      "estado_http": 200,
+      "bytes_sin_comprimir": 67108864,
+      "content_encoding": null
+    },
+    {
+      "recurso": "game.zip.part001",
+      "estado_http": 200,
+      "bytes_sin_comprimir": 67108864,
+      "content_encoding": null
+    },
+    {
+      "recurso": "game.zip.part002",
+      "estado_http": 200,
+      "bytes_sin_comprimir": 67108864,
+      "content_encoding": null
+    },
+    {
+      "recurso": "game.zip.part003",
+      "estado_http": 200,
+      "bytes_sin_comprimir": 14258102,
+      "content_encoding": null
+    },
+    {
+      "recurso": "feedback",
+      "estado_http": 200,
+      "sin_envio": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "resultado": "PASS",
+  "capturas": [
+    "barrio_refugiados.png",
+    "templo_refugio.png"
+  ],
+  "un_sacerdote_y_ysolda": true,
+  "sin_aliases_duplicados": true,
+  "interlocutor_restaurado": true
+}

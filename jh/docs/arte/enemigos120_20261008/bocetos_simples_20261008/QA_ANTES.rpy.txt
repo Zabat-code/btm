@@ -1,0 +1,29 @@
+init 999 python:
+    config.label_overrides['_main_menu'] = 'qa120_inicio_viejo'
+    config.label_overrides['start'] = 'qa120_inicio_viejo'
+
+label qa120_inicio_viejo:
+    python:
+        assert len(ENEMIGOS_DB) == 49  # 43 JSON + seis registros internos del asalto.
+        assert 'ARTE_ENEMIGOS_120' not in globals()
+        bestiario_encuentros['goblin_ratero'] = 3
+        bestiario_derrotados['goblin_ratero'] = 7
+        bestiario_theron['goblin_ratero'] = True
+        bajas_por_personaje['mira'] = 20
+        bajas_por_especie['mira'] = {'goblin_ratero':20}
+        citas_bestiario['goblin_ratero'] = {'mira':{'nombre':'Mira','frase':'Se ve tan lindo cuando duerme.'}}
+        frases_bajas_dichas.append(('mira','goblin_ratero'))
+        BESTIARIO_DB['entrada_guardada_antigua'] = {'nombre':'Registro antiguo guardado'}
+        bestiario_encuentros['asalto_sabueso'] = 2
+        bestiario_derrotados['asalto_sabueso'] = 3
+        bestiario_descubiertos['asalto_sabueso'] = True
+        citas_bestiario['asalto_sabueso'] = {'sable':{'nombre':'Sable','frase':'Demasiado caliente para acercarse sin pensar.'}}
+        flags['qa120_guardada_previa'] = True
+    jump qa120_guardado_anterior
+
+label qa120_guardado_anterior:
+    $ renpy.save('qa120-compatibilidad', extra_info='Antes de integrar 120 enemigos')
+    jump qa120_reanudar_guardado
+
+label qa120_reanudar_guardado:
+    $ renpy.quit()

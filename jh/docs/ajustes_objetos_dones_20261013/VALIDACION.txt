@@ -1,0 +1,6 @@
+RESULTADO: PASS de carga/sintaxis Ren'Py lint; sin errores.
+Comando: /home/gerardo/renpy-8.5.3-sdk/renpy.sh /home/gerardo/Desktop/btm/jh lint
+Fecha de ejecución local: 13 octubre 2026.
+Avisos: priorities 1000 y 1005 fuera de rango recomendado en dos archivos preexistentes; im.Crop obsoleto en 84_poses_armas_escala.rpy.
+Tras añadir explicación en ambas boticarias, el examen y manual de juego, la Dupoción figura también en la guía de objetos enlazada desde docs/wiki_lore/README.md. El precio en ambas tiendas y la validación de compra son exactamente 2× el precio vigente de la poción, incluidos descuentos por carisma; el botón Usar aparece en Mochila.
+No se ejecutó una nueva simulación de batalla después de bajar la vida de Destigio 20%, fijar su magia en25, reducir su agilidad en2 y descontar 20 puntos porcentuales de su probabilidad de crítico (actualmente 0%). La telemetría de la ronda anterior registró, en derrotas, 29 acciones medianas de Destigio (117 acciones totales de combate medianas) y 886 de daño directo medio al grupo. El playtest manual del autor queda pendiente.

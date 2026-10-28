@@ -1,0 +1,23 @@
+﻿Ren'Py 8.5.3.26051504 lint report, generated at: Tue Oct 13 02:54:19 2026
+
+
+Obsolete Image Manipulators:
+
+game/84_poses_armas_escala.rpy:
+    * line    20 im.Crop
+    * line    20 im.Crop
+    * line    20 im.Crop
+    * line    20 im.Crop
+    * and 29 more.
+
+
+Statistics:
+
+The game contains 3,243 dialogue blocks, containing 39,093 words and 228,226
+characters, for an average of 12.1 words and 70 characters per block.
+
+The game contains 162 menus, 289 images, and 123 screens.
+
+
+Lint is not a substitute for thorough testing. Remember to update Ren'Py
+before releasing. New releases fix bugs and improve compatibility.

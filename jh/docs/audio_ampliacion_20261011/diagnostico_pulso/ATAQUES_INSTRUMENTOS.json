@@ -1,0 +1,54 @@
+{
+  "metodo": "Nota C5, velocidad 70, CC reverb/chorus 0, 800 ms, ventanas RMS 10 ms. Medida relativa del ataque en FluidR3 GM; no un desplazamiento del evento MIDI.",
+  "resultados": [
+    {
+      "programa_gm_0": 10,
+      "instrumento": "Music box",
+      "tiempo_10pct_ms": 0,
+      "tiempo_50pct_ms": 10,
+      "tiempo_pico_ms": 70
+    },
+    {
+      "programa_gm_0": 11,
+      "instrumento": "Vibraphone",
+      "tiempo_10pct_ms": 0,
+      "tiempo_50pct_ms": 10,
+      "tiempo_pico_ms": 70
+    },
+    {
+      "programa_gm_0": 46,
+      "instrumento": "Harp",
+      "tiempo_10pct_ms": 0,
+      "tiempo_50pct_ms": 0,
+      "tiempo_pico_ms": 0
+    },
+    {
+      "programa_gm_0": 40,
+      "instrumento": "Violin",
+      "tiempo_10pct_ms": 10,
+      "tiempo_50pct_ms": 330,
+      "tiempo_pico_ms": 470
+    },
+    {
+      "programa_gm_0": 48,
+      "instrumento": "String ensemble",
+      "tiempo_10pct_ms": 10,
+      "tiempo_50pct_ms": 220,
+      "tiempo_pico_ms": 300
+    },
+    {
+      "programa_gm_0": 89,
+      "instrumento": "Warm pad",
+      "tiempo_10pct_ms": 110,
+      "tiempo_50pct_ms": 310,
+      "tiempo_pico_ms": 490
+    },
+    {
+      "programa_gm_0": 92,
+      "instrumento": "Bowed glass",
+      "tiempo_10pct_ms": 10,
+      "tiempo_50pct_ms": 30,
+      "tiempo_pico_ms": 90
+    }
+  ]
+}

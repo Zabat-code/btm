@@ -1,0 +1,74 @@
+JH · Arreglos de voces narrativas (Destigio en la aldea + epílogo Dorian/Sable)
+Fecha: 19 octubre 2026
+Autor: agente (a petición de Gerardo)
+Respaldo previo: docs/voces_dorian_sable_20261019/antes/ (29, 69 y 71)
+
+════════════════════════════════════════════════════════════════
+1) FUGA DEL NOMBRE "DESTIGIO" EN LA ALDEA  (corrección de canon)
+════════════════════════════════════════════════════════════════
+Archivo: game/29_progreso_rutas_don.rpy
+
+Antes:
+    nombre = "Ysolda" if elemento == "luz" else "Destigio"
+
+Problema: el objetivo del diario de las pruebas de Don nombraba "Destigio"
+para cualquier elemento que no fuera Luz. El Forastero NO revela ese nombre
+en la aldea (instrucción del autor, 6-oct; ficha FORASTERO). Además era
+incoherente con game/29_nodos_historia.rpy:213 ("Habla con el Forastero").
+
+Ahora: se resuelve por portador real, sin filtrar el nombre:
+    PORTADORES_PRUEBA_DON = {
+        "luz": "Ysolda", "sombra": "el Forastero", "fuego": "Bram",
+        "aire": "el Soldado", "agua": "Aldric", "tierra": "Nadia",
+    }
+    nombre = PORTADORES_PRUEBA_DON.get(elemento, "el Forastero")
+
+Nota: hoy ACCIONES_RUTAS_DON solo contiene "luz", así que el texto afectado
+más visible sigue siendo el de Ysolda; el cambio elimina la fuga latente y
+deja el nombre correcto si en el futuro se añaden más rutas.
+
+════════════════════════════════════════════════════════════════
+2) EPÍLOGO CONJUNTO DE DORIAN Y SABLE  (rama que nunca se alcanzaba)
+════════════════════════════════════════════════════════════════
+Archivos: game/71_epilogos.rpy y game/69_campana_final.rpy
+
+Problema: game/71_epilogos.rpy:15 leía el flag "dorian_con_sable_epilogo",
+pero nadie lo escribía: la escena era inalcanzable.
+
+Condición pedida por Gerardo, implementada como función reutilizable
+(game/71_epilogos.rpy, init python):
+    dorian_sable_epilogo_conjunto() =
+          romance_state.get("mira") == "pareja"      # el prota termina con Mira
+      and campana_vivo("dorian") and campana_vivo("sable")   # ambos vivos
+      and arco_dorian_completado  and arco_sable_completado   # ambos arcos
+
+Uso:
+- game/71_epilogos.rpy:24  ->  se añade "or dorian_sable_epilogo_conjunto()".
+- game/69_campana_final.rpy (label campana_creditos, cierre real de campaña):
+  se añade el párrafo conjunto y se marca el flag. Texto (idéntico al ya
+  existente en 71 y con traducción EN en tl/english/common.rpy:2679):
+      "Dorian y Sable comparten una bebida y discuten sobre entrenamiento.
+       No necesitan convertirse en pareja para entenderse."
+
+OBSERVACIÓN IMPORTANTE SOBRE EL CIERRE
+El cierre que se muestra al terminar la campaña es campana_creditos
+(game/69_campana_final.rpy). Los labels de game/71_epilogos.rpy y
+game/73_cierre.rpy (cierre_final) NO se llaman desde ningún punto del juego
+actual: eran de la arquitectura anterior. Por eso el epílogo se aplica en
+campana_creditos (visible) y además se corrige la rama de 71 por coherencia,
+por si se reutiliza. No se tocó el desenlace de Ysolda, el balance ni las
+demás secuencias.
+
+════════════════════════════════════════════════════════════════
+VERIFICACIÓN
+════════════════════════════════════════════════════════════════
+- Ren'Py 8.5.3 lint: PASA. Solo avisos preexistentes (prioridades 1000/1005,
+  im.Crop, y los "Unreachable Statements" intencionados de 63). Sin errores
+  nuevos.
+- Lógica de la condición probada con casos (prota con Mira y todo ok -> sí;
+  Sable muerta -> no; prota sin Mira -> no; arco Dorian incompleto -> no).
+
+PENDIENTE
+- Playtest del autor. No se certifica como terminado hasta su prueba.
+- La línea nueva reutiliza la traducción EN existente (misma cadena).
+  Si el autor escribe una variante, hay que añadir su traducción EN.

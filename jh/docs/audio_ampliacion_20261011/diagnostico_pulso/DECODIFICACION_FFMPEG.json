@@ -1,0 +1,103 @@
+{
+  "metodo": "Decodificación FFmpeg completa de los 14 OGG a PCM estéreo, 44,1 kHz. Sin escribir audio ni alterar archivos.",
+  "resultados": [
+    {
+      "id": "ballenar_port",
+      "frames_ffmpeg": 2761044,
+      "segundos_ffmpeg": 62.608707482993196,
+      "diferencia_vs_midi_ms": 0.003483,
+      "diferencia_vs_soundfile_ms": 0.0
+    },
+    {
+      "id": "rovena_tide",
+      "frames_ffmpeg": 3628801,
+      "segundos_ffmpeg": 82.28573696145125,
+      "diferencia_vs_midi_ms": 0.008961,
+      "diferencia_vs_soundfile_ms": 0.0
+    },
+    {
+      "id": "wyndmere_bay",
+      "frames_ffmpeg": 2267999,
+      "segundos_ffmpeg": 51.428548752834466,
+      "diferencia_vs_midi_ms": 0.004753,
+      "diferencia_vs_soundfile_ms": 0.0
+    },
+    {
+      "id": "lumensia_wind",
+      "frames_ffmpeg": 3342317,
+      "segundos_ffmpeg": 75.78950113378684,
+      "diferencia_vs_midi_ms": -0.002866,
+      "diferencia_vs_soundfile_ms": 0.0
+    },
+    {
+      "id": "slevferia_veil",
+      "frames_ffmpeg": 3848728,
+      "segundos_ffmpeg": 87.27274376417233,
+      "diferencia_vs_midi_ms": 0.007764,
+      "diferencia_vs_soundfile_ms": 0.0
+    },
+    {
+      "id": "extenia_frontier",
+      "frames_ffmpeg": 3528000,
+      "segundos_ffmpeg": 80.0,
+      "diferencia_vs_midi_ms": 0.0,
+      "diferencia_vs_soundfile_ms": 0.0
+    },
+    {
+      "id": "quazelia_circuits",
+      "frames_ffmpeg": 3763202,
+      "segundos_ffmpeg": 85.33337868480726,
+      "diferencia_vs_midi_ms": 0.002685,
+      "diferencia_vs_soundfile_ms": 0.0
+    },
+    {
+      "id": "sea_voyage",
+      "frames_ffmpeg": 3175200,
+      "segundos_ffmpeg": 72.0,
+      "diferencia_vs_midi_ms": 0.0,
+      "diferencia_vs_soundfile_ms": 0.0
+    },
+    {
+      "id": "flight_horizon",
+      "frames_ffmpeg": 3848726,
+      "segundos_ffmpeg": 87.27269841269842,
+      "diferencia_vs_midi_ms": -0.005587,
+      "diferencia_vs_soundfile_ms": 0.0
+    },
+    {
+      "id": "cavern_depths",
+      "frames_ffmpeg": 6615000,
+      "segundos_ffmpeg": 150.0,
+      "diferencia_vs_midi_ms": 0.0,
+      "diferencia_vs_soundfile_ms": 0.0
+    },
+    {
+      "id": "secta_whispers",
+      "frames_ffmpeg": 4702526,
+      "segundos_ffmpeg": 106.63324263038548,
+      "diferencia_vs_midi_ms": -33.38137,
+      "diferencia_vs_soundfile_ms": 0.0
+    },
+    {
+      "id": "forgotten_city",
+      "frames_ffmpeg": 4379587,
+      "segundos_ffmpeg": 99.31036281179138,
+      "diferencia_vs_midi_ms": -0.005188,
+      "diferencia_vs_soundfile_ms": 0.0
+    },
+    {
+      "id": "battle_dragon",
+      "frames_ffmpeg": 3681395,
+      "segundos_ffmpeg": 83.47834467120181,
+      "diferencia_vs_midi_ms": 0.008671,
+      "diferencia_vs_soundfile_ms": 0.0
+    },
+    {
+      "id": "battle_miasma",
+      "frames_ffmpeg": 3479672,
+      "segundos_ffmpeg": 78.90412698412699,
+      "diferencia_vs_midi_ms": -0.001016,
+      "diferencia_vs_soundfile_ms": 0.0
+    }
+  ]
+}

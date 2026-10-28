@@ -1,0 +1,1 @@
+PASS: golpe final, Kael excluido, especies separadas, umbral 20/21, una cita por victoria, sin repetición, duelos excluidos, derrota sin cita, atribución y guardado real RenPy.

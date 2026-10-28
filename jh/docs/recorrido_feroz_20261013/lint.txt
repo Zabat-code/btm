@@ -1,0 +1,45 @@
+﻿Ren'Py 8.5.3.26051504 lint report, generated at: Tue Oct 13 01:11:51 2026
+
+game/00_core.rpy:244 The jump is to nonexistent label 'qa_playtest_start'.
+
+game/00_core.rpy:246 The jump is to nonexistent label 'qa_asalto_ciudadela'.
+
+game/00_core.rpy:248 The jump is to nonexistent label 'qa_pendientes_sin_arte'.
+
+game/00_core.rpy:250 The jump is to nonexistent label 'qa_wren_gorrak'.
+
+game/00_core.rpy:252 The jump is to nonexistent label 'qa_revision_octubre'.
+
+game/00_core.rpy:254 The jump is to nonexistent label 'qa_regresion_aldea'.
+
+game/47_asalto_escenas.rpy:252 The jump is to nonexistent label 'qa_asalto_final'.
+
+game/90_errores.rpy:108 The call is to nonexistent label 'qa_revision_comprobar_huida'.
+
+game/99_qa_benchmark.rpy:2 The init priority (1000) is not in the -999 to 999 range.
+
+game/99_qa_calibracion.rpy:2 The init priority (1001) is not in the -999 to 999 range.
+
+game/99_qa_feroz.rpy:1 The init priority (1002) is not in the -999 to 999 range.
+
+
+Obsolete Image Manipulators:
+
+game/84_poses_armas_escala.rpy:
+    * line    11 im.Crop
+    * line    11 im.Crop
+    * line    11 im.Crop
+    * line    11 im.Crop
+    * and 29 more.
+
+
+Statistics:
+
+The game contains 3,230 dialogue blocks, containing 39,012 words and 227,759
+characters, for an average of 12.1 words and 71 characters per block.
+
+The game contains 162 menus, 289 images, and 96 screens.
+
+
+Lint is not a substitute for thorough testing. Remember to update Ren'Py
+before releasing. New releases fix bugs and improve compatibility.

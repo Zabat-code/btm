@@ -1,0 +1,23 @@
+RECORRIDO FEROZ · 13 octubre 2026
+Alcance: desde llegada a Ciudadela nivel4, reclutamientos,30días, rescates y Destigio. Se añaden intentos contra Dragón de la Falla y Rey de los ladrones antes del ataque en rutas que logren preparar todos los reclutas.
+No es una ejecución humana de toda la campaña ni certifica todos los diálogos de todas las misiones. El plan del Rey se reproduce como preparación de combate, sin resolver su cadena completa de decisiones y rescates.
+Se conservan estrategia del bot, armas locales y mochilas del benchmark previo. Chispa sin Calor. Reglas nativas actualizadas, Fácil desactivado y sin suavizado adaptativo.
+90rutas previstas:3frecuencias de exploración,6Dones,5semillas. EXP por combates reales, objetos comprados con oro disponible en el recorrido. Viajes conectados y encuentros nativos; incluimos mapa subsuelo para acceder a cámara5.
+Intentos opcionales en ruta:equipoKael/Mira/Theron, una batalla por jefe si alcanzado; una derrota del dragón recarga guardado anterior, no fuerza victoria ni cierra historia. El Rey usa penalización no letal nativa. Estos intentos afectan tiempos y recursos del recorrido.
+Si los requisitos no se completan antes del día30, ruta marcada bloqueo de la política del bot, no imposible para humanos. No fingir grupo reclutado completo en esas rutas.
+Por ruta preparada:15parejas×3mochilas, asalto completo con desgaste. Compra asequible registrada; mochilas no financiadas son escenarios condicionales.
+Además:11745combates aislados,3915 por jefe (dragón,rey,Destigio), usando87perfiles de niveles finales DEL BENCHMARK ANTERIOR(13–25),15parejas,6Dones,5semillas,0/10/30objetos. Grupo descansado y reclutamientos asumidos. Este laboratorio no demuestra que los perfiles/niveles siguen siendo obtenibles en30días con reglas nuevas.
+Rey escalado al nivel del perfil porque la misión registra el nivel del grupo; siempre incluye sus2imitadores. Dragón nivel20 según fábrica real y ai_profile dragon_falla; vencerlo NO mata al dragón en la narrativa.
+Mochila0:sin consumibles.10:5pociones,3éter,1antídoto,1estimulante.30:10pociones,10éter,5antídotos,5estimulantes. Nunca baterías gratuitas.
+Registros:enemigos concretos/orden,victoria,acciones,caídos al terminar,PM/HPentrada y salida,consumos. Caídos no cuenta los que se revivieron antes de terminar.
+Semillas correlacionadas; porcentajes describen esta estrategia del bot, no probabilidad universal humana.
+Animaciones omitidas. Límite2000acciones registrado como corte si se alcanza, no derrota probada.
+Copia aislada:/tmp/btm-recorrido-feroz-20261013; un worker nice19. Arneses en tools/recorrido_feroz_20261013. Fuentes SHA256 en fuentes.json.
+
+Corrección política de ruta: si un contrato Wren se agota por batallas de entrenamiento antes de diez goblins, completar las bajas reales después del tercer contrato. El cobro de goblins se pospone hasta entonces. Se elimina la aserción inválida de cuatro victorias garantizadas; sin bajas ni premios gratuitos. Ejecución parcial con esa aserción descartada.
+
+Pasada suplementaria separada en adaptativo/:30rutas moderadas(6Dones×5semillas), mismas reglas/estrategia de combate/economía. Tras perder contraSable, cambia a otra pareja disponible, hasta10parejas/intentos o plazo30días. Orden empiezaMira/Theron,Theron/Wren,Theron/Elyra,Mira/Wren. No altera ni concede reclutamientos ni estadísticas. Permite distinguir política fija de composición; no comparar como prueba estadística de jugadores independientes.
+
+Control de puntos:inicioKael4:bonos+1FUE/+1VIT/+1DEF. Luego nivelmod4 alterna FUE/VIT/DEF/SAB, sin asignacionesINT/AGI ni especializar porDon. Laboratorio reconstruye esta pauta nivel a nivel. Política heurística de cura58%/daño estimado, buffs, objetos y combos conocidos; no explora todas las tácticas de control/debuffs. No usar derrota del bot como imposibilidad humana.
+
+Durante la prueba cambiaron externamente screens.rpy y79_armas_accesibles.rpy(panel comercial/acceso de armería). Conservados sin sobrescribir. Copia aislada usa instantánea anterior; no afecta estadísticas ni llamadas directas de compras del arnés. Las fuentes de combate y data/repertorio conservaron sus hashes. Lint de copia:avisosQA excluidas/prioridades de arnés y manipuladores obsoletos; sin incidencia nueva en cambios de combate.

@@ -1,0 +1,6 @@
+PASS: 92 nodos / 62 fondos cubiertos, más los 3 fondos del barco; 58 pares día/noche y 7 interiores de luz constante; archivos disponibles en F10
+PASS: selección real de los 65 fondos en mañana, tarde, noche y vuelta a mañana; hora propia de Karmilla conservada
+PASS: minas, galerías y cavernas cerradas conservan iluminación propia sin filtros de tarde o noche
+PASS: detección de fondo pintado; se conserva el filtro de respaldo para fondos sin variante y la condición de cena de Karmilla
+PASS: interiores, montaña, subsuelo y barco renderizados a tamaño de juego sin segundo oscurecimiento
+PASS: capturas de mina por la mañana, tarde y noche idénticas píxel a píxel; sin tinte añadido.

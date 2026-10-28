@@ -1,0 +1,1345 @@
+{
+  "mapas": {
+    "ciudad": {
+      "monasterio_eruditos": [
+        1,
+        0
+      ],
+      "herreria_thrain": [
+        3,
+        0
+      ],
+      "puerta_montanas": [
+        2,
+        0
+      ],
+      "biblioteca": [
+        1,
+        1
+      ],
+      "muralla": [
+        2,
+        1
+      ],
+      "distrito_artesanal": [
+        3,
+        1
+      ],
+      "botica_old_nessa": [
+        4,
+        1
+      ],
+      "templo_refugio": [
+        0,
+        2
+      ],
+      "gremio": [
+        1,
+        2
+      ],
+      "ciudadela_plaza": [
+        2,
+        2
+      ],
+      "entrada_coliseo": [
+        3,
+        2
+      ],
+      "coliseo": [
+        4,
+        2
+      ],
+      "orfanato_ciudadela": [
+        0,
+        4
+      ],
+      "barrio_refugiados": [
+        1,
+        4
+      ],
+      "avenida_principal": [
+        2,
+        4
+      ],
+      "taberna_marta": [
+        3,
+        4
+      ],
+      "puertas_ciudadela": [
+        2,
+        5
+      ],
+      "muelle_ciudadela": [
+        4,
+        4
+      ]
+    },
+    "norte": {
+      "cresta_norte": [
+        6,
+        0
+      ],
+      "desfiladero_norte": [
+        6,
+        1
+      ],
+      "fondo_cantera": [
+        4,
+        2
+      ],
+      "collado_caravana": [
+        5,
+        2
+      ],
+      "campamento_escolta": [
+        6,
+        2
+      ],
+      "cantera_norte": [
+        4,
+        3
+      ],
+      "paso_montanoso": [
+        5,
+        3
+      ],
+      "camino_norte_escolta": [
+        6,
+        3
+      ],
+      "sendero_rocas_ciudadela": [
+        4,
+        4
+      ],
+      "sendero_montana": [
+        5,
+        4
+      ],
+      "mirador_montana": [
+        6,
+        4
+      ],
+      "puerta_montanas": [
+        5,
+        5
+      ],
+      "muralla": [
+        5,
+        6
+      ],
+      "cueva_rocas_norte": [
+        3,
+        4
+      ],
+      "mina_entrada": [
+        3,
+        2
+      ],
+      "mina_tunel_1": [
+        2,
+        2
+      ],
+      "mina_tunel_2": [
+        1,
+        2
+      ],
+      "mina_refugio": [
+        0,
+        2
+      ]
+    },
+    "sur": {
+      "puertas_ciudadela": [
+        5,
+        0
+      ],
+      "camino_exterior_ciudadela": [
+        5,
+        1
+      ],
+      "bosque_sendero_oeste": [
+        4,
+        1
+      ],
+      "bosque_adela": [
+        3,
+        1
+      ],
+      "cueva_dorian_ciudadela": [
+        2,
+        1
+      ],
+      "costa_claro": [
+        6,
+        1
+      ],
+      "costa_barranco": [
+        7,
+        1
+      ],
+      "costa_cabana": [
+        7,
+        2
+      ],
+      "cueva_refugio": [
+        5,
+        2
+      ],
+      "casa_karmilla_interior": [
+        4,
+        2
+      ],
+      "llegada_puente_ciudadela": [
+        2,
+        3
+      ],
+      "sendero_karmilla": [
+        3,
+        3
+      ],
+      "casa_karmilla_exterior": [
+        4,
+        3
+      ],
+      "cruce_cueva_huida": [
+        5,
+        3
+      ]
+    },
+    "subsuelo": {
+      "cueva_rocas_norte": [
+        1,
+        0
+      ],
+      "cueva_dorian_ciudadela": [
+        0,
+        7
+      ],
+      "subsuelo_tramo_1": [
+        0,
+        6
+      ],
+      "subsuelo_tramo_2": [
+        0,
+        5
+      ],
+      "subsuelo_tramo_3": [
+        0,
+        4
+      ],
+      "subsuelo_tramo_4": [
+        0,
+        3
+      ],
+      "subsuelo_tramo_5": [
+        0,
+        2
+      ],
+      "subsuelo_tramo_6": [
+        0,
+        1
+      ],
+      "subsuelo_tramo_7": [
+        0,
+        0
+      ]
+    }
+  },
+  "nodos": {
+    "monasterio_eruditos": {
+      "nombre": "Monasterio de Eruditos",
+      "pos": [
+        1,
+        0
+      ],
+      "conexiones": {
+        "sur": "biblioteca"
+      },
+      "bg": "bg_monasterio",
+      "bg_archivo": "images/bg/bg_monasterio-acuarela-dia-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_monasterio.png"
+    },
+    "herreria_thrain": {
+      "nombre": "Herrería de Thrain",
+      "pos": [
+        3,
+        0
+      ],
+      "conexiones": {
+        "sur": "distrito_artesanal"
+      },
+      "bg": "bg_herreria_thrain",
+      "bg_archivo": "images/bg/bg_herreria_thrain-acuarela-dia-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_herreria_thrain.png"
+    },
+    "puerta_montanas": {
+      "nombre": "Puerta de las montañas",
+      "pos": [
+        2,
+        0
+      ],
+      "conexiones": {
+        "sur": "muralla",
+        "norte": "sendero_montana"
+      },
+      "bg": "bg_muralla_ciudadela",
+      "bg_archivo": "images/bg/bg_muralla_ciudadela-acuarela-dia-v1.png",
+      "nota": [
+        "Entrada norte",
+        "Se sale desde la muralla. La ladera baja se puede recorrer después de llegar a Ciudadela."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_muralla_ciudadela.png"
+    },
+    "biblioteca": {
+      "nombre": "Biblioteca",
+      "pos": [
+        1,
+        1
+      ],
+      "conexiones": {
+        "sur": "gremio",
+        "este": "muralla",
+        "norte": "monasterio_eruditos"
+      },
+      "bg": "bg_biblioteca",
+      "bg_archivo": "images/bg/bg_biblioteca-acuarela-dia-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_biblioteca.png"
+    },
+    "muralla": {
+      "nombre": "Muralla de la Ciudadela",
+      "pos": [
+        2,
+        1
+      ],
+      "conexiones": {
+        "sur": "ciudadela_plaza",
+        "norte": "puerta_montanas",
+        "oeste": "biblioteca",
+        "este": "distrito_artesanal"
+      },
+      "bg": "bg_muralla_ciudadela",
+      "bg_archivo": "images/bg/bg_muralla_ciudadela-acuarela-dia-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_muralla_ciudadela.png"
+    },
+    "distrito_artesanal": {
+      "nombre": "Distrito Artesanal",
+      "pos": [
+        3,
+        1
+      ],
+      "conexiones": {
+        "sur": "entrada_coliseo",
+        "norte": "herreria_thrain",
+        "este": "botica_old_nessa",
+        "oeste": "muralla"
+      },
+      "bg": "bg_avenida_comercial",
+      "bg_archivo": "images/bg/bg_avenida_comercial-v2.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_avenida_comercial.png"
+    },
+    "botica_old_nessa": {
+      "nombre": "Botica de Nessa",
+      "pos": [
+        4,
+        1
+      ],
+      "conexiones": {
+        "oeste": "distrito_artesanal"
+      },
+      "bg": "bg_botica",
+      "bg_archivo": "images/bg/bg_botica-sin-banderas-dia-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_botica.png"
+    },
+    "templo_refugio": {
+      "nombre": "Templo Refugio",
+      "pos": [
+        0,
+        2
+      ],
+      "conexiones": {
+        "este": "gremio",
+        "sur": "orfanato_ciudadela"
+      },
+      "bg": "bg_templo_refugio",
+      "bg_archivo": "images/bg/bg_templo_refugio-acuarela-dia-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_templo_refugio.png"
+    },
+    "gremio": {
+      "nombre": "Gremio de Aventureros",
+      "pos": [
+        1,
+        2
+      ],
+      "conexiones": {
+        "este": "ciudadela_plaza",
+        "oeste": "templo_refugio",
+        "norte": "biblioteca",
+        "sur": "barrio_refugiados"
+      },
+      "bg": "bg_gremio_aventureros",
+      "bg_archivo": "images/bg/bg_gremio_aventureros-acuarela-dia-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_gremio_aventureros.png"
+    },
+    "ciudadela_plaza": {
+      "nombre": "Plaza Central",
+      "pos": [
+        2,
+        2
+      ],
+      "conexiones": {
+        "norte": "muralla",
+        "sur": "avenida_principal",
+        "oeste": "gremio",
+        "este": "entrada_coliseo"
+      },
+      "bg": "bg_ciudadela_plaza",
+      "bg_archivo": "images/bg/bg_ciudadela_plaza-sin-banderas-dia-v1.png",
+      "nota": [
+        "Centro de orientación",
+        "Norte: muralla y montañas. Sur: avenida y puerta principal al bosque. Oeste: gremio, templo, biblioteca y orfanato. Este: Coliseo, artesanos y botica."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_ciudadela_plaza.png"
+    },
+    "entrada_coliseo": {
+      "nombre": "Entrada del Coliseo",
+      "pos": [
+        3,
+        2
+      ],
+      "conexiones": {
+        "oeste": "ciudadela_plaza",
+        "este": "coliseo",
+        "norte": "distrito_artesanal",
+        "sur": "taberna_marta"
+      },
+      "bg": "bg_coliseo_exterior",
+      "bg_archivo": "images/bg/bg_coliseo_exterior-v2.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_coliseo_exterior.png"
+    },
+    "coliseo": {
+      "nombre": "Coliseo",
+      "pos": [
+        4,
+        2
+      ],
+      "conexiones": {
+        "oeste": "entrada_coliseo"
+      },
+      "bg": "bg_coliseo",
+      "bg_archivo": "images/bg/bg_coliseo-acuarela-dia-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_coliseo.png"
+    },
+    "orfanato_ciudadela": {
+      "nombre": "Orfanato",
+      "pos": [
+        0,
+        4
+      ],
+      "conexiones": {
+        "norte": "templo_refugio",
+        "este": "barrio_refugiados"
+      },
+      "bg": "bg_orfanato",
+      "bg_archivo": "images/bg/bg_orfanato-ciudadela-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_orfanato.png"
+    },
+    "barrio_refugiados": {
+      "nombre": "Barrio de Refugiados",
+      "pos": [
+        1,
+        4
+      ],
+      "conexiones": {
+        "este": "avenida_principal",
+        "oeste": "orfanato_ciudadela",
+        "norte": "gremio"
+      },
+      "bg": "bg_barrio_refugiados",
+      "bg_archivo": "images/bg/bg_barrio_refugiados-acuarela-dia-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_barrio_refugiados.png"
+    },
+    "avenida_principal": {
+      "nombre": "Avenida Principal",
+      "pos": [
+        2,
+        4
+      ],
+      "conexiones": {
+        "norte": "ciudadela_plaza",
+        "sur": "puertas_ciudadela",
+        "oeste": "barrio_refugiados",
+        "este": "taberna_marta"
+      },
+      "bg": "bg_avenida_principal",
+      "bg_archivo": "images/bg/bg_avenida_principal-acuarela-dia-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_avenida_principal.png"
+    },
+    "taberna_marta": {
+      "nombre": "Posada de Marta",
+      "pos": [
+        3,
+        4
+      ],
+      "conexiones": {
+        "oeste": "avenida_principal",
+        "este": "muelle_ciudadela",
+        "norte": "entrada_coliseo"
+      },
+      "bg": "bg_taberna",
+      "bg_archivo": "images/bg/bg_taberna-acuarela-dia-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_taberna.png"
+    },
+    "puertas_ciudadela": {
+      "nombre": "Puerta Principal",
+      "pos": [
+        2,
+        5
+      ],
+      "conexiones": {
+        "norte": "avenida_principal",
+        "sur": "camino_exterior_ciudadela"
+      },
+      "bg": "bg_puerta_norte",
+      "bg_archivo": "images/bg/bg_puerta_norte-acuarela-dia-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_puerta_norte.png"
+    },
+    "muelle_ciudadela": {
+      "nombre": "Muelle de la Ciudadela",
+      "pos": [
+        4,
+        4
+      ],
+      "conexiones": {
+        "oeste": "taberna_marta"
+      },
+      "bg": "bg_muelle_ballenar",
+      "bg_archivo": "images/bg/bg_muelle_ballenar-acuarela-dia-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "ciudad",
+      "bg_preview": "assets/bg_muelle_ballenar.png"
+    },
+    "cresta_norte": {
+      "nombre": "Cresta montañosa",
+      "pos": [
+        3,
+        -5
+      ],
+      "conexiones": {
+        "sur": "desfiladero_norte"
+      },
+      "bg": "bg_norte_cresta",
+      "bg_archivo": "images/bg/bg_norte_cresta-v1.png",
+      "nota": [
+        "Montaña alta",
+        "Segundo tramo al norte de la caravana. Cresta abierta de roca montañosa."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_norte_cresta.png"
+    },
+    "desfiladero_norte": {
+      "nombre": "Desfiladero del norte",
+      "pos": [
+        3,
+        -4
+      ],
+      "conexiones": {
+        "sur": "campamento_escolta",
+        "norte": "cresta_norte"
+      },
+      "bg": "bg_norte_desfiladero",
+      "bg_archivo": "images/bg/bg_norte_desfiladero-v1.png",
+      "nota": [
+        "Montaña alta",
+        "Primer tramo al norte de la caravana. Roca dominante y sendero ascendente."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_norte_desfiladero.png"
+    },
+    "fondo_cantera": {
+      "nombre": "Fondo de la cantera",
+      "pos": [
+        1,
+        -3
+      ],
+      "conexiones": {
+        "sur": "cantera_norte",
+        "este": "collado_caravana",
+        "oeste": "mina_entrada"
+      },
+      "bg": "bg_montana_cantera",
+      "bg_archivo": "images/bg/bg_montana_cantera-v1.png",
+      "nota": [
+        "Cíclope · Irene",
+        "Contrato especial existente trasladado a la montaña. Mantiene sus requisitos y recompensa: 100 monedas y mineral de miasma. Solo se accede al aceptar el contrato."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_montana_cantera.png"
+    },
+    "collado_caravana": {
+      "nombre": "Collado de la caravana",
+      "pos": [
+        2,
+        -3
+      ],
+      "conexiones": {
+        "oeste": "fondo_cantera",
+        "este": "campamento_escolta",
+        "sur": "paso_montanoso"
+      },
+      "bg": "bg_norte_ladera_alta",
+      "bg_archivo": "images/bg/bg_norte_ladera_alta-v1.png",
+      "nota": [
+        "Collado rocoso",
+        "Conecta el paso, el fondo de la cantera y la caravana. La entrada a cantera y caravana conserva sus permisos."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_norte_ladera_alta.png"
+    },
+    "campamento_escolta": {
+      "nombre": "Campamento de la caravana",
+      "pos": [
+        3,
+        -3
+      ],
+      "conexiones": {
+        "sur": "camino_norte_escolta",
+        "oeste": "collado_caravana",
+        "norte": "desfiladero_norte"
+      },
+      "bg": "bg_norte_campamento",
+      "bg_archivo": "images/bg/bg_norte_campamento-v1.png",
+      "nota": [
+        "Escolta · Bastián",
+        "Conserva la historia de Ren. Desde el paso gira al este y luego al norte. La ruta de caravana solo se abre con su encargo."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_norte_campamento.png"
+    },
+    "cantera_norte": {
+      "nombre": "Cantera del norte",
+      "pos": [
+        1,
+        -2
+      ],
+      "conexiones": {
+        "sur": "sendero_rocas_ciudadela",
+        "este": "paso_montanoso",
+        "norte": "fondo_cantera"
+      },
+      "bg": "bg_norte_senderos",
+      "bg_archivo": "images/bg/bg_norte_senderos-v1.png",
+      "nota": [
+        "Herramientas · Irene",
+        "Disponible tras cobrar la patrulla. Recupera las herramientas de dos goblins. Paga: 35 monedas. El ramal enlaza paso y sendero de las rocas."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_norte_senderos.png"
+    },
+    "paso_montanoso": {
+      "nombre": "Paso montañoso",
+      "pos": [
+        2,
+        -2
+      ],
+      "conexiones": {
+        "sur": "sendero_montana",
+        "oeste": "cantera_norte",
+        "este": "camino_norte_escolta",
+        "norte": "collado_caravana"
+      },
+      "bg": "bg_norte_senderos",
+      "bg_archivo": "images/bg/bg_norte_senderos-v1.png",
+      "nota": [
+        "Patrulla · Irene",
+        "Disponible tras cobrar el encargo inicial de goblins. Dos lobos bloquean el paso. Paga: 25 monedas y una poción. Resolverlo abre la cantera."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_norte_senderos.png"
+    },
+    "camino_norte_escolta": {
+      "nombre": "Camino del norte",
+      "pos": [
+        3,
+        -2
+      ],
+      "conexiones": {
+        "oeste": "paso_montanoso",
+        "norte": "campamento_escolta"
+      },
+      "bg": "bg_norte_senderos",
+      "bg_archivo": "images/bg/bg_norte_senderos-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_norte_senderos.png"
+    },
+    "sendero_rocas_ciudadela": {
+      "nombre": "Sendero de las rocas",
+      "pos": [
+        1,
+        -1
+      ],
+      "conexiones": {
+        "este": "sendero_montana",
+        "oeste": "cueva_rocas_norte",
+        "norte": "cantera_norte"
+      },
+      "bg": "bg_norte_bosque_rocas",
+      "bg_archivo": "images/bg/bg_norte_bosque_rocas-v1.png",
+      "nota": [
+        "Ramal de las rocas",
+        "Lobos y goblins entre las rocas. Adela está ahora en el ramal oeste del bosque. La cantera comunica también con el paso, formando un circuito fijo."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_norte_bosque_rocas.png"
+    },
+    "sendero_montana": {
+      "nombre": "Cruce de la ladera",
+      "pos": [
+        2,
+        -1
+      ],
+      "conexiones": {
+        "sur": "puerta_montanas",
+        "norte": "paso_montanoso",
+        "oeste": "sendero_rocas_ciudadela",
+        "este": "mirador_montana"
+      },
+      "bg": "bg_norte_bosque_rocas",
+      "bg_archivo": "images/bg/bg_norte_bosque_rocas-v1.png",
+      "nota": [
+        "Cruce de tres rutas",
+        "Oeste: rocas y cueva. Este: mirador. Norte: paso y cantera. Los recorridos siempre conservan estas conexiones."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_norte_bosque_rocas.png"
+    },
+    "mirador_montana": {
+      "nombre": "Mirador de las flores",
+      "pos": [
+        3,
+        -1
+      ],
+      "conexiones": {
+        "oeste": "sendero_montana"
+      },
+      "bg": "bg_norte_bosque_rocas",
+      "bg_archivo": "images/bg/bg_norte_bosque_rocas-v1.png",
+      "nota": [
+        "Flores · Rebeca",
+        "Acepta la petición de Rebeca para abrir el mirador. Recoge flores y vuelve al muelle."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_norte_bosque_rocas.png"
+    },
+    "cueva_rocas_norte": {
+      "nombre": "Cueva de las Rocas",
+      "pos": [
+        0,
+        -1
+      ],
+      "conexiones": {
+        "este": "sendero_rocas_ciudadela",
+        "norte": "mina_entrada",
+        "oeste": "subsuelo_tramo_7"
+      },
+      "bg": "bg_cueva_rocas_minera",
+      "bg_archivo": "images/bg/bg_cueva_rocas_minera-v1.png",
+      "nota": [
+        "Cueva ocre · mineros",
+        "Cueva de las Rocas: cámara ocre habilitada por mineros. Conecta con el sendero rocoso, la mina y la galería minera exterior."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_cueva_rocas_minera.png"
+    },
+    "mina_entrada": {
+      "nombre": "Entrada de la mina",
+      "pos": [
+        0,
+        -3
+      ],
+      "conexiones": {
+        "este": "fondo_cantera",
+        "oeste": "mina_tunel_1",
+        "sur": "cueva_rocas_norte"
+      },
+      "bg": "bg_mina_entrada",
+      "bg_archivo": "images/bg/bg_mina_entrada-v1.png",
+      "nota": [
+        "Cantera · mina",
+        "Desde el fondo de la cantera se entra al oeste a la mina. La cueva de las rocas queda al sur."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_mina_entrada.png"
+    },
+    "mina_tunel_1": {
+      "nombre": "Túnel de la mina I",
+      "pos": [
+        -1,
+        -3
+      ],
+      "conexiones": {
+        "este": "mina_entrada",
+        "oeste": "mina_tunel_2"
+      },
+      "bg": "bg_mina_tunel_1",
+      "bg_archivo": "images/bg/bg_mina_tunel_1-v1.png",
+      "nota": [
+        "Túnel sencillo",
+        "Primer túnel al oeste de la entrada. Galería minera sin combates nuevos."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_mina_tunel_1.png"
+    },
+    "mina_tunel_2": {
+      "nombre": "Túnel de la mina II",
+      "pos": [
+        -2,
+        -3
+      ],
+      "conexiones": {
+        "este": "mina_tunel_1",
+        "oeste": "mina_refugio"
+      },
+      "bg": "bg_mina_tunel_2",
+      "bg_archivo": "images/bg/bg_mina_tunel_2-v1.png",
+      "nota": [
+        "Túnel sencillo",
+        "Segundo túnel al oeste. Continúa al refugio de mineros."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_mina_tunel_2.png"
+    },
+    "mina_refugio": {
+      "nombre": "Refugio de mineros",
+      "pos": [
+        -3,
+        -3
+      ],
+      "conexiones": {
+        "este": "mina_tunel_2"
+      },
+      "bg": "bg_mina_refugio",
+      "bg_archivo": "images/bg/bg_mina_refugio-v1.png",
+      "nota": [
+        "Refugio de mineros",
+        "Habitación reciclada del sótano, adaptada a descanso y herramientas de minería."
+      ],
+      "region": "norte",
+      "bg_preview": "assets/bg_mina_refugio.png"
+    },
+    "camino_exterior_ciudadela": {
+      "nombre": "Camino Exterior",
+      "pos": [
+        2,
+        6
+      ],
+      "conexiones": {
+        "norte": "puertas_ciudadela",
+        "sur": "cueva_refugio",
+        "oeste": "bosque_sendero_oeste",
+        "este": "costa_claro"
+      },
+      "bg": "bg_camino_ciudadela",
+      "bg_archivo": "images/bg/bg_camino_ciudadela-acuarela-dia-v1.png",
+      "nota": [
+        "Cruce del bosque",
+        "Norte: puerta de Ciudadela. Sur: cueva del refugio. Oeste: Adela y Cueva del Eco. Este: claro costero y barranco."
+      ],
+      "region": "sur",
+      "bg_preview": "assets/bg_camino_ciudadela.png"
+    },
+    "bosque_sendero_oeste": {
+      "nombre": "Sendero del oeste",
+      "pos": [
+        1,
+        6
+      ],
+      "conexiones": {
+        "este": "camino_exterior_ciudadela",
+        "oeste": "bosque_adela"
+      },
+      "bg": "bg_bosque_gris",
+      "bg_archivo": "images/bg/bg_bosque_gris.png",
+      "nota": [
+        "Ramal oeste",
+        "Primer tramo al oeste del camino exterior. Sigue hasta las rocas de Adela y la Cueva del Eco."
+      ],
+      "region": "sur",
+      "bg_preview": "assets/bg_bosque_gris.png"
+    },
+    "bosque_adela": {
+      "nombre": "Rocas de Adela",
+      "pos": [
+        0,
+        6
+      ],
+      "conexiones": {
+        "este": "bosque_sendero_oeste",
+        "oeste": "cueva_dorian_ciudadela"
+      },
+      "bg": "bg_bosque_gris",
+      "bg_archivo": "images/bg/bg_bosque_gris.png",
+      "nota": [
+        "Adela",
+        "Segundo tramo del ramal oeste. Adela mantiene su conversación y autorización; la cueva es el tercer nodo."
+      ],
+      "region": "sur",
+      "bg_preview": "assets/bg_bosque_gris.png"
+    },
+    "cueva_dorian_ciudadela": {
+      "nombre": "Cueva del Eco",
+      "pos": [
+        -1,
+        6
+      ],
+      "conexiones": {
+        "este": "bosque_adela",
+        "norte": "subsuelo_tramo_1"
+      },
+      "bg": "bg_combate_cueva",
+      "bg_archivo": "images/bg/bg_combate_cueva.png",
+      "nota": [
+        "Dorian · troll",
+        "Cueva al final del ramal oeste del bosque. Conserva la misión de Dorian y el troll. El paso subterráneo se abre después de rescatar a Dorian."
+      ],
+      "region": "sur",
+      "bg_preview": "assets/bg_combate_cueva.png"
+    },
+    "costa_claro": {
+      "nombre": "Claro costero",
+      "pos": [
+        3,
+        6
+      ],
+      "conexiones": {
+        "oeste": "camino_exterior_ciudadela",
+        "este": "costa_barranco"
+      },
+      "bg": "bg_costa_claro",
+      "bg_archivo": "images/bg/bg_costa_claro-v1.png",
+      "nota": [
+        "Costa · transición",
+        "Primer nodo al este: menos bosque y terreno más plano. No se añaden nuevas misiones ni combates."
+      ],
+      "region": "sur",
+      "bg_preview": "assets/bg_costa_claro.png"
+    },
+    "costa_barranco": {
+      "nombre": "Mirador del barranco",
+      "pos": [
+        4,
+        6
+      ],
+      "conexiones": {
+        "oeste": "costa_claro",
+        "sur": "costa_cabana"
+      },
+      "bg": "bg_costa_barranco",
+      "bg_archivo": "images/bg/bg_costa_barranco-v1.png",
+      "nota": [
+        "Costa · mirador",
+        "Segundo nodo al este, con barranco, bosque y cielo abierto. Bestias voladoras pendientes; la cabaña queda al sur."
+      ],
+      "region": "sur",
+      "bg_preview": "assets/bg_costa_barranco.png"
+    },
+    "costa_cabana": {
+      "nombre": "Cabaña del barranco",
+      "pos": [
+        4,
+        7
+      ],
+      "conexiones": {
+        "norte": "costa_barranco"
+      },
+      "bg": "bg_costa_cabana",
+      "bg_archivo": "images/bg/bg_costa_cabana-v1.png",
+      "nota": [
+        "Historia pendiente",
+        "Cabaña bajo el barranco. El pasadizo secreto, el gremio de ladrones, sus dos misiones y la base de operaciones quedan pendientes."
+      ],
+      "region": "sur",
+      "bg_preview": "assets/bg_costa_cabana.png"
+    },
+    "cueva_refugio": {
+      "nombre": "Cueva del refugio",
+      "pos": [
+        2,
+        7
+      ],
+      "conexiones": {
+        "sur": "cruce_cueva_huida",
+        "norte": "camino_exterior_ciudadela"
+      },
+      "bg": "bg_combate_cueva",
+      "bg_archivo": "images/bg/bg_combate_cueva.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "sur",
+      "bg_preview": "assets/bg_combate_cueva.png"
+    },
+    "casa_karmilla_interior": {
+      "nombre": "Casa de Karmilla · Cerrada",
+      "pos": [
+        1,
+        7
+      ],
+      "conexiones": {
+        "sur": "casa_karmilla_exterior"
+      },
+      "bg": "bg_casa_karmilla_interior",
+      "bg_archivo": "images/bg/bg_casa_karmilla_interior-acuarela-noche-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "sur",
+      "bg_preview": "assets/bg_casa_karmilla_interior.png"
+    },
+    "llegada_puente_ciudadela": {
+      "nombre": "Llegada al Puente",
+      "pos": [
+        -1,
+        8
+      ],
+      "conexiones": {
+        "este": "sendero_karmilla",
+        "oeste": "puente_troll"
+      },
+      "bg": "bg_puente_troll",
+      "bg_archivo": "images/bg/bg_puente_troll.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "sur",
+      "bg_preview": "assets/bg_puente_troll.png"
+    },
+    "sendero_karmilla": {
+      "nombre": "Sendero del Bosque",
+      "pos": [
+        0,
+        8
+      ],
+      "conexiones": {
+        "oeste": "llegada_puente_ciudadela",
+        "este": "casa_karmilla_exterior"
+      },
+      "bg": "bg_bosque_gris",
+      "bg_archivo": "images/bg/bg_bosque_gris.png",
+      "nota": [
+        "Bosque del sur",
+        "Se conservan el sendero de Karmilla, los libros de Ysolda, la mantícora y el acceso al puente derrumbado."
+      ],
+      "region": "sur",
+      "bg_preview": "assets/bg_bosque_gris.png"
+    },
+    "casa_karmilla_exterior": {
+      "nombre": "Casa de Karmilla · Exterior",
+      "pos": [
+        1,
+        8
+      ],
+      "conexiones": {
+        "oeste": "sendero_karmilla",
+        "este": "cruce_cueva_huida",
+        "norte": "casa_karmilla_interior"
+      },
+      "bg": "bg_casa_karmilla_exterior",
+      "bg_archivo": "images/bg/bg_casa_karmilla_exterior-acuarela-v1.png",
+      "nota": [
+        "Ciudadela",
+        "Lugar existente; conserva personajes, servicios y eventos."
+      ],
+      "region": "sur",
+      "bg_preview": "assets/bg_casa_karmilla_exterior.png"
+    },
+    "cruce_cueva_huida": {
+      "nombre": "Desvío de la cueva",
+      "pos": [
+        2,
+        8
+      ],
+      "conexiones": {
+        "oeste": "casa_karmilla_exterior",
+        "norte": "cueva_refugio"
+      },
+      "bg": "bg_bosque_gris",
+      "bg_archivo": "images/bg/bg_bosque_gris.png",
+      "nota": [
+        "Entrada de la cueva",
+        "Desde el exterior de Karmilla, el camino llega al desvío y sube al norte a la cueva del refugio. Camino Exterior está al norte de esa cueva. Conserva el permiso de los libros de Ysolda."
+      ],
+      "region": "sur",
+      "bg_preview": "assets/bg_bosque_gris.png"
+    },
+    "subsuelo_tramo_1": {
+      "nombre": "Galería subterránea 1",
+      "pos": [
+        -1,
+        5
+      ],
+      "conexiones": {
+        "sur": "cueva_dorian_ciudadela",
+        "norte": "subsuelo_tramo_2"
+      },
+      "bg": "bg_subsuelo_roca_mixta",
+      "bg_archivo": "images/bg/bg_subsuelo_roca_mixta-v1.png",
+      "nota": [
+        "Subsuelo · tramo 1",
+        "Uno de siete tramos entre la Cueva del Eco y la cueva de las rocas. Tramos 1–5 de roca natural, que pasa gradualmente de gris azulado a ocre. La intervención humana aparece en 6–7. Combates y botín pendientes."
+      ],
+      "region": "subsuelo",
+      "bg_preview": "assets/bg_subsuelo_roca_mixta.png"
+    },
+    "subsuelo_tramo_2": {
+      "nombre": "Galería subterránea 2",
+      "pos": [
+        -1,
+        4
+      ],
+      "conexiones": {
+        "sur": "subsuelo_tramo_1",
+        "norte": "subsuelo_tramo_3"
+      },
+      "bg": "bg_subsuelo_roca_mixta",
+      "bg_archivo": "images/bg/bg_subsuelo_roca_mixta-v1.png",
+      "nota": [
+        "Subsuelo · tramo 2",
+        "Uno de siete tramos entre la Cueva del Eco y la cueva de las rocas. Tramos 1–5 de roca natural, que pasa gradualmente de gris azulado a ocre. La intervención humana aparece en 6–7. Combates y botín pendientes."
+      ],
+      "region": "subsuelo",
+      "bg_preview": "assets/bg_subsuelo_roca_mixta.png"
+    },
+    "subsuelo_tramo_3": {
+      "nombre": "Galería subterránea 3",
+      "pos": [
+        -1,
+        3
+      ],
+      "conexiones": {
+        "sur": "subsuelo_tramo_2",
+        "norte": "subsuelo_tramo_4"
+      },
+      "bg": "bg_subsuelo_roca_ocre",
+      "bg_archivo": "images/bg/bg_subsuelo_roca_ocre-v1.png",
+      "nota": [
+        "Subsuelo · tramo 3",
+        "Uno de siete tramos entre la Cueva del Eco y la cueva de las rocas. Tramos 1–5 de roca natural, que pasa gradualmente de gris azulado a ocre. La intervención humana aparece en 6–7. Combates y botín pendientes."
+      ],
+      "region": "subsuelo",
+      "bg_preview": "assets/bg_subsuelo_roca_ocre.png"
+    },
+    "subsuelo_tramo_4": {
+      "nombre": "Galería subterránea 4",
+      "pos": [
+        -1,
+        2
+      ],
+      "conexiones": {
+        "sur": "subsuelo_tramo_3",
+        "norte": "subsuelo_tramo_5"
+      },
+      "bg": "bg_subsuelo_roca_ocre",
+      "bg_archivo": "images/bg/bg_subsuelo_roca_ocre-v1.png",
+      "nota": [
+        "Subsuelo · tramo 4",
+        "Uno de siete tramos entre la Cueva del Eco y la cueva de las rocas. Tramos 1–5 de roca natural, que pasa gradualmente de gris azulado a ocre. La intervención humana aparece en 6–7. Combates y botín pendientes."
+      ],
+      "region": "subsuelo",
+      "bg_preview": "assets/bg_subsuelo_roca_ocre.png"
+    },
+    "subsuelo_tramo_5": {
+      "nombre": "Cámara profunda",
+      "pos": [
+        -1,
+        1
+      ],
+      "conexiones": {
+        "sur": "subsuelo_tramo_4",
+        "norte": "subsuelo_tramo_6"
+      },
+      "bg": "bg_subsuelo_roca_ocre",
+      "bg_archivo": "images/bg/bg_subsuelo_roca_ocre-v1.png",
+      "nota": [
+        "Paso bloqueado",
+        "Cámara natural profunda de roca ocre. El dragón, su combate y el arma especial quedan pendientes. Un derrumbe cierra el paso norte a la zona minera."
+      ],
+      "region": "subsuelo",
+      "bg_preview": "assets/bg_subsuelo_roca_ocre.png"
+    },
+    "subsuelo_tramo_6": {
+      "nombre": "Galería minera interior",
+      "pos": [
+        -1,
+        0
+      ],
+      "conexiones": {
+        "sur": "subsuelo_tramo_5",
+        "norte": "subsuelo_tramo_7"
+      },
+      "bg": "bg_mina_tunel_2",
+      "bg_archivo": "images/bg/bg_mina_tunel_2-v1.png",
+      "nota": [
+        "Minero · rugidos",
+        "Galería minera interior. Un minero escucha rugidos tras las paredes y cree que la mina está embrujada. Su comentario de alivio queda preparado para cuando se abra el paso. El paso sur está bloqueado."
+      ],
+      "region": "subsuelo",
+      "bg_preview": "assets/bg_mina_tunel_2.png"
+    },
+    "subsuelo_tramo_7": {
+      "nombre": "Galería minera exterior",
+      "pos": [
+        -1,
+        -1
+      ],
+      "conexiones": {
+        "sur": "subsuelo_tramo_6",
+        "este": "cueva_rocas_norte"
+      },
+      "bg": "bg_mina_tunel_1",
+      "bg_archivo": "images/bg/bg_mina_tunel_1-v1.png",
+      "nota": [
+        "Galería minera",
+        "Zona trabajada por mineros: suelo nivelado, vigas y lámparas. Comunica con la Cueva de las Rocas."
+      ],
+      "region": "subsuelo",
+      "bg_preview": "assets/bg_mina_tunel_1.png"
+    }
+  },
+  "misiones": {
+    "goblins": {
+      "titulo": "Limpiar el sendero de goblins",
+      "nodo": "sendero_karmilla",
+      "descripcion": "Una pareja de goblins asalta a quienes pasan por el sendero del bosque.",
+      "objetivo": "Derrota a la pareja que asalta el sendero de Karmilla y vuelve con Irene para informar y cobrar."
+    },
+    "escolta": {
+      "titulo": "Escoltar al comerciante",
+      "nodo": "puertas_ciudadela",
+      "descripcion": "Silvan espera en las puertas de Ciudadela. Quiere una escolta hasta una cueva para extraer rocas y regresar con su cargamento.",
+      "objetivo": "Habla con Silvan en las puertas, escóltalo a la cueva y de regreso a Ciudadela; después informa a Irene."
+    },
+    "objeto": {
+      "titulo": "Recuperar el registro robado",
+      "nodo": "llegada_puente_ciudadela",
+      "descripcion": "Un goblin se llevó un registro del gremio. Lo vieron cerca del puente derrumbado.",
+      "objetivo": "Recupera el registro con el sello del gremio junto al puente derrumbado y devuélvelo a Irene."
+    },
+    "manticora": {
+      "titulo": "Mantícora Alfa",
+      "nodo": "sendero_karmilla",
+      "descripcion": "Encargo especial para grupos experimentados: localizar y derrotar a la Mantícora Alfa.",
+      "objetivo": "Localiza y vence a la Mantícora Alfa en el sendero de Karmilla; informa a Irene para cobrar."
+    },
+    "ciclope": {
+      "titulo": "Cíclope Acorazado",
+      "nodo": "fondo_cantera",
+      "descripcion": "Encargo especial: derrotar al Cíclope Acorazado en el fondo de la cantera del norte.",
+      "objetivo": "Plaza → muralla → ladera → paso montañoso → oeste: cantera → norte: fondo de la cantera. Vence al Cíclope y vuelve con Irene."
+    },
+    "sirena": {
+      "titulo": "Sirena Matriarca",
+      "nodo": "camino_exterior_ciudadela",
+      "descripcion": "Encargo especial para grupos experimentados: seguir el rastro de la Sirena Matriarca desde el camino exterior.",
+      "objetivo": "Sigue el rastro desde el camino exterior, derrota a la Sirena Matriarca y vuelve con Irene."
+    },
+    "patrulla_norte": {
+      "titulo": "Reabrir el paso de montaña",
+      "nodo": "paso_montanoso",
+      "descripcion": "Una manada ha cortado el paso que comunica las laderas del norte.",
+      "objetivo": "Plaza → muralla → puerta de las montañas → cruce de la ladera → norte: paso montañoso. Despeja el paso y vuelve con Irene."
+    },
+    "cantera_norte": {
+      "titulo": "Herramientas entre las rocas",
+      "nodo": "cantera_norte",
+      "descripcion": "Dos goblins han ocupado la cantera y se llevaron las herramientas de los canteros.",
+      "objetivo": "En el paso montañoso gira al oeste: cantera del norte. Recupera las herramientas y entrégalas a Irene."
+    }
+  }
+}

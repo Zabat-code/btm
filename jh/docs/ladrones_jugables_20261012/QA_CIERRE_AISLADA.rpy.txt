@@ -1,0 +1,46 @@
+init 1000 python:
+    config.label_overrides["start"]="qa_ld_cierre"
+    config.label_overrides["_main_menu"]="qa_ld_cierre"
+
+label qa_ld_cierre:
+    show screen qa_ld_auto
+    $ qa_ld_reset("dorian")
+    call ladrones_captura
+    $ current_node="ciudadela_plaza"
+    $ qa_ld_preferencias=["dorian","Seguir este plan"]
+    call ladrones_plan
+    $ qa_ld_batalla_resultado=False
+    call ladrones_directo
+    $ assert ladrones_historia["entrada"] and ladrones_historia["fase"]=="plan"
+    $ current_node="ciudadela_plaza"
+    call ladrones_plan
+    $ assert ladrones_historia["plan"]=="dorian"
+    $ qa_ld_batalla_resultado=True
+    $ current_node="costa_cabana"
+    call ladrones_directo
+    $ assert ladrones_historia["fase"]=="vencidos" and ladrones_historia["oleadas"]==3 and ladrones_historia["base"]
+    $ qa_ld_reset("wren")
+    call ladrones_captura
+    $ current_node="ciudadela_plaza"
+    $ qa_ld_preferencias=["wren","Seguir este plan"]
+    call ladrones_plan
+    $ qa_ld_batalla_resultado=False
+    call ladrones_directo
+    $ assert ladrones_historia["fase"]=="jefe" and not ladrones_historia["rehen"]
+    python:
+        for i in range(9):ld_avanzar()
+    call ladrones_eventos
+    $ assert ladrones_historia["fase"]=="jefe" and not ladrones_historia["piratas"]
+    $ flags["wren_combates_restantes"]=4
+    $ _qa_cierre_flags=dict(flags)
+    $ _qa_cierre_party=(list(party_activa),list(party_reserva))
+    $ qa_ld_preferencias=["wren"]
+    $ qa_ld_nodos=[]
+    $ dev_abrir_prueba("ld_prueba_inicio")
+    $ renpy.hide_screen("dev_herramientas")
+    $ assert dict(flags)==_qa_cierre_flags and (list(party_activa),list(party_reserva))==_qa_cierre_party and flags["wren_combates_restantes"]==4
+    python:
+        import json
+        from pathlib import Path
+        Path(config.basedir,"QA_CIERRE.json").write_text(json.dumps({"ok":True,"pruebas":["Dorian reintenta por la puerta ya rota y mantiene plan/oleadas","F10 aísla la contratación de Wren y restaura todos los flags/grupo","Tras liberar al rehén, esperar nueve franjas no omite el jefe obligatorio"]},ensure_ascii=False,indent=2))
+    $ renpy.quit()

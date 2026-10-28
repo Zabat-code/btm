@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "nivel_llegada": 4,
+  "dia_objetivo": 30,
+  "dones": [
+    "fuego",
+    "agua",
+    "tierra",
+    "aire",
+    "luz",
+    "sombra"
+  ],
+  "parejas": [
+    [
+      "mira",
+      "dorian"
+    ],
+    [
+      "mira",
+      "theron"
+    ],
+    [
+      "mira",
+      "wren"
+    ],
+    [
+      "mira",
+      "elyra"
+    ],
+    [
+      "mira",
+      "sable"
+    ],
+    [
+      "dorian",
+      "theron"
+    ],
+    [
+      "dorian",
+      "wren"
+    ],
+    [
+      "dorian",
+      "elyra"
+    ],
+    [
+      "dorian",
+      "sable"
+    ],
+    [
+      "theron",
+      "wren"
+    ],
+    [
+      "theron",
+      "elyra"
+    ],
+    [
+      "theron",
+      "sable"
+    ],
+    [
+      "wren",
+      "elyra"
+    ],
+    [
+      "wren",
+      "sable"
+    ],
+    [
+      "elyra",
+      "sable"
+    ]
+  ],
+  "mochilas": {
+    "0": {},
+    "10": {
+      "pocion": 5,
+      "eter": 3,
+      "antidoto": 1,
+      "estimulante": 1
+    },
+    "30": {
+      "pocion": 10,
+      "eter": 10,
+      "antidoto": 5,
+      "estimulante": 5
+    }
+  },
+  "variables_controladas": [
+    "nivel",
+    "exp",
+    "stats",
+    "equipo",
+    "don",
+    "afinidad",
+    "combos_aprendidos",
+    "encuentros",
+    "orden_rescates",
+    "tactica"
+  ],
+  "dimensiones": [
+    "progresion",
+    "formacion",
+    "preparacion",
+    "don",
+    "desgaste"
+  ],
+  "rangos_objetivo": {
+    "comun": [
+      "E1",
+      "E2"
+    ],
+    "mision_normal": [
+      "E2",
+      "E3"
+    ],
+    "jefe_recluta": [
+      "E3",
+      "E4"
+    ],
+    "destigio": [
+      "E4"
+    ],
+    "posterior_previsto": [
+      "E4",
+      "E5"
+    ]
+  },
+  "semillas_exploratorias": 5,
+  "semillas_confirmacion": 30,
+  "ranking_estado": "completo_exploratorio",
+  "no_modificar_balance": true,
+  "niveles_controlados": [
+    8,
+    12,
+    16
+  ],
+  "resultados": {
+    "rutas": 90,
+    "asaltos": 3915,
+    "destigios_aislados": 3915,
+    "calibracion": 6480
+  },
+  "modo_motor": "Fácil fijo: PVx0.85,ATQx0.75,AGIx0.90",
+  "disparador_nativo": "PASS dia29/dia30"
+}

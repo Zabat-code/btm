@@ -1,0 +1,240 @@
+{
+  "id": "battle_miasma",
+  "title": "Jefe · Cuerpo del Miasma",
+  "version": 3,
+  "seconds": 236.71238095238095,
+  "file": "game/audio/ampliacion_20261011/music/v3/battle_miasma-v3.ogg",
+  "sha256": "da3b2e56deede6468b70610b5edcb5259af5b43aa057100136b240b8b20ee1ca",
+  "master": "docs/audio_ampliacion_20261011/v3/masters/battle_miasma-v3.flac",
+  "master_sha256": "17b3e583ef072fad06b25f58edd583e3c47d762c6b0038be4b529727013dd3d1",
+  "midi": "docs/audio_ampliacion_20261011/v3/midi/battle_miasma-v3.mid",
+  "midi_sha256": "ab62f9cdaba2f81dcbcac1e393b3735de926cb9ebe548ff9fdaf55a5bd1a45a3",
+  "gain_db": 20.259999999999998,
+  "loudness": {
+    "input_i": "-20.02",
+    "input_tp": "-8.18",
+    "input_lra": "6.60",
+    "input_thresh": "-30.02",
+    "output_i": "-19.91",
+    "output_tp": "-7.92",
+    "output_lra": "6.80",
+    "output_thresh": "-29.91",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.09"
+  },
+  "frames": 10439016,
+  "loop_master": {
+    "seam_delta": 0.0002763476222753525,
+    "natural_delta_p999": 0.05006246268749237,
+    "rms_before": 0.014467625878751278,
+    "rms_after": 0.07229644805192947,
+    "no_gap_samples": true,
+    "boundary_peak": 0.2082437127828598
+  },
+  "loop_ogg": {
+    "seam_delta": 0.002599235624074936,
+    "natural_delta_p999": 0.049166932702064514,
+    "rms_before": 0.014452654868364334,
+    "rms_after": 0.07234573364257812,
+    "no_gap_samples": true,
+    "boundary_peak": 0.2037004828453064
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 26.301360544217687,
+      "rms_dbfs": -24.232159018519383,
+      "peak": 0.35686832666397095
+    },
+    {
+      "name": "B",
+      "start": 26.301360544217687,
+      "end": 52.60274376417234,
+      "rms_dbfs": -26.00537277506822,
+      "peak": 0.3607772886753082
+    },
+    {
+      "name": "Avar",
+      "start": 52.60274376417234,
+      "end": 78.90410430839002,
+      "rms_dbfs": -23.37513596440104,
+      "peak": 0.3726997375488281
+    },
+    {
+      "name": "C",
+      "start": 78.90410430839002,
+      "end": 105.20548752834468,
+      "rms_dbfs": -26.08717150919462,
+      "peak": 0.2957778573036194
+    },
+    {
+      "name": "Bvar",
+      "start": 105.20548752834468,
+      "end": 131.50684807256235,
+      "rms_dbfs": -24.72142928430285,
+      "peak": 0.39009687304496765
+    },
+    {
+      "name": "D",
+      "start": 131.50684807256235,
+      "end": 157.80820861678004,
+      "rms_dbfs": -24.44037014753363,
+      "peak": 0.33971795439720154
+    },
+    {
+      "name": "Solo",
+      "start": 157.80820861678004,
+      "end": 184.1095918367347,
+      "rms_dbfs": -25.444744926180828,
+      "peak": 0.35777610540390015
+    },
+    {
+      "name": "Return",
+      "start": 184.1095918367347,
+      "end": 210.41095238095238,
+      "rms_dbfs": -23.004681086638556,
+      "peak": 0.37131795287132263
+    },
+    {
+      "name": "Link",
+      "start": 210.41095238095238,
+      "end": 236.71233560090704,
+      "rms_dbfs": -24.343229395863975,
+      "peak": 0.3467079997062683
+    }
+  ],
+  "musical_score": {
+    "id": "battle_miasma",
+    "result": "PASS musical de partitura completa",
+    "bars": 144,
+    "seconds": 236.712384,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 276480
+      },
+      {
+        "track": 1,
+        "notes": 395,
+        "first_tick": 0,
+        "end_tick": 276480
+      },
+      {
+        "track": 2,
+        "notes": 1440,
+        "first_tick": 0,
+        "end_tick": 276480
+      },
+      {
+        "track": 3,
+        "notes": 102,
+        "first_tick": 38400,
+        "end_tick": 276480
+      },
+      {
+        "track": 4,
+        "notes": 288,
+        "first_tick": 0,
+        "end_tick": 276480
+      },
+      {
+        "track": 5,
+        "notes": 192,
+        "first_tick": 0,
+        "end_tick": 276480
+      },
+      {
+        "track": 6,
+        "notes": 2202,
+        "first_tick": 0,
+        "end_tick": 276480
+      }
+    ],
+    "notes": 4619,
+    "anchors_checked": 373,
+    "harmonic_events_checked": 2293,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 16,
+        "notes": 514,
+        "signature": "3614b09bc97404c4d01a97cf9b92c474b73215e8438dba08d5d901afa72536f1"
+      },
+      {
+        "name": "B",
+        "start_bar": 17,
+        "bars": 16,
+        "notes": 514,
+        "signature": "67291ab752d3edd97162d594054e561728cc2df9e4965a70c89bf45dbf0ccaf3"
+      },
+      {
+        "name": "Avar",
+        "start_bar": 33,
+        "bars": 16,
+        "notes": 518,
+        "signature": "7e3aa14be3d33cdbde5711f3ba5413206ee5908fdc6f89af8aad9b8f7835d81c"
+      },
+      {
+        "name": "C",
+        "start_bar": 49,
+        "bars": 16,
+        "notes": 480,
+        "signature": "84dc5e19336910f6d224a2a0373c608bbc3287ddd3dc46b2313f06ba457ef22d"
+      },
+      {
+        "name": "Bvar",
+        "start_bar": 65,
+        "bars": 16,
+        "notes": 514,
+        "signature": "7d2e265309dc27a17ce1452e48e077a6b88b60d93105e72764f7f5f2c0ee295b"
+      },
+      {
+        "name": "D",
+        "start_bar": 81,
+        "bars": 16,
+        "notes": 518,
+        "signature": "4b993a8112b5cac625c5745ad2fdd162f8883dd0bff2666e705f2cad89ecb3dc"
+      },
+      {
+        "name": "Solo",
+        "start_bar": 97,
+        "bars": 16,
+        "notes": 514,
+        "signature": "2923d0519f8d37e2afbfd625a382502a7abaacff5f15f2629f93a91686b1c495"
+      },
+      {
+        "name": "Return",
+        "start_bar": 113,
+        "bars": 16,
+        "notes": 534,
+        "signature": "4b7dd931d473a52d56a12a78f8f6ccfd66142ee219f7e903c64a0e74a7908caa"
+      },
+      {
+        "name": "Link",
+        "start_bar": 129,
+        "bars": 16,
+        "notes": 513,
+        "signature": "80dd1bab0e83f4a781e225de9c6f91f11a9a0dad71f6e61bfd93152ff5c47b8a"
+      }
+    ],
+    "end_chord": [
+      2,
+      5,
+      10
+    ],
+    "start_chord": [
+      0,
+      4,
+      9
+    ],
+    "loop_last_melody": 70,
+    "loop_first_melody": 69
+  },
+  "culture": "Amenaza final: distorsión moderada, células 3+3+2 dentro de 4/4, sin derivar a tempo libre.",
+  "status": "corregida para revisión; sin integrar"
+}

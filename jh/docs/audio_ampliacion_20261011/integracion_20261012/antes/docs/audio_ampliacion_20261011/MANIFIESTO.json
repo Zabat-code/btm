@@ -1,0 +1,1607 @@
+[
+  {
+    "id": "ballenar_port",
+    "titulo": "Ballenar · Mercado de las mareas",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/ballenar_port-v3.ogg",
+    "segundos": 234.78263038548752,
+    "sha256": "d449d131e3702d83ab71500caf8d4f89f131cea1a55300b8360f1e78cb496d7a",
+    "loop": true,
+    "uso": "Fuente: tools/historias_ciudades/nombres_regionales.json BAL: Europa costera, tradición ibérica. Guitarras y movimiento costero; no se inventa un país específico.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/ballenar_port-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/ballenar_port-v1.ogg",
+        "segundos": 62.608704,
+        "sha256": "96ec39eabc565c9325a6279cab28f754660b802e1236ffd612c5ba1729e5b02c"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/ballenar_port-v2.ogg",
+        "segundos": 234.78263038548752,
+        "sha256": "3f1da7bf6d8cdfa8d7ce052fe6997f80781ca3f829ef6c276d912471b8e90173",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/ballenar_port-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 31.304353741496598,
+        "rms_dbfs": -22.48951473673572,
+        "peak": 0.5350623726844788
+      },
+      {
+        "name": "B",
+        "start": 31.304353741496598,
+        "end": 62.60868480725624,
+        "rms_dbfs": -21.757979384301507,
+        "peak": 0.6006802916526794
+      },
+      {
+        "name": "Avar",
+        "start": 62.60868480725624,
+        "end": 93.91303854875284,
+        "rms_dbfs": -21.928453386515404,
+        "peak": 0.5682706832885742
+      },
+      {
+        "name": "C",
+        "start": 93.91303854875284,
+        "end": 125.21739229024944,
+        "rms_dbfs": -24.408796071806698,
+        "peak": 0.4186080992221832
+      },
+      {
+        "name": "Bvar",
+        "start": 125.21739229024944,
+        "end": 156.52174603174603,
+        "rms_dbfs": -20.94156956454713,
+        "peak": 0.6437971591949463
+      },
+      {
+        "name": "D",
+        "start": 156.52174603174603,
+        "end": 187.82607709750567,
+        "rms_dbfs": -22.191666631921116,
+        "peak": 0.5629305243492126
+      },
+      {
+        "name": "Return",
+        "start": 187.82607709750567,
+        "end": 219.13043083900226,
+        "rms_dbfs": -21.739001760985147,
+        "peak": 0.5857511758804321
+      },
+      {
+        "name": "Link",
+        "start": 219.13043083900226,
+        "end": 234.78260770975058,
+        "rms_dbfs": -22.898932974855065,
+        "peak": 0.6225637793540955
+      }
+    ],
+    "compas": [
+      6,
+      8
+    ],
+    "bpm_negras": 92,
+    "compases": 120
+  },
+  {
+    "id": "rovena_tide",
+    "titulo": "Rovena · Caleta resguardada",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/rovena_tide-v3.ogg",
+    "segundos": 246.85718820861678,
+    "sha256": "7d147b91bb5690ac3698466913e22f7cfc2a05b43dec31da3fe19ffd46545676",
+    "loop": true,
+    "uso": "Fuente: perfil de nombres ROV=España. Toque de guitarra española y cadencia descendente en B, conservando costa fría y sobriedad. La fuente musical usa el indicio de nombres, sin inventar una provincia.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/rovena_tide-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/rovena_tide-v1.ogg",
+        "segundos": 82.285728,
+        "sha256": "3e7066441fcaa1f7e8ddd905b07188d4bdd7646795d8fe0a5d904c2dfe5a892c"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/rovena_tide-v2.ogg",
+        "segundos": 246.85718820861678,
+        "sha256": "333f92b4607887e5773886b87efc9791908dea763e4828c9d14ac69161f89ce7",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/rovena_tide-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 41.142857142857146,
+        "rms_dbfs": -24.7098090370206,
+        "peak": 0.5557272434234619
+      },
+      {
+        "name": "B",
+        "start": 41.142857142857146,
+        "end": 82.28571428571429,
+        "rms_dbfs": -23.823329492993388,
+        "peak": 0.507921040058136
+      },
+      {
+        "name": "Avar",
+        "start": 82.28571428571429,
+        "end": 123.42857142857143,
+        "rms_dbfs": -23.32838238676107,
+        "peak": 0.6781399846076965
+      },
+      {
+        "name": "C",
+        "start": 123.42857142857143,
+        "end": 164.57142857142858,
+        "rms_dbfs": -28.159404275404857,
+        "peak": 0.3523363173007965
+      },
+      {
+        "name": "Bvar",
+        "start": 164.57142857142858,
+        "end": 205.71428571428572,
+        "rms_dbfs": -22.655288259824935,
+        "peak": 0.5885055661201477
+      },
+      {
+        "name": "Link",
+        "start": 205.71428571428572,
+        "end": 246.85714285714286,
+        "rms_dbfs": -25.0173566191884,
+        "peak": 0.4565911591053009
+      }
+    ],
+    "compas": [
+      3,
+      4
+    ],
+    "bpm_negras": 70,
+    "compases": 96
+  },
+  {
+    "id": "wyndmere_bay",
+    "titulo": "Wyndmere · Rumbos abiertos",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/wyndmere_bay-v3.ogg",
+    "segundos": 231.42845804988661,
+    "sha256": "25c795c678290352f7f0c6a852c61f5e80cdcd4a56c267c46a2e7860645dff7e",
+    "loop": true,
+    "uso": "Fuente: perfil de nombres WYN=Francia. Toque de musette/acordeón y vals 3/4 ágil, sin citar melodías ajenas ni atribuir una ciudad francesa concreta.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/wyndmere_bay-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/wyndmere_bay-v1.ogg",
+        "segundos": 51.428544,
+        "sha256": "9fe7920332e608facd88183edc12056017557f14f2d4a8fa5a3cbb67463cc93e"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/wyndmere_bay-v2.ogg",
+        "segundos": 231.42845804988661,
+        "sha256": "f55b9c933088ee9bd7380b2ec8adedeb064376030495cb0f490eb9d484aadee2",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/wyndmere_bay-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 25.714285714285715,
+        "rms_dbfs": -23.88764553415683,
+        "peak": 0.38391467928886414
+      },
+      {
+        "name": "B",
+        "start": 25.714285714285715,
+        "end": 51.42857142857143,
+        "rms_dbfs": -23.18665263214711,
+        "peak": 0.3600577116012573
+      },
+      {
+        "name": "Avar",
+        "start": 51.42857142857143,
+        "end": 77.14285714285714,
+        "rms_dbfs": -22.24585322877028,
+        "peak": 0.43323343992233276
+      },
+      {
+        "name": "C",
+        "start": 77.14285714285714,
+        "end": 102.85714285714286,
+        "rms_dbfs": -26.995707128913843,
+        "peak": 0.3041423559188843
+      },
+      {
+        "name": "Bvar",
+        "start": 102.85714285714286,
+        "end": 128.57142857142858,
+        "rms_dbfs": -21.96290650405964,
+        "peak": 0.4269710183143616
+      },
+      {
+        "name": "D",
+        "start": 128.57142857142858,
+        "end": 154.28571428571428,
+        "rms_dbfs": -23.98721337980878,
+        "peak": 0.3939935266971588
+      },
+      {
+        "name": "Solo",
+        "start": 154.28571428571428,
+        "end": 180.0,
+        "rms_dbfs": -22.102849774504065,
+        "peak": 0.4204411208629608
+      },
+      {
+        "name": "Return",
+        "start": 180.0,
+        "end": 205.71428571428572,
+        "rms_dbfs": -22.511520493355746,
+        "peak": 0.4375324845314026
+      },
+      {
+        "name": "Link",
+        "start": 205.71428571428572,
+        "end": 231.42857142857142,
+        "rms_dbfs": -23.758924532306125,
+        "peak": 0.38521480560302734
+      }
+    ],
+    "compas": [
+      3,
+      4
+    ],
+    "bpm_negras": 112,
+    "compases": 144
+  },
+  {
+    "id": "lumensia_wind",
+    "titulo": "Lumensia · Jardines del viento",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/lumensia_wind-v3.ogg",
+    "segundos": 246.31589569160997,
+    "sha256": "2faffee4f0ec02332df1c5414cbd231828edddefc75c0deed141caf087e1063c",
+    "loop": true,
+    "uso": "Ciudad sagrada del aprendizaje; Templo de Viento.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/lumensia_wind-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/lumensia_wind-v1.ogg",
+        "segundos": 75.789504,
+        "sha256": "32de22cfbf3ab9db069e1b7aa91d461d2ad0ac50de8591b97723e1994b1422f9"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/lumensia_wind-v2.ogg",
+        "segundos": 246.31589569160997,
+        "sha256": "34e6c6b637e3f08d8eeb7ba04731804113cfa88ab41147281c00a0cbd0f65e88",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/lumensia_wind-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 37.89473922902494,
+        "rms_dbfs": -22.686318827875226,
+        "peak": 0.36757540702819824
+      },
+      {
+        "name": "B",
+        "start": 37.89473922902494,
+        "end": 75.78947845804989,
+        "rms_dbfs": -24.01179709835139,
+        "peak": 0.3594757914543152
+      },
+      {
+        "name": "C",
+        "start": 75.78947845804989,
+        "end": 113.68421768707483,
+        "rms_dbfs": -26.017380166223614,
+        "peak": 0.28053519129753113
+      },
+      {
+        "name": "Avar",
+        "start": 113.68421768707483,
+        "end": 151.57895691609977,
+        "rms_dbfs": -21.641528711497145,
+        "peak": 0.4022343158721924
+      },
+      {
+        "name": "D",
+        "start": 151.57895691609977,
+        "end": 189.47367346938776,
+        "rms_dbfs": -22.832554233007826,
+        "peak": 0.38124987483024597
+      },
+      {
+        "name": "Return",
+        "start": 189.47367346938776,
+        "end": 227.3684126984127,
+        "rms_dbfs": -21.466625473223623,
+        "peak": 0.4428655505180359
+      },
+      {
+        "name": "Link",
+        "start": 227.3684126984127,
+        "end": 246.31578231292517,
+        "rms_dbfs": -22.332914358094918,
+        "peak": 0.3491322100162506
+      }
+    ],
+    "compas": [
+      3,
+      4
+    ],
+    "bpm_negras": 76,
+    "compases": 104
+  },
+  {
+    "id": "slevferia_veil",
+    "titulo": "Slevferia · Entre dos mundos",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/slevferia_veil-v3.ogg",
+    "segundos": 240.00002267573697,
+    "sha256": "b7212ea33f67842b421b0553e13fea58656d916709a830aad3dae34ddfd1c5db",
+    "loop": true,
+    "uso": "Hogar élfico canónico. «Ocelfo» se interpreta como transcripción pendiente de confirmación. Referencia solicitada: textura arpegiada del Prelude de FF I; melodías y armonía originales, sin grabación ajena.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/slevferia_veil-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/slevferia_veil-v1.ogg",
+        "segundos": 87.272736,
+        "sha256": "a3bca747e50892a26801c7b2213e872dcecff3e9a8490806120b4b11cd7c6919"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/slevferia_veil-v2.ogg",
+        "segundos": 240.00002267573697,
+        "sha256": "f48a75f6e83d8e93f259b757069e0170e2a8416244781da07469f726e47a8991",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/slevferia_veil-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 43.636371882086166,
+        "rms_dbfs": -22.08348521189972,
+        "peak": 0.4759504795074463
+      },
+      {
+        "name": "B",
+        "start": 43.636371882086166,
+        "end": 87.27272108843538,
+        "rms_dbfs": -22.631384079970815,
+        "peak": 0.4895660877227783
+      },
+      {
+        "name": "C",
+        "start": 87.27272108843538,
+        "end": 130.90909297052156,
+        "rms_dbfs": -24.91048887001568,
+        "peak": 0.3520592451095581
+      },
+      {
+        "name": "Avar",
+        "start": 130.90909297052156,
+        "end": 174.54546485260772,
+        "rms_dbfs": -21.131031452873476,
+        "peak": 0.5981377363204956
+      },
+      {
+        "name": "Return",
+        "start": 174.54546485260772,
+        "end": 218.18181405895692,
+        "rms_dbfs": -20.99154678162131,
+        "peak": 0.6125743985176086
+      },
+      {
+        "name": "Link",
+        "start": 218.18181405895692,
+        "end": 240.0,
+        "rms_dbfs": -22.820179157789656,
+        "peak": 0.4622928500175476
+      }
+    ],
+    "compas": [
+      6,
+      8
+    ],
+    "bpm_negras": 66,
+    "compases": 88
+  },
+  {
+    "id": "extenia_frontier",
+    "titulo": "Extenia · Orden de bronce",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/extenia_frontier-v3.ogg",
+    "segundos": 240.0,
+    "sha256": "f0acb689f0f416cac9dd0b77971dceb2a017a1db3ee190648f6a5a65a45adb45",
+    "loop": true,
+    "uso": "Extenia confirmada por el autor; jazz clásico contenido, piano/clarinete/contrabajo y pulso rígido. No se atribuye una época concreta no confirmada.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/extenia_frontier-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/extenia_frontier-v1.ogg",
+        "segundos": 80.0,
+        "sha256": "d881810d7bc9c136b3d9c001598466431b398275f2eb75d78edd51c8c014da1f"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/extenia_frontier-v2.ogg",
+        "segundos": 240.0,
+        "sha256": "599929b4643e7418cbef4ed8ea9617e9ecacf46adcc07d949a5a19ccc69468b3",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/extenia_frontier-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 40.0,
+        "rms_dbfs": -23.459260299968705,
+        "peak": 0.547491192817688
+      },
+      {
+        "name": "B",
+        "start": 40.0,
+        "end": 80.0,
+        "rms_dbfs": -21.82301543239817,
+        "peak": 0.4998389780521393
+      },
+      {
+        "name": "C",
+        "start": 80.0,
+        "end": 120.0,
+        "rms_dbfs": -24.531914465368317,
+        "peak": 0.41000422835350037
+      },
+      {
+        "name": "Avar",
+        "start": 120.0,
+        "end": 160.0,
+        "rms_dbfs": -22.97790952344564,
+        "peak": 0.5789585709571838
+      },
+      {
+        "name": "Solo",
+        "start": 160.0,
+        "end": 200.0,
+        "rms_dbfs": -20.88132707645233,
+        "peak": 0.5771751403808594
+      },
+      {
+        "name": "Link",
+        "start": 200.0,
+        "end": 240.0,
+        "rms_dbfs": -23.61469449019959,
+        "peak": 0.45824384689331055
+      }
+    ],
+    "compas": [
+      4,
+      4
+    ],
+    "bpm_negras": 96,
+    "compases": 96
+  },
+  {
+    "id": "quazelia_circuits",
+    "titulo": "Quazelia · Circuitos vivos",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/quazelia_circuits-v3.ogg",
+    "segundos": 234.6667800453515,
+    "sha256": "223ebf2e58f9e0e75b5fe7ff9044a5bb178d1e3f2275b04f57e2c834c30053ab",
+    "loop": true,
+    "uso": "Tecnología espiritual del canon, mallets definidos; pads solo sostenidos.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/quazelia_circuits-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/quazelia_circuits-v1.ogg",
+        "segundos": 85.333376,
+        "sha256": "084b91a6d65dba43241c833fefd25d0efe5cc30920db62b9bcd4e8620caca4c9"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/quazelia_circuits-v2.ogg",
+        "segundos": 234.6667800453515,
+        "sha256": "56f495e33c701cb49d523630da535064014e0c553c9912b140261787a0628c8a",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/quazelia_circuits-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 42.666666666666664,
+        "rms_dbfs": -22.501298635587382,
+        "peak": 0.5560771822929382
+      },
+      {
+        "name": "B",
+        "start": 42.666666666666664,
+        "end": 85.33333333333333,
+        "rms_dbfs": -21.50044720864607,
+        "peak": 0.5320992469787598
+      },
+      {
+        "name": "C",
+        "start": 85.33333333333333,
+        "end": 128.0,
+        "rms_dbfs": -25.133307062458854,
+        "peak": 0.4702310264110565
+      },
+      {
+        "name": "Avar",
+        "start": 128.0,
+        "end": 170.66666666666666,
+        "rms_dbfs": -21.647589569018653,
+        "peak": 0.599016547203064
+      },
+      {
+        "name": "Return",
+        "start": 170.66666666666666,
+        "end": 213.33333333333334,
+        "rms_dbfs": -21.47887857217337,
+        "peak": 0.6144452691078186
+      },
+      {
+        "name": "Link",
+        "start": 213.33333333333334,
+        "end": 234.66666666666666,
+        "rms_dbfs": -22.985316502060186,
+        "peak": 0.5409613847732544
+      }
+    ],
+    "compas": [
+      4,
+      4
+    ],
+    "bpm_negras": 90,
+    "compases": 88
+  },
+  {
+    "id": "sea_voyage",
+    "titulo": "Viaje · Horizonte de sal",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/sea_voyage-v3.ogg",
+    "segundos": 234.0,
+    "sha256": "751108d864b98c0e1c5ccb21f5a49a5f27438a78e47564f64e0cb5bebc28e490",
+    "loop": true,
+    "uso": "Travesía marítima; balanceo 3+3, diálogos y convivencia.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/sea_voyage-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/sea_voyage-v1.ogg",
+        "segundos": 72.0,
+        "sha256": "a3d6019a1f4ea30fedfef1c0581601acef30ef0a0a518ed5ec548831fd900cad"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/sea_voyage-v2.ogg",
+        "segundos": 234.0,
+        "sha256": "5731cf6d6b3e08fc5e7f67ae058e8a7d91fa9dca351e74be2c5306c4024047c5",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/sea_voyage-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 36.0,
+        "rms_dbfs": -22.65108363602105,
+        "peak": 0.4168005883693695
+      },
+      {
+        "name": "B",
+        "start": 36.0,
+        "end": 72.0,
+        "rms_dbfs": -22.001534316775327,
+        "peak": 0.4631293714046478
+      },
+      {
+        "name": "Avar",
+        "start": 72.0,
+        "end": 108.0,
+        "rms_dbfs": -22.079756430036348,
+        "peak": 0.4578145146369934
+      },
+      {
+        "name": "C",
+        "start": 108.0,
+        "end": 144.0,
+        "rms_dbfs": -24.22710289503909,
+        "peak": 0.3367381691932678
+      },
+      {
+        "name": "Bvar",
+        "start": 144.0,
+        "end": 180.0,
+        "rms_dbfs": -21.46087253608867,
+        "peak": 0.4863382577896118
+      },
+      {
+        "name": "Return",
+        "start": 180.0,
+        "end": 216.0,
+        "rms_dbfs": -22.062205628646844,
+        "peak": 0.4856155216693878
+      },
+      {
+        "name": "Link",
+        "start": 216.0,
+        "end": 234.0,
+        "rms_dbfs": -23.03726585178106,
+        "peak": 0.4240882098674774
+      }
+    ],
+    "compas": [
+      6,
+      8
+    ],
+    "bpm_negras": 80,
+    "compases": 104
+  },
+  {
+    "id": "flight_horizon",
+    "titulo": "Vuelo · Por encima de las nubes",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/flight_horizon-v3.ogg",
+    "segundos": 239.9999319727891,
+    "sha256": "b76c59b84ea95894cb93b2b6ae03b2feca1b9c16d54d43b6221b985809715c9b",
+    "loop": true,
+    "uso": "Avión de Quazelia; melodía articulada y textura tecnológica suave.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/flight_horizon-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/flight_horizon-v1.ogg",
+        "segundos": 87.272704,
+        "sha256": "206db853ecfee3baead6d27aec21da76d54e11f078c1dc4e290bbb6ef32851a1"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/flight_horizon-v2.ogg",
+        "segundos": 239.9999319727891,
+        "sha256": "e9a9a45e40af1be427bb4477e002a21be034ad7565a78eb49988105705866dcd",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/flight_horizon-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 43.636371882086166,
+        "rms_dbfs": -22.66970148140075,
+        "peak": 0.456108033657074
+      },
+      {
+        "name": "B",
+        "start": 43.636371882086166,
+        "end": 87.27272108843538,
+        "rms_dbfs": -22.23917779464798,
+        "peak": 0.4407708942890167
+      },
+      {
+        "name": "C",
+        "start": 87.27272108843538,
+        "end": 130.90909297052156,
+        "rms_dbfs": -25.064176201487186,
+        "peak": 0.3502625524997711
+      },
+      {
+        "name": "Avar",
+        "start": 130.90909297052156,
+        "end": 174.54546485260772,
+        "rms_dbfs": -21.52462377954815,
+        "peak": 0.527797520160675
+      },
+      {
+        "name": "Return",
+        "start": 174.54546485260772,
+        "end": 218.18181405895692,
+        "rms_dbfs": -21.529412693964623,
+        "peak": 0.5012471675872803
+      },
+      {
+        "name": "Link",
+        "start": 218.18181405895692,
+        "end": 240.0,
+        "rms_dbfs": -23.121299237680223,
+        "peak": 0.4725252687931061
+      }
+    ],
+    "compas": [
+      4,
+      4
+    ],
+    "bpm_negras": 88,
+    "compases": 88
+  },
+  {
+    "id": "cavern_depths",
+    "titulo": "Subsuelo · La roca escucha",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/cavern_depths-v3.ogg",
+    "segundos": 225.0,
+    "sha256": "1cb4c664088a5416db794a620dd2620f346b4ecfb2b88f55fabee598197ec5e0",
+    "loop": true,
+    "uso": "Galerías naturales y mineras: 5/4 agrupado 3+2, percusión escasa y bajo firme.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/cavern_depths-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/cavern_depths-v1.ogg",
+        "segundos": 150.0,
+        "sha256": "4cd6050e7d8f6dfdc224bcd227b7d32a2ac2352b3763c227b1252adb6dda959f"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/cavern_depths-v2.ogg",
+        "segundos": 225.0,
+        "sha256": "bd3c2f567efc20ee4bb476284b99bc8f9f74706cda607ccbdb991279f15aba1f",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/cavern_depths-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 37.5,
+        "rms_dbfs": -21.71045130312934,
+        "peak": 0.5004680156707764
+      },
+      {
+        "name": "B",
+        "start": 37.5,
+        "end": 75.0,
+        "rms_dbfs": -20.91285598456313,
+        "peak": 0.5170673727989197
+      },
+      {
+        "name": "C",
+        "start": 75.0,
+        "end": 112.5,
+        "rms_dbfs": -22.112473576597438,
+        "peak": 0.4375782012939453
+      },
+      {
+        "name": "Avar",
+        "start": 112.5,
+        "end": 150.0,
+        "rms_dbfs": -21.288126736977322,
+        "peak": 0.5715869665145874
+      },
+      {
+        "name": "Return",
+        "start": 150.0,
+        "end": 187.5,
+        "rms_dbfs": -21.066377658480427,
+        "peak": 0.5873246788978577
+      },
+      {
+        "name": "Link",
+        "start": 187.5,
+        "end": 225.0,
+        "rms_dbfs": -22.748877933677427,
+        "peak": 0.5199337601661682
+      }
+    ],
+    "compas": [
+      5,
+      4
+    ],
+    "bpm_negras": 64,
+    "compases": 48
+  },
+  {
+    "id": "secta_whispers",
+    "titulo": "Secta · Bajo la puerta",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/secta_whispers-v3.ogg",
+    "segundos": 239.99990929705214,
+    "sha256": "08ae07809c46986c7b0f42795ad6a0bec93f7412b9507f8bffa6e91a34f35a01",
+    "loop": true,
+    "uso": "Infiltración: amenaza contenida, espacio sin perder el pulso.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/secta_whispers-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/secta_whispers-v1.ogg",
+        "segundos": 106.666624,
+        "sha256": "7c1c3ff233a14c4a1211040dd276075168077e198b0e099d53e90f36784ec8fc"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/secta_whispers-v2.ogg",
+        "segundos": 239.99990929705214,
+        "sha256": "4894ba2a6e4ee70c8e0a0838ce698a8eb91bc63fbad2d091f99ec6f9dd84cd3e",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/secta_whispers-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 53.333333333333336,
+        "rms_dbfs": -22.069241567997018,
+        "peak": 0.596189558506012
+      },
+      {
+        "name": "B",
+        "start": 53.333333333333336,
+        "end": 106.66666666666667,
+        "rms_dbfs": -21.87573785908998,
+        "peak": 0.5390418767929077
+      },
+      {
+        "name": "C",
+        "start": 106.66666666666667,
+        "end": 160.0,
+        "rms_dbfs": -23.690390074367045,
+        "peak": 0.4348328709602356
+      },
+      {
+        "name": "Return",
+        "start": 160.0,
+        "end": 213.33333333333334,
+        "rms_dbfs": -21.267493895188135,
+        "peak": 0.6765040159225464
+      },
+      {
+        "name": "Link",
+        "start": 213.33333333333334,
+        "end": 240.0,
+        "rms_dbfs": -22.409749561771054,
+        "peak": 0.5402838587760925
+      }
+    ],
+    "compas": [
+      4,
+      4
+    ],
+    "bpm_negras": 72,
+    "compases": 72
+  },
+  {
+    "id": "forgotten_city",
+    "titulo": "Continente Olvidado · Lo que quedó",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/forgotten_city-v3.ogg",
+    "segundos": 223.44832199546485,
+    "sha256": "d202d01fbd6965cd7e5f021b1a71f58100f702900aadf2b8850ec32e056cfccc",
+    "loop": true,
+    "uso": "Ruinas y memoria. Una cita breve transformada del motivo Hogar, sin reutilizar su progresión constante.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/forgotten_city-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/forgotten_city-v1.ogg",
+        "segundos": 99.310368,
+        "sha256": "020937e3c21b1fb4f5ab250de294df981e8337df5fcb7b7fd14cc803ef3f2dd6"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/forgotten_city-v2.ogg",
+        "segundos": 223.44832199546485,
+        "sha256": "974e153155abac6145807821ddfdbdb8be8747bb88e83ab74bb4db71978aa843",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/forgotten_city-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 49.65517006802721,
+        "rms_dbfs": -22.20450262093376,
+        "peak": 0.48187243938446045
+      },
+      {
+        "name": "B",
+        "start": 49.65517006802721,
+        "end": 99.31034013605442,
+        "rms_dbfs": -21.194635831004604,
+        "peak": 0.4321402311325073
+      },
+      {
+        "name": "C",
+        "start": 99.31034013605442,
+        "end": 148.96551020408162,
+        "rms_dbfs": -23.80643260526373,
+        "peak": 0.38315385580062866
+      },
+      {
+        "name": "Return",
+        "start": 148.96551020408162,
+        "end": 198.62068027210884,
+        "rms_dbfs": -21.410128511378662,
+        "peak": 0.5257503986358643
+      },
+      {
+        "name": "Link",
+        "start": 198.62068027210884,
+        "end": 223.44827664399094,
+        "rms_dbfs": -22.91092862134196,
+        "peak": 0.37952426075935364
+      }
+    ],
+    "compas": [
+      3,
+      4
+    ],
+    "bpm_negras": 58,
+    "compases": 72
+  },
+  {
+    "id": "battle_dragon",
+    "titulo": "Jefe · El despertar de la falla",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/battle_dragon-v3.ogg",
+    "segundos": 236.5219501133787,
+    "sha256": "ed35c4b9eb36b25a91a14527b7da147c8965fd177664fdea9922bf48a7b9d0e3",
+    "loop": true,
+    "uso": "Folk rock pesado de jefe, cuerdas pulsadas claras y cuerdas sostenidas; no tema de dragón dormido.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/battle_dragon-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/battle_dragon-v1.ogg",
+        "segundos": 83.478336,
+        "sha256": "2de7f9f3b96732227849d2693a062d51cb5470eda60a10e28653c137d697932f"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/battle_dragon-v2.ogg",
+        "segundos": 236.5219501133787,
+        "sha256": "cb7d23b1be7142939ca2d5bef49977d893f11b257a46120e96ba0f4e340dfe40",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/battle_dragon-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 27.826077097505667,
+        "rms_dbfs": -22.867318522391315,
+        "peak": 0.5239866375923157
+      },
+      {
+        "name": "B",
+        "start": 27.826077097505667,
+        "end": 55.6521768707483,
+        "rms_dbfs": -23.251336494643944,
+        "peak": 0.5374074578285217
+      },
+      {
+        "name": "Avar",
+        "start": 55.6521768707483,
+        "end": 83.47825396825397,
+        "rms_dbfs": -22.270666296334326,
+        "peak": 0.5755716562271118
+      },
+      {
+        "name": "C",
+        "start": 83.47825396825397,
+        "end": 111.3043537414966,
+        "rms_dbfs": -24.830581597590434,
+        "peak": 0.49473774433135986
+      },
+      {
+        "name": "Bvar",
+        "start": 111.3043537414966,
+        "end": 139.13043083900226,
+        "rms_dbfs": -22.364981351871933,
+        "peak": 0.5729561448097229
+      },
+      {
+        "name": "D",
+        "start": 139.13043083900226,
+        "end": 166.9565306122449,
+        "rms_dbfs": -23.117642152832303,
+        "peak": 0.4887859523296356
+      },
+      {
+        "name": "Solo",
+        "start": 166.9565306122449,
+        "end": 194.78260770975058,
+        "rms_dbfs": -22.541830924910315,
+        "peak": 0.4609604477882385
+      },
+      {
+        "name": "Return",
+        "start": 194.78260770975058,
+        "end": 222.60868480725622,
+        "rms_dbfs": -21.988701662408978,
+        "peak": 0.5871008038520813
+      },
+      {
+        "name": "Link",
+        "start": 222.60868480725622,
+        "end": 236.52174603174603,
+        "rms_dbfs": -23.46581631954827,
+        "peak": 0.5014769434928894
+      }
+    ],
+    "compas": [
+      4,
+      4
+    ],
+    "bpm_negras": 138,
+    "compases": 136
+  },
+  {
+    "id": "battle_miasma",
+    "titulo": "Jefe · Cuerpo del Miasma",
+    "categoria": "music",
+    "archivo": "game/audio/ampliacion_20261011/music/v3/battle_miasma-v3.ogg",
+    "segundos": 236.71238095238095,
+    "sha256": "da3b2e56deede6468b70610b5edcb5259af5b43aa057100136b240b8b20ee1ca",
+    "loop": true,
+    "uso": "Amenaza final: distorsión moderada, células 3+3+2 dentro de 4/4, sin derivar a tempo libre.",
+    "fuente_midi": "docs/audio_ampliacion_20261011/v3/midi/battle_miasma-v3.mid",
+    "origen": "Composición MIDI original; render local FluidR3 GM",
+    "estado": "maqueta v3 corregida para revisión; no integrada",
+    "version": 3,
+    "historial": [
+      {
+        "version": 1,
+        "archivo": "game/audio/ampliacion_20261011/music/battle_miasma-v1.ogg",
+        "segundos": 78.904128,
+        "sha256": "bfc050e86b1867550474c4bdcf6512a7da8274b057b59764761c66d045ea8ca2"
+      },
+      {
+        "version": 2,
+        "archivo": "game/audio/ampliacion_20261011/music/v2/battle_miasma-v2.ogg",
+        "segundos": 236.71238095238095,
+        "sha256": "e1b9627cbee2c3d8d46e3a34bde95161cbe77f776dbc30d3a063359d837bb113",
+        "estado": "intermedia conservada; anterior a revisión final del registro"
+      }
+    ],
+    "union": "game/audio/ampliacion_20261011/revision/v3/battle_miasma-union-v3.wav",
+    "secciones": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 26.301360544217687,
+        "rms_dbfs": -24.232159018519383,
+        "peak": 0.35686832666397095
+      },
+      {
+        "name": "B",
+        "start": 26.301360544217687,
+        "end": 52.60274376417234,
+        "rms_dbfs": -26.00537277506822,
+        "peak": 0.3607772886753082
+      },
+      {
+        "name": "Avar",
+        "start": 52.60274376417234,
+        "end": 78.90410430839002,
+        "rms_dbfs": -23.37513596440104,
+        "peak": 0.3726997375488281
+      },
+      {
+        "name": "C",
+        "start": 78.90410430839002,
+        "end": 105.20548752834468,
+        "rms_dbfs": -26.08717150919462,
+        "peak": 0.2957778573036194
+      },
+      {
+        "name": "Bvar",
+        "start": 105.20548752834468,
+        "end": 131.50684807256235,
+        "rms_dbfs": -24.72142928430285,
+        "peak": 0.39009687304496765
+      },
+      {
+        "name": "D",
+        "start": 131.50684807256235,
+        "end": 157.80820861678004,
+        "rms_dbfs": -24.44037014753363,
+        "peak": 0.33971795439720154
+      },
+      {
+        "name": "Solo",
+        "start": 157.80820861678004,
+        "end": 184.1095918367347,
+        "rms_dbfs": -25.444744926180828,
+        "peak": 0.35777610540390015
+      },
+      {
+        "name": "Return",
+        "start": 184.1095918367347,
+        "end": 210.41095238095238,
+        "rms_dbfs": -23.004681086638556,
+        "peak": 0.37131795287132263
+      },
+      {
+        "name": "Link",
+        "start": 210.41095238095238,
+        "end": 236.71233560090704,
+        "rms_dbfs": -24.343229395863975,
+        "peak": 0.3467079997062683
+      }
+    ],
+    "compas": [
+      4,
+      4
+    ],
+    "bpm_negras": 146,
+    "compases": 144
+  },
+  {
+    "id": "bow_release",
+    "titulo": "Arco · soltar la cuerda",
+    "uso": "Armas de Sable/Elyra; evita usar swing de espada.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/bow_release-v1.wav",
+    "segundos": 0.8,
+    "sha256": "1e8bfa771235c520c1257f34651ebf3b231c543ec658de472590737976ce3b78",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "arrow_hit",
+    "titulo": "Flecha · impacto",
+    "uso": "Golpe seco y pequeño; separado del disparo.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/arrow_hit-v1.wav",
+    "segundos": 0.8,
+    "sha256": "2b1a5302bd287baedf60db75d74c60207fdadbd19bb4c158168f671fc0d45320",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "fist_hit",
+    "titulo": "Puños · impacto",
+    "uso": "Kael a mano limpia/guanteletes; sin choque de hoja.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/fist_hit-v1.wav",
+    "segundos": 0.8,
+    "sha256": "10fe929876dc8a9c684d6e7b5b1b7c7c62c38860e98542db6d74bbd2455a4fc3",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "ice_cast",
+    "titulo": "Hielo · cristalización",
+    "uso": "Ataques de hielo; firma separada del agua.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/ice_cast-v1.wav",
+    "segundos": 1.25,
+    "sha256": "773c4fa340e9d5f95b71644a98ee85b7301cac441c167a97fc906b57b738ca6a",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "lightning_cast",
+    "titulo": "Rayo · descarga",
+    "uso": "Luz ofensiva/relámpago; distinto de curación.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/lightning_cast-v1.wav",
+    "segundos": 0.8,
+    "sha256": "9cd71d8b41d4ebfbd2ddf631f9cf9d20cceb11e24da45065d3a99c14ff926435",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "healing_water",
+    "titulo": "Agua · curación",
+    "uso": "Curación de Mira y magia acuática.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/healing_water-v1.wav",
+    "segundos": 1.25,
+    "sha256": "31f84ee7df6c90b2b6147cbc5eaa67d5484b0fcb3faf15f1818deb7b202a4267",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "resurrection_magic",
+    "titulo": "Magia · reanimación",
+    "uso": "Resurrección mágica; no el aparato de Wren.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/resurrection_magic-v1.wav",
+    "segundos": 2.4,
+    "sha256": "b0cf3f1ecc2017eb42f92e3cc5602434e2deea5bd0383e661ab4a8db54335fa8",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "status_poison",
+    "titulo": "Estado · veneno",
+    "uso": "Solo al aplicar veneno, no en cada tick.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/status_poison-v1.wav",
+    "segundos": 1.25,
+    "sha256": "61c1dd6aacf638841cc9d66467b8ec0068b28879059c998e7ecaac7c96a676db",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "status_confusion",
+    "titulo": "Estado · confusión",
+    "uso": "Oscilación breve al entrar en confusión.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/status_confusion-v1.wav",
+    "segundos": 1.25,
+    "sha256": "8717705e2cea14b12d18c256e490ec61afedf424f85b845cf7e0e490646ac851",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "status_haste",
+    "titulo": "Estado · prisa",
+    "uso": "Pulso ascendente breve al aplicar Prisa.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/status_haste-v1.wav",
+    "segundos": 1.25,
+    "sha256": "b7172b889d013d24cadb6c42ff7e8852a1b555da25dd1bd02445294dec4eea3f",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "status_shield",
+    "titulo": "Estado · protección",
+    "uso": "Coraza/escudo: resonancia firme y suave.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/status_shield-v1.wav",
+    "segundos": 1.25,
+    "sha256": "018ee5e4d4d7626f19bbf1258bab8479cbe09f9f89ff37713c32e172ee93c166",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "drain_vital",
+    "titulo": "Magia · drenaje",
+    "uso": "Robo de PV/PM; descenso y pequeña respuesta.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/drain_vital-v1.wav",
+    "segundos": 1.25,
+    "sha256": "d776674569e5704d2a39d6b2479c0103910d0fac7f80768b0b14ff360817142b",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "combo_link",
+    "titulo": "Combo · preparación",
+    "uso": "Una señal compartida al iniciar, sin repetir por participante.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/combo_link-v1.wav",
+    "segundos": 1.25,
+    "sha256": "80b8118c78f543dc8778ceec18a74173839b1dde0869fddd3a20f77e737a3ff3",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "combo_impact",
+    "titulo": "Combo · resolución",
+    "uso": "Impacto combinado; no fanfarria de victoria.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/combo_impact-v1.wav",
+    "segundos": 0.8,
+    "sha256": "1ef7b9e04624a4566a148030c1fe24327314fa7f6f41606b7f99a9001efa2751",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "defib_charge",
+    "titulo": "Reanimador · carga",
+    "uso": "Aparato comprado o de Wren; prototipo de tecnología fantástica.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/defib_charge-v1.wav",
+    "segundos": 1.7,
+    "sha256": "5c2d0447340337a0b7f85d996127acd691ddd7062e115d1f395eb3534fc55760",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "defib_discharge",
+    "titulo": "Reanimador · descarga",
+    "uso": "Uso válido de batería; jamás cuando falla o se cancela.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/defib_discharge-v1.wav",
+    "segundos": 0.8,
+    "sha256": "5a8cd3c62eacc187231f786ec63ac0405e51a65a32b3dbcd70678e67740b2450",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "injector_use",
+    "titulo": "Estimulante · inyección",
+    "uso": "Jeringa alquímica; clic y presión breve sin pitido médico.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/injector_use-v1.wav",
+    "segundos": 0.8,
+    "sha256": "854c9954faf5a8b30076d7342706393b931f0cf8438dc67ca9dbaf7fcbe326d3",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "dragon_breath",
+    "titulo": "Dragón · aliento",
+    "uso": "Exhalación grave y flujo, no llama genérica aguda.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/dragon_breath-v1.wav",
+    "segundos": 2.4,
+    "sha256": "72b990b0e9f9e17c05cf54f9358036879e0a5b5bec9603526f5de271c1c75047",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "dragon_roar",
+    "titulo": "Dragón · rugido",
+    "uso": "Aviso puntual al despertar; bajar mezcla bajo diálogo.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/dragon_roar-v1.wav",
+    "segundos": 3.0,
+    "sha256": "58d259ee82cca99662eeb0af42c7baaa89de87937ce6f2c04a9f6aeeabb34a42",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "goblin_call",
+    "titulo": "Goblin · aviso",
+    "uso": "Vocalización sintética corta de criatura; no voz humana grabada.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/goblin_call-v1.wav",
+    "segundos": 0.8,
+    "sha256": "f36074e0e4d7c171a35455f10e720f4f2c172cefae90f95aa43266f667825edf",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "bat_flutter",
+    "titulo": "Murciélago · aleteo",
+    "uso": "Ataque de murciélagos de la cueva.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/bat_flutter-v1.wav",
+    "segundos": 0.8,
+    "sha256": "7a74a3e040b6855a45066d8d9bb0b24ecd8bb741444355b14a1640460a163c87",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "spider_scuttle",
+    "titulo": "Araña · movimiento",
+    "uso": "Patas breves y secas; acompaña amenaza de veneno.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/spider_scuttle-v1.wav",
+    "segundos": 0.8,
+    "sha256": "e4e008442939d88e83a0b2db610527171eb6a7a4f0afd6e3240c6c4782c9add2",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "stone_impact",
+    "titulo": "Roca · impacto",
+    "uso": "Criaturas pétreas y ataque de Tierra.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/stone_impact-v1.wav",
+    "segundos": 0.8,
+    "sha256": "ad83409fd80055d2678d108fb0e14bde7bd9cf03b859791a68b4c6d9f04efeed",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "bridge_crack",
+    "titulo": "Puente · quiebre",
+    "uso": "Momento del golpe del troll; madera tensada.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/bridge_crack-v1.wav",
+    "segundos": 0.8,
+    "sha256": "3ee7adddee8ec61c9e24728faa560787be01b9978486467bcbc9f24f51418d3e",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "bridge_collapse",
+    "titulo": "Puente · derrumbe",
+    "uso": "Caída puntual; respetar el silencio musical posterior.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/bridge_collapse-v1.wav",
+    "segundos": 3.2,
+    "sha256": "c2349eba3d38ec0cef505f00e960a8b7cd54d5ffa7938b4c823280ddd34401c7",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "aircraft_start",
+    "titulo": "Avión · arranque",
+    "uso": "Motor de circuitos espirituales, no reactor moderno estridente.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/aircraft_start-v1.wav",
+    "segundos": 3.0,
+    "sha256": "d1f99bd3156bf7c38e3b34966bc57cd13afde51825ce88784fba68558ab07ee8",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "hatch_open",
+    "titulo": "Avión · escotilla",
+    "uso": "Cierre/guía mecánica suave de Quazelia.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/hatch_open-v1.wav",
+    "segundos": 1.2,
+    "sha256": "e6128e2649cbcebbeb234863d700771e400592e828c9d3755888f06900ba2fd0",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "ship_rope",
+    "titulo": "Barco · amarre",
+    "uso": "Fricción de cuerda y pequeño crujido; ambiente de trabajo.",
+    "categoria": "sfx",
+    "archivo": "game/audio/ampliacion_20261011/sfx/ship_rope-v1.wav",
+    "segundos": 1.3,
+    "sha256": "1db5e2664bd28e079e6b4ea5d0aaa6137009f5da83c25cd491016455887f5c09",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": false,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "harbor_waves",
+    "titulo": "Puerto · oleaje suave",
+    "uso": "Mar costero sin gaviotas sintéticas repetidas cada segundo.",
+    "categoria": "ambience",
+    "archivo": "game/audio/ampliacion_20261011/ambience/harbor_waves-v1.ogg",
+    "segundos": 60.0,
+    "sha256": "99d625f2bb2e0cec371c31e2716ef859b3976a5ce65c2f270522475a920b7ac3",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": true,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "cavern_air",
+    "titulo": "Cueva · aire profundo",
+    "uso": "Graves muy discretos; no añadir gotera continua a Karmilla.",
+    "categoria": "ambience",
+    "archivo": "game/audio/ampliacion_20261011/ambience/cavern_air-v1.ogg",
+    "segundos": 60.0,
+    "sha256": "f56aa70f26c93e13e38d759ead83c1dc14d87eb7e4ac33de8ed380842d67bad8",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": true,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "mountain_wind",
+    "titulo": "Montaña · viento protegido",
+    "uso": "Viento en altura, sin tormenta ni huracán.",
+    "categoria": "ambience",
+    "archivo": "game/audio/ampliacion_20261011/ambience/mountain_wind-v1.ogg",
+    "segundos": 60.0,
+    "sha256": "7dc519ffdcd7d38cc7c7fc0e536a0f979f0815b9de6daab84a5a7329bfe90dbf",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": true,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "ship_hull",
+    "titulo": "Barco · casco y mar",
+    "uso": "Oleaje grave y crujido de casco esporádico.",
+    "categoria": "ambience",
+    "archivo": "game/audio/ampliacion_20261011/ambience/ship_hull-v1.ogg",
+    "segundos": 60.0,
+    "sha256": "5628726615090404a3175885bb934812abc0846ba2ab6abe588fbca37a0a0e34",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": true,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "aircraft_cabin",
+    "titulo": "Avión · cabina en vuelo",
+    "uso": "Zumbido estable y ventilación suave; útil también sin música.",
+    "categoria": "ambience",
+    "archivo": "game/audio/ampliacion_20261011/ambience/aircraft_cabin-v1.ogg",
+    "segundos": 60.0,
+    "sha256": "1f50c0fea7a4ff64665d0b83cc5fda1dae52986687b0e4d3dd2e8c4e8e144134",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": true,
+    "estado": "prototipo procedural para escucha; no integrado"
+  },
+  {
+    "id": "quazelia_hum",
+    "titulo": "Quazelia · circuitos",
+    "uso": "Resonancia tecnológica tranquila; sin alarma ni pitidos de interfaz.",
+    "categoria": "ambience",
+    "archivo": "game/audio/ampliacion_20261011/ambience/quazelia_hum-v1.ogg",
+    "segundos": 60.0,
+    "sha256": "653068e3b2cd486ca42e1fb353e7f9bb2642ebbdf173b1b59de61f14a12d9060",
+    "origen": "Sintesis procedural original; prototipo para escucha",
+    "loop": true,
+    "estado": "prototipo procedural para escucha; no integrado"
+  }
+]

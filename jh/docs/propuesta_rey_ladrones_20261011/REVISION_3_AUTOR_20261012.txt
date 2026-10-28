@@ -1,0 +1,42 @@
+REY DE LOS LADRONES · REVISIÓN 3 DEL AUTOR
+12 octubre 2026 · DISEÑO DOCUMENTADO, SIN IMPLEMENTACIÓN
+Esta revisión prevalece sobre REVISION_2_AUTOR_20261012.txt en activación, reloj, acompañantes y posible coincidencia con el asalto. Los demás elementos de la revisión 2 siguen vigentes, sujetos a sus pendientes.
+
+DECISIONES DEL AUTOR
+— Entrar en costa_cabana dispara automáticamente el descanso para recuperar energía y el secuestro del grupo. No depende de elegir una opción de dormir ni de una probabilidad de convivencia. No se ha fijado todavía repetición: recomendación de diseño, una vez por partida, con visita normal después.
+— La liberación de Kael y los acompañantes permitidos ocurre una franja temporal después. El autor lo describe como el mismo día, una tanda después. Si se entra de noche, el reloj existente cambia de día al pasar a mañana: conciliar esa frontera sin inventar un bloqueo nocturno.
+— El plazo máximo pasa de una semana a TRES DÍAS.
+— Cantidades indicadas literalmente: si el jugador tiene dos personas en el equipo, elige una para acompañarlo; con tres, puede llevarse dos. No se fija en este mensaje si estas cantidades incluyen a Kael. Pregunta presentada al autor: compañeros además de Kael o personas totales contando a Kael. No se convierte automáticamente una de las interpretaciones en canon.
+— Las rutas por acompañante de la revisión 2 se conservan. Si salen dos compañeros, el autor no ha definido cómo se elige el plan o si se combinan; no ejecutar dos rescates independientes del mismo prisionero ni conceder recompensas dobles.
+
+ASALTO: DOS ALTERNATIVAS PLANTEADAS POR EL AUTOR
+A. Al aparecer los monstruos, los ladrones liberan al grupo, escapan en barco y pasan a ser piratas de todas formas. Solo cambia una frase de contexto según el autor.
+B. Prolongar la espera del asalto hasta terminar esta misión.
+
+VALORACIÓN Y PREFERENCIA DE DISEÑO, NO DECISIÓN IMPLEMENTADA
+Preferir A: conserva el asalto del día 30 como acontecimiento del mundo y proporciona un cierre excepcional a la extorsión. Un motivo externo hace que la banda renuncie al trato y huya. Una frase breve puede bastar para la presentación narrativa; el estado interno sí debe distinguir liberación, cancelación del intercambio y partida del barco. No afirmar que una sola línea implementa esas consecuencias.
+
+La alternativa B modifica el calendario ya establecido de Ciudadela y puede aplazar indefinidamente el ataque si el jugador abandona la misión. Si se elige, necesitará una regla explícita del autor sobre máximo aplazamiento y final de la misión; no adoptarla por defecto.
+
+ENCAJE PROPUESTO PARA A, PENDIENTE DE IMPLEMENTACIÓN
+1. La primera entrada inicia descanso/captura. El descanso recupera recursos de los presentes según las reglas de descanso que se acuerden, sin resucitar muertos ni incorporar ausentes por defecto.
+2. En la franja siguiente se ofrece el trato, se eligen los liberados y se registra el vencimiento a tres días desde que Kael puede actuar libremente. Este origen de plazo es recomendación; el autor confirmó tres días, no una fórmula de reloj.
+3. El jugador sigue el plan acordado o intenta rescatar directamente a los compañeros.
+4. Si comienza el asalto mientras la misión está pendiente: evento excepcional de la banda, liberación de los rehenes todavía presentes, fin de exigencia de rescate y salida de los ladrones. Conservar ubicación/recursos y disponibilidad del equipo sin restaurarlo o moverlo ciegamente a un sitio distinto durante el asalto.
+5. El ataque sigue su propio flujo de rescates y Destigio. Liberar de la banda no equivale a salvar automáticamente a cada compañero del asalto: esa integración deberá comprobarse con sus reglas actuales.
+6. La banda queda habilitada para apariciones posteriores como piratas por esta causa. El golpe al monasterio NO se da por realizado en la huida del asalto: el usuario confirmó partida/piratas, no que el robo se consumase durante la crisis.
+7. Si ya se resolvió la misión con pelea o intercambio, el evento del asalto no debe rehacer ese desenlace, revivir ladrones, duplicar pagos ni cancelar logros. Si la banda ya partió, no hacerla partir otra vez.
+
+Frase ORIGINAL PROPUESTA, no diálogo aprobado:
+«Se acabó el trato. Suelten a los de abajo; nos vamos antes de que esas cosas lleguen a la costa.»
+
+PENDIENTES ESPECÍFICOS
+— Aclarar si el recuento incluye a Kael; composición activa frente a comitiva presente, caso de un solo acompañante y regla con más de tres.
+— Si salen dos, elegir un plan principal con apoyo del segundo o definir combinaciones. Recomendación inicial: un plan principal y respuestas complementarias, sin multiplicar todas las rutas; no es una prohibición de planes combinados.
+— Resolver qué sucede al agotarse tres días SIN asalto. La liberación por monstruos no cubre ese caso. No se inventan ejecuciones, liberación automática ni game over.
+— Definir seguimiento temporal si Kael viaja, duerme o entra en una escena que avanza varias franjas. Mostrar el tiempo restante y advertir antes de un salto grande sería propuesta de interfaz.
+— Mantener lo pendiente de ilusión/contraseña, fuente del engaño para Wren/Mira, variante de Dorian y final del combate difícil.
+— Momento de entrada tras haber pasado el asalto: no repetir la aparición de monstruos como si fuera un segundo ataque. Mantener la fecha real del evento.
+
+ESTADO
+No se cambian costa_cabana, relojes, party, asalto, Ren, Destigio, magia ni viajes. Documentar esta revisión no implementa la misión. La revisión 2 conserva las rutas y el robo salvo donde esta revisión los precise o sustituya. PROPUESTA.txt y RESUMEN_Y_DECISIONES.txt siguen como borradores anteriores archivados para comparación.

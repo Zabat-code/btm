@@ -1,0 +1,26 @@
+[
+  {
+    "path": "game/00_audio.rpy",
+    "sha256": "0687bdc373c5a4e83b581faa536b4113013c793564d30fd84da795a6ec03eaea"
+  },
+  {
+    "path": "game/67_campana_viajes.rpy",
+    "sha256": "19fe9578d15565f85f071308863e40d5045b5c291e5190d21e3b72cdd1dbeef6"
+  },
+  {
+    "path": "docs/audio_ampliacion_20261011/ESTADO_VERSIONES.json",
+    "sha256": "b1556bf89d146e2ab51415f16f03b525d5686eee30d9fb9baeed4dcf08f9065e"
+  },
+  {
+    "path": "docs/audio_ampliacion_20261011/MANIFIESTO.json",
+    "sha256": "d89a17ffe2897765d4cc27c89b7f4148a2bd067e4c02e9d2f9c3c86b0bc5fb64"
+  },
+  {
+    "path": "docs/audio_ampliacion_20261011/v3/CATALOGO_V3.json",
+    "sha256": "84afba088f5d966ac67bef075f8455a3a816d6d7d7aca2b856904cbae9b95633"
+  },
+  {
+    "path": "tools/audio_ampliacion_20261011/v3/publish.py",
+    "sha256": "a4e3ee392c43596fada5379238b515a0cf971ca068cb4636177180bea2dec10d"
+  }
+]

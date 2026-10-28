@@ -1,0 +1,3064 @@
+{
+  "personajes": {
+    "aficionada_coliseo": {
+      "nombre": "Aficionada del Coliseo",
+      "color": "#66a630",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "aldous": {
+      "nombre": "Sabio Aldous",
+      "color": "#b0bec5",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "aldric": {
+      "nombre": "Aldric",
+      "color": "#90caf9",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "alindras": {
+      "nombre": "Alindras",
+      "color": "#b39ddb",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "aprendiz_distrito": {
+      "nombre": "Aprendiz de carpintería",
+      "color": "#30a3a6",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "aprendiz_sacerdote": {
+      "nombre": "Nerea",
+      "color": "#bcd6ac",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "archivero_biblioteca": {
+      "nombre": "Archivero",
+      "color": "#76a630",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "artesano_enano": {
+      "nombre": "Borin",
+      "color": "#d9bd9d",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "ayudante_thrain": {
+      "nombre": "Ayudante de la herrería",
+      "color": "#30a6a2",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "bardo_desmemoriado": {
+      "nombre": "Bardo sin nombre",
+      "color": "#d9bf8d",
+      "fuente": "game/38_bardo_memoria.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "barquero_muelle": {
+      "nombre": "Barquero",
+      "color": "#30a64d",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "bram": {
+      "nombre": "Bram",
+      "color": "#c47b53",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "cargador_orco": {
+      "nombre": "Ruk",
+      "color": "#bfd0ac",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "cartografo_gremio": {
+      "nombre": "Cartógrafo del gremio",
+      "color": "#3095a6",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "cedric": {
+      "nombre": "Príncipe Cedric",
+      "color": "#ab47bc",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "cliente_nessa_frascos": {
+      "nombre": "Cliente de la botica",
+      "color": "#4d30a6",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "cliente_nessa_vendas": {
+      "nombre": "Vecina de la botica",
+      "color": "#36a630",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "copista_monasterio": {
+      "nombre": "Copista del monasterio",
+      "color": "#a63047",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "coral": {
+      "nombre": "Coral",
+      "color": "#4dd0e1",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "cuidador_coliseo": {
+      "nombre": "Cuidador de la arena",
+      "color": "#a63083",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "destigio": {
+      "nombre": "Destigio",
+      "color": "#9278aa",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "devoto_templo": {
+      "nombre": "Vecino del templo",
+      "color": "#3030a6",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "dorian": {
+      "nombre": "Dorian",
+      "color": "#b58c70",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "elric": {
+      "nombre": "Elric",
+      "color": "#e6ee9c",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "elyra": {
+      "nombre": "Elyra",
+      "color": "#79bfa8",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "enlace_quazelia": {
+      "nombre": "Coordinadora",
+      "color": "#b7cbe0",
+      "fuente": "game/66_campana_historia.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "forastero": {
+      "nombre": "Forastero",
+      "color": "#8b809d",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "fugitivo_ren": {
+      "nombre": "Ren",
+      "color": "#c8b5d7",
+      "fuente": "game/37_coliseo_fugitivo.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "geras": {
+      "nombre": "Geras",
+      "color": "#9fa8da",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "gorrak": {
+      "nombre": "Gorrak",
+      "color": "#c99e61",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "granjero": {
+      "nombre": "Granjero",
+      "color": "#aed581",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "greta": {
+      "nombre": "Greta",
+      "color": "#c5e1a5",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "guardia_muralla": {
+      "nombre": "Guardia Muralla",
+      "color": "#81a630",
+      "fuente": "Reparto declarado del nodo",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "guardia_puerta": {
+      "nombre": "Guardia de la puerta",
+      "color": "#b0bec5",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "guardia_puerta_sur": {
+      "nombre": "Guardia Puerta Sur",
+      "color": "#71a630",
+      "fuente": "Reparto declarado del nodo",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "hector": {
+      "nombre": "Héctor",
+      "color": "#8d6e63",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "irene": {
+      "nombre": "Irene",
+      "color": "#a7d7ca",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "ivo": {
+      "nombre": "Ivo",
+      "color": "#ffcc80",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "jefe_ballenar": {
+      "nombre": "Jefe del consejo",
+      "color": "#c9b387",
+      "fuente": "game/66_campana_historia.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "karmilla": {
+      "nombre": "Karmilla",
+      "color": "#ce93d8",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "lectora_biblioteca": {
+      "nombre": "Lectora de la biblioteca",
+      "color": "#3042a6",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "lia": {
+      "nombre": "Lía",
+      "color": "#f48fb1",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "lia_quazelia": {
+      "nombre": "Lía de Quazelia",
+      "color": "#f48fb1",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "loba": {
+      "nombre": "Loba",
+      "color": "#a1887f",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "lothar": {
+      "nombre": "Rey Lothar",
+      "color": "#ef5350",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "lyanwe": {
+      "nombre": "Lyanwe",
+      "color": "#b39ddb",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "maese_ferro": {
+      "nombre": "Maese Ferro",
+      "color": "#b0bec5",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "marek": {
+      "nombre": "Marek",
+      "color": "#607d8b",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "marido_bardo": {
+      "nombre": "Berto",
+      "color": "#b8c5ce",
+      "fuente": "game/38_bardo_memoria.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "marta": {
+      "nombre": "Marta",
+      "color": "#bcaaa4",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "mercader_escolta": {
+      "nombre": "Silvan",
+      "color": "#d6bd8c",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "milo_orfanato": {
+      "nombre": "Milo",
+      "color": "#a7c9df",
+      "fuente": "game/59_orfanato_historias.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "minero_galeria": {
+      "nombre": "Minero",
+      "color": "#d2ba8f",
+      "fuente": "game/60_bosque_costa_mina.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "mira": {
+      "nombre": "Mira",
+      "color": "#4fc3f7",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "miranda": {
+      "nombre": "Miranda",
+      "color": "#f48fb1",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "miro": {
+      "nombre": "Miro",
+      "color": "#ffb74d",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "morwena": {
+      "nombre": "Morwena",
+      "color": "#ba68c8",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "moza_muelle": {
+      "nombre": "Trabajadora del muelle",
+      "color": "#a64d30",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "musico_avenida": {
+      "nombre": "Cronista de la avenida",
+      "color": "#5d30a6",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "nadia": {
+      "nombre": "Nadia",
+      "color": "#a1887f",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "nico_orfanato": {
+      "nombre": "Nico",
+      "color": "#c3d19c",
+      "fuente": "game/59_orfanato_historias.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "novicia_monasterio": {
+      "nombre": "Ayudante del archivo",
+      "color": "#9230a6",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "occam": {
+      "nombre": "Occam",
+      "color": "#b0bec5",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "old_nessa": {
+      "nombre": "Nessa",
+      "color": "#a5d6a7",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "orin": {
+      "nombre": "Orin",
+      "color": "#4db6ac",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "p": {
+      "nombre": "Kael",
+      "color": "#dfbd78",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "perrin": {
+      "nombre": "Perrin",
+      "color": "#80cbc4",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "predicadora": {
+      "nombre": "La Predicadora",
+      "color": "#ef9a9a",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "pregonero_puerta": {
+      "nombre": "Informador de la puerta",
+      "color": "#30a632",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "ralf": {
+      "nombre": "Ralf",
+      "color": "#aed581",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "ree": {
+      "nombre": "Capitana Ree",
+      "color": "#4dd0e1",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "refugiada_costurera": {
+      "nombre": "Celia",
+      "color": "#d8b8cb",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "sable": {
+      "nombre": "Sable",
+      "color": "#a5adcc",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "sacerdote_ciudadela": {
+      "nombre": "Sacerdote del Templo",
+      "color": "#d6c9a5",
+      "fuente": "game/31_ciudadela_dialogos.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "sargento_kael": {
+      "nombre": "Sargento Kael",
+      "color": "#b0bec5",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "showman_coliseo": {
+      "nombre": "Bastián",
+      "color": "#e9c681",
+      "fuente": "game/37_coliseo_fugitivo.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "soldada_coliseo": {
+      "nombre": "Guardia del Coliseo",
+      "color": "#bdcbd7",
+      "fuente": "game/37_coliseo_fugitivo.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "soldado": {
+      "nombre": "Soldado",
+      "color": "#b0bec5",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "theron": {
+      "nombre": "Theron",
+      "color": "#e88648",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "thomas": {
+      "nombre": "Thomas",
+      "color": "#90caf9",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "thrain": {
+      "nombre": "Thrain",
+      "color": "#795548",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "tobbin": {
+      "nombre": "Tobbin",
+      "color": "#ffcc80",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "tomas": {
+      "nombre": "Tomás",
+      "color": "#aed581",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "varin": {
+      "nombre": "Lord Varin",
+      "color": "#ce93d8",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vecina_cueva": {
+      "nombre": "Adela",
+      "color": "#d4c4a9",
+      "fuente": "game/39_gremio_rutas_personales.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vecina_elfa": {
+      "nombre": "Ari",
+      "color": "#c4ddb0",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "veltes": {
+      "nombre": "Veltes",
+      "color": "#80cbc4",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vendedora_plaza": {
+      "nombre": "Vendedora de la plaza",
+      "color": "#305da6",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "viajera_coliseo": {
+      "nombre": "Viajera",
+      "color": "#c8b5d7",
+      "fuente": "game/37_coliseo_fugitivo.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vigia_muralla": {
+      "nombre": "Vigía de la muralla",
+      "color": "#8ca630",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "viuda_marina": {
+      "nombre": "Rebeca",
+      "color": "#a7c9df",
+      "fuente": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "wren": {
+      "nombre": "Wren",
+      "color": "#e4d769",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "ysolda": {
+      "nombre": "Ysolda",
+      "color": "#f3e8af",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "aeren_slevferia": {
+      "nombre": "Ulrich",
+      "color": "#3066a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "amaro_ballenar": {
+      "nombre": "Cipriano",
+      "color": "#a6307b",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "arven_rovena": {
+      "nombre": "Índigo",
+      "color": "#3034a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "asani_quazelia": {
+      "nombre": "Kofi",
+      "color": "#3066a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "bruna_wyndmere": {
+      "nombre": "Genoveva",
+      "color": "#a66c30",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "celin_lumensia": {
+      "nombre": "Cosme",
+      "color": "#a230a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "darel_extenia": {
+      "nombre": "Wesley",
+      "color": "#a66430",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "denko_quazelia": {
+      "nombre": "Bongani",
+      "color": "#8330a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "dima_wyndmere": {
+      "nombre": "Gaspar",
+      "color": "#3f30a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "eiran_lumensia": {
+      "nombre": "Lorenzo",
+      "color": "#5430a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "eldan_rovena": {
+      "nombre": "Pelayo",
+      "color": "#a65530",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "fael_ballenar": {
+      "nombre": "Fael",
+      "color": "#7fa630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "gisel_rovena": {
+      "nombre": "Guiomar",
+      "color": "#a63084",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "ilis_rovena": {
+      "nombre": "Clivia",
+      "color": "#3066a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "leda_ballenar": {
+      "nombre": "Jacinta",
+      "color": "#a66530",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "lurea_slevferia": {
+      "nombre": "Solveig",
+      "color": "#a66730",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "maura_rovena": {
+      "nombre": "Elvira",
+      "color": "#a63065",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "nela_wyndmere": {
+      "nombre": "Delfina",
+      "color": "#30a690",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "nima_extenia": {
+      "nombre": "Virginia",
+      "color": "#a63092",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "osa_lumensia": {
+      "nombre": "Otilia",
+      "color": "#8b30a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "rema_rovena": {
+      "nombre": "Marisol",
+      "color": "#7330a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "safira_quazelia": {
+      "nombre": "Zanele",
+      "color": "#9aa630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "selme_slevferia": {
+      "nombre": "Astrid",
+      "color": "#64a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "soren_wyndmere": {
+      "nombre": "Octavio",
+      "color": "#30a640",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "temba_quazelia": {
+      "nombre": "Omari",
+      "color": "#57a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "tessa_ballenar": {
+      "nombre": "Violante",
+      "color": "#8a30a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "torven_extenia": {
+      "nombre": "Natán",
+      "color": "#a64330",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "ulda_extenia": {
+      "nombre": "Winifreda",
+      "color": "#a65530",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "varek_slevferia": {
+      "nombre": "Magnus",
+      "color": "#5430a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_bela": {
+      "nombre": "Brígida",
+      "color": "#a68b30",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_bento": {
+      "nombre": "Tristán",
+      "color": "#30a5a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_calen": {
+      "nombre": "Benito",
+      "color": "#a69c30",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_eume": {
+      "nombre": "Dolores",
+      "color": "#8330a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_falen": {
+      "nombre": "Esteban",
+      "color": "#30a64b",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_iria": {
+      "nombre": "Esperanza",
+      "color": "#a67530",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_isen": {
+      "nombre": "Arturo",
+      "color": "#9da630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_juna": {
+      "nombre": "Eulalia",
+      "color": "#a69a30",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_leris": {
+      "nombre": "Magdalena",
+      "color": "#45a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_lisel": {
+      "nombre": "Salomé",
+      "color": "#309fa6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_naldo": {
+      "nombre": "Gonzalo",
+      "color": "#30a66d",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_neris": {
+      "nombre": "Leonor",
+      "color": "#30a672",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_nuban": {
+      "nombre": "Joaquín",
+      "color": "#a66330",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_odel": {
+      "nombre": "Leopoldo",
+      "color": "#a63067",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_otil": {
+      "nombre": "Fermín",
+      "color": "#308aa6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_runa": {
+      "nombre": "Remedios",
+      "color": "#a330a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_selda": {
+      "nombre": "Begoña",
+      "color": "#39a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_senae": {
+      "nombre": "Néstor",
+      "color": "#7930a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_toria": {
+      "nombre": "Águeda",
+      "color": "#a63044",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_anira": {
+      "nombre": "Luella",
+      "color": "#76a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_asha": {
+      "nombre": "Gladys",
+      "color": "#7ba630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_bira": {
+      "nombre": "Berenice",
+      "color": "#6230a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_eira": {
+      "nombre": "Matilde",
+      "color": "#303ca6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_ilven": {
+      "nombre": "Franklin",
+      "color": "#6aa630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_kalen": {
+      "nombre": "Wilson",
+      "color": "#306aa6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_kera": {
+      "nombre": "Dorotea",
+      "color": "#30a657",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_kor": {
+      "nombre": "Warren",
+      "color": "#3037a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_orven": {
+      "nombre": "Haroldo",
+      "color": "#6c30a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_ova": {
+      "nombre": "Eunice",
+      "color": "#a63048",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_ralena": {
+      "nombre": "Cornelia",
+      "color": "#a63330",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_rovel": {
+      "nombre": "Chester",
+      "color": "#30a653",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_ruma": {
+      "nombre": "Enriqueta",
+      "color": "#a67930",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_sen": {
+      "nombre": "Otis",
+      "color": "#88a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_sena": {
+      "nombre": "Rubí",
+      "color": "#306ca6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_ext_turen": {
+      "nombre": "Mateo",
+      "color": "#3051a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_aneth": {
+      "nombre": "Fabiola",
+      "color": "#a63099",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_ceria": {
+      "nombre": "Federica",
+      "color": "#30a648",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_darelien": {
+      "nombre": "Domingo",
+      "color": "#a65e30",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_elenia": {
+      "nombre": "Isadora",
+      "color": "#3c30a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_feia": {
+      "nombre": "Casandra",
+      "color": "#a6a130",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_galen": {
+      "nombre": "Ernesto",
+      "color": "#30a666",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_iriael": {
+      "nombre": "Teodora",
+      "color": "#303ea6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_iver": {
+      "nombre": "Dante",
+      "color": "#3083a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_lerisna": {
+      "nombre": "Ofelia",
+      "color": "#8530a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_naire": {
+      "nombre": "Luciana",
+      "color": "#30a680",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_narel": {
+      "nombre": "Fiorella",
+      "color": "#a64430",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_oden": {
+      "nombre": "Máximo",
+      "color": "#a68830",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_orian": {
+      "nombre": "Alfonso",
+      "color": "#3a30a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_risel": {
+      "nombre": "Ágata",
+      "color": "#a69630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_sela": {
+      "nombre": "Cándida",
+      "color": "#3830a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_taren": {
+      "nombre": "Lázaro",
+      "color": "#48a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_tiria": {
+      "nombre": "Allegra",
+      "color": "#a68730",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_uren": {
+      "nombre": "Enzo",
+      "color": "#5a30a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_uria": {
+      "nombre": "Leticia",
+      "color": "#7430a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_lum_yuren": {
+      "nombre": "Marcelo",
+      "color": "#90a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_amali": {
+      "nombre": "Akosua",
+      "color": "#303ca6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_badu": {
+      "nombre": "Badu",
+      "color": "#3032a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_beni": {
+      "nombre": "Sipho",
+      "color": "#45a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_kena": {
+      "nombre": "Amina",
+      "color": "#7530a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_kesi": {
+      "nombre": "Ngozi",
+      "color": "#a63038",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_kito": {
+      "nombre": "Kito",
+      "color": "#30a66b",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_lumo": {
+      "nombre": "Chidi",
+      "color": "#30a642",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_makena": {
+      "nombre": "Makena",
+      "color": "#7230a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_mosi": {
+      "nombre": "Mosi",
+      "color": "#30a690",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_nessae": {
+      "nombre": "Abena",
+      "color": "#30a643",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_nia": {
+      "nombre": "Thandiwe",
+      "color": "#3095a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_nuru": {
+      "nombre": "Nuru",
+      "color": "#5730a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_oba": {
+      "nombre": "Kwesi",
+      "color": "#68a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_sani": {
+      "nombre": "Kwame",
+      "color": "#a6309a",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_sefu": {
+      "nombre": "Sefu",
+      "color": "#30a67e",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_suli": {
+      "nombre": "Yetunde",
+      "color": "#3033a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_tavi": {
+      "nombre": "Folake",
+      "color": "#a6308d",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_tayo": {
+      "nombre": "Akin",
+      "color": "#a6303f",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_yemi": {
+      "nombre": "Yemi",
+      "color": "#3059a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_qaz_zuri": {
+      "nombre": "Zuri",
+      "color": "#30a654",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_ada": {
+      "nombre": "Úrsula",
+      "color": "#90a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_belda": {
+      "nombre": "Eloísa",
+      "color": "#53a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_cair": {
+      "nombre": "Lope",
+      "color": "#3057a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_dava": {
+      "nombre": "Lourdes",
+      "color": "#3032a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_enia": {
+      "nombre": "Jimena",
+      "color": "#a63c30",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_fedir": {
+      "nombre": "Beltrán",
+      "color": "#30a69a",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_halen": {
+      "nombre": "Halen",
+      "color": "#a6307a",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_ilan": {
+      "nombre": "Quintín",
+      "color": "#8230a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_irsa": {
+      "nombre": "Beatriz",
+      "color": "#8c30a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_len": {
+      "nombre": "Sancho",
+      "color": "#9fa630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_luria": {
+      "nombre": "Pilar",
+      "color": "#30a65a",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_meva": {
+      "nombre": "Aldara",
+      "color": "#303fa6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_naro": {
+      "nombre": "Fadrique",
+      "color": "#4fa630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_nolen": {
+      "nombre": "Vicente",
+      "color": "#a63092",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_orbel": {
+      "nombre": "Gumersindo",
+      "color": "#a3a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_orla": {
+      "nombre": "Dulce",
+      "color": "#6f30a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_resta": {
+      "nombre": "Teresa",
+      "color": "#6ca630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_sira": {
+      "nombre": "Soledad",
+      "color": "#4830a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_taris": {
+      "nombre": "Amparo",
+      "color": "#30a680",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_telio": {
+      "nombre": "Hernando",
+      "color": "#67a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_vena": {
+      "nombre": "Nieves",
+      "color": "#30a643",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_yara": {
+      "nombre": "Consuelo",
+      "color": "#307ca6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_aerel": {
+      "nombre": "Wolfgang",
+      "color": "#30a65c",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_arel": {
+      "nombre": "Bruno",
+      "color": "#a6309b",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_caeren": {
+      "nombre": "Conrado",
+      "color": "#a69b30",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_calenia": {
+      "nombre": "Brunilda",
+      "color": "#3096a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_doren": {
+      "nombre": "Otón",
+      "color": "#68a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_eleni": {
+      "nombre": "Helga",
+      "color": "#a63036",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_fenel": {
+      "nombre": "Minerva",
+      "color": "#7f30a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_hara": {
+      "nombre": "Edvige",
+      "color": "#8da630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_irel": {
+      "nombre": "Hugo",
+      "color": "#42a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_isera": {
+      "nombre": "Gisela",
+      "color": "#3099a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_laeris": {
+      "nombre": "Elsa",
+      "color": "#308ea6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_narea": {
+      "nombre": "Mafalda",
+      "color": "#4b30a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_nesel": {
+      "nombre": "Dagmar",
+      "color": "#30a6a0",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_nurelien": {
+      "nombre": "Svend",
+      "color": "#30a6a5",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_olea": {
+      "nombre": "Hilda",
+      "color": "#a66d30",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_parel": {
+      "nombre": "Gustavo",
+      "color": "#3073a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_tinia": {
+      "nombre": "Frida",
+      "color": "#9330a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_slv_virel": {
+      "nombre": "Rodolfo",
+      "color": "#a63053",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_amel": {
+      "nombre": "Edmundo",
+      "color": "#a6307d",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_avel": {
+      "nombre": "Arístides",
+      "color": "#a63093",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_cira": {
+      "nombre": "Antonieta",
+      "color": "#9030a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_eda": {
+      "nombre": "Estela",
+      "color": "#a65b30",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_feroa": {
+      "nombre": "Bernardina",
+      "color": "#44a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_lenae": {
+      "nombre": "Lucrecia",
+      "color": "#3057a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_lera": {
+      "nombre": "Blandina",
+      "color": "#7da630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_mera": {
+      "nombre": "Margarita",
+      "color": "#30a661",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_nor": {
+      "nombre": "Ludovico",
+      "color": "#97a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_nurel": {
+      "nombre": "Florencio",
+      "color": "#a6304f",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_ona": {
+      "nombre": "Violeta",
+      "color": "#a66a30",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_orenna": {
+      "nombre": "Honorina",
+      "color": "#a63092",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_ravel": {
+      "nombre": "Ambrosio",
+      "color": "#a68d30",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_saira": {
+      "nombre": "Eugenia",
+      "color": "#58a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_sorel": {
+      "nombre": "Ulises",
+      "color": "#a66630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_tala": {
+      "nombre": "Constanza",
+      "color": "#3086a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_velaine": {
+      "nombre": "Celeste",
+      "color": "#308ba6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_vesan": {
+      "nombre": "Renato",
+      "color": "#39a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vela_lumensia": {
+      "nombre": "Prudencia",
+      "color": "#9730a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vico_ballenar": {
+      "nombre": "Baltasar",
+      "color": "#3064a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "fael_wyndmere": {
+      "nombre": "Bautista",
+      "color": "#3058a6",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_bal_nay": {
+      "nombre": "Inés",
+      "color": "#6ba630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_rov_haden": {
+      "nombre": "Teobaldo",
+      "color": "#30a638",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "vec_wyn_halen": {
+      "nombre": "Anselmo",
+      "color": "#59a630",
+      "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    }
+  },
+  "fondos": {
+    "ald_camino_caballeros": {
+      "nombre": "Sendero de los caballeros",
+      "color": "#442f5b",
+      "nota": ""
+    },
+    "ald_iglesia": {
+      "nombre": "Iglesia de Aldenbrock",
+      "color": "#412f5b",
+      "nota": ""
+    },
+    "ald_tumba_diara": {
+      "nombre": "Tumba de Diara",
+      "color": "#515b2f",
+      "nota": ""
+    },
+    "avenida_principal": {
+      "nombre": "Avenida Principal",
+      "color": "#472f5b",
+      "nota": ""
+    },
+    "bahia_wyndmere": {
+      "nombre": "Plaza · Bahía Wyndmere",
+      "color": "#2f5b36",
+      "nota": ""
+    },
+    "bal_boticaria": {
+      "nombre": "Boticaria",
+      "color": "#4d5b2f",
+      "nota": ""
+    },
+    "bal_camino": {
+      "nombre": "Camino exterior",
+      "color": "#2f5b51",
+      "nota": ""
+    },
+    "bal_consejo": {
+      "nombre": "Casa del consejo",
+      "color": "#2f5b4f",
+      "nota": ""
+    },
+    "bal_exterior": {
+      "nombre": "Costa abierta",
+      "color": "#5b2f50",
+      "nota": ""
+    },
+    "bal_herreria": {
+      "nombre": "Herrería",
+      "color": "#5b2f31",
+      "nota": ""
+    },
+    "bal_posada": {
+      "nombre": "Posada",
+      "color": "#2f5b4c",
+      "nota": ""
+    },
+    "bal_registro": {
+      "nombre": "Registro y encargos",
+      "color": "#4e5b2f",
+      "nota": ""
+    },
+    "bal_senales": {
+      "nombre": "Puesto de señales",
+      "color": "#572f5b",
+      "nota": ""
+    },
+    "barco_camarotes": {
+      "nombre": "Camarotes",
+      "color": "#5b2f41",
+      "nota": ""
+    },
+    "barco_cubierta": {
+      "nombre": "Cubierta",
+      "color": "#4c2f5b",
+      "nota": ""
+    },
+    "barco_proa": {
+      "nombre": "Proa",
+      "color": "#2f325b",
+      "nota": ""
+    },
+    "barrio_refugiados": {
+      "nombre": "Barrio de Refugiados",
+      "color": "#2f325b",
+      "nota": ""
+    },
+    "biblioteca": {
+      "nombre": "Biblioteca",
+      "color": "#2f4d5b",
+      "nota": ""
+    },
+    "bosque_adela": {
+      "nombre": "Rocas de Adela",
+      "color": "#2f515b",
+      "nota": ""
+    },
+    "bosque_gris": {
+      "nombre": "Bosque Gris",
+      "color": "#3a2f5b",
+      "nota": ""
+    },
+    "bosque_sendero_oeste": {
+      "nombre": "Sendero del oeste",
+      "color": "#2f5b4f",
+      "nota": ""
+    },
+    "botica_old_nessa": {
+      "nombre": "Botica de Nessa",
+      "color": "#2f535b",
+      "nota": ""
+    },
+    "boticaria": {
+      "nombre": "Boticaria",
+      "color": "#5b2f50",
+      "nota": ""
+    },
+    "boticaria_aldenbrock": {
+      "nombre": "Boticaria de Miranda",
+      "color": "#2f445b",
+      "nota": ""
+    },
+    "caleta_rovena": {
+      "nombre": "Plaza · Caleta Rovena",
+      "color": "#2f505b",
+      "nota": ""
+    },
+    "calle_oeste_aldenbrock": {
+      "nombre": "Patio tras el templo",
+      "color": "#3c2f5b",
+      "nota": ""
+    },
+    "camino_ciudadela": {
+      "nombre": "Camino a la Ciudadela",
+      "color": "#445b2f",
+      "nota": ""
+    },
+    "camino_exterior_ciudadela": {
+      "nombre": "Camino Exterior",
+      "color": "#5b492f",
+      "nota": ""
+    },
+    "camino_norte_escolta": {
+      "nombre": "Camino del norte",
+      "color": "#5b2f44",
+      "nota": ""
+    },
+    "campamento_escolta": {
+      "nombre": "Campamento de la caravana",
+      "color": "#2f5b3e",
+      "nota": ""
+    },
+    "cantera_norte": {
+      "nombre": "Cantera del norte",
+      "color": "#2f5b51",
+      "nota": ""
+    },
+    "casa_dorian": {
+      "nombre": "Casa de Dorian",
+      "color": "#2f5b5a",
+      "nota": ""
+    },
+    "casa_dorian_regreso": {
+      "nombre": "Casa de Dorian",
+      "color": "#5b502f",
+      "nota": ""
+    },
+    "casa_karmilla_exterior": {
+      "nombre": "Casa de Karmilla · Exterior",
+      "color": "#2f4b5b",
+      "nota": ""
+    },
+    "casa_karmilla_interior": {
+      "nombre": "Casa de Karmilla · Cerrada",
+      "color": "#345b2f",
+      "nota": ""
+    },
+    "casa_mira": {
+      "nombre": "Casa de Mira",
+      "color": "#2f575b",
+      "nota": ""
+    },
+    "casa_mira_regreso": {
+      "nombre": "Casa de Mira y Miranda",
+      "color": "#2f5b52",
+      "nota": ""
+    },
+    "ciudadela_plaza": {
+      "nombre": "Plaza Central",
+      "color": "#3c5b2f",
+      "nota": ""
+    },
+    "claro_entrenamiento": {
+      "nombre": "Claro de Entrenamiento",
+      "color": "#585b2f",
+      "nota": ""
+    },
+    "coliseo": {
+      "nombre": "Coliseo",
+      "color": "#585b2f",
+      "nota": ""
+    },
+    "collado_caravana": {
+      "nombre": "Collado de la caravana",
+      "color": "#3f5b2f",
+      "nota": ""
+    },
+    "costa_barranco": {
+      "nombre": "Mirador del barranco",
+      "color": "#402f5b",
+      "nota": ""
+    },
+    "costa_cabana": {
+      "nombre": "Cabaña del barranco",
+      "color": "#2f5b49",
+      "nota": ""
+    },
+    "costa_claro": {
+      "nombre": "Claro costero",
+      "color": "#2f3e5b",
+      "nota": ""
+    },
+    "cresta_norte": {
+      "nombre": "Cresta montañosa",
+      "color": "#2f5b50",
+      "nota": ""
+    },
+    "cruce_cueva_huida": {
+      "nombre": "Desvío de la cueva",
+      "color": "#5b432f",
+      "nota": ""
+    },
+    "cueva_dorian_ciudadela": {
+      "nombre": "Cueva del Eco",
+      "color": "#5b2f48",
+      "nota": ""
+    },
+    "cueva_refugio": {
+      "nombre": "Cueva del refugio",
+      "color": "#5b332f",
+      "nota": ""
+    },
+    "cueva_rocas_norte": {
+      "nombre": "Cueva de las Rocas",
+      "color": "#5b342f",
+      "nota": ""
+    },
+    "desfiladero_norte": {
+      "nombre": "Desfiladero del norte",
+      "color": "#2f405b",
+      "nota": ""
+    },
+    "distrito_artesanal": {
+      "nombre": "Distrito Artesanal",
+      "color": "#2f2f5b",
+      "nota": ""
+    },
+    "entrada_aldenbrock": {
+      "nombre": "Puente reparado · Aldenbrock",
+      "color": "#2f505b",
+      "nota": ""
+    },
+    "entrada_coliseo": {
+      "nombre": "Entrada del Coliseo",
+      "color": "#5b2f55",
+      "nota": ""
+    },
+    "escuela": {
+      "nombre": "Escuela",
+      "color": "#2f5b30",
+      "nota": ""
+    },
+    "escuela_aldenbrock": {
+      "nombre": "Escuela abandonada",
+      "color": "#432f5b",
+      "nota": ""
+    },
+    "ext_boticaria": {
+      "nombre": "Boticaria",
+      "color": "#5b5b2f",
+      "nota": ""
+    },
+    "ext_calabozo": {
+      "nombre": "Calabozo",
+      "color": "#2f5b2f",
+      "nota": ""
+    },
+    "ext_camino": {
+      "nombre": "Camino exterior",
+      "color": "#5b2f58",
+      "nota": ""
+    },
+    "ext_cloacas": {
+      "nombre": "Cloacas",
+      "color": "#4e2f5b",
+      "nota": ""
+    },
+    "ext_corredor": {
+      "nombre": "Corredor del palacio",
+      "color": "#595b2f",
+      "nota": ""
+    },
+    "ext_exterior": {
+      "nombre": "Costa abierta",
+      "color": "#2f5b56",
+      "nota": ""
+    },
+    "ext_guardia": {
+      "nombre": "Puesto de guardia",
+      "color": "#5b2f4f",
+      "nota": ""
+    },
+    "ext_herreria": {
+      "nombre": "Herrería",
+      "color": "#542f5b",
+      "nota": ""
+    },
+    "ext_laboratorio": {
+      "nombre": "Laboratorio de Destigio",
+      "color": "#2f465b",
+      "nota": ""
+    },
+    "ext_muelle": {
+      "nombre": "Muelle",
+      "color": "#2f5b3c",
+      "nota": ""
+    },
+    "ext_palacio_patio": {
+      "nombre": "Patio del palacio",
+      "color": "#5b322f",
+      "nota": ""
+    },
+    "ext_pasaje": {
+      "nombre": "Pasaje de servicio",
+      "color": "#2f5b50",
+      "nota": ""
+    },
+    "ext_posada": {
+      "nombre": "Posada",
+      "color": "#5b512f",
+      "nota": ""
+    },
+    "ext_registro": {
+      "nombre": "Registro y encargos",
+      "color": "#2f5b3c",
+      "nota": ""
+    },
+    "ext_salida_cloacas": {
+      "nombre": "Salida al embarcadero",
+      "color": "#4f5b2f",
+      "nota": ""
+    },
+    "ext_salon_rey": {
+      "nombre": "Salón del rey",
+      "color": "#2f5b4e",
+      "nota": ""
+    },
+    "ext_taberna": {
+      "nombre": "Taberna",
+      "color": "#2f3c5b",
+      "nota": ""
+    },
+    "ext_templo": {
+      "nombre": "Templo de Luz",
+      "color": "#5b2f47",
+      "nota": ""
+    },
+    "extenia": {
+      "nombre": "Plaza · Extenia",
+      "color": "#5b2f2f",
+      "nota": ""
+    },
+    "fin_contenedor": {
+      "nombre": "Sala del contenedor",
+      "color": "#2f445b",
+      "nota": ""
+    },
+    "fin_grieta": {
+      "nombre": "Cauce seco",
+      "color": "#2f4f5b",
+      "nota": ""
+    },
+    "fin_laboratorio": {
+      "nombre": "Entrada al laboratorio",
+      "color": "#2f525b",
+      "nota": ""
+    },
+    "fin_llegada": {
+      "nombre": "Claro de la expedición",
+      "color": "#5b2f33",
+      "nota": ""
+    },
+    "fin_ruinas": {
+      "nombre": "Borde arrasado",
+      "color": "#455b2f",
+      "nota": ""
+    },
+    "fondo_cantera": {
+      "nombre": "Fondo de la cantera",
+      "color": "#5b2f45",
+      "nota": ""
+    },
+    "forja": {
+      "nombre": "Forja de Bram",
+      "color": "#5b2f2f",
+      "nota": ""
+    },
+    "forja_aldenbrock": {
+      "nombre": "Forja de Bram",
+      "color": "#3a2f5b",
+      "nota": ""
+    },
+    "gremio": {
+      "nombre": "Gremio de Aventureros",
+      "color": "#572f5b",
+      "nota": ""
+    },
+    "habitacion_kael": {
+      "nombre": "Habitación de Kael",
+      "color": "#5b482f",
+      "nota": ""
+    },
+    "herreria_thrain": {
+      "nombre": "Herrería de Thrain",
+      "color": "#345b2f",
+      "nota": ""
+    },
+    "huerto": {
+      "nombre": "Huerto",
+      "color": "#5b492f",
+      "nota": ""
+    },
+    "llegada_puente_ciudadela": {
+      "nombre": "Llegada al Puente",
+      "color": "#522f5b",
+      "nota": ""
+    },
+    "lum_archivo": {
+      "nombre": "Archivo y encargos",
+      "color": "#5b2f49",
+      "nota": ""
+    },
+    "lum_boticaria": {
+      "nombre": "Boticaria",
+      "color": "#2f495b",
+      "nota": ""
+    },
+    "lum_camino": {
+      "nombre": "Camino exterior",
+      "color": "#3c5b2f",
+      "nota": ""
+    },
+    "lum_casa_elyra": {
+      "nombre": "Casa de Elyra",
+      "color": "#2f5b35",
+      "nota": ""
+    },
+    "lum_cementerio": {
+      "nombre": "Cementerio de Lumensia",
+      "color": "#505b2f",
+      "nota": ""
+    },
+    "lum_exterior": {
+      "nombre": "Sendero de los patios",
+      "color": "#492f5b",
+      "nota": ""
+    },
+    "lum_herreria": {
+      "nombre": "Herrería",
+      "color": "#312f5b",
+      "nota": ""
+    },
+    "lum_jardin": {
+      "nombre": "Jardín de los patios",
+      "color": "#445b2f",
+      "nota": ""
+    },
+    "lum_muelle": {
+      "nombre": "Muelle",
+      "color": "#2f5b47",
+      "nota": ""
+    },
+    "lum_posada": {
+      "nombre": "Casa de huéspedes",
+      "color": "#5b2f34",
+      "nota": ""
+    },
+    "lum_taberna": {
+      "nombre": "Taberna",
+      "color": "#5a5b2f",
+      "nota": ""
+    },
+    "lum_templo": {
+      "nombre": "Templo de Viento",
+      "color": "#2f4a5b",
+      "nota": ""
+    },
+    "lumenia": {
+      "nombre": "Plaza · Lumensia",
+      "color": "#3c5b2f",
+      "nota": ""
+    },
+    "mercado_ballenar": {
+      "nombre": "Mercado de Ballenar",
+      "color": "#382f5b",
+      "nota": ""
+    },
+    "mina_entrada": {
+      "nombre": "Entrada de la mina",
+      "color": "#5b2f38",
+      "nota": ""
+    },
+    "mina_refugio": {
+      "nombre": "Refugio de mineros",
+      "color": "#2f465b",
+      "nota": ""
+    },
+    "mina_tunel_1": {
+      "nombre": "Túnel de la mina I",
+      "color": "#3c2f5b",
+      "nota": ""
+    },
+    "mina_tunel_2": {
+      "nombre": "Túnel de la mina II",
+      "color": "#5a5b2f",
+      "nota": ""
+    },
+    "mirador_montana": {
+      "nombre": "Mirador de las flores",
+      "color": "#3e5b2f",
+      "nota": ""
+    },
+    "monasterio_eruditos": {
+      "nombre": "Monasterio de Eruditos",
+      "color": "#2f415b",
+      "nota": ""
+    },
+    "muelle_ballenar": {
+      "nombre": "Muelle",
+      "color": "#592f5b",
+      "nota": ""
+    },
+    "muelle_ciudadela": {
+      "nombre": "Muelle de la Ciudadela",
+      "color": "#2f5b48",
+      "nota": ""
+    },
+    "muralla": {
+      "nombre": "Muralla de la Ciudadela",
+      "color": "#5b2f39",
+      "nota": ""
+    },
+    "orfanato_ciudadela": {
+      "nombre": "Orfanato",
+      "color": "#5b412f",
+      "nota": ""
+    },
+    "paso_montanoso": {
+      "nombre": "Paso montañoso",
+      "color": "#412f5b",
+      "nota": ""
+    },
+    "playa_ballenar": {
+      "nombre": "Playa de Ballenar",
+      "color": "#5b2f3c",
+      "nota": ""
+    },
+    "plaza": {
+      "nombre": "Plaza de Aldenbrock",
+      "color": "#455b2f",
+      "nota": ""
+    },
+    "plaza_aldenbrock": {
+      "nombre": "Plaza de Aldenbrock",
+      "color": "#2f5b3e",
+      "nota": ""
+    },
+    "puente_troll": {
+      "nombre": "Puente del Troll",
+      "color": "#332f5b",
+      "nota": ""
+    },
+    "puerta_montanas": {
+      "nombre": "Puerta de las montañas",
+      "color": "#5b4d2f",
+      "nota": ""
+    },
+    "puertas_ciudadela": {
+      "nombre": "Puerta Principal",
+      "color": "#4f5b2f",
+      "nota": ""
+    },
+    "puerto_ballenar": {
+      "nombre": "Plaza · Puerto Ballenar",
+      "color": "#2f545b",
+      "nota": ""
+    },
+    "qaz_boticaria": {
+      "nombre": "Boticaria técnica",
+      "color": "#5b452f",
+      "nota": ""
+    },
+    "qaz_boveda3": {
+      "nombre": "Bóveda 3",
+      "color": "#452f5b",
+      "nota": ""
+    },
+    "qaz_camino": {
+      "nombre": "Camino protegido",
+      "color": "#5b2f39",
+      "nota": ""
+    },
+    "qaz_comedor": {
+      "nombre": "Comedor",
+      "color": "#5b2f3c",
+      "nota": ""
+    },
+    "qaz_costa": {
+      "nombre": "Costa del naufragio",
+      "color": "#492f5b",
+      "nota": ""
+    },
+    "qaz_exterior": {
+      "nombre": "Bosque costero",
+      "color": "#372f5b",
+      "nota": ""
+    },
+    "qaz_hangar": {
+      "nombre": "Hangar y escuela de vuelo",
+      "color": "#2f4e5b",
+      "nota": ""
+    },
+    "qaz_memorial": {
+      "nombre": "Memorial",
+      "color": "#5b532f",
+      "nota": ""
+    },
+    "qaz_muelle": {
+      "nombre": "Muelle",
+      "color": "#2f395b",
+      "nota": ""
+    },
+    "qaz_oficina": {
+      "nombre": "Oficina de recepción",
+      "color": "#362f5b",
+      "nota": ""
+    },
+    "qaz_plaza": {
+      "nombre": "Plaza · Quazelia",
+      "color": "#445b2f",
+      "nota": ""
+    },
+    "qaz_posada": {
+      "nombre": "Casa de huéspedes",
+      "color": "#572f5b",
+      "nota": ""
+    },
+    "qaz_puesto": {
+      "nombre": "Puesto de acogida",
+      "color": "#2f5b46",
+      "nota": ""
+    },
+    "qaz_taller": {
+      "nombre": "Taller de circuitos",
+      "color": "#572f5b",
+      "nota": ""
+    },
+    "rov_boticaria": {
+      "nombre": "Boticaria",
+      "color": "#2f585b",
+      "nota": ""
+    },
+    "rov_camino": {
+      "nombre": "Camino exterior",
+      "color": "#2f505b",
+      "nota": ""
+    },
+    "rov_casa_wren": {
+      "nombre": "Casa de Wren y Ralf",
+      "color": "#5b522f",
+      "nota": ""
+    },
+    "rov_embarcadero": {
+      "nombre": "Embarcadero",
+      "color": "#2f5b33",
+      "nota": ""
+    },
+    "rov_exterior": {
+      "nombre": "Costa de almacenes",
+      "color": "#5b492f",
+      "nota": ""
+    },
+    "rov_herreria": {
+      "nombre": "Herrería",
+      "color": "#5b532f",
+      "nota": ""
+    },
+    "rov_pasarela": {
+      "nombre": "Pasarela de almacenes",
+      "color": "#5b572f",
+      "nota": ""
+    },
+    "rov_posada": {
+      "nombre": "Posada",
+      "color": "#3a5b2f",
+      "nota": ""
+    },
+    "rov_registro": {
+      "nombre": "Registro y encargos",
+      "color": "#2f445b",
+      "nota": ""
+    },
+    "rov_reunion": {
+      "nombre": "Salón de la reunión",
+      "color": "#2f545b",
+      "nota": ""
+    },
+    "rov_salida_trasera": {
+      "nombre": "Calle trasera",
+      "color": "#2f5b55",
+      "nota": ""
+    },
+    "rov_taberna": {
+      "nombre": "Taberna",
+      "color": "#5b2f44",
+      "nota": ""
+    },
+    "rov_tejidos": {
+      "nombre": "Tienda de tejidos",
+      "color": "#2f5b57",
+      "nota": ""
+    },
+    "rov_templo_tierra": {
+      "nombre": "Templo de Tierra",
+      "color": "#5b352f",
+      "nota": ""
+    },
+    "sendero_karmilla": {
+      "nombre": "Sendero del Bosque",
+      "color": "#582f5b",
+      "nota": ""
+    },
+    "sendero_montana": {
+      "nombre": "Cruce de la ladera",
+      "color": "#5b4a2f",
+      "nota": ""
+    },
+    "sendero_rocas_ciudadela": {
+      "nombre": "Sendero de las rocas",
+      "color": "#2f405b",
+      "nota": ""
+    },
+    "slevferia": {
+      "nombre": "Plaza · Slevferia",
+      "color": "#2f5b48",
+      "nota": ""
+    },
+    "slv_alindras": {
+      "nombre": "Sala de Alindras",
+      "color": "#3f2f5b",
+      "nota": ""
+    },
+    "slv_archivo": {
+      "nombre": "Archivo y encargos",
+      "color": "#2f5b41",
+      "nota": ""
+    },
+    "slv_boticaria": {
+      "nombre": "Boticaria",
+      "color": "#585b2f",
+      "nota": ""
+    },
+    "slv_camino": {
+      "nombre": "Camino exterior",
+      "color": "#5b2f49",
+      "nota": ""
+    },
+    "slv_canal": {
+      "nombre": "Canal de los artesanos",
+      "color": "#2f5b4f",
+      "nota": ""
+    },
+    "slv_exterior": {
+      "nombre": "Bosque de la frontera",
+      "color": "#5b2f50",
+      "nota": ""
+    },
+    "slv_mesa_comun": {
+      "nombre": "Mesa común",
+      "color": "#3a2f5b",
+      "nota": ""
+    },
+    "slv_muelle": {
+      "nombre": "Muelle",
+      "color": "#342f5b",
+      "nota": ""
+    },
+    "slv_posada": {
+      "nombre": "Hospedería",
+      "color": "#2f5b54",
+      "nota": ""
+    },
+    "slv_recinto_aire": {
+      "nombre": "Recinto de Aire",
+      "color": "#2f385b",
+      "nota": ""
+    },
+    "slv_taller": {
+      "nombre": "Taller y herrería",
+      "color": "#395b2f",
+      "nota": ""
+    },
+    "sotano_bram": {
+      "nombre": "Sótano de Bram",
+      "color": "#302f5b",
+      "nota": ""
+    },
+    "subsuelo_tramo_1": {
+      "nombre": "Galería subterránea 1",
+      "color": "#2f565b",
+      "nota": ""
+    },
+    "subsuelo_tramo_2": {
+      "nombre": "Galería subterránea 2",
+      "color": "#2f375b",
+      "nota": ""
+    },
+    "subsuelo_tramo_3": {
+      "nombre": "Galería subterránea 3",
+      "color": "#595b2f",
+      "nota": ""
+    },
+    "subsuelo_tramo_4": {
+      "nombre": "Galería subterránea 4",
+      "color": "#5b2f38",
+      "nota": ""
+    },
+    "subsuelo_tramo_5": {
+      "nombre": "Cámara profunda",
+      "color": "#5b522f",
+      "nota": ""
+    },
+    "subsuelo_tramo_6": {
+      "nombre": "Galería minera interior",
+      "color": "#2f375b",
+      "nota": ""
+    },
+    "subsuelo_tramo_7": {
+      "nombre": "Galería minera exterior",
+      "color": "#5b412f",
+      "nota": ""
+    },
+    "taberna_ballenar": {
+      "nombre": "Taberna",
+      "color": "#2f365b",
+      "nota": ""
+    },
+    "taberna_marta": {
+      "nombre": "Posada de Marta",
+      "color": "#2f3c5b",
+      "nota": ""
+    },
+    "templo": {
+      "nombre": "Templo",
+      "color": "#305b2f",
+      "nota": ""
+    },
+    "templo_ballenar": {
+      "nombre": "Templo de Agua",
+      "color": "#2f5a5b",
+      "nota": ""
+    },
+    "templo_refugio": {
+      "nombre": "Templo Refugio",
+      "color": "#3a2f5b",
+      "nota": ""
+    },
+    "wyn_base_celdas": {
+      "nombre": "Celdas de la base",
+      "color": "#5b542f",
+      "nota": ""
+    },
+    "wyn_base_depositos": {
+      "nombre": "Depósitos de la secta",
+      "color": "#2f485b",
+      "nota": ""
+    },
+    "wyn_base_entrada": {
+      "nombre": "Entrada de la base",
+      "color": "#332f5b",
+      "nota": ""
+    },
+    "wyn_base_laboratorio": {
+      "nombre": "Cámara de Morwena",
+      "color": "#5b542f",
+      "nota": ""
+    },
+    "wyn_boticaria": {
+      "nombre": "Boticaria",
+      "color": "#2f5b37",
+      "nota": ""
+    },
+    "wyn_camino": {
+      "nombre": "Camino exterior",
+      "color": "#5b2f45",
+      "nota": ""
+    },
+    "wyn_casa_orin": {
+      "nombre": "Casa de Orin y Marek",
+      "color": "#4f5b2f",
+      "nota": ""
+    },
+    "wyn_exterior": {
+      "nombre": "Costa abierta",
+      "color": "#5b432f",
+      "nota": ""
+    },
+    "wyn_herreria": {
+      "nombre": "Herrería",
+      "color": "#4c5b2f",
+      "nota": ""
+    },
+    "wyn_posada": {
+      "nombre": "Posada",
+      "color": "#5b3f2f",
+      "nota": ""
+    },
+    "wyn_registro": {
+      "nombre": "Registro y encargos",
+      "color": "#5b3a2f",
+      "nota": ""
+    },
+    "wyn_rompeolas": {
+      "nombre": "Rompeolas",
+      "color": "#5b2f31",
+      "nota": ""
+    },
+    "wyn_taberna": {
+      "nombre": "Taberna",
+      "color": "#2f455b",
+      "nota": ""
+    },
+    "wyn_templo": {
+      "nombre": "Templo local",
+      "color": "#5b2f4f",
+      "nota": ""
+    },
+    "wyn_varadero": {
+      "nombre": "Varadero",
+      "color": "#4e2f5b",
+      "nota": ""
+    },
+    "ald_bosque_regreso": {
+      "nombre": "Bosque gris · Regreso",
+      "color": "#525b2f",
+      "nota": ""
+    },
+    "ald_claro_regreso": {
+      "nombre": "Claro de entrenamiento abandonado",
+      "color": "#5b552f",
+      "nota": ""
+    },
+    "ald_habitacion_kael": {
+      "nombre": "Habitación de Kael",
+      "color": "#545b2f",
+      "nota": ""
+    },
+    "ald_huerto_regreso": {
+      "nombre": "Huerto entre malezas",
+      "color": "#2f5b41",
+      "nota": ""
+    }
+  }
+}

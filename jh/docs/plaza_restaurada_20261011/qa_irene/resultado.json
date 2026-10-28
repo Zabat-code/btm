@@ -1,0 +1,21 @@
+{
+  "resultado": "PASS",
+  "capturas": [
+    {
+      "archivo": "dialogo-00.png",
+      "texto": "Veamos tu registro. Los trabajos pendientes de cobro también están aquí.",
+      "alto": 140
+    },
+    {
+      "archivo": "dialogo-01.png",
+      "texto": "Ysolda dejó dos libros en la cueva de la huida. La patrulla mantiene esa entrada cerrada: si aceptas el encargo, te autoriza a investigar. Ella entregará el agradecimiento al recibirlos.",
+      "alto": 140
+    },
+    {
+      "archivo": "dialogo-02.png",
+      "texto": "Para quien huye, perder un libro puede parecer poca cosa frente a perder una casa. Pero Ysolda eligió cargar esos dos. Prefiero que les explique ella por qué quiere recuperarlos. Revisen la cueva y vuelvan con los libros, no con una promesa de buscarlos.",
+      "alto": 149
+    }
+  ],
+  "regreso_nodo": true
+}

@@ -1,0 +1,822 @@
+{
+  "total": {
+    "batallas": 3915,
+    "victorias": 2160,
+    "porcentaje": 55.2,
+    "con_caidos_al_final": 1816,
+    "por_secuaces": 630,
+    "acciones_mediana": 109
+  },
+  "mochilas": {
+    "0": {
+      "batallas": 1305,
+      "victorias": 580,
+      "porcentaje": 44.4,
+      "con_caidos_al_final": 765,
+      "por_secuaces": 182,
+      "acciones_mediana": 92
+    },
+    "10": {
+      "batallas": 1305,
+      "victorias": 713,
+      "porcentaje": 54.6,
+      "con_caidos_al_final": 610,
+      "por_secuaces": 224,
+      "acciones_mediana": 112
+    },
+    "30": {
+      "batallas": 1305,
+      "victorias": 867,
+      "porcentaje": 66.4,
+      "con_caidos_al_final": 441,
+      "por_secuaces": 224,
+      "acciones_mediana": 129
+    }
+  },
+  "rutas": {
+    "centrado_misiones": {
+      "0": {
+        "batallas": 435,
+        "victorias": 46,
+        "porcentaje": 10.6,
+        "con_caidos_al_final": 393,
+        "por_secuaces": 0,
+        "acciones_mediana": 99
+      },
+      "10": {
+        "batallas": 435,
+        "victorias": 69,
+        "porcentaje": 15.9,
+        "con_caidos_al_final": 367,
+        "por_secuaces": 0,
+        "acciones_mediana": 121
+      },
+      "30": {
+        "batallas": 435,
+        "victorias": 120,
+        "porcentaje": 27.6,
+        "con_caidos_al_final": 316,
+        "por_secuaces": 1,
+        "acciones_mediana": 152
+      }
+    },
+    "exploracion_frecuente": {
+      "0": {
+        "batallas": 435,
+        "victorias": 381,
+        "porcentaje": 87.6,
+        "con_caidos_al_final": 79,
+        "por_secuaces": 163,
+        "acciones_mediana": 79
+      },
+      "10": {
+        "batallas": 435,
+        "victorias": 413,
+        "porcentaje": 94.9,
+        "con_caidos_al_final": 32,
+        "por_secuaces": 155,
+        "acciones_mediana": 70
+      },
+      "30": {
+        "batallas": 435,
+        "victorias": 426,
+        "porcentaje": 97.9,
+        "con_caidos_al_final": 9,
+        "por_secuaces": 130,
+        "acciones_mediana": 76
+      }
+    },
+    "exploracion_moderada": {
+      "0": {
+        "batallas": 435,
+        "victorias": 153,
+        "porcentaje": 35.2,
+        "con_caidos_al_final": 293,
+        "por_secuaces": 19,
+        "acciones_mediana": 90
+      },
+      "10": {
+        "batallas": 435,
+        "victorias": 231,
+        "porcentaje": 53.1,
+        "con_caidos_al_final": 211,
+        "por_secuaces": 69,
+        "acciones_mediana": 117
+      },
+      "30": {
+        "batallas": 435,
+        "victorias": 321,
+        "porcentaje": 73.8,
+        "con_caidos_al_final": 116,
+        "por_secuaces": 93,
+        "acciones_mediana": 137
+      }
+    }
+  },
+  "parejas": {
+    "Dorian + Elyra": {
+      "0": {
+        "batallas": 87,
+        "victorias": 17,
+        "porcentaje": 19.5,
+        "con_caidos_al_final": 74,
+        "por_secuaces": 1,
+        "acciones_mediana": 101
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 27,
+        "porcentaje": 31.0,
+        "con_caidos_al_final": 62,
+        "por_secuaces": 4,
+        "acciones_mediana": 128
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 44,
+        "porcentaje": 50.6,
+        "con_caidos_al_final": 43,
+        "por_secuaces": 0,
+        "acciones_mediana": 143
+      }
+    },
+    "Dorian + Sable": {
+      "0": {
+        "batallas": 87,
+        "victorias": 21,
+        "porcentaje": 24.1,
+        "con_caidos_al_final": 75,
+        "por_secuaces": 21,
+        "acciones_mediana": 100
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 22,
+        "porcentaje": 25.3,
+        "con_caidos_al_final": 71,
+        "por_secuaces": 22,
+        "acciones_mediana": 128
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 28,
+        "porcentaje": 32.2,
+        "con_caidos_al_final": 59,
+        "por_secuaces": 28,
+        "acciones_mediana": 151
+      }
+    },
+    "Dorian + Theron": {
+      "0": {
+        "batallas": 87,
+        "victorias": 58,
+        "porcentaje": 66.7,
+        "con_caidos_al_final": 31,
+        "por_secuaces": 0,
+        "acciones_mediana": 58
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 65,
+        "porcentaje": 74.7,
+        "con_caidos_al_final": 23,
+        "por_secuaces": 0,
+        "acciones_mediana": 78
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 70,
+        "porcentaje": 80.5,
+        "con_caidos_al_final": 17,
+        "por_secuaces": 0,
+        "acciones_mediana": 77
+      }
+    },
+    "Dorian + Wren": {
+      "0": {
+        "batallas": 87,
+        "victorias": 36,
+        "porcentaje": 41.4,
+        "con_caidos_al_final": 55,
+        "por_secuaces": 35,
+        "acciones_mediana": 160
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 52,
+        "porcentaje": 59.8,
+        "con_caidos_al_final": 36,
+        "por_secuaces": 49,
+        "acciones_mediana": 203
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 53,
+        "porcentaje": 60.9,
+        "con_caidos_al_final": 35,
+        "por_secuaces": 30,
+        "acciones_mediana": 264
+      }
+    },
+    "Elyra + Sable": {
+      "0": {
+        "batallas": 87,
+        "victorias": 15,
+        "porcentaje": 17.2,
+        "con_caidos_al_final": 76,
+        "por_secuaces": 13,
+        "acciones_mediana": 81
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 24,
+        "porcentaje": 27.6,
+        "con_caidos_al_final": 63,
+        "por_secuaces": 18,
+        "acciones_mediana": 105
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 31,
+        "porcentaje": 35.6,
+        "con_caidos_al_final": 56,
+        "por_secuaces": 17,
+        "acciones_mediana": 139
+      }
+    },
+    "Mira + Dorian": {
+      "0": {
+        "batallas": 87,
+        "victorias": 25,
+        "porcentaje": 28.7,
+        "con_caidos_al_final": 63,
+        "por_secuaces": 25,
+        "acciones_mediana": 146
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 28,
+        "porcentaje": 32.2,
+        "con_caidos_al_final": 62,
+        "por_secuaces": 28,
+        "acciones_mediana": 182
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 43,
+        "porcentaje": 49.4,
+        "con_caidos_al_final": 44,
+        "por_secuaces": 41,
+        "acciones_mediana": 260
+      }
+    },
+    "Mira + Elyra": {
+      "0": {
+        "batallas": 87,
+        "victorias": 38,
+        "porcentaje": 43.7,
+        "con_caidos_al_final": 51,
+        "por_secuaces": 4,
+        "acciones_mediana": 84
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 55,
+        "porcentaje": 63.2,
+        "con_caidos_al_final": 32,
+        "por_secuaces": 0,
+        "acciones_mediana": 68
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 71,
+        "porcentaje": 81.6,
+        "con_caidos_al_final": 16,
+        "por_secuaces": 0,
+        "acciones_mediana": 68
+      }
+    },
+    "Mira + Sable": {
+      "0": {
+        "batallas": 87,
+        "victorias": 24,
+        "porcentaje": 27.6,
+        "con_caidos_al_final": 65,
+        "por_secuaces": 23,
+        "acciones_mediana": 96
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 29,
+        "porcentaje": 33.3,
+        "con_caidos_al_final": 58,
+        "por_secuaces": 22,
+        "acciones_mediana": 128
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 52,
+        "porcentaje": 59.8,
+        "con_caidos_al_final": 35,
+        "por_secuaces": 41,
+        "acciones_mediana": 167
+      }
+    },
+    "Mira + Theron": {
+      "0": {
+        "batallas": 87,
+        "victorias": 78,
+        "porcentaje": 89.7,
+        "con_caidos_al_final": 10,
+        "por_secuaces": 0,
+        "acciones_mediana": 32
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 75,
+        "porcentaje": 86.2,
+        "con_caidos_al_final": 13,
+        "por_secuaces": 0,
+        "acciones_mediana": 33
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 79,
+        "porcentaje": 90.8,
+        "con_caidos_al_final": 8,
+        "por_secuaces": 0,
+        "acciones_mediana": 33
+      }
+    },
+    "Mira + Wren": {
+      "0": {
+        "batallas": 87,
+        "victorias": 35,
+        "porcentaje": 40.2,
+        "con_caidos_al_final": 52,
+        "por_secuaces": 9,
+        "acciones_mediana": 133
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 52,
+        "porcentaje": 59.8,
+        "con_caidos_al_final": 36,
+        "por_secuaces": 8,
+        "acciones_mediana": 166
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 68,
+        "porcentaje": 78.2,
+        "con_caidos_al_final": 19,
+        "por_secuaces": 0,
+        "acciones_mediana": 125
+      }
+    },
+    "Theron + Elyra": {
+      "0": {
+        "batallas": 87,
+        "victorias": 68,
+        "porcentaje": 78.2,
+        "con_caidos_al_final": 22,
+        "por_secuaces": 0,
+        "acciones_mediana": 42
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 79,
+        "porcentaje": 90.8,
+        "con_caidos_al_final": 9,
+        "por_secuaces": 0,
+        "acciones_mediana": 43
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 79,
+        "porcentaje": 90.8,
+        "con_caidos_al_final": 8,
+        "por_secuaces": 0,
+        "acciones_mediana": 43
+      }
+    },
+    "Theron + Sable": {
+      "0": {
+        "batallas": 87,
+        "victorias": 42,
+        "porcentaje": 48.3,
+        "con_caidos_al_final": 49,
+        "por_secuaces": 0,
+        "acciones_mediana": 57
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 41,
+        "porcentaje": 47.1,
+        "con_caidos_al_final": 46,
+        "por_secuaces": 0,
+        "acciones_mediana": 76
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 47,
+        "porcentaje": 54.0,
+        "con_caidos_al_final": 40,
+        "por_secuaces": 0,
+        "acciones_mediana": 96
+      }
+    },
+    "Theron + Wren": {
+      "0": {
+        "batallas": 87,
+        "victorias": 61,
+        "porcentaje": 70.1,
+        "con_caidos_al_final": 28,
+        "por_secuaces": 0,
+        "acciones_mediana": 55
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 69,
+        "porcentaje": 79.3,
+        "con_caidos_al_final": 18,
+        "por_secuaces": 0,
+        "acciones_mediana": 66
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 83,
+        "porcentaje": 95.4,
+        "con_caidos_al_final": 4,
+        "por_secuaces": 0,
+        "acciones_mediana": 66
+      }
+    },
+    "Wren + Elyra": {
+      "0": {
+        "batallas": 87,
+        "victorias": 31,
+        "porcentaje": 35.6,
+        "con_caidos_al_final": 56,
+        "por_secuaces": 20,
+        "acciones_mediana": 142
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 47,
+        "porcentaje": 54.0,
+        "con_caidos_al_final": 42,
+        "por_secuaces": 25,
+        "acciones_mediana": 184
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 60,
+        "porcentaje": 69.0,
+        "con_caidos_al_final": 28,
+        "por_secuaces": 8,
+        "acciones_mediana": 140
+      }
+    },
+    "Wren + Sable": {
+      "0": {
+        "batallas": 87,
+        "victorias": 31,
+        "porcentaje": 35.6,
+        "con_caidos_al_final": 58,
+        "por_secuaces": 31,
+        "acciones_mediana": 140
+      },
+      "10": {
+        "batallas": 87,
+        "victorias": 48,
+        "porcentaje": 55.2,
+        "con_caidos_al_final": 39,
+        "por_secuaces": 48,
+        "acciones_mediana": 172
+      },
+      "30": {
+        "batallas": 87,
+        "victorias": 59,
+        "porcentaje": 67.8,
+        "con_caidos_al_final": 29,
+        "por_secuaces": 59,
+        "acciones_mediana": 229
+      }
+    }
+  },
+  "niveles": {
+    "13": {
+      "0": {
+        "batallas": 30,
+        "victorias": 1,
+        "porcentaje": 3.3,
+        "con_caidos_al_final": 29,
+        "por_secuaces": 0,
+        "acciones_mediana": 101.0
+      },
+      "10": {
+        "batallas": 30,
+        "victorias": 4,
+        "porcentaje": 13.3,
+        "con_caidos_al_final": 26,
+        "por_secuaces": 0,
+        "acciones_mediana": 131.0
+      },
+      "30": {
+        "batallas": 30,
+        "victorias": 7,
+        "porcentaje": 23.3,
+        "con_caidos_al_final": 23,
+        "por_secuaces": 0,
+        "acciones_mediana": 164.5
+      }
+    },
+    "14": {
+      "0": {
+        "batallas": 240,
+        "victorias": 14,
+        "porcentaje": 5.8,
+        "con_caidos_al_final": 227,
+        "por_secuaces": 0,
+        "acciones_mediana": 97.0
+      },
+      "10": {
+        "batallas": 240,
+        "victorias": 23,
+        "porcentaje": 9.6,
+        "con_caidos_al_final": 218,
+        "por_secuaces": 0,
+        "acciones_mediana": 120.0
+      },
+      "30": {
+        "batallas": 240,
+        "victorias": 50,
+        "porcentaje": 20.8,
+        "con_caidos_al_final": 190,
+        "por_secuaces": 0,
+        "acciones_mediana": 152.5
+      }
+    },
+    "15": {
+      "0": {
+        "batallas": 150,
+        "victorias": 27,
+        "porcentaje": 18.0,
+        "con_caidos_al_final": 126,
+        "por_secuaces": 0,
+        "acciones_mediana": 102.0
+      },
+      "10": {
+        "batallas": 150,
+        "victorias": 36,
+        "porcentaje": 24.0,
+        "con_caidos_al_final": 114,
+        "por_secuaces": 0,
+        "acciones_mediana": 121.5
+      },
+      "30": {
+        "batallas": 150,
+        "victorias": 55,
+        "porcentaje": 36.7,
+        "con_caidos_al_final": 96,
+        "por_secuaces": 1,
+        "acciones_mediana": 146.5
+      }
+    },
+    "16": {
+      "0": {
+        "batallas": 60,
+        "victorias": 11,
+        "porcentaje": 18.3,
+        "con_caidos_al_final": 50,
+        "por_secuaces": 0,
+        "acciones_mediana": 97.0
+      },
+      "10": {
+        "batallas": 60,
+        "victorias": 17,
+        "porcentaje": 28.3,
+        "con_caidos_al_final": 45,
+        "por_secuaces": 0,
+        "acciones_mediana": 130.0
+      },
+      "30": {
+        "batallas": 60,
+        "victorias": 27,
+        "porcentaje": 45.0,
+        "con_caidos_al_final": 33,
+        "por_secuaces": 5,
+        "acciones_mediana": 156.5
+      }
+    },
+    "17": {
+      "0": {
+        "batallas": 105,
+        "victorias": 33,
+        "porcentaje": 31.4,
+        "con_caidos_al_final": 76,
+        "por_secuaces": 4,
+        "acciones_mediana": 91
+      },
+      "10": {
+        "batallas": 105,
+        "victorias": 53,
+        "porcentaje": 50.5,
+        "con_caidos_al_final": 55,
+        "por_secuaces": 13,
+        "acciones_mediana": 113
+      },
+      "30": {
+        "batallas": 105,
+        "victorias": 77,
+        "porcentaje": 73.3,
+        "con_caidos_al_final": 29,
+        "por_secuaces": 19,
+        "acciones_mediana": 142
+      }
+    },
+    "18": {
+      "0": {
+        "batallas": 210,
+        "victorias": 68,
+        "porcentaje": 32.4,
+        "con_caidos_al_final": 146,
+        "por_secuaces": 5,
+        "acciones_mediana": 84.0
+      },
+      "10": {
+        "batallas": 210,
+        "victorias": 114,
+        "porcentaje": 54.3,
+        "con_caidos_al_final": 97,
+        "por_secuaces": 40,
+        "acciones_mediana": 116.5
+      },
+      "30": {
+        "batallas": 210,
+        "victorias": 153,
+        "porcentaje": 72.9,
+        "con_caidos_al_final": 58,
+        "por_secuaces": 48,
+        "acciones_mediana": 137.5
+      }
+    },
+    "19": {
+      "0": {
+        "batallas": 105,
+        "victorias": 55,
+        "porcentaje": 52.4,
+        "con_caidos_al_final": 55,
+        "por_secuaces": 12,
+        "acciones_mediana": 99
+      },
+      "10": {
+        "batallas": 105,
+        "victorias": 70,
+        "porcentaje": 66.7,
+        "con_caidos_al_final": 36,
+        "por_secuaces": 21,
+        "acciones_mediana": 119
+      },
+      "30": {
+        "batallas": 105,
+        "victorias": 94,
+        "porcentaje": 89.5,
+        "con_caidos_al_final": 11,
+        "por_secuaces": 30,
+        "acciones_mediana": 112
+      }
+    },
+    "21": {
+      "0": {
+        "batallas": 30,
+        "victorias": 21,
+        "porcentaje": 70.0,
+        "con_caidos_al_final": 10,
+        "por_secuaces": 7,
+        "acciones_mediana": 89.0
+      },
+      "10": {
+        "batallas": 30,
+        "victorias": 26,
+        "porcentaje": 86.7,
+        "con_caidos_al_final": 5,
+        "por_secuaces": 8,
+        "acciones_mediana": 65.5
+      },
+      "30": {
+        "batallas": 30,
+        "victorias": 30,
+        "porcentaje": 100.0,
+        "con_caidos_al_final": 0,
+        "por_secuaces": 7,
+        "acciones_mediana": 68.5
+      }
+    },
+    "22": {
+      "0": {
+        "batallas": 45,
+        "victorias": 36,
+        "porcentaje": 80.0,
+        "con_caidos_al_final": 12,
+        "por_secuaces": 17,
+        "acciones_mediana": 98
+      },
+      "10": {
+        "batallas": 45,
+        "victorias": 42,
+        "porcentaje": 93.3,
+        "con_caidos_al_final": 5,
+        "por_secuaces": 18,
+        "acciones_mediana": 84
+      },
+      "30": {
+        "batallas": 45,
+        "victorias": 44,
+        "porcentaje": 97.8,
+        "con_caidos_al_final": 1,
+        "por_secuaces": 15,
+        "acciones_mediana": 103
+      }
+    },
+    "23": {
+      "0": {
+        "batallas": 105,
+        "victorias": 93,
+        "porcentaje": 88.6,
+        "con_caidos_al_final": 20,
+        "por_secuaces": 41,
+        "acciones_mediana": 89
+      },
+      "10": {
+        "batallas": 105,
+        "victorias": 103,
+        "porcentaje": 98.1,
+        "con_caidos_al_final": 6,
+        "por_secuaces": 42,
+        "acciones_mediana": 71
+      },
+      "30": {
+        "batallas": 105,
+        "victorias": 105,
+        "porcentaje": 100.0,
+        "con_caidos_al_final": 0,
+        "por_secuaces": 32,
+        "acciones_mediana": 77
+      }
+    },
+    "24": {
+      "0": {
+        "batallas": 150,
+        "victorias": 146,
+        "porcentaje": 97.3,
+        "con_caidos_al_final": 13,
+        "por_secuaces": 65,
+        "acciones_mediana": 59.5
+      },
+      "10": {
+        "batallas": 150,
+        "victorias": 150,
+        "porcentaje": 100.0,
+        "con_caidos_al_final": 3,
+        "por_secuaces": 59,
+        "acciones_mediana": 61.0
+      },
+      "30": {
+        "batallas": 150,
+        "victorias": 150,
+        "porcentaje": 100.0,
+        "con_caidos_al_final": 0,
+        "por_secuaces": 48,
+        "acciones_mediana": 63.0
+      }
+    },
+    "25": {
+      "0": {
+        "batallas": 75,
+        "victorias": 75,
+        "porcentaje": 100.0,
+        "con_caidos_al_final": 1,
+        "por_secuaces": 31,
+        "acciones_mediana": 48
+      },
+      "10": {
+        "batallas": 75,
+        "victorias": 75,
+        "porcentaje": 100.0,
+        "con_caidos_al_final": 0,
+        "por_secuaces": 23,
+        "acciones_mediana": 50
+      },
+      "30": {
+        "batallas": 75,
+        "victorias": 75,
+        "porcentaje": 100.0,
+        "con_caidos_al_final": 0,
+        "por_secuaces": 19,
+        "acciones_mediana": 50
+      }
+    }
+  }
+}

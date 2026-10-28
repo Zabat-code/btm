@@ -1,0 +1,46 @@
+BRAVIESTALE · Auditoría de producto · 13 octubre 2026
+Estado de publicación: en curso, consultar ESTADO.txt y RESULTADO_FINAL.json.
+
+CAMBIOS APLICADOS EN JH
+- Conversaciones: lista vertical común para Bram/Miranda; las tres cenas y la salida narrativa de Ysolda cierran sin exigir despedida adicional. Miranda permite volver a hablar o despedirse directamente. Historia de apuestas de Ysolda anidada, sin duplicar tema principal.
+- Compras y recuperación: botica con controles dentro del panel; reutilización de pociones/magia sin cerrar y reabrir mochila; HP actuales, máximos y faltantes visibles antes de seleccionar; MP/coste/stock disponibles. Objetivos inválidos deshabilitados. Se mantiene la pestaña al volver. Lista de magia larga desplazable dentro del panel.
+- Cancelación segura: Return(False) en selectores de combate/combos/casino y defensa frente a booleanos para impedir interpretarlos como elecciones o apuestas de una moneda.
+- Forja inicial: el granjero entrega una madera dura al recuperar su herramienta; tema de recuperación para partidas que ya completaron ese encargo. Conserva recompensa de oro y hierba. Bram explica el origen accesible del material.
+- Cámara: Perrin la entrega una sola vez en la escuela. Reconoce los dibujos y pide fotografías; desde ese momento el bestiario usa las ilustraciones detalladas disponibles sin revelar criaturas no vistas. Arte anterior conservado.
+- Recortes: atlas originales intactos. Corregidas cajas y máscaras runtime de espada, lanza, maza y arco de Kael; ritual de Sable sin partes de otra pose. Hacha/mano limpia conservan la corrección previa.
+
+PRUEBAS Y EVIDENCIA
+- 1333 imágenes decodificadas; cero archivos ilegibles. 142 rectángulos de atlas dentro de sus dimensiones. Esto no certifica anatomía ni calidad artística.
+- Capturas nativas revisadas: seis familias de armas, ocho rituales de personaje y diez pestañas de mochila; botica y recuperación. Matriz de 288 combinaciones actor/elemento/fase renderizada sin excepción, distinta de una inspección visual cuadro a cuadro de cada combinación.
+- Flujos reales en copia aislada: cuatro cierres narrativos, entrega de cámara, bestiario anterior/posterior, dos pociones consecutivas y salida sin consumo; no consumir una poción en salud completa.
+- Demo: asalto al día 30 y hospital en dos variantes Luz/Fuego, guardado final y carga, sin entrada a continuación. Combates abreviados expresamente: verifica flujo, no balance.
+- Lint: JH y candidata revisados. Se retiraron de la demo siete referencias a labels QA excluidos. Permanecen advertencias de prioridad init 1000/1005 e im.Crop obsoleto; no se presentan como errores de ejecución resueltos mediante silencio.
+- Snapshot: SINCRONIZACION.json identifica fuente y copia optimizada por SHA256; FUENTE_POSTERIOR.json comprueba cambios concurrentes posteriores.
+
+AUDIO, CANCIÓN POR CANCIÓN
+CANCIONES.csv enumera las 46 piezas activas con duración, pico y RMS; audio_senales.json contiene ventanas de diez segundos y prueba final/inicio de cada archivo completo. No se limitaron al inicio. Las 46 se decodificaron completas sin errores, valores no finitos ni incidencias del umbral de unión. Otros 125 archivos de audio también decodificados completos sin errores.
+Las 14 partituras V3 pasan sus verificaciones completas de tempo, compás, rejilla temporal, duración de pistas/notas, marcadores de sección y coherencia armónica/bajo. Evidencia: audio_partituras.json.
+Límite importante: NO se realizó escucha subjetiva de las 46 canciones en este entorno. Para las 32 anteriores no se localizaron partituras equivalentes; se evaluó la señal, no sus decisiones de composición. No se modificaron ni sobrescribieron grabaciones por un resultado automático PASS.
+
+ARTE Y CRITERIO COMERCIAL
+Se revisaron visualmente hojas de contacto de 287 fondos y 107 sprites de enemigos. HALLAZGOS_ARTE.txt concreta deuda artística: composición nocturna de plaza de Aldenbrock, diferenciación regional insuficiente en parte de Extenia/Quazelia y sprites antiguos de continuación con fondos residuales o representación incorrecta. No se regeneraron fondos aprobados ni se borraron variantes.
+Esta entrega mejora una DEMO. No certifica que toda la campaña esté lista para venta ni que no existan otros errores. Hace falta revisión artística de esos hallazgos, escucha completa y playtest humano del balance, además de ejecución en equipos Windows/Android físicos.
+
+REFERENCIAS ERGONÓMICAS CONSULTADAS
+Manual de Final Fantasy IV The Complete Collection (documento del editor, copia consultada): https://manuals.plus/m/e3646c63e0d3afc9d86d1be7e3c1201a69263a60bf98212e5cc2e5c84366456f
+Guías oficiales de navegación/equipamiento: https://na.finalfantasyxiv.com/game_manual/operation/ y https://na.finalfantasyxiv.com/uiguide/equipment/
+Aplicación concreta: cantidades de compra visibles y repetibles, HP/MP/coste antes de confirmar y retorno claro al nivel anterior. Se conserva la identidad gráfica del juego.
+
+CONSERVACIÓN Y ALCANCE
+Trabajo principal en JH, distribución aislada demo-auditoria-v017 en disco amplio. Arte y audio originales conservados; previos de scripts/metadatos en antes/. No se sobrescriben demos públicas anteriores. F10/QA fuera de distribución, corte en hospital y firma/espacio de guardado previos conservados. No se ha declarado terminado el goal anterior pausado del gestor.
+
+La versión visible de JH se actualizó de0.1.3 a0.1.7 para que los reportes de errores identifiquen esta revisión. La distribución ya usa0.1.7; espacios de guardado sin cambio.
+
+Interfaz web: la pantalla inicial de descarga conserva el presplash genérico de RenPy. Es funcional, pero debe sustituirse por una portada propia antes de considerar terminada la identidad comercial; se registra como deuda visual sin cambiar el motor durante la comprobación final.
+
+PUBLICACIÓN COMPLETADA
+Demo0.1.7: https://github.com/Zabat-code/Braviestale-demo/releases/tag/v0.1.7
+Página: https://zabat-code.github.io/Braviestale-demo/
+Tamaños: Windows434.7MB, Linux428.1MB, APK459.6MB, WebZIP423.8MB. Cuatro paquetes/648recursos/161scripts verificados. FirmaAPK idéntica a016. Los nueve digests de GitHub coinciden; rangos de inicio/final descargados coinciden y no hay404 en las descargas.
+Chromium público: nueve pasos funcionales PASS, incluidos nueva partida/forja/guardar/cargar y 26partesSHA256. Evidencia qa/pagina-publica/RESULTADO.json. La primera espera agotó el plazo mientras descargaba; la siguiente continuó desde parte24. Una captura superó30s; con más margen el recorrido terminó. Este navegador usó SwiftShader y prioridadbaja; no certificar fluidez en equipos reales.
+Accesos del escritorio: Braviestale-demo-0.1.7 y Braviestale-Auditoria-20261013. Recursos y paquetes anteriores conservados.

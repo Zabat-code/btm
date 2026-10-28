@@ -1,0 +1,12 @@
+{
+  "mapas": 18,
+  "nodos": 190,
+  "personajes": 93,
+  "escenas": 76,
+  "png_verificados": 359,
+  "regeneracion_sin_cambios": "PASS",
+  "transparencia_personajes": "PASS",
+  "peso_mb": 8.64,
+  "morwena_humo": false,
+  "prefijos_sin_colisiones": "PASS"
+}

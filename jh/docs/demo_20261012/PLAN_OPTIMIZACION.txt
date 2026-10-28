@@ -1,0 +1,10 @@
+DEMO 0.1.5 · CORTE HOSPITAL · WINDOWS/LINUX/APK/WEB
+
+Copia en disco grande y acceso compatible en escritorio. JH/maestros/demos anteriores conservados.
+Sistemas recientes y dependencias compartidas conservados; herramientas de autor/QA excluidas.
+Base de cobertura: manifiesto demo014, actualizado con rutas/arte/combate recientes y referencias dinámicas (poses, armas, rituales, estados, combos, metadatos).
+Arte nuevo de ciudades/avión y galerías/masters excluidos: pendientes de revisión, ajenos al recorrido. Fauna de otros continentes sin arte en la edición.
+BG WebP Q96 máximo1440x810; ilustraciones puente Q98 resolución original; personajes/expresiones resolución original y compresión sin pérdida; poses de combate/enemigos máximo1024 preservando alfa y formato sin pérdida después de reducir. Atlas y coordenadas intactos. Validar SSIM a tamaño de presentación y revisar valores menores.
+Audio ya OGG: conservar muestras/versiones exactas, lluvia/gotera y V3 de cueva/dragón. Otros V3 posteriores al hospital excluidos en esta edición.
+Motor oficial por plataforma, sin mutilar runtime. APK firmado con identidad previa; claves fuera de paquetes. Web progresivo y prueba real en navegador.
+Verificaciones: arranque, NPCs/diálogos, rutas/magia/combos/armas/ladrones, cierre dos variantes del hospital y cargar final, integridad/correspondencia de recursos en cuatro plataformas. Windows/teléfono físicos si no disponibles quedan declarados pendientes, sin fingir ejecución nativa.

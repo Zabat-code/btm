@@ -10,7 +10,7 @@ translate english strings:
     new "CRITICAL"
 
     old "Las raíces se alzan: prepara magia de Tierra."
-    new "The roots rise: prepares Earth magic."
+    new "The roots rise: Earth magic is coming."
 
     old "a un catálogo que solo tiene"
     new "to a catalog that only has"
@@ -142,7 +142,7 @@ translate english strings:
     new ". Need to return to the cabin to free the companion."
 
     old ". La elección de Don es independiente."
-    new ". Don's choice is independent."
+    new ". Your choice of Gift is independent."
 
     old ". La pieza está en la mochila."
     new ". The piece is in the backpack."
@@ -322,16 +322,16 @@ translate english strings:
     new "I accept to steal the book"
 
     old "Acepto. Tú coordinas; yo aviso cuando una decisión contradiga evidencia básica."
-    new "I accept. You coordinate; I'll warn you when a decision contradicts basic evidence."
+    new "I accept. You coordinate; I'll flag when a decision contradicts basic evidence."
 
     old "Acero Incandescente aumenta la fuerza del grupo."
-    new "Blazing Steel increases the group's strength."
+    new "Acero Incandescente aumenta la fuerza del grupo."
 
     old "Acero y Magia: Kael causa %d y Theron %d de daño neto. Un turno de ambos."
-    new "Steel and Magic: Kael deals %d and Theron %d net damage. One turn for both."
+    new "Acero y Magia: Kael inflige %d y Theron %d de daño neto. Un turno para ambos."
 
     old "Acertaste. Ganaste cinco monedas. La revancha no es obligatoria, aunque mi orgullo opine distinto."
-    new "You guessed right. You won five coins. A rematch isn't mandatory, though my pride disagrees."
+    new "Le atinaste. Ganaste cinco monedas. La revancha no es obligatoria, aunque mi orgullo diga lo contrario."
 
     old "Acompaña a Rebeca al muelle y entrega las flores."
     new "Accompany Rebeca to the dock and deliver the flowers."
@@ -360,8 +360,8 @@ translate english strings:
     old "Acuerdan encontrarse en el gremio y proponen un duelo amistoso en el Coliseo. Ninguno exige ganarlo para seguir ayudando."
     new "They agree to meet at the guild and propose a friendly duel in the Coliseum. Neither demands winning it to keep helping."
 
-    old "Acuerdan un lugar seguro para practicar y un aprendizaje que no incluya pacientes. La respuesta aún es torpe; Azucena ya no guarda el cuenco al oír pasos."
-    new "They agree on a safe place to practice and an apprenticeship that doesn't include patients. The response is still clumsy; Azucena no longer puts away the bowl when she hears footsteps."
+    old "Acuerdan un lugar seguro para practicar y un aprendizaje que no incluya pacientes. La respuesta aún es torpe; Clivia ya no guarda el cuenco al oír pasos."
+    new "They agree on a safe place to practice and an apprenticeship that doesn't include patients. The response is still clumsy; Clivia no longer puts away the bowl when she hears footsteps."
 
     old "Adaptación"
     new "Adaptation"
@@ -421,10 +421,10 @@ translate english strings:
     new "Oh."
 
     old "Ah. Perdona. Theron. Cuando encuentre dónde está el error, podré conversar sin responderle al libro en vez de a ti."
-    new "Oh. Sorry. Theron. Once I find where the error is, I'll be able to converse without answering the book instead of you."
+    new "Oh. Perdón, Theron. Cuando encuentre dónde está el error, podré conversar sin responderle al libro en vez de a ti."
 
     old "Ahora entiendo por qué nadie se detiene a descansar por aquí."
-    new "Now I understand why nobody stops to rest here."
+    new "Now I see why no one stops to rest around here."
 
     old "Ahora la necesitas más tú."
     new "Now you need it more."
@@ -519,8 +519,8 @@ translate english strings:
     old "Al día siguiente llegó otra carta: renunciar o despedirme del antídoto."
     new "The next day another letter arrived: resign or say goodbye to the antidote."
 
-    old "Al golpear, la carne dañada vuelve a cerrarse. El hielo de Azucena arrastra nuestra energía: sus ataques físicos absorben vida y su magia roba PM."
-    new "When struck, the damaged flesh closes again. Azucena's ice drains our energy: her physical attacks absorb life and her magic steals MP."
+    old "Al golpear, la carne dañada vuelve a cerrarse. El hielo de Clivia arrastra nuestra energía: sus ataques físicos absorben vida y su magia roba PM."
+    new "When struck, the damaged flesh closes again. Clivia's ice drains our energy: her physical attacks absorb life and her magic steals MP."
 
     old "Al oír las alarmas, el rey ordena soltar al rehén. La banda huye hacia su barco oculto."
     new "Upon hearing the alarms, the king orders the hostage released. The band flees toward their hidden ship."
@@ -574,10 +574,10 @@ translate english strings:
     new "Aldric gave me +1 Intellect for passing his birthday exam."
 
     old "Aldric me felicitó y me invitó a demostrar que estoy preparado para elegir un Don. Tomás también hará el examen."
-    new "Aldric congratulated me and invited me to show that I am ready to choose a Don. Tomás will take the exam too."
+    new "Aldric congratulated me and invited me to show that I am ready to choose a Gift. Tomás will take the exam too."
 
     old "Aldric puede transmitirme el Don de Agua. Quiere comprobar que sé prepararme y administrar recursos antes de entregármelo."
-    new "Aldric can pass the Water Don to me. He wants to check that I am prepared and can manage resources before giving it to me."
+    new "Aldric can pass the Water Gift to me. He wants to check that I am prepared and can manage resources before giving it to me."
 
     old "Aldric retira unos apuntes de la mesa y Miranda sirve un guiso. Mira intenta esconder una hoja corregida bajo el mantel."
     new "Aldric removes some notes from the table and Miranda serves a stew. Mira tries to hide a corrected sheet under the tablecloth."
@@ -763,7 +763,7 @@ translate english strings:
     new "Hector's Notes: weapons with different bonuses; choose by style and check the opponent's defense, not just appearance."
 
     old "Apuntes de Lia: revisar recursos y compañía antes de explorar; un Don no sustituye la prudencia ni determina el valor de una persona."
-    new "Lia's Notes: check resources and company before exploring; a Don does not replace prudence nor determine a person's worth."
+    new "Lia's Notes: check resources and company before exploring; a Gift does not replace prudence nor determine a person's worth."
 
     old "Apuntes de Mira: revisar HP y PM de cada aliado; curar fuera de combate cuando haga falta; la salud gastada no se recupera automáticamente entre peleas."
     new "Mira's Notes: check each ally's HP and MP; heal out of combat when needed; spent health does not automatically recover between fights."
@@ -772,7 +772,7 @@ translate english strings:
     new "Nadia's Notes: loot can be used for recipes or sold; check required materials and coins before selling. Stolen belongings are returned to their owners."
 
     old "Apuntes del examen: Bram explicó los seis Dones, los Antiguos, su transmisión única y la Fuerza para el ataque físico."
-    new "Exam Notes: Bram explained the six Dons, the Ancients, their single transmission, and the Strength for physical attacks."
+    new "Exam Notes: Bram explained the six Gifts, the Ancients, their single transmission, and the Strength for physical attacks."
 
     old "Apuntes del examen: Redia; tránsito del alma; un compañero caído necesita reanimación, no una poción corriente."
     new "Exam Notes: Redia; the passage of the soul; a fallen companion needs revival, not a common potion."
@@ -784,7 +784,7 @@ translate english strings:
     new "Exam Notes: potion = 30% of max HP (min 30); dupoion = double healing and double price, only apothecaries; tonic = 25% of max MP (min 20); antidote treats poison, burn, bleeding, blindness, and dirt in combat; stimulant = 1 PV; battery requires your own defibrillator or Wren on the team and recovers like a potion; MP/MP are magic points."
 
     old "Apuntes del forastero: los Dones no deciden la moral del portador; elementos y estados no forman una rueda automática de daño; observar anulaciones y absorciones."
-    new "Foreigner's Notes: Dons do not decide the bearer's morality; elements and states do not form an automatic damage wheel; observe cancellations and absorptions."
+    new "Foreigner's Notes: Gifts do not decide the bearer's morality; elements and states do not form an automatic damage wheel; observe cancellations and absorptions."
 
     old "Apuntes del granjero: pedir ayuda contra el lobo grande es válido; volver con quien dio el encargo para cerrar la misión y recibir su recompensa."
     new "Farmer's Notes: asking for help against the big wolf is valid; return to the one who gave the order to close the mission and receive the reward."
@@ -793,7 +793,7 @@ translate english strings:
     new "Here you accept an escort, not a hunt. Don't confuse suspicion with proof."
 
     old "Aquí aparecerán las reglas básicas de exploración, combate, objetos y Dones."
-    new "The basic rules of exploration, combat, items, and Dons will appear here."
+    new "The basic rules of exploration, combat, items, and Gifts will appear here."
 
     old "Aquí estaba la entrada."
     new "Here was the entrance."
@@ -820,7 +820,7 @@ translate english strings:
     new "Here they use prop weapons. I want acting, not magic or injuries. If it looks like you're going to fall, I stop the rehearsal."
 
     old "Aquí tienes tus [_retiradas] baterías."
-    new "Here are your [_withdrawn] batteries."
+    new "Here are your [_retiradas] batteries."
 
     old "Aquí tienes. Eso no arregla una mala noche, pero ayuda."
     new "Here you go. That doesn't fix a bad night, but it helps."
@@ -963,23 +963,23 @@ translate english strings:
     old "Ayudé a Mira con la botica. El frasco azul sigue siendo una pésima idea."
     new "I helped Mira with the apothecary. The blue vial is still a terrible idea."
 
-    old "Azucena concentra hielo. El siguiente turno puede defenderse o interrumpirse."
-    new "Azucena concentrates ice. The next turn can defend itself or be interrupted."
+    old "Clivia concentra hielo. El siguiente turno puede defenderse o interrumpirse."
+    new "Clivia concentrates ice. The next turn can defend itself or be interrupted."
 
-    old "Azucena cubre un cuenco congelado cuando oye pasos. No hay pacientes en la mesa."
-    new "Azucena covers a frozen bowl when she hears footsteps. There are no patients at the table."
+    old "Clivia cubre un cuenco congelado cuando oye pasos. No hay pacientes en la mesa."
+    new "Clivia covers a frozen bowl when she hears footsteps. There are no patients at the table."
 
-    old "Azucena dirige el hielo hacia un blanco vacío y conserva una forma fina entre los dedos."
-    new "Azucena directs the ice toward an empty target and keeps a fine shape between her fingers."
+    old "Clivia dirige el hielo hacia un blanco vacío y conserva una forma fina entre los dedos."
+    new "Clivia directs the ice toward an empty target and keeps a fine shape between her fingers."
 
-    old "Azucena habló con su familia y practica abiertamente su don de Agua mediante hielo."
-    new "Azucena spoke with her family and openly practices her Water gift through ice."
+    old "Clivia habló con su familia y practica abiertamente su don de Agua mediante hielo."
+    new "Clivia spoke with her family and openly practices her Water gift through ice."
 
-    old "Azucena necesita reconocer su capacidad y hablar por sí misma."
-    new "Azucena needs to recognize her ability and speak for herself."
+    old "Clivia necesita reconocer su capacidad y hablar por sí misma."
+    new "Clivia needs to recognize her ability and speak for herself."
 
-    old "Azucena quiere explicar algo. Prefiero que lo escuchen de ella."
-    new "Azucena wants to explain something. I prefer they hear it from her."
+    old "Clivia quiere explicar algo. Prefiero que lo escuchen de ella."
+    new "Clivia wants to explain something. I prefer they hear it from her."
 
     old "Años después, Elyra sigue buscando aventuras. Ahora también regresa."
     new "Years later, Elyra still seeks adventures. Now she also returns."
@@ -1059,8 +1059,8 @@ translate english strings:
     old "Bautista pidió que paráramos cuando faltó una persona para recibirlas."
     new "Bautista asked us to stop when one person was short to receive them."
 
-    old "Bautista protege la preparación de Azucena. Se puede cambiar de objetivo."
-    new "Bautista protects Azucena's preparation. The target can be changed."
+    old "Bautista protege la preparación de Clivia. Se puede cambiar de objetivo."
+    new "Bautista protects Clivia's preparation. The target can be changed."
 
     old "Bautista retomó tareas con Anselmo y acepta ayuda. Su miedo no quedó borrado por una conversación."
     new "Bautista resumed tasks with Anselmo and accepts help. Their fear was not erased by a conversation."
@@ -1672,7 +1672,7 @@ translate english strings:
     new "Buy specific weapons for the group"
 
     old "Comprar armas para el grupo"
-    new "You signed a piece from Lumensia. We keep your score in the archive. First we'll clarify what happened to you; then we'll decide whether to postpone the presentation."
+    new "Buy weapons for the party"
 
     old "Comprar batería ([_pb] oro)"
     new "Buy battery ([_pb] gold)"
@@ -1771,7 +1771,7 @@ translate english strings:
     new "We obtained the Alraune essence and Wren prepared the medicine for Ralf."
 
     old "Conseguir uniformes de la guardia"
-    new "When I saw him unresponsive, I got scared. That doesn't fix what I did. I should never have reached that point."
+    new "Obtain guard uniforms"
 
     old "Conseguí el quinto goblin antes que Dorian. Cuando regresé, él llevaba cuatro."
     new "I got the fifth goblin before Dorian. When I returned, he had four."
@@ -1828,7 +1828,7 @@ translate english strings:
     new "Copying is easy until you find two different versions of the same date. That's where the real work begins."
 
     old "Correcto."
-    new "Dorian..."
+    new "Correct."
 
     old "Corregí el giro antes de poder calcularlo. No sé cómo sentirme al respecto."
     new "I corrected the turn before I could calculate it. I don't know how to feel about it."
@@ -1891,7 +1891,7 @@ translate english strings:
     new "Crossroads of research and war. She doesn't back down, but you can't see the fatigue on her."
 
     old "Cruz"
-    new "You again? Are you also going to sing under my wife's window?"
+    new "Tails"
 
     old "Cruzamos el camino exterior sin encontrar otra manada. Las puertas de la ciudad ya están cerca."
     new "We cross the outer road without finding another pack. The city gates are close now."
@@ -1942,7 +1942,7 @@ translate english strings:
     new "When I arrived at the orphanage I had lost everything I knew how to call home. The owner saved me a seat at the table."
 
     old "Cuando lo vi sin responder, me asusté. Eso no arregla lo que hice. Nunca debí llegar a ese punto."
-    new "Also arguing. Theron excels particularly in that discipline."
+    new "When I saw him unresponsive, I panicked. That doesn't undo what I did. I should never have let it reach that point."
 
     old "Cuando me adoptaron, apostó que yo lloraría primero. Nunca tuvimos ganas de comprobar quién ganó."
     new "When I was adopted, he bet I would cry first. We never felt like checking who won."
@@ -2524,7 +2524,7 @@ translate english strings:
     new "Dorian drops the axe and runs after them. The troll lunges after him, shaking wood chips from its head."
 
     old "Dorian abre el mapa antes de recoger su equipo. Marca una salida y un punto donde detenerse."
-    new "Karmilla. Someone here was with my sister."
+    new "Dorian opens the map before gathering his equipment. He marks an exit and a stopping point."
 
     old "Dorian acepta apoyarse en tu hombro. Marta te entrega un vaso de agua antes de dejaros salir."
     new "Dorian agrees to lean on your shoulder. Marta hands you a glass of water before letting you both leave."
@@ -2569,7 +2569,7 @@ translate english strings:
     new "Dorian comes in with two spoons and a very satisfied expression."
 
     old "Dorian espera a que el oficial se aleje antes de sonreír abiertamente."
-    new "They wait for night near the library. Sable asks the other companion, if he accompanies them, to keep watch outside."
+    new "Dorian waits for the officer to leave before smiling openly."
 
     old "Dorian está apoyado contra una roca, vendado de manera horrible con un trozo de su propia camisa."
     new "Dorian is leaning against a rock, horribly bandaged with a piece of his own shirt."
@@ -2683,7 +2683,7 @@ translate english strings:
     new "Dorian · Visit him during his training"
 
     old "Dorian..."
-    new "The faithful have left the hall. There's something among the papers."
+    new "Dorian..."
 
     old "Dormir cuesta 1 moneda."
     new "Sleeping costs 1 coin."
@@ -2707,7 +2707,7 @@ translate english strings:
     new "Two crows land beside Karmilla. Their wings spread open as she takes a step toward you."
 
     old "Dos esquinas."
-    new "The best thing is I no longer have to look to see if someone's following me."
+    new "Two corners."
 
     old "Dos fieles reconocen las bolsas de curación y cierran el paso. Otro observa la salida de la pasarela."
     new "Two worshipers recognize the healing pouches and block the way. Another watches the walkway exit."
@@ -2782,7 +2782,7 @@ translate english strings:
     new "For a moment, Mira doesn't know what to do with her hands. Then someone applauds, and the rest follow."
 
     old "Durante un tiempo sigue ligada por personas, promesas, lugares u objetos."
-    new "Continue journey"
+    new "For a time, it remains bound to people, promises, places, or objects."
 
     old "Durante unos segundos ninguno tiene una respuesta buena para eso."
     new "For a few seconds no one has a good answer to that."
@@ -3010,7 +3010,7 @@ translate english strings:
     new "The diary is encoded. According to my sources, the codex is in an abandoned house in these ruins."
 
     old "El dios contenido reconoce tu Don. Obtienes la invocación y [_especial_ganada]."
-    new "The contained god recognizes your Gift. You obtain the invocation and [_special_won]."
+    new "The contained god recognizes your Gift. You obtain the invocation and [_especial_ganada]."
 
     old "El director corta el ensayo antes de la caída."
     new "The director cuts rehearsal before the fall."
@@ -3043,7 +3043,7 @@ translate english strings:
     new "The owner sets the glass on the table and takes a while to answer."
 
     old "El día [bardo_fecha_concierto]. Cuando llegasteis me faltaban dos días. Occam conservó la partitura que había prometido tocar."
-    new "The day [bard_concert_date]. When you arrived, I had two days left. Occam kept the score he had promised to play."
+    new "The day [bardo_fecha_concierto]. When you arrived, I had two days left. Occam kept the score he had promised to play."
 
     old "El ejemplar más grande de la manada que invadió los cultivos. Es más resistente que los otros lobos y dirige sus ataques."
     new "The largest specimen of the pack that invaded the crops. It is more resistant than the other wolves and directs their attacks."
@@ -3103,7 +3103,7 @@ translate english strings:
     new "The stranger has already left."
 
     old "El grande no huye con los demás. Mira dónde pisas: entre las raíces ni siquiera yo puedo correr con un hacha."
-    new "citadel_dock"
+    new "The big one isn't fleeing with the others. Watch your step: even I can't run with an axe among those roots."
 
     old "El granjero agradeció que devolviera la herramienta de Bram."
     new "The farmer thanked them for returning Bram's tool."
@@ -3232,7 +3232,7 @@ translate english strings:
     new "The smoke disperses before reaching another host. The voice fades out."
 
     old "El laboratorio empieza a derrumbarse. El grupo corre hacia la salida."
-    new "I want to be with you"
+    new "The laboratory begins to collapse. The party runs for the exit."
 
     old "El laboratorio empieza al otro lado. Hasta entrar en la sala del contenedor puedes regresar al avión."
     new "The laboratory starts on the other side. Until you enter the container room you can return to the airship."
@@ -3307,7 +3307,7 @@ translate english strings:
     new "The engine doesn't store energy. It attracts it and regulates it. I confused container with valve."
 
     old "El mundo siguió adelante, pero todavía quedan cosas por resolver."
-    new "In the last stretch, an enormous wolf stands in front of the gates. Its eyes follow the merchant's bags."
+    new "The world moved on, but there are still things to resolve."
 
     old "El nieto de Hernes reconoce a Elyra y le entrega una carta guardada durante años."
     new "Hernes's grandson recognizes Elyra and hands her a letter kept for years."
@@ -3400,7 +3400,7 @@ translate english strings:
     new "The revival item is used on a fallen character."
 
     old "El reencuentro con Marek es incómodo y breve. En casa, Orin menciona a Geras sin querer."
-    new "Talk it over calmly before saying goodbye"
+    new "The reunion with Marek is brief and awkward. At home, Orin mentions Geras without meaning to."
 
     old "El refugio atiende a quienes llegan con lo puesto. Ella puede decidir qué herida tratar primero, pero no puede repartir un frasco que no tiene. Cinco pociones son cinco tratamientos disponibles; por eso la cantidad importa."
     new "The shelter serves those who arrive with nothing. She can decide which wound to treat first, but she can't hand out a vial she doesn't have. Five potions mean five treatments available; that's why the quantity matters."
@@ -3412,7 +3412,7 @@ translate english strings:
     new "The stolen ledger contains who commissioned each job and what payment was compromised. Without it, a lost receipt can turn someone's wages into a dispute. I don't want the adventurers or those who requested help to have to pay for that mess."
 
     old "El registro robado volvió al gremio. Irene recuperó las solicitudes y los pagos pendientes y entregó la recompensa."
-    new "The stolen ledger was returned to the guild. Irene recovered the requests and pending payments and turned over ..."
+    new "The stolen record returned to the guild. Irene recovered the requests and outstanding payments and delivered the reward."
 
     old "El registro señala la pasarela, al sur del camino exterior."
     new "Listen to him first and come back later"
@@ -3436,7 +3436,7 @@ translate english strings:
     new "The king blocks the exit. Return to the cabin watchman to confront him."
 
     old "El rey cumplió el intercambio, pero mintió sobre su causa. Dejamos la banda atrás. Si logra partir, tendremos que reconocer su barco cuando vuelva a cruzarse con nosotros."
-    new "The king completed the exchange, but lied about his cause. We left the gang behind. If he manages to leave, ..."
+    new "The king honored the exchange, but lied about his cause. We left the gang behind. If he manages to sail, we'll need to recognize his ship when our paths cross again."
 
     old "El rey está esperando. Digan la clave y bajen: la mesa tiene sitio."
     new "The king is waiting. Say the password and come down: there's room at the table."
@@ -3460,13 +3460,13 @@ translate english strings:
     new "The priest clenches his jaw."
 
     old "El sacerdote termina el ritual y baja la mirada."
-    new "There are empty bandages and overturned benches. When lifting the board of a lectern, a folded coastal map appears."
+    new "The priest finishes the ritual and lowers his gaze."
 
     old "El salón ha sido evacuado. Hay que seguir el traslado."
     new "The hall has been evacuated. The transfer must be followed."
 
     old "El sello está entero y las últimas páginas todavía se leen. Con esto puedo comprobar los pagos pendientes sin pedirle a cada persona que demuestre otra vez lo que hizo."
-    new "The seal is intact and the last pages are still legible. With this I can verify the pending payments."
+    new "The seal is intact, and the last pages are still legible. With this, I can verify pending payments without asking everyone to prove their work again."
 
     old "El sendero termina en un mirador sobre el valle, con la costa a lo lejos. Entre piedras protegidas del viento crecen las flores que Rebeca describió."
     new "The trail ends at an overlook above the valley, with the coast in the distance. Among wind-protected stones grow the flowers Rebeca described."
@@ -3481,7 +3481,7 @@ translate english strings:
     new "The empty site"
 
     old "El soldado advirtió que varios goblins están robando objetos en los huertos y el Bosque Gris. Devolverlos puede ayudar a los vecinos."
-    new "The soldier warned that several goblins are stealing items in the orchards and the Gray Forest. Return them ..."
+    new "The soldier warned that goblins are stealing belongings in the orchards and Gray Forest. Returning them may help the villagers."
 
     old "El soldado dice que los goblins están metiéndose en los huertos y llevándose cualquier cosa que encuentran."
     new "The soldier says goblins are getting into the orchards and taking anything they find."
@@ -3616,7 +3616,7 @@ translate english strings:
     new "Elric folds the letter exactly along the same creases as before."
 
     old "Elric las usa para marcar los ramos que prepara para la iglesia."
-    new "What do you want to ask?"
+    new "Elric uses them to mark the bouquets he prepares for the church."
 
     old "Elric lo estuvo buscando para mí. Nunca apareció... Lo echo de menos."
     new "Elric was looking for him for me. He never showed up... I miss him."
@@ -3694,10 +3694,10 @@ translate english strings:
     new "A meeting is announced in Rovena. Find out where they're taking the kidnapped. If you find them, we'll organize aid for the Citadel."
 
     old "En bandadas de tres, sus ráfagas de aire nos debilitan. Cada ráfaga consume PM: después se limitan a picotear. Conviene concentrar los ataques para reducir la bandada."
-    new "In swarms of three, her air blasts weaken us. Each blast consumes MP: after that they limit themselves to ..."
+    new "In flocks of three, their gusts weaken us. Each gust costs MP; afterward, they can only peck. Focus attacks to thin the flock."
 
     old "En casa de Dorian"
-    new "I saved a bag of supplies. In case you came. Don't make it a conversation. The terms are the same."
+    new "At Dorian's house"
 
     old "En casa de Elyra, Wren abre una alacena buscando dos tazas iguales."
     new "At Elyra's house, Wren opens a cupboard looking for two matching cups."
@@ -3754,7 +3754,7 @@ translate english strings:
     new "In the temple, the attendant finishes the ritual and lowers his hands."
 
     old "En el último tramo, un lobo enorme se interpone ante las puertas. Sus ojos siguen las bolsas del mercader."
-    new "Beat Gorrak twice. Then you and I can measure ourselves."
+    new "On the final stretch, an enormous wolf blocks the gates. Its eyes follow the merchant's bags."
 
     old "En ese cajón. Mi padre la guardaba junto a las cosas que pensaba arreglar el fin de semana."
     new "In that drawer. My father kept it with the things he planned to fix on the weekend."
@@ -3814,7 +3814,7 @@ translate english strings:
     new "In a drawer there are diaries written in different hands. The dates continue from one body to the next."
 
     old "En una batalla cada participante actúa cuando le llega el turno. El panel ORDEN muestra quién actúa después. Elige una acción y, si te lo pide, un objetivo. Objetivo significa la persona o criatura sobre la que se aplica: un enemigo para atacar, un aliado para curar. Comprueba los nombres y las barras de salud antes de confirmar."
-    new "In a battle, each participant acts when their turn comes. The ORDER panel shows who acts ..."
+    new "In battle, each participant acts when their turn arrives. The ORDER panel shows who acts next. Choose an action and, if prompted, a target. A target is the person or creature affected: an enemy to attack, an ally to heal. Check names and health bars before confirming."
 
     old "En una habitación vacía prende un pequeño fuego. Cuando el humo llega al corredor, avisan para evacuar y apagarlo."
     new "In an empty room they light a small fire. When the smoke reaches the corridor, they alert everyone to evacuate and put it out."
@@ -3832,16 +3832,16 @@ translate english strings:
     new "Special assignment: defeat the Armored Cyclops at the bottom of the north quarry."
 
     old "Encontramos a Dorian vivo en la cueva de Adela, vencimos al troll que bloqueaba la salida y lo acompañamos a Ciudadela."
-    new "We found Dorian alive in Adela's cave, we defeated the troll that was blocking the exit and accompanied him ..."
+    new "We found Dorian alive in Adela's cave, defeated the troll blocking the exit, and accompanied him to Ciudadela."
 
     old "Encontramos el acceso en la cabaña abandonada por la banda. Podemos usarla como refugio; no tenemos su barco."
-    new "We found the access in the cabin abandoned by the gang. We can use it as a shelter; we don't have ..."
+    new "We found the entrance in the cabin the gang abandoned. We can use it as shelter; we don't have their ship."
 
     old "Encontramos rastros de aldeanos en la cueva. Quizá consiguieron escapar por otra ruta."
     new "We found traces of villagers in the cave. Perhaps they managed to escape through another route."
 
     old "Encontré a Ren en Extenia, trabajando con la caravana. Su acusación fue retirada; su testimonio sobre el detenido del sótano sigue sin aclararse."
-    new "I found Ren in Extenia, working with the caravan. Their accusation was withdrawn; their testimony about ..."
+    new "I found Ren in Extenia, working with the caravan. The accusation against her was withdrawn; her testimony about the basement prisoner remains unresolved."
 
     old "Encontré esta cinta. ¿Es de la iglesia?"
     new "I found this ribbon. Is it from the church?"
@@ -3856,7 +3856,7 @@ translate english strings:
     new "I found this among a goblin's things."
 
     old "Encontré tres especies nuevas."
-    new "We can all leave this room without arguing about the future. You already got back what you wanted."
+    new "I found three new species."
 
     old "Encontré un hacha nueva. Bueno... nueva para mí."
     new "I found a new axe. Well... new to me."
@@ -3880,7 +3880,7 @@ translate english strings:
     new "Invalid elemental encounter"
 
     old "Encuéntralo en las puertas y escucha sus instrucciones antes de salir. No basta con vencer a un animal del camino: debe regresar con ustedes. Si sus condiciones cambian, quiero que me lo cuentes al volver."
-    new "Find him at the gates and listen to his instructions before leaving. It's not enough to defeat an animal ..."
+    new "Find him at the gates and hear his instructions before leaving. Defeating an animal along the way isn't enough: he must return with you. If his terms change, tell me when you get back."
 
     old "Enemigo de historia: no aparece en encuentros aleatorios. Sus números están fijados por la escena."
     new "Story enemy: does not appear in random encounters. Its stats are set by the scene."
@@ -3958,7 +3958,7 @@ translate english strings:
     new "Then we need to get them out of there."
 
     old "Entonces hemos terminado por ahora."
-    new "You can invite her to the group from the backpack and return."
+    new "Then we're finished for now."
 
     old "Entonces hoy me dejas dormir. Mañana discutimos lo del pez."
     new "Then today you let me sleep. Tomorrow we discuss the fish thing."
@@ -3988,7 +3988,7 @@ translate english strings:
     new "Then you lose by one. The worst possible number."
 
     old "Entonces procuraré volver a mis funciones."
-    new "I'll stay a bit longer. If you decide to accept my Gift, come see me."
+    new "Then I'll try to return to my duties."
 
     old "Entonces reconoceré tu parte. Quiero proponerte para la formación de mando de división. Tendrás que prepararte y quedarte aquí."
     new "Then I'll acknowledge your part. I want to nominate you for division command training. You'll have to prepare and stay here."
@@ -4240,7 +4240,7 @@ translate english strings:
     new "That's the idea."
 
     old "Esa es para la chica que no habla todavía. Si le dibujo algo, por lo menos sé que es el suyo."
-    new "Sounds good to me"
+    new "That one's for the girl who doesn't speak yet. If I draw her something, at least I know it's hers."
 
     old "Esa es para la fiebre. La otra, para el dolor. La de la esquina no se toca."
     new "That one is for the fever. The other, for pain. The one in the corner is not to be touched."
@@ -4453,7 +4453,7 @@ translate english strings:
     new "We wait without demanding that he fill the silence."
 
     old "Esperan a la noche cerca de la biblioteca. Sable pide que el otro compañero, si los acompaña, vigile afuera."
-    new "Prepare the expedition to the Forgotten Continent"
+    new "They wait for night near the library. Sable asks the other companion, if present, to keep watch outside."
 
     old "Esperar hasta la próxima clase"
     new "Wait until the next class"
@@ -5080,7 +5080,7 @@ translate english strings:
     new "I keep an afternoon in a glass,\na ray of sun on my skin;\nthe sea doesn't ask where from,\nit teaches me to return again."
 
     old "Guardé una bolsa de suministros. Por si venías. No hagas de eso una conversación. Las condiciones son las mismas."
-    new "Buy weapons for the group"
+    new "I kept a bag of supplies. In case you came. Don't turn it into a conversation. The terms are the same."
 
     old "Guerrero del Coliseo"
     new "Coliseum Warrior"
@@ -5260,7 +5260,7 @@ translate english strings:
     new "Done. You strike first; I test my magic after."
 
     old "Herido, el lobo alfa se aparta y escapa hacia el bosque. No deja ningún material atrás."
-    new "A researcher. This village is turning out to be more interesting than expected. Different families, different answers... there's a lot to learn."
+    new "Wounded, the alpha wolf backs away and escapes into the forest. It leaves no materials behind."
 
     old "Hermana Redia, una vez más."
     new "Sister Redia, once more."
@@ -5410,7 +5410,7 @@ translate english strings:
     new "Incorrect. That was my first model."
 
     old "Indiferente"
-    new "The exhibition ends amid applause. You'd already collected the prize for this test."
+    new "Indifferent"
 
     old "Infantería de la corona. Disciplinado, fiable y sin acceso a las decisiones grandes."
     new "Crown infantry. Disciplined, reliable, and without access to major decisions."
@@ -6439,7 +6439,7 @@ translate english strings:
     new "I'll mark it. And after the review you owe me a critique of the training; I already know the officer's."
 
     old "Lo mejor es que ya no tengo que mirar si alguien me sigue."
-    new "That one is for the girl who doesn't talk yet. If I draw her something, at least I know it's hers."
+    new "The best part is that I no longer have to check whether anyone is following me."
 
     old "Lo pensaré."
     new "I'll think about it."
@@ -6595,7 +6595,7 @@ translate english strings:
     new "The goblins stealing belongings in Aldenbrock also became a competition between Dorian and me. The one who knocks down the most earns the right to boast... and to decide who carries the group's voice when we depart."
 
     old "Los goblins salen al paso en el sendero que Irene señaló."
-    new "That cadence... In Lumensia the last note is also drawn out. I remember a choir by the water and the bells answering. I... I come from there."
+    new "Goblins block the path Irene indicated."
 
     old "Los golpes se quedan contigo al terminar la pelea. Descansar o curarte antes de la siguiente es parte del viaje, no una vergüenza."
     new "The hits stay with you after the fight ends. Resting or healing before the next one is part of the journey, not a shame."
@@ -6841,7 +6841,7 @@ translate english strings:
     new "Maneuver and continue the journey"
 
     old "Manos Sanadoras: cura y limpia estados."
-    new "Fine. But don't tell Dorian I confused MP with the price of apples."
+    new "Healing Hands: heals and clears status effects."
 
     old "Mantícora Alfa"
     new "Alpha Manticore"
@@ -6955,7 +6955,7 @@ translate english strings:
     new "I covered myself until I got impatient. The part after that—I'm not going to pretend it went well."
 
     old "Me dio tiempo a preparar algo. Antes ni siquiera quería mostrarlo."
-    new "Alright. Let's go."
+    new "I had time to prepare something. Before, I didn't even want to show it."
 
     old "Me disculpé con Mira por forzar una ayuda que no necesitaba. Esta vez esperé instrucciones."
     new "I apologized to Mira for forcing help she didn't need. This time I waited for instructions."
@@ -7027,7 +7027,7 @@ translate english strings:
     new "My name is Indigo. You taught me to cover myself. Get ready... because today I want to finish standing."
 
     old "Me parece bien"
-    new "Elric uses them to mark the sprigs he prepares for the church."
+    new "Sounds good to me"
 
     old "Me parece justo."
     new "That seems fair to me."
@@ -7138,7 +7138,7 @@ translate english strings:
     new "My father. Bram, the blacksmith of Aldenbrock."
 
     old "Mi palabra y lo que vi. No te voy a vender una certeza que no puedo demostrar. Si alguien busca a ese hombre, que recuerde que estaba en el sótano, cerca de las reservas."
-    new "Your calculation assumes everyone interprets the plan independently. Dorian just asks me what to do."
+    new "My word and what I saw. I won't sell you certainty I can't prove. If someone is looking for that man, remember he was in the basement, near the stores."
 
     old "Mi papá llevaba telas. Yo dormía entre los rollos porque olían a casa aunque estuviéramos lejos."
     new "My dad carried fabrics. I slept among the rolls because they smelled like home even when we were far away."
@@ -7204,7 +7204,7 @@ translate english strings:
     new "Mira closes her eyes. Counts to three."
 
     old "Mira conserva sus apuntes de tratamiento. Aún tiene preguntas que quiere resolver."
-    new "Two corners."
+    new "Mira keeps her treatment notes. She still has questions she wants to resolve."
 
     old "Mira crea una barrera. Defensa mágica del grupo aumenta."
     new "Mira creates a barrier. The group's magical defense increases."
@@ -7417,7 +7417,7 @@ translate english strings:
     new "Backpack · all tabs, group and weapons"
 
     old "Monedas: [oro] · Pociones: [_qp]/10 · Tónicos: [_qt]/10 · Antídotos: [_qa]/10 · Baterías: [_qb]/10"
-    new "Coins: [gold] · Potions: [_qp]/10 · Tonics: [_qt]/10 · Antidotes: [_qa]/10 · Batteries: [_qb]/10"
+    new "Coins: [oro] · Potions: [_qp]/10 · Tonics: [_qt]/10 · Antidotes: [_qa]/10 · Batteries: [_qb]/10"
 
     old "Montañas del norte"
     new "Northern mountains"
@@ -8208,8 +8208,8 @@ translate english strings:
     old "Norte: el fondo requiere el contrato del Cíclope Acorazado."
     new "North: the bottom requires the Armored Cyclops's contract."
 
-    old "Nos conocimos haciendo viajes de ayuda. Yo llevaba cosas; Azucena me dijo qué no debía sacudir."
-    new "We met doing aid trips. I carried things; Azucena told me what not to shake."
+    old "Nos conocimos haciendo viajes de ayuda. Yo llevaba cosas; Clivia me dijo qué no debía sacudir."
+    new "We met doing aid trips. I carried things; Clivia told me what not to shake."
 
     old "Nos contaron para qué era ese dinero."
     new "They told us what that money was for."
@@ -8407,7 +8407,7 @@ translate english strings:
     new "For adjusting mechanisms. If something tries to kill us, it also serves that."
 
     old "Para golpear más fuerte necesitas Fuerza. Pero el arma, la defensa de tu adversario y tu preparación también cuentan. Una espada no piensa por ti."
-    new "The same one who recruits around here?"
+    new "You need Strength to hit harder. But your weapon, your opponent's defense, and your preparation matter too. A sword won't think for you."
 
     old "Para mí."
     new "For me."
@@ -8674,7 +8674,7 @@ translate english strings:
     new "We can check what's missing when we arrive. The ship already counted two on the floor."
 
     old "Podemos salir todos de esta sala sin discutir el futuro. Ya recuperaste lo que querías."
-    new "This mark..."
+    new "We can all leave this room without arguing about the future. You've recovered what you wanted."
 
     old "Podemos visitarte. Quiero saber qué quieres hacer tú."
     new "We can visit you. I want to know what you want to do."
@@ -8884,7 +8884,7 @@ translate english strings:
     new "Prepare myself first"
 
     old "Prepararnos antes"
-    new "Dorian opens the map before gathering his gear. He marks an exit and a stopping point."
+    new "Prepare first"
 
     old "Prepararnos un poco más"
     new "Prepare a little more"
@@ -8908,7 +8908,7 @@ translate english strings:
     new "First accept the test and return starting the next day. If you already passed, there's no need to repeat it."
 
     old "Primero debemos recuperar a Dorian antes de internarnos en estas galerías."
-    new "Get guard uniforms"
+    new "First we must rescue Dorian before entering these galleries."
 
     old "Primero encuentran una tira de tela de Aldenbrock. Después una marca de bota en el barro."
     new "First they find a strip of Aldenbrock cloth. Then a boot mark in the mud."
@@ -8944,7 +8944,7 @@ translate english strings:
     new "First you need to heal. You're badly wounded. Then we'll see how to help."
 
     old "Primero una caja. Después decides si sigues."
-    new "And someone had to remind them that coming back was also part of the job."
+    new "One crate first. Then you decide whether to continue."
 
     old "Primeros pasos y reglas de la demo. Desplázate para ver todas las entradas."
     new "First steps and demo rules. Scroll to see all entries."
@@ -9112,7 +9112,7 @@ translate english strings:
     new "I can take a loss. What I don't want is for something to disappear every night and my helpers to accuse each other."
 
     old "Puedo sostener eso."
-    new "A mystical potion. It's rare; don't expect to find it in the shops of this city."
+    new "I can hold that."
 
     old "Puerta de las montañas"
     new "Mountain gate"
@@ -9676,7 +9676,7 @@ translate english strings:
     new "Sable leaves all her weapons with [player_name!q], changes into comfortable clothes, and boards the old boat with Marek."
 
     old "Sable despierta de un sueño: su antiguo grupo derrotado, Destigio experimentando con ellos, Geras desapareciendo entre gritos."
-    new "So I sell everything I find?"
+    new "Sable wakes from a dream: her old party defeated, Destigio experimenting on them, Geras disappearing amid screams."
 
     old "Sable empieza a entrenarlo: esquivar sin atacar, resolver obstáculos sin fuerza y esperar una apertura."
     new "Sable begins training him: dodging without attacking, solving obstacles without strength, and waiting for an opening."
@@ -9844,7 +9844,7 @@ translate english strings:
     new "Stay at this port"
 
     old "Seguir este plan"
-    new "You find Miranda's seal. Inside are fragile bottles; the box was waiting for the delivery person."
+    new "Follow this plan"
 
     old "Seguir viaje"
     new "Indifferent"
@@ -10042,7 +10042,7 @@ translate english strings:
     new "If you're staying, grab that shovel. Plants aren't impressed by Gifts."
 
     old "Si vienes a ayudar, primero mira qué estoy haciendo. Esa parte suele ahorrar accidentes."
-    new "They check the access and leave without previous experience against that creature. The guild notes their names and the chamber they plan to investigate."
+    new "If you're here to help, first look at what I'm doing. That usually saves accidents."
 
     old "Si vienes a decirme que esto cuenta como entrenamiento, te compro una bebida. Si vienes a juzgarme, te la compras tú."
     new "If you're coming to tell me this counts as training, I'll buy you a drink. If you're coming to judge me, you're buying your own."
@@ -10246,7 +10246,7 @@ translate english strings:
     new "His diary remains under the body. The first page keeps the name of an orphanage in Extenia."
 
     old "Su mirada vuelve al envoltorio antes de cambiar de tema."
-    new "Without Gift"
+    new "Their gaze returns to the wrapping before they change the subject."
 
     old "Su origen está en los Antiguos; los portadores actuales pueden transmitirlos."
     new "Its origin lies in the Ancients; current carriers can pass them on."
@@ -10327,10 +10327,10 @@ translate english strings:
     new "I know how to ask you for bandages and ropes. This one turns out much worse for me."
 
     old "Sé poco de medicina, pero Bram me enseñó qué mezclas sirven como energizante. Podríamos combinarlo con tu magia."
-    new "Take care. And eat something before you go out."
+    new "I know little medicine, but Bram taught me which mixtures work as stimulants. We could combine that with your magic."
 
     old "Sé quién interrumpe, quién improvisa, quién necesita que una instrucción se repita y quién finge no necesitarla."
-    new "Where is Dorian?"
+    new "I know who interrupts, who improvises, who needs an instruction repeated, and who pretends not to need one."
 
     old "Sé valiente, [player_name!q]. Eres capaz de muchas cosas. No tienes que hacerlas todas solo."
     new "Be brave, [player_name!q]. You're capable of many things. You don't have to do them all alone."
@@ -10387,7 +10387,7 @@ translate english strings:
     new "Yes. I already got that diagnosis."
 
     old "Sí. Ese viejo todavía sabe lo que hace."
-    new "A lovely view. The lady of the wall and I would share a splendid ballad."
+    new "Yes. That old man still knows what he's doing."
 
     old "Sí. Eso siempre me gustó de tu casa. Incluso cuando nadie decía nada, no se sentía vacía."
     new "Yes. I always liked that about your house. Even when no one was saying anything, it didn't feel empty."
@@ -10500,8 +10500,8 @@ translate english strings:
     old "También me parece justo."
     new "That seems fair to me too."
 
-    old "También pueden cambiar de objetivo mientras protejo a Azucena. No vamos a esconder lo que estamos haciendo."
-    new "They can also change targets while I protect Azucena. We're not going to hide what we're doing."
+    old "También pueden cambiar de objetivo mientras protejo a Clivia. No vamos a esconder lo que estamos haciendo."
+    new "They can also change targets while I protect Clivia. We're not going to hide what we're doing."
 
     old "También que prefieres que te pregunten antes de decidir por ti."
     new "Also that you prefer to be asked before deciding for you."
@@ -10630,7 +10630,7 @@ translate english strings:
     new "I was nine years old. My economic theory needed work."
 
     old "Tenían muchas cosas por hacer. Voy a guardar sus nombres junto a lo que sí hicieron por los heridos."
-    new "We can rest."
+    new "They had so much left to do. I'll keep their names alongside what they did for the wounded."
 
     old "Tenías ocho años cuando murió. Recuerdas menos de lo que quisiera."
     new "You were eight years old when she died. You remember less than you'd like."
@@ -10666,7 +10666,7 @@ translate english strings:
     new "Theron mistakes a good intuition for a demonstration. If he wants to claim it, let him bring proof."
 
     old "Theron conserva las correcciones junto a sus notas antiguas. No arranca las páginas donde se equivocó."
-    new "Dedicate a round to listening and guiding you"
+    new "Theron keeps the corrections beside his old notes. He doesn't tear out the pages where he was wrong."
 
     old "Theron contiene una risa y apaga la lámpara. Dorian tarda un poco más en cerrar los ojos."
     new "Theron holds back a laugh and turns off the lamp. Dorian takes a little longer to close his eyes."
@@ -10852,7 +10852,7 @@ translate english strings:
     new "We still have the cup."
 
     old "Todos los días."
-    new "First we must recover Dorian before venturing into these galleries."
+    new "Every day."
 
     old "Todos salieron. Aprovechen eso. Esta noche cerramos la casa."
     new "They all left. Take advantage of that. Tonight we're locking up the house."
@@ -10981,7 +10981,7 @@ translate english strings:
     new "Your body no longer responds."
 
     old "Tu cálculo supone que todos interpretan el plan de forma independiente. Dorian directamente me pregunta qué hacer."
-    new "Keep it in the temple and look for its owner"
+    new "Your calculation assumes everyone interprets the plan independently. Dorian just asks me what to do."
 
     old "Tu habitación"
     new "Your room"
@@ -11104,10 +11104,10 @@ translate english strings:
     new "A man in black walks among them as if the plaza were empty."
 
     old "Un investigador se está muriendo. Puede intentar salvarse experimentando con personas sanas que no dieron su consentimiento. ¿Su propia vida justifica esos medios?"
-    new "Are you going to stay at the door? There's an extra plate. There always is."
+    new "A researcher is dying. He could try to save himself by experimenting on healthy people without their consent. Does his own life justify those means?"
 
     old "Un investigador. Esta aldea está resultando más interesante de lo previsto. Familias distintas, respuestas distintas… hay mucho que aprender."
-    new "The door closes behind them."
+    new "A researcher. This village is proving more interesting than expected. Different families, different answers… so much to learn."
 
     old "Un juego sobre perder, encontrar y seguir adelante."
     new "A game about losing, finding, and moving forward."
@@ -11260,7 +11260,7 @@ translate english strings:
     new "A pack of three circles the crops. The big one has already made it into the orchard; the other two follow from the forest."
 
     old "Una mano te sujeta antes de que puedas incorporarte. Te cubren la cabeza; bajo los pasos se abre un suelo que no habías visto."
-    new "Me too. What do you think happened to Karmilla? She changed suddenly..."
+    new "A hand holds you before you can rise. Your head is covered; beneath the footsteps, a floor opens that you hadn't noticed."
 
     old "Una manta que aguante otra noche sirve aunque nadie sepa quién la arregló."
     new "A blanket that lasts another night works even if no one knows who fixed it."
@@ -11299,7 +11299,7 @@ translate english strings:
     new "A common potion"
 
     old "Una poción mística. Es rara; no esperes encontrarla en las tiendas de esta ciudad."
-    new "Fine. Tomorrow I'm going to talk to him."
+    new "A mystical potion. It's rare; don't expect to find it in this city's shops."
 
     old "Una poción puede ayudar con las vendas. Y con mi Don de Agua podemos repartir la curación entre todos, sin gastar una poción."
     new "A potion can help with the bandages. And with my Water Gift we can distribute the healing to everyone, without using a potion."
@@ -11485,7 +11485,7 @@ translate english strings:
     new "Veltes went dark."
 
     old "Ven esta noche, cuando podamos sentarnos todos a la mesa."
-    new "Ralf holds out a notebook. Among the accounts he's drawn a fish with a disproportionate mouth."
+    new "Come tonight, when we can all sit at the table."
 
     old "Ven esta noche. Te guardamos un sitio en la mesa."
     new "Come tonight. We'll save you a seat at the table."
@@ -11572,7 +11572,7 @@ translate english strings:
     new "Visit the dormitory"
 
     old "Visitar la sala de la base"
-    new "The traveler? They say she won 10 fights in the Colosseum."
+    new "Visit the room at the base"
 
     old "Viva. Su cuerpo tolera algo que destruye a los otros. Sería absurdo precipitar el cambio y perderla."
     new "Alive. Her body tolerates something that destroys the others. It would be absurd to rush the change and lose her."
@@ -11632,7 +11632,7 @@ translate english strings:
     new "We came back over the bridge. The houses are still where they were."
 
     old "Volviste. Bien. Cincuenta monedas, cuatro peleas. Esta vez trae las vendas donde pueda encontrarlas."
-    new "I found three new species."
+    new "You're back. Good. Fifty coins, four fights. This time bring the bandages where I can find them."
 
     old "Volví a casa quemada. Mi padre se pasó todo el camino diciéndome que debía tener más cuidado y usar la crema que me había dado mi madre."
     new "I came back home sunburned. My father spent the whole trip telling me I should be more careful and use the cream my mother had given me."
@@ -11728,7 +11728,7 @@ translate english strings:
     new "Warcry increases speed, strength, and critical hits for three actions."
 
     old "Warcry eleva velocidad, críticos y fuerza."
-    new "They had many things to do. I'll keep their names alongside what they did do for the wounded."
+    new "Warcry increases speed, critical chance, and strength."
 
     old "Wren abre la boca para discutir. No encuentra una respuesta que no haya usado ya cien veces y vuelve a cerrarla."
     new "Wren opens her mouth to argue. She can't find an answer she hasn't already used a hundred times and closes it again."
@@ -11755,10 +11755,10 @@ translate english strings:
     new "Wren is one of our healers. If you're going out together, agree on the terms with her first."
 
     old "Wren espera una respuesta del collar. No llega. Acerca la frente a la mano de Ralf y permanece allí."
-    new "He wants to. I'm right here."
+    new "Wren waits for an answer from the necklace. None comes. She rests her forehead against Ralf's hand and stays there."
 
     old "Wren guarda sus herramientas sin explicar qué hará después del trabajo."
-    new "Did Mira always want to heal?"
+    new "Wren puts her tools away without explaining her plans after work."
 
     old "Wren intenta reanimarlo. La magia no encuentra respuesta."
     new "Wren tries to revive him. The magic finds no response."
@@ -11893,7 +11893,7 @@ translate english strings:
     new "And I don't want him telling me again today that he just wanted one more."
 
     old "Y que tampoco se coma al fotógrafo. Eso es más importante."
-    new "Sable sets the weapons on the ground. Marek pushes the boat into the water and takes a while to decide where to sit."
+    new "And make sure it doesn't eat the photographer either. That's more important."
 
     old "Y quiero que aplaudan. Ahí está; ya lo dije."
     new "You might need me"
@@ -12069,8 +12069,8 @@ translate english strings:
     old "Yo amé a Thomas sabiendo que moriría antes."
     new "I loved Thomas knowing he would die first."
 
-    old "Yo busco la abertura. Azucena prepara el hielo; Bautista nos dirá si toca cubrirnos."
-    new "I'll look for the opening. Azucena prepares the ice; Bautista will tell us if we need cover."
+    old "Yo busco la abertura. Clivia prepara el hielo; Bautista nos dirá si toca cubrirnos."
+    new "I'll look for the opening. Clivia prepares the ice; Bautista will tell us if we need cover."
 
     old "Yo colecciono rumores. No te he dicho que los conviertas en sentencias."
     new "I collect rumors. I didn't tell you to turn them into verdicts."
@@ -12115,7 +12115,7 @@ translate english strings:
     new "I love you very much too, Dorian. But not that way."
 
     old "Yo también. ¿Qué crees que le pasó a Karmilla? Cambió de golpe..."
-    new "Ysolda calls her apprentice and leaves with him. You wait for their footsteps to fade before approaching her desk."
+    new "Me too. What do you think happened to Karmilla? She changed so suddenly..."
 
     old "Yo tampoco. Ojalá quienes quedaron dentro encuentren una salida sin tener que usar otra cara."
     new "Me neither. I hope those who are still inside find a way out without having to wear another face."
@@ -12157,7 +12157,7 @@ translate english strings:
     new "Ysolda cast Holy during the attack on Citadel. The dragon took both Ysolda and Destigio."
 
     old "Ysolda llama a su aprendiz y sale con él. Esperas a que sus pasos se alejen antes de acercarte a su escritorio."
-    new "martas_tavern"
+    new "Ysolda calls her apprentice and leaves with him. You wait for their footsteps to fade before approaching her desk."
 
     old "Ysolda lleva el libro consigo durante el día. Tendrás que volver a la iglesia de noche."
     new "Ysolda carries the book with her during the day. You'll have to return to the church at night."
@@ -12208,13 +12208,13 @@ translate english strings:
     new "[[PER 6] You're stalling"
 
     old "[aciertos] de diez. Aprobado. No te sabes el mundo entero, pero ya sabes hacer preguntas útiles."
-    new "[correct] out of ten. Passed. You don't know the whole world, but you know how to ask useful questions now."
+    new "[aciertos] out of ten. Passed. You don't know the whole world, but you know how to ask useful questions now."
 
     old "[aciertos] de diez. Necesitabas siete. Puedes repetirlo después de estudiar; el fracaso no te prohíbe aprender."
-    new "[correct] out of ten. You needed seven. You can retake it after studying; failure doesn't forbid you from learning."
+    new "[aciertos] out of ten. You needed seven. You can retake it after studying; failure doesn't forbid you from learning."
 
     old "[oro] de cien. No cuentes lo que todavía no tienes."
-    new "[gold] out of a hundred. Don't count what you don't have yet."
+    new "[oro] out of a hundred. Don't count what you don't have yet."
 
     old "[player_name!q] debe regresar con otros dos compañeros para organizar el rescate."
     new "[player_name!q] must return with two other companions to organize the rescue."
@@ -12418,7 +12418,7 @@ translate english strings:
     new "Strength"
 
     old "gremio"
-    new "Today I came through the front door. Marta even asked if I wanted to carry another basket."
+    new "guild"
 
     old "grupo"
     new "Party"
@@ -12613,7 +12613,7 @@ translate english strings:
     new "Yes"
 
     old "taberna_marta"
-    new "I know who interrupts, who improvises, who needs an instruction repeated, and who pretends not to need it."
+    new "Marta's Tavern"
 
     old "tarde"
     new "Afternoon"
@@ -12928,7 +12928,7 @@ translate english strings:
     new "How much does it pay? What time do we leave?"
 
     old "¿Cuánto quieres apostar? Tienes [oro] monedas."
-    new "How much do you want to bet? You have [gold] coins."
+    new "How much do you want to bet? You have [oro] coins."
 
     old "¿Cuánto recupera una poción cuando falta suficiente salud?"
     new "How much does a potion recover when health is low enough?"
@@ -13033,7 +13033,7 @@ translate english strings:
     new "Diara?"
 
     old "¿Dónde está Dorian?"
-    new "They're still traveling. The return note is still here. When the day is over, we'll check it again."
+    new "Where is Dorian?"
 
     old "¿Dónde está Ysolda?"
     new "Where is Ysolda?"
@@ -13051,7 +13051,7 @@ translate english strings:
     new "So one potion works for everything?"
 
     old "¿Entonces vendo todo lo que encuentre?"
-    new "For a time she remains bound by people, promises, places or objects."
+    new "So should I sell everything I find?"
 
     old "¿Eres la escolta? Habla bajo. Este vestido oculta mejor una cara que una capucha en una ciudad llena de guardias."
     new "Are you the escort? Speak quietly. This dress hides a face better than a hood in a city full of guards."
@@ -13072,7 +13072,7 @@ translate english strings:
     new "Was that a congratulation or a threat?"
 
     old "¿Eso era una prueba?"
-    new "The three consult Irene's record and prepare signals and relay. They leave a note for their return before leaving."
+    new "Was that a test?"
 
     old "¿Eso es lo que quiere él?"
     new "Is that what he wants?"
@@ -13147,7 +13147,7 @@ translate english strings:
     new "Does Light cure anything?"
 
     old "¿La misma que recluta por aquí?"
-    new "The laboratory begins to collapse. The group runs toward the exit."
+    new "The same one who recruits around here?"
 
     old "¿La que llevaba el troll?"
     new "The one the troll was carrying?"
@@ -13498,7 +13498,7 @@ translate english strings:
     new "What do you want in return?"
 
     old "¿Qué quieres preguntar?"
-    new "Mira keeps her treatment notes. She still has questions she wants to resolve."
+    new "What do you want to ask?"
 
     old "¿Qué quieres?"
     new "What do you want?"
@@ -13839,20 +13839,20 @@ translate english strings:
     old "Índigo quiere dejar el hurto y aprender a protegerse."
     new "Índigo wants to give up theft and learn to protect himself."
 
-    old "Índigo se incorpora con el paso que practicó. Bautista se coloca junto a Azucena y ella levanta unas manos que ya no sostienen el hielo como antes."
-    new "Índigo rises with the step he practiced. Bautista positions himself next to Azucena and she raises hands that no longer hold ice as they once did."
+    old "Índigo se incorpora con el paso que practicó. Bautista se coloca junto a Clivia y ella levanta unas manos que ya no sostienen el hielo como antes."
+    new "Índigo rises with the step he practiced. Bautista positions himself next to Clivia and she raises hands that no longer hold ice as they once did."
 
-    old "Índigo termina un traslado sin abandonar a quien lleva consigo. Azucena prepara material frío bajo supervisión. Bautista ordena una mesa y pide relevo antes de agotarse."
-    new "Índigo finishes a transfer without abandoning the one he's carrying. Azucena prepares cold material under supervision. Bautista clears a table and asks for relief before exhausting himself."
+    old "Índigo termina un traslado sin abandonar a quien lleva consigo. Clivia prepara material frío bajo supervisión. Bautista ordena una mesa y pide relevo antes de agotarse."
+    new "Índigo finishes a transfer without abandoning the one he's carrying. Clivia prepares cold material under supervision. Bautista clears a table and asks for relief before exhausting himself."
 
     old "Índigo · Entrenar para volver en pie"
     new "Índigo · Training to get back on your feet"
 
-    old "Índigo, Azucena y Bautista formaron equipo ayudando en Ciudadela. Podemos encontrarlos en el gremio y aceptar su duelo en el Coliseo."
-    new "Índigo, Azucena and Bautista formed a team helping in Ciudadela. We can find them in the guild and accept their duel in the Coliseum."
+    old "Índigo, Clivia y Bautista formaron equipo ayudando en Ciudadela. Podemos encontrarlos en el gremio y aceptar su duelo en el Coliseo."
+    new "Índigo, Clivia and Bautista formed a team helping in Ciudadela. We can find them in the guild and accept their duel in the Coliseum."
 
-    old "Índigo, Azucena y Bautista · Duelo amistoso"
-    new "Índigo, Azucena and Bautista · Friendly duel"
+    old "Índigo, Clivia y Bautista · Duelo amistoso"
+    new "Índigo, Clivia and Bautista · Friendly duel"
 
     old "Última tarde. Despegue, ruta y regreso. Esta vez tú das las instrucciones."
     new "Final afternoon. Takeoff, route, and return. This time you give the instructions."
@@ -13898,3 +13898,244 @@ translate english strings:
 
     old "…La gente muere. Eso no hace que duela menos."
     new "…People die. That doesn't hurt any less."
+
+    old "No es una bonita historia."
+    new "It's not a pretty story."
+
+    old "Tenía un Don. Lo perdí. Ahora no lo tengo."
+    new "I had a Gift. I lost it. Now I don't."
+
+    old "Ahora me las arreglo sin él."
+    new "Now I make do without it."
+
+    old "No dice cómo. No lo necesita."
+    new "She doesn't say how. She doesn't need to."
+
+    old "Sable no responde de inmediato. Mira la copa."
+    new "Sable doesn't answer right away. She looks at the cup."
+
+    old "No sé si 'extrañas' es la palabra correcta."
+    new "I'm not sure 'miss' is the right word."
+
+    old "Hay cosas que haría de nuevo. Otras que jamás."
+    new "There are things I'd do again. Others I never would."
+
+    old "No es más difícil. Es más tuyo."
+    new "It's not harder. It's more yours."
+
+    old "A veces echo de menos no tener que elegir. Pero no lo suficiente como para volver atrás."
+    new "Sometimes I miss not having to choose. But not enough to go back."
+
+    old "Es un sitio donde nadie hace preguntas que no quiere responder."
+    new "It's a place where nobody asks questions they don't want to answer."
+
+    old "Yo tengo las mías. Pero aquí las dejo en la puerta."
+    new "I have mine. But here I leave them at the door."
+
+    old "Pelear no es lo mismo que beber. Pelear es... honesto. No esconde nada."
+    new "Fighting isn't the same as drinking. Fighting is... honest. It hides nothing."
+
+    old "¿Sabes por qué sigo aquí? Porque mientras peleo, no pienso en lo que perdí."
+    new "You know why I stay here? Because while I fight, I don't think about what I lost."
+
+    old "¿Descansar? Eso es lo que hago entre contratos."
+    new "Rest? That's what I do between contracts."
+
+    old "No estoy cansada. Estoy... eficientemente agotada."
+    new "I'm not tired. I'm... efficiently exhausted."
+
+    old "Es una diagnosis. Puedo curar la herida; el agotamiento crónico no tiene cura conocida."
+    new "It's a diagnosis. I can heal the wound; chronic exhaustion has no known cure."
+
+    old "Dice el chiste sin sonrisa. O quizá con media sonrisa."
+    new "She tells the joke without a smile. Or maybe with half a smile."
+
+    old "Si te preocupa, hazme un favor: no me des más trabajo del que ya tengo. Esa es la única ayuda que acepto."
+    new "If you're worried, do me a favor: don't give me more work than I already have. That's the only help I accept."
+
+    old "¿Qué no soporto? La gente que no se deja curar."
+    new "What can't I stand? People who won't let themselves be healed."
+
+    old "Llevo años poniendo vendas en quienes no vuelven al siguiente día porque decidieron que el dolor era más importante que la vida."
+    new "I've spent years bandaging people who don't come back the next day because they decided pain was more important than life."
+
+    old "No me enoja. Me cansa."
+    new "It doesn't anger me. It tires me."
+
+    old "Puedo curar la herida. La estupidez no tiene cura. Y la estupidez repetida... tampoco."
+    new "I can heal the wound. Stupidity has no cure. And repeated stupidity... neither."
+
+    old "Si vas a hacer algo estúpido, al menos ten la decencia de decírmelo antes. Para saber dónde poner la venda."
+    new "If you're going to do something stupid, at least have the decency to tell me first. So I know where to put the bandage."
+
+    old "Porque alguien tenía que hacerlo."
+    new "Because someone had to do it."
+
+    old "No da más detalles. Wren no explica sus cicatrices."
+    new "She gives no further details. Wren doesn't explain her scars."
+
+    old "Mis padres murieron. Yo sobreviví. Y decidí que la próxima vez, yo pondría la venda."
+    new "My parents died. I survived. And I decided that next time, I'd be the one applying the bandage."
+
+    old "No te preocupes. No estoy pensando en 'la próxima vez'. Estoy pensando en ahora."
+    new "Don't worry. I'm not thinking about 'next time'. I'm thinking about now."
+
+    old "Pero mira la bolsa de medicinas cuando dice eso. Y la bolsa está llena."
+    new "But she looks at the medicine bag when she says it. And the bag is full."
+
+    old "Ralf necesita tratamiento. El grupo necesita curación. Y yo necesito que ambos mejoren. En ese orden."
+    new "Ralf needs treatment. The group needs healing. And I need both to get better. In that order."
+
+    old "La expulsión fue un procedimiento. Doloroso, pero predecible."
+    new "The expulsion was a procedure. Painful, but predictable."
+
+    old "Lo que no fue predecible es que nadie cuestionara su versión. Ni una sola persona."
+    new "What wasn't predictable was that nobody questioned his version. Not a single person."
+
+    old "Especialmente los que me conocían. Eso fue... estadísticamente inesperado."
+    new "Especially those who knew me. That was... statistically unexpected."
+
+    old "Pero eso ya pasó. Y yo sigo aquí. Los dos hechos coexisten."
+    new "But that's over now. And I'm still here. Both facts coexist."
+
+    old "Esa pregunta asume que tengo un método. No lo tengo."
+    new "That question assumes I have a method. I don't."
+
+    old "Cuando descubro que estaba mal, primero busco el error en los datos. Después en el método. Después en mis premisas."
+    new "When I discover I was wrong, I first look for the error in the data. Then in the method. Then in my assumptions."
+
+    old "Entonces... tengo un problema."
+    new "Then... I have a problem."
+
+    old "Se acomoda las gafas. No las necesita; es un gesto."
+    new "He adjusts his glasses. He doesn't need them; it's a gesture."
+
+    old "Pero descubrir que mis premisas eran incorrectas también es progreso. Un tipo de progreso incómodo, pero progreso."
+    new "But discovering that my assumptions were wrong is also progress. An uncomfortable kind of progress, but progress."
+
+    old "Es como... caerse del caballo y descubrir que el caballo también se equivocaba."
+    new "It's like... falling off the horse and discovering the horse was also wrong."
+
+    old "Un erudito es alguien que no acepta 'porque sí' como respuesta."
+    new "A scholar is someone who doesn't accept 'just because' as an answer."
+
+    old "Cada afirmación debe tener una fuente. Cada fuente debe tener un contexto. Cada contexto debe ser verificable."
+    new "Every claim must have a source. Every source must have a context. Every context must be verifiable."
+
+    old "Entonces tienes una hipótesis. Y una hipótesis no es un hecho. Es una pregunta con ambiciones."
+    new "Then you have a hypothesis. And a hypothesis is not a fact. It's a question with ambitions."
+
+    old "Occam decía que mis ambiciones no estaban documentadas. Tenía razón en eso."
+    new "Occam said my ambitions weren't documented. He was right about that."
+
+    old "¿Incómodo? No. El grupo es... ruidoso. Impredecible. Emocional."
+    new "Uncomfortable? No. The group is... loud. Unpredictable. Emotional."
+
+    old "Pero he observado que el ruido produce resultados. Solo que no puedo predecirlos con antelación."
+    new "But I've observed that noise produces results. I just can't predict them in advance."
+
+    old "Me obliga a ajustar mis modelos. Constantemente."
+    new "It forces me to adjust my models. Constantly."
+
+    old "A veces... el caos es más eficiente que mi planificación. No sé si eso es admirable o aterrador."
+    new "Sometimes... chaos is more efficient than my planning. I don't know if that's admirable or terrifying."
+
+    old "Las dos cosas."
+    new "Both."
+
+    old "En la posada, Sable se sienta con la espalda a la pared. Observa la habitación como si midiera distancias."
+    new "At the inn, Sable sits with her back to the wall. She watches the room as if measuring distances."
+
+    old "Antes era samurái. Servía a un señor, seguía un código, creía que el Don me hacía invencible."
+    new "I used to be a samurai. I served a lord, followed a code, believed the Gift made me invincible."
+
+    old "El Don se apagó. Mi señor cayó. Aprendí que la lealtad sin poder es solo una promesa cara."
+    new "The Gift went out. My lord fell. I learned that loyalty without power is just an expensive promise."
+
+    old "Ahora peleo por dinero y por costumbre. Y porque una buena pelea dice más de alguien que diez conversaciones."
+    new "Now I fight for money and out of habit. And because a good fight says more about someone than ten conversations."
+
+    old "Que todavía estoy aquí. Que no necesito un Don para sostenerme. Que puedo elegir."
+    new "That I'm still here. That I don't need a Gift to hold myself up. That I can choose."
+
+    old "La próxima vez que dudes de lo que puedes hacer, acuérdate de esta noche."
+    new "Next time you doubt what you can do, remember tonight."
+
+    old "Sable se levanta. Recoge las copas. No limpia el derrame."
+    new "Sable stands up. She collects the cups. She doesn't clean the spill."
+
+    old "Mañana hay pelea en el coliseo. Si quieres verme ganar, llega temprano."
+    new "There's a fight at the colosseum tomorrow. If you want to see me win, arrive early."
+
+    old "Sale sin despedirse. La puerta se cierra con un golpe seco."
+    new "She leaves without saying goodbye. The door closes with a sharp thud."
+
+    old "Sabes que volverá. Eso es lo único que ella no dice."
+    new "You know she'll come back. That's the one thing she doesn't say."
+
+    old "Sable extiende la mano sobre la mesa. Los guantes están apoyados en la silla, limpios y ordenados."
+    new "Sable extends her hand over the table. The gloves rest on the chair, clean and orderly."
+
+    old "Cuando perdí el Don, pensé que había perdido todo. La sombra era mi escudo, mi ventaja, mi identidad."
+    new "When I lost the Gift, I thought I'd lost everything. The shadow was my shield, my advantage, my identity."
+
+    old "Ahora mis manos son suficientes. No necesito magia para esquivar, leer un golpe o devolverlo."
+    new "Now my hands are enough. I don't need magic to dodge, read a strike, or return it."
+
+    old "Cierra el puño. Los nudillos están curtidos, no decorados."
+    new "She closes her fist. Her knuckles are hardened, not decorated."
+
+    old "La Mano Limpia no es un estilo. Es lo que queda cuando te quitan todo lo demás."
+    new "The Clean Hand isn't a style. It's what's left when everything else is taken from you."
+
+    old "Que el poder que depende de otro se va con él. El que nace de tu cuerpo, nadie te lo quita."
+    new "Power that depends on another goes with them. The power born from your body, no one can take from you."
+
+    old "Vuelve a ponerse los guantes. El gesto es preciso, sin desperdicio."
+    new "She puts the gloves back on. The gesture is precise, without waste."
+
+    old "Mañana, si quieres, te enseño a caer sin romperte. Es lo primero que aprende cualquiera que pierde."
+    new "Tomorrow, if you want, I'll teach you how to fall without breaking. It's the first thing anyone who loses learns."
+
+    old "Se levanta. Se pone el abrigo. En la puerta, se detiene."
+    new "She stands up. She puts on her coat. At the door, she stops."
+
+    old "No es magia. Es solo hueso, músculo y saber dónde no estar."
+    new "It's not magic. It's just bone, muscle, and knowing not to be there."
+
+    old "Y algo más: saber que te pueden seguir quitando. Y elegir levantarte igual."
+    new "And something else: knowing they can keep taking things from you. And choosing to get up anyway."
+
+    old "En la habitación de la posada, Sable dibuja un mapa sencillo en la servilleta. Calles, plazas, rutas."
+    new "In the inn room, Sable draws a simple map on a napkin. Streets, squares, routes."
+
+    old "La ciudadela tiene tres niveles. Los que mandan arriba, los que trabajan en el medio, y los que limpian abajo."
+    new "The citadel has three levels. Those who rule above, those who work in the middle, and those who clean below."
+
+    old "En todos. Por eso conozco los atajos."
+    new "In all of them. That's why I know the shortcuts."
+
+    old "Aquí puedes comprar sin que te cobren el impuesto de la guardia. Aquí, el pan cuesta la mitad después de las seis."
+    new "Here you can buy without the guard tax. Here, bread costs half after six."
+
+    old "Aquí nunca preguntan por nombres. Aquí siempre preguntan. Elige según cuánto quieras ser invisible."
+    new "Here they never ask for names. Here they always ask. Choose based on how invisible you want to be."
+
+    old "Porque tú también estás aprendiendo a sobrevivir. Y porque prefiero que vivas."
+    new "Because you're also learning to survive. And because I'd rather you lived."
+
+    old "Doble la servilleta y la guarda. No ofrece más detalles."
+    new "She folds the napkin and puts it away. She offers no further details."
+
+    old "Mañana te enseño el resto. Si sigues aquí."
+    new "Tomorrow I'll teach you the rest. If you're still here."
+
+    old "Se levanta. Se pone el abrigo."
+    new "She stands up. She puts on her coat."
+
+    old "No te acostumbres a que te cuente cosas. Esto no es confianza. Es... estrategia."
+    new "Don't get used to me telling you things. This isn't trust. It's... strategy."
+
+    old "Pero vuelve a mirar la servilleta antes de salir. Y sonríe. Solo un poco."
+    new "But she looks back at the napkin before leaving. And she smiles. Just a little."
+

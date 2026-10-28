@@ -1,0 +1,460 @@
+{
+  "songs": 14,
+  "links": [
+    {
+      "url": "audio/ambience/aircraft_cabin-v1.ogg",
+      "status": 200,
+      "bytes": 247699
+    },
+    {
+      "url": "audio/ambience/cavern_air-v1.ogg",
+      "status": 200,
+      "bytes": 248825
+    },
+    {
+      "url": "audio/ambience/harbor_waves-v1.ogg",
+      "status": 200,
+      "bytes": 320105
+    },
+    {
+      "url": "audio/ambience/mountain_wind-v1.ogg",
+      "status": 200,
+      "bytes": 245440
+    },
+    {
+      "url": "audio/ambience/quazelia_hum-v1.ogg",
+      "status": 200,
+      "bytes": 247014
+    },
+    {
+      "url": "audio/ambience/ship_hull-v1.ogg",
+      "status": 200,
+      "bytes": 336316
+    },
+    {
+      "url": "audio/music/ballenar_port-v1.ogg",
+      "status": 200,
+      "bytes": 1198088
+    },
+    {
+      "url": "audio/music/battle_dragon-v1.ogg",
+      "status": 200,
+      "bytes": 1659800
+    },
+    {
+      "url": "audio/music/battle_miasma-v1.ogg",
+      "status": 200,
+      "bytes": 1631836
+    },
+    {
+      "url": "audio/music/cavern_depths-v1.ogg",
+      "status": 200,
+      "bytes": 2971706
+    },
+    {
+      "url": "audio/music/extenia_frontier-v1.ogg",
+      "status": 200,
+      "bytes": 1279981
+    },
+    {
+      "url": "audio/music/flight_horizon-v1.ogg",
+      "status": 200,
+      "bytes": 1593009
+    },
+    {
+      "url": "audio/music/forgotten_city-v1.ogg",
+      "status": 200,
+      "bytes": 1767996
+    },
+    {
+      "url": "audio/music/lumensia_wind-v1.ogg",
+      "status": 200,
+      "bytes": 1376237
+    },
+    {
+      "url": "audio/music/quazelia_circuits-v1.ogg",
+      "status": 200,
+      "bytes": 1326015
+    },
+    {
+      "url": "audio/music/rovena_tide-v1.ogg",
+      "status": 200,
+      "bytes": 1192801
+    },
+    {
+      "url": "audio/music/sea_voyage-v1.ogg",
+      "status": 200,
+      "bytes": 1378351
+    },
+    {
+      "url": "audio/music/secta_whispers-v1.ogg",
+      "status": 200,
+      "bytes": 2198981
+    },
+    {
+      "url": "audio/music/slevferia_veil-v1.ogg",
+      "status": 200,
+      "bytes": 1613718
+    },
+    {
+      "url": "audio/music/v2/ballenar_port-v2.ogg",
+      "status": 200,
+      "bytes": 4089967
+    },
+    {
+      "url": "audio/music/v2/battle_dragon-v2.ogg",
+      "status": 200,
+      "bytes": 4520655
+    },
+    {
+      "url": "audio/music/v2/battle_miasma-v2.ogg",
+      "status": 200,
+      "bytes": 4537609
+    },
+    {
+      "url": "audio/music/v2/cavern_depths-v2.ogg",
+      "status": 200,
+      "bytes": 4095475
+    },
+    {
+      "url": "audio/music/v2/extenia_frontier-v2.ogg",
+      "status": 200,
+      "bytes": 3942183
+    },
+    {
+      "url": "audio/music/v2/flight_horizon-v2.ogg",
+      "status": 200,
+      "bytes": 4387166
+    },
+    {
+      "url": "audio/music/v2/forgotten_city-v2.ogg",
+      "status": 200,
+      "bytes": 4217730
+    },
+    {
+      "url": "audio/music/v2/lumensia_wind-v2.ogg",
+      "status": 200,
+      "bytes": 4491766
+    },
+    {
+      "url": "audio/music/v2/quazelia_circuits-v2.ogg",
+      "status": 200,
+      "bytes": 3351146
+    },
+    {
+      "url": "audio/music/v2/rovena_tide-v2.ogg",
+      "status": 200,
+      "bytes": 3838374
+    },
+    {
+      "url": "audio/music/v2/sea_voyage-v2.ogg",
+      "status": 200,
+      "bytes": 4388919
+    },
+    {
+      "url": "audio/music/v2/secta_whispers-v2.ogg",
+      "status": 200,
+      "bytes": 4467804
+    },
+    {
+      "url": "audio/music/v2/slevferia_veil-v2.ogg",
+      "status": 200,
+      "bytes": 4458546
+    },
+    {
+      "url": "audio/music/v2/wyndmere_bay-v2.ogg",
+      "status": 200,
+      "bytes": 4425746
+    },
+    {
+      "url": "audio/music/v3/ballenar_port-v3.ogg",
+      "status": 200,
+      "bytes": 4090053
+    },
+    {
+      "url": "audio/music/v3/battle_dragon-v3.ogg",
+      "status": 200,
+      "bytes": 4520511
+    },
+    {
+      "url": "audio/music/v3/battle_miasma-v3.ogg",
+      "status": 200,
+      "bytes": 4537609
+    },
+    {
+      "url": "audio/music/v3/cavern_depths-v3.ogg",
+      "status": 200,
+      "bytes": 4095100
+    },
+    {
+      "url": "audio/music/v3/extenia_frontier-v3.ogg",
+      "status": 200,
+      "bytes": 3943037
+    },
+    {
+      "url": "audio/music/v3/flight_horizon-v3.ogg",
+      "status": 200,
+      "bytes": 4387361
+    },
+    {
+      "url": "audio/music/v3/forgotten_city-v3.ogg",
+      "status": 200,
+      "bytes": 4218430
+    },
+    {
+      "url": "audio/music/v3/lumensia_wind-v3.ogg",
+      "status": 200,
+      "bytes": 4490202
+    },
+    {
+      "url": "audio/music/v3/quazelia_circuits-v3.ogg",
+      "status": 200,
+      "bytes": 3350574
+    },
+    {
+      "url": "audio/music/v3/rovena_tide-v3.ogg",
+      "status": 200,
+      "bytes": 3837965
+    },
+    {
+      "url": "audio/music/v3/sea_voyage-v3.ogg",
+      "status": 200,
+      "bytes": 4388540
+    },
+    {
+      "url": "audio/music/v3/secta_whispers-v3.ogg",
+      "status": 200,
+      "bytes": 4467804
+    },
+    {
+      "url": "audio/music/v3/slevferia_veil-v3.ogg",
+      "status": 200,
+      "bytes": 4458475
+    },
+    {
+      "url": "audio/music/v3/wyndmere_bay-v3.ogg",
+      "status": 200,
+      "bytes": 4430521
+    },
+    {
+      "url": "audio/music/wyndmere_bay-v1.ogg",
+      "status": 200,
+      "bytes": 1088900
+    },
+    {
+      "url": "audio/revision/v3/ballenar_port-union-v3.wav",
+      "status": 200,
+      "bytes": 1380564
+    },
+    {
+      "url": "audio/revision/v3/battle_dragon-union-v3.wav",
+      "status": 200,
+      "bytes": 1227172
+    },
+    {
+      "url": "audio/revision/v3/battle_miasma-union-v3.wav",
+      "status": 200,
+      "bytes": 1159932
+    },
+    {
+      "url": "audio/revision/v3/cavern_depths-union-v3.wav",
+      "status": 200,
+      "bytes": 3307548
+    },
+    {
+      "url": "audio/revision/v3/extenia_frontier-union-v3.wav",
+      "status": 200,
+      "bytes": 1764044
+    },
+    {
+      "url": "audio/revision/v3/flight_horizon-union-v3.wav",
+      "status": 200,
+      "bytes": 1924404
+    },
+    {
+      "url": "audio/revision/v3/forgotten_city-union-v3.wav",
+      "status": 200,
+      "bytes": 2189836
+    },
+    {
+      "url": "audio/revision/v3/lumensia_wind-union-v3.wav",
+      "status": 200,
+      "bytes": 1671204
+    },
+    {
+      "url": "audio/revision/v3/quazelia_circuits-union-v3.wav",
+      "status": 200,
+      "bytes": 1881644
+    },
+    {
+      "url": "audio/revision/v3/rovena_tide-union-v3.wav",
+      "status": 200,
+      "bytes": 1814444
+    },
+    {
+      "url": "audio/revision/v3/sea_voyage-union-v3.wav",
+      "status": 200,
+      "bytes": 1587644
+    },
+    {
+      "url": "audio/revision/v3/secta_whispers-union-v3.wav",
+      "status": 200,
+      "bytes": 2352044
+    },
+    {
+      "url": "audio/revision/v3/slevferia_veil-union-v3.wav",
+      "status": 200,
+      "bytes": 1924404
+    },
+    {
+      "url": "audio/revision/v3/wyndmere_bay-union-v3.wav",
+      "status": 200,
+      "bytes": 1134044
+    },
+    {
+      "url": "audio/sfx/aircraft_start-v1.wav",
+      "status": 200,
+      "bytes": 529244
+    },
+    {
+      "url": "audio/sfx/arrow_hit-v1.wav",
+      "status": 200,
+      "bytes": 141164
+    },
+    {
+      "url": "audio/sfx/bat_flutter-v1.wav",
+      "status": 200,
+      "bytes": 141164
+    },
+    {
+      "url": "audio/sfx/bow_release-v1.wav",
+      "status": 200,
+      "bytes": 141164
+    },
+    {
+      "url": "audio/sfx/bridge_collapse-v1.wav",
+      "status": 200,
+      "bytes": 564524
+    },
+    {
+      "url": "audio/sfx/bridge_crack-v1.wav",
+      "status": 200,
+      "bytes": 141164
+    },
+    {
+      "url": "audio/sfx/combo_impact-v1.wav",
+      "status": 200,
+      "bytes": 141164
+    },
+    {
+      "url": "audio/sfx/combo_link-v1.wav",
+      "status": 200,
+      "bytes": 220544
+    },
+    {
+      "url": "audio/sfx/defib_charge-v1.wav",
+      "status": 200,
+      "bytes": 299924
+    },
+    {
+      "url": "audio/sfx/defib_discharge-v1.wav",
+      "status": 200,
+      "bytes": 141164
+    },
+    {
+      "url": "audio/sfx/dragon_breath-v1.wav",
+      "status": 200,
+      "bytes": 423404
+    },
+    {
+      "url": "audio/sfx/dragon_roar-v1.wav",
+      "status": 200,
+      "bytes": 529244
+    },
+    {
+      "url": "audio/sfx/drain_vital-v1.wav",
+      "status": 200,
+      "bytes": 220544
+    },
+    {
+      "url": "audio/sfx/fist_hit-v1.wav",
+      "status": 200,
+      "bytes": 141164
+    },
+    {
+      "url": "audio/sfx/goblin_call-v1.wav",
+      "status": 200,
+      "bytes": 141164
+    },
+    {
+      "url": "audio/sfx/hatch_open-v1.wav",
+      "status": 200,
+      "bytes": 211724
+    },
+    {
+      "url": "audio/sfx/healing_water-v1.wav",
+      "status": 200,
+      "bytes": 220544
+    },
+    {
+      "url": "audio/sfx/ice_cast-v1.wav",
+      "status": 200,
+      "bytes": 220544
+    },
+    {
+      "url": "audio/sfx/injector_use-v1.wav",
+      "status": 200,
+      "bytes": 141164
+    },
+    {
+      "url": "audio/sfx/lightning_cast-v1.wav",
+      "status": 200,
+      "bytes": 141164
+    },
+    {
+      "url": "audio/sfx/resurrection_magic-v1.wav",
+      "status": 200,
+      "bytes": 423404
+    },
+    {
+      "url": "audio/sfx/ship_rope-v1.wav",
+      "status": 200,
+      "bytes": 229364
+    },
+    {
+      "url": "audio/sfx/spider_scuttle-v1.wav",
+      "status": 200,
+      "bytes": 141164
+    },
+    {
+      "url": "audio/sfx/status_confusion-v1.wav",
+      "status": 200,
+      "bytes": 220544
+    },
+    {
+      "url": "audio/sfx/status_haste-v1.wav",
+      "status": 200,
+      "bytes": 220544
+    },
+    {
+      "url": "audio/sfx/status_poison-v1.wav",
+      "status": 200,
+      "bytes": 220544
+    },
+    {
+      "url": "audio/sfx/status_shield-v1.wav",
+      "status": 200,
+      "bytes": 220544
+    },
+    {
+      "url": "audio/sfx/stone_impact-v1.wav",
+      "status": 200,
+      "bytes": 141164
+    }
+  ],
+  "versions_per_song": [
+    1,
+    2,
+    3
+  ]
+}

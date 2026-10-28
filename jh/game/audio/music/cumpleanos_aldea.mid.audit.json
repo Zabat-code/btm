@@ -1,0 +1,313 @@
+{
+  "version": "2026-10-19.1",
+  "file": "/home/gerardo/.hermes/profiles/telo/cache/scratch/cumple/cumpleanos_v2.mid",
+  "sha256": "54a225098f699077653fb99f5ffa83a73add309484b981e349f9c80c6d6f9447",
+  "profile": "dense",
+  "bars": 48,
+  "seconds": 106.666752,
+  "tracks": [
+    {
+      "name": "lead_melody",
+      "role": "lead",
+      "notes": 168,
+      "velocities": 44,
+      "spread": 51,
+      "range": [
+        62,
+        74
+      ],
+      "silent_bars": 4
+    },
+    {
+      "name": "harmony_harp",
+      "role": "strings",
+      "notes": 324,
+      "velocities": 30,
+      "spread": 47,
+      "range": [
+        55,
+        76
+      ],
+      "silent_bars": 0
+    },
+    {
+      "name": "harmony_strings",
+      "role": "strings",
+      "notes": 129,
+      "velocities": 19,
+      "spread": 40,
+      "range": [
+        55,
+        71
+      ],
+      "silent_bars": 0
+    },
+    {
+      "name": "bass_roots",
+      "role": "bass",
+      "notes": 96,
+      "velocities": 29,
+      "spread": 44,
+      "range": [
+        43,
+        52
+      ],
+      "silent_bars": 0
+    },
+    {
+      "name": "choir_village",
+      "role": "choir",
+      "notes": 32,
+      "velocities": 6,
+      "spread": 10,
+      "range": [
+        55,
+        67
+      ],
+      "silent_bars": 32
+    },
+    {
+      "name": "drums",
+      "role": "drums",
+      "notes": 420,
+      "velocities": 46,
+      "spread": 54,
+      "range": [
+        36,
+        50
+      ],
+      "silent_bars": 0
+    }
+  ],
+  "gates": [
+    {
+      "gate": "estructura",
+      "ok": true,
+      "detail": "notas cerradas y duración positiva"
+    },
+    {
+      "gate": "dinámica",
+      "ok": true,
+      "detail": ">=5 velocidades y amplitud >=10 en pistas con >=16 notas"
+    },
+    {
+      "gate": "registro",
+      "ok": true,
+      "detail": "rangos por rol dentro del contrato"
+    },
+    {
+      "gate": "espacio",
+      "ok": true,
+      "detail": "compases completos sin notas ni sustain: choir_village:32"
+    },
+    {
+      "gate": "solapamiento",
+      "ok": true,
+      "detail": "121 instantes con 2+; 0 prohibidos; 0 grupos próximos prohibidos; primeros ticks prohibidos=[]"
+    },
+    {
+      "gate": "patrones",
+      "ok": true,
+      "detail": "13 patrones/48 compases activos; máximo 10 (20.8%); límites >=3 patrones y <=50%"
+    },
+    {
+      "gate": "densidad",
+      "ok": true,
+      "detail": "min=3, max=13, 10 niveles; contraste entre secciones/bloques=9.00 (mínimo 2)"
+    },
+    {
+      "gate": "fills",
+      "ok": true,
+      "detail": "candidatos (heurística)=[4, 12, 20, 28, 36, 44, 48]; intervalos=[8, 8, 8, 8, 8, 4]; fuera de bordes=[]; periódico cada 4=False"
+    }
+  ],
+  "ok": true,
+  "collisions": [
+    {
+      "pitches": [
+        36,
+        42
+      ],
+      "count": 64,
+      "reason": null
+    },
+    {
+      "pitches": [
+        36,
+        49
+      ],
+      "count": 4,
+      "reason": null
+    },
+    {
+      "pitches": [
+        38,
+        42
+      ],
+      "count": 53,
+      "reason": null
+    }
+  ],
+  "near_collisions": [],
+  "fill_bars": [
+    4,
+    12,
+    20,
+    28,
+    36,
+    44,
+    48
+  ],
+  "density_sections": [
+    [
+      "intro",
+      3.0
+    ],
+    [
+      "verso_a",
+      8.5
+    ],
+    [
+      "verso_a2",
+      8.5
+    ],
+    [
+      "estribillo",
+      12.0
+    ],
+    [
+      "puente",
+      6.0
+    ],
+    [
+      "estribillo_final",
+      12.0
+    ],
+    [
+      "outro",
+      4.0
+    ]
+  ],
+  "limits": "Contrato de arreglo denso; no prueba timbre, enmascaramiento acústico, palm mute, armonía correcta ni calidad musical. Fills inferidos, no todos detectables.",
+  "plan_sha256": "5c9ef0192df4347bf20f47ec5c52fcb24a96618a7faab2ff128684a395356918",
+  "readings_sha256": {
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/references/GUIA-OPERATIVA.md": "9b271be9b921fa9f91eb33345564140ea5c1277c044fb4a345cd670cdb35a69b",
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/references/teoria-composicion.md": "d5d6f0b74e4ecfe55255a6f7e3cdb5b15bd177f8e9275b4177770bf6284049c5",
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/references/rendering.md": "d4f610b17efcaf93526bba62ef1ee46ee3611fe43e28bc0198acde539e299b13",
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/scripts/example_dense_arrangement.py": "b2cfa12e283388b3ab4b042a52bd0098c05a26b3c4b475f493e31bad684de57c"
+  },
+  "composer_argv": [
+    "compositor_cumpleanos.py",
+    "--plan",
+    "plan.json",
+    "--out",
+    "{draft}"
+  ],
+  "code_sha256": {
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/scripts/composition_guard.py": "bfb2d2d80c69431d22027e69cd359e97cef2c19d71328dcef362d68019f1ebde",
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/scripts/audit_arrangement.py": "f68e913a2767714d29cd7f865f05ea90fe05cf59466a00ec69319397df0bf517",
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/scripts/hermesmusic.py": "cba1c9d78f9c6ae49a0b0fe1545fddba3592b77a94fb2a11bd04ad9dd965fe68"
+  },
+  "plan": {
+    "profile": "dense",
+    "intent": "Folk medieval celebratorio en Sol mayor, 108 BPM, para la escena de cumpleanos de Braviestale (RPG Ren'Py). Objetivo: pieza cantable en coro de aldea, alegre y calida, que NO sea Happy Birthday. Criterios sonicos: arpa y cuerdas como base folk, coro de aldea solo en estribillos, melodia en registro comodo (D4-D5) para que el jugador la reconozca como himno del pueblo, bateria ligera con pandereta en versos y mas empuje en estribillo. Contraste verso/estribillo por densidad y timbre, no por volumen.",
+    "tempo": 108,
+    "sections": [
+      {
+        "name": "intro",
+        "bars": 4,
+        "groove": "g0",
+        "density": 3
+      },
+      {
+        "name": "verso_a",
+        "bars": 8,
+        "groove": "g1",
+        "density": 8.5
+      },
+      {
+        "name": "verso_a2",
+        "bars": 8,
+        "groove": "g2",
+        "density": 8.5
+      },
+      {
+        "name": "estribillo",
+        "bars": 8,
+        "groove": "g3",
+        "density": 12
+      },
+      {
+        "name": "puente",
+        "bars": 8,
+        "groove": "g4",
+        "density": 6
+      },
+      {
+        "name": "estribillo_final",
+        "bars": 8,
+        "groove": "g3",
+        "density": 12
+      },
+      {
+        "name": "outro",
+        "bars": 4,
+        "groove": "g5",
+        "density": 4
+      }
+    ],
+    "instruments": [
+      {
+        "name": "lead_melody",
+        "role": "lead",
+        "min": 60,
+        "max": 78,
+        "silent_bars": 4
+      },
+      {
+        "name": "harmony_harp",
+        "role": "strings",
+        "min": 55,
+        "max": 76,
+        "silent_bars": 0
+      },
+      {
+        "name": "harmony_strings",
+        "role": "strings",
+        "min": 55,
+        "max": 72,
+        "silent_bars": 0
+      },
+      {
+        "name": "bass_roots",
+        "role": "bass",
+        "min": 40,
+        "max": 55,
+        "silent_bars": 0
+      },
+      {
+        "name": "choir_village",
+        "role": "choir",
+        "min": 55,
+        "max": 68,
+        "silent_bars": 32
+      },
+      {
+        "name": "drums",
+        "role": "drums",
+        "min": 0,
+        "max": 0,
+        "silent_bars": 0
+      }
+    ],
+    "fill_bars": [
+      4,
+      12,
+      20,
+      28,
+      36,
+      44,
+      48
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "modificados": [
+    "game/23_recursos_manual.rpy",
+    "game/09_combate.rpy",
+    "game/77_gremio_ladrones.rpy",
+    "game/59_combo_puente.rpy",
+    "game/69_arcos_voces_autor.rpy",
+    "game/15_tecnicas_combinadas.rpy",
+    "game/99_dev_herramientas.rpy",
+    "game/59_combos_freemium.rpy"
+  ],
+  "nuevos": [
+    "game/77_ocio_teatro_casino.rpy",
+    "game/77_combos_estrategicos.rpy"
+  ],
+  "previos_sin_cambios": 179,
+  "cambios_de_esta_entrega": [
+    "game/15_tecnicas_combinadas.rpy",
+    "game/59_combos_freemium.rpy",
+    "game/59_combo_puente.rpy",
+    "game/77_combos_estrategicos.rpy"
+  ],
+  "cambios_simultaneos_ajenos_observados": [
+    "game/23_recursos_manual.rpy",
+    "game/09_combate.rpy",
+    "game/77_gremio_ladrones.rpy",
+    "game/69_arcos_voces_autor.rpy",
+    "game/99_dev_herramientas.rpy",
+    "game/77_ocio_teatro_casino.rpy"
+  ]
+}

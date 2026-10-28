@@ -1,0 +1,896 @@
+{
+  "combos": [
+    {
+      "archivo": "game/15_tecnicas_combinadas.rpy",
+      "ok": true
+    },
+    {
+      "archivo": "game/59_combos_freemium.rpy",
+      "ok": true
+    },
+    {
+      "archivo": "game/59_combo_puente.rpy",
+      "ok": true
+    },
+    {
+      "archivo": "game/77_combos_estrategicos.rpy",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/combos_20261012/fusiones-v1.png",
+      "ok": true
+    }
+  ],
+  "iconos": [
+    {
+      "archivo": "game/76_iconos_estados.rpy",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/vuelo.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/fuerza.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/coraza.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/congelado.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/confusion.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/debilidad.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/sangrado.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/contragolpe.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/foco.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/silencio.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/precision.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/vulnerable.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/pesado.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/cubrir.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/inmunidad.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/eclipse.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/aturdido.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/escudo.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/ceguera.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/maldicion.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/provocar.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/mojado.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/santuario.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/fangoso.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/frio.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/prisa.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/desorientado.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/condena.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/bendicion.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/paralisis.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/incendio.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/mareo.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/claridad.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/veneno.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/regeneracion.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/quemadura.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/calor.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/estados_iconos_20261012/sueno.png",
+      "ok": true
+    }
+  ],
+  "fondos_revision": [
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_boticaria-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_boticaria_copia_1-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_boticaria_copia_1_copia_1-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_boticaria_copia_1_copia_1_copia_1-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_camino-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_consejo-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_exterior-dia-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_herreria-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_posada-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_registro-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_senales-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/nuevo_bal_1-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/nuevo_rov_1-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_boticaria-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_camino-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_casa_wren-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_embarcadero-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_exterior-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_herreria-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_pasarela-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_posada-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_registro-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_reunion-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_salida_trasera-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_taberna-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_tejidos-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_templo_tierra-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_base_celdas-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_base_depositos-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_base_entrada-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_base_laboratorio-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_boticaria-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_camino-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_casa_orin-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_exterior-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_herreria-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_posada-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_registro-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_rompeolas-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_taberna-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_templo-dia-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_varadero-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_archivo-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_boticaria-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_camino-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_casa_elyra-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_cementerio-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_exterior-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_herreria-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_jardin-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_muelle-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_posada-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_taberna-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_templo-dia-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_alindras-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_archivo-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_boticaria-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_camino-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_canal-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_exterior-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_mesa_comun-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_muelle-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_muelle_copia_1-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_muelle_copia_2-dia-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_muelle_copia_3-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_muelle_copia_3_copia_1-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_muelle_copia_3_copia_2-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_posada-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_recinto_aire-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_taller-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_boticaria-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_calabozo-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_camino-dia-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_cloacas-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_corredor-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_exterior-dia-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_guardia-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_guardia_copia_1-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_guardia_copia_1_copia_1-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_guardia_copia_1_copia_1_copia_1-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_guardia_copia_1_copia_1_copia_1_copia_1-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_herreria-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_laboratorio-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_palacio_patio-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_pasaje-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_posada-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_registro-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_salida_cloacas-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_salon_rey-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_taberna-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_templo-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_2-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_3-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_3_copia_1-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_4-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_5-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_boticaria-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_camino-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_comedor-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_costa-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_exterior-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_hangar-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_memorial-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_muelle-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_oficina-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_posada-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_puesto-dia-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_taller-dia-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_camino-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_exterior-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/bal_senales-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/nuevo_rov_1-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_camino-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_embarcadero-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_exterior-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_pasarela-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/rov_salida_trasera-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_camino-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_exterior-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_rompeolas-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/wyn_varadero-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_camino-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_cementerio-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_exterior-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_jardin-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/lum_muelle-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_camino-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_canal-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_exterior-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/slv_muelle-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_camino-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_exterior-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_muelle-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_palacio_patio-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/ext_salida_cloacas-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_2-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_3-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_camino-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_costa-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_exterior-noche-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/bg/ciudades_20261011/qaz_muelle-noche-v1.png",
+      "ok": true
+    }
+  ],
+  "avion": {
+    "jh": true,
+    "escritorio": true
+  },
+  "resumen": {
+    "combos": {
+      "archivos": 5,
+      "correctos": 5
+    },
+    "iconos": {
+      "archivos": 39,
+      "correctos": 39
+    },
+    "fondos_revision": {
+      "archivos": 142,
+      "correctos": 142
+    },
+    "rituales": {
+      "archivos": 30,
+      "correctos": 30
+    }
+  },
+  "rituales": [
+    {
+      "archivo": "game/images/rituales_20261011/dorian-poses-v3.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/elyra-poses-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/espiritu-agua-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/espiritu-aire-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/espiritu-aire-v3.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/espiritu-fuego-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/espiritu-luz-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/espiritu-tierra-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/estados-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/kael-concentracion-v7.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/kael-liberacion-v7.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/kael-poses-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/materiales-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/mira-poses-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/primordial-agua-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/primordial-aire-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/primordial-fuego-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/primordial-luz-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/primordial-tierra-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/sable-poses-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/sable-recovery-v3.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/sombra-bosque-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/sombra-continente-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/sombra-cuevas-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/sombra-kael-v1.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/theron-poses-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/wren-liberacion-v3.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/wren-poses-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/ysolda-poses-v2.png",
+      "ok": true
+    },
+    {
+      "archivo": "game/images/rituales_20261011/ysolda-poses-v3.png",
+      "ok": true
+    }
+  ]
+}

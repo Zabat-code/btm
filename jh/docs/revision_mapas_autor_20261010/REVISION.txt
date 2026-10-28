@@ -1,0 +1,106 @@
+BRAVIESTALE · REVISIÓN DE LOS JSON DEL AUTOR
+10 de octubre de 2026. Horas de Santo Domingo.
+
+RESULTADO
+Los cuatro archivos pasan el importador del editor: formato válido, IDs y
+destinos existentes, sin casillas compartidas. Las 244 referencias únicas
+de fondos/miniaturas de la última versión existen en el visor local.
+
+Las tres exportaciones de esta madrugada son acumulativas. La segunda
+conserva Ciudadela/Extenia y añade islas/Slevferia; la tercera conserva
+todo lo anterior y añade el barco y el Continente Perdido.
+
+VERSIONES
+  09/10 12:19:19 · 195 nodos · 18 vistas · d302fe87-8f57-47b2-9d9a-9d6265e1d6a7.json
+  10/10 00:52:23 · 207 nodos · 24 vistas · braviestale-nodos-2026-10-10T04-52-23-422Z.json
+  10/10 01:15:42 · 217 nodos · 24 vistas · braviestale-nodos-2026-10-10T05-15-42-865Z.json
+  10/10 01:24:03 · 235 nodos · 24 vistas · braviestale-nodos-2026-10-10T05-24-03-796Z.json
+
+El archivo con nombre d302fe87… es una exportación anterior que contiene
+qa_mirador_editor, un nodo de prueba. No lo mezclo con los mapas del autor.
+El borrador recomendado para continuar la revisión es:
+/home/gerardo/Desktop/braviestale-nodos-2026-10-10T05-24-03-796Z.json
+
+RESUMEN DE LOS CAMBIOS
+La base tenía 194 nodos. El último archivo contiene 235: se añadieron 43
+y se eliminaron Camino a la Ciudadela y Plaza Central de Ciudadela.
+
+— Ciudadela: reordenación del orfanato, templo, barrio, avenida, puerta y posada.
+— Extenia: camino desde la cresta norte, teatro, boutique, base militar,
+  armería y ampliación de pasajes/habitaciones del palacio. Hotel, Bar y
+  Farmacéutica sustituyen los nombres anteriores de los servicios.
+— Ballenar: casa de apuestas, gremio, hospital con pasillo, sótano y zona
+  de la secta. Rovena: cementerio y cambios de nombres de servicios.
+— Slevferia: templos por elemento y biblioteca; el antiguo muelle pasa
+  a llamarse Templo Fuego. El portal oculto provisional ya no está dibujado.
+— Barco: recorrido en una fila Proa ↔ Camarotes ↔ Cubierta.
+— Continente Perdido: 18 nodos nuevos; caminos ramificados, ruinas,
+  cráter y zonas propuestas para vampiros, necrófagos, zombis y fantasmas.
+  Sus 23 nodos forman un grupo conectado, con caminos de ida y vuelta.
+
+DETALLES A RESOLVER ANTES DE TRASLADAR EL BORRADOR A JH
+
+1. Entrada y plaza de Ciudadela.
+   Avenida Principal y Puerta Principal están sin entradas ni salidas.
+   Camino Exterior perdió su acceso norte a la ciudad. El camino normal
+   desde el bosque queda cortado. Plaza Central fue eliminada, pero JH
+   sigue usando ciudadela_plaza para el ataque de Destigio, retornos y
+   escenas. Si Avenida debe reemplazarla, adaptar el ID/eventos y
+   reconectar el acceso, respetando el nuevo orden elegido por el autor.
+
+2. Templo y orfanato.
+   El orfanato está arriba del templo en Ciudadela y en los continentes,
+   pero las direcciones siguen invertidas: el templo manda al sur y el
+   orfanato al norte. La corrección espacial sería templo.norte y
+   orfanato.sur. No se ha alterado el archivo del autor.
+
+3. Cloacas de Extenia.
+   Su acceso este todavía apunta al muelle marítimo, que ahora queda al
+   suroeste. Ese muelle regresa a Farmacéutica. Hay además otro lugar
+   renombrado como Puerto de Dirigibles al oeste de Cloacas. Falta decidir
+   qué salida corresponde a esta ruta; un sentido único podría ser
+   intencional, pero la dirección y el destino deben concordar.
+
+4. Hospital (zona de la secta).
+   Quedó sin conexión. Puede ser un área pendiente de misión, pero en
+   este JSON no hay acceso ni bloqueo de historia definido para ella.
+   Es el tercer nodo completamente aislado junto a Avenida y Puerta.
+
+5. Vistas generales y mapas locales.
+   40 nodos nuevos solo aparecen en las vistas continentales; no están
+   todavía asignados a los mapas locales jugables. Armería de Extenia
+   también desapareció de EXT, aunque sigue en el continente. La vista
+   CID_TODO mantiene otras posiciones para varios lugares de Ciudadela:
+   por ejemplo, templo [-6,1] frente a [0,3] y orfanato [0,4] frente a [0,2].
+   Unificar estas vistas usando el diseño que apruebe el autor.
+
+6. Servicios y NPC copiados.
+   Los cinco templos nuevos de Slevferia heredaron servicio=muelle y
+   los mismos dos residentes. El muelle original, Templo Fuego, sigue
+   siendo muelle en datos. Las tres copias del hospital repiten a Amaro
+   y al otro residente. Ajustar estas funciones y habitantes al escribir
+   las escenas; por ahora son plantillas de diseño, no nuevos servicios.
+
+7. Boceto y arte pendiente.
+   26 de los 43 lugares nuevos no tienen fondo. Es compatible con el
+   trabajo por marcadores que pidió el autor. Los nombres repetidos
+   (Pasaje, camino (copia), Base militar (copia)) son provisionales;
+   conviene darles rótulos visibles distintos al desarrollar sus escenas.
+
+8. Bloqueos y continuidad.
+   El grafo del editor no incluye todos los bloqueos del guion. La
+   galería 5–6 tiene un bloqueo de historia en JH, aunque aparece conectada
+   en el JSON; por eso no debe usarse como acceso alternativo normal a
+   Ciudadela al faltar la puerta sur. Los pasos de ida de la huida ya
+   existían en la base y no se cuentan como errores nuevos.
+   La vuelta a Aldenbrock conserva sus rutas locales anteriores y sigue
+   separada del nuevo camino continental; adaptar su traslado al integrar.
+
+ALCANCE DE ESTA REVISIÓN
+Análisis estático del importador, diferencias de las cuatro versiones,
+posiciones, accesos y archivos de imágenes. No es una prueba jugable del
+mapa nuevo. Los JSON del autor y su pestaña permanecen intactos; no se
+ha cambiado el juego ni se han reconstruido las demos.
+
+El informe detallado y las diferencias por nodo/vista están en:
+/home/gerardo/Desktop/btm/jh/docs/revision_mapas_autor_20261010/REVISION.json

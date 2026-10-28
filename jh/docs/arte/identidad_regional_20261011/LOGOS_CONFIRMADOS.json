@@ -1,0 +1,50 @@
+[
+  {
+    "region": "Ciudadela",
+    "seleccion": "B",
+    "fuente_original": "/home/gerardo/Desktop/ChatGPT Image Oct 11, 2026, 12_29_14 AM-1.png",
+    "referencia": "docs/arte/identidad_regional_20261011/referencias/ciudadela_opciones_ABC.png",
+    "sha256": "55d9dbcc6a92fab0fcaf7918da6277bad30a54cf1cb3f00076b3fd80ead0701f",
+    "nota": "Hoja original íntegra; usar exclusivamente la opción seleccionada. No hay recorte independiente aprobado."
+  },
+  {
+    "region": "Aldenbrock",
+    "seleccion": "C",
+    "fuente_original": "/home/gerardo/Desktop/ChatGPT Image Oct 11, 2026, 12_29_16 AM-2.png",
+    "referencia": "docs/arte/identidad_regional_20261011/referencias/aldenbrock_opciones_ABC.png",
+    "sha256": "f07057f959a096e9f98279afb1228845b8055e75866aa49c32d9da7bfc590390",
+    "nota": "Hoja original íntegra; usar exclusivamente la opción seleccionada. No hay recorte independiente aprobado."
+  },
+  {
+    "region": "Puerto Ballenar",
+    "seleccion": "B",
+    "fuente_original": "/home/gerardo/Desktop/ChatGPT Image Oct 11, 2026, 12_29_17 AM-3.png",
+    "referencia": "docs/arte/identidad_regional_20261011/referencias/puerto_ballenar_opciones_ABC.png",
+    "sha256": "cd92bc23783ca3f62b8f8df4b7c2fcabbcd36ff789ae851c518567fc7da9c1cf",
+    "nota": "Hoja original íntegra; usar exclusivamente la opción seleccionada. No hay recorte independiente aprobado."
+  },
+  {
+    "region": "Lumensia",
+    "seleccion": "C",
+    "fuente_original": "/home/gerardo/Desktop/ChatGPT Image Oct 11, 2026, 12_29_19 AM-4.png",
+    "referencia": "docs/arte/identidad_regional_20261011/referencias/lumensia_opciones_ABC.png",
+    "sha256": "ed84a18c4516d30583d2f6de4b1f18fcc4a5fbe4568a1c8ea331bf3c2ad56d3b",
+    "nota": "Hoja original íntegra; usar exclusivamente la opción seleccionada. No hay recorte independiente aprobado."
+  },
+  {
+    "region": "Caleta Rovena",
+    "seleccion": "C",
+    "fuente_original": "/home/gerardo/Desktop/ChatGPT Image Oct 11, 2026, 12_29_21 AM-5.png",
+    "referencia": "docs/arte/identidad_regional_20261011/referencias/caleta_rovena_opciones_ABC.png",
+    "sha256": "0fdd7a31bca994fb1eb8e4459df415810357beec2a1727fb230995a11399abcb",
+    "nota": "Hoja original íntegra; usar exclusivamente la opción seleccionada. No hay recorte independiente aprobado."
+  },
+  {
+    "region": "Bahía Wyndmere",
+    "seleccion": "B",
+    "fuente_original": "/home/gerardo/Desktop/ChatGPT Image Oct 11, 2026, 12_29_23 AM-6.png",
+    "referencia": "docs/arte/identidad_regional_20261011/referencias/bahia_wyndmere_opciones_ABC.png",
+    "sha256": "6114c869d234d03cd402695454dcc7062036f022d0815f83442cb610b4d86d4a",
+    "nota": "Hoja original íntegra; usar exclusivamente la opción seleccionada. No hay recorte independiente aprobado."
+  }
+]

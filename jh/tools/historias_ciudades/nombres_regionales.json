@@ -1,0 +1,1019 @@
+{
+  "version": 1,
+  "criterio": "Solo NPC nuevos de historias_postdemo; preservar IDs y reparto anterior. Distribución por ciudad y lugar.",
+  "excluidos": [
+    "Everett",
+    "Roscoe",
+    "Baraka",
+    "Íñigo",
+    "Blas",
+    "Mencía"
+  ],
+  "regiones": {
+    "BAL": "Europa costera; nombres de tradición ibérica",
+    "ROV": "España; Índigo como nombre autorizado por Gerardo",
+    "WYN": "Francia; equivalentes españoles",
+    "LUM": "Nombres europeos variados",
+    "SLV": "Nombres europeos del norte y centro",
+    "EXT": "Nombres de uso norteamericano y equivalentes españoles",
+    "QAZ": "Tradiciones africanas variadas; conservar opciones ya diferenciadas"
+  },
+  "personajes": {
+    "vico_ballenar": {
+      "anterior": "Vico",
+      "nombre": "Baltasar",
+      "ciudad": "BAL",
+      "nodo": "bal_senales"
+    },
+    "leda_ballenar": {
+      "anterior": "Leda",
+      "nombre": "Jacinta",
+      "ciudad": "BAL",
+      "nodo": "muelle_ballenar"
+    },
+    "amaro_ballenar": {
+      "anterior": "Amaro",
+      "nombre": "Cipriano",
+      "ciudad": "BAL",
+      "nodo": "bal_boticaria"
+    },
+    "tessa_ballenar": {
+      "anterior": "Tessa",
+      "nombre": "Violante",
+      "ciudad": "BAL",
+      "nodo": "mercado_ballenar"
+    },
+    "maura_rovena": {
+      "anterior": "Maura",
+      "nombre": "Elvira",
+      "ciudad": "ROV",
+      "nodo": "rov_herreria"
+    },
+    "gisel_rovena": {
+      "anterior": "Gisel",
+      "nombre": "Guiomar",
+      "ciudad": "ROV",
+      "nodo": "rov_registro"
+    },
+    "rema_rovena": {
+      "anterior": "Rema",
+      "nombre": "Marisol",
+      "ciudad": "ROV",
+      "nodo": "rov_tejidos"
+    },
+    "eldan_rovena": {
+      "anterior": "Eldan",
+      "nombre": "Pelayo",
+      "ciudad": "ROV",
+      "nodo": "rov_embarcadero"
+    },
+    "nela_wyndmere": {
+      "anterior": "Nela",
+      "nombre": "Delfina",
+      "ciudad": "WYN",
+      "nodo": "bahia_wyndmere"
+    },
+    "dima_wyndmere": {
+      "anterior": "Dima",
+      "nombre": "Gaspar",
+      "ciudad": "WYN",
+      "nodo": "wyn_varadero"
+    },
+    "bruna_wyndmere": {
+      "anterior": "Bruna",
+      "nombre": "Genoveva",
+      "ciudad": "WYN",
+      "nodo": "wyn_herreria"
+    },
+    "soren_wyndmere": {
+      "anterior": "Soren",
+      "nombre": "Octavio",
+      "ciudad": "WYN",
+      "nodo": "wyn_registro"
+    },
+    "osa_lumensia": {
+      "anterior": "Osa",
+      "nombre": "Otilia",
+      "ciudad": "LUM",
+      "nodo": "lum_archivo"
+    },
+    "celin_lumensia": {
+      "anterior": "Celin",
+      "nombre": "Cosme",
+      "ciudad": "LUM",
+      "nodo": "lum_taberna"
+    },
+    "eiran_lumensia": {
+      "anterior": "Eiran",
+      "nombre": "Lorenzo",
+      "ciudad": "LUM",
+      "nodo": "lum_jardin"
+    },
+    "vela_lumensia": {
+      "anterior": "Vela",
+      "nombre": "Prudencia",
+      "ciudad": "LUM",
+      "nodo": "lum_posada"
+    },
+    "aeren_slevferia": {
+      "anterior": "Aeren",
+      "nombre": "Ulrich",
+      "ciudad": "SLV",
+      "nodo": "slv_archivo"
+    },
+    "varek_slevferia": {
+      "anterior": "Varek",
+      "nombre": "Magnus",
+      "ciudad": "SLV",
+      "nodo": "slv_taller"
+    },
+    "selme_slevferia": {
+      "anterior": "Selme",
+      "nombre": "Astrid",
+      "ciudad": "SLV",
+      "nodo": "slv_recinto_aire"
+    },
+    "lurea_slevferia": {
+      "anterior": "Lurea",
+      "nombre": "Solveig",
+      "ciudad": "SLV",
+      "nodo": "slv_posada"
+    },
+    "ulda_extenia": {
+      "anterior": "Ulda",
+      "nombre": "Winifreda",
+      "ciudad": "EXT",
+      "nodo": "ext_herreria"
+    },
+    "nima_extenia": {
+      "anterior": "Nima",
+      "nombre": "Virginia",
+      "ciudad": "EXT",
+      "nodo": "ext_posada"
+    },
+    "torven_extenia": {
+      "anterior": "Torven",
+      "nombre": "Natán",
+      "ciudad": "EXT",
+      "nodo": "extenia"
+    },
+    "darel_extenia": {
+      "anterior": "Darel",
+      "nombre": "Wesley",
+      "ciudad": "EXT",
+      "nodo": "ext_registro"
+    },
+    "asani_quazelia": {
+      "anterior": "Asani",
+      "nombre": "Kofi",
+      "ciudad": "QAZ",
+      "nodo": "qaz_camino"
+    },
+    "temba_quazelia": {
+      "anterior": "Temba",
+      "nombre": "Omari",
+      "ciudad": "QAZ",
+      "nodo": "qaz_boticaria"
+    },
+    "denko_quazelia": {
+      "anterior": "Denko",
+      "nombre": "Bongani",
+      "ciudad": "QAZ",
+      "nodo": "qaz_posada"
+    },
+    "safira_quazelia": {
+      "anterior": "Safira",
+      "nombre": "Zanele",
+      "ciudad": "QAZ",
+      "nodo": "qaz_oficina"
+    },
+    "vec_bal_senae": {
+      "anterior": "Senae",
+      "nombre": "Néstor",
+      "ciudad": "BAL",
+      "nodo": "muelle_ballenar"
+    },
+    "vec_bal_iria": {
+      "anterior": "Iria",
+      "nombre": "Esperanza",
+      "ciudad": "BAL",
+      "nodo": "puerto_ballenar"
+    },
+    "vec_bal_naldo": {
+      "anterior": "Naldo",
+      "nombre": "Gonzalo",
+      "ciudad": "BAL",
+      "nodo": "puerto_ballenar"
+    },
+    "vec_bal_bela": {
+      "anterior": "Bela",
+      "nombre": "Brígida",
+      "ciudad": "BAL",
+      "nodo": "bal_registro"
+    },
+    "vec_bal_eume": {
+      "anterior": "Eume",
+      "nombre": "Dolores",
+      "ciudad": "BAL",
+      "nodo": "bal_registro"
+    },
+    "vec_bal_neris": {
+      "anterior": "Neris",
+      "nombre": "Leonor",
+      "ciudad": "BAL",
+      "nodo": "bal_boticaria"
+    },
+    "vec_bal_leris": {
+      "anterior": "Leris",
+      "nombre": "Magdalena",
+      "ciudad": "BAL",
+      "nodo": "taberna_ballenar"
+    },
+    "vec_bal_nay": {
+      "anterior": "Nay",
+      "nombre": "Inés",
+      "ciudad": "BAL",
+      "nodo": "taberna_ballenar"
+    },
+    "vec_bal_juna": {
+      "anterior": "Juna",
+      "nombre": "Eulalia",
+      "ciudad": "BAL",
+      "nodo": "bal_posada"
+    },
+    "vec_bal_bento": {
+      "anterior": "Bento",
+      "nombre": "Tristán",
+      "ciudad": "BAL",
+      "nodo": "bal_posada"
+    },
+    "vec_bal_odel": {
+      "anterior": "Odel",
+      "nombre": "Leopoldo",
+      "ciudad": "BAL",
+      "nodo": "bal_herreria"
+    },
+    "vec_bal_lisel": {
+      "anterior": "Lisel",
+      "nombre": "Salomé",
+      "ciudad": "BAL",
+      "nodo": "bal_herreria"
+    },
+    "vec_bal_calen": {
+      "anterior": "Calen",
+      "nombre": "Benito",
+      "ciudad": "BAL",
+      "nodo": "templo_ballenar"
+    },
+    "vec_bal_toria": {
+      "anterior": "Toria",
+      "nombre": "Águeda",
+      "ciudad": "BAL",
+      "nodo": "templo_ballenar"
+    },
+    "vec_bal_isen": {
+      "anterior": "Isen",
+      "nombre": "Arturo",
+      "ciudad": "BAL",
+      "nodo": "bal_camino"
+    },
+    "vec_bal_runa": {
+      "anterior": "Runa",
+      "nombre": "Remedios",
+      "ciudad": "BAL",
+      "nodo": "bal_camino"
+    },
+    "vec_bal_otil": {
+      "anterior": "Otil",
+      "nombre": "Fermín",
+      "ciudad": "BAL",
+      "nodo": "mercado_ballenar"
+    },
+    "vec_bal_selda": {
+      "anterior": "Selda",
+      "nombre": "Begoña",
+      "ciudad": "BAL",
+      "nodo": "bal_consejo"
+    },
+    "vec_bal_falen": {
+      "anterior": "Falen",
+      "nombre": "Esteban",
+      "ciudad": "BAL",
+      "nodo": "bal_consejo"
+    },
+    "vec_bal_nuban": {
+      "anterior": "Nuban",
+      "nombre": "Joaquín",
+      "ciudad": "BAL",
+      "nodo": "bal_senales"
+    },
+    "vec_rov_enia": {
+      "anterior": "Enia",
+      "nombre": "Jimena",
+      "ciudad": "ROV",
+      "nodo": "caleta_rovena"
+    },
+    "vec_rov_telio": {
+      "anterior": "Telio",
+      "nombre": "Hernando",
+      "ciudad": "ROV",
+      "nodo": "caleta_rovena"
+    },
+    "vec_rov_ada": {
+      "anterior": "Ada",
+      "nombre": "Úrsula",
+      "ciudad": "ROV",
+      "nodo": "rov_registro"
+    },
+    "vec_rov_yara": {
+      "anterior": "Yara",
+      "nombre": "Consuelo",
+      "ciudad": "ROV",
+      "nodo": "rov_boticaria"
+    },
+    "vec_rov_len": {
+      "anterior": "Len",
+      "nombre": "Sancho",
+      "ciudad": "ROV",
+      "nodo": "rov_boticaria"
+    },
+    "vec_rov_resta": {
+      "anterior": "Resta",
+      "nombre": "Teresa",
+      "ciudad": "ROV",
+      "nodo": "rov_taberna"
+    },
+    "vec_rov_naro": {
+      "anterior": "Naro",
+      "nombre": "Fadrique",
+      "ciudad": "ROV",
+      "nodo": "rov_taberna"
+    },
+    "vec_rov_irsa": {
+      "anterior": "Irsa",
+      "nombre": "Beatriz",
+      "ciudad": "ROV",
+      "nodo": "rov_embarcadero"
+    },
+    "vec_rov_meva": {
+      "anterior": "Meva",
+      "nombre": "Aldara",
+      "ciudad": "ROV",
+      "nodo": "rov_posada"
+    },
+    "vec_rov_haden": {
+      "anterior": "Haden",
+      "nombre": "Teobaldo",
+      "ciudad": "ROV",
+      "nodo": "rov_posada"
+    },
+    "vec_rov_nolen": {
+      "anterior": "Nolen",
+      "nombre": "Vicente",
+      "ciudad": "ROV",
+      "nodo": "rov_herreria"
+    },
+    "vec_rov_luria": {
+      "anterior": "Luria",
+      "nombre": "Pilar",
+      "ciudad": "ROV",
+      "nodo": "rov_templo_tierra"
+    },
+    "vec_rov_cair": {
+      "anterior": "Cair",
+      "nombre": "Lope",
+      "ciudad": "ROV",
+      "nodo": "rov_templo_tierra"
+    },
+    "vec_rov_sira": {
+      "anterior": "Sira",
+      "nombre": "Soledad",
+      "ciudad": "ROV",
+      "nodo": "rov_camino"
+    },
+    "vec_rov_belda": {
+      "anterior": "Belda",
+      "nombre": "Eloísa",
+      "ciudad": "ROV",
+      "nodo": "rov_camino"
+    },
+    "vec_rov_vena": {
+      "anterior": "Vena",
+      "nombre": "Nieves",
+      "ciudad": "ROV",
+      "nodo": "rov_tejidos"
+    },
+    "vec_rov_orla": {
+      "anterior": "Orla",
+      "nombre": "Dulce",
+      "ciudad": "ROV",
+      "nodo": "rov_reunion"
+    },
+    "vec_rov_fedir": {
+      "anterior": "Fedir",
+      "nombre": "Beltrán",
+      "ciudad": "ROV",
+      "nodo": "rov_reunion"
+    },
+    "vec_rov_taris": {
+      "anterior": "Taris",
+      "nombre": "Amparo",
+      "ciudad": "ROV",
+      "nodo": "rov_salida_trasera"
+    },
+    "vec_rov_orbel": {
+      "anterior": "Orbel",
+      "nombre": "Gumersindo",
+      "ciudad": "ROV",
+      "nodo": "rov_salida_trasera"
+    },
+    "vec_rov_ilan": {
+      "anterior": "Ilan",
+      "nombre": "Quintín",
+      "ciudad": "ROV",
+      "nodo": "rov_casa_wren"
+    },
+    "vec_rov_dava": {
+      "anterior": "Dava",
+      "nombre": "Lourdes",
+      "ciudad": "ROV",
+      "nodo": "rov_casa_wren"
+    },
+    "vec_wyn_eda": {
+      "anterior": "Eda",
+      "nombre": "Estela",
+      "ciudad": "WYN",
+      "nodo": "bahia_wyndmere"
+    },
+    "vec_wyn_lera": {
+      "anterior": "Lera",
+      "nombre": "Blandina",
+      "ciudad": "WYN",
+      "nodo": "wyn_registro"
+    },
+    "vec_wyn_ona": {
+      "anterior": "Ona",
+      "nombre": "Violeta",
+      "ciudad": "WYN",
+      "nodo": "wyn_boticaria"
+    },
+    "vec_wyn_vesan": {
+      "anterior": "Vesan",
+      "nombre": "Renato",
+      "ciudad": "WYN",
+      "nodo": "wyn_boticaria"
+    },
+    "vec_wyn_amel": {
+      "anterior": "Amel",
+      "nombre": "Edmundo",
+      "ciudad": "WYN",
+      "nodo": "wyn_taberna"
+    },
+    "vec_wyn_saira": {
+      "anterior": "Saira",
+      "nombre": "Eugenia",
+      "ciudad": "WYN",
+      "nodo": "wyn_taberna"
+    },
+    "vec_wyn_ravel": {
+      "anterior": "Ravel",
+      "nombre": "Ambrosio",
+      "ciudad": "WYN",
+      "nodo": "wyn_varadero"
+    },
+    "vec_wyn_velaine": {
+      "anterior": "Velaine",
+      "nombre": "Celeste",
+      "ciudad": "WYN",
+      "nodo": "wyn_posada"
+    },
+    "vec_wyn_orenna": {
+      "anterior": "Orenna",
+      "nombre": "Honorina",
+      "ciudad": "WYN",
+      "nodo": "wyn_posada"
+    },
+    "vec_wyn_avel": {
+      "anterior": "Avel",
+      "nombre": "Arístides",
+      "ciudad": "WYN",
+      "nodo": "wyn_herreria"
+    },
+    "vec_wyn_halen": {
+      "anterior": "Halen",
+      "nombre": "Anselmo",
+      "ciudad": "WYN",
+      "nodo": "wyn_templo"
+    },
+    "vec_wyn_nor": {
+      "anterior": "Nor",
+      "nombre": "Ludovico",
+      "ciudad": "WYN",
+      "nodo": "wyn_templo"
+    },
+    "vec_wyn_lenae": {
+      "anterior": "Lenae",
+      "nombre": "Lucrecia",
+      "ciudad": "WYN",
+      "nodo": "wyn_templo"
+    },
+    "vec_wyn_cira": {
+      "anterior": "Cira",
+      "nombre": "Antonieta",
+      "ciudad": "WYN",
+      "nodo": "wyn_camino"
+    },
+    "vec_wyn_feroa": {
+      "anterior": "Feroa",
+      "nombre": "Bernardina",
+      "ciudad": "WYN",
+      "nodo": "wyn_camino"
+    },
+    "vec_wyn_tala": {
+      "anterior": "Tala",
+      "nombre": "Constanza",
+      "ciudad": "WYN",
+      "nodo": "wyn_rompeolas"
+    },
+    "vec_wyn_nurel": {
+      "anterior": "Nurel",
+      "nombre": "Florencio",
+      "ciudad": "WYN",
+      "nodo": "wyn_rompeolas"
+    },
+    "vec_wyn_mera": {
+      "anterior": "Mera",
+      "nombre": "Margarita",
+      "ciudad": "WYN",
+      "nodo": "wyn_casa_orin"
+    },
+    "vec_wyn_sorel": {
+      "anterior": "Sorel",
+      "nombre": "Ulises",
+      "ciudad": "WYN",
+      "nodo": "wyn_casa_orin"
+    },
+    "vec_lum_tiria": {
+      "anterior": "Tiria",
+      "nombre": "Allegra",
+      "ciudad": "LUM",
+      "nodo": "lumenia"
+    },
+    "vec_lum_iver": {
+      "anterior": "Iver",
+      "nombre": "Dante",
+      "ciudad": "LUM",
+      "nodo": "lumenia"
+    },
+    "vec_lum_yuren": {
+      "anterior": "Yuren",
+      "nombre": "Marcelo",
+      "ciudad": "LUM",
+      "nodo": "lum_archivo"
+    },
+    "vec_lum_naire": {
+      "anterior": "Naire",
+      "nombre": "Luciana",
+      "ciudad": "LUM",
+      "nodo": "lum_boticaria"
+    },
+    "vec_lum_ceria": {
+      "anterior": "Ceria",
+      "nombre": "Federica",
+      "ciudad": "LUM",
+      "nodo": "lum_boticaria"
+    },
+    "vec_lum_uren": {
+      "anterior": "Uren",
+      "nombre": "Enzo",
+      "ciudad": "LUM",
+      "nodo": "lum_taberna"
+    },
+    "vec_lum_narel": {
+      "anterior": "Narel",
+      "nombre": "Fiorella",
+      "ciudad": "LUM",
+      "nodo": "lum_muelle"
+    },
+    "vec_lum_elenia": {
+      "anterior": "Elenia",
+      "nombre": "Isadora",
+      "ciudad": "LUM",
+      "nodo": "lum_muelle"
+    },
+    "vec_lum_risel": {
+      "anterior": "Risel",
+      "nombre": "Ágata",
+      "ciudad": "LUM",
+      "nodo": "lum_posada"
+    },
+    "vec_lum_darelien": {
+      "anterior": "Darelien",
+      "nombre": "Domingo",
+      "ciudad": "LUM",
+      "nodo": "lum_herreria"
+    },
+    "vec_lum_uria": {
+      "anterior": "Uria",
+      "nombre": "Leticia",
+      "ciudad": "LUM",
+      "nodo": "lum_herreria"
+    },
+    "vec_lum_aneth": {
+      "anterior": "Aneth",
+      "nombre": "Fabiola",
+      "ciudad": "LUM",
+      "nodo": "lum_templo"
+    },
+    "vec_lum_galen": {
+      "anterior": "Galen",
+      "nombre": "Ernesto",
+      "ciudad": "LUM",
+      "nodo": "lum_templo"
+    },
+    "vec_lum_orian": {
+      "anterior": "Orian",
+      "nombre": "Alfonso",
+      "ciudad": "LUM",
+      "nodo": "lum_camino"
+    },
+    "vec_lum_feia": {
+      "anterior": "Feia",
+      "nombre": "Casandra",
+      "ciudad": "LUM",
+      "nodo": "lum_camino"
+    },
+    "vec_lum_lerisna": {
+      "anterior": "Lerisna",
+      "nombre": "Ofelia",
+      "ciudad": "LUM",
+      "nodo": "lum_casa_elyra"
+    },
+    "vec_lum_oden": {
+      "anterior": "Oden",
+      "nombre": "Máximo",
+      "ciudad": "LUM",
+      "nodo": "lum_casa_elyra"
+    },
+    "vec_lum_taren": {
+      "anterior": "Taren",
+      "nombre": "Lázaro",
+      "ciudad": "LUM",
+      "nodo": "lum_cementerio"
+    },
+    "vec_lum_iriael": {
+      "anterior": "Iriael",
+      "nombre": "Teodora",
+      "ciudad": "LUM",
+      "nodo": "lum_cementerio"
+    },
+    "vec_lum_sela": {
+      "anterior": "Sela",
+      "nombre": "Cándida",
+      "ciudad": "LUM",
+      "nodo": "lum_jardin"
+    },
+    "vec_slv_arel": {
+      "anterior": "Arel",
+      "nombre": "Bruno",
+      "ciudad": "SLV",
+      "nodo": "slevferia"
+    },
+    "vec_slv_narea": {
+      "anterior": "Narea",
+      "nombre": "Mafalda",
+      "ciudad": "SLV",
+      "nodo": "slevferia"
+    },
+    "vec_slv_eleni": {
+      "anterior": "Eleni",
+      "nombre": "Helga",
+      "ciudad": "SLV",
+      "nodo": "slv_archivo"
+    },
+    "vec_slv_nesel": {
+      "anterior": "Nesel",
+      "nombre": "Dagmar",
+      "ciudad": "SLV",
+      "nodo": "slv_boticaria"
+    },
+    "vec_slv_irel": {
+      "anterior": "Irel",
+      "nombre": "Hugo",
+      "ciudad": "SLV",
+      "nodo": "slv_boticaria"
+    },
+    "vec_slv_parel": {
+      "anterior": "Parel",
+      "nombre": "Gustavo",
+      "ciudad": "SLV",
+      "nodo": "slv_mesa_comun"
+    },
+    "vec_slv_tinia": {
+      "anterior": "Tinia",
+      "nombre": "Frida",
+      "ciudad": "SLV",
+      "nodo": "slv_mesa_comun"
+    },
+    "vec_slv_caeren": {
+      "anterior": "Caeren",
+      "nombre": "Conrado",
+      "ciudad": "SLV",
+      "nodo": "slv_muelle"
+    },
+    "vec_slv_olea": {
+      "anterior": "Olea",
+      "nombre": "Hilda",
+      "ciudad": "SLV",
+      "nodo": "slv_muelle"
+    },
+    "vec_slv_hara": {
+      "anterior": "Hara",
+      "nombre": "Edvige",
+      "ciudad": "SLV",
+      "nodo": "slv_posada"
+    },
+    "vec_slv_virel": {
+      "anterior": "Virel",
+      "nombre": "Rodolfo",
+      "ciudad": "SLV",
+      "nodo": "slv_taller"
+    },
+    "vec_slv_calenia": {
+      "anterior": "Calenia",
+      "nombre": "Brunilda",
+      "ciudad": "SLV",
+      "nodo": "slv_recinto_aire"
+    },
+    "vec_slv_isera": {
+      "anterior": "Isera",
+      "nombre": "Gisela",
+      "ciudad": "SLV",
+      "nodo": "slv_camino"
+    },
+    "vec_slv_doren": {
+      "anterior": "Doren",
+      "nombre": "Otón",
+      "ciudad": "SLV",
+      "nodo": "slv_camino"
+    },
+    "vec_slv_laeris": {
+      "anterior": "Laeris",
+      "nombre": "Elsa",
+      "ciudad": "SLV",
+      "nodo": "slv_alindras"
+    },
+    "vec_slv_nurelien": {
+      "anterior": "Nurelien",
+      "nombre": "Svend",
+      "ciudad": "SLV",
+      "nodo": "slv_alindras"
+    },
+    "vec_slv_aerel": {
+      "anterior": "Aerel",
+      "nombre": "Wolfgang",
+      "ciudad": "SLV",
+      "nodo": "slv_canal"
+    },
+    "vec_slv_fenel": {
+      "anterior": "Fenel",
+      "nombre": "Minerva",
+      "ciudad": "SLV",
+      "nodo": "slv_canal"
+    },
+    "vec_ext_asha": {
+      "anterior": "Asha",
+      "nombre": "Gladys",
+      "ciudad": "EXT",
+      "nodo": "extenia"
+    },
+    "vec_ext_ova": {
+      "anterior": "Ova",
+      "nombre": "Eunice",
+      "ciudad": "EXT",
+      "nodo": "ext_registro"
+    },
+    "vec_ext_ruma": {
+      "anterior": "Ruma",
+      "nombre": "Enriqueta",
+      "ciudad": "EXT",
+      "nodo": "ext_boticaria"
+    },
+    "vec_ext_sen": {
+      "anterior": "Sen",
+      "nombre": "Otis",
+      "ciudad": "EXT",
+      "nodo": "ext_boticaria"
+    },
+    "vec_ext_bira": {
+      "anterior": "Bira",
+      "nombre": "Berenice",
+      "ciudad": "EXT",
+      "nodo": "ext_taberna"
+    },
+    "vec_ext_ralena": {
+      "anterior": "Ralena",
+      "nombre": "Cornelia",
+      "ciudad": "EXT",
+      "nodo": "ext_taberna"
+    },
+    "vec_ext_kor": {
+      "anterior": "Kor",
+      "nombre": "Warren",
+      "ciudad": "EXT",
+      "nodo": "ext_muelle"
+    },
+    "vec_ext_eira": {
+      "anterior": "Eira",
+      "nombre": "Matilde",
+      "ciudad": "EXT",
+      "nodo": "ext_muelle"
+    },
+    "vec_ext_sena": {
+      "anterior": "Sena",
+      "nombre": "Rubí",
+      "ciudad": "EXT",
+      "nodo": "ext_posada"
+    },
+    "vec_ext_turen": {
+      "anterior": "Turen",
+      "nombre": "Mateo",
+      "ciudad": "EXT",
+      "nodo": "ext_herreria"
+    },
+    "vec_ext_orven": {
+      "anterior": "Orven",
+      "nombre": "Haroldo",
+      "ciudad": "EXT",
+      "nodo": "ext_templo"
+    },
+    "vec_ext_anira": {
+      "anterior": "Anira",
+      "nombre": "Luella",
+      "ciudad": "EXT",
+      "nodo": "ext_templo"
+    },
+    "vec_ext_kera": {
+      "anterior": "Kera",
+      "nombre": "Dorotea",
+      "ciudad": "EXT",
+      "nodo": "ext_camino"
+    },
+    "vec_ext_rovel": {
+      "anterior": "Rovel",
+      "nombre": "Chester",
+      "ciudad": "EXT",
+      "nodo": "ext_camino"
+    },
+    "vec_ext_ilven": {
+      "anterior": "Ilven",
+      "nombre": "Franklin",
+      "ciudad": "EXT",
+      "nodo": "ext_palacio_patio"
+    },
+    "vec_ext_kalen": {
+      "anterior": "Kalen",
+      "nombre": "Wilson",
+      "ciudad": "EXT",
+      "nodo": "ext_palacio_patio"
+    },
+    "vec_qaz_nessae": {
+      "anterior": "Nessae",
+      "nombre": "Abena",
+      "ciudad": "QAZ",
+      "nodo": "qaz_plaza"
+    },
+    "vec_qaz_badu": {
+      "anterior": "Badu",
+      "nombre": "Badu",
+      "ciudad": "QAZ",
+      "nodo": "qaz_plaza"
+    },
+    "vec_qaz_suli": {
+      "anterior": "Suli",
+      "nombre": "Yetunde",
+      "ciudad": "QAZ",
+      "nodo": "qaz_oficina"
+    },
+    "vec_qaz_kesi": {
+      "anterior": "Kesi",
+      "nombre": "Ngozi",
+      "ciudad": "QAZ",
+      "nodo": "qaz_boticaria"
+    },
+    "vec_qaz_makena": {
+      "anterior": "Makena",
+      "nombre": "Makena",
+      "ciudad": "QAZ",
+      "nodo": "qaz_comedor"
+    },
+    "vec_qaz_lumo": {
+      "anterior": "Lumo",
+      "nombre": "Chidi",
+      "ciudad": "QAZ",
+      "nodo": "qaz_comedor"
+    },
+    "vec_qaz_beni": {
+      "anterior": "Beni",
+      "nombre": "Sipho",
+      "ciudad": "QAZ",
+      "nodo": "qaz_muelle"
+    },
+    "vec_qaz_tavi": {
+      "anterior": "Tavi",
+      "nombre": "Folake",
+      "ciudad": "QAZ",
+      "nodo": "qaz_muelle"
+    },
+    "vec_qaz_sefu": {
+      "anterior": "Sefu",
+      "nombre": "Sefu",
+      "ciudad": "QAZ",
+      "nodo": "qaz_posada"
+    },
+    "vec_qaz_zuri": {
+      "anterior": "Zuri",
+      "nombre": "Zuri",
+      "ciudad": "QAZ",
+      "nodo": "qaz_taller"
+    },
+    "vec_qaz_mosi": {
+      "anterior": "Mosi",
+      "nombre": "Mosi",
+      "ciudad": "QAZ",
+      "nodo": "qaz_taller"
+    },
+    "vec_qaz_amali": {
+      "anterior": "Amali",
+      "nombre": "Akosua",
+      "ciudad": "QAZ",
+      "nodo": "qaz_memorial"
+    },
+    "vec_qaz_kito": {
+      "anterior": "Kito",
+      "nombre": "Kito",
+      "ciudad": "QAZ",
+      "nodo": "qaz_memorial"
+    },
+    "vec_qaz_nia": {
+      "anterior": "Nia",
+      "nombre": "Thandiwe",
+      "ciudad": "QAZ",
+      "nodo": "qaz_camino"
+    },
+    "vec_qaz_tayo": {
+      "anterior": "Tayo",
+      "nombre": "Akin",
+      "ciudad": "QAZ",
+      "nodo": "qaz_hangar"
+    },
+    "vec_qaz_nuru": {
+      "anterior": "Nuru",
+      "nombre": "Nuru",
+      "ciudad": "QAZ",
+      "nodo": "qaz_hangar"
+    },
+    "vec_qaz_kena": {
+      "anterior": "Kena",
+      "nombre": "Amina",
+      "ciudad": "QAZ",
+      "nodo": "qaz_puesto"
+    },
+    "vec_qaz_sani": {
+      "anterior": "Sani",
+      "nombre": "Kwame",
+      "ciudad": "QAZ",
+      "nodo": "qaz_puesto"
+    },
+    "vec_qaz_yemi": {
+      "anterior": "Yemi",
+      "nombre": "Yemi",
+      "ciudad": "QAZ",
+      "nodo": "qaz_boveda3"
+    },
+    "vec_qaz_oba": {
+      "anterior": "Oba",
+      "nombre": "Kwesi",
+      "ciudad": "QAZ",
+      "nodo": "qaz_boveda3"
+    },
+    "arven_rovena": {
+      "anterior": "Arven",
+      "nombre": "Índigo",
+      "ciudad": "ROV",
+      "nodo": "rov_camino"
+    },
+    "ilis_rovena": {
+      "anterior": "Ilis",
+      "nombre": "Clivia",
+      "ciudad": "ROV",
+      "nodo": "rov_boticaria"
+    },
+    "fael_wyndmere": {
+      "anterior": "Fael",
+      "nombre": "Bautista",
+      "ciudad": "WYN",
+      "nodo": "wyn_taberna"
+    }
+  }
+}

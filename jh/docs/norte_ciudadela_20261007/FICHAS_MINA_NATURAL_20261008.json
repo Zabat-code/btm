@@ -1,0 +1,50 @@
+[
+  {
+    "id": "bg_subsuelo_roca_mixta",
+    "description": "Pasaje natural inicial del subsuelo. Misma roca gris azul y oscuridad legible de la cueva natural de referencia 1. La roca tiene algunas vetas y superficies ocre apagado que ocupan un tercio de las paredes; el resto sigue gris azulado. Restos de humedad, pequeñas estalactitas discretas; piso irregular ancho. No madera, lámparas, marcas de herramientas, raíles ni intervención humana. No cristales mágicos gigantes. Luz ambiental fría gris suave mezclada con rebotes terrosos neutros, sin azul saturado. Puente visual gradual entre cueva fría y cueva ocre.",
+    "category": "fondo",
+    "region": "Subsuelo de Ciudadela",
+    "logos": "Sin banderas ni emblemas",
+    "references": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_combate_cueva.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_mina_tunel_2-v1.png",
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png"
+    ],
+    "destination": "game/images/bg/bg_subsuelo_roca_mixta-v1.png",
+    "technical": "Horizontal 16:9, opaco, juego 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual Braviestale. Referencia 1: cueva natural vigente, continuidad de composición rocosa y acabados, no copiar sus cristales grandes. Referencia 2: geología y acabado del túnel ocre de destino, copiar solo según la etapa indicada. Referencia 3: maestro aprobado de acuarela/anime, textura pintada, pincel orgánico y formas simplificadas; no copiar ciudad, banderas ni motivos. Pasaje natural inicial del subsuelo. Misma roca gris azul y oscuridad legible de la cueva natural de referencia 1. La roca tiene algunas vetas y superficies ocre apagado que ocupan un tercio de las paredes; el resto sigue gris azulado. Restos de humedad, pequeñas estalactitas discretas; piso irregular ancho. No madera, lámparas, marcas de herramientas, raíles ni intervención humana. No cristales mágicos gigantes. Luz ambiental fría gris suave mezclada con rebotes terrosos neutros, sin azul saturado. Puente visual gradual entre cueva fría y cueva ocre. Encuadre panorámico horizontal 16:9 1536x864, cámara a altura de personajes, espacio ancho libre para sprites y tercio inferior despejado para diálogos. Sin personas, monstruos, texto, interfaz, marcas de agua, banderas, emblemas, símbolos, fotografía, render 3D o micrograno digital.",
+    "status": "Referencias revisadas y ficha completa antes de generar"
+  },
+  {
+    "id": "bg_subsuelo_roca_ocre",
+    "description": "Galería natural profunda y amplia del subsuelo, cuya roca es mayormente ocre terroso y gris cálido, con vestigios gris azul en las hendiduras húmedas y el fondo. Mantener las formas naturales, estalactitas discretas, paredes sin excavar, suelo irregular ancho con piedras pequeñas. Luz ambiental tenue neutra legible, no cálida de faroles. No vigas, herramientas, lámparas, estructura humana, minas excavadas ni cristales mágicos grandes. Cámara suficientemente amplia para futuros monstruos y diálogos, vacía por ahora.",
+    "category": "fondo",
+    "region": "Subsuelo de Ciudadela",
+    "logos": "Sin banderas ni emblemas",
+    "references": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_combate_cueva.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_mina_tunel_2-v1.png",
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png"
+    ],
+    "destination": "game/images/bg/bg_subsuelo_roca_ocre-v1.png",
+    "technical": "Horizontal 16:9, opaco, juego 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual Braviestale. Referencia 1: cueva natural vigente, continuidad de composición rocosa y acabados, no copiar sus cristales grandes. Referencia 2: geología y acabado del túnel ocre de destino, copiar solo según la etapa indicada. Referencia 3: maestro aprobado de acuarela/anime, textura pintada, pincel orgánico y formas simplificadas; no copiar ciudad, banderas ni motivos. Galería natural profunda y amplia del subsuelo, cuya roca es mayormente ocre terroso y gris cálido, con vestigios gris azul en las hendiduras húmedas y el fondo. Mantener las formas naturales, estalactitas discretas, paredes sin excavar, suelo irregular ancho con piedras pequeñas. Luz ambiental tenue neutra legible, no cálida de faroles. No vigas, herramientas, lámparas, estructura humana, minas excavadas ni cristales mágicos grandes. Cámara suficientemente amplia para futuros monstruos y diálogos, vacía por ahora. Encuadre panorámico horizontal 16:9 1536x864, cámara a altura de personajes, espacio ancho libre para sprites y tercio inferior despejado para diálogos. Sin personas, monstruos, texto, interfaz, marcas de agua, banderas, emblemas, símbolos, fotografía, render 3D o micrograno digital.",
+    "status": "Referencias revisadas y ficha completa antes de generar"
+  },
+  {
+    "id": "bg_cueva_rocas_minera",
+    "description": "Cueva de las Rocas norteña, roca dominante ocre terroso y gris cálido, misma geología de los túneles mineros. Cámara rocosa amplia que conserva paredes naturales pero ha sido habilitada por mineros: piso parcialmente nivelado, algunas marcas de pico, uno o dos refuerzos de madera contra las paredes, dos lámparas de aceite cálidas, herramientas discretas junto a un costado. Pasaje hacia túneles del mismo material al fondo. Primer plano amplio vacío. Nada de grandes cristales azules, agua profunda o arquitectura de ciudad.",
+    "category": "fondo",
+    "region": "Subsuelo de Ciudadela",
+    "logos": "Sin banderas ni emblemas",
+    "references": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_combate_cueva.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_mina_tunel_2-v1.png",
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png"
+    ],
+    "destination": "game/images/bg/bg_cueva_rocas_minera-v1.png",
+    "technical": "Horizontal 16:9, opaco, juego 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual Braviestale. Referencia 1: cueva natural vigente, continuidad de composición rocosa y acabados, no copiar sus cristales grandes. Referencia 2: geología y acabado del túnel ocre de destino, copiar solo según la etapa indicada. Referencia 3: maestro aprobado de acuarela/anime, textura pintada, pincel orgánico y formas simplificadas; no copiar ciudad, banderas ni motivos. Cueva de las Rocas norteña, roca dominante ocre terroso y gris cálido, misma geología de los túneles mineros. Cámara rocosa amplia que conserva paredes naturales pero ha sido habilitada por mineros: piso parcialmente nivelado, algunas marcas de pico, uno o dos refuerzos de madera contra las paredes, dos lámparas de aceite cálidas, herramientas discretas junto a un costado. Pasaje hacia túneles del mismo material al fondo. Primer plano amplio vacío. Nada de grandes cristales azules, agua profunda o arquitectura de ciudad. Encuadre panorámico horizontal 16:9 1536x864, cámara a altura de personajes, espacio ancho libre para sprites y tercio inferior despejado para diálogos. Sin personas, monstruos, texto, interfaz, marcas de agua, banderas, emblemas, símbolos, fotografía, render 3D o micrograno digital.",
+    "status": "Referencias revisadas y ficha completa antes de generar"
+  }
+]

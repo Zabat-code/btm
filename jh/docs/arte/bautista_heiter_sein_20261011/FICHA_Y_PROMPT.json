@@ -1,0 +1,27 @@
+{
+  "id": "fael_wyndmere",
+  "nombre": "Bautista",
+  "revision": 2,
+  "fuente": "Gerardo 11 octubre: combinar Heiter y Sein de Frieren, confirmado por si",
+  "categoria": "variante personaje",
+  "region": "Bahía Wyndmere B",
+  "destino": "game/images/sprites/fael_wyndmere-v2.png",
+  "maestros": [
+    "game/images/sprites/mira_capas/base.png",
+    "game/images/sprites/prota1.png"
+  ],
+  "target": "game/images/sprites/fael_wyndmere-v1.png",
+  "logos_revisados": [
+    "docs/arte/identidad_regional_20261011/referencias/bahia_wyndmere_opciones_ABC.png"
+  ],
+  "logos_en_imagen": "Ninguno; aprendiz sin uniforme estatal ni símbolo religioso copiado",
+  "descripcion": "Aprendiz joven, calidez y gafas discreta de Heiter, actitud relajada y leve barba de Sein; mismo traje propio y libro, sin alcohol ni cigarrillo",
+  "resolucion": [
+    1024,
+    1536
+  ],
+  "transparencia": true,
+  "estado_previo": "Target, maestros y logo vistos antes de producir",
+  "prompt": "Use case: stylized-concept. Asset type: full-body transparent PNG character sprite for the RenPy game Braviestale. Input image 1 is the previous original Bautista sprite, an edit target and costume reference. Input images 2 and 3 are the approved Mira and Kael masters: match their exact 2D anime line work, softly painted shading, cloth and restrained brush texture. Revise Bautista so he subtly blends the gentle intelligent warmth associated with young Heiter and the relaxed slightly world-weary approachable bearing of Sein from Frieren, while remaining an original young apprentice priest, about 24 years old. Keep the charcoal-black ankle-length novice robe, warm cream shirt, simple muted old-gold stole, brown belt, bandage pouch, sturdy boots, plain closed prayerbook held near waist, original understated design, full body and boots visible, facing slightly right, same overall scale, vertical 1024x1536. Update face to a modestly broader jaw, soft tired brown eyes, quiet faint wry smile, barely visible chin stubble; dark slightly untidy shoulder-length hair loosely tied low, thin small oval spectacles retaining the Heiter hint. Add Sein influence through relaxed shoulders and more practical worn cloth, not an exact haircut or costume. Keep youthful apprentice proportions rather than mature middle-aged veteran proportions. No cigarette, no alcohol bottle, no copied institutional or religious crest, no extra props, no national emblem, no text. Neutral daylight. Real transparent background and clean alpha; no painted backdrop, no gray/black gradient, no checkerboard, no floor, no shadow plate. Safe margins about 6 percent. The characters are only discreet design inspirations, not recognizable cosplay. Do not copy faces or outfits from Heiter or Sein exactly, and do not alter the finish of the approved masters.",
+  "modo": "image_gen integrado"
+}

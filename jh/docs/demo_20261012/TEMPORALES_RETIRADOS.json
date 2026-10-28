@@ -1,0 +1,23 @@
+[
+  {
+    "temporal": "/tmp/braviestale-demo015-linux",
+    "bytes": 450759823
+  },
+  {
+    "temporal": "/tmp/braviestale-demo015-smoke-fuentes",
+    "bytes": 4470941
+  },
+  {
+    "temporal": "/tmp/braviestale-demo015-smoke-Linux",
+    "bytes": 383529946
+  },
+  {
+    "temporal": "/tmp/braviestale-demo015-smoke-Windows-RPA",
+    "bytes": 383523308
+  },
+  {
+    "temporal": "/home/gerardo/Desktop/btm/jh/docs/demo_20261012/qa/Windows-jh.rpa",
+    "bytes": 382068693,
+    "copia_archivo_verificada": true
+  }
+]

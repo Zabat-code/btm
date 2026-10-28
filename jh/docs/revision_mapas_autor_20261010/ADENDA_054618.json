@@ -1,0 +1,196 @@
+{
+  "fuente": "JSON pegado por el autor en la conversación, guardado 2026-10-10T05:46:18.716Z",
+  "alcance": "Comparación focalizada de las conexiones transcritas; posiciones de Ciudadela comprobadas contra las mismas posiciones en el mensaje. No se generó un JSON de mapa reconstruido ni se aplicó al editor/juego.",
+  "referencia_anterior": "/home/gerardo/Desktop/braviestale-nodos-2026-10-10T05-24-03-796Z.json",
+  "conexiones_revisadas": {
+    "muralla": {
+      "norte": "puerta_montanas",
+      "oeste": "biblioteca",
+      "este": "distrito_artesanal",
+      "sur": "avenida_principal"
+    },
+    "gremio": {
+      "norte": "biblioteca",
+      "sur": "barrio_refugiados",
+      "oeste": "orfanato_ciudadela",
+      "este": "avenida_principal"
+    },
+    "entrada_coliseo": {
+      "este": "coliseo",
+      "norte": "distrito_artesanal",
+      "sur": "taberna_marta",
+      "oeste": "avenida_principal"
+    },
+    "barrio_refugiados": {
+      "norte": "gremio",
+      "oeste": "templo_refugio",
+      "este": "puertas_ciudadela"
+    },
+    "avenida_principal": {
+      "norte": "muralla",
+      "este": "entrada_coliseo",
+      "oeste": "gremio",
+      "sur": "puertas_ciudadela"
+    },
+    "taberna_marta": {
+      "este": "muelle_ciudadela",
+      "norte": "entrada_coliseo",
+      "oeste": "puertas_ciudadela"
+    },
+    "puertas_ciudadela": {
+      "norte": "avenida_principal",
+      "este": "taberna_marta",
+      "oeste": "barrio_refugiados"
+    },
+    "camino_exterior_ciudadela": {
+      "sur": "cueva_refugio",
+      "oeste": "bosque_sendero_oeste",
+      "este": "costa_claro"
+    },
+    "templo_refugio": {
+      "sur": "orfanato_ciudadela",
+      "este": "barrio_refugiados"
+    },
+    "orfanato_ciudadela": {
+      "norte": "templo_refugio",
+      "este": "gremio"
+    },
+    "ext_cloacas": {
+      "oeste": "ext_salida_cloacas",
+      "este": "ext_muelle"
+    },
+    "ext_muelle": {
+      "oeste": "ext_boticaria"
+    },
+    "bal_boticaria_copia_1_copia_1_copia_1": {}
+  },
+  "cambios": [
+    {
+      "id": "muralla",
+      "antes": {
+        "norte": "puerta_montanas",
+        "oeste": "biblioteca",
+        "este": "distrito_artesanal"
+      },
+      "despues": {
+        "norte": "puerta_montanas",
+        "oeste": "biblioteca",
+        "este": "distrito_artesanal",
+        "sur": "avenida_principal"
+      }
+    },
+    {
+      "id": "gremio",
+      "antes": {
+        "norte": "biblioteca",
+        "sur": "barrio_refugiados",
+        "oeste": "orfanato_ciudadela"
+      },
+      "despues": {
+        "norte": "biblioteca",
+        "sur": "barrio_refugiados",
+        "oeste": "orfanato_ciudadela",
+        "este": "avenida_principal"
+      }
+    },
+    {
+      "id": "entrada_coliseo",
+      "antes": {
+        "este": "coliseo",
+        "norte": "distrito_artesanal",
+        "sur": "taberna_marta"
+      },
+      "despues": {
+        "este": "coliseo",
+        "norte": "distrito_artesanal",
+        "sur": "taberna_marta",
+        "oeste": "avenida_principal"
+      }
+    },
+    {
+      "id": "barrio_refugiados",
+      "antes": {
+        "norte": "gremio",
+        "oeste": "templo_refugio"
+      },
+      "despues": {
+        "norte": "gremio",
+        "oeste": "templo_refugio",
+        "este": "puertas_ciudadela"
+      }
+    },
+    {
+      "id": "avenida_principal",
+      "antes": {},
+      "despues": {
+        "norte": "muralla",
+        "este": "entrada_coliseo",
+        "oeste": "gremio",
+        "sur": "puertas_ciudadela"
+      }
+    },
+    {
+      "id": "taberna_marta",
+      "antes": {
+        "este": "muelle_ciudadela",
+        "norte": "entrada_coliseo"
+      },
+      "despues": {
+        "este": "muelle_ciudadela",
+        "norte": "entrada_coliseo",
+        "oeste": "puertas_ciudadela"
+      }
+    },
+    {
+      "id": "puertas_ciudadela",
+      "antes": {},
+      "despues": {
+        "norte": "avenida_principal",
+        "este": "taberna_marta",
+        "oeste": "barrio_refugiados"
+      }
+    }
+  ],
+  "ciudadela": {
+    "nodos_alcanzables_desde_puerta": 17,
+    "nodos_en_vista": 17,
+    "conexiones_sin_vuelta_internas": [],
+    "direcciones_invertidas": [
+      {
+        "origen": "templo_refugio",
+        "direccion": "sur",
+        "destino": "orfanato_ciudadela",
+        "posicion_origen": [
+          0,
+          3
+        ],
+        "posicion_destino": [
+          0,
+          2
+        ]
+      },
+      {
+        "origen": "orfanato_ciudadela",
+        "direccion": "norte",
+        "destino": "templo_refugio",
+        "posicion_origen": [
+          0,
+          2
+        ],
+        "posicion_destino": [
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "pendientes": [
+    "Puerta Principal carece del acceso sur a Camino Exterior; Camino Exterior carece del acceso norte a Puerta Principal.",
+    "Templo Refugio sigue mandando al sur a un orfanato situado al norte; el regreso también está invertido.",
+    "Plaza Central no está en el JSON: trasladar sus eventos a Avenida o definir la equivalencia al integrar JH.",
+    "Hospital (zona de la secta) sigue sin conexión.",
+    "Cloacas mantiene una salida este hacia el muelle marítimo, desalineada en la vista continental y sin acceso recíproco.",
+    "Persisten las diferencias de posiciones entre CID_TODO y Ciudadela/vistas continentales y los nuevos nodos únicamente continentales.",
+    "Los templos copiados todavía conservan servicio=muelle y los NPC del muelle."
+  ]
+}

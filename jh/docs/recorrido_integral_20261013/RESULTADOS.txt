@@ -1,0 +1,95 @@
+RECORRIDO INTEGRAL · RESULTADOS
+Inicio aldea nivel3 conKael/Mira/Dorian. SeisDones,0/5/10pociones,5semillas.
+VerMETODO.txt:armas locales deCiudadela se asumen compradas,no economía íntegra de adquisición.
+
+90rutas:preparadas68;asaltos3060.
+Bloqueos:{'Cuervos antes del refugio': 11, 'Troll del puente': 7, 'preparada': 68, 'ents_previos_incompletos': 4}.
+Niveles llegada:{3: 90}.
+Niveles al día30 de perfiles preparados:{15: 3, 19: 20, 17: 24, 18: 15, 16: 6}.
+
+0 objetos:0/1020 asaltos ganados;mochilas financiadas1020/1020.
+10 objetos:0/1020 asaltos ganados;mochilas financiadas210/1020.
+30 objetos:61/1020 asaltos ganados;mochilas financiadas0/1020.
+
+TABLA GENERAL:conteos y normalización por estar en formación durante combate.
+Personaje | Combates | Bajas | Bajas/100combates | Daño total | Daño/combate | Cura total | Cura/combate | Estados/combate
+Kael | 30395 | 6328 | 20.82 | 6214907 | 204.47 | 502339 | 16.53 | 0.48
+Mira | 11572 | 1868 | 16.14 | 2950391 | 254.96 | 568569 | 49.13 | 0.54
+Dorian | 5526 | 1127 | 20.39 | 1456932 | 263.65 | 149000 | 26.96 | 1.13
+Theron | 12535 | 1300 | 10.37 | 6367811 | 508.0 | 139240 | 11.11 | 0.2
+Wren | 14330 | 1809 | 12.62 | 1109219 | 77.41 | 1442054 | 100.63 | 1.68
+Elyra | 3339 | 1130 | 33.84 | 1206033 | 361.2 | 145835 | 43.68 | 0.49
+Sable | 9960 | 1124 | 11.29 | 2908860 | 292.05 | 117452 | 11.79 | 0.0
+Gorrak temporal | 3060 | 0 | 0.0 | 1190083 | 388.92 | 1749 | 0.57 | 0.0
+
+MÁS BAJAS por100participaciones
+1. Elyra: 33.84
+2. Kael: 20.82
+3. Dorian: 20.39
+4. Mira: 16.14
+5. Wren: 12.62
+6. Sable: 11.29
+7. Theron: 10.37
+
+MÁS DAÑO porparticipación
+1. Theron: 508.0
+2. Elyra: 361.2
+3. Sable: 292.05
+4. Dorian: 263.65
+5. Mira: 254.96
+6. Kael: 204.47
+7. Wren: 77.41
+
+MÁS CURACIÓN EFECTIVA porparticipación
+1. Wren: 100.63
+2. Mira: 49.13
+3. Elyra: 43.68
+4. Dorian: 26.96
+5. Kael: 16.53
+6. Sable: 11.79
+7. Theron: 11.11
+
+MÁS ESTADOS APLICADOS porparticipación
+1. Wren: 1.68
+2. Dorian: 1.13
+3. Mira: 0.54
+4. Elyra: 0.49
+5. Kael: 0.48
+6. Theron: 0.2
+7. Sable: 0.0
+
+COMPARACIÓN EN LA MISMA BATALLA FINAL (Destigio):
+Personaje | Participaciones | Bajas/100 | Daño/combate | Cura/combate | Estados/combate
+Kael | 3060 | 195.07 | 396.83 | 109.2 | 0.54
+Mira | 1020 | 154.61 | 634.78 | 316.08 | 1.15
+Dorian | 1020 | 109.31 | 662.0 | 137.95 | 1.0
+Theron | 1020 | 120.78 | 927.06 | 105.77 | 0.58
+Wren | 1020 | 160.88 | 146.44 | 1115.88 | 4.38
+Elyra | 1020 | 110.78 | 711.61 | 142.98 | 0.88
+Sable | 1020 | 110.2 | 489.97 | 115.15 | 0.0
+
+ATRIBUCIÓN COMPARTIDA/INCIERTA (no asignar entero a Kael):
+combo_compartido: {'participaciones': 0, 'acciones': 0, 'muertes': 0, 'dano': 193894, 'curacion': 0, 'estados': 2156, 'estados_nuevos': 1214, 'bajas_por100_combates': None, 'dano_por_combate': None, 'curacion_por_combate': None, 'estados_por_combate': None}
+
+Por principales jefes:
+Troll del puente: {'batallas': 90, 'victorias': 83, 'huidas': 0, 'cortes': 0, 'bajas': 51}
+Karmilla del patio: {'batallas': 72, 'victorias': 72, 'huidas': 0, 'cortes': 0, 'bajas': 0}
+Karmilla y cuervos de la cueva: {'batallas': 72, 'victorias': 0, 'huidas': 72, 'cortes': 0, 'bajas': 0}
+Guardián del códice: {'batallas': 72, 'victorias': 72, 'huidas': 0, 'cortes': 0, 'bajas': 0}
+Troll rescate Dorian: {'batallas': 156, 'victorias': 68, 'huidas': 0, 'cortes': 0, 'bajas': 386}
+Gorrak 1: {'batallas': 68, 'victorias': 68, 'huidas': 0, 'cortes': 0, 'bajas': 31}
+Gorrak 2: {'batallas': 111, 'victorias': 68, 'huidas': 0, 'cortes': 0, 'bajas': 156}
+Duelo recluta Sable: {'batallas': 68, 'victorias': 68, 'huidas': 0, 'cortes': 0, 'bajas': 6}
+Dragón de la Falla: {'batallas': 65, 'victorias': 15, 'huidas': 0, 'cortes': 0, 'bajas': 181}
+Rey de los ladrones: {'batallas': 68, 'victorias': 68, 'huidas': 0, 'cortes': 0, 'bajas': 0}
+Destigio: {'batallas': 3060, 'victorias': 61, 'huidas': 0, 'cortes': 0, 'bajas': 13788}
+
+PELIGROS ATRIBUIDOS DIRECTAMENTE A ENEMIGOS (historia + Ciudadela + asaltos):
+Enemigo | Apariciones | Acciones | Daño al grupo | Bajas causadas | Daño recibido | Daño/aparición
+
+DESTIGIO Y ESCOLTAS: daño directo durante los asaltos finales.
+
+Bajas=HP llega0 aunque se reanime;no muertes narrativas permanentes. Daño real sin exceso,curas efectivas en combate sinrevivir/sobrecuras. Bajas causadas por enemigo cuentan solo si el golpe directo del actor enemigo llevó a HP0; efectos periódicos quedan sin atribución enemiga directa.
+Los porcentajes describen estos bots con puntosFUE/VIT/DEF/SAB, no jugadores óptimos. Noche dobleev0 permanece0. Estados incluye renovación;estados_nuevos separados enJSON.
+Elyra entra última y enfrenta sobre todo tramos difíciles;ranking conjunto mezcla niveles/tramos. Para comparar aporte en mismo combate ver tablaDestigio. Estados incluye apoyo y perjuicios, no sólo efectos enemigos.
+Kael participa más veces:usar normalización para compararlo concompañeros. Datos de exploración/reclutamientos separados deasaltos enRESUMEN.json.

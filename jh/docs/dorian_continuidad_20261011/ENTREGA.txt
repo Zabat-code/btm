@@ -1,0 +1,13 @@
+JH — Continuidad de Dorian, 11 octubre 2026
+
+Aplicado el desarrollo autorizado: disfruta resolver ejercicios y corregir un mapa, recibe una valoración favorable y tiene posibilidades reales de continuar. La despedida reconoce lo difícil de abandonar una oportunidad que le gusta; mantiene su deseo de ser caballero y compartir el camino con los suyos.
+
+El autor fija CUATRO días del juego. La salida registra el día de inicio y el regreso se ofrece al visitarlo desde inicio+4. No vuelve antes por visitas repetidas ni por invocar el cierre; no necesita una visita previa para que el cuarto día sea suficiente. La ausencia continúa si el jugador aún no vuelve a hablar con él. Las partidas con regreso completado no se reabren.
+
+Después del regreso, la conversación de preparación en campaña muestra mapas revisados, puntos de reunión y descansos acordados con Mira cuando está disponible. Conserva bromas y ambición. El epílogo añade disciplina aprendida únicamente cuando completó la formación, conservando sus desenlaces familiares.
+
+Se revisó Mira: su arco materno, deseos de ocio/baile, cercanía voluntaria, humor y límites ya proporcionan una base suficiente. No se modificó su guion en este ajuste. Sable y Elyra se revisan únicamente para ofrecer opciones al autor.
+
+Pruebas reales en copia aislada: días 0/1/2/3 sin regreso; día4 regreso único; equipo y arco familiar independientes; conversación con Mira disponible o cautiva; epílogo; guardar/cargar aprendizaje. PASS. Lint de producción se conserva en qa/lint.txt.
+
+Archivos propios: game/69_arcos_voces_autor.rpy, game/68_campana_arcos.rpy, game/71_epilogos.rpy y AGENTS.md. Respaldos de esta revisión en antes/. Solo JH; demos y partida abierta conservadas.

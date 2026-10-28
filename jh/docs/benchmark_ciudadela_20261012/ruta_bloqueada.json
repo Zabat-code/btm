@@ -1,0 +1,530 @@
+{
+  "origen": "templo_refugio",
+  "destino": "sendero_karmilla",
+  "visitados": [
+    "mina_refugio",
+    "herreria_thrain",
+    "entrada_coliseo",
+    "distrito_artesanal",
+    "costa_barranco",
+    "mina_entrada",
+    "bosque_sendero_oeste",
+    "camino_exterior_ciudadela",
+    "costa_cabana",
+    "mina_tunel_2",
+    "mina_tunel_1",
+    "gremio",
+    "cueva_rocas_norte",
+    "muelle_ciudadela",
+    "sendero_rocas_ciudadela",
+    "coliseo",
+    "puertas_ciudadela",
+    "avenida_principal",
+    "botica_old_nessa",
+    "taberna_marta",
+    "biblioteca",
+    "costa_claro",
+    "puerta_montanas",
+    "sendero_montana",
+    "templo_refugio",
+    "barrio_refugiados",
+    "muralla",
+    "ciudadela_plaza",
+    "bosque_adela"
+  ],
+  "permitidos": [
+    "ladrones_dormitorio",
+    "mina_refugio",
+    "cueva_dorian_ciudadela",
+    "herreria_thrain",
+    "entrada_coliseo",
+    "distrito_artesanal",
+    "camino_norte_escolta",
+    "costa_barranco",
+    "cueva_refugio",
+    "mina_entrada",
+    "bosque_sendero_oeste",
+    "casa_karmilla_exterior",
+    "collado_caravana",
+    "camino_exterior_ciudadela",
+    "paso_montanoso",
+    "costa_cabana",
+    "fondo_cantera",
+    "sendero_karmilla",
+    "mina_tunel_2",
+    "ladrones_guarida",
+    "mina_tunel_1",
+    "gremio",
+    "cueva_rocas_norte",
+    "casa_karmilla_interior",
+    "cresta_norte",
+    "muelle_ciudadela",
+    "sendero_rocas_ciudadela",
+    "mirador_montana",
+    "coliseo",
+    "puertas_ciudadela",
+    "campamento_escolta",
+    "orfanato_ciudadela",
+    "monasterio_eruditos",
+    "avenida_principal",
+    "botica_old_nessa",
+    "taberna_marta",
+    "cantera_norte",
+    "cruce_cueva_huida",
+    "llegada_puente_ciudadela",
+    "biblioteca",
+    "desfiladero_norte",
+    "costa_claro",
+    "puerta_montanas",
+    "sendero_montana",
+    "barrio_refugiados",
+    "templo_refugio",
+    "muralla",
+    "ciudadela_plaza",
+    "bosque_adela"
+  ],
+  "adyacencias": {
+    "ladrones_dormitorio": {
+      "norte": "ladrones_guarida"
+    },
+    "mina_refugio": {
+      "este": "mina_tunel_2"
+    },
+    "cueva_dorian_ciudadela": {
+      "este": "bosque_adela",
+      "norte": "subsuelo_tramo_1"
+    },
+    "herreria_thrain": {
+      "sur": "distrito_artesanal"
+    },
+    "entrada_coliseo": {
+      "oeste": "ciudadela_plaza",
+      "este": "coliseo",
+      "norte": "distrito_artesanal",
+      "sur": "taberna_marta"
+    },
+    "distrito_artesanal": {
+      "sur": "entrada_coliseo",
+      "norte": "herreria_thrain",
+      "este": "botica_old_nessa",
+      "oeste": "muralla"
+    },
+    "camino_norte_escolta": {
+      "oeste": "paso_montanoso",
+      "norte": "campamento_escolta"
+    },
+    "costa_barranco": {
+      "oeste": "costa_claro",
+      "sur": "costa_cabana"
+    },
+    "cueva_refugio": {
+      "sur": "cruce_cueva_huida",
+      "norte": "camino_exterior_ciudadela"
+    },
+    "mina_entrada": {
+      "este": "fondo_cantera",
+      "oeste": "mina_tunel_1",
+      "sur": "cueva_rocas_norte"
+    },
+    "bosque_sendero_oeste": {
+      "este": "camino_exterior_ciudadela",
+      "oeste": "bosque_adela"
+    },
+    "casa_karmilla_exterior": {
+      "oeste": "sendero_karmilla",
+      "este": "cruce_cueva_huida",
+      "norte": "casa_karmilla_interior"
+    },
+    "collado_caravana": {
+      "oeste": "fondo_cantera",
+      "este": "campamento_escolta",
+      "sur": "paso_montanoso"
+    },
+    "camino_exterior_ciudadela": {
+      "norte": "puertas_ciudadela",
+      "sur": "cueva_refugio",
+      "oeste": "bosque_sendero_oeste",
+      "este": "costa_claro"
+    },
+    "paso_montanoso": {
+      "sur": "sendero_montana",
+      "oeste": "cantera_norte",
+      "este": "camino_norte_escolta",
+      "norte": "collado_caravana"
+    },
+    "costa_cabana": {
+      "norte": "costa_barranco"
+    },
+    "fondo_cantera": {
+      "sur": "cantera_norte",
+      "este": "collado_caravana",
+      "oeste": "mina_entrada"
+    },
+    "sendero_karmilla": {
+      "oeste": "llegada_puente_ciudadela",
+      "este": "casa_karmilla_exterior"
+    },
+    "mina_tunel_2": {
+      "este": "mina_tunel_1",
+      "oeste": "mina_refugio"
+    },
+    "ladrones_guarida": {
+      "norte": "costa_cabana",
+      "sur": "ladrones_dormitorio"
+    },
+    "mina_tunel_1": {
+      "este": "mina_entrada",
+      "oeste": "mina_tunel_2"
+    },
+    "gremio": {
+      "este": "ciudadela_plaza",
+      "oeste": "templo_refugio",
+      "norte": "biblioteca",
+      "sur": "barrio_refugiados"
+    },
+    "cueva_rocas_norte": {
+      "este": "sendero_rocas_ciudadela",
+      "norte": "mina_entrada",
+      "oeste": "subsuelo_tramo_7"
+    },
+    "casa_karmilla_interior": {
+      "sur": "casa_karmilla_exterior"
+    },
+    "cresta_norte": {
+      "sur": "desfiladero_norte"
+    },
+    "muelle_ciudadela": {
+      "oeste": "taberna_marta"
+    },
+    "sendero_rocas_ciudadela": {
+      "este": "sendero_montana",
+      "oeste": "cueva_rocas_norte",
+      "norte": "cantera_norte"
+    },
+    "mirador_montana": {
+      "oeste": "sendero_montana"
+    },
+    "coliseo": {
+      "oeste": "entrada_coliseo"
+    },
+    "puertas_ciudadela": {
+      "norte": "avenida_principal",
+      "sur": "camino_exterior_ciudadela"
+    },
+    "campamento_escolta": {
+      "sur": "camino_norte_escolta",
+      "oeste": "collado_caravana",
+      "norte": "desfiladero_norte"
+    },
+    "orfanato_ciudadela": {
+      "norte": "templo_refugio",
+      "este": "barrio_refugiados"
+    },
+    "monasterio_eruditos": {
+      "sur": "biblioteca"
+    },
+    "avenida_principal": {
+      "norte": "ciudadela_plaza",
+      "sur": "puertas_ciudadela",
+      "oeste": "barrio_refugiados",
+      "este": "taberna_marta"
+    },
+    "botica_old_nessa": {
+      "oeste": "distrito_artesanal"
+    },
+    "taberna_marta": {
+      "oeste": "avenida_principal",
+      "este": "muelle_ciudadela",
+      "norte": "entrada_coliseo"
+    },
+    "cantera_norte": {
+      "sur": "sendero_rocas_ciudadela",
+      "este": "paso_montanoso",
+      "norte": "fondo_cantera"
+    },
+    "cruce_cueva_huida": {
+      "oeste": "casa_karmilla_exterior",
+      "norte": "cueva_refugio"
+    },
+    "llegada_puente_ciudadela": {
+      "este": "sendero_karmilla",
+      "oeste": "puente_troll"
+    },
+    "biblioteca": {
+      "sur": "gremio",
+      "este": "muralla",
+      "norte": "monasterio_eruditos"
+    },
+    "desfiladero_norte": {
+      "sur": "campamento_escolta",
+      "norte": "cresta_norte"
+    },
+    "costa_claro": {
+      "oeste": "camino_exterior_ciudadela",
+      "este": "costa_barranco"
+    },
+    "puerta_montanas": {
+      "sur": "muralla",
+      "norte": "sendero_montana"
+    },
+    "sendero_montana": {
+      "sur": "puerta_montanas",
+      "norte": "paso_montanoso",
+      "oeste": "sendero_rocas_ciudadela",
+      "este": "mirador_montana"
+    },
+    "barrio_refugiados": {
+      "este": "avenida_principal",
+      "oeste": "orfanato_ciudadela",
+      "norte": "gremio"
+    },
+    "templo_refugio": {
+      "este": "gremio",
+      "sur": "orfanato_ciudadela"
+    },
+    "muralla": {
+      "sur": "ciudadela_plaza",
+      "norte": "puerta_montanas",
+      "oeste": "biblioteca",
+      "este": "distrito_artesanal"
+    },
+    "ciudadela_plaza": {
+      "norte": "muralla",
+      "sur": "avenida_principal",
+      "oeste": "gremio",
+      "este": "entrada_coliseo"
+    },
+    "bosque_adela": {
+      "este": "bosque_sendero_oeste",
+      "oeste": "cueva_dorian_ciudadela"
+    }
+  },
+  "flags": {
+    "llegada_ciudadela": true,
+    "ataque_aldea": true,
+    "dorian_perdido": true,
+    "combo_triple_puente": true,
+    "arma_inicial": true,
+    "tutorial_don_obtenido": true,
+    "karmilla_primer_encuentro": true,
+    "wren_combates_restantes": 4,
+    "arsenal_arma_descubierta": true,
+    "wren_contrataciones": 1
+  },
+  "bloqueos": {
+    "ladrones_dormitorio": {
+      "ladrones_guarida": false
+    },
+    "mina_refugio": {
+      "mina_tunel_2": true
+    },
+    "cueva_dorian_ciudadela": {
+      "bosque_adela": true,
+      "subsuelo_tramo_1": false
+    },
+    "herreria_thrain": {
+      "distrito_artesanal": true
+    },
+    "entrada_coliseo": {
+      "ciudadela_plaza": true,
+      "coliseo": true,
+      "distrito_artesanal": true,
+      "taberna_marta": true
+    },
+    "distrito_artesanal": {
+      "entrada_coliseo": true,
+      "herreria_thrain": true,
+      "botica_old_nessa": true,
+      "muralla": true
+    },
+    "camino_norte_escolta": {
+      "paso_montanoso": true,
+      "campamento_escolta": false
+    },
+    "costa_barranco": {
+      "costa_claro": true,
+      "costa_cabana": true
+    },
+    "cueva_refugio": {
+      "cruce_cueva_huida": true,
+      "camino_exterior_ciudadela": true
+    },
+    "mina_entrada": {
+      "fondo_cantera": false,
+      "mina_tunel_1": true,
+      "cueva_rocas_norte": true
+    },
+    "bosque_sendero_oeste": {
+      "camino_exterior_ciudadela": true,
+      "bosque_adela": true
+    },
+    "casa_karmilla_exterior": {
+      "sendero_karmilla": true,
+      "cruce_cueva_huida": true,
+      "casa_karmilla_interior": false
+    },
+    "collado_caravana": {
+      "fondo_cantera": false,
+      "campamento_escolta": false,
+      "paso_montanoso": false
+    },
+    "camino_exterior_ciudadela": {
+      "puertas_ciudadela": true,
+      "cueva_refugio": false,
+      "bosque_sendero_oeste": true,
+      "costa_claro": true
+    },
+    "paso_montanoso": {
+      "sendero_montana": true,
+      "cantera_norte": false,
+      "camino_norte_escolta": false,
+      "collado_caravana": true
+    },
+    "costa_cabana": {
+      "costa_barranco": true
+    },
+    "fondo_cantera": {
+      "cantera_norte": true,
+      "collado_caravana": true,
+      "mina_entrada": true
+    },
+    "sendero_karmilla": {
+      "llegada_puente_ciudadela": true,
+      "casa_karmilla_exterior": true
+    },
+    "mina_tunel_2": {
+      "mina_tunel_1": true,
+      "mina_refugio": true
+    },
+    "ladrones_guarida": {
+      "costa_cabana": true,
+      "ladrones_dormitorio": false
+    },
+    "mina_tunel_1": {
+      "mina_entrada": true,
+      "mina_tunel_2": true
+    },
+    "gremio": {
+      "ciudadela_plaza": true,
+      "templo_refugio": true,
+      "biblioteca": true,
+      "barrio_refugiados": true
+    },
+    "cueva_rocas_norte": {
+      "sendero_rocas_ciudadela": true,
+      "mina_entrada": true,
+      "subsuelo_tramo_7": false
+    },
+    "casa_karmilla_interior": {
+      "casa_karmilla_exterior": true
+    },
+    "cresta_norte": {
+      "desfiladero_norte": true
+    },
+    "muelle_ciudadela": {
+      "taberna_marta": true
+    },
+    "sendero_rocas_ciudadela": {
+      "sendero_montana": true,
+      "cueva_rocas_norte": true,
+      "cantera_norte": false
+    },
+    "mirador_montana": {
+      "sendero_montana": true
+    },
+    "coliseo": {
+      "entrada_coliseo": true
+    },
+    "puertas_ciudadela": {
+      "avenida_principal": true,
+      "camino_exterior_ciudadela": true
+    },
+    "campamento_escolta": {
+      "camino_norte_escolta": true,
+      "collado_caravana": true,
+      "desfiladero_norte": true
+    },
+    "orfanato_ciudadela": {
+      "templo_refugio": true,
+      "barrio_refugiados": true
+    },
+    "monasterio_eruditos": {
+      "biblioteca": true
+    },
+    "avenida_principal": {
+      "ciudadela_plaza": true,
+      "puertas_ciudadela": true,
+      "barrio_refugiados": true,
+      "taberna_marta": true
+    },
+    "botica_old_nessa": {
+      "distrito_artesanal": true
+    },
+    "taberna_marta": {
+      "avenida_principal": true,
+      "muelle_ciudadela": true,
+      "entrada_coliseo": true
+    },
+    "cantera_norte": {
+      "sendero_rocas_ciudadela": true,
+      "paso_montanoso": true,
+      "fondo_cantera": false
+    },
+    "cruce_cueva_huida": {
+      "casa_karmilla_exterior": true,
+      "cueva_refugio": true
+    },
+    "llegada_puente_ciudadela": {
+      "sendero_karmilla": true,
+      "puente_troll": false
+    },
+    "biblioteca": {
+      "gremio": true,
+      "muralla": true,
+      "monasterio_eruditos": false
+    },
+    "desfiladero_norte": {
+      "campamento_escolta": true,
+      "cresta_norte": true
+    },
+    "costa_claro": {
+      "camino_exterior_ciudadela": true,
+      "costa_barranco": true
+    },
+    "puerta_montanas": {
+      "muralla": true,
+      "sendero_montana": true
+    },
+    "sendero_montana": {
+      "puerta_montanas": true,
+      "paso_montanoso": false,
+      "sendero_rocas_ciudadela": true,
+      "mirador_montana": false
+    },
+    "barrio_refugiados": {
+      "avenida_principal": true,
+      "orfanato_ciudadela": false,
+      "gremio": true
+    },
+    "templo_refugio": {
+      "gremio": true,
+      "orfanato_ciudadela": false
+    },
+    "muralla": {
+      "ciudadela_plaza": true,
+      "puerta_montanas": true,
+      "biblioteca": true,
+      "distrito_artesanal": true
+    },
+    "ciudadela_plaza": {
+      "muralla": true,
+      "avenida_principal": true,
+      "gremio": true,
+      "entrada_coliseo": true
+    },
+    "bosque_adela": {
+      "bosque_sendero_oeste": true,
+      "cueva_dorian_ciudadela": false
+    }
+  }
+}

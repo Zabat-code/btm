@@ -1,0 +1,1141 @@
+{
+  "nodos": {
+    "camino_ciudadela": {
+      "bg": "bg_camino_ciudadela",
+      "nombre": "Camino a la Ciudadela"
+    },
+    "puente_troll": {
+      "bg": "bg_puente_troll",
+      "nombre": "Puente del Troll"
+    },
+    "bosque_gris": {
+      "bg": "bg_bosque_gris",
+      "nombre": "Bosque Gris"
+    },
+    "casa_mira": {
+      "bg": "bg_casa_mira",
+      "nombre": "Casa de Mira"
+    },
+    "escuela": {
+      "bg": "bg_escuela_interior",
+      "nombre": "Escuela"
+    },
+    "claro_entrenamiento": {
+      "bg": "bg_claro_entrenamiento",
+      "nombre": "Claro de Entrenamiento"
+    },
+    "casa_dorian": {
+      "bg": "bg_casa_dorian",
+      "nombre": "Casa de Dorian"
+    },
+    "huerto": {
+      "bg": "bg_huerto_plantacion",
+      "nombre": "Huerto"
+    },
+    "boticaria": {
+      "bg": "bg_boticaria_interior",
+      "nombre": "Boticaria"
+    },
+    "templo": {
+      "bg": "bg_templo",
+      "nombre": "Templo"
+    },
+    "plaza": {
+      "bg": "bg_plaza_aldenbrock",
+      "nombre": "Plaza de Aldenbrock"
+    },
+    "forja": {
+      "bg": "bg_forja_interior",
+      "nombre": "Forja de Bram"
+    },
+    "habitacion_kael": {
+      "bg": "bg_habitacion_kael",
+      "nombre": "Habitación de [player_name!q]"
+    },
+    "puertas_ciudadela": {
+      "bg": "bg_puerta_norte",
+      "nombre": "Puerta Principal"
+    },
+    "camino_exterior_ciudadela": {
+      "bg": "bg_camino_ciudadela",
+      "nombre": "Camino Exterior"
+    },
+    "sendero_karmilla": {
+      "bg": "bg_bosque_gris",
+      "nombre": "Sendero del Bosque"
+    },
+    "casa_karmilla_exterior": {
+      "bg": "bg_casa_karmilla_exterior",
+      "nombre": "Casa de Karmilla · Exterior"
+    },
+    "casa_karmilla_interior": {
+      "bg": "bg_casa_karmilla_interior",
+      "nombre": "Casa de Karmilla · Cerrada"
+    },
+    "llegada_puente_ciudadela": {
+      "bg": "bg_puente_troll",
+      "nombre": "Llegada al Puente"
+    },
+    "avenida_principal": {
+      "bg": "bg_avenida_principal",
+      "nombre": "Avenida Principal"
+    },
+    "ciudadela_plaza": {
+      "bg": "bg_ciudadela_plaza",
+      "nombre": "Plaza Central"
+    },
+    "muralla": {
+      "bg": "bg_muralla_ciudadela",
+      "nombre": "Muralla de la Ciudadela"
+    },
+    "gremio": {
+      "bg": "bg_gremio_aventureros",
+      "nombre": "Gremio de Aventureros"
+    },
+    "taberna_marta": {
+      "bg": "bg_taberna",
+      "nombre": "Posada de Marta"
+    },
+    "barrio_refugiados": {
+      "bg": "bg_barrio_refugiados",
+      "nombre": "Barrio de Refugiados"
+    },
+    "distrito_artesanal": {
+      "bg": "bg_avenida_comercial",
+      "nombre": "Distrito Artesanal"
+    },
+    "herreria_thrain": {
+      "bg": "bg_herreria_thrain",
+      "nombre": "Herrería de Thrain"
+    },
+    "templo_refugio": {
+      "bg": "bg_templo_refugio",
+      "nombre": "Templo Refugio"
+    },
+    "botica_old_nessa": {
+      "bg": "bg_botica",
+      "nombre": "Botica de Nessa"
+    },
+    "biblioteca": {
+      "bg": "bg_biblioteca",
+      "nombre": "Biblioteca"
+    },
+    "monasterio_eruditos": {
+      "bg": "bg_monasterio",
+      "nombre": "Monasterio de Eruditos"
+    },
+    "coliseo": {
+      "bg": "bg_coliseo",
+      "nombre": "Coliseo"
+    },
+    "muelle_ciudadela": {
+      "bg": "bg_muelle_ballenar",
+      "nombre": "Muelle de la Ciudadela"
+    },
+    "ciudadela_este": {
+      "bg": "bg_ciudadela_plaza",
+      "nombre": "Avenida Principal"
+    },
+    "ciudadela_oeste": {
+      "bg": "bg_ciudadela_plaza",
+      "nombre": "Avenida Principal"
+    },
+    "puerto_ballenar": {
+      "bg": "bg_puerto_ballenar",
+      "nombre": "puerto_ballenar"
+    },
+    "calle_este_ballenar": {
+      "bg": "bg_puerto_ballenar",
+      "nombre": "calle_este_ballenar"
+    },
+    "calle_oeste_ballenar": {
+      "bg": "bg_puerto_ballenar",
+      "nombre": "calle_oeste_ballenar"
+    },
+    "muelle_ballenar": {
+      "bg": "bg_muelle_ballenar",
+      "nombre": "muelle_ballenar"
+    },
+    "taberna_ballenar": {
+      "bg": "bg_taberna_ballenar",
+      "nombre": "taberna_ballenar"
+    },
+    "mercado_ballenar": {
+      "bg": "bg_mercado_ballenar",
+      "nombre": "mercado_ballenar"
+    },
+    "playa_ballenar": {
+      "bg": "bg_playa_ballenar",
+      "nombre": "playa_ballenar"
+    },
+    "cuartel_ballenar": {
+      "bg": "bg_cuartel_ballenar",
+      "nombre": "cuartel_ballenar"
+    },
+    "templo_ballenar": {
+      "bg": "bg_templo_ballenar",
+      "nombre": "templo_ballenar"
+    },
+    "entrada_aldenbrock": {
+      "bg": "bg_bosque_gris",
+      "nombre": "entrada_aldenbrock"
+    },
+    "plaza_aldenbrock": {
+      "bg": "bg_plaza_aldenbrock",
+      "nombre": "plaza_aldenbrock"
+    },
+    "calle_oeste_aldenbrock": {
+      "bg": "bg_plaza_aldenbrock",
+      "nombre": "calle_oeste_aldenbrock"
+    },
+    "forja_aldenbrock": {
+      "bg": "bg_forja_interior",
+      "nombre": "forja_aldenbrock"
+    },
+    "casa_mira_regreso": {
+      "bg": "bg_casa_mira",
+      "nombre": "casa_mira_regreso"
+    },
+    "casa_dorian_regreso": {
+      "bg": "bg_casa_dorian",
+      "nombre": "casa_dorian_regreso"
+    },
+    "escuela_aldenbrock": {
+      "bg": "bg_escuela_interior",
+      "nombre": "escuela_aldenbrock"
+    },
+    "boticaria_aldenbrock": {
+      "bg": "bg_boticaria_interior",
+      "nombre": "boticaria_aldenbrock"
+    },
+    "sotano_bram": {
+      "bg": "bg_sotano_bram",
+      "nombre": "sotano_bram"
+    },
+    "caleta_rovena": {
+      "bg": "bg_caleta_rovena",
+      "nombre": "caleta_rovena"
+    },
+    "bahia_wyndmere": {
+      "bg": "bg_bahia_wyndmere",
+      "nombre": "bahia_wyndmere"
+    },
+    "lumenia": {
+      "bg": "bg_lumenia",
+      "nombre": "lumenia"
+    },
+    "slevferia": {
+      "bg": "bg_slevferia",
+      "nombre": "slevferia"
+    },
+    "extenia": {
+      "bg": "bg_extenia",
+      "nombre": "extenia"
+    },
+    "cueva_refugio": {
+      "bg": "bg_combate_cueva",
+      "nombre": "Cueva del refugio"
+    },
+    "sendero_montana": {
+      "bg": "bg_norte_bosque_rocas",
+      "nombre": "Cruce de la ladera"
+    },
+    "mirador_montana": {
+      "bg": "bg_norte_bosque_rocas",
+      "nombre": "Mirador de las flores"
+    },
+    "orfanato_ciudadela": {
+      "bg": "bg_orfanato",
+      "nombre": "Orfanato"
+    },
+    "entrada_coliseo": {
+      "bg": "bg_coliseo_exterior",
+      "nombre": "Entrada del Coliseo"
+    },
+    "camino_norte_escolta": {
+      "bg": "bg_norte_senderos",
+      "nombre": "Camino del norte"
+    },
+    "campamento_escolta": {
+      "bg": "bg_norte_campamento",
+      "nombre": "Campamento de la caravana"
+    },
+    "sendero_rocas_ciudadela": {
+      "bg": "bg_norte_bosque_rocas",
+      "nombre": "Sendero de las rocas"
+    },
+    "cueva_dorian_ciudadela": {
+      "bg": "bg_combate_cueva",
+      "nombre": "Cueva del Eco"
+    },
+    "puerta_montanas": {
+      "bg": "bg_muralla_ciudadela",
+      "nombre": "Puerta de las montañas"
+    },
+    "paso_montanoso": {
+      "bg": "bg_norte_senderos",
+      "nombre": "Paso montañoso"
+    },
+    "cantera_norte": {
+      "bg": "bg_norte_senderos",
+      "nombre": "Cantera del norte"
+    },
+    "fondo_cantera": {
+      "bg": "bg_montana_cantera",
+      "nombre": "Fondo de la cantera"
+    },
+    "collado_caravana": {
+      "bg": "bg_norte_ladera_alta",
+      "nombre": "Collado de la caravana"
+    },
+    "desfiladero_norte": {
+      "bg": "bg_norte_desfiladero",
+      "nombre": "Desfiladero del norte"
+    },
+    "cresta_norte": {
+      "bg": "bg_norte_cresta",
+      "nombre": "Cresta montañosa"
+    },
+    "cruce_cueva_huida": {
+      "bg": "bg_bosque_gris",
+      "nombre": "Desvío de la cueva"
+    },
+    "cueva_rocas_norte": {
+      "bg": "bg_cueva_rocas_minera",
+      "nombre": "Cueva de las Rocas"
+    },
+    "bosque_sendero_oeste": {
+      "bg": "bg_bosque_gris",
+      "nombre": "Sendero del oeste"
+    },
+    "bosque_adela": {
+      "bg": "bg_bosque_gris",
+      "nombre": "Rocas de Adela"
+    },
+    "costa_claro": {
+      "bg": "bg_costa_claro",
+      "nombre": "Claro costero"
+    },
+    "costa_barranco": {
+      "bg": "bg_costa_barranco",
+      "nombre": "Mirador del barranco"
+    },
+    "costa_cabana": {
+      "bg": "bg_costa_cabana",
+      "nombre": "Cabaña del barranco"
+    },
+    "mina_entrada": {
+      "bg": "bg_mina_entrada",
+      "nombre": "Entrada de la mina"
+    },
+    "mina_tunel_1": {
+      "bg": "bg_mina_tunel_1",
+      "nombre": "Túnel de la mina I"
+    },
+    "mina_tunel_2": {
+      "bg": "bg_mina_tunel_2",
+      "nombre": "Túnel de la mina II"
+    },
+    "mina_refugio": {
+      "bg": "bg_mina_refugio",
+      "nombre": "Refugio de mineros"
+    },
+    "subsuelo_tramo_1": {
+      "bg": "bg_subsuelo_roca_mixta",
+      "nombre": "Galería subterránea 1"
+    },
+    "subsuelo_tramo_2": {
+      "bg": "bg_subsuelo_roca_mixta",
+      "nombre": "Galería subterránea 2"
+    },
+    "subsuelo_tramo_3": {
+      "bg": "bg_subsuelo_roca_ocre",
+      "nombre": "Galería subterránea 3"
+    },
+    "subsuelo_tramo_4": {
+      "bg": "bg_subsuelo_roca_ocre",
+      "nombre": "Galería subterránea 4"
+    },
+    "subsuelo_tramo_5": {
+      "bg": "bg_subsuelo_roca_ocre",
+      "nombre": "Cámara profunda"
+    },
+    "subsuelo_tramo_6": {
+      "bg": "bg_mina_tunel_2",
+      "nombre": "Galería minera interior"
+    },
+    "subsuelo_tramo_7": {
+      "bg": "bg_mina_tunel_1",
+      "nombre": "Galería minera exterior"
+    }
+  },
+  "usados": {
+    "bg_camino_ciudadela": [
+      "camino_ciudadela",
+      "camino_exterior_ciudadela"
+    ],
+    "bg_puente_troll": [
+      "puente_troll",
+      "llegada_puente_ciudadela"
+    ],
+    "bg_bosque_gris": [
+      "bosque_gris",
+      "sendero_karmilla",
+      "entrada_aldenbrock",
+      "cruce_cueva_huida",
+      "bosque_sendero_oeste",
+      "bosque_adela"
+    ],
+    "bg_casa_mira": [
+      "casa_mira",
+      "casa_mira_regreso"
+    ],
+    "bg_escuela_interior": [
+      "escuela",
+      "escuela_aldenbrock"
+    ],
+    "bg_claro_entrenamiento": [
+      "claro_entrenamiento"
+    ],
+    "bg_casa_dorian": [
+      "casa_dorian",
+      "casa_dorian_regreso"
+    ],
+    "bg_huerto_plantacion": [
+      "huerto"
+    ],
+    "bg_boticaria_interior": [
+      "boticaria",
+      "boticaria_aldenbrock"
+    ],
+    "bg_templo": [
+      "templo"
+    ],
+    "bg_plaza_aldenbrock": [
+      "plaza",
+      "plaza_aldenbrock",
+      "calle_oeste_aldenbrock"
+    ],
+    "bg_forja_interior": [
+      "forja",
+      "forja_aldenbrock"
+    ],
+    "bg_habitacion_kael": [
+      "habitacion_kael"
+    ],
+    "bg_puerta_norte": [
+      "puertas_ciudadela"
+    ],
+    "bg_casa_karmilla_exterior": [
+      "casa_karmilla_exterior"
+    ],
+    "bg_casa_karmilla_interior": [
+      "casa_karmilla_interior"
+    ],
+    "bg_avenida_principal": [
+      "avenida_principal"
+    ],
+    "bg_ciudadela_plaza": [
+      "ciudadela_plaza",
+      "ciudadela_este",
+      "ciudadela_oeste"
+    ],
+    "bg_muralla_ciudadela": [
+      "muralla",
+      "puerta_montanas"
+    ],
+    "bg_gremio_aventureros": [
+      "gremio"
+    ],
+    "bg_taberna": [
+      "taberna_marta"
+    ],
+    "bg_barrio_refugiados": [
+      "barrio_refugiados"
+    ],
+    "bg_avenida_comercial": [
+      "distrito_artesanal"
+    ],
+    "bg_herreria_thrain": [
+      "herreria_thrain"
+    ],
+    "bg_templo_refugio": [
+      "templo_refugio"
+    ],
+    "bg_botica": [
+      "botica_old_nessa"
+    ],
+    "bg_biblioteca": [
+      "biblioteca"
+    ],
+    "bg_monasterio": [
+      "monasterio_eruditos"
+    ],
+    "bg_coliseo": [
+      "coliseo"
+    ],
+    "bg_muelle_ballenar": [
+      "muelle_ciudadela",
+      "muelle_ballenar"
+    ],
+    "bg_puerto_ballenar": [
+      "puerto_ballenar",
+      "calle_este_ballenar",
+      "calle_oeste_ballenar"
+    ],
+    "bg_taberna_ballenar": [
+      "taberna_ballenar"
+    ],
+    "bg_mercado_ballenar": [
+      "mercado_ballenar"
+    ],
+    "bg_playa_ballenar": [
+      "playa_ballenar"
+    ],
+    "bg_cuartel_ballenar": [
+      "cuartel_ballenar"
+    ],
+    "bg_templo_ballenar": [
+      "templo_ballenar"
+    ],
+    "bg_sotano_bram": [
+      "sotano_bram"
+    ],
+    "bg_caleta_rovena": [
+      "caleta_rovena"
+    ],
+    "bg_bahia_wyndmere": [
+      "bahia_wyndmere"
+    ],
+    "bg_lumenia": [
+      "lumenia"
+    ],
+    "bg_slevferia": [
+      "slevferia"
+    ],
+    "bg_extenia": [
+      "extenia"
+    ],
+    "bg_combate_cueva": [
+      "cueva_refugio",
+      "cueva_dorian_ciudadela"
+    ],
+    "bg_norte_bosque_rocas": [
+      "sendero_montana",
+      "mirador_montana",
+      "sendero_rocas_ciudadela"
+    ],
+    "bg_orfanato": [
+      "orfanato_ciudadela"
+    ],
+    "bg_coliseo_exterior": [
+      "entrada_coliseo"
+    ],
+    "bg_norte_senderos": [
+      "camino_norte_escolta",
+      "paso_montanoso",
+      "cantera_norte"
+    ],
+    "bg_norte_campamento": [
+      "campamento_escolta"
+    ],
+    "bg_montana_cantera": [
+      "fondo_cantera"
+    ],
+    "bg_norte_ladera_alta": [
+      "collado_caravana"
+    ],
+    "bg_norte_desfiladero": [
+      "desfiladero_norte"
+    ],
+    "bg_norte_cresta": [
+      "cresta_norte"
+    ],
+    "bg_cueva_rocas_minera": [
+      "cueva_rocas_norte"
+    ],
+    "bg_costa_claro": [
+      "costa_claro"
+    ],
+    "bg_costa_barranco": [
+      "costa_barranco"
+    ],
+    "bg_costa_cabana": [
+      "costa_cabana"
+    ],
+    "bg_mina_entrada": [
+      "mina_entrada"
+    ],
+    "bg_mina_tunel_1": [
+      "mina_tunel_1",
+      "subsuelo_tramo_7"
+    ],
+    "bg_mina_tunel_2": [
+      "mina_tunel_2",
+      "subsuelo_tramo_6"
+    ],
+    "bg_mina_refugio": [
+      "mina_refugio"
+    ],
+    "bg_subsuelo_roca_mixta": [
+      "subsuelo_tramo_1",
+      "subsuelo_tramo_2"
+    ],
+    "bg_subsuelo_roca_ocre": [
+      "subsuelo_tramo_3",
+      "subsuelo_tramo_4",
+      "subsuelo_tramo_5"
+    ]
+  },
+  "fondos": {
+    "bg_forja_interior": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_forja_interior.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_habitacion_kael": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_habitacion_kael.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_plaza_aldenbrock": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_plaza_aldenbrock.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_escuela_interior": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_escuela_interior.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_academia": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_academia.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_boticaria_interior": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_boticaria_revision.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_claro_entrenamiento": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_claro_entrenamiento.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_casa_mira": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_casa_mira.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_casa_dorian": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_casa_dorian.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_bosque_gris": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_bosque_gris.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_huerto_plantacion": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_huerto_plantacion.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_puente_troll": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_puente_troll.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_templo": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_templo.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_sotano_bram": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_sotano_bram.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_puerto_ballenar": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_puerto_ballenar.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_taberna_ballenar": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_taberna_ballenar.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_mercado_ballenar": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_mercado_ballenar.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_playa_ballenar": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_playa_ballenar.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_cuartel_ballenar": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_cuartel_ballenar.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_templo_ballenar": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_templo_ballenar.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_caleta_rovena": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_caleta_rovena.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_bahia_wyndmere": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_bahia_wyndmere.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_lumenia": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_lumenia.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_slevferia": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_slevferia.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_extenia": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_extenia.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_quazelia": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_quazelia.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_quazelia_bunker_entrada": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_quazelia_bunker_entrada.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_continente_olvidado": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_continente_olvidado.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_combate_bosque": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_combate_bosque.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_combate_cueva": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_combate_cueva.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_combate_ciudadela": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_combate_ciudadela.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_combate_puertas": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_combate_puertas.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_combate_final": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_combate_final.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_combate_coliseo": {
+      "definicion": "game/02_personajes.rpy",
+      "archivos": [
+        "images/bg/bg_coliseo_revision.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_casa_karmilla_exterior": {
+      "definicion": "game/43_arte_retornado.rpy",
+      "archivos": [
+        "images/bg/bg_casa_karmilla_exterior-acuarela-noche-v1.png",
+        "images/bg/bg_casa_karmilla_exterior-acuarela-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_casa_karmilla_interior": {
+      "definicion": "game/43_arte_retornado.rpy",
+      "archivos": [
+        "images/bg/bg_casa_karmilla_interior-acuarela-noche-v1.png",
+        "images/bg/bg_casa_karmilla_interior-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_ciudadela_plaza": {
+      "definicion": "game/43_arte_retornado.rpy",
+      "archivos": [
+        "images/bg/bg_ciudadela_plaza-sin-banderas-noche-v1.png",
+        "images/bg/bg_ciudadela_plaza-sin-banderas-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_botica": {
+      "definicion": "game/43_arte_retornado.rpy",
+      "archivos": [
+        "images/bg/bg_botica-sin-banderas-noche-v1.png",
+        "images/bg/bg_botica-sin-banderas-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_gremio_aventureros": {
+      "definicion": "game/44_ciudadela_acuarela.rpy",
+      "archivos": [
+        "images/bg/bg_gremio_aventureros-acuarela-noche-v1.png",
+        "images/bg/bg_gremio_aventureros-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_camino_ciudadela": {
+      "definicion": "game/44_ciudadela_acuarela.rpy",
+      "archivos": [
+        "images/bg/bg_camino_ciudadela-acuarela-noche-v1.png",
+        "images/bg/bg_camino_ciudadela-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_muelle_ballenar": {
+      "definicion": "game/44_ciudadela_acuarela.rpy",
+      "archivos": [
+        "images/bg/bg_muelle_ballenar-acuarela-noche-v1.png",
+        "images/bg/bg_muelle_ballenar-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_taberna": {
+      "definicion": "game/44_ciudadela_acuarela.rpy",
+      "archivos": [
+        "images/bg/bg_taberna-acuarela-noche-v1.png",
+        "images/bg/bg_taberna-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_herreria_thrain": {
+      "definicion": "game/44_ciudadela_acuarela.rpy",
+      "archivos": [
+        "images/bg/bg_herreria_thrain-acuarela-noche-v1.png",
+        "images/bg/bg_herreria_thrain-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_templo_refugio": {
+      "definicion": "game/44_ciudadela_acuarela.rpy",
+      "archivos": [
+        "images/bg/bg_templo_refugio-acuarela-noche-v1.png",
+        "images/bg/bg_templo_refugio-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_biblioteca": {
+      "definicion": "game/44_ciudadela_acuarela.rpy",
+      "archivos": [
+        "images/bg/bg_biblioteca-acuarela-noche-v1.png",
+        "images/bg/bg_biblioteca-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_monasterio": {
+      "definicion": "game/44_ciudadela_acuarela.rpy",
+      "archivos": [
+        "images/bg/bg_monasterio-acuarela-noche-v1.png",
+        "images/bg/bg_monasterio-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_coliseo": {
+      "definicion": "game/44_ciudadela_acuarela.rpy",
+      "archivos": [
+        "images/bg/bg_coliseo-acuarela-noche-v1.png",
+        "images/bg/bg_coliseo-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_puerta_norte": {
+      "definicion": "game/44_ciudadela_acuarela.rpy",
+      "archivos": [
+        "images/bg/bg_puerta_norte-acuarela-noche-v1.png",
+        "images/bg/bg_puerta_norte-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_muralla_ciudadela": {
+      "definicion": "game/44_ciudadela_acuarela.rpy",
+      "archivos": [
+        "images/bg/bg_muralla_ciudadela-acuarela-noche-v1.png",
+        "images/bg/bg_muralla_ciudadela-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_barrio_refugiados": {
+      "definicion": "game/44_ciudadela_acuarela.rpy",
+      "archivos": [
+        "images/bg/bg_barrio_refugiados-acuarela-noche-v1.png",
+        "images/bg/bg_barrio_refugiados-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_avenida_principal": {
+      "definicion": "game/45_avenida_principal.rpy",
+      "archivos": [
+        "images/bg/bg_avenida_principal-acuarela-noche-v1.png",
+        "images/bg/bg_avenida_principal-acuarela-dia-v1.png"
+      ],
+      "tiene_noche": true
+    },
+    "bg_ciudadela_plaza_destruida": {
+      "definicion": "game/48_arte_asalto.rpy",
+      "archivos": [
+        "images/bg/bg_ciudadela_plaza-destruida-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_barco_proa": {
+      "definicion": "game/48_arte_barco.rpy",
+      "archivos": [
+        "images/bg/bg_barco_proa-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_barco_camarotes": {
+      "definicion": "game/48_arte_barco.rpy",
+      "archivos": [
+        "images/bg/bg_barco_camarotes-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_barco_combate": {
+      "definicion": "game/48_arte_barco.rpy",
+      "archivos": [
+        "images/bg/bg_barco_combate-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_montana_sendero": {
+      "definicion": "game/59_ciudadela_norte.rpy",
+      "archivos": [
+        "images/bg/bg_montana_sendero-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_montana_cantera": {
+      "definicion": "game/59_ciudadela_norte.rpy",
+      "archivos": [
+        "images/bg/bg_montana_cantera-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_norte_bosque_rocas": {
+      "definicion": "game/59_ciudadela_norte.rpy",
+      "archivos": [
+        "images/bg/bg_norte_bosque_rocas-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_norte_senderos": {
+      "definicion": "game/59_ciudadela_norte.rpy",
+      "archivos": [
+        "images/bg/bg_norte_senderos-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_norte_ladera_alta": {
+      "definicion": "game/59_ciudadela_norte.rpy",
+      "archivos": [
+        "images/bg/bg_norte_ladera_alta-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_norte_campamento": {
+      "definicion": "game/59_ciudadela_norte.rpy",
+      "archivos": [
+        "images/bg/bg_norte_campamento-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_norte_desfiladero": {
+      "definicion": "game/59_ciudadela_norte.rpy",
+      "archivos": [
+        "images/bg/bg_norte_desfiladero-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_norte_cresta": {
+      "definicion": "game/59_ciudadela_norte.rpy",
+      "archivos": [
+        "images/bg/bg_norte_cresta-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_orfanato": {
+      "definicion": "game/59_orfanato_historias.rpy",
+      "archivos": [
+        "images/bg/bg_orfanato-ciudadela-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_coliseo_exterior": {
+      "definicion": "game/59_revision_playtest.rpy",
+      "archivos": [
+        "images/bg/bg_coliseo_exterior-v2.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_avenida_comercial": {
+      "definicion": "game/59_revision_playtest.rpy",
+      "archivos": [
+        "images/bg/bg_avenida_comercial-v2.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_subsuelo_roca_mixta": {
+      "definicion": "game/60_bosque_costa_mina.rpy",
+      "archivos": [
+        "images/bg/bg_subsuelo_roca_mixta-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_subsuelo_roca_ocre": {
+      "definicion": "game/60_bosque_costa_mina.rpy",
+      "archivos": [
+        "images/bg/bg_subsuelo_roca_ocre-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_cueva_rocas_minera": {
+      "definicion": "game/60_bosque_costa_mina.rpy",
+      "archivos": [
+        "images/bg/bg_cueva_rocas_minera-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_costa_claro": {
+      "definicion": "game/60_bosque_costa_mina.rpy",
+      "archivos": [
+        "images/bg/bg_costa_claro-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_costa_barranco": {
+      "definicion": "game/60_bosque_costa_mina.rpy",
+      "archivos": [
+        "images/bg/bg_costa_barranco-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_costa_cabana": {
+      "definicion": "game/60_bosque_costa_mina.rpy",
+      "archivos": [
+        "images/bg/bg_costa_cabana-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_mina_entrada": {
+      "definicion": "game/60_bosque_costa_mina.rpy",
+      "archivos": [
+        "images/bg/bg_mina_entrada-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_mina_tunel_1": {
+      "definicion": "game/60_bosque_costa_mina.rpy",
+      "archivos": [
+        "images/bg/bg_mina_tunel_1-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_mina_tunel_2": {
+      "definicion": "game/60_bosque_costa_mina.rpy",
+      "archivos": [
+        "images/bg/bg_mina_tunel_2-v1.png"
+      ],
+      "tiene_noche": false
+    },
+    "bg_mina_refugio": {
+      "definicion": "game/60_bosque_costa_mina.rpy",
+      "archivos": [
+        "images/bg/bg_mina_refugio-v1.png"
+      ],
+      "tiene_noche": false
+    }
+  }
+}

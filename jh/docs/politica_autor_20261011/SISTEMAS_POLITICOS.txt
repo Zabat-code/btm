@@ -1,0 +1,39 @@
+SISTEMAS POLÍTICOS DE JH · ACLARACIÓN DEL AUTOR
+11 octubre 2026 · Fuente: mensajes de Gerardo en esta conversación.
+ESTADO: DIRECCIÓN AUTORAL CONFIRMADA; registrada en documentación, no implementada en escenas nuevas.
+
+La última corrección identifica los gobiernos insulares por los personajes: Wren → Caleta Rovena; Sable → Bahía Wyndmere. Se corrige la mezcla anterior entre «Rovena» y «Caleta»: no se inventan dos lugares distintos. Evidencia geográfica previa: docs/wiki_lore/personajes/WREN__Wren.md y SABLE__Sable.md, game/52_arcos_wren.rpy y game/55_arcos_sable.rpy. No se ha dado nombre independiente a las islas ni se renombran IDs del juego.
+
+EXTENIA
+Allí está el rey del continente al que se refiere el autor. Analogía orientativa: el gobierno romano frente a una Ciudadela asociada a Atenas. Esto no añade historia romana, leyes, cargos o extensión territorial exacta por equivalencia. La aclaración confirma la relación continental Extenia–Ciudadela; no extiende automáticamente su jurisdicción a todos los países e islas del juego. «Externia» se entiende como referencia a la Extenia existente, sin crear otra ciudad.
+
+CIUDADELA
+Gobernada por quienes dirigen el monasterio. Sistema de sabios que celebran asambleas para dirigir la ciudad. Uno de esos sabios es el superior directo de Occam. Occam no queda convertido por ello en gobernante ni identificado como ese superior. Analogía del autor: Atenas/Ciudadela dentro del marco continental de Extenia. No se especificaron número de sabios, forma de selección, regla de mayoría, duración del cargo ni atribuciones fiscales/judiciales. La relación práctica entre rey y asamblea sigue por desarrollar: gobierno local confirmado, competencias y margen de autonomía no fijados.
+
+ALDENBROCK Y OTRAS ALDEAS DEL CONTINENTE
+La aldea inicial es una entre varias, sin centralidad política especial. Paga impuestos cada cierto tiempo. No hay alcalde: los habitantes hablan y se organizan de acuerdo con lo que hace falta. Esto no define una votación formal, un jefe permanente ni una exención tributaria. No se fijan importe, frecuencia, recaudador o sanciones.
+
+QUAZELIA
+Tiene presidente; no es elegido por votación popular. Al cumplir 21 años se realizan pruebas y tesis para determinar capacidades; según ellas se asigna un oficio disponible. Cuando hace falta cubrir una vacante importante, se compara quién es más capaz. Sistema de asignación por capacidad y disponibilidad, con comparación para puestos importantes. No se define todavía el procedimiento específico de sucesión presidencial, mandato, quién evalúa, apelación o posibilidad de rechazar una asignación. No asumir presidencia vitalicia o hereditaria. «Quezalia» se identifica con Quazelia existente; sin cambios de nombres técnicos.
+
+LUMENSIA
+El autor la describe como una aldea teísta: adoran a las deidades y consideran a los elfos una especie de profetas, a los que solicitan muchas ayudas. Confirma creencias y autoridad religiosa/cultural de los elfos; no declara que un sacerdote o un elfo gobierne civilmente la población. «Teísta» no equivale automáticamente a una teocracia. El gobierno civil y las atribuciones de esa autoridad espiritual quedan sin especificar.
+
+REINO ÉLFICO
+Matriarcado. No se ha definido si es monarquía, consejo, jefatura hereditaria o sistema electivo; tampoco se ha fijado alcance de parentescos, sucesión o derechos. No se deduce de esto que todos los lugares con habitantes elfos tengan idéntico gobierno.
+
+PUERTO BALLENAR / ORGANIZACIÓN COSTERA DESCRITA PARA BALLENAR
+Dos sabios a cargo. Pueden entrenar a cualquier persona que consideren capaz, sea su hijo u otra persona: aprendizaje no exclusivamente hereditario. Si muere el sabio en jefe, dirige el segundo sabio; si mueren ambos, pasa a dirigir el primer aprendiz. Siempre deben existir dos personas a cargo. Para tomar una decisión deben estar de acuerdo o llegar a un punto medio; el título de jefe no concede un voto unilateral por defecto. Queda por definir cómo se cubre la segunda plaza tras cada sucesión, quién ordena a los aprendices y cómo se aplica este modelo a otros asentamientos costeros. No se asigna a todo puerto del mundo automáticamente.
+
+CALETA ROVENA / ISLA DE WREN
+Cada casa manda un representante a la asamblea. Las decisiones se votan y gana la mayoría. La última corrección sustituye la referencia mezclada anterior. No se especificó quién puede representar a una casa, si «casa» significa hogar o linaje, tratamiento de empates, quórum o población sin casa reconocida. No añadir que solo votan varones, propietarios o familias antiguas.
+
+BAHÍA WYNDMERE / ISLA DE SABLE
+Patriarcado con asamblea («patriarcado asambleado» en palabras del autor). La corrección ubica aquí el sistema antes atribuido por error a «Caleta». No implica un padre único que gobierne ni confirma que Marek presida esa asamblea. Representación, sucesión, regla de decisión y alcance político de la autoridad masculina aún no están definidos. No se deducen prohibiciones legales nuevas para Sable.
+
+CONSECUENCIA PARA LA PROPUESTA DE LOS LADRONES
+El objetivo local de la revolución es desplazar o apropiarse del mando de la asamblea de sabios del monasterio. Puede cuestionar que el saber institucional dé derecho a gobernar. La banda y su rey buscan sustituir esa legitimidad por adhesión personal y beneficios para sus seguidores. Este contraste es interpretación de diseño, no un nuevo hecho ocurrido en el juego.
+
+La eventual respuesta de la corona de Extenia es una posibilidad a desarrollar; ni apoyo automático ni intervención militar inevitable. La toma de Ciudadela no equivale por sí sola a adquirir el poder de todo el continente. No se ligan estos hechos nuevos a la acusación de Ren, a los experimentos de Destigio ni al conflicto de Occam con Theron. El sabio superior de Occam puede tener papel futuro, pero no recibe aquí nombre, delitos ni escenas.
+
+No se han creado diálogos, variables, labels, gobernantes nuevos, muertes ni modificaciones de otros arcos. Las reglas no especificadas son detalles abiertos; no bloquean la documentación de lo confirmado.

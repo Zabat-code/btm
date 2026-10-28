@@ -1,0 +1,198 @@
+{
+  "id": "flight_horizon",
+  "title": "Vuelo · Por encima de las nubes",
+  "version": 2,
+  "seconds": 239.9999319727891,
+  "file": "game/audio/ampliacion_20261011/music/v2/flight_horizon-v2.ogg",
+  "sha256": "e9a9a45e40af1be427bb4477e002a21be034ad7565a78eb49988105705866dcd",
+  "master": "docs/audio_ampliacion_20261011/v2/masters/flight_horizon-v2.flac",
+  "master_sha256": "919e7a77d0c044a3f50c46e7d12459a35e74d941c45947e5e496ff399a197fa9",
+  "midi": "docs/audio_ampliacion_20261011/v2/midi/flight_horizon-v2.mid",
+  "midi_sha256": "ae7cbc56156664ab927d372f80a4edbaa14b13b04ffb2b2db8a672c852d9ad90",
+  "gain_db": 34.22,
+  "loudness": {
+    "input_i": "-19.98",
+    "input_tp": "-5.54",
+    "input_lra": "4.50",
+    "input_thresh": "-29.98",
+    "output_i": "-19.82",
+    "output_tp": "-5.15",
+    "output_lra": "4.30",
+    "output_thresh": "-29.82",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.18"
+  },
+  "frames": 10583997,
+  "loop_master": {
+    "seam_delta": 0.0018474161624908447,
+    "natural_delta_p999": 0.018616532906889915,
+    "rms_before": 0.06556983292102814,
+    "rms_after": 0.05773897469043732,
+    "no_gap_samples": true,
+    "boundary_peak": 0.148970827460289
+  },
+  "loop_ogg": {
+    "seam_delta": 0.0017450358718633652,
+    "natural_delta_p999": 0.018384722992777824,
+    "rms_before": 0.06530138105154037,
+    "rms_after": 0.05803144723176956,
+    "no_gap_samples": true,
+    "boundary_peak": 0.15218372642993927
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 43.636371882086166,
+      "rms_dbfs": -22.66970148140075,
+      "peak": 0.456108033657074
+    },
+    {
+      "name": "B",
+      "start": 43.636371882086166,
+      "end": 87.27272108843538,
+      "rms_dbfs": -22.23917779464798,
+      "peak": 0.4407708942890167
+    },
+    {
+      "name": "C",
+      "start": 87.27272108843538,
+      "end": 130.90909297052156,
+      "rms_dbfs": -25.064176201487186,
+      "peak": 0.3502625524997711
+    },
+    {
+      "name": "Avar",
+      "start": 130.90909297052156,
+      "end": 174.54546485260772,
+      "rms_dbfs": -21.52462377954815,
+      "peak": 0.527797520160675
+    },
+    {
+      "name": "Return",
+      "start": 174.54546485260772,
+      "end": 218.18181405895692,
+      "rms_dbfs": -21.529412693964623,
+      "peak": 0.5012471675872803
+    },
+    {
+      "name": "Link",
+      "start": 218.18181405895692,
+      "end": 240.0,
+      "rms_dbfs": -23.124720459867333,
+      "peak": 0.4725252687931061
+    }
+  ],
+  "musical_score": {
+    "id": "flight_horizon",
+    "result": "PASS musical de partitura completa",
+    "bars": 88,
+    "seconds": 239.999936,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 168960
+      },
+      {
+        "track": 1,
+        "notes": 245,
+        "first_tick": 0,
+        "end_tick": 168960
+      },
+      {
+        "track": 2,
+        "notes": 640,
+        "first_tick": 0,
+        "end_tick": 168960
+      },
+      {
+        "track": 3,
+        "notes": 38,
+        "first_tick": 38400,
+        "end_tick": 168960
+      },
+      {
+        "track": 4,
+        "notes": 176,
+        "first_tick": 0,
+        "end_tick": 168960
+      },
+      {
+        "track": 5,
+        "notes": 128,
+        "first_tick": 0,
+        "end_tick": 168960
+      },
+      {
+        "track": 6,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 168960
+      }
+    ],
+    "notes": 1227,
+    "anchors_checked": 215,
+    "harmonic_events_checked": 1159,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 16,
+        "notes": 236,
+        "signature": "98f8c47f97e61fe57aee95fdcbb9a511a0f51fbfb10b7baf12a202f776203da9"
+      },
+      {
+        "name": "B",
+        "start_bar": 17,
+        "bars": 16,
+        "notes": 236,
+        "signature": "a6bb2afa4081ce04042317dc47e7ef038e2dbe97fc941f5d85e877f26c23b5f9"
+      },
+      {
+        "name": "C",
+        "start_bar": 33,
+        "bars": 16,
+        "notes": 144,
+        "signature": "7e92dba2294d4d48d967bbcb2cc4641568e2bbad097094c5754b25bf43751446"
+      },
+      {
+        "name": "Avar",
+        "start_bar": 49,
+        "bars": 16,
+        "notes": 240,
+        "signature": "063ff62189f1153da7658161f5cbc5150a4d79fc99f07948568f00ca6d042d3e"
+      },
+      {
+        "name": "Return",
+        "start_bar": 65,
+        "bars": 16,
+        "notes": 256,
+        "signature": "8828a941ef6d67df62690e3e8afcdd59cd823ff7e1c2f16e83a9bcc32a0b5a1a"
+      },
+      {
+        "name": "Link",
+        "start_bar": 81,
+        "bars": 8,
+        "notes": 115,
+        "signature": "3d2e2882036442696aa95b4dad84a3594bbf1e35c7b8c9fd4ada44040b003a6f"
+      }
+    ],
+    "end_chord": [
+      1,
+      4,
+      9
+    ],
+    "start_chord": [
+      2,
+      6,
+      9
+    ],
+    "loop_last_melody": 73,
+    "loop_first_melody": 62
+  },
+  "culture": "Avión de Quazelia; melodía articulada y textura tecnológica suave.",
+  "status": "corregida para revisión; sin integrar"
+}

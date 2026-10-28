@@ -1,0 +1,18 @@
+[
+  {
+    "path": "game/79_armas_accesibles.rpy",
+    "sha256": "018bda5212ff7801f3d3a08d1dc843f19efd09c383f3c88e022a1aa6926c234f"
+  },
+  {
+    "path": "game/72_equipo_armas.rpy",
+    "sha256": "eabe51202932f4e924cb8a9835424674f9162dd397d9db3f96d9573fdd99f1ce"
+  },
+  {
+    "path": "game/31_ciudadela_dialogos.rpy",
+    "sha256": "7600e23cc6c89c263754dd0177ffabdd775f561ddd4aa731f88a208453ed09ea"
+  },
+  {
+    "path": "game/65_campana_nodos.rpy",
+    "sha256": "02cd4b137c1884f0bbff5eedeb1c02b0c7a210ad69a4cc02737ad8655ca1970f"
+  }
+]

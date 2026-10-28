@@ -1,0 +1,17 @@
+{
+  "fondos_dia": 109,
+  "noches": 33,
+  "noches_previstas": 33,
+  "correcciones": 8,
+  "faltantes": [],
+  "errores": [],
+  "integracion": "pendiente de revisión del autor",
+  "alcance": "solo fondos; no modificar otras áreas del juego",
+  "galeria": {
+    "articulos": 109,
+    "imagenes": 142,
+    "regiones": 7,
+    "enlaces_rotos": [],
+    "validacion": "estructura y archivos; navegador de revisión no disponible"
+  }
+}

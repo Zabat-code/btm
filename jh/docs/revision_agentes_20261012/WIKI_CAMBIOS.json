@@ -1,0 +1,23 @@
+{
+  "paginas": [
+    "estado-implementacion.md",
+    "pendientes.md",
+    "combate-magia.md",
+    "espiritus-templos.md",
+    "arte-regional.md",
+    "interfaz-audio.md",
+    "tiempo-viajes.md",
+    "decisiones-sustituidas.md",
+    "README.md"
+  ],
+  "fuentes": [
+    "S130",
+    "S131",
+    "S132",
+    "S133",
+    "S134",
+    "S135",
+    "S136",
+    "S137"
+  ]
+}

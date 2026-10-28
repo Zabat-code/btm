@@ -1,0 +1,14 @@
+Sable rival:HP850,ATK31;AGIx.90(restauraFácil)x.80(reducción20%),CTBmod.5 conservado. Solo rival, no aliado; otros enemigos sinFácil.
+GorrakI inicial:ATK30,DEF24,MDEF15,AGI28. Al bajar a50%HP estando vivo, una sola vez:ATK60,AGI42,DEF20,MDEF20. Texto fans al disparar y en siguiente acción enemiga. Última instrucción reemplaza DEFx2; no curar/recargarHP.
+GorrakII sin cambios:DEF27,MDEF7,reducción mágica50%,ATK/AGI ya aumentados.
+ReyLadrónHPx2 sobre actual(ahoraHPx6 sobre original),daño causadox2;imitadoresnoHPx2ni dañoextra,evasión copiada30% conservada.
+Dragón/GuardiánCódiceHPx2 sobre actuales,daño causadox2,mitigación/guardia del receptor conservada.
+Todos encuentros aleatorios generados:3enemigos;misma selección de especies/variantes,completa duplicando individuos independientes. Encuentros guionados y escoltas no cambian de cantidad.
+Animales no jefe en encuentros:de noche evasiónx2(con0sigue0),de mañanaDEFx1.4;por horario al generar,sin acumular. Humanoides/constructos/plantas y jefes excluidos. Identificaciónjobbestia+prefijos especie.
+SoloJH;no reconstruir demos. Pruebas nativas pendientes al escribir estas decisiones.
+
+Wren:10% sangrado por impacto físico que cause daño y deje vivo al objetivo,independiente arma;misma regla técnicas físicas/combo que usan cálculo físico. No en magia,cura,fallos ni daño bloqueado. Respeta inmunidades. FuentesangradoWren para daño periódico.
+Mira:+10puntos porcentuales a chance final del estado propio de magia,tras resistencia/Proteger,cap100%;sin añadir estados a hechizos sin efecto,ni ignorar inmunidad/anulación/absorción. Interpretación10+ indicada al autor.
+Sable corregido para no recibir refuerzo genérico de no-jefes por etiqueta previa:HP850,ATK31,AGI23,critgen0.
+
+Elyra última:requiereMira,Dorian,Theron,Wren,Sable permanentemente reclutados/disponibles por historia. Diálogo adaptado con comentario del último sitio. Sable obligatorio antes deElyra.

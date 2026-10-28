@@ -1,0 +1,1870 @@
+{
+  "estado": "PASS",
+  "alcance": "11 y 12 octubre 2026",
+  "grupos": [
+    "magia",
+    "combos",
+    "iconos",
+    "armas",
+    "ocio",
+    "tandas",
+    "ladrones",
+    "audio",
+    "mochila",
+    "milo",
+    "encuentros",
+    "fauna",
+    "ren",
+    "trio",
+    "dorian",
+    "convivencia",
+    "destigio",
+    "ladrones_cierre",
+    "ralf",
+    "plaza"
+  ],
+  "pruebas": {
+    "magia": {
+      "grupo": "magia",
+      "codigo": 0,
+      "resultado": {
+        "estado": "PASS",
+        "pruebas": [
+          {
+            "prueba": "Partida nueva: start_callbacks establece versión1 sin asignación manual en harness",
+            "estado": "PASS",
+            "datos": null
+          },
+          {
+            "prueba": "Repertorio y ejecución propios de fuego",
+            "estado": "PASS",
+            "datos": {
+              "espiritu": {
+                "ids": [
+                  "espiritu_fuego_pulso"
+                ],
+                "textos": [
+                  "Espíritu de Fuego: Kael recibe 487 PV.",
+                  "Espíritu de Fuego: Espíritu de Fuego: fuerza.",
+                  "Espíritu de Fuego: Kael recibe 355 PV.",
+                  "Espíritu de Fuego: Kael recibe 508 PV.",
+                  "Espíritu de Fuego: Espíritu de Fuego: fuerza.",
+                  "Espíritu de Fuego: Kael recibe 384 PV.",
+                  "Espíritu de Fuego: Kael recibe 480 PV.",
+                  "Espíritu de Fuego: Espíritu de Fuego: fuerza."
+                ],
+                "pm_usados": 36
+              },
+              "prueba": {
+                "ids": [
+                  "prueba_fuego_pulso"
+                ],
+                "textos": [
+                  "Dios antiguo de Fuego · prueba contenida: Kael recibe 373 PV.",
+                  "Dios antiguo de Fuego · prueba contenida: Dios antiguo de Fuego · prueba contenida: fuerza.",
+                  "Dios antiguo de Fuego · prueba contenida: Kael recibe 225 PV.",
+                  "Dios antiguo de Fuego · prueba contenida: Kael recibe 382 PV.",
+                  "Dios antiguo de Fuego · prueba contenida: Dios antiguo de Fuego · prueba contenida: fuerza.",
+                  "Dios antiguo de Fuego · prueba contenida: Kael recibe 202 PV.",
+                  "Dios antiguo de Fuego · prueba contenida: Kael recibe 378 PV.",
+                  "Dios antiguo de Fuego · prueba contenida: Dios antiguo de Fuego · prueba contenida: fuerza."
+                ],
+                "pm_usados": 36
+              },
+              "verdadero": {
+                "ids": [
+                  "verdadero_fuego_area",
+                  "verdadero_fuego_golpe",
+                  "verdadero_fuego_p_llama",
+                  "verdadero_fuego_p_bola",
+                  "verdadero_fuego_p_lanzallamas",
+                  "verdadero_fuego_p_infierno",
+                  "verdadero_fuego_p_llama_area",
+                  "verdadero_fuego_p_infierno_area",
+                  "verdadero_fuego_p_fuerza",
+                  "verdadero_fuego_p_espada_ardiente",
+                  "verdadero_fuego_p_foco"
+                ],
+                "textos": [
+                  "Dios antiguo de Fuego · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                  "Dios antiguo de Fuego · verdadero: Kael recibe 2152 PV. / Wren recibe 2219 PV. / Mira recibe 2164 PV.",
+                  "Dios antiguo de Fuego · verdadero: Dios antiguo de Fuego · verdadero: fuerza.",
+                  "Dios antiguo de Fuego · verdadero: Wren recibe 1211 PV.",
+                  "Dios antiguo de Fuego · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                  "Dios antiguo de Fuego · verdadero: Kael recibe 2281 PV. / Wren recibe 2086 PV. / Mira recibe 2329 PV.",
+                  "Dios antiguo de Fuego · verdadero: Dios antiguo de Fuego · verdadero: fuerza.",
+                  "Dios antiguo de Fuego · verdadero: Wren recibe 755 PV."
+                ],
+                "pm_usados": 98
+              }
+            }
+          },
+          {
+            "prueba": "Repertorio y ejecución propios de agua",
+            "estado": "PASS",
+            "datos": {
+              "espiritu": {
+                "ids": [
+                  "espiritu_agua_pulso"
+                ],
+                "textos": [
+                  "Espíritu de Agua: Kael recibe 442 PV.",
+                  "Espíritu de Agua: Espíritu de Agua: regeneracion.",
+                  "Espíritu de Agua: Kael recibe 265 PV.",
+                  "Espíritu de Agua: Kael recibe 482 PV.",
+                  "Espíritu de Agua: Espíritu de Agua: regeneracion.",
+                  "Espíritu de Agua: Kael recibe 246 PV.",
+                  "Espíritu de Agua: Kael recibe 464 PV.",
+                  "Espíritu de Agua: Espíritu de Agua: regeneracion."
+                ],
+                "pm_usados": 36
+              },
+              "prueba": {
+                "ids": [
+                  "prueba_agua_pulso"
+                ],
+                "textos": [
+                  "Dios antiguo de Agua · prueba contenida: Kael recibe 360 PV.",
+                  "Dios antiguo de Agua · prueba contenida: Dios antiguo de Agua · prueba contenida: regeneracion.",
+                  "Dios antiguo de Agua · prueba contenida: Kael recibe 135 PV.",
+                  "Dios antiguo de Agua · prueba contenida: Kael recibe 368 PV.",
+                  "Dios antiguo de Agua · prueba contenida: Dios antiguo de Agua · prueba contenida: regeneracion.",
+                  "Dios antiguo de Agua · prueba contenida: Kael recibe 144 PV.",
+                  "Dios antiguo de Agua · prueba contenida: Kael recibe 393 PV.",
+                  "Dios antiguo de Agua · prueba contenida: Dios antiguo de Agua · prueba contenida: regeneracion."
+                ],
+                "pm_usados": 36
+              },
+              "verdadero": {
+                "ids": [
+                  "verdadero_agua_area",
+                  "verdadero_agua_golpe",
+                  "verdadero_agua_p_agua",
+                  "verdadero_agua_p_hielo",
+                  "verdadero_agua_p_marea",
+                  "verdadero_agua_p_cero",
+                  "verdadero_agua_p_agua_area",
+                  "verdadero_agua_p_cero_area",
+                  "verdadero_agua_p_empozar",
+                  "verdadero_agua_p_escudo_agua",
+                  "verdadero_agua_p_deshielo"
+                ],
+                "textos": [
+                  "Dios antiguo de Agua · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                  "Dios antiguo de Agua · verdadero: Kael recibe 2219 PV. / Wren recibe 2070 PV. / Mira recibe 2233 PV.",
+                  "Dios antiguo de Agua · verdadero: Dios antiguo de Agua · verdadero: regeneracion.",
+                  "Dios antiguo de Agua · verdadero: Mira recibe 1399 PV.",
+                  "Dios antiguo de Agua · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                  "Dios antiguo de Agua · verdadero: Kael recibe 2293 PV. / Wren recibe 2028 PV. / Mira recibe 2122 PV.",
+                  "Dios antiguo de Agua · verdadero: Dios antiguo de Agua · verdadero: regeneracion.",
+                  "Dios antiguo de Agua · verdadero: Mira recibe 789 PV."
+                ],
+                "pm_usados": 98
+              }
+            }
+          },
+          {
+            "prueba": "Repertorio y ejecución propios de tierra",
+            "estado": "PASS",
+            "datos": {
+              "espiritu": {
+                "ids": [
+                  "espiritu_tierra_pulso"
+                ],
+                "textos": [
+                  "Espíritu de Tierra: Kael recibe 479 PV.",
+                  "Espíritu de Tierra: Espíritu de Tierra: escudo.",
+                  "Espíritu de Tierra: Kael recibe 255 PV.",
+                  "Espíritu de Tierra: Kael recibe 472 PV.",
+                  "Espíritu de Tierra: Espíritu de Tierra: escudo.",
+                  "Espíritu de Tierra: Kael recibe 241 PV.",
+                  "Espíritu de Tierra: Kael recibe 469 PV.",
+                  "Espíritu de Tierra: Espíritu de Tierra: escudo."
+                ],
+                "pm_usados": 36
+              },
+              "prueba": {
+                "ids": [
+                  "prueba_tierra_pulso"
+                ],
+                "textos": [
+                  "Dios antiguo de Tierra · prueba contenida: Kael recibe 376 PV.",
+                  "Dios antiguo de Tierra · prueba contenida: Dios antiguo de Tierra · prueba contenida: escudo.",
+                  "Dios antiguo de Tierra · prueba contenida: Kael recibe 154 PV.",
+                  "Dios antiguo de Tierra · prueba contenida: Kael recibe 360 PV.",
+                  "Dios antiguo de Tierra · prueba contenida: Dios antiguo de Tierra · prueba contenida: escudo.",
+                  "Dios antiguo de Tierra · prueba contenida: Kael recibe 144 PV.",
+                  "Dios antiguo de Tierra · prueba contenida: Kael recibe 357 PV.",
+                  "Dios antiguo de Tierra · prueba contenida: Dios antiguo de Tierra · prueba contenida: escudo."
+                ],
+                "pm_usados": 36
+              },
+              "verdadero": {
+                "ids": [
+                  "verdadero_tierra_area",
+                  "verdadero_tierra_golpe",
+                  "verdadero_tierra_p_roca",
+                  "verdadero_tierra_p_piedra",
+                  "verdadero_tierra_p_temblor",
+                  "verdadero_tierra_p_avalancha",
+                  "verdadero_tierra_p_roca_area",
+                  "verdadero_tierra_p_avalancha_area",
+                  "verdadero_tierra_p_coraza",
+                  "verdadero_tierra_p_arena",
+                  "verdadero_tierra_p_quebrar"
+                ],
+                "textos": [
+                  "Dios antiguo de Tierra · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                  "Dios antiguo de Tierra · verdadero: Kael recibe 2175 PV. / Wren recibe 2187 PV. / Mira recibe 2272 PV.",
+                  "Dios antiguo de Tierra · verdadero: Dios antiguo de Tierra · verdadero: escudo.",
+                  "Dios antiguo de Tierra · verdadero: Mira recibe 1420 PV.",
+                  "Dios antiguo de Tierra · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                  "Dios antiguo de Tierra · verdadero: Kael recibe 2355 PV. / Wren recibe 2000 PV. / Mira recibe 2168 PV.",
+                  "Dios antiguo de Tierra · verdadero: Dios antiguo de Tierra · verdadero: escudo.",
+                  "Dios antiguo de Tierra · verdadero: Mira recibe 778 PV."
+                ],
+                "pm_usados": 98
+              }
+            }
+          },
+          {
+            "prueba": "Repertorio y ejecución propios de aire",
+            "estado": "PASS",
+            "datos": {
+              "espiritu": {
+                "ids": [
+                  "espiritu_aire_pulso"
+                ],
+                "textos": [
+                  "Espíritu de Aire: Kael recibe 446 PV.",
+                  "Espíritu de Aire: Espíritu de Aire: prisa.",
+                  "Espíritu de Aire: Kael recibe 252 PV.",
+                  "Espíritu de Aire: Kael recibe 471 PV.",
+                  "Espíritu de Aire: Espíritu de Aire: prisa.",
+                  "Espíritu de Aire: Kael recibe 261 PV.",
+                  "Espíritu de Aire: Kael recibe 448 PV.",
+                  "Espíritu de Aire: Espíritu de Aire: prisa."
+                ],
+                "pm_usados": 36
+              },
+              "prueba": {
+                "ids": [
+                  "prueba_aire_pulso"
+                ],
+                "textos": [
+                  "Dios antiguo de Aire · prueba contenida: Kael recibe 393 PV.",
+                  "Dios antiguo de Aire · prueba contenida: Dios antiguo de Aire · prueba contenida: prisa.",
+                  "Dios antiguo de Aire · prueba contenida: Kael recibe 154 PV.",
+                  "Dios antiguo de Aire · prueba contenida: Kael recibe 386 PV.",
+                  "Dios antiguo de Aire · prueba contenida: Dios antiguo de Aire · prueba contenida: prisa.",
+                  "Dios antiguo de Aire · prueba contenida: Kael recibe 142 PV.",
+                  "Dios antiguo de Aire · prueba contenida: Kael recibe 392 PV.",
+                  "Dios antiguo de Aire · prueba contenida: Dios antiguo de Aire · prueba contenida: prisa."
+                ],
+                "pm_usados": 36
+              },
+              "verdadero": {
+                "ids": [
+                  "verdadero_aire_area",
+                  "verdadero_aire_golpe",
+                  "verdadero_aire_p_rafaga",
+                  "verdadero_aire_p_cuchilla",
+                  "verdadero_aire_p_tornado",
+                  "verdadero_aire_p_huracan",
+                  "verdadero_aire_p_rafaga_area",
+                  "verdadero_aire_p_huracan_area",
+                  "verdadero_aire_p_prisa",
+                  "verdadero_aire_p_torpeza",
+                  "verdadero_aire_p_vuelo"
+                ],
+                "textos": [
+                  "Dios antiguo de Aire · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                  "Dios antiguo de Aire · verdadero: Kael recibe 2116 PV. / Wren recibe 2208 PV. / Mira recibe 2214 PV.",
+                  "Dios antiguo de Aire · verdadero: Dios antiguo de Aire · verdadero: prisa.",
+                  "Dios antiguo de Aire · verdadero: Mira recibe 1362 PV.",
+                  "Dios antiguo de Aire · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                  "Dios antiguo de Aire · verdadero: Kael recibe 2141 PV. / Wren recibe 2063 PV. / Mira recibe 2208 PV.",
+                  "Dios antiguo de Aire · verdadero: Dios antiguo de Aire · verdadero: prisa.",
+                  "Dios antiguo de Aire · verdadero: Mira recibe 767 PV."
+                ],
+                "pm_usados": 98
+              }
+            }
+          },
+          {
+            "prueba": "Repertorio y ejecución propios de luz",
+            "estado": "PASS",
+            "datos": {
+              "espiritu": {
+                "ids": [
+                  "espiritu_luz_pulso"
+                ],
+                "textos": [
+                  "Espíritu de Luz: Kael recibe 448 PV.",
+                  "Espíritu de Luz: Espíritu de Luz: santuario.",
+                  "Espíritu de Luz: Kael recibe 267 PV.",
+                  "Espíritu de Luz: Kael recibe 480 PV.",
+                  "Espíritu de Luz: Espíritu de Luz: santuario.",
+                  "Espíritu de Luz: Kael recibe 244 PV.",
+                  "Espíritu de Luz: Kael recibe 441 PV.",
+                  "Espíritu de Luz: Espíritu de Luz: santuario."
+                ],
+                "pm_usados": 36
+              },
+              "prueba": {
+                "ids": [
+                  "prueba_luz_pulso"
+                ],
+                "textos": [
+                  "Dios antiguo de Luz · prueba contenida: Kael recibe 396 PV.",
+                  "Dios antiguo de Luz · prueba contenida: Dios antiguo de Luz · prueba contenida: santuario.",
+                  "Dios antiguo de Luz · prueba contenida: Kael recibe 146 PV.",
+                  "Dios antiguo de Luz · prueba contenida: Kael recibe 360 PV.",
+                  "Dios antiguo de Luz · prueba contenida: Dios antiguo de Luz · prueba contenida: santuario.",
+                  "Dios antiguo de Luz · prueba contenida: Kael recibe 137 PV.",
+                  "Dios antiguo de Luz · prueba contenida: Kael recibe 392 PV.",
+                  "Dios antiguo de Luz · prueba contenida: Dios antiguo de Luz · prueba contenida: santuario."
+                ],
+                "pm_usados": 36
+              },
+              "verdadero": {
+                "ids": [
+                  "verdadero_luz_area",
+                  "verdadero_luz_holy",
+                  "verdadero_luz_p_destello",
+                  "verdadero_luz_p_rayo",
+                  "verdadero_luz_p_juzgar",
+                  "verdadero_luz_p_holy",
+                  "verdadero_luz_p_destello_area",
+                  "verdadero_luz_p_holy_area",
+                  "verdadero_luz_p_cura",
+                  "verdadero_luz_p_purificar",
+                  "verdadero_luz_p_proteccion",
+                  "verdadero_luz_p_claridad",
+                  "verdadero_luz_p_resucitar",
+                  "verdadero_luz_p_tiempo"
+                ],
+                "textos": [
+                  "Dios antiguo de Luz · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                  "Dios antiguo de Luz · verdadero: Kael recibe 2203 PV. / Wren recibe 2221 PV. / Mira recibe 2212 PV.",
+                  "Dios antiguo de Luz · verdadero: Dios antiguo de Luz · verdadero: santuario.",
+                  "Dios antiguo de Luz · verdadero: Wren recibe 2836 PV.",
+                  "Dios antiguo de Luz · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                  "Dios antiguo de Luz · verdadero: Kael recibe 2240 PV. / Wren recibe 2109 PV. / Mira recibe 2157 PV.",
+                  "Dios antiguo de Luz · verdadero: Dios antiguo de Luz · verdadero: santuario.",
+                  "Dios antiguo de Luz · verdadero: Wren recibe 735 PV."
+                ],
+                "pm_usados": 118
+              }
+            }
+          },
+          {
+            "prueba": "Dios verdadero: Silencio cancela descarga preparada y conserva PM",
+            "estado": "PASS",
+            "datos": null
+          },
+          {
+            "prueba": "Sombra solo DonSombra en región FINAL; cinco Dones excluidos; victoria bloquea repetición",
+            "estado": "PASS",
+            "datos": [
+              {
+                "Don": "fuego",
+                "nodo": "fin_llegada",
+                "acceso": false
+              },
+              {
+                "Don": "fuego",
+                "nodo": "fin_laboratorio",
+                "acceso": false
+              },
+              {
+                "Don": "agua",
+                "nodo": "fin_llegada",
+                "acceso": false
+              },
+              {
+                "Don": "agua",
+                "nodo": "fin_laboratorio",
+                "acceso": false
+              },
+              {
+                "Don": "tierra",
+                "nodo": "fin_llegada",
+                "acceso": false
+              },
+              {
+                "Don": "tierra",
+                "nodo": "fin_laboratorio",
+                "acceso": false
+              },
+              {
+                "Don": "aire",
+                "nodo": "fin_llegada",
+                "acceso": false
+              },
+              {
+                "Don": "aire",
+                "nodo": "fin_laboratorio",
+                "acceso": false
+              },
+              {
+                "Don": "luz",
+                "nodo": "fin_llegada",
+                "acceso": false
+              },
+              {
+                "Don": "luz",
+                "nodo": "fin_laboratorio",
+                "acceso": false
+              },
+              {
+                "Don": "sombra",
+                "nodo": "fin_llegada",
+                "acceso": true
+              },
+              {
+                "Don": "sombra",
+                "nodo": "fin_laboratorio",
+                "acceso": true
+              }
+            ]
+          },
+          {
+            "prueba": "Quince guardianes construidos con modo propio; verdadero supera atributos de prueba",
+            "estado": "PASS",
+            "datos": [
+              {
+                "elemento": "fuego",
+                "modo": "espiritu",
+                "nivel": 45,
+                "hp": 1105,
+                "mp": 80,
+                "atk": 42,
+                "df": 45,
+                "mag": 56,
+                "mdef": 43,
+                "agi": 35
+              },
+              {
+                "elemento": "fuego",
+                "modo": "prueba",
+                "nivel": 45,
+                "hp": 2210,
+                "mp": 180,
+                "atk": 49,
+                "df": 54,
+                "mag": 76,
+                "mdef": 62,
+                "agi": 52
+              },
+              {
+                "elemento": "fuego",
+                "modo": "verdadero",
+                "nivel": 45,
+                "hp": 4420,
+                "mp": 260,
+                "atk": 69,
+                "df": 78,
+                "mag": 105,
+                "mdef": 88,
+                "agi": 64
+              },
+              {
+                "elemento": "agua",
+                "modo": "espiritu",
+                "nivel": 45,
+                "hp": 1105,
+                "mp": 80,
+                "atk": 42,
+                "df": 45,
+                "mag": 56,
+                "mdef": 43,
+                "agi": 35
+              },
+              {
+                "elemento": "agua",
+                "modo": "prueba",
+                "nivel": 45,
+                "hp": 2210,
+                "mp": 180,
+                "atk": 49,
+                "df": 54,
+                "mag": 76,
+                "mdef": 62,
+                "agi": 52
+              },
+              {
+                "elemento": "agua",
+                "modo": "verdadero",
+                "nivel": 45,
+                "hp": 4420,
+                "mp": 260,
+                "atk": 69,
+                "df": 78,
+                "mag": 105,
+                "mdef": 88,
+                "agi": 64
+              },
+              {
+                "elemento": "tierra",
+                "modo": "espiritu",
+                "nivel": 45,
+                "hp": 1105,
+                "mp": 80,
+                "atk": 42,
+                "df": 45,
+                "mag": 56,
+                "mdef": 43,
+                "agi": 35
+              },
+              {
+                "elemento": "tierra",
+                "modo": "prueba",
+                "nivel": 45,
+                "hp": 2210,
+                "mp": 180,
+                "atk": 49,
+                "df": 54,
+                "mag": 76,
+                "mdef": 62,
+                "agi": 52
+              },
+              {
+                "elemento": "tierra",
+                "modo": "verdadero",
+                "nivel": 45,
+                "hp": 4420,
+                "mp": 260,
+                "atk": 69,
+                "df": 78,
+                "mag": 105,
+                "mdef": 88,
+                "agi": 64
+              },
+              {
+                "elemento": "aire",
+                "modo": "espiritu",
+                "nivel": 45,
+                "hp": 1105,
+                "mp": 80,
+                "atk": 42,
+                "df": 45,
+                "mag": 56,
+                "mdef": 43,
+                "agi": 35
+              },
+              {
+                "elemento": "aire",
+                "modo": "prueba",
+                "nivel": 45,
+                "hp": 2210,
+                "mp": 180,
+                "atk": 49,
+                "df": 54,
+                "mag": 76,
+                "mdef": 62,
+                "agi": 52
+              },
+              {
+                "elemento": "aire",
+                "modo": "verdadero",
+                "nivel": 45,
+                "hp": 4420,
+                "mp": 260,
+                "atk": 69,
+                "df": 78,
+                "mag": 105,
+                "mdef": 88,
+                "agi": 64
+              },
+              {
+                "elemento": "luz",
+                "modo": "espiritu",
+                "nivel": 45,
+                "hp": 1105,
+                "mp": 80,
+                "atk": 42,
+                "df": 45,
+                "mag": 56,
+                "mdef": 43,
+                "agi": 35
+              },
+              {
+                "elemento": "luz",
+                "modo": "prueba",
+                "nivel": 45,
+                "hp": 2210,
+                "mp": 180,
+                "atk": 49,
+                "df": 54,
+                "mag": 76,
+                "mdef": 62,
+                "agi": 52
+              },
+              {
+                "elemento": "luz",
+                "modo": "verdadero",
+                "nivel": 45,
+                "hp": 4420,
+                "mp": 260,
+                "atk": 69,
+                "df": 78,
+                "mag": 105,
+                "mdef": 88,
+                "agi": 64
+              }
+            ]
+          },
+          {
+            "prueba": "Proteger: mitad daño; no duplicación con Defensa; .50→.30 antes y después de daño; otras tasas intactas",
+            "estado": "PASS",
+            "datos": null
+          },
+          {
+            "prueba": "Disipar: limpia seis estados de ambos signos; respeta objetivos/coste/rechazo",
+            "estado": "PASS",
+            "datos": null
+          },
+          {
+            "prueba": "Sombra: recompensa de su prueba habilita especial e invocación propia",
+            "estado": "PASS",
+            "datos": null
+          },
+          {
+            "prueba": "Cinco Dones: prueba propia, espíritus restantes, magia exclusiva, invocación e idempotencia; postgame prevalece",
+            "estado": "PASS",
+            "datos": [
+              {
+                "Don": "fuego",
+                "magia": "Magia especial · Fuego",
+                "id": "especial_kael_fuego",
+                "mp": 30,
+                "recompensa_unica": true
+              },
+              {
+                "Don": "agua",
+                "magia": "Magia especial · Agua",
+                "id": "especial_kael_agua",
+                "mp": 30,
+                "recompensa_unica": true
+              },
+              {
+                "Don": "tierra",
+                "magia": "Magia especial · Tierra",
+                "id": "especial_kael_tierra",
+                "mp": 30,
+                "recompensa_unica": true
+              },
+              {
+                "Don": "aire",
+                "magia": "Magia especial · Aire",
+                "id": "especial_kael_aire",
+                "mp": 30,
+                "recompensa_unica": true
+              },
+              {
+                "Don": "luz",
+                "magia": "Holy",
+                "id": "especial_kael_luz",
+                "mp": 30,
+                "recompensa_unica": true
+              }
+            ]
+          },
+          {
+            "prueba": "Wren: invocación antes de Holy; Holy nivel56 sin visita, cifra provisional",
+            "estado": "PASS",
+            "datos": null
+          },
+          {
+            "prueba": "Cuatro debuffs: atributo 2/3, tres acciones, sin mutación permanente",
+            "estado": "PASS",
+            "datos": [
+              {
+                "estado": "debilidad",
+                "atributo": "atk",
+                "base": 90,
+                "efectivo": 60
+              },
+              {
+                "estado": "vulnerable",
+                "atributo": "df",
+                "base": 90,
+                "efectivo": 60
+              },
+              {
+                "estado": "maldicion",
+                "atributo": "mag",
+                "base": 90,
+                "efectivo": 60
+              },
+              {
+                "estado": "calor",
+                "atributo": "mdef",
+                "base": 90,
+                "efectivo": 60
+              }
+            ]
+          },
+          {
+            "prueba": "Objetivos cruzados y cura a caído rechazados sin gasto",
+            "estado": "PASS",
+            "datos": null
+          },
+          {
+            "prueba": "Seis positivos: tres acciones afectadas; regeneración cura",
+            "estado": "PASS",
+            "datos": null
+          },
+          {
+            "prueba": "Wren: dos rivales, cura a tres aliados vivos, 24 PM únicos",
+            "estado": "PASS",
+            "datos": null
+          },
+          {
+            "prueba": "Wren: objetivos de formaciones 1/2/4 limitados correctamente",
+            "estado": "PASS",
+            "datos": null
+          },
+          {
+            "prueba": "Wren: rechazo de silencio/PM/objetivos no regala curación",
+            "estado": "PASS",
+            "datos": null
+          },
+          {
+            "prueba": "144 pares: Holy triplica en96 casos representativos; superior en48 de MDEF extrema, límite explícito",
+            "estado": "PASS",
+            "datos": [
+              {
+                "nivel": 56,
+                "mdef": 10,
+                "invocacion_promedio": 40.416666666666664,
+                "Holy_promedio": 1091.3333333333333
+              },
+              {
+                "nivel": 56,
+                "mdef": 80,
+                "invocacion_promedio": 1.0,
+                "Holy_promedio": 560.0833333333334
+              },
+              {
+                "nivel": 56,
+                "mdef": 180,
+                "invocacion_promedio": 1.0,
+                "Holy_promedio": 2.0
+              },
+              {
+                "nivel": 62,
+                "mdef": 10,
+                "invocacion_promedio": 46.083333333333336,
+                "Holy_promedio": 1203.25
+              },
+              {
+                "nivel": 62,
+                "mdef": 80,
+                "invocacion_promedio": 1.0,
+                "Holy_promedio": 629.8333333333334
+              },
+              {
+                "nivel": 62,
+                "mdef": 180,
+                "invocacion_promedio": 1.0,
+                "Holy_promedio": 2.0
+              },
+              {
+                "nivel": 70,
+                "mdef": 10,
+                "invocacion_promedio": 52.75,
+                "Holy_promedio": 1351.6666666666667
+              },
+              {
+                "nivel": 70,
+                "mdef": 80,
+                "invocacion_promedio": 1.0,
+                "Holy_promedio": 716.6666666666666
+              },
+              {
+                "nivel": 70,
+                "mdef": 180,
+                "invocacion_promedio": 1.0,
+                "Holy_promedio": 2.0
+              },
+              {
+                "nivel": 80,
+                "mdef": 10,
+                "invocacion_promedio": 61.166666666666664,
+                "Holy_promedio": 1538.6666666666667
+              },
+              {
+                "nivel": 80,
+                "mdef": 80,
+                "invocacion_promedio": 1.0,
+                "Holy_promedio": 828.6666666666666
+              },
+              {
+                "nivel": 80,
+                "mdef": 180,
+                "invocacion_promedio": 1.0,
+                "Holy_promedio": 2.0
+              }
+            ]
+          },
+          {
+            "prueba": "Wren: cantidad exacta de cura con/sin Bendición y límite de PV",
+            "estado": "PASS",
+            "datos": null
+          },
+          {
+            "prueba": "Wren: absorción/anulación no impiden cura; no revive ni limpia",
+            "estado": "PASS",
+            "datos": null
+          },
+          {
+            "prueba": "Guardar/cargar nativo: Holy heredada conservada, especialKael migrada, Wren35→24, recursos/estados intactos y capas limpias",
+            "estado": "PASS",
+            "datos": null
+          }
+        ]
+      },
+      "fixture": "docs/magia_acuerdos_20261012/qa/qa_magia.rpy.txt",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/magia"
+    },
+    "combos": {
+      "grupo": "combos",
+      "codigo": 0,
+      "resultado": {
+        "estado": "PASS",
+        "pruebas": [
+          "Juicio de Vida: efectos, costes y turnos desde cada participante",
+          "Tríada de Acero: efectos, costes y turnos desde cada participante",
+          "Tríada Arcana: efectos, costes y turnos desde cada participante",
+          "Cacería Perfecta: efectos, costes y turnos desde cada participante",
+          "Pacto de Amparo: efectos, costes y turnos desde cada participante",
+          "Acero Fraternal: efectos, costes y turnos desde cada participante",
+          "24 rechazos: PM, caídos, turno pendiente e incapacitación, sin costes parciales",
+          "Silencio bloquea triple de casteo, no daño físico puro",
+          "Cacería respeta inmunidades",
+          "Fusión mágica funciona con seis Dones de Kael",
+          "Fusión conserva anulación por componente",
+          "Absorción sana al rival y el resultado informa recuperación neta",
+          "Cinco dobles de Kael anteriores siguen ejecutándose",
+          "Unión de Aldenbrock conservada",
+          "Afinidad75 para aprender; aprendizaje permanente",
+          "Doble Dorian exige rescate",
+          "Cancelación de objetivo no cobra ni consume turnos",
+          "Render nativo de preparación, unión e impacto de los combos disponibles",
+          "Guardado/carga nativo conserva estados, PM, PV y turnos; limpia animación temporal"
+        ]
+      },
+      "fixture": "docs/combos_estrategicos_20261012/qa.rpy.txt",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/combos"
+    },
+    "iconos": {
+      "grupo": "iconos",
+      "codigo": 0,
+      "resultado": {
+        "estado": "PASS",
+        "iconos": 39,
+        "cobertura": [
+          "Todos los estados registrados",
+          "Seis simultáneos por actor",
+          "Aliados y enemigos",
+          "Retirada inmediata y estados vacíos",
+          "Caídos sin iconos",
+          "Ocultación en ritual, ataque y reacción",
+          "Capturas nativas del HUD"
+        ],
+        "nota": "Cambio visual: no modifica efectos ni duraciones."
+      },
+      "fixture": "docs/iconos_estados_20261012/qa.rpy.txt",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/iconos"
+    },
+    "armas": {
+      "grupo": "armas",
+      "codigo": 0,
+      "resultado": {
+        "botin": "victoria real contra goblin: primera pieza garantizada en inventario; no se repite; probabilidades nuevas y botín previo conservados",
+        "acceso": "16 piezas distribuídas en tiendas; stock regional; compra válida, rechazo de pieza ajena; receta elegida y materiales exactos; límite de 10 sin perder recursos",
+        "equipo": {
+          "elyra_atq_antes": 15,
+          "elyra_atq_despues": 18,
+          "dano_antes": 20,
+          "dano_despues": 24,
+          "copias": "una pieza por persona; activa y reserva; vendible sólo sobrante"
+        },
+        "ensayo": "sin bono de arma real en audición ficticia",
+        "guardar": "equipo de activa/reserva, copias y poder conservados al cargar"
+      },
+      "fixture": "tools/armas_accesibles_20261012/qa_armas.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/armas"
+    },
+    "ocio": {
+      "grupo": "ocio",
+      "codigo": 0,
+      "resultado": {
+        "apuestas": "4 juegos; importe libre; invalidos rechazados; cargo y cobro únicos",
+        "accesos": "Mercado Ballenar y Teatro norte herrería Extenia",
+        "guardar_apuesta": "mano y cargo conservados tras cargar, sin redibujar ni doble cobro",
+        "musica": "46 archivos disponibles; antiguo y V3 reproducidos; repetir y guardar/cargar; retorno a Extenia",
+        "funciones": "8 chistes y poesía completa ejecutados; Mira requiere presencia viva en el grupo",
+        "audicion": "victoria y cancelación en combate real; arma falsa, PV ensayo; daño letal evitado y defensa correcta; guardado/carga y retirada; sin cambios en recursos/recompensas/bestiario/XP; combate normal intacto"
+      },
+      "fixture": "tools/ocio_20261012/qa_ocio.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/ocio"
+    },
+    "tandas": {
+      "grupo": "tandas",
+      "codigo": 0,
+      "resultado": {
+        "arcos": "etapa real, repetición gratis, alias sin duplicado, entrenamiento con coste previo, dos pasos genéricos, migración sin retroactividad",
+        "reloj": "medianoche sincroniza ambos días; dormir heredado no suma doble",
+        "peleas": "10 combates ejecutados por iniciar_batalla/battle_end; 9 sin coste, décimo una tanda; guardar/cargar conserva resto; idempotencia y teatro excluido; dormir conserva resto",
+        "dia30": "el avance nuevo alcanza el umbral existente; no dispara asalto dentro del cierre de batalla",
+        "runas": "seis elementos ejecutados; consume copia, no PM, respeta nulo y absorbe",
+        "armas": "16 objetos de equipo, familias, activos y reserva; copias limitadas; cambiar familia llega al combatiente"
+      },
+      "fixture": "tools/tandas_20261012/qa_tandas.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/tandas"
+    },
+    "ladrones": {
+      "grupo": "ladrones_final",
+      "codigo": 0,
+      "resultado": {
+        "ok": true,
+        "pruebas": [
+          "Cabaña cerrada antes de completar Ren",
+          "Entrada automática, descanso, una franja y rehén excluido de party/NPC/reclutamiento",
+          "Elyra: rescate por diálogo, intercambio, huida, partida tras un día y casa sin barco",
+          "Sable: espera nocturna y jefe opcional tras intercambio",
+          "Theron: humo y evacuación por diálogos, sin minijuego",
+          "Wren: runa rota, liberación antes del jefe obligatorio",
+          "Mira: vigilancia nocturna y clave, liberación antes del jefe",
+          "Dorian: retirada y reintento; tres batallas de tres más rey y dos imitadores",
+          "Tres acompañantes: uno retenido y dos fuera; guardar/cargar REAL conserva rehén y elección",
+          "Plazo: ocho franjas siguen abiertas, nueve liberan al rehén y activan piratas",
+          "Asalto libera antes de construir roster de rescates",
+          "Sin misión, piratas igualmente; tres apariciones, sin repetir en un mismo viaje",
+          "Reunión en casa obtenida, una vez, sin resucitar a Ysolda/Gorrak",
+          "RECORRIDO UI REAL: entrada automática, caminos normales, NPC en plaza/biblioteca/cabaña e intercambio",
+          "Guardada posterior al asalto sin visitar cabaña activa piratas y conserva otras misiones",
+          "IA REAL: tres acciones de invisibilidad, stats iguales/PV normales, dos tiradas 50/25/25 y revelación de imitador",
+          "Combate REAL de rey/imitadores, HUD y salida; asistencia para comprobar flujo, no balance",
+          "F10: entrada a prueba completa con selección de plan y restauración de flags, grupo y nivel al terminar"
+        ],
+        "daga_3000_golpes": {
+          "ninguno": 1472,
+          "veneno": 757,
+          "sangrado": 771
+        }
+      },
+      "fixture": "docs/ladrones_jugables_20261012/QA_AISLADA.rpy.txt",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/ladrones_final"
+    },
+    "audio": {
+      "grupo": "audio",
+      "codigo": 0,
+      "resultado": {
+        "temas": [
+          "ballenar_port",
+          "rovena_tide",
+          "wyndmere_bay",
+          "lumensia_wind",
+          "slevferia_veil",
+          "extenia_frontier",
+          "quazelia_circuits",
+          "sea_voyage",
+          "flight_horizon",
+          "cavern_depths",
+          "secta_whispers",
+          "forgotten_city",
+          "battle_dragon",
+          "battle_miasma"
+        ],
+        "nodos_regionales": {
+          "BAL": 14,
+          "ROV": 15,
+          "WYN": 12,
+          "LUM": 13,
+          "SLV": 12,
+          "EXT": 12,
+          "QAZ": 14,
+          "BASE": 4,
+          "PALACIO": 6,
+          "BARCO": 3,
+          "FINAL": 5
+        },
+        "seleccion_jefes": "dragón real, dos perfiles finales, demo y duelo conservados",
+        "retornos": "puerto/barco/otro puerto, interlocutor/mundo, jefe/cueva",
+        "guardar_cargar": [
+          "vuelo → Slevferia",
+          "jefe dragón",
+          "refugio sin música, lluvia suave, gotera 90 s"
+        ],
+        "resultado": "PASS: 14 temas reproducidos y contextos restaurados en RenPy"
+      },
+      "fixture": "tools/audio_ampliacion_20261011/v3/qa_integracion.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/audio"
+    },
+    "mochila": {
+      "grupo": "mochila",
+      "codigo": 0,
+      "resultado": {
+        "resultado": "PASS",
+        "operaciones_sin_cerrar": [
+          {
+            "pid": "mira",
+            "activar": false,
+            "resultado": null
+          },
+          {
+            "pid": "mira",
+            "activar": true,
+            "resultado": null
+          },
+          {
+            "pid": "wren",
+            "activar": true,
+            "resultado": null
+          },
+          {
+            "pid": "mira",
+            "activar": false,
+            "resultado": null
+          },
+          {
+            "pid": "wren",
+            "activar": true,
+            "resultado": null
+          }
+        ],
+        "grupo_final": [
+          "theron",
+          "wren"
+        ]
+      },
+      "fixture": "tools/puente_emocional_20261010/qa_mochila_grupo.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/mochila"
+    },
+    "milo": {
+      "grupo": "milo",
+      "codigo": 0,
+      "resultado": {
+        "resultado": "PASS",
+        "menus": [
+          {
+            "caso": "rebeca",
+            "opciones": [
+              "¿Quieres que busque esas flores?",
+              "¿Cómo era él?",
+              "Despedirse"
+            ],
+            "elegida": "¿Cómo era él?"
+          },
+          {
+            "caso": "rebeca",
+            "opciones": [
+              "¿Quieres que busque esas flores?",
+              "¿Cómo era él?",
+              "Despedirse"
+            ],
+            "elegida": "¿Quieres que busque esas flores?"
+          },
+          {
+            "caso": "rebeca",
+            "opciones": [
+              "¿Cómo era él?",
+              "Despedirse"
+            ],
+            "elegida": "¿Cómo era él?"
+          },
+          {
+            "caso": "rebeca",
+            "opciones": [
+              "¿Cómo era él?",
+              "Despedirse"
+            ],
+            "elegida": "Despedirse"
+          },
+          {
+            "caso": "milo",
+            "opciones": [
+              "Escuchar su historia",
+              "Quedarme un rato",
+              "Despedirse"
+            ],
+            "elegida": "Escuchar su historia"
+          },
+          {
+            "caso": "milo",
+            "opciones": [
+              "Preguntar cómo ayudarlo",
+              "Quedarme un rato",
+              "Despedirse"
+            ],
+            "elegida": "Preguntar cómo ayudarlo"
+          },
+          {
+            "caso": "milo",
+            "opciones": [
+              "Quedarme un rato",
+              "Despedirse"
+            ],
+            "elegida": "Quedarme un rato"
+          },
+          {
+            "caso": "milo",
+            "opciones": [
+              "Quedarme un rato",
+              "Despedirse"
+            ],
+            "elegida": "Despedirse"
+          },
+          {
+            "caso": "irene_submenu",
+            "opciones": [
+              "Petición: Ysolda: recuperar sus libros",
+              "Petición: Ysolda: cinco pociones para los refugiados",
+              "En curso: Rebeca: flores para el mar",
+              "Encargo de Bastián: escoltar a una viajera · 50 monedas",
+              "Encargo disponible: Limpiar el sendero de goblins",
+              "¿Quién es Wren?",
+              "Despedirse"
+            ],
+            "elegida": "Petición: Ysolda: recuperar sus libros"
+          },
+          {
+            "caso": "irene_submenu",
+            "opciones": [
+              "Aceptar esta petición",
+              "Ahora no"
+            ],
+            "elegida": "Ahora no"
+          },
+          {
+            "caso": "irene_submenu",
+            "opciones": [
+              "Petición: Ysolda: recuperar sus libros",
+              "Petición: Ysolda: cinco pociones para los refugiados",
+              "En curso: Rebeca: flores para el mar",
+              "Encargo de Bastián: escoltar a una viajera · 50 monedas",
+              "Encargo disponible: Limpiar el sendero de goblins",
+              "¿Quién es Wren?",
+              "Despedirse"
+            ],
+            "elegida": "Despedirse"
+          },
+          {
+            "caso": "mira_submenu",
+            "opciones": [
+              "Ayudarla con los suministros",
+              "¿Qué te gustaría hacer cuando esto se calme?",
+              "Quedarme un rato contigo",
+              "¿Cómo estás?",
+              "¿Pensaste en volver a Aldenbrock?",
+              "Despedirse"
+            ],
+            "elegida": "¿Pensaste en volver a Aldenbrock?"
+          },
+          {
+            "caso": "mira_submenu",
+            "opciones": [
+              "Voy contigo",
+              "Todavía no puedo prometerlo"
+            ],
+            "elegida": "Todavía no puedo prometerlo"
+          },
+          {
+            "caso": "mira_submenu",
+            "opciones": [
+              "Ayudarla con los suministros",
+              "¿Qué te gustaría hacer cuando esto se calme?",
+              "Quedarme un rato contigo",
+              "¿Cómo estás?",
+              "¿Pensaste en volver a Aldenbrock?",
+              "Despedirse"
+            ],
+            "elegida": "Despedirse"
+          },
+          {
+            "caso": "npc_sin_temas",
+            "opciones": [
+              "Despedirse"
+            ],
+            "elegida": "Despedirse"
+          },
+          {
+            "caso": "ballenar",
+            "opciones": [
+              "¿Qué sabes del mar?",
+              "¿Conoces a la secta?",
+              "Despedirse"
+            ],
+            "elegida": "¿Qué sabes del mar?"
+          },
+          {
+            "caso": "ballenar",
+            "opciones": [
+              "¿Qué sabes del mar?",
+              "¿Conoces a la secta?",
+              "Despedirse"
+            ],
+            "elegida": "¿Conoces a la secta?"
+          },
+          {
+            "caso": "ballenar",
+            "opciones": [
+              "¿Qué sabes del mar?",
+              "¿Conoces a la secta?",
+              "Despedirse"
+            ],
+            "elegida": "Despedirse"
+          },
+          {
+            "caso": "aldea_arma_y_temas",
+            "opciones": [
+              "Espada — Corte (FUE +4, AGI +2)",
+              "Lanza — Punzante (FUE +2, PER +4)",
+              "Maza — Mazas (FUE +5, DEF +2)",
+              "Hacha — Impacto (FUE +6, VIT +2)"
+            ],
+            "elegida": "Espada — Corte (FUE +4, AGI +2)"
+          },
+          {
+            "caso": "aldea_arma_y_temas",
+            "opciones": [
+              "¿Qué es un Don?",
+              "Quiero ganarme el Don de Fuego",
+              "Despedirse"
+            ],
+            "elegida": "¿Qué es un Don?"
+          },
+          {
+            "caso": "aldea_arma_y_temas",
+            "opciones": [
+              "Quiero ganarme el Don de Fuego",
+              "Despedirse"
+            ],
+            "elegida": "Despedirse"
+          },
+          {
+            "caso": "karmilla",
+            "opciones": [
+              "¿Vive sola?",
+              "¿Cómo llegamos a la Ciudadela?",
+              "Ofrecer ayuda con los platos",
+              "Despedirse"
+            ],
+            "elegida": "¿Vive sola?"
+          },
+          {
+            "caso": "karmilla",
+            "opciones": [
+              "¿Vive sola?",
+              "¿Cómo llegamos a la Ciudadela?",
+              "Ofrecer ayuda con los platos",
+              "Despedirse"
+            ],
+            "elegida": "¿Cómo llegamos a la Ciudadela?"
+          },
+          {
+            "caso": "karmilla",
+            "opciones": [
+              "¿Vive sola?",
+              "¿Cómo llegamos a la Ciudadela?",
+              "Ofrecer ayuda con los platos",
+              "Despedirse"
+            ],
+            "elegida": "Despedirse"
+          },
+          {
+            "caso": "campana",
+            "pantalla": "campana_lista_opciones",
+            "opcion": "charla"
+          },
+          {
+            "caso": "campana",
+            "pantalla": "campana_lista_opciones",
+            "opcion": "charla"
+          },
+          {
+            "caso": "campana",
+            "pantalla": "campana_lista_opciones",
+            "opcion": "Despedirse"
+          }
+        ],
+        "combo_bool_cancelado_sin_costes": true,
+        "milo_guardar_cargar": true,
+        "guardar_cargar_dentro_de_conversacion": true,
+        "textos": [
+          "Mi marido era marinero. Antes de partir subía a un mirador y me traía flores que crecían entre las piedras.",
+          "Prometía volver antes del invierno aunque el invierno ya estuviera encima. Aprendí a discutir con los barcos sin saber de barcos.",
+          "Traía cosas pequeñas: una piedra lisa, una canción mal aprendida, una historia que cambiaba cada vez que la contaba.",
+          "Quiero llevarle unas al mar. Mis rodillas ya no conocen bien ese camino. Si puedes subir, te lo agradecería.",
+          "Rebeca dibuja con el dedo la bifurcación en el polvo. La subida de la montaña queda señalada en el mapa.",
+          "Prometía volver antes del invierno aunque el invierno ya estuviera encima. Aprendí a discutir con los barcos sin saber de barcos.",
+          "Traía cosas pequeñas: una piedra lisa, una canción mal aprendida, una historia que cambiaba cada vez que la contaba.",
+          "Milo está sentado junto a la ventana, con una manta sobre las rodillas. Cuenta los sombreros de paja que ve pasar por la calle.",
+          "Mi papá llevaba un sombrero de paja. A veces cuento los que pasan y pienso que el siguiente puede ser el suyo. Soy Milo.",
+          "Mi papá llevaba telas. Yo dormía entre los rollos porque olían a casa aunque estuviéramos lejos.",
+          "Cuando nos atacaron, mamá me escondió debajo del carro. Dijo que no saliera hasta que escuchara mi nombre.",
+          "Milo dobla una esquina de la manta y vuelve a alisarla.",
+          "Nerea fue la primera que lo dijo. Mucho después.",
+          "¿Quieres que siga escuchando?",
+          "Sí. Los mayores siempre me dicen que descanse cuando llego a esa parte.",
+          "Kael se queda. Milo habla de las telas, de un caballo que mordía mangas y de la voz que todavía espera entre los carros.",
+          "Hoy conté cuatro sombreros de paja desde la ventana. Ninguno era el de papá.",
+          "Por las noches me cuesta respirar. Nerea me trae agua y se queda hasta que se me pasa.",
+          "Voy a hablar con ella. No quiero traerte cualquier cosa sin preguntar.",
+          "Kael arrima una silla. Por un rato solo miran la calle.",
+          "Ese es de paja. Ahora tú cuentas el siguiente.",
+          "Veamos tu registro. Los trabajos pendientes de cobro también están aquí.",
+          "Ysolda dejó dos libros en la cueva de la huida. La patrulla mantiene esa entrada cerrada: si aceptas el encargo, te autoriza a investigar. Ella entregará el agradecimiento al recibirlos.",
+          "Para quien huye, perder un libro puede parecer poca cosa frente a perder una casa. Pero Ysolda eligió cargar esos dos. Prefiero que les explique ella por qué quiere recuperarlos. Revisen la cueva y vuelvan con los libros, no con una promesa de buscarlos.",
+          "Mira está entre cajas de vendas, frascos y listas de nombres.",
+          "Si vienes a ayudar, primero mira qué estoy haciendo. Esa parte suele ahorrar accidentes.",
+          "Sí.",
+          "Sus dedos dejan de ordenar los frascos durante apenas un instante.",
+          "Pero no quiero volver sola.",
+          "Está bien. Prefiero eso a una promesa que no puedas cumplir.",
+          "Sí, sí. Abandóname con mis treinta y siete vendas y mi gloriosa vida social.",
+          "No levanta la vista, pero está sonriendo.",
+          "¿Buscas pelea? Bastián lleva las exhibiciones. Habla con él afuera y déjame terminar de calentar.",
+          "La gente dice que el mar cambia de humor. Es al revés: cambia el viento y nosotros llegamos tarde a entenderlo.",
+          "Si los pescadores vuelven antes del mediodía, no preguntes primero qué vieron. Mira el horizonte.",
+          "He visto cosas que no deberían existir.",
+          "Criaturas de la Gran Guerra. Todavía vivas.",
+          "Predican en el mercado.",
+          "Cuidado con ellos.",
+          "Que el mar te sea favorable.",
+          "¿Ya decidiste qué camino quieres tomar, hijo?",
+          "Antes de que salgas a demostrar nada, elige un arma. No todos pelean igual, y quiero que empieces con algo que encaje contigo.",
+          "No mires cuál parece más impresionante. Piensa en cómo te mueves, qué distancia quieres y cuánto castigo estás dispuesto a aguantar.",
+          "Espada. Equilibrada, rápida y directa. Buena elección si quieres fuerza sin volverte lento.",
+          "Ya es tuya. Puedes equiparla desde la mochila, o seguir peleando a puño limpio.",
+          "Bram señala la otra hoja sobre el banco: la que terminaron juntos esa mañana.",
+          "Y esa no es tuya. Llévasela al soldado del campo de entrenamiento.",
+          "De paso, habla con la gente. Si vas a elegir un Don, por lo menos entérate de qué estás eligiendo.",
+          "Los Antiguos fueron el origen, pero un Don no aparece por una ceremonia.",
+          "Solo puede transmitírtelo alguien que ya lo porta y sabe cómo hacerlo.",
+          "Fuego, Tierra, Agua, Aire, Luz y Sombra. Una vez eliges, no hay vuelta atrás.",
+          "Aquí voy a estar.",
+          "Con los cuervos. No pagan alquiler y opinan de todo. Una familia bastante corriente, si lo piensas.",
+          "Gracias por dejarnos entrar.",
+          "Dímelo después de probar la sopa. Tal vez quieras retirar el agradecimiento.",
+          "Seguid el camino de las piedras blancas. Pero no esta noche: la lluvia borra las huellas y llena los barrancos.",
+          "Bram dijo que nos encontraría allí.",
+          "Entonces llega vivo para poder discutir con él por haberte hecho correr.",
+          "Puedo ordenar la fila. Eso no me convierte en médico",
+          "Hoy quiero mantener atención hasta que vuelvan sanadores."
+        ]
+      },
+      "fixture": "tools/puente_emocional_20261010/qa_conversaciones_milo.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/milo"
+    },
+    "encuentros": {
+      "grupo": "encuentros",
+      "codigo": 0,
+      "resultado": {
+        "resultado": "PASS",
+        "dialogos": 101,
+        "capturas": [
+          "templo_refugio",
+          "biblioteca",
+          "herreria_thrain",
+          "taberna_marta",
+          "muelle_ciudadela"
+        ],
+        "movimiento_real": true,
+        "reentrada": true,
+        "fechas_sin_escenas": [
+          5,
+          7,
+          10,
+          12
+        ],
+        "guardar_cargar": true,
+        "misiones_equipo_sin_cambios": true,
+        "reclutados_admitidos": true,
+        "dorian_ausente_excluido": true,
+        "caidos_noche_asalto_excluidos": true
+      },
+      "fixture": "tools/puente_emocional_20261010/qa_encuentros_locales.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/encuentros"
+    },
+    "fauna": {
+      "grupo": "fauna",
+      "codigo": 0,
+      "resultado": {
+        "resultado": "PASS",
+        "guardar_cargar_carga": true,
+        "batalla_real_ganada": true,
+        "confusiones_bucle_real": [
+          "Mira se confunde y golpea a Kael por 22, gastando su acción.",
+          "Kael se confunde y golpea a Mira por 35, gastando su acción.",
+          "Dorian se confunde y golpea a Murciélago del Eco · Resonante por 24, gastando su acción.",
+          "Kael se confunde y golpea a Murciélago del Eco por 19, gastando su acción.",
+          "Kael se confunde y golpea a Dorian por 45, gastando su acción."
+        ],
+        "capturas": [
+          "norte_carga.png",
+          "cueva_murcielagos.png",
+          "cueva_aranas.png"
+        ]
+      },
+      "fixture": "tools/puente_emocional_20261010/qa_fauna_norte_cueva.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/fauna"
+    },
+    "ren": {
+      "grupo": "ren",
+      "codigo": 0,
+      "resultado": {
+        "resultado": "PASS",
+        "elyra_y_balido": true,
+        "soborno_20_guardar_cargar": true,
+        "carisma_6_pasa_5_pelea": true,
+        "elyra_reserva_o_caida_no_interviene": true,
+        "huida_y_derrota": true,
+        "goblins_limite_10_pago_unico": true,
+        "batallas": [
+          [
+            "guardia_patrulla_ren",
+            "guardia_patrulla_ren",
+            "guardia_patrulla_ren"
+          ],
+          [
+            "guardia_patrulla_ren",
+            "guardia_patrulla_ren",
+            "guardia_patrulla_ren"
+          ],
+          [
+            "goblin_ratero",
+            "goblin_ratero",
+            "goblin_ratero"
+          ],
+          [
+            "goblin_ratero",
+            "goblin_ratero",
+            "goblin_ratero"
+          ],
+          [
+            "goblin_ratero",
+            "goblin_ratero",
+            "goblin_ratero"
+          ],
+          [
+            "goblin_ratero",
+            "goblin_ratero",
+            "goblin_ratero"
+          ],
+          [
+            "goblin_ratero",
+            "goblin_merodeador",
+            "goblin_ratero"
+          ],
+          [
+            "goblin_ratero",
+            "goblin_ratero",
+            "goblin_ratero"
+          ]
+        ],
+        "menus": [
+          [
+            "Negociar el paso · 20 monedas",
+            "Decir que es mi prima y vamos a visitar a su abuela política",
+            "Volver a la ciudad y preparar el viaje"
+          ],
+          [
+            "Negociar el paso · 20 monedas",
+            "Decir que es mi prima y vamos a visitar a su abuela política",
+            "Volver a la ciudad y preparar el viaje"
+          ],
+          [
+            "Negociar el paso · 20 monedas",
+            "Decir que es mi prima y vamos a visitar a su abuela política",
+            "Volver a la ciudad y preparar el viaje"
+          ],
+          [
+            "Negociar el paso · 20 monedas",
+            "Decir que es mi prima y vamos a visitar a su abuela política",
+            "Volver a la ciudad y preparar el viaje"
+          ],
+          [
+            "Decir que es mi prima y vamos a visitar a su abuela política",
+            "Volver a la ciudad y preparar el viaje"
+          ],
+          [
+            "Negociar el paso · 20 monedas",
+            "Decir que es mi prima y vamos a visitar a su abuela política",
+            "Volver a la ciudad y preparar el viaje"
+          ]
+        ],
+        "textos": [
+          "¡Un momento! ¿Adónde se dirigen? Buscamos a un sospechoso. Nadie entra ni sale sin revisión.",
+          "Ya he revisado al grupo. Llevamos a esta señora a Extenia, para que la vea un médico. Está perdida y tiene algunos problemas de memoria.",
+          "¿Cómo se llama, señora?",
+          "Beeee.",
+          "El guardia mira a Elyra. Ren sostiene la expresión más solemne que consigue detrás de la peluca.",
+          "Eso no me parece un nombre.",
+          "No es tan severo como parece. Será mejor que salgamos antes de que se vaya la caravana. Yo respondo por ellos.",
+          "Está bien, Elyra. Pero que no se separen del grupo.",
+          "¡Un momento! ¿Adónde se dirigen? Buscamos a un sospechoso. Nadie entra ni sale sin revisión.",
+          "Tenemos mucha prisa. ¿Veinte monedas ayudan a que la revisión termine pronto?",
+          "La señora parece necesitar descanso. No hagan esperar a la caravana.",
+          "¡Un momento! ¿Adónde se dirigen? Buscamos a un sospechoso. Nadie entra ni sale sin revisión.",
+          "Es mi prima. Escapó conmigo y vamos a visitar a su abuela política en Extenia. La acogerá hasta que las cosas se calmen.",
+          "No me cuenten el asunto familiar entero. Vayan juntos y lleguen antes del anochecer.",
+          "¡Un momento! ¿Adónde se dirigen? Buscamos a un sospechoso. Nadie entra ni sale sin revisión.",
+          "Volveremos cuando estemos listos para la revisión.",
+          "¡Un momento! ¿Adónde se dirigen? Buscamos a un sospechoso. Nadie entra ni sale sin revisión.",
+          "Volveremos cuando estemos listos para la revisión.",
+          "¡Un momento! ¿Adónde se dirigen? Buscamos a un sospechoso. Nadie entra ni sale sin revisión.",
+          "Es mi prima. Escapó conmigo y vamos a visitar a su abuela política en Extenia. La acogerá hasta que las cosas se calmen.",
+          "La prima, la abuela política... Eso suena inventado. Los tres, rodeen al grupo. Vamos a comprobar esa historia.",
+          "Creo que mi abuela acaba de mudarse.",
+          "El combate se interrumpe antes de llegar a un desenlace mortal.",
+          "Cruzamos la puerta corriendo antes de que llegue otra patrulla.",
+          "Solo los dejamos inconscientes. Espero que se olviden de nosotros...",
+          "Si preguntan, mi prima corría mucho.",
+          "¡Un momento! ¿Adónde se dirigen? Buscamos a un sospechoso. Nadie entra ni sale sin revisión.",
+          "Es mi prima. Escapó conmigo y vamos a visitar a su abuela política en Extenia. La acogerá hasta que las cosas se calmen.",
+          "La prima, la abuela política... Eso suena inventado. Los tres, rodeen al grupo. Vamos a comprobar esa historia.",
+          "Creo que mi abuela acaba de mudarse.",
+          "La patrulla nos hace retroceder. Ren se pierde entre quienes esperan en la puerta y vuelve a reunirse con nosotros dentro de la ciudad.",
+          "Los goblins salen al paso en el sendero que Irene señaló.",
+          "¡Victoria! +44 EXP / +21 oro",
+          "Ya hemos derrotado a los diez goblins del encargo. Podemos llevarle el informe a Irene.",
+          "El encargo está resuelto. Debes regresar con Irene para cobrar."
+        ],
+        "limites": "Combate ganado contra tres guardias y último grupo de goblins con CTB/IA reales y sin GameShark. Derrota de patrulla forzada solo para verificar esa rama; recuentos previos preparados para límites 0/3/6/9/10."
+      },
+      "fixture": "tools/puente_emocional_20261010/qa_ren_goblins.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/ren"
+    },
+    "trio": {
+      "grupo": "trio",
+      "codigo": 0,
+      "resultado": {
+        "resultado": "PASS",
+        "misiones_individuales": true,
+        "duelo_previo": true,
+        "fiesta_taberna_unica": true,
+        "rama_fijada_al_partir_guardar_cargar": true,
+        "zombis_fisico_pv_magia_pm_topes": true,
+        "magia_y_asistencia_conservadas": true,
+        "busqueda_y_despedida": true,
+        "batallas": [
+          [
+            null
+          ],
+          [
+            null
+          ],
+          [
+            null
+          ],
+          [
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null
+          ]
+        ],
+        "textos": [
+          "Índigo intenta un giro veloz, termina junto al banco y finge que era su punto de llegada.",
+          "Quiero dejar de robar. Sé llegar a una bolsa antes que otra mano; no sé defenderme cuando me alcanzan.",
+          "Podemos practicar sin herirnos. Cada sesión ocupa una tanda.",
+          "El combate se interrumpe antes de llegar a un desenlace mortal.",
+          "Prueba a esperar el movimiento. Te juro que el banco no va a escapar.",
+          "No siempre puedo terminar antes de recibir un golpe. Lo vi, aunque quisiera correr otra vez.",
+          "Hoy me cubro. Si digo que tengo una idea espectacular, recuérdame por qué vine.",
+          "El combate se interrumpe antes de llegar a un desenlace mortal.",
+          "Prueba a esperar el movimiento. Te juro que el banco no va a escapar.",
+          "Me cubrí hasta impacientarme. La parte de después no voy a fingir que salió bien.",
+          "Quiero esperar mi oportunidad. No quiero volver a confundir moverme mucho con salir en pie.",
+          "El combate se interrumpe antes de llegar a un desenlace mortal.",
+          "Prueba a esperar el movimiento. Te juro que el banco no va a escapar.",
+          "Esta vez llegué al final de pie. Bueno... casi. Buscaré trabajo de escolta de suministros.",
+          "Azucena cubre un cuenco congelado cuando oye pasos. No hay pacientes en la mesa.",
+          "Mis padres quieren que sea sanadora. Cada vez que lo intento sigue saliendo hielo.",
+          "¿Qué te gusta hacer con tu don?",
+          "Formarlo sin que se rompa. Nunca pensé que eso pudiera ser una respuesta.",
+          "Azucena dirige el hielo hacia un blanco vacío y conserva una forma fina entre los dedos.",
+          "Esto sí lo entiendo. No quiero probar otra cura sobre alguien para demostrar que lo intento.",
+          "Puedes querer algo que no sea lo que esperaban. Decirlo cuesta; hacerlo a escondidas también.",
+          "Les pediré practicar mi especialidad. No que me llamen sanadora mientras esperan que cambie.",
+          "Estaré aquí. La primera frase puede ser tuya.",
+          "Sus padres la escuchan junto al puesto de atención. Preguntan por su futuro antes de comprender su elección.",
+          "No voy a curar por insistir en llamarlo así. Quiero aprender a usar lo que hago bien.",
+          "Acuerdan un lugar seguro para practicar y un aprendizaje que no incluya pacientes. La respuesta aún es torpe; Azucena ya no guarda el cuenco al oír pasos.",
+          "Puedo seguir siendo tímida. El hielo no necesita que cambie mi voz para funcionar.",
+          "Si gano esta apuesta, vuelvo mañana. Si no gano, también. Tengo preparada esa parte.",
+          "No necesitas contarme lo que pasó para decidir un primer paso.",
+          "Pensaba que volver significaba explicarlo todo. No sé hacerlo. Habla con Anselmo si quieres.",
+          "Antes preparaba material y acompañaba a quien temía esperar. No le pido que sea el de antes.",
+          "¿Tiene que explicar su cautiverio para volver?",
+          "No. Quiero que sepa que puede volver, incluso si hoy solo ordenamos una mesa.",
+          "Bautista deja la bebida y escucha antes de responder. Nadie le pide relatar su cautiverio.",
+          "Podría preparar material. Si me bloqueo, quiero poder decirlo sin que todo se acabe.",
+          "Primero una caja. Después decides si sigues.",
+          "Con Anselmo cerca, Bautista termina una tarea sencilla. Al quedarse inmóvil un momento, pide una pausa y luego continúa.",
+          "Hoy volví. Mañana puedo necesitar que alguien vuelva conmigo.",
+          "Puedes pedirlo.",
+          "Eso quiero aprender a hacer antes de prometer que ya no tengo miedo.",
+          "Índigo termina un traslado sin abandonar a quien lleva consigo. Azucena prepara material frío bajo supervisión. Bautista ordena una mesa y pide relevo antes de agotarse.",
+          "Nos conocimos haciendo viajes de ayuda. Yo llevaba cosas; Azucena me dijo qué no debía sacudir.",
+          "Bautista pidió que paráramos cuando faltó una persona para recibirlas.",
+          "Me costó pedirlo. Por eso me gustaría volver a trabajar con ustedes.",
+          "¿Van a seguir juntos?",
+          "Queremos probar. Y enseñarte que esta vez sabemos cubrirnos.",
+          "Acuerdan encontrarse en el gremio y proponen un duelo amistoso en el Coliseo. Ninguno exige ganarlo para seguir ayudando.",
+          "Antes de tomar el encargo, el equipo quiere practicar con nosotros en el Coliseo.",
+          "Me llamo Índigo. Tú me enseñaste a cubrirme. Prepárate... que hoy quiero acabar de pie.",
+          "Yo busco la abertura. Azucena prepara el hielo; Bautista nos dirá si toca cubrirnos.",
+          "También pueden cambiar de objetivo mientras protejo a Azucena. No vamos a esconder lo que estamos haciendo.",
+          "Quiero que vean lo que practiqué.",
+          "El combate se interrumpe antes de llegar a un desenlace mortal.",
+          "Todavía nos queda. Pero ya no me quedé solo cuando intenté ser el primero.",
+          "Me dio tiempo a preparar algo. Antes ni siquiera quería mostrarlo.",
+          "El encargo describe los rugidos de la cámara profunda. Irene distingue ese dragón del que atacó Ciudadela: esta criatura vive bajo la roca.",
+          "Antes de aceptar, investiguen cómo se entra y cómo se vuelve. La cámara queda tras las cuatro galerías naturales.",
+          "Queremos tomarlo como equipo. No solo correr hasta una cueva y ver qué pasa.",
+          "¿Hay una victoria registrada que podamos estudiar?",
+          "La de Kael. La acometida se anuncia cuando apoya las garras. Prepararon una respuesta y conservaron el regreso.",
+          "Entonces revisamos esa información antes de partir.",
+          "Los tres consultan el registro de Irene y preparan señales y relevo. Dejan una nota de regreso antes de salir.",
+          "Volvieron los tres. Encontraron al dragón herido después de vuestro combate y consiguieron matarlo. Están en la taberna de Marta; quieren celebrarlo contigo.",
+          "Marta acerca cuatro vasos a una mesa. Por una vez, los tres discuten sobre quién contará primero la vuelta.",
+          "Esta vez preguntamos antes de hacernos los valientes.",
+          "La herida seguía abierta. Preparé el hielo e Índigo consiguió que tuviera tiempo.",
+          "Y alguien tuvo que recordarles que volver también era parte del encargo.",
+          "¡Somos un gran equipo! Lo repito porque hace poco no habría sabido decirlo.",
+          "Ustedes prepararon el viaje. Me alegra que pudieran usar lo que aprendimos.",
+          "Brindan por haber regresado. La conversación se llena de tareas nuevas y bromas que todavía pueden seguir mañana.",
+          "El encargo describe los rugidos de la cámara profunda. Irene distingue ese dragón del que atacó Ciudadela: esta criatura vive bajo la roca.",
+          "Antes de aceptar, investiguen cómo se entra y cómo se vuelve. La cámara queda tras las cuatro galerías naturales.",
+          "Queremos tomarlo como equipo. No solo correr hasta una cueva y ver qué pasa.",
+          "¿Hay una victoria registrada que podamos estudiar?",
+          "Todavía no hay una victoria registrada en esa cámara. El encargo exige una preparación que no puedo demostrarles con un relato.",
+          "Aún puedo investigar por mi cuenta antes de que tomen el encargo.",
+          "Revisan el acceso y parten sin una experiencia anterior contra esa criatura. El gremio anota sus nombres y la cámara que piensan investigar.",
+          "No regresaron. Revisamos los avisos del norte; la última referencia los lleva hacia la cámara profunda.",
+          "Iré a buscarlos.",
+          "El dragón yace al fondo. Hay heridas y señales de una lucha compartida: los tres consiguieron vencerlo, pero ninguno salió vivo.",
+          "Índigo se incorpora con el paso que practicó. Bautista se coloca junto a Azucena y ella levanta unas manos que ya no sostienen el hielo como antes.",
+          "Los conozco.",
+          "Los cuerpos responden con una coordinación rota. No hablan; sus gestos no permiten saber qué queda atado a ellos.",
+          "Al golpear, la carne dañada vuelve a cerrarse. El hielo de Azucena arrastra nuestra energía: sus ataques físicos absorben vida y su magia roba PM.",
+          "Los cuerpos dejan de moverse. El grupo guarda silencio.",
+          "Después, Kael recoge sus pertenencias para devolverlas. Nadie llama victoria a ese silencio.",
+          "Las grietas abiertas durante el combate del dragón dejan paso hacia la galería minera.",
+          "Tenían muchas cosas por hacer. Voy a guardar sus nombres junto a lo que sí hicieron por los heridos.",
+          "Vencieron al dragón. No consiguieron volver.",
+          "Lo dejaré escrito. Sin convertir sus vidas en una advertencia contra ayudar a nadie.",
+          "Las pertenencias quedan preparadas para sus familias y su maestro. La despedida no entrega una recompensa mayor por haberlos perdido."
+        ],
+        "limite": "Grupo de nivel 24, recursos completos entre muestras; combates reales abreviados por el modo Auto sin GameShark. No prueba de balance de campaña completa."
+      },
+      "fixture": "tools/puente_emocional_20261010/qa_trio.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/trio"
+    },
+    "dorian": {
+      "grupo": "dorian",
+      "codigo": 0,
+      "resultado": {
+        "estado": "PASS",
+        "pruebas": [
+          "Oferta y salida real del grupo",
+          "Días 0/1/2/3: no regreso temprano, primer contacto y espera",
+          "Día 4: decisión, regreso único y arco familiar independiente",
+          "Conversación posterior aplica aprendizaje con Mira disponible o cautiva",
+          "Epílogo conserva formación y ambición",
+          "Guardar/cargar real restaura aprendizaje y disponibilidad"
+        ]
+      },
+      "fixture": "docs/dorian_continuidad_20261011/qa/99_qa_dorian_continuidad.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/dorian"
+    },
+    "convivencia": {
+      "grupo": "convivencia",
+      "codigo": 0,
+      "resultado": {
+        "estado": "PASS",
+        "escenas": [
+          "mar_guardia",
+          "mar_frascos",
+          "aire_costa",
+          "aire_nombre",
+          "casa_tazas",
+          "casa_regreso",
+          "casa_relevo",
+          "posada_mapa",
+          "refugio_mantas",
+          "familia_remo",
+          "madre_escucha",
+          "casa_silla",
+          "casa_cucharas",
+          "refugio_ronquidos",
+          "cena_cocineros",
+          "posada_baile",
+          "posada_pastel"
+        ],
+        "dialogos_sin_kael_comprobados": 206,
+        "pruebas": [
+          "Cena de cocina con cinco compañeros, sin Kael: habilidades del autor y humor",
+          "Elyra: abrazo abre una conversación pendiente; tumba y carta conservadas",
+          "Sable: límites y nombre antes del bote; desenlace de combate simulado en arnés",
+          "Rutas reales de barco y avión consumen el tiempo original e incluyen conversaciones",
+          "Diecisiete escenas reales entre compañeros, sin protagonista ni afinidad/equipo alterados",
+          "Casa gratuita y refugio: cancelar no consume, dormir avanza un día",
+          "Posada: sin dinero/cancelar no consume; pago único1 y un día por descanso",
+          "Wren con Ralf vivo o fallecido; orden y repetición controlados",
+          "Excluir muertos, cautivos, caídos, no reclutados, Dorian en formación y barco destruido",
+          "Marek muerto excluye encuentro; guardar/cargar preserva escenas, descanso entre noches y visibilidad de Kael",
+          "Sorteo nocturno35%: tirada fallida duerme sin escena, acierto muestra una, siguiente noche queda tranquila y frontera .35 no dispara"
+        ]
+      },
+      "fixture": "docs/convivencia_20261011/qa/99_qa_convivencia.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/convivencia"
+    },
+    "destigio": {
+      "grupo": "destigio",
+      "codigo": 0,
+      "resultado": {
+        "ok": true,
+        "pruebas": [
+          "Nueve respuestas: valores y desaprobaciones conservados",
+          "Robo nocturno y prueba REAL: cinco ataques, Don, limpieza de HUD/grupo",
+          "Huida REAL cierra la oportunidad sin otorgar Don",
+          "Laboratorio con libro entregado: diario personal, Ysolda viva, etapa, sin repetir recompensa",
+          "Laboratorio sin libro entregado: no atribuye robo a otras rutas",
+          "Guardar/cargar REAL conserva diario, registros y etapa",
+          "Final: tres fases SIMULADAS, Holy y muertes definitivas conservadas"
+        ],
+        "combates_final_simulados": [
+          [
+            "Destigio"
+          ],
+          [
+            "Destigio · huésped quebrado"
+          ],
+          [
+            "Lucifer"
+          ]
+        ]
+      },
+      "fixture": "docs/destigio_aplicado_20261011/QA_AISLADA.rpy.txt",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/destigio"
+    },
+    "ladrones_cierre": {
+      "grupo": "ladrones_cierre_final",
+      "codigo": 0,
+      "resultado": {
+        "ok": true,
+        "pruebas": [
+          "Dorian reintenta por la puerta ya rota y mantiene plan/oleadas",
+          "F10 aísla la contratación de Wren y restaura todos los flags/grupo",
+          "Tras liberar al rehén, esperar nueve franjas no omite el jefe obligatorio"
+        ]
+      },
+      "fixture": "docs/ladrones_jugables_20261012/QA_CIERRE_AISLADA.rpy.txt",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/ladrones_cierre_final"
+    },
+    "ralf": {
+      "grupo": "ralf",
+      "codigo": 0,
+      "resultado": {
+        "estado": "PASS",
+        "pruebas": [
+          "Ralf sin bendición: muerte, continuidad, Fénix y repetición sin recompensa extra",
+          "Visita tardía no revive ni bendice al fallecido",
+          "Ralf bendecido: vive, collar consumido; visita nivel25 no enseña Holy",
+          "Holy disponible al nivel56 sin alterar la bendición narrativa"
+        ]
+      },
+      "fixture": "tools/revision_agentes_20261012/qa_ralf.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/ralf"
+    },
+    "plaza": {
+      "grupo": "plaza_final",
+      "codigo": 0,
+      "resultado": {
+        "resultado": "PASS",
+        "guardada_cargada": true,
+        "capturas": [
+          {
+            "archivo": "dialogo-00.png",
+            "nodo": "coliseo",
+            "texto": "La plaza está al norte. Desde allí, al oeste está el gremio y más al oeste el templo. Al este está el Coliseo; la botica queda al este del distrito artesanal, al norte de su entrada. La taberna está al este de la avenida. No cierro el paso de los vecinos cuando cae la noche; cierro las tiendas que ya terminaron su jornada.",
+            "bg": "bg_coliseo",
+            "reparto": [
+              "p",
+              "soldado"
+            ]
+          },
+          {
+            "archivo": "dialogo-01.png",
+            "nodo": "entrada_coliseo",
+            "texto": "Controlamos la entrada. El cartel del monasterio ofrece doscientas monedas por el fugitivo, vivo o muerto. Si lo reconoces, avisanos.",
+            "bg": "bg_coliseo_exterior",
+            "reparto": [
+              "p",
+              "guardia_coliseo_izq"
+            ]
+          },
+          {
+            "archivo": "dialogo-02.png",
+            "nodo": "muelle_ciudadela",
+            "texto": "Mi turno empieza cuando llega un barco, no cuando lo dice un reloj. Hoy llegaron dos. Si me ves sentado, déjame cinco minutos.",
+            "bg": "bg_muelle_ballenar",
+            "reparto": [
+              "p",
+              "cargador_orco"
+            ]
+          },
+          {
+            "archivo": "dialogo-03.png",
+            "nodo": "muelle_ciudadela",
+            "texto": "Rebeca suele venir por aquí. No hace falta contarle una historia triste cada vez; también sabe reírse.",
+            "bg": "bg_muelle_ballenar",
+            "reparto": [
+              "p",
+              "cargador_orco"
+            ]
+          }
+        ],
+        "plaza_y_avenida_separadas": true
+      },
+      "fixture": "tools/puente_emocional_20261010/qa_plaza_soldado.rpy",
+      "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/plaza_menu_verificado"
+    }
+  },
+  "codigo_jh_cambios": [],
+  "snapshot_actual_verificado": true,
+  "iteraciones_anteriores_conservadas": true,
+  "limites": [
+    "No recorrido completo de campaña ni todos los guardados históricos",
+    "Balance no ratificado",
+    "Ramas narrativas de batalla se abrevian en los arneses que así lo declaran",
+    "No compilación Windows/APK ni intervención en partida abierta"
+  ],
+  "plaza_cobertura_completa": true
+}

@@ -1,0 +1,137 @@
+init 999 python:
+    import json as wq_json
+    from pathlib import Path as wq_Path
+    WQ_DIR=wq_Path('/home/gerardo/Desktop/btm/jh/docs/wren_invocacion_20261012/qa');WQ_DIR.mkdir(exist_ok=True)
+    config.label_overrides['start']='wq_start'
+    config.label_overrides['_main_menu']='wq_menu'
+    config.label_overrides['after_load']='wq_loaded'
+    config.save_directory='jh-wren-apoyo-qa-20261012'
+    def wq_setup(n=3,lv=30):
+        store.nivel=lv;store.player_name='Kael';store.player_don='fuego';store.party_activa=['wren','mira'];store.arma_elegida='corte';store.flags={};store.bendiciones_elementales={};store.espiritus_derrotados={e:False for e in ESPIRITU_RECOMPENSA};store.recursos_party={};store.caidos={};store.estados_party={};store.armas_equipo={};store.armas_objetos_equipo={};store.gameshark_one_hit=False;store.gameshark_god_mode=False;store.fatiga=0;store.ajuste_dificultad=0;store.campana_etapa='previa'
+        enemigos=[crear_enemigo('Prueba '+str(i),100000,100,15,20,10,'tierra','impacto',False,'ritual_espiritu_tierra') for i in range(n)]
+        b=preparar_batalla(enemigos);store.b=b;w=next(h for h in b.heroes if h.pid=='wren');store.w=w;b.turno=w;w.mp=w.mp_max=300
+        return b,w
+    def wq_invoke(w):return next(m for m in magias_actor(w) if m.get('invocacion'))
+    def wq_checks():
+        checks=[];comparaciones=[]
+        b,w=wq_setup();assert not any(m.get('invocacion') for m in magias_actor(w))
+        store.flags['espiritu_luz_recompensa']=True
+        m=wq_invoke(w);assert m['mp']==24 and MAGIAS_ESPIRITU['wren']['magia']['nivel']==1 and MAGIAS_ESPIRITU['wren']['magia']['mp']==30
+        checks.append('invocación no exige Holy; regla posterior de Holy por visita, nivel mínimo 1 y 30 PM intacta')
+        for h in b.heroes:h.hp=h.hp_max//2
+        antes=[h.hp for h in b.heroes];en=[e.hp for e in b.enemies];pm=w.mp
+        persistent.ritmo_rituales='instantanea';txt=ejecutar_magia(w,m)
+        assert w.mp==pm-24 and b.magia_ejecutada
+        assert b.enemies[0].hp<en[0] and b.enemies[1].hp<en[1] and b.enemies[2].hp==en[2]
+        assert all(h.hp>hp for h,hp in zip(b.heroes,antes))
+        checks.append('exactamente dos rivales entre tres; cura a todos los aliados vivos; coste único 24 PM')
+        for n in (1,2,4):
+            b,w=wq_setup(n);store.flags['espiritu_luz_recompensa']=True;m=wq_invoke(w)
+            en=[e.hp for e in b.enemies];ejecutar_magia(w,m)
+            assert sum(e.hp<hp for e,hp in zip(b.enemies,en))==min(2,n)
+        checks.append('formaciones de uno, dos y cuatro enemigos: máximo dos, sin duplicación')
+        b,w=wq_setup();store.flags['espiritu_luz_recompensa']=True;m=wq_invoke(w)
+        b.heroes[0].vivo=False;b.heroes[0].hp=0;b.heroes[2].hp=b.heroes[2].hp_max-1
+        aplicar_estado_obj(w,'veneno');ejecutar_magia(w,m)
+        assert not b.heroes[0].vivo and b.heroes[0].hp==0 and b.heroes[2].hp==b.heroes[2].hp_max and 'veneno' in w.estados
+        checks.append('no revive ni limpia; la curación respeta el máximo de PV')
+        for bendecido in (False,True):
+            b,w=wq_setup();store.flags['espiritu_luz_recompensa']=True;m=wq_invoke(w)
+            for h in b.heroes:h.hp=1
+            if bendecido:aplicar_estado_obj(w,'bendicion')
+            esperados=[min(h.hp_max-1,int(cantidad_curacion({'tipo':'cura_grupo','poder':10},w.sab,h.hp_max)*(1.+arco_bonus('wren','cura'))*(1.2 if bendecido else 1.))) for h in b.heroes]
+            ejecutar_magia(w,m)
+            assert [h.hp-1 for h in b.heroes]==esperados
+            assert all(cantidad_curacion({'tipo':'cura_grupo','poder':10},w.sab,h.hp_max)<cantidad_curacion({'tipo':'cura_grupo','poder':25},w.sab,h.hp_max) for h in b.heroes)
+        checks.append('curación cuantitativa exacta con y sin Bendición; menor que Luz compartida')
+        b,w=wq_setup(2,62);store.flags['espiritu_luz_recompensa']=True;m=wq_invoke(w)
+        aplicar_estado_obj(w,'foco');en=[e.hp for e in b.enemies];ejecutar_magia(w,m);total=sum(hp-e.hp for hp,e in zip(en,b.enemies));assert 'foco' not in w.estados
+        e=b.enemies[0];e.hp=e.hp_max;pm=w.mp;ejecutar_magia(w,MAGIAS_ESPIRITU['wren']['magia'],e)
+        assert e.hp_max-e.hp>total
+        checks.append('Holy supera también el daño combinado a dos rivales con Foco; Foco se consume normalmente')
+        for caso in ('silencio','pocos_pm','aliado','tercer_rival','sin_rivales'):
+            b,w=wq_setup();store.flags['espiritu_luz_recompensa']=True;m=wq_invoke(w)
+            obj=None
+            if caso=='silencio':w.estados['silencio']=3
+            if caso=='pocos_pm':w.mp=23
+            if caso=='aliado':obj=b.heroes[0]
+            if caso=='tercer_rival':obj=b.enemies[2]
+            if caso=='sin_rivales':
+                for e in b.enemies:e.vivo=False;e.hp=0
+            hp=[h.hp for h in b.heroes];en=[e.hp for e in b.enemies];pm=w.mp
+            ejecutar_magia(w,m,obj)
+            assert not b.magia_ejecutada and w.mp==pm and hp==[h.hp for h in b.heroes] and en==[e.hp for e in b.enemies]
+        checks.append('silencio, 23 PM, objetivos inválidos y ausencia de rivales: sin gasto ni cura gratuita')
+        b,w=wq_setup();store.flags['espiritu_luz_recompensa']=True;m=wq_invoke(w)
+        b.enemies[0].afinidades_elementales['luz']='nulo';b.enemies[1].afinidades_elementales['luz']='absorbe';b.enemies[1].hp=500
+        w.hp=w.hp_max//2;antes=w.hp;ejecutar_magia(w,m)
+        assert b.enemies[0].hp==b.enemies[0].hp_max and b.enemies[1].hp>500 and w.hp>antes
+        checks.append('anulación/absorción conservadas; curación del grupo independiente de daño enemigo')
+        for lv in (25,40,56,62):
+            for md in (10,80,180):
+                b,w=wq_setup(1,lv);e=b.enemies[0];e.mdef=md;store.flags['espiritu_luz_recompensa']=True
+                m=wq_invoke(w);holy=MAGIAS_ESPIRITU['wren']['magia']
+                inv=[];hol=[]
+                for seed in range(12):
+                    e.hp=e.hp_max;w.mp=300;renpy.random.seed(seed);antes=e.hp;ejecutar_magia(w,m,e);inv.append(antes-e.hp)
+                    e.hp=e.hp_max;w.mp=300;renpy.random.seed(seed);antes=e.hp;ejecutar_magia(w,holy,e);hol.append(antes-e.hp)
+                assert all(h>=3*i for h,i in zip(hol,inv)),(lv,md,inv,hol)
+                comparaciones.append({'nivel':lv,'defensa_magica':md,'invocacion_promedio':sum(inv)/12.,'holy_promedio':sum(hol)/12.})
+        checks.append('144 pares con estadísticas iguales: Holy al menos triplica el daño por objetivo de la invocación')
+        b,w=wq_setup();store.flags['espiritu_luz_recompensa']=True
+        old={'id':'don_elemental_luz','nombre':'Don elemental · Luz','mp':35,'tipo':'ofensiva','elemento':'luz','poder':65,'multiplicador':2.4,'area':True,'repertorio':True,'invocacion':'luz'}
+        w.mp=24;assert repertorio_usable(w,old);en=[e.hp for e in b.enemies];ejecutar_magia(w,old)
+        assert w.mp==0 and sum(e.hp<hp for e,hp in zip(b.enemies,en))==2
+        # Kael de Luz conserva su invocación genérica de 35 PM y área completa.
+        b,w=wq_setup();store.player_don='luz';store.flags['prueba_don_completada']=True;k=b.heroes[0];k.mp=300
+        m=next(m for m in magias_actor(k) if m.get('invocacion'));assert m['mp']==35 and m['poder']==65 and m['multiplicador']==2.4 and len(repertorio_objetivos(k,m))==3
+        checks.append('comandos antiguos de Wren se normalizan; invocación de Kael/Luz intacta')
+        (WQ_DIR/'resultado.json').write_text(wq_json.dumps({'estado':'PASS','verificaciones':checks,'comparacion_provisional':comparaciones},ensure_ascii=False,indent=2))
+    class WrenFrozen(RitualVisual):
+        def render(self,width,height,st,at):return super(WrenFrozen,self).render(width,height,self.duracion*.9,at)
+
+screen wq_capture():
+    timer .90 action Function(renpy.screenshot,str(WQ_DIR/'wren-apoyo-real.png'))
+screen wq_pause():
+    timer .15 action Return()
+label wq_menu:
+    return
+label wq_start:
+    $ wq_checks()
+    $ b,w=wq_setup()
+    $ flags['espiritu_luz_recompensa']=True
+    $ m=wq_invoke(w)
+    $ persistent.ritmo_rituales='rapida'
+    $ _wq_bg=b.bg_combate
+    show screen battle_hud
+    show screen ritual_ritmo
+    $ [setattr(h,'hp',h.hp_max//2) for h in b.heroes]
+    show screen wq_capture
+    $ ejecutar_magia(w,m)
+    hide screen wq_capture
+    $ assert b.bg_combate==_wq_bg and ritual_bg_activo is None and ritual_actor_activo is None
+    $ ritual_actor_activo=w
+    show screen ritual_secuencia(visual=WrenFrozen(w,repertorio_objetivos(w,m),m,1.))
+    call screen wq_pause
+    $ renpy.screenshot(str(WQ_DIR/'wren-apoyo.png'))
+    hide screen ritual_secuencia
+    hide screen ritual_ritmo
+    hide screen battle_hud
+    $ ritual_actor_activo=None
+    $ w.ultimo_comando={'accion':'magic','detalle':{'id':'don_elemental_luz','mp':35,'tipo':'ofensiva','elemento':'luz','poder':65,'multiplicador':2.4,'area':True,'repertorio':True,'invocacion':'luz'}}
+    $ _wq_hp=[h.hp for h in b.heroes]
+    $ _wq_mp=w.mp
+    $ _wq_en=[e.hp for e in b.enemies]
+    call screen wq_pause
+    $ renpy.save('wren-apoyo-qa')
+    $ renpy.load('wren-apoyo-qa')
+label wq_loaded:
+    $ assert ritual_actor_activo is None and ritual_bg_activo is None
+    $ assert flags['espiritu_luz_recompensa'] and w.mp==_wq_mp and [h.hp for h in b.heroes]==_wq_hp and [e.hp for e in b.enemies]==_wq_en
+    $ m=wq_invoke(w)
+    $ assert m['mp']==24 and next(x for x in magias_actor(w) if x['id']=='holy')['mp']==30
+    $ _wq_anterior=w.mp
+    $ ejecutar_magia(w,w.ultimo_comando['detalle'])
+    $ assert w.mp==_wq_anterior-24
+    $ (WQ_DIR/'guardado-carga.txt').write_text('PASS: guardado y carga reales; victoria, PV y PM persisten sin repetir efecto; comando antiguo usa 24 PM y versión de apoyo; invocación independiente de requisito de Holy; fondo y capas restaurados.')
+    $ renpy.quit()

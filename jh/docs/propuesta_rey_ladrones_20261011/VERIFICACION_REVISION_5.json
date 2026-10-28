@@ -1,0 +1,9 @@
+{
+  "estado": "SOLO_DOCUMENTACION",
+  "archivos_jugables_comprobados": 210,
+  "modificados": [],
+  "wren": "Localiza mecanismo y rompe runa",
+  "mira_wren": "Liberación del grupo antes de jefe obligatorio",
+  "dorian": "3 batallas de 3 ladrones y después el rey",
+  "balance": "Pendiente; no implementación ni prueba de motor"
+}

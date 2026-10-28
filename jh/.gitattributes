@@ -1,0 +1,14 @@
+*.rpy text eol=lf
+*.rpyc binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.ogg binary
+*.mp3 binary
+*.ttf binary
+*.otf binary
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf

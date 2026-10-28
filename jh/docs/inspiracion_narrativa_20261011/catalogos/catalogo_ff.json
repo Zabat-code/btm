@@ -1,0 +1,2068 @@
+{
+  "4": [
+    {
+      "nombre": "Cecil Harvey",
+      "papel": "Principal",
+      "rasgo": "Culpa y deber",
+      "voz_interpretada": "Duda antes de ordenar."
+    },
+    {
+      "nombre": "Kain Highwind",
+      "papel": "Principal",
+      "rasgo": "Orgullo y celos",
+      "voz_interpretada": "Reserva; sentimientos desplazados a rivalidad."
+    },
+    {
+      "nombre": "Rosa Farrell",
+      "papel": "Principal",
+      "rasgo": "Cuidado firme",
+      "voz_interpretada": "Afecto directo, voluntad de acompañar."
+    },
+    {
+      "nombre": "Rydia",
+      "papel": "Principal",
+      "rasgo": "Herida y crecimiento",
+      "voz_interpretada": "Del miedo a decidir."
+    },
+    {
+      "nombre": "Tellah",
+      "papel": "Principal",
+      "rasgo": "Duelo vengativo",
+      "voz_interpretada": "Reproche urgente, poca escucha."
+    },
+    {
+      "nombre": "Edward / Gilbert",
+      "papel": "Principal",
+      "rasgo": "Sensibilidad y miedo",
+      "voz_interpretada": "Vacilación; valor sin dureza."
+    },
+    {
+      "nombre": "Yang Fang Leiden",
+      "papel": "Principal",
+      "rasgo": "Disciplina",
+      "voz_interpretada": "Respeto sobrio, instrucciones claras."
+    },
+    {
+      "nombre": "Palom",
+      "papel": "Principal",
+      "rasgo": "Presunción",
+      "voz_interpretada": "Interrumpe, presume, desafía."
+    },
+    {
+      "nombre": "Porom",
+      "papel": "Principal",
+      "rasgo": "Corrección",
+      "voz_interpretada": "Modales; corrige a Palom."
+    },
+    {
+      "nombre": "Cid Pollendina",
+      "papel": "Principal",
+      "rasgo": "Energía artesanal",
+      "voz_interpretada": "Exclamación y soluciones materiales."
+    },
+    {
+      "nombre": "Edge Geraldine",
+      "papel": "Principal",
+      "rasgo": "Fanfarronería dolida",
+      "voz_interpretada": "Coqueteo, burla, arrebato."
+    },
+    {
+      "nombre": "Fusoya",
+      "papel": "Principal temporal",
+      "rasgo": "Conocimiento antiguo",
+      "voz_interpretada": "Explicación solemne, distancia."
+    },
+    {
+      "nombre": "Golbez",
+      "papel": "Antagonista",
+      "rasgo": "Dominación; responsabilidad",
+      "voz_interpretada": "Mandatos; cambia la certeza."
+    },
+    {
+      "nombre": "Zemus",
+      "papel": "Antagonista",
+      "rasgo": "Hostilidad",
+      "voz_interpretada": "Doctrina excluyente; voz escasa."
+    },
+    {
+      "nombre": "Zeromus",
+      "papel": "Antagonista",
+      "rasgo": "Odio persistente",
+      "voz_interpretada": "Amenaza abstracta, poca individualidad."
+    },
+    {
+      "nombre": "Scarmiglione",
+      "papel": "Antagonista",
+      "rasgo": "Engaño",
+      "voz_interpretada": "Acecho y emboscada."
+    },
+    {
+      "nombre": "Cagnazzo",
+      "papel": "Antagonista",
+      "rasgo": "Suplantación",
+      "voz_interpretada": "Autoridad falsa, burla cruel."
+    },
+    {
+      "nombre": "Barbariccia",
+      "papel": "Antagonista",
+      "rasgo": "Superioridad",
+      "voz_interpretada": "Desafío amenazante."
+    },
+    {
+      "nombre": "Rubicante",
+      "papel": "Antagonista",
+      "rasgo": "Honor adversario",
+      "voz_interpretada": "Cortesía que precede al combate."
+    },
+    {
+      "nombre": "Baigan",
+      "papel": "Secundario antagonista",
+      "rasgo": "Servilismo",
+      "voz_interpretada": "Lealtad declarada y fingimiento."
+    },
+    {
+      "nombre": "Dr. Lugae",
+      "papel": "Secundario antagonista",
+      "rasgo": "Crueldad científica",
+      "voz_interpretada": "Trata personas como experimentos."
+    },
+    {
+      "nombre": "Barnabas",
+      "papel": "Creación antagonista",
+      "rasgo": "Obediencia",
+      "voz_interpretada": "Caracterización verbal limitada."
+    },
+    {
+      "nombre": "Sandy / Dogura",
+      "papel": "Hermana Magus",
+      "rasgo": "Cooperación táctica",
+      "voz_interpretada": "Leer junto al trío."
+    },
+    {
+      "nombre": "Cindy / Mag",
+      "papel": "Hermana Magus",
+      "rasgo": "Cooperación táctica",
+      "voz_interpretada": "Leer junto al trío."
+    },
+    {
+      "nombre": "Mindy / Rag",
+      "papel": "Hermana Magus",
+      "rasgo": "Cooperación táctica",
+      "voz_interpretada": "Leer junto al trío."
+    },
+    {
+      "nombre": "Anna",
+      "papel": "Secundaria",
+      "rasgo": "Amor y decisión",
+      "voz_interpretada": "Presencia breve; evitar reducirla al duelo."
+    },
+    {
+      "nombre": "Rey de Baron / Odin",
+      "papel": "Secundario",
+      "rasgo": "Paternidad y autoridad",
+      "voz_interpretada": "Legitimidad frente a suplantación."
+    },
+    {
+      "nombre": "Anciano de Mysidia",
+      "papel": "Secundario",
+      "rasgo": "Desconfianza justificada",
+      "voz_interpretada": "Prueba antes de conceder confianza."
+    },
+    {
+      "nombre": "Giott",
+      "papel": "Secundario",
+      "rasgo": "Hospitalidad regia",
+      "voz_interpretada": "Autoridad accesible."
+    },
+    {
+      "nombre": "Luca",
+      "papel": "Secundaria",
+      "rasgo": "Curiosidad",
+      "voz_interpretada": "Objeto cotidiano conecta con trama."
+    },
+    {
+      "nombre": "Kokkol",
+      "papel": "Artesano",
+      "rasgo": "Orgullo de oficio",
+      "voz_interpretada": "Material y resultado primero."
+    },
+    {
+      "nombre": "Esposa de Yang",
+      "papel": "Secundaria",
+      "rasgo": "Resolución",
+      "voz_interpretada": "Afecto práctico, iniciativa."
+    },
+    {
+      "nombre": "Hija de Cid",
+      "papel": "Secundaria",
+      "rasgo": "Cuidado familiar",
+      "voz_interpretada": "Contrapeso al exceso de trabajo."
+    },
+    {
+      "nombre": "Namingway",
+      "papel": "Servicio",
+      "rasgo": "Identidad y nombres",
+      "voz_interpretada": "Función reconocible; varía por edición."
+    },
+    {
+      "nombre": "Kluya",
+      "papel": "Antecedente",
+      "rasgo": "Legado",
+      "voz_interpretada": "No inventar conversación habitual."
+    },
+    {
+      "nombre": "Rey y reina de Eblan",
+      "papel": "Secundarios",
+      "rasgo": "Familia vulnerada",
+      "voz_interpretada": "Humanidad persiste bajo transformación."
+    },
+    {
+      "nombre": "Asura",
+      "papel": "Figura invocable",
+      "rasgo": "Autoridad",
+      "voz_interpretada": "Prueba ritual."
+    },
+    {
+      "nombre": "Leviathan",
+      "papel": "Figura invocable",
+      "rasgo": "Autoridad",
+      "voz_interpretada": "Poder y reconocimiento."
+    },
+    {
+      "nombre": "Bahamut",
+      "papel": "Figura invocable",
+      "rasgo": "Desafío",
+      "voz_interpretada": "Voz breve; presencia domina."
+    },
+    {
+      "nombre": "Rey de Fabul",
+      "papel": "Secundario",
+      "rasgo": "Hospitalidad",
+      "voz_interpretada": "Autoridad que recibe y organiza."
+    },
+    {
+      "nombre": "Clérigas de Troia",
+      "papel": "Grupo secundario",
+      "rasgo": "Gobierno",
+      "voz_interpretada": "Voz breve; no biografía individual extensa."
+    }
+  ],
+  "5": [
+    {
+      "nombre": "Bartz Klauser",
+      "papel": "Principal",
+      "rasgo": "Libertad y curiosidad",
+      "voz_interpretada": "Coloquial, pregunta, se sorprende."
+    },
+    {
+      "nombre": "Lenna Tycoon",
+      "papel": "Principal",
+      "rasgo": "Compasión decidida",
+      "voz_interpretada": "Cortesía seguida de acción."
+    },
+    {
+      "nombre": "Galuf",
+      "papel": "Principal",
+      "rasgo": "Humor protector",
+      "voz_interpretada": "Bromea; se vuelve firme."
+    },
+    {
+      "nombre": "Faris Scherwiz / Sarisa",
+      "papel": "Principal",
+      "rasgo": "Independencia",
+      "voz_interpretada": "Ordena sin justificar su identidad."
+    },
+    {
+      "nombre": "Krile",
+      "papel": "Principal",
+      "rasgo": "Sensibilidad y herencia",
+      "voz_interpretada": "Percepción afectiva, resolución."
+    },
+    {
+      "nombre": "Exdeath",
+      "papel": "Antagonista",
+      "rasgo": "Anulación",
+      "voz_interpretada": "Grandilocuencia y amenaza."
+    },
+    {
+      "nombre": "Gilgamesh",
+      "papel": "Rival recurrente",
+      "rasgo": "Bravata y vínculo",
+      "voz_interpretada": "Presume; cambia de lealtad."
+    },
+    {
+      "nombre": "Enkidu",
+      "papel": "Secundario rival",
+      "rasgo": "Compañerismo",
+      "voz_interpretada": "Voz escasa; complemento de Gilgamesh."
+    },
+    {
+      "nombre": "Ghido",
+      "papel": "Secundario",
+      "rasgo": "Sabiduría impaciente",
+      "voz_interpretada": "Desmonta prejuicios con humor seco."
+    },
+    {
+      "nombre": "Cid Previa",
+      "papel": "Secundario",
+      "rasgo": "Responsabilidad científica",
+      "voz_interpretada": "Explica; culpa frena iniciativa."
+    },
+    {
+      "nombre": "Mid Previa",
+      "papel": "Secundario",
+      "rasgo": "Entusiasmo",
+      "voz_interpretada": "Pregunta y reactiva al abuelo."
+    },
+    {
+      "nombre": "Rey Tycoon",
+      "papel": "Secundario",
+      "rasgo": "Deber familiar",
+      "voz_interpretada": "Protege mediante mandatos."
+    },
+    {
+      "nombre": "Dorgann Klauser",
+      "papel": "Antecedente",
+      "rasgo": "Legado",
+      "voz_interpretada": "Presencia transmitida; voz limitada."
+    },
+    {
+      "nombre": "Kelger",
+      "papel": "Secundario",
+      "rasgo": "Honor",
+      "voz_interpretada": "Desafío antes del reconocimiento."
+    },
+    {
+      "nombre": "Xezat",
+      "papel": "Secundario",
+      "rasgo": "Sacrificio estratégico",
+      "voz_interpretada": "Pragmatismo, oculta el coste."
+    },
+    {
+      "nombre": "Boko",
+      "papel": "Compañero animal",
+      "rasgo": "Vínculo",
+      "voz_interpretada": "Conducta y regreso, sin monólogo."
+    },
+    {
+      "nombre": "Koko",
+      "papel": "Compañera animal",
+      "rasgo": "Vida cotidiana",
+      "voz_interpretada": "Familia fuera de la aventura."
+    },
+    {
+      "nombre": "Syldra",
+      "papel": "Compañera criatura",
+      "rasgo": "Lealtad",
+      "voz_interpretada": "Acción protectora, voz no humana."
+    },
+    {
+      "nombre": "Hiryu / dragón del viento",
+      "papel": "Compañero criatura",
+      "rasgo": "Vínculo",
+      "voz_interpretada": "Historia corporal, no discurso."
+    },
+    {
+      "nombre": "Stella Klauser",
+      "papel": "Antecedente",
+      "rasgo": "Familia",
+      "voz_interpretada": "Poca voz individual documentada."
+    },
+    {
+      "nombre": "Jenica",
+      "papel": "Secundaria",
+      "rasgo": "Tutela",
+      "voz_interpretada": "Cuidado de Lenna y Faris."
+    },
+    {
+      "nombre": "Zokk",
+      "papel": "Secundario",
+      "rasgo": "Experiencia",
+      "voz_interpretada": "Recibir y orientar."
+    },
+    {
+      "nombre": "Reina de Karnak",
+      "papel": "Secundaria",
+      "rasgo": "Poder manipulado",
+      "voz_interpretada": "Separar voluntad de posesión."
+    },
+    {
+      "nombre": "Rey de Walse",
+      "papel": "Secundario",
+      "rasgo": "Confianza imprudente",
+      "voz_interpretada": "Autoridad que ignora advertencias."
+    },
+    {
+      "nombre": "Magissa",
+      "papel": "Antagonista menor",
+      "rasgo": "Agresión",
+      "voz_interpretada": "Desafío breve."
+    },
+    {
+      "nombre": "Forza",
+      "papel": "Antagonista menor",
+      "rasgo": "Apoyo",
+      "voz_interpretada": "Poca voz independiente."
+    },
+    {
+      "nombre": "Gogo",
+      "papel": "Encuentro opcional",
+      "rasgo": "Imitación",
+      "voz_interpretada": "La regla del encuentro caracteriza."
+    },
+    {
+      "nombre": "Azulmagia",
+      "papel": "Antagonista menor",
+      "rasgo": "Dominio mágico",
+      "voz_interpretada": "Identidad ligada a repertorio."
+    },
+    {
+      "nombre": "Melusine",
+      "papel": "Antagonista menor",
+      "rasgo": "Engaño",
+      "voz_interpretada": "Apariencia y vulnerabilidad cambiante."
+    },
+    {
+      "nombre": "Halicarnassus",
+      "papel": "Antagonista menor",
+      "rasgo": "Transformación",
+      "voz_interpretada": "Caracterización verbal escasa."
+    },
+    {
+      "nombre": "Necrophobe",
+      "papel": "Antagonista menor",
+      "rasgo": "Poder defensivo",
+      "voz_interpretada": "Escena importa más que voz."
+    },
+    {
+      "nombre": "Omega",
+      "papel": "Jefe opcional",
+      "rasgo": "Amenaza mecánica",
+      "voz_interpretada": "Sin personalidad verbal suficiente."
+    },
+    {
+      "nombre": "Shinryu",
+      "papel": "Jefe opcional",
+      "rasgo": "Amenaza legendaria",
+      "voz_interpretada": "Sin personalidad verbal suficiente."
+    },
+    {
+      "nombre": "Mr. Clio",
+      "papel": "Servicio",
+      "rasgo": "Registro",
+      "voz_interpretada": "Información ligada a función."
+    },
+    {
+      "nombre": "Lone Wolf",
+      "papel": "Secundario",
+      "rasgo": "Oportunismo",
+      "voz_interpretada": "Intercambio interesado."
+    },
+    {
+      "nombre": "Rallybo / Lalibo",
+      "papel": "Secundario",
+      "rasgo": "Exploración",
+      "voz_interpretada": "Oficio ligado al recorrido."
+    },
+    {
+      "nombre": "Tzuze",
+      "papel": "Secundario",
+      "rasgo": "Reconocimiento",
+      "voz_interpretada": "Vínculo breve con Galuf."
+    },
+    {
+      "nombre": "Garula",
+      "papel": "Criatura secundaria",
+      "rasgo": "Manipulación",
+      "voz_interpretada": "Conducta; no discurso humano."
+    },
+    {
+      "nombre": "Reina de Tycoon",
+      "papel": "Antecedente",
+      "rasgo": "Familia",
+      "voz_interpretada": "Voz escasa; no monólogo inventado."
+    }
+  ],
+  "6": [
+    {
+      "nombre": "Terra Branford",
+      "papel": "Principal",
+      "rasgo": "Identidad y afecto",
+      "voz_interpretada": "Pregunta qué siente; concreta cuidados."
+    },
+    {
+      "nombre": "Locke Cole",
+      "papel": "Principal",
+      "rasgo": "Rescate y culpa",
+      "voz_interpretada": "Sociable, sensible a etiquetas."
+    },
+    {
+      "nombre": "Edgar Figaro",
+      "papel": "Principal",
+      "rasgo": "Encanto y deber",
+      "voz_interpretada": "Ligereza pública, cálculo político."
+    },
+    {
+      "nombre": "Sabin Figaro",
+      "papel": "Principal",
+      "rasgo": "Franqueza",
+      "voz_interpretada": "Habla sin ceremonia."
+    },
+    {
+      "nombre": "Celes Chere",
+      "papel": "Principal",
+      "rasgo": "Contención y pertenencia",
+      "voz_interpretada": "Reserva militar, afecto difícil."
+    },
+    {
+      "nombre": "Cyan Garamonde",
+      "papel": "Principal",
+      "rasgo": "Honor y duelo",
+      "voz_interpretada": "Formalidad; torpeza con novedades."
+    },
+    {
+      "nombre": "Shadow / Clyde",
+      "papel": "Principal opcional",
+      "rasgo": "Distancia",
+      "voz_interpretada": "Pocas palabras, límites laborales."
+    },
+    {
+      "nombre": "Gau",
+      "papel": "Principal",
+      "rasgo": "Supervivencia y afecto",
+      "voz_interpretada": "Expresión fragmentaria; no infantilizar todo."
+    },
+    {
+      "nombre": "Setzer Gabbiani",
+      "papel": "Principal",
+      "rasgo": "Riesgo y pérdida",
+      "voz_interpretada": "Apuesta como lenguaje."
+    },
+    {
+      "nombre": "Strago Magus",
+      "papel": "Principal",
+      "rasgo": "Tradición",
+      "voz_interpretada": "Saber y orgullo familiar."
+    },
+    {
+      "nombre": "Relm Arrowny",
+      "papel": "Principal",
+      "rasgo": "Atrevimiento",
+      "voz_interpretada": "Réplicas punzantes, mirada artística."
+    },
+    {
+      "nombre": "Mog",
+      "papel": "Principal opcional",
+      "rasgo": "Expresividad",
+      "voz_interpretada": "Animación y baile complementan voz."
+    },
+    {
+      "nombre": "Gogo",
+      "papel": "Principal opcional",
+      "rasgo": "Imitación",
+      "voz_interpretada": "Identidad deliberadamente opaca."
+    },
+    {
+      "nombre": "Umaro",
+      "papel": "Principal opcional",
+      "rasgo": "Fuerza",
+      "voz_interpretada": "Conducta; sin voz conversacional amplia."
+    },
+    {
+      "nombre": "Kefka Palazzo",
+      "papel": "Antagonista",
+      "rasgo": "Crueldad y nihilismo",
+      "voz_interpretada": "Burla; placer en degradar."
+    },
+    {
+      "nombre": "Gestahl",
+      "papel": "Antagonista",
+      "rasgo": "Ambición",
+      "voz_interpretada": "Cortesía política interesada."
+    },
+    {
+      "nombre": "General Leo",
+      "papel": "Secundario",
+      "rasgo": "Honor comprometido",
+      "voz_interpretada": "Pregunta por vidas concretas."
+    },
+    {
+      "nombre": "Banon",
+      "papel": "Secundario",
+      "rasgo": "Responsabilidad",
+      "voz_interpretada": "Apela a necesidad colectiva."
+    },
+    {
+      "nombre": "Arvis",
+      "papel": "Secundario",
+      "rasgo": "Amparo",
+      "voz_interpretada": "Recibe, informa, protege."
+    },
+    {
+      "nombre": "Cid Del Norte Marquez",
+      "papel": "Secundario",
+      "rasgo": "Ciencia y cuidado",
+      "voz_interpretada": "Del proyecto a la persona."
+    },
+    {
+      "nombre": "Rachel",
+      "papel": "Secundaria",
+      "rasgo": "Memoria afectiva",
+      "voz_interpretada": "No confundir recuerdo con desarrollo propio."
+    },
+    {
+      "nombre": "Daryl",
+      "papel": "Secundaria",
+      "rasgo": "Audacia",
+      "voz_interpretada": "Competencia compartida, ausencia significativa."
+    },
+    {
+      "nombre": "Duncan Harcourt",
+      "papel": "Secundario",
+      "rasgo": "Maestría",
+      "voz_interpretada": "Exigencia de entrenamiento."
+    },
+    {
+      "nombre": "Vargas",
+      "papel": "Antagonista menor",
+      "rasgo": "Resentimiento",
+      "voz_interpretada": "Rivalidad con la autoridad paterna."
+    },
+    {
+      "nombre": "Madonna / Madeline",
+      "papel": "Antecedente",
+      "rasgo": "Amor",
+      "voz_interpretada": "Presencia breve."
+    },
+    {
+      "nombre": "Maduin",
+      "papel": "Secundario",
+      "rasgo": "Vínculo entre mundos",
+      "voz_interpretada": "Apertura frente a desconfianza."
+    },
+    {
+      "nombre": "Yura",
+      "papel": "Secundario esper",
+      "rasgo": "Diplomacia",
+      "voz_interpretada": "Explica e intenta reparar."
+    },
+    {
+      "nombre": "Duane",
+      "papel": "Secundario",
+      "rasgo": "Responsabilidad",
+      "voz_interpretada": "Futuro doméstico bajo amenaza."
+    },
+    {
+      "nombre": "Katarin",
+      "papel": "Secundaria",
+      "rasgo": "Vida futura",
+      "voz_interpretada": "Necesidades que continúan la historia."
+    },
+    {
+      "nombre": "Lola",
+      "papel": "Secundaria",
+      "rasgo": "Esperanza",
+      "voz_interpretada": "Cartas; destinatario da sentido."
+    },
+    {
+      "nombre": "Elaine",
+      "papel": "Secundaria",
+      "rasgo": "Familia",
+      "voz_interpretada": "Presencia breve; no voz extensa."
+    },
+    {
+      "nombre": "Owain",
+      "papel": "Secundario",
+      "rasgo": "Familia",
+      "voz_interpretada": "Presencia breve; no voz extensa."
+    },
+    {
+      "nombre": "Padre de Gau",
+      "papel": "Secundario",
+      "rasgo": "Negación",
+      "voz_interpretada": "Habla evita reconocer vínculo."
+    },
+    {
+      "nombre": "Siegfried",
+      "papel": "Secundario rival",
+      "rasgo": "Vanidad",
+      "voz_interpretada": "Autopromoción; identidad incierta."
+    },
+    {
+      "nombre": "Ultros",
+      "papel": "Antagonista recurrente",
+      "rasgo": "Oportunismo",
+      "voz_interpretada": "Broma y fracaso recurrente."
+    },
+    {
+      "nombre": "Typhon",
+      "papel": "Antagonista menor",
+      "rasgo": "Exceso",
+      "voz_interpretada": "Voz verbal muy limitada."
+    },
+    {
+      "nombre": "Interceptor",
+      "papel": "Compañero animal",
+      "rasgo": "Lealtad",
+      "voz_interpretada": "Reacciones revelan a Shadow."
+    },
+    {
+      "nombre": "Impresario",
+      "papel": "Secundario",
+      "rasgo": "Ansiedad profesional",
+      "voz_interpretada": "Urgencia de función teatral."
+    },
+    {
+      "nombre": "Lone Wolf",
+      "papel": "Secundario",
+      "rasgo": "Oportunismo",
+      "voz_interpretada": "Negocia desde amenaza."
+    },
+    {
+      "nombre": "Dadaluma",
+      "papel": "Rival menor",
+      "rasgo": "Fingimiento",
+      "voz_interpretada": "Desmiente su presentación con conducta."
+    }
+  ],
+  "7": [
+    {
+      "nombre": "Cloud Strife",
+      "papel": "Principal",
+      "rasgo": "Identidad defensiva",
+      "voz_interpretada": "Brevedad, pose de autosuficiencia."
+    },
+    {
+      "nombre": "Tifa Lockhart",
+      "papel": "Principal",
+      "rasgo": "Cuidado y reserva",
+      "voz_interpretada": "Escucha; verdades difíciles aplazadas."
+    },
+    {
+      "nombre": "Aerith Gainsborough",
+      "papel": "Principal",
+      "rasgo": "Iniciativa y juego",
+      "voz_interpretada": "Pregunta, bromea, toma decisiones."
+    },
+    {
+      "nombre": "Barret Wallace",
+      "papel": "Principal",
+      "rasgo": "Convicción",
+      "voz_interpretada": "Confronta; ternura cambia el registro."
+    },
+    {
+      "nombre": "Red XIII / Nanaki",
+      "papel": "Principal",
+      "rasgo": "Orgullo e inseguridad",
+      "voz_interpretada": "Sabiduría aparente; vulnerabilidad familiar."
+    },
+    {
+      "nombre": "Cait Sith / Reeve",
+      "papel": "Principal",
+      "rasgo": "Máscara y responsabilidad",
+      "voz_interpretada": "Personaje público frente a conciencia."
+    },
+    {
+      "nombre": "Yuffie Kisaragi",
+      "papel": "Principal opcional",
+      "rasgo": "Ambición",
+      "voz_interpretada": "Negocia, presume, se queja."
+    },
+    {
+      "nombre": "Vincent Valentine",
+      "papel": "Principal opcional",
+      "rasgo": "Culpa",
+      "voz_interpretada": "Reserva solemne."
+    },
+    {
+      "nombre": "Cid Highwind",
+      "papel": "Principal",
+      "rasgo": "Frustración y sueño",
+      "voz_interpretada": "Aspereza técnica, impaciencia."
+    },
+    {
+      "nombre": "Sephiroth",
+      "papel": "Antagonista",
+      "rasgo": "Superioridad",
+      "voz_interpretada": "Certeza que invade identidad ajena."
+    },
+    {
+      "nombre": "Jenova",
+      "papel": "Entidad antagonista",
+      "rasgo": "Imitación",
+      "voz_interpretada": "No atribuirle voz humana estable."
+    },
+    {
+      "nombre": "Presidente Shinra",
+      "papel": "Antagonista",
+      "rasgo": "Poder económico",
+      "voz_interpretada": "Personas convertidas en costes."
+    },
+    {
+      "nombre": "Rufus Shinra",
+      "papel": "Antagonista",
+      "rasgo": "Dominación",
+      "voz_interpretada": "Cálculo frío, autoridad escénica."
+    },
+    {
+      "nombre": "Hojo",
+      "papel": "Antagonista",
+      "rasgo": "Instrumentalización",
+      "voz_interpretada": "Despersonaliza mediante clasificación."
+    },
+    {
+      "nombre": "Heidegger",
+      "papel": "Antagonista",
+      "rasgo": "Autoritarismo",
+      "voz_interpretada": "Intimidación y risa."
+    },
+    {
+      "nombre": "Scarlet",
+      "papel": "Antagonista",
+      "rasgo": "Desprecio",
+      "voz_interpretada": "Humilla desde posición institucional."
+    },
+    {
+      "nombre": "Palmer",
+      "papel": "Antagonista menor",
+      "rasgo": "Comodidad",
+      "voz_interpretada": "Exigencias pequeñas, cobardía."
+    },
+    {
+      "nombre": "Reno",
+      "papel": "Turco",
+      "rasgo": "Desenvoltura",
+      "voz_interpretada": "Ligereza en trabajo violento."
+    },
+    {
+      "nombre": "Rude",
+      "papel": "Turco",
+      "rasgo": "Reserva",
+      "voz_interpretada": "Laconismo, reacción más que discurso."
+    },
+    {
+      "nombre": "Tseng",
+      "papel": "Turco",
+      "rasgo": "Disciplina",
+      "voz_interpretada": "Formalidad y lealtades complejas."
+    },
+    {
+      "nombre": "Elena",
+      "papel": "Turca",
+      "rasgo": "Ansia de demostrar",
+      "voz_interpretada": "Habla demasiado; defiende rango."
+    },
+    {
+      "nombre": "Zack Fair",
+      "papel": "Secundario",
+      "rasgo": "Compañerismo",
+      "voz_interpretada": "Franqueza; original ofrece presencia limitada."
+    },
+    {
+      "nombre": "Jessie",
+      "papel": "Secundaria",
+      "rasgo": "Competencia",
+      "voz_interpretada": "Técnica y cercanía; sin biografía Remake."
+    },
+    {
+      "nombre": "Biggs",
+      "papel": "Secundario",
+      "rasgo": "Camaradería",
+      "voz_interpretada": "Intercambio cotidiano."
+    },
+    {
+      "nombre": "Wedge",
+      "papel": "Secundario",
+      "rasgo": "Calidez",
+      "voz_interpretada": "Vulnerabilidad sin perder pertenencia."
+    },
+    {
+      "nombre": "Marlene Wallace",
+      "papel": "Secundaria",
+      "rasgo": "Vínculo",
+      "voz_interpretada": "Preguntas y confianza infantil."
+    },
+    {
+      "nombre": "Elmyra Gainsborough",
+      "papel": "Secundaria",
+      "rasgo": "Protección",
+      "voz_interpretada": "Exige seguridad concreta."
+    },
+    {
+      "nombre": "Ifalna",
+      "papel": "Antecedente",
+      "rasgo": "Memoria y cuidado",
+      "voz_interpretada": "Testimonio conservado."
+    },
+    {
+      "nombre": "Dyne",
+      "papel": "Secundario",
+      "rasgo": "Dolor destructivo",
+      "voz_interpretada": "Reproche que clausura futuro."
+    },
+    {
+      "nombre": "Shera",
+      "papel": "Secundaria",
+      "rasgo": "Responsabilidad",
+      "voz_interpretada": "Explica; relación marcada por maltrato."
+    },
+    {
+      "nombre": "Lucrecia Crescent",
+      "papel": "Secundaria",
+      "rasgo": "Culpa",
+      "voz_interpretada": "Fragmentos de confesión."
+    },
+    {
+      "nombre": "Bugenhagen",
+      "papel": "Secundario",
+      "rasgo": "Curiosidad",
+      "voz_interpretada": "Enseña mediante observación."
+    },
+    {
+      "nombre": "Seto",
+      "papel": "Antecedente",
+      "rasgo": "Protección",
+      "voz_interpretada": "Historia visual, sin voz cotidiana."
+    },
+    {
+      "nombre": "Godo Kisaragi",
+      "papel": "Secundario",
+      "rasgo": "Orgullo y supervivencia",
+      "voz_interpretada": "Autoridad en conflicto con hija."
+    },
+    {
+      "nombre": "Don Corneo",
+      "papel": "Antagonista menor",
+      "rasgo": "Abuso",
+      "voz_interpretada": "Falsa familiaridad y posesión."
+    },
+    {
+      "nombre": "Dio",
+      "papel": "Secundario",
+      "rasgo": "Espectáculo",
+      "voz_interpretada": "Hospitalidad sujeta al negocio."
+    },
+    {
+      "nombre": "Ester",
+      "papel": "Secundaria",
+      "rasgo": "Competencia",
+      "voz_interpretada": "Instrucción práctica."
+    },
+    {
+      "nombre": "Priscilla",
+      "papel": "Secundaria",
+      "rasgo": "Confianza",
+      "voz_interpretada": "Ayuda desde vínculo cotidiano."
+    },
+    {
+      "nombre": "Johnny",
+      "papel": "Secundario",
+      "rasgo": "Inseguridad social",
+      "voz_interpretada": "Comentario impulsivo."
+    },
+    {
+      "nombre": "Mukki",
+      "papel": "Secundario",
+      "rasgo": "Sociabilidad",
+      "voz_interpretada": "Voz ligada a escena localizada."
+    },
+    {
+      "nombre": "Chocobo Sage",
+      "papel": "Secundario",
+      "rasgo": "Saber irregular",
+      "voz_interpretada": "Información y olvido."
+    },
+    {
+      "nombre": "Choco Bill",
+      "papel": "Comerciante",
+      "rasgo": "Oficio",
+      "voz_interpretada": "Negocia desde experiencia."
+    },
+    {
+      "nombre": "Choco Billy",
+      "papel": "Comerciante",
+      "rasgo": "Aprendizaje",
+      "voz_interpretada": "Explicación operativa."
+    },
+    {
+      "nombre": "Chole",
+      "papel": "Secundaria",
+      "rasgo": "Cuidado",
+      "voz_interpretada": "Presencia cotidiana breve."
+    },
+    {
+      "nombre": "Profesor Gast",
+      "papel": "Antecedente",
+      "rasgo": "Investigación",
+      "voz_interpretada": "Escucha frente a apropiación."
+    },
+    {
+      "nombre": "Hargo",
+      "papel": "Secundario",
+      "rasgo": "Tradición",
+      "voz_interpretada": "Explicación situada, no omnisciencia."
+    },
+    {
+      "nombre": "Reeve Tuesti",
+      "papel": "Secundario; vínculo Cait Sith",
+      "rasgo": "Responsabilidad",
+      "voz_interpretada": "Registro institucional fuera de máscara."
+    },
+    {
+      "nombre": "Madre de Cloud",
+      "papel": "Antecedente",
+      "rasgo": "Cuidado",
+      "voz_interpretada": "Consejo familiar en recuerdos."
+    },
+    {
+      "nombre": "Zangan",
+      "papel": "Antecedente",
+      "rasgo": "Maestría",
+      "voz_interpretada": "Voz breve; vínculo de formación."
+    }
+  ],
+  "8": [
+    {
+      "nombre": "Squall Leonhart",
+      "papel": "Principal",
+      "rasgo": "Defensa afectiva",
+      "voz_interpretada": "Habla poco; interior argumentativo."
+    },
+    {
+      "nombre": "Rinoa Heartilly",
+      "papel": "Principal",
+      "rasgo": "Iniciativa",
+      "voz_interpretada": "Pregunta y contradice."
+    },
+    {
+      "nombre": "Quistis Trepe",
+      "papel": "Principal",
+      "rasgo": "Competencia e inseguridad",
+      "voz_interpretada": "Registro docente que pierde distancia."
+    },
+    {
+      "nombre": "Zell Dincht",
+      "papel": "Principal",
+      "rasgo": "Impulso",
+      "voz_interpretada": "Velocidad, protesta, entusiasmo."
+    },
+    {
+      "nombre": "Selphie Tilmitt",
+      "papel": "Principal",
+      "rasgo": "Energía organizadora",
+      "voz_interpretada": "Invita y proyecta actividades."
+    },
+    {
+      "nombre": "Irvine Kinneas",
+      "papel": "Principal",
+      "rasgo": "Pose y miedo",
+      "voz_interpretada": "Coqueteo protege vulnerabilidad."
+    },
+    {
+      "nombre": "Laguna Loire",
+      "papel": "Principal alterno",
+      "rasgo": "Generosidad torpe",
+      "voz_interpretada": "Divaga, bromea, se compromete."
+    },
+    {
+      "nombre": "Kiros Seagill",
+      "papel": "Principal alterno",
+      "rasgo": "Lucidez",
+      "voz_interpretada": "Réplica seca al entusiasmo."
+    },
+    {
+      "nombre": "Ward Zabac",
+      "papel": "Principal alterno",
+      "rasgo": "Lealtad",
+      "voz_interpretada": "Gesto; pierde voz física."
+    },
+    {
+      "nombre": "Edea Kramer",
+      "papel": "Secundaria clave",
+      "rasgo": "Amparo y posesión",
+      "voz_interpretada": "Separar dos estados de habla."
+    },
+    {
+      "nombre": "Seifer Almasy",
+      "papel": "Rival",
+      "rasgo": "Fantasía de grandeza",
+      "voz_interpretada": "Provocación, rivalidad teatral."
+    },
+    {
+      "nombre": "Ultimecia",
+      "papel": "Antagonista",
+      "rasgo": "Control",
+      "voz_interpretada": "Amenaza de apropiación temporal."
+    },
+    {
+      "nombre": "Adel",
+      "papel": "Antagonista",
+      "rasgo": "Dominación",
+      "voz_interpretada": "Poca conversación individual."
+    },
+    {
+      "nombre": "Fujin",
+      "papel": "Secundaria rival",
+      "rasgo": "Lealtad",
+      "voz_interpretada": "Palabras tajantes; excepción significativa."
+    },
+    {
+      "nombre": "Raijin",
+      "papel": "Secundario rival",
+      "rasgo": "Camaradería",
+      "voz_interpretada": "Muletilla y apoyo al grupo."
+    },
+    {
+      "nombre": "Cid Kramer",
+      "papel": "Secundario",
+      "rasgo": "Ideal y vacilación",
+      "voz_interpretada": "Autoridad menos firme de lo esperado."
+    },
+    {
+      "nombre": "Ellone",
+      "papel": "Secundaria clave",
+      "rasgo": "Deseo de reparar",
+      "voz_interpretada": "Petición íntima y disculpa."
+    },
+    {
+      "nombre": "Raine",
+      "papel": "Secundaria",
+      "rasgo": "Cuidado sensato",
+      "voz_interpretada": "Corrige sin grandilocuencia."
+    },
+    {
+      "nombre": "Julia Heartilly",
+      "papel": "Secundaria",
+      "rasgo": "Vocación",
+      "voz_interpretada": "Escucha y ambición artística."
+    },
+    {
+      "nombre": "General Caraway",
+      "papel": "Secundario",
+      "rasgo": "Control paterno",
+      "voz_interpretada": "Logística oculta conflicto afectivo."
+    },
+    {
+      "nombre": "Dr. Odine",
+      "papel": "Secundario",
+      "rasgo": "Obsesión investigadora",
+      "voz_interpretada": "Jerga; personas como problema."
+    },
+    {
+      "nombre": "NORG",
+      "papel": "Secundario antagonista",
+      "rasgo": "Interés financiero",
+      "voz_interpretada": "Reclamo de propiedad y control."
+    },
+    {
+      "nombre": "Xu",
+      "papel": "Secundaria",
+      "rasgo": "Competencia",
+      "voz_interpretada": "Instrucción directa."
+    },
+    {
+      "nombre": "Dr. Kadowaki",
+      "papel": "Secundaria",
+      "rasgo": "Pragmatismo",
+      "voz_interpretada": "Cuidado sin solemnidad."
+    },
+    {
+      "nombre": "Director de Fishermans Horizon / Dobe",
+      "papel": "Secundario",
+      "rasgo": "Pacifismo",
+      "voz_interpretada": "Argumenta desde experiencia local."
+    },
+    {
+      "nombre": "Flo",
+      "papel": "Secundaria",
+      "rasgo": "Cautela",
+      "voz_interpretada": "Vínculo doméstico con política."
+    },
+    {
+      "nombre": "Ma Dincht",
+      "papel": "Secundaria",
+      "rasgo": "Hospitalidad",
+      "voz_interpretada": "Normalidad frente al conflicto."
+    },
+    {
+      "nombre": "Watts",
+      "papel": "Secundario",
+      "rasgo": "Resistencia",
+      "voz_interpretada": "Informe operativo."
+    },
+    {
+      "nombre": "Zone",
+      "papel": "Secundario",
+      "rasgo": "Ansiedad",
+      "voz_interpretada": "Cuerpo interrumpe pose heroica."
+    },
+    {
+      "nombre": "Biggs",
+      "papel": "Rival recurrente",
+      "rasgo": "Jerarquía",
+      "voz_interpretada": "Ordena, culpa al subordinado."
+    },
+    {
+      "nombre": "Wedge",
+      "papel": "Rival recurrente",
+      "rasgo": "Subordinación",
+      "voz_interpretada": "Reacciona a Biggs."
+    },
+    {
+      "nombre": "Bibliotecaria de trenza",
+      "papel": "Secundaria",
+      "rasgo": "Timidez",
+      "voz_interpretada": "Vínculo repetido con Zell."
+    },
+    {
+      "nombre": "Queen of Cards",
+      "papel": "Servicio recurrente",
+      "rasgo": "Autonomía",
+      "voz_interpretada": "Transacción y recorrido propio."
+    },
+    {
+      "nombre": "Chocoboy",
+      "papel": "Servicio",
+      "rasgo": "Astucia",
+      "voz_interpretada": "Ayuda condicionada al trato."
+    },
+    {
+      "nombre": "Moomba",
+      "papel": "Grupo secundario",
+      "rasgo": "Expresividad",
+      "voz_interpretada": "Gestos; no dialecto humano inventado."
+    },
+    {
+      "nombre": "Shumi",
+      "papel": "Grupo secundario",
+      "rasgo": "Memoria y trabajo",
+      "voz_interpretada": "Diferenciar individuos del estereotipo."
+    },
+    {
+      "nombre": "Presidente Vinzer Deling",
+      "papel": "Antagonista secundario",
+      "rasgo": "Poder",
+      "voz_interpretada": "Autoridad y propaganda."
+    },
+    {
+      "nombre": "Francesca DiMarco",
+      "papel": "Secundaria",
+      "rasgo": "Hospitalidad",
+      "voz_interpretada": "Vida local ligada a Timber."
+    },
+    {
+      "nombre": "Instructor Aki",
+      "papel": "Secundario",
+      "rasgo": "Exigencia",
+      "voz_interpretada": "Corrección normativa."
+    },
+    {
+      "nombre": "Angelo",
+      "papel": "Compañera animal",
+      "rasgo": "Vínculo",
+      "voz_interpretada": "Acción compartida con Rinoa."
+    },
+    {
+      "nombre": "Piet",
+      "papel": "Secundario",
+      "rasgo": "Función profesional",
+      "voz_interpretada": "Comunicación de misión."
+    },
+    {
+      "nombre": "Martine",
+      "papel": "Secundario",
+      "rasgo": "Autoridad",
+      "voz_interpretada": "Registro institucional."
+    },
+    {
+      "nombre": "Fisherkid / aprendiz de pescador",
+      "papel": "Secundario",
+      "rasgo": "Aprendizaje",
+      "voz_interpretada": "Necesita práctica, no elogio vacío."
+    }
+  ],
+  "9": [
+    {
+      "nombre": "Zidane / Yitán Tribal",
+      "papel": "Principal",
+      "rasgo": "Sociabilidad y pertenencia",
+      "voz_interpretada": "Bromea, ofrece ayuda, evita vulnerabilidad."
+    },
+    {
+      "nombre": "Vivi Ornitier",
+      "papel": "Principal",
+      "rasgo": "Curiosidad y finitud",
+      "voz_interpretada": "Pregunta breve; silencios atentos."
+    },
+    {
+      "nombre": "Garnet / Dagger",
+      "papel": "Principal",
+      "rasgo": "Deber y autonomía",
+      "voz_interpretada": "Cortesía que aprende registros cotidianos."
+    },
+    {
+      "nombre": "Adelbert Steiner",
+      "papel": "Principal",
+      "rasgo": "Lealtad rígida",
+      "voz_interpretada": "Títulos, reprimenda, alarma."
+    },
+    {
+      "nombre": "Freya Crescent",
+      "papel": "Principal",
+      "rasgo": "Fidelidad y pérdida",
+      "voz_interpretada": "Sobriedad y memoria."
+    },
+    {
+      "nombre": "Quina Quen",
+      "papel": "Principal",
+      "rasgo": "Apetito y experiencia",
+      "voz_interpretada": "Concreto; aprendizaje por sensaciones."
+    },
+    {
+      "nombre": "Eiko Carol",
+      "papel": "Principal",
+      "rasgo": "Soledad y deseo",
+      "voz_interpretada": "Presume; solicita compañía indirectamente."
+    },
+    {
+      "nombre": "Amarant Coral",
+      "papel": "Principal",
+      "rasgo": "Autosuficiencia",
+      "voz_interpretada": "Desafía motivos, habla poco."
+    },
+    {
+      "nombre": "Beatrix",
+      "papel": "Secundaria clave",
+      "rasgo": "Honor y complicidad",
+      "voz_interpretada": "Seguridad militar sometida a examen."
+    },
+    {
+      "nombre": "Kuja",
+      "papel": "Antagonista",
+      "rasgo": "Vanidad y miedo",
+      "voz_interpretada": "Teatro verbal, desprecio."
+    },
+    {
+      "nombre": "Brahne",
+      "papel": "Antagonista",
+      "rasgo": "Codicia",
+      "voz_interpretada": "Mandato que convierte vínculo en recurso."
+    },
+    {
+      "nombre": "Garland",
+      "papel": "Antagonista",
+      "rasgo": "Planificación",
+      "voz_interpretada": "Personas como instrumentos del sistema."
+    },
+    {
+      "nombre": "Necron / Tiniebla Eterna",
+      "papel": "Jefe final",
+      "rasgo": "Negación",
+      "voz_interpretada": "Voz abstracta; escasa vida propia."
+    },
+    {
+      "nombre": "Baku",
+      "papel": "Secundario",
+      "rasgo": "Paternidad áspera",
+      "voz_interpretada": "Riñe; permite autonomía."
+    },
+    {
+      "nombre": "Blank",
+      "papel": "Secundario",
+      "rasgo": "Lealtad",
+      "voz_interpretada": "Ayuda concreta, pocas explicaciones."
+    },
+    {
+      "nombre": "Marcus",
+      "papel": "Secundario",
+      "rasgo": "Amistad persistente",
+      "voz_interpretada": "Objetivo personal antes del gran conflicto."
+    },
+    {
+      "nombre": "Cinna",
+      "papel": "Secundario",
+      "rasgo": "Cotidianidad",
+      "voz_interpretada": "Manías y tarea teatral."
+    },
+    {
+      "nombre": "Ruby",
+      "papel": "Secundaria",
+      "rasgo": "Oficio escénico",
+      "voz_interpretada": "Expresividad; localización marca acento."
+    },
+    {
+      "nombre": "Benero",
+      "papel": "Secundario",
+      "rasgo": "Camaradería",
+      "voz_interpretada": "Leer dentro de Tantalus."
+    },
+    {
+      "nombre": "Zenero",
+      "papel": "Secundario",
+      "rasgo": "Camaradería",
+      "voz_interpretada": "Leer dentro de Tantalus."
+    },
+    {
+      "nombre": "Genero",
+      "papel": "Secundario",
+      "rasgo": "Camaradería",
+      "voz_interpretada": "Leer dentro de Tantalus."
+    },
+    {
+      "nombre": "Cid Fabool IX",
+      "papel": "Secundario",
+      "rasgo": "Ingenio y falta",
+      "voz_interpretada": "Autoridad interrumpida por cuerpo."
+    },
+    {
+      "nombre": "Hilda",
+      "papel": "Secundaria",
+      "rasgo": "Límites",
+      "voz_interpretada": "Exige responsabilidad personal."
+    },
+    {
+      "nombre": "Minister Artania",
+      "papel": "Secundario",
+      "rasgo": "Administración",
+      "voz_interpretada": "Estado y continuidad."
+    },
+    {
+      "nombre": "Doctor Tot",
+      "papel": "Secundario",
+      "rasgo": "Tutela y saber",
+      "voz_interpretada": "Explica con afecto."
+    },
+    {
+      "nombre": "Puck",
+      "papel": "Secundario",
+      "rasgo": "Atrevimiento",
+      "voz_interpretada": "Arrastra a Vivi a actuar."
+    },
+    {
+      "nombre": "Sir Fratley",
+      "papel": "Secundario",
+      "rasgo": "Identidad y pérdida",
+      "voz_interpretada": "Distancia que no restaura memoria."
+    },
+    {
+      "nombre": "Lani",
+      "papel": "Secundaria rival",
+      "rasgo": "Interés",
+      "voz_interpretada": "Amenaza y negociación."
+    },
+    {
+      "nombre": "Zorn",
+      "papel": "Antagonista menor",
+      "rasgo": "Servilismo",
+      "voz_interpretada": "Voz en pareja."
+    },
+    {
+      "nombre": "Thorn",
+      "papel": "Antagonista menor",
+      "rasgo": "Servilismo",
+      "voz_interpretada": "Repite y altera a Zorn."
+    },
+    {
+      "nombre": "Black Waltz 1",
+      "papel": "Antagonista menor",
+      "rasgo": "Obediencia",
+      "voz_interpretada": "Misión domina personalidad."
+    },
+    {
+      "nombre": "Black Waltz 2",
+      "papel": "Antagonista menor",
+      "rasgo": "Obediencia",
+      "voz_interpretada": "Amenaza funcional."
+    },
+    {
+      "nombre": "Black Waltz 3",
+      "papel": "Antagonista menor",
+      "rasgo": "Furia",
+      "voz_interpretada": "Violencia excede orden."
+    },
+    {
+      "nombre": "Black Mage No. 288",
+      "papel": "Secundario",
+      "rasgo": "Conciencia y cuidado",
+      "voz_interpretada": "Comparte dudas sin resolverlas todas."
+    },
+    {
+      "nombre": "Black Mage No. 111",
+      "papel": "Secundario",
+      "rasgo": "Cuidado",
+      "voz_interpretada": "Vida cotidiana da identidad."
+    },
+    {
+      "nombre": "Black Mage No. 33",
+      "papel": "Secundario",
+      "rasgo": "Cuidado",
+      "voz_interpretada": "Afecto por criatura dependiente."
+    },
+    {
+      "nombre": "Quan",
+      "papel": "Antecedente",
+      "rasgo": "Curiosidad",
+      "voz_interpretada": "Legado cotidiano para Vivi."
+    },
+    {
+      "nombre": "Quale",
+      "papel": "Secundario",
+      "rasgo": "Maestría",
+      "voz_interpretada": "Prueba práctica, hambre y aprendizaje."
+    },
+    {
+      "nombre": "Mikoto",
+      "papel": "Secundaria",
+      "rasgo": "Conciencia",
+      "voz_interpretada": "Explica; abre posibilidad futura."
+    },
+    {
+      "nombre": "Mog",
+      "papel": "Compañera de Eiko",
+      "rasgo": "Protección",
+      "voz_interpretada": "Acción revela vínculo."
+    },
+    {
+      "nombre": "Stiltzkin",
+      "papel": "Comerciante viajero",
+      "rasgo": "Curiosidad",
+      "voz_interpretada": "Oferta, viaje y contacto."
+    },
+    {
+      "nombre": "Artemicion",
+      "papel": "Servicio Mognet",
+      "rasgo": "Vanidad",
+      "voz_interpretada": "Deseo personal afecta servicio."
+    },
+    {
+      "nombre": "Gilgamesh / Alleyway Jack",
+      "papel": "Secundario",
+      "rasgo": "Autopromoción",
+      "voz_interpretada": "Prestigio y colección."
+    },
+    {
+      "nombre": "Choco",
+      "papel": "Compañero animal",
+      "rasgo": "Vínculo",
+      "voz_interpretada": "Exploración compartida."
+    },
+    {
+      "nombre": "Mene",
+      "papel": "Servicio",
+      "rasgo": "Entusiasmo",
+      "voz_interpretada": "Comenta hallazgos."
+    },
+    {
+      "nombre": "Queen Stella",
+      "papel": "Secundaria",
+      "rasgo": "Colección",
+      "voz_interpretada": "Interés específico organiza trato."
+    },
+    {
+      "nombre": "Bobby Corwen",
+      "papel": "Criatura secundaria",
+      "rasgo": "Vida naciente",
+      "voz_interpretada": "Sin voz dialogada."
+    },
+    {
+      "nombre": "Erin",
+      "papel": "Servicio",
+      "rasgo": "Oficio",
+      "voz_interpretada": "Explicación comercial breve."
+    },
+    {
+      "nombre": "Burmecian Dan",
+      "papel": "Secundario",
+      "rasgo": "Vida civil",
+      "voz_interpretada": "Familia tras conflicto."
+    },
+    {
+      "nombre": "Rey de Burmecia",
+      "papel": "Secundario",
+      "rasgo": "Responsabilidad",
+      "voz_interpretada": "Familia y reino vulnerados."
+    },
+    {
+      "nombre": "David Heavenguard",
+      "papel": "Secundario",
+      "rasgo": "Ritual",
+      "voz_interpretada": "Regla local, no psicología universal."
+    },
+    {
+      "nombre": "Lowell Bridges",
+      "papel": "Secundario",
+      "rasgo": "Vanidad escénica",
+      "voz_interpretada": "Autopromoción."
+    },
+    {
+      "nombre": "Morrid",
+      "papel": "Secundario",
+      "rasgo": "Gusto por café",
+      "voz_interpretada": "Colección y conversación cotidiana."
+    },
+    {
+      "nombre": "Hippaul",
+      "papel": "Secundario",
+      "rasgo": "Juego",
+      "voz_interpretada": "Rivalidad pequeña, repetible."
+    },
+    {
+      "nombre": "Hippolady",
+      "papel": "Secundaria",
+      "rasgo": "Familia",
+      "voz_interpretada": "Apoya actividad cotidiana."
+    },
+    {
+      "nombre": "Hal",
+      "papel": "Posadero",
+      "rasgo": "Interés contradictorio",
+      "voz_interpretada": "Hospitalidad y provecho."
+    },
+    {
+      "nombre": "Kapu",
+      "papel": "Secundario",
+      "rasgo": "Autoridad local",
+      "voz_interpretada": "Voz individual limitada."
+    },
+    {
+      "nombre": "Eve Subboard",
+      "papel": "Vendedora",
+      "rasgo": "Vida local",
+      "voz_interpretada": "Servicio y cartas."
+    },
+    {
+      "nombre": "Alice",
+      "papel": "Vendedora",
+      "rasgo": "Oficio",
+      "voz_interpretada": "Diálogo de servicio breve."
+    },
+    {
+      "nombre": "Dragoos",
+      "papel": "Vendedor",
+      "rasgo": "Oficio",
+      "voz_interpretada": "Diálogo de servicio breve."
+    },
+    {
+      "nombre": "Doug",
+      "papel": "Vendedor",
+      "rasgo": "Oficio",
+      "voz_interpretada": "Diálogo de servicio breve."
+    },
+    {
+      "nombre": "Bobo",
+      "papel": "Tabernero",
+      "rasgo": "Oficio",
+      "voz_interpretada": "Diálogo de servicio breve."
+    },
+    {
+      "nombre": "Lilian",
+      "papel": "Secundaria",
+      "rasgo": "Trabajo",
+      "voz_interpretada": "Voz de escena breve."
+    },
+    {
+      "nombre": "Dolf",
+      "papel": "Secundario",
+      "rasgo": "Pilotaje",
+      "voz_interpretada": "Oficio en ciudad habitada."
+    },
+    {
+      "nombre": "Gudo",
+      "papel": "Secundario",
+      "rasgo": "Familia",
+      "voz_interpretada": "Voz de escena breve."
+    },
+    {
+      "nombre": "Doyle",
+      "papel": "Secundario",
+      "rasgo": "Familia",
+      "voz_interpretada": "No reducirlo a función de víctima."
+    },
+    {
+      "nombre": "Wei",
+      "papel": "Secundaria",
+      "rasgo": "Vida civil",
+      "voz_interpretada": "Necesidades tras desplazamiento."
+    },
+    {
+      "nombre": "Kal",
+      "papel": "Secundario",
+      "rasgo": "Vida civil",
+      "voz_interpretada": "Necesidades tras desplazamiento."
+    },
+    {
+      "nombre": "Laudo",
+      "papel": "Caballero de Pluto",
+      "rasgo": "Escritura",
+      "voz_interpretada": "Especialidad distingue del grupo."
+    },
+    {
+      "nombre": "Blutzen",
+      "papel": "Caballero de Pluto",
+      "rasgo": "Investigación",
+      "voz_interpretada": "Especialidad distingue del grupo."
+    },
+    {
+      "nombre": "Kohel",
+      "papel": "Caballero de Pluto",
+      "rasgo": "Investigación",
+      "voz_interpretada": "Especialidad distingue del grupo."
+    },
+    {
+      "nombre": "Dojebon",
+      "papel": "Caballero de Pluto",
+      "rasgo": "Artillería",
+      "voz_interpretada": "Especialidad distingue del grupo."
+    },
+    {
+      "nombre": "Brereicht",
+      "papel": "Caballero de Pluto",
+      "rasgo": "Experiencia",
+      "voz_interpretada": "Voz individual breve."
+    },
+    {
+      "nombre": "Haagen",
+      "papel": "Caballero de Pluto",
+      "rasgo": "Navegación",
+      "voz_interpretada": "Especialidad distingue del grupo."
+    }
+  ],
+  "10": [
+    {
+      "nombre": "Tidus",
+      "papel": "Principal",
+      "rasgo": "Impulso y abandono",
+      "voz_interpretada": "Pregunta desde desconocimiento, protesta."
+    },
+    {
+      "nombre": "Yuna",
+      "papel": "Principal",
+      "rasgo": "Deber y deseo",
+      "voz_interpretada": "Cortesía; decisión firme bajo presión."
+    },
+    {
+      "nombre": "Wakka",
+      "papel": "Principal",
+      "rasgo": "Compañerismo y prejuicio",
+      "voz_interpretada": "Familiaridad, certezas heredadas."
+    },
+    {
+      "nombre": "Lulu",
+      "papel": "Principal",
+      "rasgo": "Contención",
+      "voz_interpretada": "Corrección seca, cuidado implícito."
+    },
+    {
+      "nombre": "Kimahri Ronso",
+      "papel": "Principal",
+      "rasgo": "Protección",
+      "voz_interpretada": "Laconismo y presencia."
+    },
+    {
+      "nombre": "Auron",
+      "papel": "Principal",
+      "rasgo": "Promesa y desencanto",
+      "voz_interpretada": "Sentencias breves, información reservada."
+    },
+    {
+      "nombre": "Rikku",
+      "papel": "Principal",
+      "rasgo": "Ingenio y afecto",
+      "voz_interpretada": "Velocidad, humor, objeción moral."
+    },
+    {
+      "nombre": "Seymour Guado",
+      "papel": "Antagonista",
+      "rasgo": "Salvación destructiva",
+      "voz_interpretada": "Cortesía amenazante."
+    },
+    {
+      "nombre": "Jecht",
+      "papel": "Secundario clave",
+      "rasgo": "Orgullo y afecto torpe",
+      "voz_interpretada": "Bravata; cariño mal expresado."
+    },
+    {
+      "nombre": "Braska",
+      "papel": "Secundario clave",
+      "rasgo": "Fe y decisión",
+      "voz_interpretada": "Calma en registros heredados."
+    },
+    {
+      "nombre": "Yunalesca",
+      "papel": "Antagonista",
+      "rasgo": "Tradición sacrificial",
+      "voz_interpretada": "Explica lo intolerable como necesidad."
+    },
+    {
+      "nombre": "Yu Yevon",
+      "papel": "Entidad antagonista",
+      "rasgo": "Persistencia",
+      "voz_interpretada": "No posee voz humana desarrollada."
+    },
+    {
+      "nombre": "Sin",
+      "papel": "Amenaza",
+      "rasgo": "Destrucción y vínculo",
+      "voz_interpretada": "No diseñar monólogo de monstruo."
+    },
+    {
+      "nombre": "Cid",
+      "papel": "Secundario",
+      "rasgo": "Protección",
+      "voz_interpretada": "Mandato familiar y práctico."
+    },
+    {
+      "nombre": "Brother",
+      "papel": "Secundario",
+      "rasgo": "Entusiasmo",
+      "voz_interpretada": "No importar personalidad ampliada X-2."
+    },
+    {
+      "nombre": "O'aka XXIII",
+      "papel": "Vendedor recurrente",
+      "rasgo": "Negocio y vínculo",
+      "voz_interpretada": "Pide, ofrece, recuerda ayuda."
+    },
+    {
+      "nombre": "Wantz",
+      "papel": "Vendedor secundario",
+      "rasgo": "Continuidad",
+      "voz_interpretada": "Servicio tiene historia familiar."
+    },
+    {
+      "nombre": "Rin",
+      "papel": "Vendedor recurrente",
+      "rasgo": "Comercio y cultura",
+      "voz_interpretada": "Cortesía y oportunidad."
+    },
+    {
+      "nombre": "Dona",
+      "papel": "Invocadora rival",
+      "rasgo": "Competencia",
+      "voz_interpretada": "Desdén; inseguridad posible."
+    },
+    {
+      "nombre": "Barthello",
+      "papel": "Guardián",
+      "rasgo": "Devoción",
+      "voz_interpretada": "Reacción intensa ante su ídolo."
+    },
+    {
+      "nombre": "Isaaru",
+      "papel": "Invocador rival",
+      "rasgo": "Deber",
+      "voz_interpretada": "Respeto incluso al discrepar."
+    },
+    {
+      "nombre": "Maroda",
+      "papel": "Guardián",
+      "rasgo": "Pragmatismo",
+      "voz_interpretada": "Contrapeso familiar."
+    },
+    {
+      "nombre": "Pacce",
+      "papel": "Guardián joven",
+      "rasgo": "Curiosidad",
+      "voz_interpretada": "Preguntas desde experiencia limitada."
+    },
+    {
+      "nombre": "Belgemine",
+      "papel": "Mentora",
+      "rasgo": "Prueba y legado",
+      "voz_interpretada": "Corrección mediante combate."
+    },
+    {
+      "nombre": "Shelinda",
+      "papel": "Secundaria",
+      "rasgo": "Inseguridad institucional",
+      "voz_interpretada": "Fórmula religiosa; busca utilidad."
+    },
+    {
+      "nombre": "Maechen",
+      "papel": "Secundario",
+      "rasgo": "Memoria",
+      "voz_interpretada": "Relato extenso, permiso para escuchar."
+    },
+    {
+      "nombre": "Lucil",
+      "papel": "Secundaria",
+      "rasgo": "Mando",
+      "voz_interpretada": "Orden situada, responsabilidad."
+    },
+    {
+      "nombre": "Elma",
+      "papel": "Secundaria",
+      "rasgo": "Compañerismo",
+      "voz_interpretada": "Apoyo y conversación operativa."
+    },
+    {
+      "nombre": "Clasko",
+      "papel": "Secundario",
+      "rasgo": "Inadecuación de rol",
+      "voz_interpretada": "Duda sobre vocación."
+    },
+    {
+      "nombre": "Gatta",
+      "papel": "Secundario",
+      "rasgo": "Ansia de actuar",
+      "voz_interpretada": "Impaciencia con puesto asignado."
+    },
+    {
+      "nombre": "Luzzu",
+      "papel": "Secundario",
+      "rasgo": "Responsabilidad",
+      "voz_interpretada": "Consejo marcado por experiencia."
+    },
+    {
+      "nombre": "Chappu",
+      "papel": "Antecedente",
+      "rasgo": "Ausencia familiar",
+      "voz_interpretada": "Recuerdos ajenos; voz escasa."
+    },
+    {
+      "nombre": "Jyscal Guado",
+      "papel": "Antecedente",
+      "rasgo": "Advertencia",
+      "voz_interpretada": "Testimonio altera imagen pública."
+    },
+    {
+      "nombre": "Tromell",
+      "papel": "Secundario",
+      "rasgo": "Lealtad institucional",
+      "voz_interpretada": "Cortesía que protege autoridad."
+    },
+    {
+      "nombre": "Kinoc",
+      "papel": "Secundario antagonista",
+      "rasgo": "Poder",
+      "voz_interpretada": "Jerarquía y complicidad."
+    },
+    {
+      "nombre": "Mika",
+      "papel": "Secundario antagonista",
+      "rasgo": "Orden establecido",
+      "voz_interpretada": "Dogma clausura discusión."
+    },
+    {
+      "nombre": "Kelk Ronso",
+      "papel": "Secundario",
+      "rasgo": "Honor",
+      "voz_interpretada": "Autoridad ceremonial."
+    },
+    {
+      "nombre": "Biran Ronso",
+      "papel": "Rival secundario",
+      "rasgo": "Orgullo",
+      "voz_interpretada": "Provoca; reconoce resultado."
+    },
+    {
+      "nombre": "Yenke Ronso",
+      "papel": "Rival secundario",
+      "rasgo": "Orgullo",
+      "voz_interpretada": "Complementa a Biran."
+    },
+    {
+      "nombre": "Dats",
+      "papel": "Besaid Aurochs",
+      "rasgo": "Compañerismo",
+      "voz_interpretada": "Voz individual breve."
+    },
+    {
+      "nombre": "Letty",
+      "papel": "Besaid Aurochs",
+      "rasgo": "Compañerismo",
+      "voz_interpretada": "Voz individual breve."
+    },
+    {
+      "nombre": "Jassu",
+      "papel": "Besaid Aurochs",
+      "rasgo": "Compañerismo",
+      "voz_interpretada": "Voz individual breve."
+    },
+    {
+      "nombre": "Botta",
+      "papel": "Besaid Aurochs",
+      "rasgo": "Compañerismo",
+      "voz_interpretada": "Voz individual breve."
+    },
+    {
+      "nombre": "Keepa",
+      "papel": "Besaid Aurochs",
+      "rasgo": "Compañerismo",
+      "voz_interpretada": "Voz individual breve."
+    },
+    {
+      "nombre": "Dorin",
+      "papel": "Secundario",
+      "rasgo": "Familia",
+      "voz_interpretada": "Vida cotidiana."
+    },
+    {
+      "nombre": "Mi'ihen",
+      "papel": "Figura histórica",
+      "rasgo": "Legado",
+      "voz_interpretada": "No presencia conversacional actual."
+    },
+    {
+      "nombre": "Bilghen",
+      "papel": "Figura histórica",
+      "rasgo": "Invención",
+      "voz_interpretada": "Recuerdo ligado a infraestructura."
+    },
+    {
+      "nombre": "Criador de monstruos",
+      "papel": "Servicio opcional",
+      "rasgo": "Colección",
+      "voz_interpretada": "Objetivo sostenido organiza intercambios."
+    },
+    {
+      "nombre": "Padre Zuke",
+      "papel": "Secundario",
+      "rasgo": "Vocación",
+      "voz_interpretada": "Experiencia de renunciar al recorrido."
+    },
+    {
+      "nombre": "Lady Ginnem",
+      "papel": "Antecedente",
+      "rasgo": "Peregrinación",
+      "voz_interpretada": "No voz conversacional extensa."
+    },
+    {
+      "nombre": "Madre de Tidus",
+      "papel": "Antecedente",
+      "rasgo": "Familia",
+      "voz_interpretada": "Recuerdo del protagonista, no retrato completo."
+    },
+    {
+      "nombre": "Madre de Seymour",
+      "papel": "Antecedente",
+      "rasgo": "Protección",
+      "voz_interpretada": "Presencia breve, consecuencias amplias."
+    },
+    {
+      "nombre": "Benzo",
+      "papel": "Secundario",
+      "rasgo": "Interpretación",
+      "voz_interpretada": "Oficio con comunicación no humana."
+    },
+    {
+      "nombre": "Jimma",
+      "papel": "Comentarista",
+      "rasgo": "Espectáculo",
+      "voz_interpretada": "Anuncia el juego."
+    },
+    {
+      "nombre": "Bobba",
+      "papel": "Comentarista",
+      "rasgo": "Espectáculo",
+      "voz_interpretada": "Ritmo compartido de transmisión."
+    },
+    {
+      "nombre": "Graav",
+      "papel": "Rival deportivo",
+      "rasgo": "Competencia",
+      "voz_interpretada": "Registro de escena breve."
+    }
+  ]
+}

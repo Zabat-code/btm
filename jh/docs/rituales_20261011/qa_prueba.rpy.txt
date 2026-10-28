@@ -1,0 +1,111 @@
+init 999 python:
+    import pathlib as rq_path
+    import json as rq_json
+    RQ_DIR=rq_path.Path('/home/gerardo/Desktop/btm/jh/docs/rituales_20261011/qa');RQ_DIR.mkdir(parents=True,exist_ok=True)
+    config.label_overrides['start']='rq_start'
+    config.label_overrides['_main_menu']='rq_menu'
+    config.label_overrides['after_load']='rq_loaded'
+    config.save_directory='jh-rituales-qa-20261011'
+    class RitualFrozen(RitualVisual):
+        def __init__(self,a,o,m,t):super(RitualFrozen,self).__init__(a,o,m,1.);self.t=t
+        def render(self,w,h,st,at):return super(RitualFrozen,self).render(w,h,self.t,at)
+    rq_fullauto=False
+    _rq_prepare_original=preparar_batalla
+    def preparar_batalla(lista_enemigos,bg='bg_combate_bosque'):
+        b=_rq_prepare_original(lista_enemigos,bg)
+        if store.rq_fullauto:b.auto=True
+        return b
+    def rq_dismiss():
+        if renpy.get_screen('say'):renpy.end_interaction(True)
+    config.overlay_screens.append('rq_auto_dialogo')
+
+    def rq_setup():
+        store.player_name='Kael';store.nivel=60;store.player_don='fuego';store.arma_elegida='corte';store.party_activa=['mira','dorian'];store.recursos_party={};store.caidos={};store.estados_party={};store.flags={};store.espiritus_derrotados={e:False for e in ESPIRITU_RECOMPENSA};store.bendiciones_elementales={};store.armas_equipo={};store.armas_objetos_equipo={};store.gameshark_one_hit=False;store.gameshark_god_mode=False
+        b=preparar_batalla([crear_enemigo('Prueba',50000,300,10,10,10,'tierra','impacto',False,'ritual_espiritu_tierra')]);store.b=b
+        return b
+    def rq_checks():
+        b=rq_setup();k=b.heroes[0];k.mp=300;k.mp_max=300;e=b.enemies[0]
+        assert not any(m.get('invocacion') for m in magias_actor(k))
+        base=stat_prota('int');ritual_bendicion('prota','fuego');assert stat_prota('int')==base+2;assert not ritual_bendicion('prota','fuego')
+        store.flags['prueba_don_completada']=True
+        m=next(m for m in magias_actor(k) if m.get('invocacion'));antes=k.mp;hp=e.hp
+        persistent.ritmo_rituales='instantanea';ejecutar_magia(k,m,e);assert k.mp==antes-35 and e.hp<hp and b.magia_ejecutada
+        k.estados['silencio']=2;antes=k.mp;ejecutar_magia(k,m,e);assert k.mp==antes and not b.magia_ejecutada;k.estados={}
+        aliado=b.heroes[1];antes=k.mp;ejecutar_magia(k,m,aliado);assert k.mp==antes and not b.magia_ejecutada
+        store.player_don='sombra';m=next(m for m in magias_actor(k) if m.get('invocacion'));e.es_jefe=True;e.hp=e.hp_max=100000;k.mp=300;ejecutar_magia(k,m,e);assert e.vivo
+        e.pid='sombra_prota';e.hp=e.hp_max;assert ritual_fondo(b).endswith('bosque');e.hp=int(e.hp_max*.5);assert ritual_fondo(b).endswith('cuevas');e.hp=int(e.hp_max*.2);assert ritual_fondo(b).endswith('continente')
+        for el in RITUAL_SPIRITS: assert renpy.loadable(RITUAL_DIR+RITUAL_SPIRITS[el])
+        (RQ_DIR/'resultado.json').write_text(rq_json.dumps({'estado':'PASS','checks':['recompensa +2 única','invocación desbloqueada por prueba','coste único de 35 PM','silencio y objetivo inválido sin coste','jefes inmunes a muerte instantánea','tres escenarios por vida de Sombra','seis espíritus disponibles']}))
+    def rq_visual(pid,el,t=.6,summon=False):
+        b=rq_setup();a=b.heroes[0]
+        if pid!='prota':
+            a=Combatiente(pid,500,300,20,20,20,el,RITUAL_ARMAS[pid],False,False,'combate_mira',pid)
+            b.heroes=[a]
+        else:a.mp=300
+        store.ritual_actor_activo=a
+        m={'tipo':'ofensiva','elemento':el}
+        if summon:
+            m['invocacion']=el;store.ritual_bg_activo='ritual_bg_'+el if el!='sombra' else 'ritual_bg_sombra_continente'
+        else:store.ritual_bg_activo=None
+        if pid=='sable':m['fisica']=True
+        renpy.show_screen('battle_hud');renpy.show_screen('ritual_secuencia',visual=RitualFrozen(a,b.enemies,m,t))
+
+screen rq_auto_dialogo():
+    timer .15 repeat True action Function(rq_dismiss)
+screen rq_pause():
+    timer .15 action Return()
+label rq_menu:
+    return
+label rq_start:
+    $ rq_checks()
+    python:
+        for pid,el in [('prota','fuego'),('mira','agua'),('dorian','tierra'),('theron','fuego'),('wren','luz'),('elyra','aire'),('ysolda','luz'),('sable','tierra')]:
+            rq_visual(pid,el,.55)
+            renpy.call_screen('rq_pause')
+            renpy.screenshot(str(RQ_DIR/(pid+'.png')))
+            renpy.hide_screen('ritual_secuencia');store.ritual_actor_activo=None
+        for el in RITUAL_SPIRITS:
+            rq_visual('prota',el,.72,True)
+            renpy.call_screen('rq_pause');renpy.screenshot(str(RQ_DIR/('invocacion-'+el+'.png')))
+            renpy.hide_screen('ritual_secuencia');store.ritual_actor_activo=None
+    python:
+        for pid,el,t in [('sable','tierra',.95),('prota','fuego',.75),('wren','luz',.75),('ysolda','luz',.75)]:
+            rq_visual(pid,el,t)
+            renpy.call_screen('rq_pause');renpy.screenshot(str(RQ_DIR/(pid+'-final.png')))
+            renpy.hide_screen('ritual_secuencia');store.ritual_actor_activo=None
+    $ rq_visual('prota','sombra',.9,True)
+    $ b.enemies[0].vivo=False
+    call screen rq_pause
+    $ renpy.screenshot(str(RQ_DIR/'sombra-engullimiento.png'))
+    hide screen ritual_secuencia
+    $ ritual_actor_activo=None
+    $ rq_visual('prota','agua')
+    $ ritual_actor_activo=None
+    hide screen ritual_secuencia
+    $ persistent.ritmo_rituales='rapida'
+    $ _m={'id':'rq','nombre':'Prueba','mp':4,'tipo':'ofensiva','elemento':'agua','poder':12,'repertorio':True}
+    $ _m['invocacion']='agua'
+    $ _rq_bg=b.bg_combate
+    $ ejecutar_magia(b.heroes[0],_m,b.enemies[0])
+    $ assert b.bg_combate==_rq_bg and ritual_bg_activo is None
+    $ ritual_bendicion('prota','agua')
+    $ assert ritual_actor_activo is None and not renpy.get_screen('ritual_secuencia')
+    hide screen battle_hud
+    $ combate_actual=None
+    call screen rq_pause
+    $ renpy.save('ritual-qa')
+    $ renpy.load('ritual-qa')
+label rq_loaded:
+    $ assert ritual_actor_activo is None and ritual_bg_activo is None
+    $ assert bendiciones_elementales
+    $ rq_fullauto=True
+    $ gameshark_one_hit=True
+    $ gameshark_god_mode=True
+    $ persistent.ritmo_rituales='instantanea'
+    $ current_node='templo'
+    call pelea_espiritu_elemental('fuego')
+    $ assert espiritus_derrotados['fuego'] and flags.get('espiritu_fuego_recompensa')
+    $ assert 'theron:fuego' in bendiciones_elementales
+    $ assert combate_actual is None and ritual_actor_activo is None and ritual_bg_activo is None
+    $ (RQ_DIR/'runtime.txt').write_text('PASS: animación real de un segundo, restauración del fondo, limpieza, guardado y carga nativos; bendición persistente; batalla del Espíritu de Fuego y recompensa mediante etiquetas reales.')
+    $ renpy.quit()

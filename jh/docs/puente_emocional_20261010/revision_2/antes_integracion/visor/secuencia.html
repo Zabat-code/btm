@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Braviestale · La caída del puente</title>
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="secuencia.css">
+  <script src="secuencia.js?v=puente-1" defer></script>
+</head>
+<body><main class="sequence-main">
+  <header><div class="eyebrow">BRAVIESTALE <span>EL PUENTE · REVISIÓN</span></div>
+    <h1>Una imagen. Un momento.</h1>
+    <p>Avanza con un clic sobre la escena, las flechas o los botones. Cada imagen mantiene sus diálogos.</p>
+    <a class="other" href="index.html">Muestras anteriores ↗</a>
+  </header>
+  <div class="controls before">
+    <button type="button" id="previous">← Anterior</button><button type="button" id="next">Siguiente →</button>
+    <button type="button" id="sound" class="quiet" aria-pressed="false">Activar sonido</button>
+    <button type="button" id="enlarge" class="quiet">Ver arte completo</button>
+    <span id="position" role="status">Cargando…</span>
+  </div>
+  <button type="button" id="frame" aria-label="Avanzar al siguiente diálogo"><img id="scene-image" alt="" width="1178" height="663"></button>
+  <div class="sequence-caption"><strong id="scene-title"></strong><span id="audio-label"></span></div>
+  <nav id="shots" aria-label="Momentos del puente"></nav>
+  <details class="combat-preview"><summary>Ver el combate y las posiciones</summary>
+    <div class="controls" id="combat-choices">
+      <button type="button" data-combat="troll-historia" class="selected" aria-pressed="true">Troll · primera batalla</button>
+      <button type="button" data-combat="troll-segunda-batalla" aria-pressed="false">Troll · segunda batalla</button>
+      <button type="button" data-combat="formacion-1-1" aria-pressed="false">1 contra 1</button>
+      <button type="button" data-combat="formacion-2-2" aria-pressed="false">2 contra 2</button>
+      <button type="button" data-combat="primer-encuentro" aria-pressed="false">3 contra 3 · primera vez</button>
+    </div>
+    <figure><img id="combat-image" src="assets/troll-historia.png" alt="Troll más grande en el Bosque Gris, sin ficha en el primer encuentro" width="1178" height="663"></figure>
+  </details>
+  <footer>Dorian queda desaparecido. Las siguientes tres escenas y las demos se revisarán después.</footer>
+  <audio id="sequence-music" preload="none" loop></audio>
+  <dialog id="zoom"><button type="button" id="close-zoom" autofocus>Cerrar ✕</button><img id="zoom-image" alt=""><a id="download-image" download>Guardar imagen</a></dialog>
+</main></body></html>

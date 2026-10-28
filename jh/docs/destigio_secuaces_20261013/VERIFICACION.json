@@ -1,0 +1,9 @@
+{
+  "batallas": 3915,
+  "completo": true,
+  "seis_escoltas_correctas": true,
+  "ordenes_distintos": 5,
+  "limite_acciones_alcanzado": false,
+  "cambios_fuentes_durante_prueba": [],
+  "lint": "Sin incidencia en la función modificada; avisos de referencias QA excluidas, prioridades del arnés y manipuladores visuales obsoletos."
+}

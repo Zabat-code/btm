@@ -1,0 +1,399 @@
+tick,channel,note,velocity,track,track_name,bar_1based,beat_in_bar,section
+0,0,62,53,1,Motivo principal,1,0.0,0
+328,0,69,61,1,Motivo principal,1,0.6833333333333333,0
+655,0,73,53,1,Motivo principal,1,1.3645833333333333,0
+819,0,71,58,1,Motivo principal,1,1.70625,0
+1311,0,69,58,1,Motivo principal,1,2.73125,0
+1638,0,66,52,1,Motivo principal,1,3.4125,0
+2294,0,64,62,1,Motivo principal,2,0.7791666666666667,0
+2621,0,68,54,1,Motivo principal,2,1.4604166666666667,0
+2949,0,69,58,1,Motivo principal,2,2.14375,0
+3277,0,73,53,1,Motivo principal,2,2.8270833333333334,0
+3441,0,69,53,1,Motivo principal,2,3.16875,0
+3932,0,66,57,1,Motivo principal,3,0.19166666666666668,0
+4260,0,62,58,1,Motivo principal,3,0.875,0
+7680,0,71,52,1,Motivo principal,5,0.0,0
+8008,0,69,59,1,Motivo principal,5,0.6833333333333333,0
+8335,0,73,54,1,Motivo principal,5,1.3645833333333333,0
+8499,0,71,59,1,Motivo principal,5,1.70625,0
+8991,0,69,55,1,Motivo principal,5,2.73125,0
+9318,0,66,58,1,Motivo principal,5,3.4125,0
+9974,0,64,61,1,Motivo principal,6,0.7791666666666667,0
+10301,0,68,61,1,Motivo principal,6,1.4604166666666667,0
+10629,0,69,52,1,Motivo principal,6,2.14375,0
+10957,0,73,59,1,Motivo principal,6,2.8270833333333334,0
+11121,0,69,59,1,Motivo principal,6,3.16875,0
+11612,0,66,57,1,Motivo principal,7,0.19166666666666668,0
+11940,0,62,53,1,Motivo principal,7,0.875,0
+15360,0,69,58,1,Motivo principal,9,0.0,1
+15852,0,73,57,1,Motivo principal,9,1.025,1
+16179,0,69,62,1,Motivo principal,9,1.70625,1
+16835,0,68,54,1,Motivo principal,9,3.0729166666666665,1
+17162,0,71,61,1,Motivo principal,9,3.754166666666667,1
+17490,0,73,61,1,Motivo principal,10,0.4375,1
+17818,0,76,55,1,Motivo principal,10,1.1208333333333333,1
+17981,0,73,60,1,Motivo principal,10,1.4604166666666667,1
+18473,0,69,62,1,Motivo principal,10,2.4854166666666666,1
+18801,0,66,55,1,Motivo principal,10,3.16875,1
+19456,0,66,53,1,Motivo principal,11,0.5333333333333333,1
+19784,0,73,62,1,Motivo principal,11,1.2166666666666666,1
+20111,0,76,59,1,Motivo principal,11,1.8979166666666667,1
+30720,0,62,56,1,Motivo principal,17,0.0,2
+31048,0,69,56,1,Motivo principal,17,0.6833333333333333,2
+31375,0,74,60,1,Motivo principal,17,1.3645833333333333,2
+31539,0,71,57,1,Motivo principal,17,1.70625,2
+32031,0,69,60,1,Motivo principal,17,2.73125,2
+32358,0,66,60,1,Motivo principal,17,3.4125,2
+33014,0,64,52,1,Motivo principal,18,0.7791666666666667,2
+33341,0,69,58,1,Motivo principal,18,1.4604166666666667,2
+33669,0,69,57,1,Motivo principal,18,2.14375,2
+33997,0,73,53,1,Motivo principal,18,2.8270833333333334,2
+34161,0,69,56,1,Motivo principal,18,3.16875,2
+34652,0,66,53,1,Motivo principal,19,0.19166666666666668,2
+34980,0,62,54,1,Motivo principal,19,0.875,2
+38400,0,71,56,1,Motivo principal,21,0.0,2
+38728,0,69,62,1,Motivo principal,21,0.6833333333333333,2
+39055,0,74,57,1,Motivo principal,21,1.3645833333333333,2
+39219,0,71,60,1,Motivo principal,21,1.70625,2
+39711,0,69,52,1,Motivo principal,21,2.73125,2
+40038,0,66,59,1,Motivo principal,21,3.4125,2
+40694,0,64,56,1,Motivo principal,22,0.7791666666666667,2
+41021,0,69,61,1,Motivo principal,22,1.4604166666666667,2
+41349,0,69,54,1,Motivo principal,22,2.14375,2
+41677,0,73,55,1,Motivo principal,22,2.8270833333333334,2
+41841,0,69,55,1,Motivo principal,22,3.16875,2
+42332,0,66,57,1,Motivo principal,23,0.19166666666666668,2
+42660,0,62,58,1,Motivo principal,23,0.875,2
+46080,0,62,53,1,Motivo principal,25,0.0,3
+46694,0,73,57,1,Motivo principal,25,1.2791666666666666,3
+47002,0,69,60,1,Motivo principal,25,1.9208333333333334,3
+47616,0,64,55,1,Motivo principal,25,3.2,3
+48230,0,69,59,1,Motivo principal,26,0.4791666666666667,3
+48845,0,69,52,1,Motivo principal,26,1.7604166666666667,3
+49766,0,62,52,1,Motivo principal,26,3.6791666666666667,3
+53760,0,71,58,1,Motivo principal,29,0.0,3
+54374,0,73,59,1,Motivo principal,29,1.2791666666666666,3
+54682,0,69,61,1,Motivo principal,29,1.9208333333333334,3
+55296,0,64,59,1,Motivo principal,29,3.2,3
+55910,0,69,58,1,Motivo principal,30,0.4791666666666667,3
+56525,0,69,53,1,Motivo principal,30,1.7604166666666667,3
+57446,0,62,58,1,Motivo principal,30,3.6791666666666667,3
+0,1,50,52,2,Pulso y armonia,1,0.0,0
+240,1,54,52,2,Pulso y armonia,1,0.5,0
+720,1,54,45,2,Pulso y armonia,1,1.5,0
+960,1,50,51,2,Pulso y armonia,1,2.0,0
+1440,1,54,49,2,Pulso y armonia,1,3.0,0
+1680,1,57,52,2,Pulso y armonia,1,3.5,0
+1920,1,57,51,2,Pulso y armonia,2,0.0,0
+2160,1,61,46,2,Pulso y armonia,2,0.5,0
+2640,1,61,46,2,Pulso y armonia,2,1.5,0
+2880,1,57,49,2,Pulso y armonia,2,2.0,0
+3360,1,61,50,2,Pulso y armonia,2,3.0,0
+3600,1,64,52,2,Pulso y armonia,2,3.5,0
+3840,1,52,49,2,Pulso y armonia,3,0.0,0
+4080,1,56,51,2,Pulso y armonia,3,0.5,0
+4560,1,56,45,2,Pulso y armonia,3,1.5,0
+4800,1,52,50,2,Pulso y armonia,3,2.0,0
+5280,1,56,45,2,Pulso y armonia,3,3.0,0
+5520,1,59,50,2,Pulso y armonia,3,3.5,0
+5760,1,50,52,2,Pulso y armonia,4,0.0,0
+6000,1,54,47,2,Pulso y armonia,4,0.5,0
+6480,1,54,46,2,Pulso y armonia,4,1.5,0
+6720,1,50,45,2,Pulso y armonia,4,2.0,0
+7200,1,54,51,2,Pulso y armonia,4,3.0,0
+7440,1,57,53,2,Pulso y armonia,4,3.5,0
+7680,1,59,48,2,Pulso y armonia,5,0.0,0
+7920,1,62,45,2,Pulso y armonia,5,0.5,0
+8400,1,62,51,2,Pulso y armonia,5,1.5,0
+8640,1,59,51,2,Pulso y armonia,5,2.0,0
+9120,1,62,45,2,Pulso y armonia,5,3.0,0
+9360,1,66,51,2,Pulso y armonia,5,3.5,0
+9600,1,54,46,2,Pulso y armonia,6,0.0,0
+9840,1,57,45,2,Pulso y armonia,6,0.5,0
+10320,1,57,47,2,Pulso y armonia,6,1.5,0
+10560,1,54,45,2,Pulso y armonia,6,2.0,0
+11040,1,57,51,2,Pulso y armonia,6,3.0,0
+11280,1,61,50,2,Pulso y armonia,6,3.5,0
+11520,1,57,53,2,Pulso y armonia,7,0.0,0
+11760,1,61,53,2,Pulso y armonia,7,0.5,0
+12240,1,61,51,2,Pulso y armonia,7,1.5,0
+12480,1,57,49,2,Pulso y armonia,7,2.0,0
+12960,1,61,52,2,Pulso y armonia,7,3.0,0
+13200,1,64,52,2,Pulso y armonia,7,3.5,0
+13440,1,50,48,2,Pulso y armonia,8,0.0,0
+13680,1,54,46,2,Pulso y armonia,8,0.5,0
+14160,1,54,53,2,Pulso y armonia,8,1.5,0
+14400,1,50,47,2,Pulso y armonia,8,2.0,0
+14880,1,54,48,2,Pulso y armonia,8,3.0,0
+15120,1,57,51,2,Pulso y armonia,8,3.5,0
+15360,1,52,51,2,Pulso y armonia,9,0.0,1
+15600,1,56,48,2,Pulso y armonia,9,0.5,1
+16080,1,56,50,2,Pulso y armonia,9,1.5,1
+16320,1,52,53,2,Pulso y armonia,9,2.0,1
+16800,1,56,53,2,Pulso y armonia,9,3.0,1
+17040,1,59,46,2,Pulso y armonia,9,3.5,1
+17280,1,50,50,2,Pulso y armonia,10,0.0,1
+17520,1,54,48,2,Pulso y armonia,10,0.5,1
+18000,1,54,50,2,Pulso y armonia,10,1.5,1
+18240,1,50,51,2,Pulso y armonia,10,2.0,1
+18720,1,54,53,2,Pulso y armonia,10,3.0,1
+18960,1,57,50,2,Pulso y armonia,10,3.5,1
+19200,1,59,48,2,Pulso y armonia,11,0.0,1
+19440,1,62,48,2,Pulso y armonia,11,0.5,1
+19920,1,62,45,2,Pulso y armonia,11,1.5,1
+20160,1,59,47,2,Pulso y armonia,11,2.0,1
+20640,1,62,50,2,Pulso y armonia,11,3.0,1
+20880,1,66,45,2,Pulso y armonia,11,3.5,1
+21120,1,54,45,2,Pulso y armonia,12,0.0,1
+21360,1,57,53,2,Pulso y armonia,12,0.5,1
+21840,1,57,49,2,Pulso y armonia,12,1.5,1
+22080,1,54,51,2,Pulso y armonia,12,2.0,1
+22560,1,57,50,2,Pulso y armonia,12,3.0,1
+22800,1,61,51,2,Pulso y armonia,12,3.5,1
+23040,1,57,50,2,Pulso y armonia,13,0.0,1
+23280,1,61,47,2,Pulso y armonia,13,0.5,1
+23760,1,61,46,2,Pulso y armonia,13,1.5,1
+24000,1,57,52,2,Pulso y armonia,13,2.0,1
+24480,1,61,45,2,Pulso y armonia,13,3.0,1
+24720,1,64,51,2,Pulso y armonia,13,3.5,1
+24960,1,50,48,2,Pulso y armonia,14,0.0,1
+25200,1,54,46,2,Pulso y armonia,14,0.5,1
+25680,1,54,51,2,Pulso y armonia,14,1.5,1
+25920,1,50,50,2,Pulso y armonia,14,2.0,1
+26400,1,54,51,2,Pulso y armonia,14,3.0,1
+26640,1,57,49,2,Pulso y armonia,14,3.5,1
+26880,1,50,48,2,Pulso y armonia,15,0.0,1
+27120,1,54,47,2,Pulso y armonia,15,0.5,1
+27600,1,54,51,2,Pulso y armonia,15,1.5,1
+27840,1,50,47,2,Pulso y armonia,15,2.0,1
+28320,1,54,49,2,Pulso y armonia,15,3.0,1
+28560,1,57,45,2,Pulso y armonia,15,3.5,1
+28800,1,57,45,2,Pulso y armonia,16,0.0,1
+29040,1,61,53,2,Pulso y armonia,16,0.5,1
+29520,1,61,49,2,Pulso y armonia,16,1.5,1
+29760,1,57,48,2,Pulso y armonia,16,2.0,1
+30240,1,61,48,2,Pulso y armonia,16,3.0,1
+30480,1,64,51,2,Pulso y armonia,16,3.5,1
+30720,1,50,50,2,Pulso y armonia,17,0.0,2
+30960,1,54,47,2,Pulso y armonia,17,0.5,2
+31440,1,54,52,2,Pulso y armonia,17,1.5,2
+31680,1,50,52,2,Pulso y armonia,17,2.0,2
+32160,1,54,50,2,Pulso y armonia,17,3.0,2
+32400,1,57,52,2,Pulso y armonia,17,3.5,2
+32640,1,57,51,2,Pulso y armonia,18,0.0,2
+32880,1,61,53,2,Pulso y armonia,18,0.5,2
+33360,1,61,51,2,Pulso y armonia,18,1.5,2
+33600,1,57,47,2,Pulso y armonia,18,2.0,2
+34080,1,61,46,2,Pulso y armonia,18,3.0,2
+34320,1,64,45,2,Pulso y armonia,18,3.5,2
+34560,1,52,48,2,Pulso y armonia,19,0.0,2
+34800,1,56,52,2,Pulso y armonia,19,0.5,2
+35280,1,56,46,2,Pulso y armonia,19,1.5,2
+35520,1,52,51,2,Pulso y armonia,19,2.0,2
+36000,1,56,46,2,Pulso y armonia,19,3.0,2
+36240,1,59,48,2,Pulso y armonia,19,3.5,2
+36480,1,50,45,2,Pulso y armonia,20,0.0,2
+36720,1,54,53,2,Pulso y armonia,20,0.5,2
+37200,1,54,51,2,Pulso y armonia,20,1.5,2
+37440,1,50,45,2,Pulso y armonia,20,2.0,2
+37920,1,54,52,2,Pulso y armonia,20,3.0,2
+38160,1,57,50,2,Pulso y armonia,20,3.5,2
+38400,1,59,47,2,Pulso y armonia,21,0.0,2
+38640,1,62,52,2,Pulso y armonia,21,0.5,2
+39120,1,62,48,2,Pulso y armonia,21,1.5,2
+39360,1,59,47,2,Pulso y armonia,21,2.0,2
+39840,1,62,50,2,Pulso y armonia,21,3.0,2
+40080,1,66,50,2,Pulso y armonia,21,3.5,2
+40320,1,54,48,2,Pulso y armonia,22,0.0,2
+40560,1,57,46,2,Pulso y armonia,22,0.5,2
+41040,1,57,50,2,Pulso y armonia,22,1.5,2
+41280,1,54,45,2,Pulso y armonia,22,2.0,2
+41760,1,57,52,2,Pulso y armonia,22,3.0,2
+42000,1,61,47,2,Pulso y armonia,22,3.5,2
+42240,1,57,52,2,Pulso y armonia,23,0.0,2
+42480,1,61,47,2,Pulso y armonia,23,0.5,2
+42960,1,61,47,2,Pulso y armonia,23,1.5,2
+43200,1,57,52,2,Pulso y armonia,23,2.0,2
+43680,1,61,50,2,Pulso y armonia,23,3.0,2
+43920,1,64,45,2,Pulso y armonia,23,3.5,2
+44160,1,50,53,2,Pulso y armonia,24,0.0,2
+44400,1,54,46,2,Pulso y armonia,24,0.5,2
+44880,1,54,53,2,Pulso y armonia,24,1.5,2
+45120,1,50,53,2,Pulso y armonia,24,2.0,2
+45600,1,54,48,2,Pulso y armonia,24,3.0,2
+45840,1,57,51,2,Pulso y armonia,24,3.5,2
+46080,1,59,53,2,Pulso y armonia,25,0.0,3
+46320,1,62,52,2,Pulso y armonia,25,0.5,3
+46800,1,62,47,2,Pulso y armonia,25,1.5,3
+47040,1,59,45,2,Pulso y armonia,25,2.0,3
+47520,1,62,46,2,Pulso y armonia,25,3.0,3
+47760,1,66,46,2,Pulso y armonia,25,3.5,3
+48000,1,54,46,2,Pulso y armonia,26,0.0,3
+48240,1,57,49,2,Pulso y armonia,26,0.5,3
+48720,1,57,53,2,Pulso y armonia,26,1.5,3
+48960,1,54,52,2,Pulso y armonia,26,2.0,3
+49440,1,57,50,2,Pulso y armonia,26,3.0,3
+49680,1,61,52,2,Pulso y armonia,26,3.5,3
+49920,1,57,49,2,Pulso y armonia,27,0.0,3
+50160,1,61,45,2,Pulso y armonia,27,0.5,3
+50640,1,61,49,2,Pulso y armonia,27,1.5,3
+50880,1,57,46,2,Pulso y armonia,27,2.0,3
+51360,1,61,49,2,Pulso y armonia,27,3.0,3
+51600,1,64,50,2,Pulso y armonia,27,3.5,3
+51840,1,50,46,2,Pulso y armonia,28,0.0,3
+52080,1,54,52,2,Pulso y armonia,28,0.5,3
+52560,1,54,52,2,Pulso y armonia,28,1.5,3
+52800,1,50,48,2,Pulso y armonia,28,2.0,3
+53280,1,54,50,2,Pulso y armonia,28,3.0,3
+53520,1,57,46,2,Pulso y armonia,28,3.5,3
+53760,1,50,46,2,Pulso y armonia,29,0.0,3
+54000,1,54,53,2,Pulso y armonia,29,0.5,3
+54480,1,54,53,2,Pulso y armonia,29,1.5,3
+54720,1,50,49,2,Pulso y armonia,29,2.0,3
+55200,1,54,50,2,Pulso y armonia,29,3.0,3
+55440,1,57,46,2,Pulso y armonia,29,3.5,3
+55680,1,57,48,2,Pulso y armonia,30,0.0,3
+55920,1,61,46,2,Pulso y armonia,30,0.5,3
+56400,1,61,48,2,Pulso y armonia,30,1.5,3
+56640,1,57,45,2,Pulso y armonia,30,2.0,3
+57120,1,61,45,2,Pulso y armonia,30,3.0,3
+57360,1,64,53,2,Pulso y armonia,30,3.5,3
+57600,1,52,49,2,Pulso y armonia,31,0.0,3
+57840,1,56,46,2,Pulso y armonia,31,0.5,3
+58320,1,56,47,2,Pulso y armonia,31,1.5,3
+58560,1,52,45,2,Pulso y armonia,31,2.0,3
+59040,1,56,45,2,Pulso y armonia,31,3.0,3
+59280,1,59,53,2,Pulso y armonia,31,3.5,3
+59520,1,50,52,2,Pulso y armonia,32,0.0,3
+59760,1,54,52,2,Pulso y armonia,32,0.5,3
+60240,1,54,49,2,Pulso y armonia,32,1.5,3
+60480,1,50,52,2,Pulso y armonia,32,2.0,3
+60960,1,54,47,2,Pulso y armonia,32,3.0,3
+61200,1,57,53,2,Pulso y armonia,32,3.5,3
+21581,2,69,48,3,Respuesta,12,0.9604166666666667,1
+21926,2,66,48,3,Respuesta,12,1.6791666666666667,1
+22272,2,62,48,3,Respuesta,12,2.4,1
+23040,2,74,58,3,Respuesta,13,0.0,1
+23532,2,73,53,3,Respuesta,13,1.025,1
+23859,2,69,60,3,Respuesta,13,1.70625,1
+24515,2,68,52,3,Respuesta,13,3.0729166666666665,1
+24842,2,71,52,3,Respuesta,13,3.754166666666667,1
+25170,2,73,57,3,Respuesta,14,0.4375,1
+25498,2,76,55,3,Respuesta,14,1.1208333333333333,1
+25661,2,73,61,3,Respuesta,14,1.4604166666666667,1
+26153,2,69,52,3,Respuesta,14,2.4854166666666666,1
+26481,2,66,57,3,Respuesta,14,3.16875,1
+27136,2,66,61,3,Respuesta,15,0.5333333333333333,1
+27464,2,73,62,3,Respuesta,15,1.2166666666666666,1
+27791,2,76,55,3,Respuesta,15,1.8979166666666667,1
+29261,2,69,48,3,Respuesta,16,0.9604166666666667,1
+29606,2,66,48,3,Respuesta,16,1.6791666666666667,1
+29952,2,62,48,3,Respuesta,16,2.4,1
+30758,2,59,44,3,Respuesta,17,0.07916666666666666,2
+32069,2,66,44,3,Respuesta,17,2.810416666666667,2
+33708,2,66,44,3,Respuesta,18,2.225,2
+35018,2,59,44,3,Respuesta,19,0.9541666666666667,2
+38438,2,68,44,3,Respuesta,21,0.07916666666666666,2
+39749,2,66,44,3,Respuesta,21,2.810416666666667,2
+41388,2,66,44,3,Respuesta,22,2.225,2
+42698,2,59,44,3,Respuesta,23,0.9541666666666667,2
+52301,2,64,48,3,Respuesta,28,0.9604166666666667,3
+52646,2,69,48,3,Respuesta,28,1.6791666666666667,3
+59981,2,64,48,3,Respuesta,32,0.9604166666666667,3
+60326,2,69,48,3,Respuesta,32,1.6791666666666667,3
+0,3,38,56,4,Fundamento,1,0.0,0
+960,3,45,53,4,Fundamento,1,2.0,0
+1920,3,45,56,4,Fundamento,2,0.0,0
+2880,3,52,53,4,Fundamento,2,2.0,0
+3840,3,40,56,4,Fundamento,3,0.0,0
+4800,3,47,53,4,Fundamento,3,2.0,0
+5760,3,38,56,4,Fundamento,4,0.0,0
+6720,3,45,53,4,Fundamento,4,2.0,0
+7680,3,47,56,4,Fundamento,5,0.0,0
+8640,3,54,53,4,Fundamento,5,2.0,0
+9600,3,42,56,4,Fundamento,6,0.0,0
+10560,3,49,53,4,Fundamento,6,2.0,0
+11520,3,45,56,4,Fundamento,7,0.0,0
+12480,3,52,53,4,Fundamento,7,2.0,0
+13440,3,38,56,4,Fundamento,8,0.0,0
+14400,3,45,53,4,Fundamento,8,2.0,0
+15360,3,40,56,4,Fundamento,9,0.0,1
+16320,3,47,53,4,Fundamento,9,2.0,1
+17280,3,38,56,4,Fundamento,10,0.0,1
+18240,3,45,53,4,Fundamento,10,2.0,1
+19200,3,47,56,4,Fundamento,11,0.0,1
+20160,3,54,53,4,Fundamento,11,2.0,1
+21120,3,42,56,4,Fundamento,12,0.0,1
+22080,3,49,53,4,Fundamento,12,2.0,1
+23040,3,45,56,4,Fundamento,13,0.0,1
+24000,3,52,53,4,Fundamento,13,2.0,1
+24960,3,38,56,4,Fundamento,14,0.0,1
+25920,3,45,53,4,Fundamento,14,2.0,1
+26880,3,38,56,4,Fundamento,15,0.0,1
+27840,3,45,53,4,Fundamento,15,2.0,1
+28800,3,45,56,4,Fundamento,16,0.0,1
+29760,3,52,53,4,Fundamento,16,2.0,1
+30720,3,38,56,4,Fundamento,17,0.0,2
+31680,3,45,53,4,Fundamento,17,2.0,2
+32640,3,45,56,4,Fundamento,18,0.0,2
+33600,3,52,53,4,Fundamento,18,2.0,2
+34560,3,40,56,4,Fundamento,19,0.0,2
+35520,3,47,53,4,Fundamento,19,2.0,2
+36480,3,38,56,4,Fundamento,20,0.0,2
+37440,3,45,53,4,Fundamento,20,2.0,2
+38400,3,47,56,4,Fundamento,21,0.0,2
+39360,3,54,53,4,Fundamento,21,2.0,2
+40320,3,42,56,4,Fundamento,22,0.0,2
+41280,3,49,53,4,Fundamento,22,2.0,2
+42240,3,45,56,4,Fundamento,23,0.0,2
+43200,3,52,53,4,Fundamento,23,2.0,2
+44160,3,38,56,4,Fundamento,24,0.0,2
+45120,3,45,53,4,Fundamento,24,2.0,2
+46080,3,47,56,4,Fundamento,25,0.0,3
+47040,3,54,53,4,Fundamento,25,2.0,3
+48000,3,42,56,4,Fundamento,26,0.0,3
+48960,3,49,53,4,Fundamento,26,2.0,3
+49920,3,45,56,4,Fundamento,27,0.0,3
+50880,3,52,53,4,Fundamento,27,2.0,3
+51840,3,38,56,4,Fundamento,28,0.0,3
+52800,3,45,53,4,Fundamento,28,2.0,3
+53760,3,38,56,4,Fundamento,29,0.0,3
+54720,3,45,53,4,Fundamento,29,2.0,3
+55680,3,45,56,4,Fundamento,30,0.0,3
+56640,3,52,53,4,Fundamento,30,2.0,3
+57600,3,40,56,4,Fundamento,31,0.0,3
+58560,3,47,53,4,Fundamento,31,2.0,3
+59520,3,38,56,4,Fundamento,32,0.0,3
+60480,3,45,53,4,Fundamento,32,2.0,3
+0,4,50,36,5,Sostenido,1,0.0,0
+0,4,54,36,5,Sostenido,1,0.0,0
+3840,4,52,36,5,Sostenido,3,0.0,0
+3840,4,56,36,5,Sostenido,3,0.0,0
+7680,4,59,36,5,Sostenido,5,0.0,0
+7680,4,62,36,5,Sostenido,5,0.0,0
+11520,4,57,36,5,Sostenido,7,0.0,0
+11520,4,61,36,5,Sostenido,7,0.0,0
+15360,4,52,36,5,Sostenido,9,0.0,1
+15360,4,56,36,5,Sostenido,9,0.0,1
+19200,4,59,36,5,Sostenido,11,0.0,1
+19200,4,62,36,5,Sostenido,11,0.0,1
+23040,4,57,36,5,Sostenido,13,0.0,1
+23040,4,61,36,5,Sostenido,13,0.0,1
+26880,4,50,36,5,Sostenido,15,0.0,1
+26880,4,54,36,5,Sostenido,15,0.0,1
+30720,4,50,36,5,Sostenido,17,0.0,2
+30720,4,54,36,5,Sostenido,17,0.0,2
+34560,4,52,36,5,Sostenido,19,0.0,2
+34560,4,56,36,5,Sostenido,19,0.0,2
+38400,4,59,36,5,Sostenido,21,0.0,2
+38400,4,62,36,5,Sostenido,21,0.0,2
+42240,4,57,36,5,Sostenido,23,0.0,2
+42240,4,61,36,5,Sostenido,23,0.0,2
+46080,4,59,36,5,Sostenido,25,0.0,3
+46080,4,62,36,5,Sostenido,25,0.0,3
+49920,4,57,36,5,Sostenido,27,0.0,3
+49920,4,61,36,5,Sostenido,27,0.0,3
+53760,4,50,36,5,Sostenido,29,0.0,3
+53760,4,54,36,5,Sostenido,29,0.0,3
+57600,4,52,36,5,Sostenido,31,0.0,3
+57600,4,56,36,5,Sostenido,31,0.0,3

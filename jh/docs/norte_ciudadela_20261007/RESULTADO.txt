@@ -1,0 +1,9 @@
+PASS: todos los enlaces de los cuatro mapas son recíprocos y cardinales, sin nodos superpuestos
+PASS: autorizaciones progresivas, dos contratos y pagos únicos, Cíclope y escolta Ren
+PASS: misiones antiguas, flags y regreso con flores conservados
+PASS: 175 encuentros de montaña con especies y arte válidos; bosque y huida mantienen su zona
+PASS: todos los destinos de rescate del asalto siguen conectados
+PASS: cueva original conservada con nombre geográfico, transición natural a ocre, galerías mineras 6–7, minero visible y bloqueo bilateral 5–6
+PASS: ramales de bosque/costa, Adela y misión Dorian conservados; siete tramos subterráneos, mina y permisos verificados; siete fondos nuevos renderizados
+PASS: distribución de Ciudadela conservada, tramo recto del puente y accesos de casa/cueva; el collado no permite eludir la escolta
+PASS: conversación real del minero antes y después, alivio único y frase posterior sin repetición

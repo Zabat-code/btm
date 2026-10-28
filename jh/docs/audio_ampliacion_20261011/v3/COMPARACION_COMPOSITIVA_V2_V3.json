@@ -1,0 +1,456 @@
+[
+  {
+    "id": "ballenar_port",
+    "changes": [
+      {
+        "old": {
+          "channel": 0,
+          "note": 77,
+          "on_tick": 171360,
+          "off_tick": 172542,
+          "nominal_off_tick": 172560,
+          "velocity": 71,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            2,
+            5,
+            9
+          ]
+        },
+        "new": {
+          "channel": 0,
+          "note": 65,
+          "on_tick": 171360,
+          "off_tick": 172542,
+          "nominal_off_tick": 172560,
+          "velocity": 71,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            2,
+            5,
+            9
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "battle_dragon",
+    "changes": [
+      {
+        "old": {
+          "channel": 0,
+          "note": 73,
+          "on_tick": 259200,
+          "off_tick": 260862,
+          "nominal_off_tick": 260880,
+          "velocity": 80,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            1,
+            4,
+            9
+          ]
+        },
+        "new": {
+          "channel": 0,
+          "note": 61,
+          "on_tick": 259200,
+          "off_tick": 260862,
+          "nominal_off_tick": 260880,
+          "velocity": 80,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            1,
+            4,
+            9
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "battle_miasma",
+    "changes": []
+  },
+  {
+    "id": "cavern_depths",
+    "changes": [
+      {
+        "old": {
+          "channel": 0,
+          "note": 72,
+          "on_tick": 112800,
+          "off_tick": 114942,
+          "nominal_off_tick": 114960,
+          "velocity": 56,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            0,
+            4,
+            9
+          ]
+        },
+        "new": {
+          "channel": 0,
+          "note": 60,
+          "on_tick": 112800,
+          "off_tick": 114942,
+          "nominal_off_tick": 114960,
+          "velocity": 56,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            0,
+            4,
+            9
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "extenia_frontier",
+    "changes": [
+      {
+        "old": {
+          "channel": 0,
+          "note": 81,
+          "on_tick": 182400,
+          "off_tick": 184062,
+          "nominal_off_tick": 184080,
+          "velocity": 71,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            0,
+            3,
+            5,
+            9
+          ]
+        },
+        "new": {
+          "channel": 0,
+          "note": 69,
+          "on_tick": 182400,
+          "off_tick": 184062,
+          "nominal_off_tick": 184080,
+          "velocity": 71,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            0,
+            3,
+            5,
+            9
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "flight_horizon",
+    "changes": [
+      {
+        "old": {
+          "channel": 0,
+          "note": 73,
+          "on_tick": 167040,
+          "off_tick": 168702,
+          "nominal_off_tick": 168720,
+          "velocity": 60,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            1,
+            4,
+            9
+          ]
+        },
+        "new": {
+          "channel": 0,
+          "note": 61,
+          "on_tick": 167040,
+          "off_tick": 168702,
+          "nominal_off_tick": 168720,
+          "velocity": 60,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            1,
+            4,
+            9
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "forgotten_city",
+    "changes": [
+      {
+        "old": {
+          "channel": 0,
+          "note": 74,
+          "on_tick": 102240,
+          "off_tick": 103422,
+          "nominal_off_tick": 103440,
+          "velocity": 57,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            2,
+            6,
+            11
+          ]
+        },
+        "new": {
+          "channel": 0,
+          "note": 62,
+          "on_tick": 102240,
+          "off_tick": 103422,
+          "nominal_off_tick": 103440,
+          "velocity": 57,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            2,
+            6,
+            11
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "lumensia_wind",
+    "changes": [
+      {
+        "old": {
+          "channel": 0,
+          "note": 71,
+          "on_tick": 148320,
+          "off_tick": 149502,
+          "nominal_off_tick": 149520,
+          "velocity": 60,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            2,
+            7,
+            11
+          ]
+        },
+        "new": {
+          "channel": 0,
+          "note": 59,
+          "on_tick": 148320,
+          "off_tick": 149502,
+          "nominal_off_tick": 149520,
+          "velocity": 60,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            2,
+            7,
+            11
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "quazelia_circuits",
+    "changes": [
+      {
+        "old": {
+          "channel": 0,
+          "note": 73,
+          "on_tick": 167040,
+          "off_tick": 168702,
+          "nominal_off_tick": 168720,
+          "velocity": 70,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            1,
+            4,
+            9
+          ]
+        },
+        "new": {
+          "channel": 0,
+          "note": 61,
+          "on_tick": 167040,
+          "off_tick": 168702,
+          "nominal_off_tick": 168720,
+          "velocity": 70,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            1,
+            4,
+            9
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "rovena_tide",
+    "changes": [
+      {
+        "old": {
+          "channel": 0,
+          "note": 72,
+          "on_tick": 136800,
+          "off_tick": 137982,
+          "nominal_off_tick": 138000,
+          "velocity": 58,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            0,
+            4,
+            9
+          ]
+        },
+        "new": {
+          "channel": 0,
+          "note": 60,
+          "on_tick": 136800,
+          "off_tick": 137982,
+          "nominal_off_tick": 138000,
+          "velocity": 58,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            0,
+            4,
+            9
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "sea_voyage",
+    "changes": [
+      {
+        "old": {
+          "channel": 0,
+          "note": 78,
+          "on_tick": 148320,
+          "off_tick": 149502,
+          "nominal_off_tick": 149520,
+          "velocity": 67,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            2,
+            6,
+            9
+          ]
+        },
+        "new": {
+          "channel": 0,
+          "note": 66,
+          "on_tick": 148320,
+          "off_tick": 149502,
+          "nominal_off_tick": 149520,
+          "velocity": 67,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            2,
+            6,
+            9
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "secta_whispers",
+    "changes": []
+  },
+  {
+    "id": "slevferia_veil",
+    "changes": [
+      {
+        "old": {
+          "channel": 0,
+          "note": 75,
+          "on_tick": 125280,
+          "off_tick": 126462,
+          "nominal_off_tick": 126480,
+          "velocity": 58,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            3,
+            6,
+            11
+          ]
+        },
+        "new": {
+          "channel": 0,
+          "note": 63,
+          "on_tick": 125280,
+          "off_tick": 126462,
+          "nominal_off_tick": 126480,
+          "velocity": 58,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            3,
+            6,
+            11
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "wyndmere_bay",
+    "changes": [
+      {
+        "old": {
+          "channel": 0,
+          "note": 79,
+          "on_tick": 205920,
+          "off_tick": 207102,
+          "nominal_off_tick": 207120,
+          "velocity": 68,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            4,
+            7,
+            11
+          ]
+        },
+        "new": {
+          "channel": 0,
+          "note": 67,
+          "on_tick": 205920,
+          "off_tick": 207102,
+          "nominal_off_tick": 207120,
+          "velocity": 68,
+          "role": "melody",
+          "anchor": true,
+          "harmony_pcs": [
+            4,
+            7,
+            11
+          ]
+        }
+      }
+    ]
+  }
+]

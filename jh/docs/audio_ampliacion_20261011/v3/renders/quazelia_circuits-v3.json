@@ -1,0 +1,198 @@
+{
+  "id": "quazelia_circuits",
+  "title": "Quazelia · Circuitos vivos",
+  "version": 3,
+  "seconds": 234.6667800453515,
+  "file": "game/audio/ampliacion_20261011/music/v3/quazelia_circuits-v3.ogg",
+  "sha256": "223ebf2e58f9e0e75b5fe7ff9044a5bb178d1e3f2275b04f57e2c834c30053ab",
+  "master": "docs/audio_ampliacion_20261011/v3/masters/quazelia_circuits-v3.flac",
+  "master_sha256": "6abb79a5745790ce51028d2ae8c1ad508818612b5df88583136f1ce909d16403",
+  "midi": "docs/audio_ampliacion_20261011/v3/midi/quazelia_circuits-v3.mid",
+  "midi_sha256": "98491769078f3fbc48d70a3955bb502033f94ffc73cb383c99cf41adc154c9aa",
+  "gain_db": 32.65,
+  "loudness": {
+    "input_i": "-19.97",
+    "input_tp": "-4.17",
+    "input_lra": "4.90",
+    "input_thresh": "-29.98",
+    "output_i": "-19.96",
+    "output_tp": "-4.18",
+    "output_lra": "4.70",
+    "output_thresh": "-29.97",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.04"
+  },
+  "frames": 10348805,
+  "loop_master": {
+    "seam_delta": 0.0009154214058071375,
+    "natural_delta_p999": 0.03761041536927223,
+    "rms_before": 0.023440903052687645,
+    "rms_after": 0.06504698842763901,
+    "no_gap_samples": true,
+    "boundary_peak": 0.19603396952152252
+  },
+  "loop_ogg": {
+    "seam_delta": 0.0008666054345667362,
+    "natural_delta_p999": 0.03880314901471138,
+    "rms_before": 0.023168286308646202,
+    "rms_after": 0.06490425765514374,
+    "no_gap_samples": true,
+    "boundary_peak": 0.19880369305610657
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 42.666666666666664,
+      "rms_dbfs": -22.501298635587382,
+      "peak": 0.5560771822929382
+    },
+    {
+      "name": "B",
+      "start": 42.666666666666664,
+      "end": 85.33333333333333,
+      "rms_dbfs": -21.50044720864607,
+      "peak": 0.5320992469787598
+    },
+    {
+      "name": "C",
+      "start": 85.33333333333333,
+      "end": 128.0,
+      "rms_dbfs": -25.133307062458854,
+      "peak": 0.4702310264110565
+    },
+    {
+      "name": "Avar",
+      "start": 128.0,
+      "end": 170.66666666666666,
+      "rms_dbfs": -21.647589569018653,
+      "peak": 0.599016547203064
+    },
+    {
+      "name": "Return",
+      "start": 170.66666666666666,
+      "end": 213.33333333333334,
+      "rms_dbfs": -21.47887857217337,
+      "peak": 0.6144452691078186
+    },
+    {
+      "name": "Link",
+      "start": 213.33333333333334,
+      "end": 234.66666666666666,
+      "rms_dbfs": -22.985316502060186,
+      "peak": 0.5409613847732544
+    }
+  ],
+  "musical_score": {
+    "id": "quazelia_circuits",
+    "result": "PASS musical de partitura completa",
+    "bars": 88,
+    "seconds": 234.666784,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 168960
+      },
+      {
+        "track": 1,
+        "notes": 245,
+        "first_tick": 0,
+        "end_tick": 168960
+      },
+      {
+        "track": 2,
+        "notes": 640,
+        "first_tick": 0,
+        "end_tick": 168960
+      },
+      {
+        "track": 3,
+        "notes": 38,
+        "first_tick": 38400,
+        "end_tick": 168960
+      },
+      {
+        "track": 4,
+        "notes": 176,
+        "first_tick": 0,
+        "end_tick": 168960
+      },
+      {
+        "track": 5,
+        "notes": 128,
+        "first_tick": 0,
+        "end_tick": 168960
+      },
+      {
+        "track": 6,
+        "notes": 144,
+        "first_tick": 0,
+        "end_tick": 168960
+      }
+    ],
+    "notes": 1371,
+    "anchors_checked": 215,
+    "harmonic_events_checked": 1159,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 16,
+        "notes": 268,
+        "signature": "23d69481d8934886ff45864f3a4ca568d683cc4475963bc9840c42c22da759ec"
+      },
+      {
+        "name": "B",
+        "start_bar": 17,
+        "bars": 16,
+        "notes": 268,
+        "signature": "d16ab6d7013cca527df8a20ba3518ea244bb22f71c97d824e7393521733e0358"
+      },
+      {
+        "name": "C",
+        "start_bar": 33,
+        "bars": 16,
+        "notes": 144,
+        "signature": "a0bafcfb517c5c89cdc98659f2717eaa3fd940917f00ce3ff3a8ea27e933ee46"
+      },
+      {
+        "name": "Avar",
+        "start_bar": 49,
+        "bars": 16,
+        "notes": 272,
+        "signature": "b556c5fae6acfad542326aa2811fa94ee449e18ab3f3d94278c57959107d2762"
+      },
+      {
+        "name": "Return",
+        "start_bar": 65,
+        "bars": 16,
+        "notes": 288,
+        "signature": "c99a3e6767b35b88ccedbc7813c4c03cc0b947da0804dd4f7d0d000df4acccaa"
+      },
+      {
+        "name": "Link",
+        "start_bar": 81,
+        "bars": 8,
+        "notes": 131,
+        "signature": "8d076c5af4ba6df1c2a42f8a1ac358fac89ceed1ca92b79ea995cc6e8ecea10b"
+      }
+    ],
+    "end_chord": [
+      1,
+      4,
+      9
+    ],
+    "start_chord": [
+      2,
+      6,
+      9
+    ],
+    "loop_last_melody": 61,
+    "loop_first_melody": 62
+  },
+  "culture": "Tecnología espiritual del canon, mallets definidos; pads solo sostenidos.",
+  "status": "corregida para revisión; sin integrar"
+}

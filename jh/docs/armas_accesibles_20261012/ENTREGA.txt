@@ -1,0 +1,28 @@
+ARMAS ACCESIBLES Y ATAQUE · 12 OCTUBRE 2026
+
+Petición de Gerardo: las muchas opciones casi no aparecen; conseguir armas de enemigos y cambiar equipo a compañeros para aumentar daño. Aplicado a JH, sin reconstruir demos ni alterar arte/audio. Un worker, comprobaciones aisladas de prioridad baja.
+
+CAUSA
+Sólo la daga oxidada caía en los goblins de la aldea; la mayoría de armas concretas estaban en enemigos de puertos y regiones tardías. Familias genéricas y armas concretas son registros distintos. Las armas de arco aportaban Percepción/Agilidad, pero el ataque físico usa Fuerza: por eso un arco de mejor calidad no aumentaba directamente sus golpes. Thrain vendía armas completas al elegir Vender materiales.
+
+CAMBIOS
+16 piezas concretas: las 14 ya registradas, más hacha de hierro y maza de hierro para cubrir desde temprano las familias Hacha/Maza. Se conservan IDs y bonos anteriores.
+Goblín ratero: daga oxidada 18%; goblín merodeador: espada de bandido 22% y hacha de hierro 12%, además de la daga y materiales existentes. Suerte conserva su ajuste. Si ya recibiste el arma inicial y aún no conseguiste ninguna pieza concreta, la primera victoria contra un goblin garantiza una pieza (la que salga normalmente, o espada de bandido si no salió ninguna). Se confirma al recibirla; no regala otra cada pelea. No poner armas fabricadas en el botín de los animales de montaña.
+Armería visible en herrerías: compra por región, precio/cantidad disponibles, 10 copias como máximo y descuento de Carisma. Ciudadela: espada de bandido 48, daga oxidada 20, hacha de hierro 50, maza de hierro 45, arco curvo 60 y tridente de tritón 65, antes del descuento. Regiones posteriores ofrecen equipos de su tramo; el arma de Quazelia no se compra en la aldea.
+Forja: elegir receta, coste y materiales necesarios/disponibles; botones sin recursos desactivados. Ya no fabricar la primera receta automática de Thrain. Cuatro recetas básicas: espada de bandido (2 chatarra+1 madera,12 monedas); hacha (3 chatarra+1 madera,14); maza (2 chatarra+1 placa ósea,12); arco curvo (2 madera+1 cuero,12). Las recetas anteriores se conservan. Se priorizan recetas fabricables y básicas en pantalla.
+Mochila → Armas: piezas concretas primero, luego familias; seleccionar activo o reserva, ver ATQ actual→previsto y bonos. Una copia por persona. Equipa conservando la mochila abierta.
+Todas las piezas tienen poder ATQ propio además de sus bonos anteriores: daga oxidada+1; espada bandido+2; arco curvo/tridente/hacha hierro/maza hierro+3; daga fina+4; guante orco/lanza costera/espada militar+5; espada reforzada/lanza pesada+6; arco centauro+7; martillo acorazado+8; arco élfico+9; arma Quazelia+11. El poder se añade una vez al ataque físico de Kael/compañero al preparar una batalla normal. No altera daño enemigo, fórmula de estados/ventajas ni Don. Audición ficticia conserva sus valores independientes. Valores de prueba, pendientes del balance humano.
+Vender materiales de Thrain conserva TODAS las armas completas. La venta individual de campaña permite sólo copias sobrantes, excluyendo las equipadas. Límite de compra/forja evita pagar o gastar materiales si no cabe la pieza. Nuevas recetas forman parte del equipo perdido en el naufragio mediante su regla existente; no se hace equipable el hacha narrativa de Héctor ni se vende ese objeto de misión.
+
+ACCESO
+Acciones Armería · Comprar armas concretas y Forja · Elegir receta en forja de Bram, herrería de Thrain y herrerías posteriores. También por tema de Thrain y menú de herrerías de campaña. Respetar apertura del nodo. Comprar/fabricar no equipa automáticamente ni consume tandas adicionales.
+
+VERIFICACIÓN
+RenPy 8.5.3, copia aislada código 0. Victoria REAL contra goblin entrega espada a inventario con probabilidades desactivadas sólo en el fixture; segunda consulta no repite garantía. Tablas nuevas y anteriores conservadas. 16 piezas con fuentes regionales; compra válida, rechazo de pieza ajena, receta elegida, costes y materiales exactos, límite de diez sin perder recursos. Elyra con la misma familia de arco: ATQ15→18 y daño de prueba20→25; ATQ mostrado coincide con el combatiente. Copia única no disponible para segundo dueño; Sable reserva equipada; venta de sobrante; audición sin bono real; guardar/cargar conserva equipo de activa y reserva. Menús comprar/forjar cancelados sin gasto. Capturas inspeccionadas: mochila, tienda y forja. Lint sin errores, qa/lint.txt. Resultado en qa/RESULTADOS.json.
+Fallo anterior del fixture: lambda temporal en el historial impedía guardar. Se reemplazó por función nombrada definida en init; no había lambda en el código del juego. Evidencia preservada como fallo-fixture-lambda-antes.txt.
+No sustituye el playtest de daño, precios y disponibilidad durante toda la campaña ni pruebas en Android. No se generaron sprites individuales nuevos para cada pieza: se conservan variantes por familia existentes de Kael/Sable y retratos de los demás.
+
+ARCHIVOS
+Nuevo game/79_armas_accesibles.rpy. Cambios estrechos en game/72_equipo_armas.rpy (presentación), game/31_ciudadela_dialogos.rpy (Thrain/venta) y game/65_campana_nodos.rpy (servicios/venta). Catálogo JSON original no se reescribe: las ampliaciones se registran al iniciar, después de sus tablas. Respaldo de los tres scripts anteriores en antes/game y hashes en RESPALDO.json.
+Las 12 denominaciones de armas finales de nivel10 de ARMAS_DB siguen como referencias heredadas; esta entrega ofrece las piezas concretas detalladas, no afirma implementar reliquias finales o nueva progresión de maestrías.
+Reiniciar JH y cargar la partida. El equipo de un combate ya iniciado conserva su ataque calculado; el nuevo poder se aplica al siguiente combate.

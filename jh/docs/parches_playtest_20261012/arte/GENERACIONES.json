@@ -1,0 +1,103 @@
+[
+  {
+    "id": "rey_gen",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-32fddb58-2cfe-4fa6-a016-57e0d2cb81f3.png",
+    "referencias": [
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/mira_capas/base.png"
+    ],
+    "estado": "integrado; original conservado",
+    "descripcion": "Ver FICHAS.txt; recortes runtime, sin modificar el original",
+    "sha256_original": "f98b58ef487581030c114567b97030d75f8c5e154cc798921476b7dddba507cc"
+  },
+  {
+    "id": "ladron_gen",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-cf0711e0-499e-4e30-a920-b33a75e20ba2.png",
+    "referencias": [
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/mira_capas/base.png"
+    ],
+    "estado": "integrado; original conservado",
+    "descripcion": "Ver FICHAS.txt; recortes runtime, sin modificar el original",
+    "sha256_original": "ae9bcd1ce2bd9cc43f8ff51ea95599bff06373ca43e52caa03615fc941065826"
+  },
+  {
+    "id": "dorm_gen",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-64aeb244-0692-4563-b42c-05dad50cbd71.png",
+    "referencias": [
+      "game/images/bg/bg_sotano_bram.png"
+    ],
+    "estado": "integrado; original conservado",
+    "descripcion": "Ver FICHAS.txt; recortes runtime, sin modificar el original",
+    "sha256_original": "57ab84b398c1129c8131030375cf479391d7616181650a81320dbb0f3bce6d8e"
+  },
+  {
+    "id": "kael_corte_sheet",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-f1aea5d0-b5f8-4f85-89e1-6b6172b0375c.png",
+    "referencias": [
+      "game/images/sprites/combate/kael-v1.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "estado": "integrado; original conservado",
+    "descripcion": "Ver FICHAS.txt; recortes runtime, sin modificar el original",
+    "sha256_original": "232d5a2414d2c738fc13a6722c69859fe3c87dc73a9dbb7f6742c424cbb9522d"
+  },
+  {
+    "id": "kael_mazas_sheet",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-d2bb1882-93d8-4300-b1e6-935a28f68aee.png",
+    "referencias": [
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/combate/armas/kael-mazas-base-v1.png"
+    ],
+    "estado": "integrado; original conservado",
+    "descripcion": "Ver FICHAS.txt; recortes runtime, sin modificar el original",
+    "sha256_original": "3b82ee030d22d3cabe2dc3278dd52801819a53093b37c8111ded68819d8a1447"
+  },
+  {
+    "id": "kael_manolimpia_sheet",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-70eb30ef-c1e3-4dfe-8fc1-78b3a8443f37.png",
+    "referencias": [
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/combate/armas/kael-manolimpia-base-v1.png"
+    ],
+    "estado": "integrado; original conservado",
+    "descripcion": "Ver FICHAS.txt; recortes runtime, sin modificar el original",
+    "sha256_original": "a3082156abe5d5b615902cbe5e8530fa84a102979862b11ab81cd19eab76ee38"
+  },
+  {
+    "id": "kael_punzante_grid",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-99794620-eeaa-4bfd-a268-1e59f9c55534.png",
+    "referencias": [
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/combate/armas/kael-punzante-base-v1.png"
+    ],
+    "estado": "integrado; original conservado",
+    "descripcion": "Ver FICHAS.txt; recortes runtime, sin modificar el original",
+    "sha256_original": "0851459a5297aa2650721b95aec6d2c6d4db554c2ea7b7dc481b1b088cbba7e9"
+  },
+  {
+    "id": "kael_proyectil_grid",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-2580f299-3f76-4a06-bcc7-8143c92dc86b.png",
+    "referencias": [
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/combate/armas/kael-proyectil-base-v1.png"
+    ],
+    "estado": "integrado; original conservado",
+    "descripcion": "Ver FICHAS.txt; recortes runtime, sin modificar el original",
+    "sha256_original": "d019fa0d5b05efe5da56d94efb2520dccce52ffc733d68978865e25aaaf80d57"
+  },
+  {
+    "id": "kael_impacto_grid_ok",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-43eb28a7-3cf0-4a7e-85ed-47d77446b4e7.png",
+    "referencias": [
+      "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-37ab22f3-b347-4ae6-83ae-d15fe1631ba1.png"
+    ],
+    "estado": "integrado; original conservado",
+    "descripcion": "Ver FICHAS.txt; recortes runtime, sin modificar el original",
+    "cadena_maestros": [
+      "game/images/sprites/combate/armas/kael-impacto-base-v1.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "sha256_original": "a9987249dec75324b2cb2c25029705fb8470630aad5d3faea4d368e3bff49e7f"
+  }
+]

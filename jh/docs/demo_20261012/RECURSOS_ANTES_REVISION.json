@@ -1,0 +1,6458 @@
+{
+  "estado": "REVISAR",
+  "recursos": 622,
+  "originales_jh_intactos": true,
+  "bytes_demo": 351722963,
+  "ssim_minimo": 0.8094219255777625,
+  "imagenes_pixeles_originales": 158,
+  "audio_original": 81,
+  "detalle": [
+    {
+      "archivo": "audio/ambience/amb_aldenbrock_day.ogg",
+      "bytes": 298376,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "30.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/ambience/amb_aldenbrock_night.ogg",
+      "bytes": 295986,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "30.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/ambience/amb_apothecary.ogg",
+      "bytes": 199406,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "20.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/ambience/amb_forge.ogg",
+      "bytes": 205589,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "20.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/ambience/amb_gray_forest.ogg",
+      "bytes": 301194,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "30.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/ambience/amb_lluvia_suave-v1.ogg",
+      "bytes": 266345,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "16.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/ambience/amb_temple.ogg",
+      "bytes": 197237,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "20.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/ambience/gotera_karmilla-v1.ogg",
+      "bytes": 10828,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "1.050000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/ampliacion_20261011/music/v3/battle_dragon-v3.ogg",
+      "bytes": 4520511,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "236.521950"
+        }
+      }
+    },
+    {
+      "archivo": "audio/ampliacion_20261011/music/v3/cavern_depths-v3.ogg",
+      "bytes": 4095100,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "225.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/aldenbrock_day.ogg",
+      "bytes": 1775441,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "93.500000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/aldenbrock_night.ogg",
+      "bytes": 2294373,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "118.400000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/battle_boss.ogg",
+      "bytes": 2436018,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "118.600000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/battle_folk.ogg",
+      "bytes": 2450830,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "122.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/battle_unknown.ogg",
+      "bytes": 2323138,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "118.400000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/bram_memory.ogg",
+      "bytes": 2609568,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "130.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/bridge_boundary.ogg",
+      "bytes": 1643929,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "84.300000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/citadel_day.ogg",
+      "bytes": 2494189,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "126.500000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/coliseum_duel.ogg",
+      "bytes": 2217973,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "109.100000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/defeat_sting.ogg",
+      "bytes": 271838,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "13.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/dorian_learning.ogg",
+      "bytes": 2120995,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "104.900000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/elyra_old_home.ogg",
+      "bytes": 2516079,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "125.900000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/gift_air.ogg",
+      "bytes": 261670,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "13.500000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/gift_earth.ogg",
+      "bytes": 284185,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "13.500000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/gift_fire.ogg",
+      "bytes": 257088,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "13.500000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/gift_light.ogg",
+      "bytes": 267571,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "13.500000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/gift_shadow.ogg",
+      "bytes": 284160,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "13.500000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/gift_water.ogg",
+      "bytes": 259445,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "13.500000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/gray_forest.ogg",
+      "bytes": 1906157,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "100.500000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/guild_irene.ogg",
+      "bytes": 1449434,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "75.900000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/inn_home.ogg",
+      "bytes": 1047887,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "55.400000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/library_theron.ogg",
+      "bytes": 2088064,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "108.700000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/loss_farewell.ogg",
+      "bytes": 2861337,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "144.300000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/main_theme.ogg",
+      "bytes": 3076058,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "162.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/mira_water.ogg",
+      "bytes": 1172710,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "62.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/monastery_records.ogg",
+      "bytes": 2392802,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "122.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/rest_sting.ogg",
+      "bytes": 237384,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "12.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/romance_quiet.ogg",
+      "bytes": 2914492,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "137.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/sable_stillness.ogg",
+      "bytes": 2091907,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "103.100000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/temple_shelter.ogg",
+      "bytes": 2641313,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "134.500000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/victory_sting.ogg",
+      "bytes": 201854,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "9.300000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/music/wren_treatment.ogg",
+      "bytes": 2226333,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "115.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/axe_hit.wav",
+      "bytes": 34604,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.180000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/axe_swing.wav",
+      "bytes": 53804,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.280000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/critical.wav",
+      "bytes": 34604,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.180000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/dodge.wav",
+      "bytes": 25004,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.130000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/guard.wav",
+      "bytes": 21164,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.110000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/mace_hit.wav",
+      "bytes": 42284,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.220000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/mace_swing.wav",
+      "bytes": 57644,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.300000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/spear_hit.wav",
+      "bytes": 21164,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.110000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/spear_thrust.wav",
+      "bytes": 30764,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.160000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/sword_hit.wav",
+      "bytes": 26924,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.140000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/sword_swing.wav",
+      "bytes": 38444,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.200000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/wolf_attack.wav",
+      "bytes": 57644,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.300000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/wolf_growl.wav",
+      "bytes": 115244,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.600000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/combat/wolf_hit.wav",
+      "bytes": 34604,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.180000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/magic/air_cast.wav",
+      "bytes": 80684,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.420000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/magic/earth_cast.wav",
+      "bytes": 96044,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.500000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/magic/fire_cast.wav",
+      "bytes": 86444,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.450000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/magic/light_heal.wav",
+      "bytes": 103724,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.540000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/magic/shadow_cast.wav",
+      "bytes": 96044,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.500000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/magic/water_cast.wav",
+      "bytes": 96044,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.500000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/system/level_up.wav",
+      "bytes": 134444,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.700000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/system/weapon_acquired.wav",
+      "bytes": 38444,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.200000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/ui/ui_cancel.wav",
+      "bytes": 25004,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.130000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/ui/ui_close_menu.wav",
+      "bytes": 28844,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.150000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/ui/ui_confirm.wav",
+      "bytes": 30764,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.160000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/ui/ui_error.wav",
+      "bytes": 38444,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.200000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/ui/ui_move.wav",
+      "bytes": 11564,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.060000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/ui/ui_open_menu.wav",
+      "bytes": 30764,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.160000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/ui/ui_quest_complete.wav",
+      "bytes": 84524,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.440000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/ui/ui_quest_update.wav",
+      "bytes": 53804,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.280000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/ui/ui_shop_buy.wav",
+      "bytes": 28844,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.150000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/ui/ui_shop_sell.wav",
+      "bytes": 19244,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.100000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/world/campanas_asalto.wav",
+      "bytes": 264644,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "22050",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "6.000000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/world/coins.wav",
+      "bytes": 86444,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.450000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/world/door_close.wav",
+      "bytes": 34604,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.180000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/world/door_open.wav",
+      "bytes": 105644,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.550000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/world/page_turn.wav",
+      "bytes": 67244,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.350000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/world/potion_drink.wav",
+      "bytes": 61484,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.320000"
+        }
+      }
+    },
+    {
+      "archivo": "audio/sfx/world/rest_sleep.wav",
+      "bytes": 115244,
+      "audio_original": true,
+      "formato": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.600000"
+        }
+      }
+    },
+    {
+      "archivo": "data/bocetos_iniciales.json",
+      "bytes": 3566
+    },
+    {
+      "archivo": "data/enemigos.json",
+      "bytes": 30461
+    },
+    {
+      "archivo": "data/enemigos_postdemo.json",
+      "bytes": 26504
+    },
+    {
+      "archivo": "data/historias_postdemo.json",
+      "bytes": 246923
+    },
+    {
+      "archivo": "data/progresion_ff4_jh.json",
+      "bytes": 191586
+    },
+    {
+      "archivo": "data/repertorio_20261011.json",
+      "bytes": 49821
+    },
+    {
+      "archivo": "gui/bar/bottom.png",
+      "bytes": 838
+    },
+    {
+      "archivo": "gui/bar/left.png",
+      "bytes": 522
+    },
+    {
+      "archivo": "gui/bar/right.png",
+      "bytes": 522
+    },
+    {
+      "archivo": "gui/bar/top.png",
+      "bytes": 838
+    },
+    {
+      "archivo": "gui/bubble (copy 1).png",
+      "bytes": 6886
+    },
+    {
+      "archivo": "gui/bubble.png",
+      "bytes": 6886
+    },
+    {
+      "archivo": "gui/button/check_foreground.png",
+      "bytes": 104
+    },
+    {
+      "archivo": "gui/button/check_selected_foreground.png",
+      "bytes": 158
+    },
+    {
+      "archivo": "gui/button/choice_hover_background.png",
+      "bytes": 1751
+    },
+    {
+      "archivo": "gui/button/choice_idle_background.png",
+      "bytes": 1777
+    },
+    {
+      "archivo": "gui/button/hover_background.png",
+      "bytes": 465
+    },
+    {
+      "archivo": "gui/button/idle_background.png",
+      "bytes": 465
+    },
+    {
+      "archivo": "gui/button/quick_hover_background.png",
+      "bytes": 198
+    },
+    {
+      "archivo": "gui/button/quick_idle_background.png",
+      "bytes": 198
+    },
+    {
+      "archivo": "gui/button/radio_foreground.png",
+      "bytes": 104
+    },
+    {
+      "archivo": "gui/button/radio_selected_foreground.png",
+      "bytes": 158
+    },
+    {
+      "archivo": "gui/button/slot_hover_background.png",
+      "bytes": 3054
+    },
+    {
+      "archivo": "gui/button/slot_idle_background.png",
+      "bytes": 2989
+    },
+    {
+      "archivo": "gui/frame.png",
+      "bytes": 7255
+    },
+    {
+      "archivo": "gui/game_menu.png",
+      "bytes": 38669
+    },
+    {
+      "archivo": "gui/main_menu.png",
+      "bytes": 38669
+    },
+    {
+      "archivo": "gui/namebox.png",
+      "bytes": 503
+    },
+    {
+      "archivo": "gui/notify.png",
+      "bytes": 1889
+    },
+    {
+      "archivo": "gui/nvl.png",
+      "bytes": 40383
+    },
+    {
+      "archivo": "gui/overlay/confirm.png",
+      "bytes": 38668
+    },
+    {
+      "archivo": "gui/overlay/game_menu.png",
+      "bytes": 39462
+    },
+    {
+      "archivo": "gui/overlay/main_menu.png",
+      "bytes": 39525
+    },
+    {
+      "archivo": "gui/phone/bar/bottom.png",
+      "bytes": 838
+    },
+    {
+      "archivo": "gui/phone/bar/left.png",
+      "bytes": 522
+    },
+    {
+      "archivo": "gui/phone/bar/right.png",
+      "bytes": 522
+    },
+    {
+      "archivo": "gui/phone/bar/top.png",
+      "bytes": 838
+    },
+    {
+      "archivo": "gui/phone/button/check_foreground.png",
+      "bytes": 111
+    },
+    {
+      "archivo": "gui/phone/button/check_selected_foreground.png",
+      "bytes": 176
+    },
+    {
+      "archivo": "gui/phone/button/choice_hover_background.png",
+      "bytes": 1751
+    },
+    {
+      "archivo": "gui/phone/button/choice_idle_background.png",
+      "bytes": 1777
+    },
+    {
+      "archivo": "gui/phone/button/hover_background.png",
+      "bytes": 583
+    },
+    {
+      "archivo": "gui/phone/button/idle_background.png",
+      "bytes": 583
+    },
+    {
+      "archivo": "gui/phone/button/radio_foreground.png",
+      "bytes": 111
+    },
+    {
+      "archivo": "gui/phone/button/radio_selected_foreground.png",
+      "bytes": 176
+    },
+    {
+      "archivo": "gui/phone/button/slot_hover_background.png",
+      "bytes": 3054
+    },
+    {
+      "archivo": "gui/phone/button/slot_idle_background.png",
+      "bytes": 2989
+    },
+    {
+      "archivo": "gui/phone/nvl.png",
+      "bytes": 38668
+    },
+    {
+      "archivo": "gui/phone/overlay/game_menu.png",
+      "bytes": 39477
+    },
+    {
+      "archivo": "gui/phone/overlay/main_menu.png",
+      "bytes": 39624
+    },
+    {
+      "archivo": "gui/phone/scrollbar/horizontal_hover_bar.png",
+      "bytes": 462
+    },
+    {
+      "archivo": "gui/phone/scrollbar/horizontal_hover_thumb.png",
+      "bytes": 465
+    },
+    {
+      "archivo": "gui/phone/scrollbar/horizontal_idle_bar.png",
+      "bytes": 464
+    },
+    {
+      "archivo": "gui/phone/scrollbar/horizontal_idle_thumb.png",
+      "bytes": 464
+    },
+    {
+      "archivo": "gui/phone/scrollbar/vertical_hover_bar.png",
+      "bytes": 803
+    },
+    {
+      "archivo": "gui/phone/scrollbar/vertical_hover_thumb.png",
+      "bytes": 805
+    },
+    {
+      "archivo": "gui/phone/scrollbar/vertical_idle_bar.png",
+      "bytes": 804
+    },
+    {
+      "archivo": "gui/phone/scrollbar/vertical_idle_thumb.png",
+      "bytes": 804
+    },
+    {
+      "archivo": "gui/phone/slider/horizontal_hover_bar.png",
+      "bytes": 702
+    },
+    {
+      "archivo": "gui/phone/slider/horizontal_hover_thumb.png",
+      "bytes": 141
+    },
+    {
+      "archivo": "gui/phone/slider/horizontal_idle_bar.png",
+      "bytes": 703
+    },
+    {
+      "archivo": "gui/phone/slider/horizontal_idle_thumb.png",
+      "bytes": 140
+    },
+    {
+      "archivo": "gui/phone/slider/vertical_hover_bar.png",
+      "bytes": 1371
+    },
+    {
+      "archivo": "gui/phone/slider/vertical_hover_thumb.png",
+      "bytes": 146
+    },
+    {
+      "archivo": "gui/phone/slider/vertical_idle_bar.png",
+      "bytes": 1373
+    },
+    {
+      "archivo": "gui/phone/slider/vertical_idle_thumb.png",
+      "bytes": 145
+    },
+    {
+      "archivo": "gui/phone/textbox.png",
+      "bytes": 13292
+    },
+    {
+      "archivo": "gui/scrollbar/horizontal_hover_bar.png",
+      "bytes": 462
+    },
+    {
+      "archivo": "gui/scrollbar/horizontal_hover_thumb.png",
+      "bytes": 465
+    },
+    {
+      "archivo": "gui/scrollbar/horizontal_idle_bar.png",
+      "bytes": 464
+    },
+    {
+      "archivo": "gui/scrollbar/horizontal_idle_thumb.png",
+      "bytes": 464
+    },
+    {
+      "archivo": "gui/scrollbar/vertical_hover_bar.png",
+      "bytes": 803
+    },
+    {
+      "archivo": "gui/scrollbar/vertical_hover_thumb.png",
+      "bytes": 805
+    },
+    {
+      "archivo": "gui/scrollbar/vertical_idle_bar.png",
+      "bytes": 804
+    },
+    {
+      "archivo": "gui/scrollbar/vertical_idle_thumb.png",
+      "bytes": 804
+    },
+    {
+      "archivo": "gui/skip.png",
+      "bytes": 721
+    },
+    {
+      "archivo": "gui/slider/horizontal_hover_bar.png",
+      "bytes": 521
+    },
+    {
+      "archivo": "gui/slider/horizontal_hover_thumb.png",
+      "bytes": 114
+    },
+    {
+      "archivo": "gui/slider/horizontal_idle_bar.png",
+      "bytes": 522
+    },
+    {
+      "archivo": "gui/slider/horizontal_idle_thumb.png",
+      "bytes": 114
+    },
+    {
+      "archivo": "gui/slider/vertical_hover_bar.png",
+      "bytes": 836
+    },
+    {
+      "archivo": "gui/slider/vertical_hover_thumb.png",
+      "bytes": 111
+    },
+    {
+      "archivo": "gui/slider/vertical_idle_bar.png",
+      "bytes": 838
+    },
+    {
+      "archivo": "gui/slider/vertical_idle_thumb.png",
+      "bytes": 111
+    },
+    {
+      "archivo": "gui/textbox.png",
+      "bytes": 10916
+    },
+    {
+      "archivo": "gui/thoughtbubble (copy 1).png",
+      "bytes": 4215
+    },
+    {
+      "archivo": "gui/thoughtbubble.png",
+      "bytes": 4215
+    },
+    {
+      "archivo": "gui/window_icon.png",
+      "bytes": 18041
+    },
+    {
+      "archivo": "images/bestiario/bocetos120/buitre_risco-boceto-v1.webp",
+      "bytes": 328492,
+      "ssim_presentacion": 0.9756021112528472,
+      "revisar_calidad": true,
+      "original": [
+        1254,
+        1254
+      ],
+      "demo": [
+        760,
+        760
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos120/cabra_pizarra-boceto-v1.webp",
+      "bytes": 264690,
+      "ssim_presentacion": 0.9805760316929895,
+      "original": [
+        1254,
+        1254
+      ],
+      "demo": [
+        760,
+        760
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos120/dragon_falla-boceto-v1.webp",
+      "bytes": 311714,
+      "ssim_presentacion": 0.9774235063450443,
+      "revisar_calidad": true,
+      "original": [
+        1254,
+        1254
+      ],
+      "demo": [
+        760,
+        760
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos120/escarabajo_cuarzo-boceto-v1.webp",
+      "bytes": 234582,
+      "ssim_presentacion": 0.9811092600834557,
+      "original": [
+        1254,
+        1254
+      ],
+      "demo": [
+        760,
+        760
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos120/lince_cristal-boceto-v1.webp",
+      "bytes": 274496,
+      "ssim_presentacion": 0.9764486624749413,
+      "revisar_calidad": true,
+      "original": [
+        1254,
+        1254
+      ],
+      "demo": [
+        760,
+        760
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos120/murcielago_eco-boceto-v1.webp",
+      "bytes": 103908,
+      "ssim_presentacion": 0.9209169336147025,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        760,
+        507
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/alraune_medicinal-boceto-simple-v1.webp",
+      "bytes": 499432,
+      "ssim_presentacion": 0.9558165082830845,
+      "revisar_calidad": true,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/arena_dupla-boceto-simple-v1.webp",
+      "bytes": 228272,
+      "ssim_presentacion": 0.9886741398133252,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/arena_novato-boceto-simple-v1.webp",
+      "bytes": 194306,
+      "ssim_presentacion": 0.9874111145582866,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/arena_veterano-boceto-simple-v1.webp",
+      "bytes": 232388,
+      "ssim_presentacion": 0.9874296308930316,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/berto-boceto-simple-v1.webp",
+      "bytes": 195320,
+      "ssim_presentacion": 0.9623351064659721,
+      "revisar_calidad": true,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/caballero_zombi-boceto-simple-v1.webp",
+      "bytes": 269214,
+      "ssim_presentacion": 0.9370110906955114,
+      "revisar_calidad": true,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/ciclope_acorazado-boceto-simple-v1.webp",
+      "bytes": 316086,
+      "ssim_presentacion": 0.9850296902173168,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        760,
+        950
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/coloso_raiz-boceto-simple-v1.webp",
+      "bytes": 364294,
+      "ssim_presentacion": 0.9852417130740905,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/cuervo_del_bosque-boceto-simple-v1.webp",
+      "bytes": 148202,
+      "ssim_presentacion": 0.9090774997575328,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        760,
+        507
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/cuervo_karmilla-boceto-simple-v1.webp",
+      "bytes": 151054,
+      "ssim_presentacion": 0.910392979949198,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        760,
+        507
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/destigio-boceto-simple-v1.webp",
+      "bytes": 289458,
+      "ssim_presentacion": 0.9855597712301485,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/dragon_ceniza-boceto-simple-v1.webp",
+      "bytes": 175616,
+      "ssim_presentacion": 0.9501251802613565,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        760,
+        507
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/echidna-boceto-simple-v1.webp",
+      "bytes": 240032,
+      "ssim_presentacion": 0.9860746067845289,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/ent_joven-boceto-simple-v1.webp",
+      "bytes": 348818,
+      "ssim_presentacion": 0.9723897522850294,
+      "revisar_calidad": true,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        760,
+        950
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/forastero-boceto-simple-v1.webp",
+      "bytes": 214080,
+      "ssim_presentacion": 0.9902712194723444,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/goblin_merodeador-boceto-simple-v1.webp",
+      "bytes": 389856,
+      "ssim_presentacion": 0.9725669277291645,
+      "revisar_calidad": true,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/goblin_ratero-boceto-simple-v1.webp",
+      "bytes": 330810,
+      "ssim_presentacion": 0.9168499781044138,
+      "revisar_calidad": true,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/gorrak-boceto-simple-v1.webp",
+      "bytes": 416474,
+      "ssim_presentacion": 0.881930929560192,
+      "revisar_calidad": true,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/grifo_tormenta-boceto-simple-v1.webp",
+      "bytes": 190650,
+      "ssim_presentacion": 0.9477764498054954,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        760,
+        507
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/guardian_codice-boceto-simple-v1.webp",
+      "bytes": 267916,
+      "ssim_presentacion": 0.986683617352481,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/jabali_acorazado-boceto-simple-v1.webp",
+      "bytes": 217668,
+      "ssim_presentacion": 0.9768835258863802,
+      "revisar_calidad": true,
+      "original": [
+        1374,
+        1145
+      ],
+      "demo": [
+        760,
+        633
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/karmilla-boceto-simple-v1.webp",
+      "bytes": 249460,
+      "ssim_presentacion": 0.9886627034878903,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/karmilla_arpia-boceto-simple-v1.webp",
+      "bytes": 429682,
+      "ssim_presentacion": 0.9768912997351434,
+      "revisar_calidad": true,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/lobo_ceniza-boceto-simple-v1.webp",
+      "bytes": 222122,
+      "ssim_presentacion": 0.97270237600368,
+      "revisar_calidad": true,
+      "original": [
+        1373,
+        1145
+      ],
+      "demo": [
+        760,
+        634
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/lobo_lider_huerto-boceto-simple-v1.webp",
+      "bytes": 348476,
+      "ssim_presentacion": 0.823723428459642,
+      "revisar_calidad": true,
+      "original": [
+        1304,
+        1206
+      ],
+      "demo": [
+        760,
+        703
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/manticora_alfa-boceto-simple-v1.webp",
+      "bytes": 224984,
+      "ssim_presentacion": 0.8312352264686127,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        760,
+        507
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/sable-boceto-simple-v1.webp",
+      "bytes": 229508,
+      "ssim_presentacion": 0.9861014976064475,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/sabueso_brasas-boceto-simple-v1.webp",
+      "bytes": 255114,
+      "ssim_presentacion": 0.8094219255777625,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        760,
+        507
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/serpiente_mareal-boceto-simple-v1.webp",
+      "bytes": 156570,
+      "ssim_presentacion": 0.9600536032705332,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        760,
+        507
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/sirena_matriarca-boceto-simple-v1.webp",
+      "bytes": 314886,
+      "ssim_presentacion": 0.9791940042416262,
+      "revisar_calidad": true,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/troll_bosque-boceto-simple-v1.webp",
+      "bytes": 425882,
+      "ssim_presentacion": 0.9849136262891822,
+      "original": [
+        1086,
+        1448
+      ],
+      "demo": [
+        760,
+        1013
+      ]
+    },
+    {
+      "archivo": "images/bestiario/bocetos_simples/troll_rocas-boceto-simple-v1.webp",
+      "bytes": 406954,
+      "ssim_presentacion": 0.9856261306140252,
+      "original": [
+        1086,
+        1448
+      ],
+      "demo": [
+        760,
+        1013
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_academia.webp",
+      "bytes": 510374,
+      "ssim_presentacion": 0.9903653663791374,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_avenida_comercial-noche-v1.webp",
+      "bytes": 540476,
+      "ssim_presentacion": 0.9843498773520845,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_avenida_comercial-v2.webp",
+      "bytes": 532220,
+      "ssim_presentacion": 0.9798798713017529,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_avenida_principal-acuarela-dia-v1.webp",
+      "bytes": 532420,
+      "ssim_presentacion": 0.9813205457368451,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_avenida_principal-acuarela-noche-v1.webp",
+      "bytes": 526470,
+      "ssim_presentacion": 0.9840366379437102,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_bahia_wyndmere-noche-v1.webp",
+      "bytes": 513896,
+      "ssim_presentacion": 0.9867024973623804,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_bahia_wyndmere.webp",
+      "bytes": 564354,
+      "ssim_presentacion": 0.982486878443673,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_barco_camarotes-noche-v1.webp",
+      "bytes": 423606,
+      "ssim_presentacion": 0.985185516332025,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_barco_camarotes-v1.webp",
+      "bytes": 420032,
+      "ssim_presentacion": 0.9859279973150799,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_barco_combate-noche-v1.webp",
+      "bytes": 450972,
+      "ssim_presentacion": 0.9839948445885963,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_barco_combate-v1.webp",
+      "bytes": 483630,
+      "ssim_presentacion": 0.9829076778165239,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_barco_proa-noche-v1.webp",
+      "bytes": 458100,
+      "ssim_presentacion": 0.9871525878023578,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_barco_proa-v1.webp",
+      "bytes": 491542,
+      "ssim_presentacion": 0.9838047235483564,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_barrio_refugiados-acuarela-dia-v1.webp",
+      "bytes": 515274,
+      "ssim_presentacion": 0.9867590782315931,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_barrio_refugiados-acuarela-noche-v1.webp",
+      "bytes": 506470,
+      "ssim_presentacion": 0.9900728200964244,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_biblioteca-acuarela-dia-v1.webp",
+      "bytes": 426446,
+      "ssim_presentacion": 0.979698182476035,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_biblioteca-acuarela-noche-v1.webp",
+      "bytes": 381388,
+      "ssim_presentacion": 0.9802191660220141,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_bosque_gris-noche-v1.webp",
+      "bytes": 517256,
+      "ssim_presentacion": 0.993559001036493,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_bosque_gris.webp",
+      "bytes": 564420,
+      "ssim_presentacion": 0.9955031204515474,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_botica-sin-banderas-dia-v1.webp",
+      "bytes": 497862,
+      "ssim_presentacion": 0.9896655475441074,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_botica-sin-banderas-noche-v1.webp",
+      "bytes": 466848,
+      "ssim_presentacion": 0.9873960318811108,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_boticaria_interior-noche-v1.webp",
+      "bytes": 468504,
+      "ssim_presentacion": 0.9867960665926061,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_boticaria_revision.webp",
+      "bytes": 515178,
+      "ssim_presentacion": 0.9886824333129414,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_caleta_rovena-noche-v1.webp",
+      "bytes": 604890,
+      "ssim_presentacion": 0.9905735202029784,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_caleta_rovena.webp",
+      "bytes": 689780,
+      "ssim_presentacion": 0.9897463866638294,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_camino_ciudadela-acuarela-dia-v1.webp",
+      "bytes": 511974,
+      "ssim_presentacion": 0.9846081378279405,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_camino_ciudadela-acuarela-noche-v1.webp",
+      "bytes": 502822,
+      "ssim_presentacion": 0.9876147360749298,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_casa_dorian-noche-v1.webp",
+      "bytes": 415720,
+      "ssim_presentacion": 0.9872007879475542,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_casa_dorian.webp",
+      "bytes": 473682,
+      "ssim_presentacion": 0.9914335964676593,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_casa_karmilla_exterior-acuarela-noche-v1.webp",
+      "bytes": 529646,
+      "ssim_presentacion": 0.991130309067568,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_casa_karmilla_exterior-acuarela-v1.webp",
+      "bytes": 595680,
+      "ssim_presentacion": 0.9796229064579405,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_casa_karmilla_interior-acuarela-dia-v1.webp",
+      "bytes": 448422,
+      "ssim_presentacion": 0.9800628401334797,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_casa_karmilla_interior-acuarela-noche-v1.webp",
+      "bytes": 408042,
+      "ssim_presentacion": 0.9769684190666263,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_casa_mira-noche-v1.webp",
+      "bytes": 445848,
+      "ssim_presentacion": 0.9862637104792562,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_casa_mira.webp",
+      "bytes": 531204,
+      "ssim_presentacion": 0.9869988282276567,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_ciudadela_plaza-destruida-v1.webp",
+      "bytes": 557294,
+      "ssim_presentacion": 0.9846011897934313,
+      "original": [
+        1671,
+        941
+      ],
+      "demo": [
+        1438,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_ciudadela_plaza-sin-banderas-dia-v1.webp",
+      "bytes": 425512,
+      "ssim_presentacion": 0.9793854261546817,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_ciudadela_plaza-sin-banderas-noche-v1.webp",
+      "bytes": 461952,
+      "ssim_presentacion": 0.9812376889091302,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_claro_entrenamiento-noche-v1.webp",
+      "bytes": 535926,
+      "ssim_presentacion": 0.9884117057375933,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_claro_entrenamiento.webp",
+      "bytes": 648330,
+      "ssim_presentacion": 0.9885079856911945,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_coliseo-acuarela-dia-v1.webp",
+      "bytes": 468108,
+      "ssim_presentacion": 0.9871099800458917,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_coliseo-acuarela-noche-v1.webp",
+      "bytes": 435642,
+      "ssim_presentacion": 0.9884772962306454,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_coliseo_exterior-noche-v1.webp",
+      "bytes": 487668,
+      "ssim_presentacion": 0.9836626180425219,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_coliseo_exterior-v2.webp",
+      "bytes": 475022,
+      "ssim_presentacion": 0.9829612168715074,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_coliseo_revision.webp",
+      "bytes": 567556,
+      "ssim_presentacion": 0.9877806070244157,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_combate_bosque.webp",
+      "bytes": 557598,
+      "ssim_presentacion": 0.9932247300781766,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_combate_ciudadela.webp",
+      "bytes": 540544,
+      "ssim_presentacion": 0.9930591308153645,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_combate_cueva.webp",
+      "bytes": 524618,
+      "ssim_presentacion": 0.9929721153978204,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_combate_final.webp",
+      "bytes": 582158,
+      "ssim_presentacion": 0.9937598899128285,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_combate_puertas.webp",
+      "bytes": 556594,
+      "ssim_presentacion": 0.9929324344242212,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_continente_olvidado.webp",
+      "bytes": 538860,
+      "ssim_presentacion": 0.9933579443073675,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_costa_barranco-noche-v1.webp",
+      "bytes": 505634,
+      "ssim_presentacion": 0.986356553321244,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_costa_barranco-v1.webp",
+      "bytes": 554232,
+      "ssim_presentacion": 0.9761546993370502,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_costa_cabana-noche-v1.webp",
+      "bytes": 522744,
+      "ssim_presentacion": 0.9857103326676957,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_costa_cabana-v1.webp",
+      "bytes": 602970,
+      "ssim_presentacion": 0.9777902297652813,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_costa_claro-noche-v1.webp",
+      "bytes": 502544,
+      "ssim_presentacion": 0.9899873866342941,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_costa_claro-v1.webp",
+      "bytes": 520858,
+      "ssim_presentacion": 0.9772498842987702,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_cuartel_ballenar-noche-v1.webp",
+      "bytes": 425178,
+      "ssim_presentacion": 0.9850378807481353,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_cuartel_ballenar.webp",
+      "bytes": 474148,
+      "ssim_presentacion": 0.9892410899309764,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_cueva_rocas_minera-v1.webp",
+      "bytes": 474164,
+      "ssim_presentacion": 0.9854273361790804,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_escuela_interior-noche-v1.webp",
+      "bytes": 421374,
+      "ssim_presentacion": 0.983287301359691,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_escuela_interior.webp",
+      "bytes": 480698,
+      "ssim_presentacion": 0.9858074286258323,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_extenia-noche-v1.webp",
+      "bytes": 508682,
+      "ssim_presentacion": 0.9898123143632193,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_extenia.webp",
+      "bytes": 569960,
+      "ssim_presentacion": 0.99065209690873,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_forja_interior-noche-v1.webp",
+      "bytes": 460294,
+      "ssim_presentacion": 0.981913995372944,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_forja_interior.webp",
+      "bytes": 534050,
+      "ssim_presentacion": 0.9870689063059299,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_gremio_aventureros-acuarela-dia-v1.webp",
+      "bytes": 411786,
+      "ssim_presentacion": 0.9844742988194479,
+      "original": [
+        1671,
+        941
+      ],
+      "demo": [
+        1438,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_gremio_aventureros-acuarela-noche-v1.webp",
+      "bytes": 359278,
+      "ssim_presentacion": 0.9824777693006052,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_habitacion_kael-noche-v1.webp",
+      "bytes": 410830,
+      "ssim_presentacion": 0.9853754758799517,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_habitacion_kael.webp",
+      "bytes": 523160,
+      "ssim_presentacion": 0.987511538194167,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_herreria_thrain-acuarela-dia-v1.webp",
+      "bytes": 393592,
+      "ssim_presentacion": 0.9837569070055324,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_herreria_thrain-acuarela-noche-v1.webp",
+      "bytes": 374468,
+      "ssim_presentacion": 0.9823382930014688,
+      "original": [
+        1672,
+        940
+      ],
+      "demo": [
+        1440,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_huerto_plantacion-noche-v1.webp",
+      "bytes": 556654,
+      "ssim_presentacion": 0.9916692619598977,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_huerto_plantacion.webp",
+      "bytes": 669974,
+      "ssim_presentacion": 0.991143248914501,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_lumenia-noche-v1.webp",
+      "bytes": 553268,
+      "ssim_presentacion": 0.9847400937206202,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_lumenia.webp",
+      "bytes": 637846,
+      "ssim_presentacion": 0.9837425427848183,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_mercado_ballenar-noche-v1.webp",
+      "bytes": 558790,
+      "ssim_presentacion": 0.9877098241855119,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_mercado_ballenar.webp",
+      "bytes": 597414,
+      "ssim_presentacion": 0.9871821960462922,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_mina_entrada-noche-v1.webp",
+      "bytes": 455042,
+      "ssim_presentacion": 0.9856821915970709,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_mina_entrada-v1.webp",
+      "bytes": 529090,
+      "ssim_presentacion": 0.9806762817678627,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_mina_refugio-v1.webp",
+      "bytes": 511872,
+      "ssim_presentacion": 0.9858959724933989,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_mina_tunel_1-v1.webp",
+      "bytes": 392048,
+      "ssim_presentacion": 0.9848050902552945,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_mina_tunel_2-v1.webp",
+      "bytes": 399916,
+      "ssim_presentacion": 0.9762108208740976,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_monasterio-acuarela-dia-v1.webp",
+      "bytes": 452410,
+      "ssim_presentacion": 0.9853757028637034,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_monasterio-acuarela-noche-v1.webp",
+      "bytes": 411420,
+      "ssim_presentacion": 0.9876207523496167,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_montana_cantera-noche-v1.webp",
+      "bytes": 465308,
+      "ssim_presentacion": 0.989621890954335,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_montana_cantera-v1.webp",
+      "bytes": 505432,
+      "ssim_presentacion": 0.9835525664566505,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_montana_sendero-v1.webp",
+      "bytes": 519058,
+      "ssim_presentacion": 0.9828482466231708,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_muelle_ballenar-acuarela-dia-v1.webp",
+      "bytes": 501558,
+      "ssim_presentacion": 0.9834786430503215,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_muelle_ballenar-acuarela-noche-v1.webp",
+      "bytes": 475188,
+      "ssim_presentacion": 0.9838478037158395,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_muralla_ciudadela-acuarela-dia-v1.webp",
+      "bytes": 471812,
+      "ssim_presentacion": 0.9816954526854376,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_muralla_ciudadela-acuarela-noche-v1.webp",
+      "bytes": 488538,
+      "ssim_presentacion": 0.9875294761378797,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_norte_bosque_rocas-noche-v1.webp",
+      "bytes": 518688,
+      "ssim_presentacion": 0.9902167972084945,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_norte_bosque_rocas-v1.webp",
+      "bytes": 582188,
+      "ssim_presentacion": 0.9776540389572737,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_norte_campamento-noche-v1.webp",
+      "bytes": 485124,
+      "ssim_presentacion": 0.9894240890646722,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_norte_campamento-v1.webp",
+      "bytes": 542324,
+      "ssim_presentacion": 0.9790863524974376,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_norte_cresta-noche-v1.webp",
+      "bytes": 505462,
+      "ssim_presentacion": 0.990729191691855,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_norte_cresta-v1.webp",
+      "bytes": 507118,
+      "ssim_presentacion": 0.9789383444010297,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_norte_desfiladero-noche-v1.webp",
+      "bytes": 461614,
+      "ssim_presentacion": 0.9894943771890727,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_norte_desfiladero-v1.webp",
+      "bytes": 473040,
+      "ssim_presentacion": 0.9785636839712392,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_norte_ladera_alta-noche-v1.webp",
+      "bytes": 452508,
+      "ssim_presentacion": 0.9894222405497102,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_norte_ladera_alta-v1.webp",
+      "bytes": 459522,
+      "ssim_presentacion": 0.9808355585333245,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_norte_senderos-noche-v1.webp",
+      "bytes": 484312,
+      "ssim_presentacion": 0.9910115871715226,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_norte_senderos-v1.webp",
+      "bytes": 524574,
+      "ssim_presentacion": 0.9761250100450565,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_orfanato-ciudadela-v1.webp",
+      "bytes": 325938,
+      "ssim_presentacion": 0.9827603122330418,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        1215,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_orfanato-noche-v1.webp",
+      "bytes": 339402,
+      "ssim_presentacion": 0.9806957452439734,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        1215,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_playa_ballenar-noche-v1.webp",
+      "bytes": 494454,
+      "ssim_presentacion": 0.9878552021780809,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_playa_ballenar.webp",
+      "bytes": 517914,
+      "ssim_presentacion": 0.9843108512272457,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_plaza_aldenbrock-noche-v1.webp",
+      "bytes": 551120,
+      "ssim_presentacion": 0.990283411597857,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_plaza_aldenbrock.webp",
+      "bytes": 580994,
+      "ssim_presentacion": 0.9896639371779193,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_puente_troll-noche-v1.webp",
+      "bytes": 524300,
+      "ssim_presentacion": 0.9920088623188197,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_puente_troll.webp",
+      "bytes": 610582,
+      "ssim_presentacion": 0.9941451448456053,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_puerta_norte-acuarela-dia-v1.webp",
+      "bytes": 492122,
+      "ssim_presentacion": 0.9827982028177304,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_puerta_norte-acuarela-noche-v1.webp",
+      "bytes": 496484,
+      "ssim_presentacion": 0.9889319338405177,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_puerto_ballenar-noche-v1.webp",
+      "bytes": 532250,
+      "ssim_presentacion": 0.9841672136358348,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_puerto_ballenar.webp",
+      "bytes": 605346,
+      "ssim_presentacion": 0.9859946240057023,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_quazelia.webp",
+      "bytes": 566842,
+      "ssim_presentacion": 0.9831823630229579,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_quazelia_bunker_entrada.webp",
+      "bytes": 490040,
+      "ssim_presentacion": 0.9922554653318806,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_slevferia-noche-v1.webp",
+      "bytes": 564810,
+      "ssim_presentacion": 0.9908677017538136,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_slevferia.webp",
+      "bytes": 653466,
+      "ssim_presentacion": 0.9900035404626489,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_sotano_bram-noche-v1.webp",
+      "bytes": 477904,
+      "ssim_presentacion": 0.9856804974582664,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_sotano_bram.webp",
+      "bytes": 536382,
+      "ssim_presentacion": 0.9900024810650417,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_subsuelo_roca_mixta-v1.webp",
+      "bytes": 495626,
+      "ssim_presentacion": 0.9914848805589802,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_subsuelo_roca_ocre-v1.webp",
+      "bytes": 523414,
+      "ssim_presentacion": 0.9895537029882278,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_taberna-acuarela-dia-v1.webp",
+      "bytes": 418964,
+      "ssim_presentacion": 0.9842214813831939,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_taberna-acuarela-noche-v1.webp",
+      "bytes": 382762,
+      "ssim_presentacion": 0.9841534952017312,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_taberna_ballenar-noche-v1.webp",
+      "bytes": 489896,
+      "ssim_presentacion": 0.9878078803682216,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_taberna_ballenar.webp",
+      "bytes": 550116,
+      "ssim_presentacion": 0.9867866036784065,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_templo-noche-v1.webp",
+      "bytes": 489614,
+      "ssim_presentacion": 0.9854055615064632,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_templo.webp",
+      "bytes": 560156,
+      "ssim_presentacion": 0.9869586395576048,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_templo_ballenar-noche-v1.webp",
+      "bytes": 516934,
+      "ssim_presentacion": 0.9864395620329235,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_templo_ballenar.webp",
+      "bytes": 553088,
+      "ssim_presentacion": 0.9881477816015303,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_templo_refugio-acuarela-dia-v1.webp",
+      "bytes": 441142,
+      "ssim_presentacion": 0.9863586116613452,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/bg_templo_refugio-acuarela-noche-v1.webp",
+      "bytes": 413636,
+      "ssim_presentacion": 0.9853181873432546,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/combos_20261012/fusiones-v1.webp",
+      "bytes": 1960332,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/enemigos/alraune1.webp",
+      "bytes": 725640,
+      "ssim_presentacion": 0.9726778112162477,
+      "revisar_calidad": true,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/arpia_negra1.webp",
+      "bytes": 826500,
+      "ssim_presentacion": 0.9831093054021983,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/asalto-coloso-v1.webp",
+      "bytes": 753354,
+      "ssim_presentacion": 0.9883557818587203,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/asalto-dragon-jinete-v1.webp",
+      "bytes": 576392,
+      "ssim_presentacion": 0.9705245446763038,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        1024,
+        683
+      ]
+    },
+    {
+      "archivo": "images/enemigos/asalto-dragon-v1.webp",
+      "bytes": 537002,
+      "ssim_presentacion": 0.970202028269099,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        1024,
+        683
+      ]
+    },
+    {
+      "archivo": "images/enemigos/asalto-grifo-v1.webp",
+      "bytes": 628146,
+      "ssim_presentacion": 0.9677006127583878,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        1024,
+        683
+      ]
+    },
+    {
+      "archivo": "images/enemigos/asalto-sabueso-v1.webp",
+      "bytes": 597644,
+      "ssim_presentacion": 0.9780347471749581,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        1024,
+        683
+      ]
+    },
+    {
+      "archivo": "images/enemigos/asalto-serpiente-v1.webp",
+      "bytes": 589654,
+      "ssim_presentacion": 0.9766170056142632,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        1024,
+        683
+      ]
+    },
+    {
+      "archivo": "images/enemigos/automata_guardia1.webp",
+      "bytes": 881982,
+      "ssim_presentacion": 0.9865087427107605,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/bandido_costero1.webp",
+      "bytes": 614114,
+      "ssim_presentacion": 0.9904112368904776,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/basilisco_ceniza1.webp",
+      "bytes": 668532,
+      "ssim_presentacion": 0.9859416674936643,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/caballero_extenia1.webp",
+      "bytes": 701706,
+      "ssim_presentacion": 0.9924832557416903,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/cangrejo_colosal1.webp",
+      "bytes": 811280,
+      "ssim_presentacion": 0.9885535240519004,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/catalogo120/buitre_risco-v1.webp",
+      "bytes": 533306,
+      "ssim_presentacion": 0.986243212851769,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/catalogo120/cabra_pizarra-v1.webp",
+      "bytes": 484816,
+      "ssim_presentacion": 0.9830584180647723,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        1024,
+        683
+      ]
+    },
+    {
+      "archivo": "images/enemigos/catalogo120/destigio_ascendido-v1.webp",
+      "bytes": 572292,
+      "ssim_presentacion": 0.9823103390631772,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/catalogo120/dragon_falla-v1.webp",
+      "bytes": 664360,
+      "ssim_presentacion": 0.9888071326192146,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/catalogo120/echidna-v1.webp",
+      "bytes": 568742,
+      "ssim_presentacion": 0.9877566251289575,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/catalogo120/escarabajo_cuarzo-v1.webp",
+      "bytes": 537832,
+      "ssim_presentacion": 0.9772320279926083,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        1024,
+        683
+      ]
+    },
+    {
+      "archivo": "images/enemigos/catalogo120/karmilla_arpia-v1.webp",
+      "bytes": 690572,
+      "ssim_presentacion": 0.9753375759829083,
+      "revisar_calidad": true,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/catalogo120/lince_cristal-v1.webp",
+      "bytes": 456996,
+      "ssim_presentacion": 0.9811191641697825,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        1024,
+        683
+      ]
+    },
+    {
+      "archivo": "images/enemigos/catalogo120/lothar-v1.webp",
+      "bytes": 670858,
+      "ssim_presentacion": 0.9720964630671943,
+      "revisar_calidad": true,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        1024,
+        683
+      ]
+    },
+    {
+      "archivo": "images/enemigos/catalogo120/morwena-v1.webp",
+      "bytes": 1014460,
+      "ssim_presentacion": 0.9808861713697021,
+      "original": [
+        1216,
+        1293
+      ],
+      "demo": [
+        963,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/catalogo120/murcielago_eco-v1.webp",
+      "bytes": 348004,
+      "ssim_presentacion": 0.9856139034930156,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        1024,
+        683
+      ]
+    },
+    {
+      "archivo": "images/enemigos/centauro_bosque1.webp",
+      "bytes": 639402,
+      "ssim_presentacion": 0.9822317790742807,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/ciclope_mutado1.webp",
+      "bytes": 848158,
+      "ssim_presentacion": 0.9868552876264642,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/cuervo-bosque-v1.webp",
+      "bytes": 561484,
+      "ssim_presentacion": 0.9801457512360647,
+      "original": [
+        1536,
+        1024
+      ],
+      "demo": [
+        1024,
+        683
+      ]
+    },
+    {
+      "archivo": "images/enemigos/destigio1.webp",
+      "bytes": 350646,
+      "ssim_presentacion": 0.9937165372209411,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/dragontino_militar1.webp",
+      "bytes": 790102,
+      "ssim_presentacion": 0.9843353974259532,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/dron_quazelia1.webp",
+      "bytes": 552152,
+      "ssim_presentacion": 0.9868856163266302,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/ent_joven1.webp",
+      "bytes": 825244,
+      "ssim_presentacion": 0.9732837677762834,
+      "revisar_calidad": true,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/espiritu_raiz1.webp",
+      "bytes": 836520,
+      "ssim_presentacion": 0.9772234036289345,
+      "revisar_calidad": true,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/goblin1.webp",
+      "bytes": 513918,
+      "ssim_presentacion": 0.98222004249766,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/goblin_arquero1.webp",
+      "bytes": 495502,
+      "ssim_presentacion": 0.9826681657604859,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/gorrak1.webp",
+      "bytes": 613546,
+      "ssim_presentacion": 0.985099508634637,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/harpia_salina1.webp",
+      "bytes": 777124,
+      "ssim_presentacion": 0.9824924302491158,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/jabali_acorazado1.webp",
+      "bytes": 666284,
+      "ssim_presentacion": 0.9901793740071948,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/karmilla1.webp",
+      "bytes": 455992,
+      "ssim_presentacion": 0.988987462259421,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/karmilla_alterada.webp",
+      "bytes": 949398,
+      "ssim_presentacion": 0.968519955844988,
+      "revisar_calidad": true,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/ladron_muelle1.webp",
+      "bytes": 531338,
+      "ssim_presentacion": 0.9911886363928678,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/loba1.webp",
+      "bytes": 167986,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/enemigos/lobo_salvaje1.webp",
+      "bytes": 635834,
+      "ssim_presentacion": 0.986352519378128,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/mago_corte1.webp",
+      "bytes": 736234,
+      "ssim_presentacion": 0.9895389622737153,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/manticora_costera1.webp",
+      "bytes": 829574,
+      "ssim_presentacion": 0.9866995942425372,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/morwena1.webp",
+      "bytes": 486902,
+      "ssim_presentacion": 0.991136294966632,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/occam1.webp",
+      "bytes": 582332,
+      "ssim_presentacion": 0.9940544254388298,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/orco_pescador1.webp",
+      "bytes": 742556,
+      "ssim_presentacion": 0.9853450754423321,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/quimera_miasma1.webp",
+      "bytes": 890596,
+      "ssim_presentacion": 0.9829949465172287,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/satiro_errante1.webp",
+      "bytes": 655972,
+      "ssim_presentacion": 0.9829444531531912,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/sectario_sombra1.webp",
+      "bytes": 723172,
+      "ssim_presentacion": 0.9828880624367871,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/sirena_errante1.webp",
+      "bytes": 751634,
+      "ssim_presentacion": 0.9797726043043099,
+      "revisar_calidad": true,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/soldado_extenia1.webp",
+      "bytes": 492502,
+      "ssim_presentacion": 0.9904816795233943,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/sombra_humana1.webp",
+      "bytes": 661174,
+      "ssim_presentacion": 0.9711737658181909,
+      "revisar_calidad": true,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/tiburon_arena_menor1.webp",
+      "bytes": 739628,
+      "ssim_presentacion": 0.9844889375976884,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/torreta_veltes1.webp",
+      "bytes": 667106,
+      "ssim_presentacion": 0.9937156727274346,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/triton_costero1.webp",
+      "bytes": 846914,
+      "ssim_presentacion": 0.9766888117984448,
+      "revisar_calidad": true,
+      "original": [
+        1122,
+        1402
+      ],
+      "demo": [
+        819,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/enemigos/troll1.webp",
+      "bytes": 865372,
+      "ssim_presentacion": 0.9847367046129607,
+      "original": [
+        1086,
+        1448
+      ],
+      "demo": [
+        768,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/escenas/puente/puente-0_hacha-v2.webp",
+      "bytes": 824304,
+      "ssim_presentacion": 0.9949377259529328,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/escenas/puente/puente-1_5_recupera-v1.webp",
+      "bytes": 895726,
+      "ssim_presentacion": 0.9957649405345623,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/escenas/puente/puente-1_arbol-v3.webp",
+      "bytes": 817942,
+      "ssim_presentacion": 0.9950085841037917,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/escenas/puente/puente-2_persecucion-v2.webp",
+      "bytes": 842736,
+      "ssim_presentacion": 0.9957233322826573,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/escenas/puente/puente-3_golpe-v2.webp",
+      "bytes": 844300,
+      "ssim_presentacion": 0.994623063656751,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/escenas/puente/puente-4_5_manos-v2.webp",
+      "bytes": 705034,
+      "ssim_presentacion": 0.9941866011166541,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/escenas/puente/puente-4_caida-v2.webp",
+      "bytes": 803746,
+      "ssim_presentacion": 0.9952388596142767,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/escenas/puente/puente-5_duelo-v2.webp",
+      "bytes": 701638,
+      "ssim_presentacion": 0.9941056257277243,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/escenas/puente/puente-previa-v2.webp",
+      "bytes": 912294,
+      "ssim_presentacion": 0.9940149886436185,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/aturdido.webp",
+      "bytes": 5148,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/bendicion.webp",
+      "bytes": 5412,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/calor.webp",
+      "bytes": 6664,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/ceguera.webp",
+      "bytes": 5956,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/claridad.webp",
+      "bytes": 6930,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/condena.webp",
+      "bytes": 4900,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/confusion.webp",
+      "bytes": 6458,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/congelado.webp",
+      "bytes": 8302,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/contragolpe.webp",
+      "bytes": 5948,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/coraza.webp",
+      "bytes": 6556,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/cubrir.webp",
+      "bytes": 6584,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/debilidad.webp",
+      "bytes": 5378,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/desorientado.webp",
+      "bytes": 4770,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/eclipse.webp",
+      "bytes": 6562,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/escudo.webp",
+      "bytes": 5480,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/fangoso.webp",
+      "bytes": 5092,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/foco.webp",
+      "bytes": 6806,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/frio.webp",
+      "bytes": 4852,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/fuerza.webp",
+      "bytes": 6262,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/incendio.webp",
+      "bytes": 7596,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/inmunidad.webp",
+      "bytes": 7348,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/maldicion.webp",
+      "bytes": 5224,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/manifest.json",
+      "bytes": 737
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/mareo.webp",
+      "bytes": 6238,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/mojado.webp",
+      "bytes": 5468,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/paralisis.webp",
+      "bytes": 5154,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/pesado.webp",
+      "bytes": 5402,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/precision.webp",
+      "bytes": 6612,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/prisa.webp",
+      "bytes": 5590,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/provocar.webp",
+      "bytes": 6220,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/quemadura.webp",
+      "bytes": 6218,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/regeneracion.webp",
+      "bytes": 6472,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/sangrado.webp",
+      "bytes": 5286,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/santuario.webp",
+      "bytes": 5346,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/silencio.webp",
+      "bytes": 4870,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/sueno.webp",
+      "bytes": 5642,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/veneno.webp",
+      "bytes": 7126,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/vuelo.webp",
+      "bytes": 5240,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/estados_iconos_20261012/vulnerable.webp",
+      "bytes": 5698,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/recursos/mochila.webp",
+      "bytes": 1421694,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/dorian-poses-v3.webp",
+      "bytes": 1465972,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/elyra-poses-v2.webp",
+      "bytes": 1639404,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/espiritu-agua-v2.webp",
+      "bytes": 1557258,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/espiritu-aire-v2.webp",
+      "bytes": 1814344,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/espiritu-aire-v3.webp",
+      "bytes": 1580716,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/espiritu-fuego-v2.webp",
+      "bytes": 1685246,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/espiritu-luz-v2.webp",
+      "bytes": 1329658,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/espiritu-tierra-v2.webp",
+      "bytes": 1661738,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/estados-v2.webp",
+      "bytes": 1757884,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/kael-concentracion-v7.webp",
+      "bytes": 1261988,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/kael-liberacion-v7.webp",
+      "bytes": 1190884,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/kael-poses-v2.webp",
+      "bytes": 1385748,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/materiales-v2.webp",
+      "bytes": 1625160,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/mira-poses-v2.webp",
+      "bytes": 1436314,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/primordial-agua-v1.webp",
+      "bytes": 600826,
+      "ssim_presentacion": 0.9862853552605548,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/rituales_20261011/primordial-aire-v1.webp",
+      "bytes": 485094,
+      "ssim_presentacion": 0.9894632694588074,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/rituales_20261011/primordial-fuego-v1.webp",
+      "bytes": 555904,
+      "ssim_presentacion": 0.9832465965349013,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/rituales_20261011/primordial-luz-v1.webp",
+      "bytes": 415218,
+      "ssim_presentacion": 0.9879000008247958,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/rituales_20261011/primordial-tierra-v1.webp",
+      "bytes": 581574,
+      "ssim_presentacion": 0.9929424608550577,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/rituales_20261011/recortes.json",
+      "bytes": 3147
+    },
+    {
+      "archivo": "images/rituales_20261011/sable-poses-v2.webp",
+      "bytes": 1548082,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/sable-recovery-v3.webp",
+      "bytes": 1287310,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/sombra-bosque-v1.webp",
+      "bytes": 687136,
+      "ssim_presentacion": 0.9980516287020424,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/rituales_20261011/sombra-continente-v1.webp",
+      "bytes": 729814,
+      "ssim_presentacion": 0.9975679181337307,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/rituales_20261011/sombra-cuevas-v1.webp",
+      "bytes": 650680,
+      "ssim_presentacion": 0.9965192989806415,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1672,
+        941
+      ]
+    },
+    {
+      "archivo": "images/rituales_20261011/sombra-kael-v1.webp",
+      "bytes": 980190,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/theron-poses-v2.webp",
+      "bytes": 1333322,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/wren-liberacion-v3.webp",
+      "bytes": 1404312,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/wren-poses-v2.webp",
+      "bytes": 1486580,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/ysolda-poses-v2.webp",
+      "bytes": 1310012,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/rituales_20261011/ysolda-poses-v3.webp",
+      "bytes": 1298620,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/aldous1.webp",
+      "bytes": 1085590,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/aldric1.webp",
+      "bytes": 1077626,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/alindras1.webp",
+      "bytes": 1375740,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/bastian-v1.webp",
+      "bytes": 1167550,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/borin-v1.webp",
+      "bytes": 1299052,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/bram_joven1.webp",
+      "bytes": 1085010,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/cedric1.webp",
+      "bytes": 1220468,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/celia-v1.webp",
+      "bytes": 1111450,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/civil_archivero-v2.webp",
+      "bytes": 1159012,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/civil_artesano-v2.webp",
+      "bytes": 1247386,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/civil_elfa-v2.webp",
+      "bytes": 1007098,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/civil_vecina-v2.webp",
+      "bytes": 1016744,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/combate/armas/kael-impacto-base-v1.webp",
+      "bytes": 409026,
+      "ssim_presentacion": 0.988891965998093,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/armas/kael-manolimpia-base-v1.webp",
+      "bytes": 423806,
+      "ssim_presentacion": 0.9897505570493412,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/armas/kael-mazas-base-v1.webp",
+      "bytes": 390998,
+      "ssim_presentacion": 0.9902016064470214,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/armas/kael-proyectil-base-v1.webp",
+      "bytes": 389664,
+      "ssim_presentacion": 0.9876438608092208,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/armas/kael-punzante-base-v1.webp",
+      "bytes": 390558,
+      "ssim_presentacion": 0.9895323521962303,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/armas/sable-impacto-base-v1.webp",
+      "bytes": 446954,
+      "ssim_presentacion": 0.9861906664305322,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/armas/sable-manolimpia-base-v1.webp",
+      "bytes": 471700,
+      "ssim_presentacion": 0.9859736203739546,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/armas/sable-mazas-base-v1.webp",
+      "bytes": 481288,
+      "ssim_presentacion": 0.9858491368141966,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/armas/sable-proyectil-base-v2.webp",
+      "bytes": 457448,
+      "ssim_presentacion": 0.9838313339545945,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/armas/sable-punzante-base-v1.webp",
+      "bytes": 423698,
+      "ssim_presentacion": 0.9869363182206397,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/dorian-ataque-v2.webp",
+      "bytes": 399826,
+      "ssim_presentacion": 0.9900369796582409,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/dorian-base-izquierda-v1.webp",
+      "bytes": 469642,
+      "ssim_presentacion": 0.9900711254627723,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/dorian-dano-v3.webp",
+      "bytes": 452652,
+      "ssim_presentacion": 0.989995647201591,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/dorian-defensa-v2.webp",
+      "bytes": 437334,
+      "ssim_presentacion": 0.9892032799589933,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/dorian-v1.webp",
+      "bytes": 418884,
+      "ssim_presentacion": 0.9902403216550659,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/elyra-ataque-v1.webp",
+      "bytes": 502538,
+      "ssim_presentacion": 0.9860859314356201,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/elyra-base-v1.webp",
+      "bytes": 501174,
+      "ssim_presentacion": 0.9852158026111716,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/elyra-dano-v1.webp",
+      "bytes": 494210,
+      "ssim_presentacion": 0.9879322487968205,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/elyra-defensa-v1.webp",
+      "bytes": 512694,
+      "ssim_presentacion": 0.9848231524233817,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/kael-ataque-v1.webp",
+      "bytes": 351536,
+      "ssim_presentacion": 0.9897056305593005,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/kael-dano-v1.webp",
+      "bytes": 368968,
+      "ssim_presentacion": 0.9918329026590537,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/kael-defensa-v1.webp",
+      "bytes": 396814,
+      "ssim_presentacion": 0.9901690126905953,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/kael-v1.webp",
+      "bytes": 380830,
+      "ssim_presentacion": 0.9906813083295063,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/mira-ataque-v1.webp",
+      "bytes": 452430,
+      "ssim_presentacion": 0.9837001394368874,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/mira-dano-v1.webp",
+      "bytes": 459688,
+      "ssim_presentacion": 0.9844758371622986,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/mira-defensa-v1.webp",
+      "bytes": 447260,
+      "ssim_presentacion": 0.9876536266171779,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/mira-v1.webp",
+      "bytes": 414602,
+      "ssim_presentacion": 0.981692213509841,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/sable-ataque-v1.webp",
+      "bytes": 412968,
+      "ssim_presentacion": 0.9874095079028573,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/sable-base-v1.webp",
+      "bytes": 409200,
+      "ssim_presentacion": 0.9875846090960269,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/sable-dano-v1.webp",
+      "bytes": 440786,
+      "ssim_presentacion": 0.9850447126338613,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/sable-defensa-v1.webp",
+      "bytes": 394400,
+      "ssim_presentacion": 0.9864469263061112,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/theron-ataque-martillo-v2.webp",
+      "bytes": 390930,
+      "ssim_presentacion": 0.9912538878557942,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/theron-base-martillo-v2.webp",
+      "bytes": 391662,
+      "ssim_presentacion": 0.989741902068688,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/theron-dano-martillo-v2.webp",
+      "bytes": 407796,
+      "ssim_presentacion": 0.9912761201485778,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/theron-defensa-martillo-v2.webp",
+      "bytes": 397060,
+      "ssim_presentacion": 0.9914266222719714,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/wren-ataque-v1.webp",
+      "bytes": 385312,
+      "ssim_presentacion": 0.9898998332120967,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/wren-base-v1.webp",
+      "bytes": 427200,
+      "ssim_presentacion": 0.9904697547286081,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/wren-dano-v1.webp",
+      "bytes": 416242,
+      "ssim_presentacion": 0.9917561556719081,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/combate/wren-defensa-v1.webp",
+      "bytes": 445758,
+      "ssim_presentacion": 0.989891447316898,
+      "original": [
+        1024,
+        1536
+      ],
+      "demo": [
+        683,
+        1024
+      ]
+    },
+    {
+      "archivo": "images/sprites/composicion_expresiones.json",
+      "bytes": 20535
+    },
+    {
+      "archivo": "images/sprites/coral1.webp",
+      "bytes": 1095776,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/destigio-asalto-v1.webp",
+      "bytes": 1153666,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/elric1.webp",
+      "bytes": 1270402,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/bram/enojado.webp",
+      "bytes": 1055556,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/bram/feliz.webp",
+      "bytes": 1055222,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/bram/neutral.webp",
+      "bytes": 1055342,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/bram/sorprendido.webp",
+      "bytes": 1055948,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/bram/triste.webp",
+      "bytes": 1055604,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/dorian/enojado.webp",
+      "bytes": 1059518,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/dorian/feliz.webp",
+      "bytes": 1059938,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/dorian/neutral.webp",
+      "bytes": 1059212,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/dorian/sorprendido.webp",
+      "bytes": 1059926,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/dorian/triste.webp",
+      "bytes": 1061378,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/elyra/enojado.webp",
+      "bytes": 1088804,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/elyra/feliz.webp",
+      "bytes": 1089648,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/elyra/neutral.webp",
+      "bytes": 1088144,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/elyra/sorprendido.webp",
+      "bytes": 1089730,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/elyra/triste.webp",
+      "bytes": 1088606,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/mira/enojado.webp",
+      "bytes": 922124,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/mira/feliz.webp",
+      "bytes": 920018,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/mira/neutral.webp",
+      "bytes": 919122,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/mira/sorprendido.webp",
+      "bytes": 921472,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/mira/triste.webp",
+      "bytes": 921086,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/sable/enojado.webp",
+      "bytes": 1191216,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/sable/feliz.webp",
+      "bytes": 1192094,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/sable/neutral.webp",
+      "bytes": 1191380,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/sable/sorprendido.webp",
+      "bytes": 1186844,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/sable/triste.webp",
+      "bytes": 1192338,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/theron/enojado.webp",
+      "bytes": 976814,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/theron/feliz.webp",
+      "bytes": 976640,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/theron/neutral.webp",
+      "bytes": 975632,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/theron/sorprendido.webp",
+      "bytes": 976804,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/theron/triste.webp",
+      "bytes": 976488,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/wren/enojado.webp",
+      "bytes": 1122776,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/wren/feliz.webp",
+      "bytes": 1124734,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/wren/neutral.webp",
+      "bytes": 1123088,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/wren/sorprendido.webp",
+      "bytes": 1124428,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_corregidas/wren/triste.webp",
+      "bytes": 1123062,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_kael/enojado.webp",
+      "bytes": 1072394,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_kael/feliz.webp",
+      "bytes": 1077854,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_kael/sorprendido.webp",
+      "bytes": 1084798,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/expresiones_kael/triste.webp",
+      "bytes": 1025214,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/forastero1.webp",
+      "bytes": 1015206,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/geras1.webp",
+      "bytes": 1169836,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/granjero1.webp",
+      "bytes": 1034922,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/greta1.webp",
+      "bytes": 1230410,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/hector_medieval.webp",
+      "bytes": 1227818,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/irene1.webp",
+      "bytes": 1048870,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/ivo1.webp",
+      "bytes": 1007684,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/karmilla_civil.webp",
+      "bytes": 1307956,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/lia1.webp",
+      "bytes": 1078708,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/lia_quazelia1.webp",
+      "bytes": 1046590,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/lothar1.webp",
+      "bytes": 1329968,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/lyanwe1.webp",
+      "bytes": 1153124,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/maese_ferro1.webp",
+      "bytes": 1124012,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/marek1.webp",
+      "bytes": 1151382,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/marta1.webp",
+      "bytes": 1112518,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/milo-orfanato-v1.webp",
+      "bytes": 1312278,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/miranda1.webp",
+      "bytes": 1140676,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/miro1.webp",
+      "bytes": 1048520,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/nadia1.webp",
+      "bytes": 1155966,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/nerea-v1.webp",
+      "bytes": 956678,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/nico-orfanato-v1.webp",
+      "bytes": 910710,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/old_nessa1.webp",
+      "bytes": 1165450,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/orin1.webp",
+      "bytes": 1244266,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/perrin1.webp",
+      "bytes": 996898,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/predicadora1.webp",
+      "bytes": 1147270,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/prota1.webp",
+      "bytes": 1052278,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/ralf1.webp",
+      "bytes": 972166,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/rebeca-v1.webp",
+      "bytes": 1045740,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/ree1.webp",
+      "bytes": 1288234,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/ren_disfraz-v1.webp",
+      "bytes": 1134074,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/ren_revelado-v1.webp",
+      "bytes": 1090810,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/ruk-civil-v1.webp",
+      "bytes": 1015972,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/sacerdote_ciudadela-v1.webp",
+      "bytes": 1090334,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/sargento_kael1.webp",
+      "bytes": 1164670,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/silvan-v1.webp",
+      "bytes": 959128,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/soldado1.webp",
+      "bytes": 931948,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/thrain1.webp",
+      "bytes": 1381244,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/tobbin1.webp",
+      "bytes": 1033620,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/tomas1.webp",
+      "bytes": 917434,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/varin1.webp",
+      "bytes": 1229310,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/sprites/ysolda1.webp",
+      "bytes": 989734,
+      "pixeles_originales": true
+    },
+    {
+      "archivo": "images/ui/flecha_e.webp",
+      "bytes": 9892,
+      "ssim_presentacion": 0.888685635199908,
+      "revisar_calidad": true,
+      "original": [
+        1254,
+        1254
+      ],
+      "demo": [
+        128,
+        128
+      ]
+    },
+    {
+      "archivo": "images/ui/flecha_n.webp",
+      "bytes": 11938,
+      "ssim_presentacion": 0.8865504644361409,
+      "revisar_calidad": true,
+      "original": [
+        1254,
+        1254
+      ],
+      "demo": [
+        128,
+        128
+      ]
+    },
+    {
+      "archivo": "images/ui/flecha_o.webp",
+      "bytes": 9822,
+      "ssim_presentacion": 0.8886856351998983,
+      "revisar_calidad": true,
+      "original": [
+        1254,
+        1254
+      ],
+      "demo": [
+        128,
+        128
+      ]
+    },
+    {
+      "archivo": "images/ui/flecha_s.webp",
+      "bytes": 11966,
+      "ssim_presentacion": 0.8865504644361328,
+      "revisar_calidad": true,
+      "original": [
+        1254,
+        1254
+      ],
+      "demo": [
+        128,
+        128
+      ]
+    },
+    {
+      "archivo": "images/bg/ciudades_20261011/nuevo_bal_1-dia-v1.webp",
+      "bytes": 426006,
+      "ssim_presentacion": 0.9788550216624736,
+      "revisar_calidad": true,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "images/bg/ciudades_20261011/nuevo_cont_principal_4-dia-v1.webp",
+      "bytes": 442414,
+      "ssim_presentacion": 0.9844164742309531,
+      "original": [
+        1672,
+        941
+      ],
+      "demo": [
+        1439,
+        810
+      ]
+    },
+    {
+      "archivo": "gui/battle_serif.ttf",
+      "bytes": 380660
+    },
+    {
+      "archivo": "gui/battle_serif.LICENSE",
+      "bytes": 3859
+    }
+  ]
+}

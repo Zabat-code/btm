@@ -1,0 +1,61 @@
+{
+  "release": "v0.1.7",
+  "id": 411548597,
+  "draft": true,
+  "archivos": [
+    {
+      "archivo": "Braviestale-demo-20261013-v017-android.apk",
+      "sha256": "f80f21fe16db9e878f267e13a123c1d7ccae0a4ecc743ea6d9e33a233ea05f2c",
+      "bytes": 459637883,
+      "digest_remoto_coincide": true
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-android.apk.sha256",
+      "sha256": "b29118eeadb9a594a1ca5439b0c9f6cdc3f8e6a1d53e165e4c876d2b2c29467b",
+      "bytes": 109,
+      "digest_remoto_coincide": true
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-linux64.tar.bz2",
+      "sha256": "2d8cc41feca2ae00f359a5f744cbe04435dec4868539fc79153e03c6400e1f66",
+      "bytes": 428095657,
+      "digest_remoto_coincide": true
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-linux64.tar.bz2.sha256",
+      "sha256": "4a9f63a12f4b050058c7c23709a181567031b6904a0f4036c9e7b39aecc74e8d",
+      "bytes": 113,
+      "digest_remoto_coincide": true
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-web.zip",
+      "sha256": "bc262826941ffcc756ba6cb68e40ffe087215e39cd6c49d64aeab590272691b0",
+      "bytes": 423778062,
+      "digest_remoto_coincide": true
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-web.zip.sha256",
+      "sha256": "65b41bb24fdee0af9b691c1d427bb372d1810c7d176b7828130951f33eb0b066",
+      "bytes": 105,
+      "digest_remoto_coincide": true
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-win.zip",
+      "sha256": "cae635eb65627cb0ca65fdd1d7370819b32fd18c256418fd428958e22278a232",
+      "bytes": 434656390,
+      "digest_remoto_coincide": true
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-win.zip.sha256",
+      "sha256": "8a60336aad9c69d6b6c30cb17fc7d2599be6c924f4006ba752a9b51d2c18e9c3",
+      "bytes": 105,
+      "digest_remoto_coincide": true
+    },
+    {
+      "archivo": "LEEME.txt",
+      "sha256": "61ec2debbd877d6c0c7936d8d21255fbe8ee415388fc1e098ed2cd253669d39d",
+      "bytes": 1054,
+      "digest_remoto_coincide": true
+    }
+  ]
+}

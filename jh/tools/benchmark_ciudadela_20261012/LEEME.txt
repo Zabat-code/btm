@@ -1,0 +1,34 @@
+BENCHMARK REPRODUCIBLE · JH Ciudadela
+
+1) Preparar copia aislada:
+python3 /home/gerardo/Desktop/btm/jh/tools/benchmark_ciudadela_20261012/preparar.py
+
+2) Ejecutar un solo proceso de prioridad baja:
+SDL_AUDIODRIVER=dummy SDL_VIDEODRIVER=x11 nice -n19 xvfb-run -a /home/gerardo/renpy-8.5.3-sdk/renpy.sh /tmp/btm-benchmark-ciudadela-20261012 run --savedir /tmp/btm-benchmark-ciudadela-saves
+CQ_PILOT=1 antes del comando limita a una ruta/DON/semilla y45 variantes.
+
+3) Analizar únicamente al terminar (estado.json completo):
+python3 /home/gerardo/Desktop/btm/jh/tools/benchmark_ciudadela_20261012/analizar.py
+
+4) Calibración de jefes, reutilizando la MISMA instantánea jugable:
+Copiar calibracion.rpy a /tmp/btm-benchmark-ciudadela-20261012/game/99_qa_calibracion.rpy.
+Añadir CQ_CALIBRATION=1 al comando del paso2; después ejecutar analizar_calibracion.py.
+Reclutamientos se asumen en esa prueba de laboratorio. No genera EXP ni afirma disponibilidad del grupo a nivel8.
+
+5) Comprobar disparador nativo:
+Copiar disparador.rpy a /tmp/btm-benchmark-ciudadela-20261012/game/99_qa_disparador.rpy.
+Añadir CQ_SMOKE=1 al comando del paso2. Ejecuta ciudadela_loop real con29 y30; intercepta únicamente inicio del asalto. Ver disparador_nativo.json.
+La pantalla nodo_screen de ese archivo sólo sirve para el smoke; retirarlo de la copia aislada antes de otra prueba de UI. No copiar arneses al game maestro.
+
+Artefactos:
+- fuentes.json: hashes de scripts de la instantánea.
+- recorridos.jsonl: ruta, misión, nivel, día, fondos, intentos y eventos de viaje.
+- combates.jsonl: asalto completo por formación/mochila/Don/semilla.
+- aislados.jsonl: Destigio al nivel del recorrido, grupo recuperado.
+- calibracion_*.jsonl: niveles controlados8/12/16.
+- RESULTADOS.txt / RESUMEN.json / CALIBRACION.txt / CALIBRACION.json / ESCALA_JEFES.png.
+
+Antes de aceptar resultados:
+comprobar completos los estados, cantidades esperadas, rastros de caídos/formaciones, presupuesto y magia fuera del asalto deshabilitada. Las revisiones previas están marcadas DESCARTADAS. No mezclarlas con ejecución final.
+
+Las animaciones/notificaciones se omiten para acelerar; se conserva daño, estados, turnos, CTB y recursos nativos. Caché de máximos sólo durante una batalla con nivel/equipo inmutables. El reloj humano de10min sigue pendiente de playtest.

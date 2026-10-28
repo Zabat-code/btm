@@ -1,0 +1,170 @@
+{
+  "calor": {
+    "es": "Reduce la defensa mágica.",
+    "en": "Reduces magic defense."
+  },
+  "quemadura": {
+    "es": "Causa daño periódico por quemadura.",
+    "en": "Deals periodic burn damage."
+  },
+  "incendio": {
+    "es": "Causa daño periódico de fuego mayor que Quemadura.",
+    "en": "Deals stronger periodic fire damage than Burn."
+  },
+  "mojado": {
+    "es": "Reduce la evasión del afectado frente a ataques físicos.",
+    "en": "Reduces the target’s evasion against physical attacks."
+  },
+  "frio": {
+    "es": "Retrasa el siguiente turno. No se suma con Pesado o Desorientado.",
+    "en": "Delays the next turn. Does not stack with Heavy or Disoriented."
+  },
+  "congelado": {
+    "es": "Impide actuar mientras el estado siga activo.",
+    "en": "Prevents actions while the condition is active."
+  },
+  "mareo": {
+    "es": "Puede hacer fallar los ataques físicos.",
+    "en": "May cause physical attacks to miss."
+  },
+  "desorientado": {
+    "es": "Retrasa el siguiente turno. No se suma con Frío o Pesado.",
+    "en": "Delays the next turn. Does not stack with Cold or Heavy."
+  },
+  "confusion": {
+    "es": "Puede gastar la acción atacando por error a otro combatiente.",
+    "en": "May spend an action attacking another combatant by mistake."
+  },
+  "pesado": {
+    "es": "Retrasa el siguiente turno. No se suma con Frío o Desorientado.",
+    "en": "Delays the next turn. Does not stack with Cold or Disoriented."
+  },
+  "aturdido": {
+    "es": "Impide actuar mientras el estado siga activo.",
+    "en": "Prevents actions while the condition is active."
+  },
+  "paralisis": {
+    "es": "Puede impedir la acción del afectado.",
+    "en": "May prevent the affected combatant from acting."
+  },
+  "vulnerable": {
+    "es": "Reduce la defensa física.",
+    "en": "Reduces physical defense."
+  },
+  "maldicion": {
+    "es": "Reduce la potencia mágica y puede persistir tras el combate.",
+    "en": "Reduces magic power and may persist after battle."
+  },
+  "eclipse": {
+    "es": "Causa daño periódico y puede persistir tras el combate.",
+    "en": "Deals periodic damage and may persist after battle."
+  },
+  "veneno": {
+    "es": "Causa daño periódico por veneno.",
+    "en": "Deals periodic poison damage."
+  },
+  "ceguera": {
+    "es": "Aumenta la probabilidad de fallar ataques físicos.",
+    "en": "Increases the chance of missing physical attacks."
+  },
+  "fangoso": {
+    "es": "Retrasa el siguiente turno por el barro.",
+    "en": "Delays the next turn because of the mud."
+  },
+  "condena": {
+    "es": "Al agotarse, causa daño basado en la vida que conserve el afectado.",
+    "en": "When the countdown expires, deals damage based on the target’s remaining health."
+  },
+  "sueno": {
+    "es": "Impide actuar mientras el estado siga activo.",
+    "en": "Prevents actions while the condition is active."
+  },
+  "sangrado": {
+    "es": "Causa daño periódico por sangrado.",
+    "en": "Deals periodic bleeding damage."
+  },
+  "debilidad": {
+    "es": "Reduce el ataque físico.",
+    "en": "Reduces physical attack."
+  },
+  "prisa": {
+    "es": "Reduce la espera hasta el próximo turno.",
+    "en": "Reduces the wait until the next turn."
+  },
+  "escudo": {
+    "es": "Reduce a la mitad el daño recibido.",
+    "en": "Halves incoming damage."
+  },
+  "coraza": {
+    "es": "Refuerza las defensas física y mágica.",
+    "en": "Raises physical and magic defense."
+  },
+  "regeneracion": {
+    "es": "Recupera salud al comenzar el turno. No reanima a un caído.",
+    "en": "Restores health at the start of the turn. Does not revive a fallen ally."
+  },
+  "fuerza": {
+    "es": "Aumenta el ataque físico.",
+    "en": "Raises physical attack."
+  },
+  "claridad": {
+    "es": "Impide recibir Confusión.",
+    "en": "Prevents Confusion from being applied."
+  },
+  "inmunidad": {
+    "es": "Bloquea la aplicación de nuevos estados negativos.",
+    "en": "Blocks new negative conditions."
+  },
+  "bendicion": {
+    "es": "Potencia la magia y las curaciones compatibles.",
+    "en": "Boosts magic and applicable healing."
+  },
+  "santuario": {
+    "es": "Reduce el daño mágico recibido.",
+    "en": "Reduces incoming magic damage."
+  },
+  "contragolpe": {
+    "es": "Estado definido, pero sin efecto activo conectado en el motor actual.",
+    "en": "Defined condition, but no active effect is connected in the current engine."
+  },
+  "vuelo": {
+    "es": "Aumenta la evasión frente a ataques físicos.",
+    "en": "Raises evasion against physical attacks."
+  },
+  "foco": {
+    "es": "Refuerza la siguiente magia ofensiva compatible.",
+    "en": "Strengthens the next applicable offensive spell."
+  },
+  "silencio": {
+    "es": "Impide las magias incompatibles con Silencio; no todos los ataques físicos.",
+    "en": "Blocks spells affected by Silence, not every physical technique."
+  },
+  "cubrir": {
+    "es": "Intercepta parte del daño directo dirigido a un aliado. No redirige el daño periódico.",
+    "en": "Intercepts part of direct damage aimed at an ally. Does not redirect periodic damage."
+  },
+  "provocar": {
+    "es": "Atrae ataques de los enemigos que responden a provocaciones.",
+    "en": "Draws attacks from enemies whose tactics respond to taunts."
+  },
+  "precision": {
+    "es": "Puede convertir ataques físicos en golpes críticos.",
+    "en": "May turn physical attacks into critical hits."
+  },
+  "invisible": {
+    "es": "Aumenta la evasión frente a ataques físicos.",
+    "en": "Raises evasion against physical attacks."
+  },
+  "runa_ataque_doble": {
+    "es": "Duplica la capacidad ofensiva física y mágica mientras dure la runa.",
+    "en": "Doubles physical and magic offensive power while the rune lasts."
+  },
+  "runa_defensa_doble": {
+    "es": "Duplica las defensas física y mágica mientras dure la runa.",
+    "en": "Doubles physical and magic defense while the rune lasts."
+  },
+  "runa_velocidad_doble": {
+    "es": "Reduce la espera entre acciones mientras dure la runa.",
+    "en": "Reduces the wait between actions while the rune lasts."
+  }
+}

@@ -1,0 +1,627 @@
+[
+  {
+    "archivo": "audio/ambience/amb_aldenbrock_day.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ambience/amb_aldenbrock_night.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ambience/amb_apothecary.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ambience/amb_forge.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ambience/amb_gray_forest.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ambience/amb_lluvia_suave-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ambience/amb_temple.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ambience/gotera_karmilla-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/ambience/aircraft_cabin-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/ambience/cavern_air-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/ambience/harbor_waves-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/ambience/mountain_wind-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/ambience/quazelia_hum-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/ambience/ship_hull-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/ballenar_port-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/battle_dragon-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/battle_miasma-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/cavern_depths-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/extenia_frontier-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/flight_horizon-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/forgotten_city-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/lumensia_wind-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/quazelia_circuits-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/rovena_tide-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/sea_voyage-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/secta_whispers-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/slevferia_veil-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/ballenar_port-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/battle_dragon-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/battle_miasma-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/cavern_depths-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/extenia_frontier-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/flight_horizon-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/forgotten_city-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/lumensia_wind-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/quazelia_circuits-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/rovena_tide-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/sea_voyage-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/secta_whispers-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/slevferia_veil-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/v2/wyndmere_bay-v2.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/music/wyndmere_bay-v1.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/ballenar_port-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/battle_dragon-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/battle_miasma-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/cavern_depths-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/extenia_frontier-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/flight_horizon-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/forgotten_city-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/lumensia_wind-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/quazelia_circuits-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/rovena_tide-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/sea_voyage-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/secta_whispers-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/slevferia_veil-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/revision/v3/wyndmere_bay-union-v3.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/aircraft_start-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/arrow_hit-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/bat_flutter-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/bow_release-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/bridge_collapse-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/bridge_crack-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/combo_impact-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/combo_link-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/defib_charge-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/defib_discharge-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/dragon_breath-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/dragon_roar-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/drain_vital-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/fist_hit-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/goblin_call-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/hatch_open-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/healing_water-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/ice_cast-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/injector_use-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/lightning_cast-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/resurrection_magic-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/ship_rope-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/spider_scuttle-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/status_confusion-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/status_haste-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/status_poison-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/status_shield-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/ampliacion_20261011/sfx/stone_impact-v1.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/music/battle_early.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/music/battle_hunt.ogg",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/axe_hit.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/axe_swing.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/critical.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/dodge.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/guard.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/mace_hit.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/mace_swing.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/spear_hit.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/spear_thrust.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/sword_hit.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/sword_swing.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/wolf_attack.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/wolf_growl.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/combat/wolf_hit.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/magic/air_cast.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/magic/earth_cast.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/magic/fire_cast.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/magic/light_heal.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/magic/shadow_cast.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/magic/water_cast.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/system/level_up.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/system/weapon_acquired.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/ui/ui_cancel.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/ui/ui_close_menu.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/ui/ui_confirm.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/ui/ui_error.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/ui/ui_move.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/ui/ui_open_menu.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/ui/ui_quest_complete.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/ui/ui_quest_update.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/ui/ui_shop_buy.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/ui/ui_shop_sell.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/world/campanas_asalto.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/world/coins.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/world/door_close.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/world/door_open.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/world/page_turn.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/world/potion_drink.wav",
+    "estado": "PASS",
+    "error": ""
+  },
+  {
+    "archivo": "audio/sfx/world/rest_sleep.wav",
+    "estado": "PASS",
+    "error": ""
+  }
+]

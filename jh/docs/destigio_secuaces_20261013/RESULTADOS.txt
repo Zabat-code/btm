@@ -1,0 +1,32 @@
+RESULTADOS · DESTIGIO NUEVAS ESCOLTAS
+3915 batallas finales aisladas; Easy fijo; grupo descansado.
+Ver METODO.txt para límites, equipo y objetos.
+
+0 objetos: 580/1305 victorias (44.4%).
+10 objetos: 713/1305 victorias (54.6%).
+30 objetos: 867/1305 victorias (66.4%).
+
+Pareja (siempre acompaña Kael) | 0 objetos | 10 objetos | 30 objetos
+Dorian + Elyra | 19.5% (17/87) | 31.0% (27/87) | 50.6% (44/87)
+Dorian + Sable | 24.1% (21/87) | 25.3% (22/87) | 32.2% (28/87)
+Dorian + Theron | 66.7% (58/87) | 74.7% (65/87) | 80.5% (70/87)
+Dorian + Wren | 41.4% (36/87) | 59.8% (52/87) | 60.9% (53/87)
+Elyra + Sable | 17.2% (15/87) | 27.6% (24/87) | 35.6% (31/87)
+Mira + Dorian | 28.7% (25/87) | 32.2% (28/87) | 49.4% (43/87)
+Mira + Elyra | 43.7% (38/87) | 63.2% (55/87) | 81.6% (71/87)
+Mira + Sable | 27.6% (24/87) | 33.3% (29/87) | 59.8% (52/87)
+Mira + Theron | 89.7% (78/87) | 86.2% (75/87) | 90.8% (79/87)
+Mira + Wren | 40.2% (35/87) | 59.8% (52/87) | 78.2% (68/87)
+Theron + Elyra | 78.2% (68/87) | 90.8% (79/87) | 90.8% (79/87)
+Theron + Sable | 48.3% (42/87) | 47.1% (41/87) | 54.0% (47/87)
+Theron + Wren | 70.1% (61/87) | 79.3% (69/87) | 95.4% (83/87)
+Wren + Elyra | 35.6% (31/87) | 54.0% (47/87) | 69.0% (60/87)
+Wren + Sable | 35.6% (31/87) | 55.2% (48/87) | 67.8% (59/87)
+
+Por recorrido:
+centrado_misiones | 0 objetos: 10.6% | 10 objetos: 15.9% | 30 objetos: 27.6%
+exploracion_frecuente | 0 objetos: 87.6% | 10 objetos: 94.9% | 30 objetos: 97.9%
+exploracion_moderada | 0 objetos: 35.2% | 10 objetos: 53.1% | 30 objetos: 73.8%
+
+Todos los registros tienen las seis escoltas pedidas; cinco órdenes distintos; sin límite de acciones alcanzado.
+Las derrotas son del bot, no prueba de imposibilidad para un jugador humano. Sable conserva su balance.

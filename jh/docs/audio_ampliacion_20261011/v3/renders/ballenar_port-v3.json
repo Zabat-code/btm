@@ -1,0 +1,226 @@
+{
+  "id": "ballenar_port",
+  "title": "Ballenar · Mercado de las mareas",
+  "version": 3,
+  "seconds": 234.78263038548752,
+  "file": "game/audio/ampliacion_20261011/music/v3/ballenar_port-v3.ogg",
+  "sha256": "d449d131e3702d83ab71500caf8d4f89f131cea1a55300b8360f1e78cb496d7a",
+  "master": "docs/audio_ampliacion_20261011/v3/masters/ballenar_port-v3.flac",
+  "master_sha256": "e88e68af01d6b58f0c2e79a0a3cb9cfc510f4d03503721c04149cf374c70955d",
+  "midi": "docs/audio_ampliacion_20261011/v3/midi/ballenar_port-v3.mid",
+  "midi_sha256": "318b664a5c8bc1c6e2e8a3c472735011442c7d8936fddb513ffe36e081923502",
+  "gain_db": 30.04,
+  "loudness": {
+    "input_i": "-19.97",
+    "input_tp": "-3.83",
+    "input_lra": "4.20",
+    "input_thresh": "-30.04",
+    "output_i": "-19.87",
+    "output_tp": "-3.50",
+    "output_lra": "4.30",
+    "output_thresh": "-29.94",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.13"
+  },
+  "frames": 10353914,
+  "loop_master": {
+    "seam_delta": 0.0006435969844460487,
+    "natural_delta_p999": 0.05049853026866913,
+    "rms_before": 0.011571536771953106,
+    "rms_after": 0.13542869687080383,
+    "no_gap_samples": true,
+    "boundary_peak": 0.4220045804977417
+  },
+  "loop_ogg": {
+    "seam_delta": 0.0009016181575134397,
+    "natural_delta_p999": 0.05088891088962555,
+    "rms_before": 0.01156560704112053,
+    "rms_after": 0.13546189665794373,
+    "no_gap_samples": true,
+    "boundary_peak": 0.41925567388534546
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 31.304353741496598,
+      "rms_dbfs": -22.48951473673572,
+      "peak": 0.5350623726844788
+    },
+    {
+      "name": "B",
+      "start": 31.304353741496598,
+      "end": 62.60868480725624,
+      "rms_dbfs": -21.757979384301507,
+      "peak": 0.6006802916526794
+    },
+    {
+      "name": "Avar",
+      "start": 62.60868480725624,
+      "end": 93.91303854875284,
+      "rms_dbfs": -21.928453386515404,
+      "peak": 0.5682706832885742
+    },
+    {
+      "name": "C",
+      "start": 93.91303854875284,
+      "end": 125.21739229024944,
+      "rms_dbfs": -24.408796071806698,
+      "peak": 0.4186080992221832
+    },
+    {
+      "name": "Bvar",
+      "start": 125.21739229024944,
+      "end": 156.52174603174603,
+      "rms_dbfs": -20.94156956454713,
+      "peak": 0.6437971591949463
+    },
+    {
+      "name": "D",
+      "start": 156.52174603174603,
+      "end": 187.82607709750567,
+      "rms_dbfs": -22.191666631921116,
+      "peak": 0.5629305243492126
+    },
+    {
+      "name": "Return",
+      "start": 187.82607709750567,
+      "end": 219.13043083900226,
+      "rms_dbfs": -21.739001760985147,
+      "peak": 0.5857511758804321
+    },
+    {
+      "name": "Link",
+      "start": 219.13043083900226,
+      "end": 234.78260770975058,
+      "rms_dbfs": -22.898932974855065,
+      "peak": 0.6225637793540955
+    }
+  ],
+  "musical_score": {
+    "id": "ballenar_port",
+    "result": "PASS musical de partitura completa",
+    "bars": 120,
+    "seconds": 234.78263999999996,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 172800
+      },
+      {
+        "track": 1,
+        "notes": 335,
+        "first_tick": 0,
+        "end_tick": 172800
+      },
+      {
+        "track": 2,
+        "notes": 672,
+        "first_tick": 0,
+        "end_tick": 172800
+      },
+      {
+        "track": 3,
+        "notes": 72,
+        "first_tick": 28800,
+        "end_tick": 172800
+      },
+      {
+        "track": 4,
+        "notes": 240,
+        "first_tick": 0,
+        "end_tick": 172800
+      },
+      {
+        "track": 5,
+        "notes": 160,
+        "first_tick": 0,
+        "end_tick": 172800
+      },
+      {
+        "track": 6,
+        "notes": 208,
+        "first_tick": 0,
+        "end_tick": 172800
+      }
+    ],
+    "notes": 1687,
+    "anchors_checked": 224,
+    "harmonic_events_checked": 1296,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 16,
+        "notes": 236,
+        "signature": "f3ec11802fd67f8bbacbe0e46881e4162f90f1864f1b56d8a8be5e9c40d8acbf"
+      },
+      {
+        "name": "B",
+        "start_bar": 17,
+        "bars": 16,
+        "notes": 236,
+        "signature": "eb9a93abbe741ac6f005484d1166cf764dacf1040cbd8323c3630eeb6ebf8a88"
+      },
+      {
+        "name": "Avar",
+        "start_bar": 33,
+        "bars": 16,
+        "notes": 240,
+        "signature": "6cf5557d9898a7ac67af47cb3dd9a03e15f5f44e6e778914940bb74faecb141c"
+      },
+      {
+        "name": "C",
+        "start_bar": 49,
+        "bars": 16,
+        "notes": 128,
+        "signature": "6df348da5cf2380326bf37ed9b2131caa3b70d34983b719ef01a2534c48d5de4"
+      },
+      {
+        "name": "Bvar",
+        "start_bar": 65,
+        "bars": 16,
+        "notes": 236,
+        "signature": "8cbd00fdc56c05ab43c30ae56d488b8414aafb28d9991a5204f1effaf58028d6"
+      },
+      {
+        "name": "D",
+        "start_bar": 81,
+        "bars": 16,
+        "notes": 240,
+        "signature": "afb94903ba80905a9d6d9ad5bc2e580f2acf709e59be54ab929631d0d6737152"
+      },
+      {
+        "name": "Return",
+        "start_bar": 97,
+        "bars": 16,
+        "notes": 256,
+        "signature": "29924267fd60a4fb8a624564424a845484ea1afe99011228c1f5bc0fd0dc4ef8"
+      },
+      {
+        "name": "Link",
+        "start_bar": 113,
+        "bars": 8,
+        "notes": 115,
+        "signature": "40edb3d8a6493724623400bce906e31e5b8ca1ecce1bd65e249d456dde22a099"
+      }
+    ],
+    "end_chord": [
+      2,
+      5,
+      9
+    ],
+    "start_chord": [
+      2,
+      7,
+      11
+    ],
+    "loop_last_melody": 65,
+    "loop_first_melody": 67
+  },
+  "culture": "Fuente: tools/historias_ciudades/nombres_regionales.json BAL: Europa costera, tradición ibérica. Guitarras y movimiento costero; no se inventa un país específico.",
+  "status": "corregida para revisión; sin integrar"
+}

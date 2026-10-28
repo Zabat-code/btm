@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "pruebas": [
+    "Nueve respuestas: valores y desaprobaciones conservados",
+    "Robo nocturno y prueba REAL: cinco ataques, Don, limpieza de HUD/grupo",
+    "Huida REAL cierra la oportunidad sin otorgar Don",
+    "Laboratorio con libro entregado: diario personal, Ysolda viva, etapa, sin repetir recompensa",
+    "Laboratorio sin libro entregado: no atribuye robo a otras rutas",
+    "Guardar/cargar REAL conserva diario, registros y etapa",
+    "Final: tres fases SIMULADAS, Holy y muertes definitivas conservadas"
+  ],
+  "combates_final_simulados": [
+    [
+      "Destigio"
+    ],
+    [
+      "Destigio · huésped quebrado"
+    ],
+    [
+      "Lucifer"
+    ]
+  ]
+}

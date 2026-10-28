@@ -1,0 +1,1 @@
+Mochila terminada y verificada. Detalles, F10 y límites: ../f10_recorrido_20261012/ENTREGA.txt. Capturas del motor real en Desktop/Braviestale-Interfaz-revision-20261012. Fuentes83_mochila_materiales,11_mochila,72_equipo_armas; fichas09_combate,13_diario_campo,80_interfaz_combate_dones. Respaldos antes/ conservados.

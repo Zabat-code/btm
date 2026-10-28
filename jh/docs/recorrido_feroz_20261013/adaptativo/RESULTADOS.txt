@@ -1,0 +1,13 @@
+PASADA CON CAMBIO DE COMPAÑEROS
+30rutas moderadas. Cambia de pareja tras derrota contra Sable.
+Preparación completa1/30:DonAire,semilla3,nivel16,día30.
+Vence Sable con Kael+Dorian+Theron al sexto intento, nivel16.
+Vence también Dragón de la Falla y Rey de los ladrones en el recorrido, sin caídos al finalizar esos combates.
+Asalto completo45variantes:15parejas×3mochilas; todas llegan a Destigio y todas pierden.
+0objetos:15/15mochilas asequibles.10y30objetos:0/15asequibles cada una; simulaciones condicionales con inventario supuesto.
+Las29rutas restantes no consiguen reclutarSable dentro de la política/plazo. No afirma imposibilidad humana.
+
+RepartoKael:inicio nivel4,+1FUE,+1VIT,+1DEF. Despuésnivelmod4:[FUE,VIT,DEF,SAB];sin puntos adicionalesINT/AGI,sin adaptar alDon. Crecimiento nativo por nivel aparte.
+Bot:prioriza cura cuando HP<max(58%HPmáximo,1.5daño_estimado). Cura puede desplazar ataques. Composición/puntos/política influyen en resultados.
+Bot usa magia,buffs disponibles, objetos y combos conocidos; no busca estrategia óptima ni explora todas las aplicaciones de debuffs/control.
+Una victoria del dragón provoca retirada viva en la narrativa, no muerte.

@@ -1,0 +1,13 @@
+REANIMACIÓN Y DECORACIÓN DE DIÁLOGOS · 12 OCTUBRE 2026
+
+Autorización del autor: aplicar lo pendiente del estimulante/desfibrilador, examen/manual/nombres y decoración igual al combate. Detalles previos ratificados: estimulante70, batería95, desfibrilador1000 en Ciudadela; diez unidades de cada consumible; Wren presta su máquina sólo en equipo y su muerte definitiva permite conservarla.
+
+JH y copia demo: 81_reanimacion_alquimia, menús y comercio. Estimulante: sin máquina,1PV. Batería: requiere máquina propia o Wren activa reclutada/contratada, recupera como poción (30%máximo,min30,sin superar máximo), máquina reutilizable. Una caída temporal de Wren permite reanimarla usando su equipo, no convierte su máquina en propiedad permanente. Reserva sola no habilita baterías. Muertes definitivas no se revierten con estos consumibles. Precios de nuevos objetos fijos, conservados descuentos de otros productos.
+
+Miranda vende estimulantes; Nessa vende ambos consumibles y máquina única. Boticas posteriores venden estimulante/batería con IDs correctos. Reanimador postdemo antiguo migra a batería; excedentes sobre10 se conservan como reserva recuperable en Nessa, no se borran. Recompensas futuras corregidas a batería. Mochila y combate muestran nombres/objetivos correctos y bloquean batería sin máquina. Auto vuelve a ataque si el objeto registrado deja de ser usable. Combo de Elyra no permite reanimaciones; no se amplía su lista positiva.
+
+Karmilla entrega/usa un estimulante inmediato: reanima con1PV aun con inventario lleno, mantiene el límite y no repite el regalo. Identificador antiguo de escena/flag conservado para guardadas. Examen mantiene10preguntas y7aciertos, sustituye respuesta y explicación; Miranda/pistas/diario/manual explican costes, disponibilidad y diferencia con pociones/sueño.
+
+Diálogos: marco de Don de Kael como en batalla; sin Don sencillo y seis minerales/paletas. Nombre del hablante conserva color individual. Fuente, opciones con marcos adaptados al texto y desplazamiento de listas largas, controles rápidos con acciones anteriores. Caja opaca con altura entera adaptativa cubre sprite inferior; nombre/cuerpo separados y reserva para controles inferiores.
+
+QA aislada: uso dentro/fuera; requisitos máquina/Wren/contrato/reserva/caída/muerte; compra única, capacidad10 y migración sin pérdida; CTB reanimado sin turno inmediato; auxilio único, examen/manual y pista real Miranda; siete variantes, mensajes largos/opciones y guardar/cargar. Lint PASS. QA inicial de opciones falló por una clase anónima exclusiva del arnés, corregida; conservado fallo-arnes-opciones.txt. Evidencia final: qa/RESULTADO.json, capturas y lint.log. No certifica balance ni partidas reales del autor. Sólo archivos autorizados; anteriores en antes/.

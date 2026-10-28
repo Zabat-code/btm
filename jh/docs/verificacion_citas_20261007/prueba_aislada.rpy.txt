@@ -1,0 +1,76 @@
+init 999 python:
+    config.developer = False
+    def qa_citas_matar(pid, eid):
+        a = crear_heroe(pid, 100, 20, 50, 5, 10, "tierra", "corte", pid=pid)
+        e = crear_enemigo_db(eid)
+        e.recibir_dano(99999, a)
+        return a, e
+    def qa_citas_batalla(heroes):
+        b = BattleState()
+        b.heroes = heroes
+        b.enemies = []
+        b.ganada = True
+        return b
+    qa_citas_dichas = []
+label _main_menu:
+    jump start
+label start:
+    python:
+        combate_actual = None
+        bajas_por_personaje.clear()
+        bajas_por_especie.clear()
+        citas_bestiario.clear()
+        frases_bajas_pendientes[:] = []
+        qa_citas_matar("prota", "goblin_ratero")
+        assert not bajas_por_personaje and not bajas_por_especie
+        bajas_por_especie["mira"] = {"goblin_ratero":19}
+        bajas_por_especie["dorian"] = {"goblin_ratero":19}
+        ma, me = qa_citas_matar("mira", "goblin_ratero")
+        me.recibir_dano(99999, ma)
+        assert bajas_por_especie["mira"]["goblin_ratero"] == 20
+        da, de = qa_citas_matar("dorian", "goblin_ratero")
+        qa_citas_matar("mira", "lobo_ceniza")
+        assert bajas_por_especie["mira"]["lobo_ceniza"] == 1
+        assert len(frases_bajas_pendientes) == 2
+        qb = qa_citas_batalla([ma,da])
+        qa_original_say = renpy.say
+        renpy.say = lambda who, what, *args, **kwargs: qa_citas_dichas.append(what)
+    call comentario_bestiario_postcombate(qb)
+    python:
+        assert len(qa_citas_dichas) == 1
+        assert citas_bestiario["goblin_ratero"]["mira"]["frase"] == "Se ve tan lindo cuando duerme."
+        assert "dorian" not in citas_bestiario["goblin_ratero"]
+        qa_citas_matar("dorian", "goblin_ratero")
+        assert bajas_por_especie["dorian"]["goblin_ratero"] == 21
+    call comentario_bestiario_postcombate(qb)
+    python:
+        assert len(qa_citas_dichas) == 2
+        assert citas_bestiario["goblin_ratero"]["dorian"]["nombre"] == "Dorian"
+        qa_citas_matar("mira", "goblin_ratero")
+        qa_citas_matar("dorian", "goblin_ratero")
+    call comentario_bestiario_postcombate(qb)
+    python:
+        assert len(qa_citas_dichas) == 2
+        qb.nonlethal = True
+        combate_actual = qb
+        before = bajas_por_especie["mira"]["goblin_ratero"]
+        qa_citas_matar("mira", "goblin_ratero")
+        assert bajas_por_especie["mira"]["goblin_ratero"] == before
+        combate_actual = None
+        frases_bajas_pendientes[:] = [("wren", "goblin_ratero")]
+        bajas_por_especie["wren"] = {"goblin_ratero":20}
+        assert tomar_comentario_bestiario(qb) is None
+        qb.nonlethal = False
+        qb.ganada = False
+        frases_bajas_pendientes[:] = [("mira", "goblin_ratero")]
+        assert tomar_comentario_bestiario(qb) is None
+        assert len(citas_de_criatura("goblin")) == 2
+        renpy.say = qa_original_say
+    $ renpy.save("qa-citas")
+    python:
+        saved = renpy.get_save_data("qa-citas")
+        assert saved["citas_bestiario"]["goblin_ratero"]["mira"]["frase"] == "Se ve tan lindo cuando duerme."
+        assert saved["bajas_por_especie"]["dorian"]["goblin_ratero"] == 22
+        with open(config.basedir + "/RESULTADO.txt", "w") as f:
+            f.write("PASS: golpe final, Kael excluido, especies separadas, umbral 20/21, una cita por victoria, sin repetición, duelos excluidos, derrota sin cita, atribución y guardado real RenPy.\n")
+    $ renpy.quit()

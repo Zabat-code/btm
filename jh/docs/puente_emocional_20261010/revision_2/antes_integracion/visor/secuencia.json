@@ -1,0 +1,252 @@
+{
+  "escenas": [
+    {
+      "atributo": "previa",
+      "numero": "Previa",
+      "nombre": "La idea de Dorian",
+      "arte": "puente-previa-v1.png"
+    },
+    {
+      "atributo": "hacha",
+      "numero": "0",
+      "nombre": "El hacha en la frente",
+      "arte": "puente-0_hacha-v1.png"
+    },
+    {
+      "atributo": "arbol",
+      "numero": "1",
+      "nombre": "La embestida",
+      "arte": "puente-1_arbol-v2.png"
+    },
+    {
+      "atributo": "recupera",
+      "numero": "1.5",
+      "nombre": "Dorian recupera el hacha",
+      "arte": "puente-1_5_recupera-v1.png"
+    },
+    {
+      "atributo": "persecucion",
+      "numero": "2",
+      "nombre": "La persecución",
+      "arte": "puente-2_persecucion-v1.png"
+    },
+    {
+      "atributo": "golpe",
+      "numero": "3",
+      "nombre": "El golpe cargado",
+      "arte": "puente-3_golpe-v1.png"
+    },
+    {
+      "atributo": "caida",
+      "numero": "4",
+      "nombre": "El puente se quiebra",
+      "arte": "puente-4_caida-v1.png"
+    },
+    {
+      "atributo": "manos",
+      "numero": "4.5",
+      "nombre": "Mira intenta alcanzarlo",
+      "arte": "puente-4_5_manos-v1.png"
+    },
+    {
+      "atributo": "duelo",
+      "numero": "5",
+      "nombre": "El bosque no les permite parar",
+      "arte": "puente-5_duelo-v1.png"
+    }
+  ],
+  "lineas": [
+    {
+      "linea": 19,
+      "escena": "previa",
+      "archivo": "puente-01-previa.png",
+      "audio": "distraccion",
+      "voz": "",
+      "texto": "El troll se desploma, pero sus dedos ya vuelven a aferrarse a la tierra. Se oyen gruñidos entre los árboles."
+    },
+    {
+      "linea": 20,
+      "escena": "previa",
+      "archivo": "puente-02-previa.png",
+      "audio": "distraccion",
+      "voz": "Mira",
+      "texto": "¡Esa bestia no se muere!"
+    },
+    {
+      "linea": 21,
+      "escena": "previa",
+      "archivo": "puente-03-previa.png",
+      "audio": "distraccion",
+      "voz": "",
+      "texto": "Dorian mira el puente. Después, a los dos. Aprieta el mango del hacha."
+    },
+    {
+      "linea": 22,
+      "escena": "previa",
+      "archivo": "puente-04-previa.png",
+      "audio": "distraccion",
+      "voz": "Dorian",
+      "texto": "Tengo un plan. Kael, agarra a Mira y crucen el puente. No se detengan."
+    },
+    {
+      "linea": 26,
+      "escena": "hacha",
+      "archivo": "puente-05-hacha.png",
+      "audio": "distraccion",
+      "voz": "",
+      "texto": "Dorian lanza el hacha. La hoja se clava en la frente del troll; la criatura vuelve la cabeza hacia él."
+    },
+    {
+      "linea": 27,
+      "escena": "hacha",
+      "archivo": "puente-06-hacha.png",
+      "audio": "distraccion",
+      "voz": "Dorian",
+      "texto": "¡Ahora!"
+    },
+    {
+      "linea": 31,
+      "escena": "arbol",
+      "archivo": "puente-07-arbol.png",
+      "audio": "distraccion",
+      "voz": "",
+      "texto": "El troll embiste. Dorian se aparta en el último instante y la criatura choca contra el tronco."
+    },
+    {
+      "linea": 32,
+      "escena": "arbol",
+      "archivo": "puente-08-arbol.png",
+      "audio": "distraccion",
+      "voz": "",
+      "texto": "El árbol cruje. Durante un segundo, el troll deja de moverse."
+    },
+    {
+      "linea": 36,
+      "escena": "recupera",
+      "archivo": "puente-09-recupera.png",
+      "audio": "distraccion",
+      "voz": "",
+      "texto": "Dorian sujeta el mango con ambas manos y arranca el hacha. Mira hacia el puente. Sus amigos ya están corriendo."
+    },
+    {
+      "linea": 40,
+      "escena": "persecucion",
+      "archivo": "puente-10-persecucion.png",
+      "audio": "distraccion",
+      "voz": "",
+      "texto": "Corre tras ellos. A su espalda, la criatura se incorpora; el golpe no la ha detenido."
+    },
+    {
+      "linea": 41,
+      "escena": "persecucion",
+      "archivo": "puente-11-persecucion.png",
+      "audio": "distraccion",
+      "voz": "",
+      "texto": "Kael va delante. Mira lo sigue, volviendo la cabeza a cada paso. Dorian se acerca. El troll también."
+    },
+    {
+      "linea": 45,
+      "escena": "golpe",
+      "archivo": "puente-12-golpe.png",
+      "audio": "distraccion",
+      "voz": "",
+      "texto": "Kael llega al extremo del puente. Mira está a unos pasos; Dorian aún no ha llegado a la mitad."
+    },
+    {
+      "linea": 46,
+      "escena": "golpe",
+      "archivo": "puente-13-golpe.png",
+      "audio": "distraccion",
+      "voz": "",
+      "texto": "El troll planta los pies y alza su maza por encima de la cabeza."
+    },
+    {
+      "linea": 47,
+      "escena": "golpe",
+      "archivo": "puente-14-golpe.png",
+      "audio": "distraccion",
+      "voz": "Mira",
+      "texto": "¡Dorian, corre!"
+    },
+    {
+      "linea": 52,
+      "escena": "caida",
+      "archivo": "puente-15-caida.png",
+      "audio": "caida",
+      "voz": "",
+      "texto": "El golpe sacude la piedra. El arco cede bajo Dorian y el troll: los dos caen entre los fragmentos del puente."
+    },
+    {
+      "linea": 57,
+      "escena": "manos",
+      "archivo": "puente-16-manos.png",
+      "audio": "duelo",
+      "voz": "Mira",
+      "texto": "¡DORIAN! ¡AGÁRRATE!"
+    },
+    {
+      "linea": 58,
+      "escena": "manos",
+      "archivo": "puente-17-manos.png",
+      "audio": "duelo",
+      "voz": "",
+      "texto": "Mira se lanza hacia su mano. Kael la sujeta antes de que el borde se desmorone bajo ella."
+    },
+    {
+      "linea": 59,
+      "escena": "manos",
+      "archivo": "puente-18-manos.png",
+      "audio": "duelo",
+      "voz": "",
+      "texto": "No alcanza sus dedos. Dorian desaparece entre el polvo y la niebla del barranco."
+    },
+    {
+      "linea": 63,
+      "escena": "duelo",
+      "archivo": "puente-19-duelo.png",
+      "audio": "duelo",
+      "voz": "Mira",
+      "texto": "Podemos bajar. Tiene que haber un camino."
+    },
+    {
+      "linea": 64,
+      "escena": "duelo",
+      "archivo": "puente-20-duelo.png",
+      "audio": "duelo",
+      "voz": "Kael",
+      "texto": "Mira..."
+    },
+    {
+      "linea": 65,
+      "escena": "duelo",
+      "archivo": "puente-21-duelo.png",
+      "audio": "duelo",
+      "voz": "",
+      "texto": "Mira no aparta la mirada del barranco. Kael intenta hablar, pero tampoco encuentra las palabras."
+    },
+    {
+      "linea": 66,
+      "escena": "duelo",
+      "archivo": "puente-22-duelo.png",
+      "audio": "duelo",
+      "voz": "",
+      "texto": "Unas ramas se mueven. Entre los árboles del Bosque Gris aparecen siluetas; unos ojos los siguen desde la niebla."
+    },
+    {
+      "linea": 67,
+      "escena": "duelo",
+      "archivo": "puente-23-duelo.png",
+      "audio": "duelo",
+      "voz": "Kael",
+      "texto": "Vienen más. Tenemos que irnos."
+    },
+    {
+      "linea": 68,
+      "escena": "duelo",
+      "archivo": "puente-24-duelo.png",
+      "audio": "duelo",
+      "voz": "",
+      "texto": "Mira no responde. Le tiembla la mano cuando por fin aprieta la suya."
+    }
+  ]
+}

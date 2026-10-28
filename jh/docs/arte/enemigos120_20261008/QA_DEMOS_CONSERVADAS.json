@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "archivos": [
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Windows/Braviestale-demo-20261007-v013-win.zip",
+      "bytes": 731913656,
+      "sha256": "33ec24f0bf4aa9172aa71744183b2848ef7e105d53c1c190f924721179890e56",
+      "conservada": true
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Linux/Braviestale-demo-20261007-v013-linux64.tar.bz2",
+      "bytes": 724079988,
+      "sha256": "4dc32ea39ef3a5174c6c762c4eaf162454d443652ea8eb2f0cc6fd64e683d8fc",
+      "conservada": true
+    }
+  ]
+}

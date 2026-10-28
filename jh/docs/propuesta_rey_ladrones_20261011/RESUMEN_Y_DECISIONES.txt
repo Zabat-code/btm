@@ -1,0 +1,49 @@
+VERSIÓN ANTERIOR PARA COMPARAR. El objetivo, misiones y desenlaces vigentes están en REVISION_2_AUTOR_20261012.txt; esta versión no debe implementarse como canon actual.
+
+PROPUESTA PARA DECIDIR · NO IMPLEMENTADA
+Rey de los ladrones / Cabaña del barranco / Ciudadela
+
+IDEA CENTRAL
+El rey quiere que su banda deje de depender del escondite y transforme su buena vida en poder estable. Promete una revolución para todos; sus compañeros esperan puestos, dinero y menos obligaciones. Puede tener afecto auténtico por los suyos y reconocer abusos reales, pero le cuesta aceptar una ciudad donde otros puedan negarse a obedecerlo.
+
+Lo atractivo: comida, protección, humor y una pertenencia que ya existe cuando llega Kael.
+Lo peligroso: la banda interpreta su comodidad como un derecho que los demás deben financiar.
+La pregunta: ¿cambiarán el reparto del poder o solamente quién disfruta de sus privilegios?
+
+SECUENCIA PROPUESTA
+Ruta existente → cabaña → anfitrión nuevo → acceso aprendido al pasadizo → convivencia de la banda → misión 1 → discusión del reparto → misión 2 → posición del jugador → cambio urbano y situación de la base.
+
+Misión 1 · La parte de cada uno
+Resolver el destino de un lote obtenido por la banda. Hay una reclamación de trabajadores con fundamento, pertenencias de terceros y gastos reales de la banda. Investigar en muelle/distrito; volver a la base y decidir entre restitución, financiar revolución, acuerdo institucional o provecho personal. El reparto cambia comida, pagos, amistades y apoyo exterior.
+
+Misión 2 · Quién manda mañana
+El rey quiere asumir el mando. Sus seguidores ya se reparten cargos. Contrastar su propuesta con voces civiles y la asamblea de sabios del monasterio; exigir compromisos o apoyar su ambición. Puede terminar con un rey que gobierna, una reforma negociada, la toma frustrada, un mando disputado o un pacto privado. Hay opción de retirarse y dejar el asunto pendiente. No se hace al rey jefe de Ciudadela por vencer a un solo enemigo.
+
+POSICIÓN / CONSECUENCIA / BASE POSIBLE
+Apoyar al rey / Poder de la banda, mejoras y privilegios / Invitación o uso compartido; cesión solo si se acuerda.
+Exigir límites / Reforma o ruptura si el rey se niega / Uso pactado, con responsabilidades.
+Frenar la toma / Restitución, retirada o actuación institucional / Incautación; acceso solo mediante acuerdo nuevo.
+Buscar ventaja propia / Pacto privado y agravios públicos sin resolver / Concesión personal que conserva un coste.
+Retirarse / Sin decisión del protagonista / Acceso según relación; resultado autónomo por definir.
+
+Estas asociaciones son posibilidades de diseño, no finales obligatorios. Gobierno y propiedad de la base se resuelven por separado.
+
+MECÁNICAS PRINCIPALES
+— Reparto finito y visible, sin conceder todo el botín a todos.
+— Confianza de la banda y respaldo civil separados.
+— Promesas registradas y comprobadas en visitas posteriores.
+— Acceso descubierto una vez, después atajo de menú.
+— Conversaciones de base con humor y tensiones, no discursos constantes.
+— Base compartida, cedida, incautada o denegada según el acuerdo.
+
+DECISIONES DEL AUTOR
+1. Nombre/imagen del rey y origen de su título.
+2. Qué reglas tiene la asamblea de sabios del monasterio, cómo se relaciona con el rey continental en Extenia y qué agravio concreto explota la banda. El gobierno local ya está confirmado.
+3. Cronología: antes del asalto, dividida por el asalto, o en un retorno.
+4. Qué alcance tendrá la victoria: toma total real, poder disputado o acuerdo.
+5. Si el rey puede aceptar límites o pierde el grupo por no ceder.
+6. Qué finales entregan uso de base y qué responsabilidades conlleva.
+
+El documento largo desarrolla estas alternativas. Número de integrantes sin fijar; seguidores ya unidos. Sin cambios a Ren, Destigio u otros arcos. La localización existente no convierte al pasadizo y los nuevos vecinos en contenido jugable.
+
+ACLARACIÓN POSTERIOR CONFIRMADA: Ciudadela es gobernada por los dirigentes del monasterio reunidos como sabios en asamblea. Uno es el jefe directo de Occam. Extenia es sede del rey del continente. Por tanto, la revolución disputa el gobierno de los sabios; una toma local no constituye automáticamente una conquista del continente. El resto de sistemas políticos y la corrección de las islas se registran en ../politica_autor_20261011/SISTEMAS_POLITICOS.txt.

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "bg_subsuelo_roca_mixta",
+    "destination": "game/images/bg/bg_subsuelo_roca_mixta-v1.png",
+    "generated_original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-71eb4d0b-db3b-4d74-b2cb-e6de51a47625.png",
+    "status": "Revisado, integrado y renderizado en Ren’Py"
+  },
+  {
+    "id": "bg_subsuelo_roca_ocre",
+    "destination": "game/images/bg/bg_subsuelo_roca_ocre-v1.png",
+    "generated_original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-12091675-fa57-4a8d-afc9-09dc683b1f1a.png",
+    "status": "Revisado, integrado y renderizado en Ren’Py"
+  },
+  {
+    "id": "bg_cueva_rocas_minera",
+    "destination": "game/images/bg/bg_cueva_rocas_minera-v1.png",
+    "generated_original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-5e586d27-1214-4b18-801f-094ae88d2316.png",
+    "status": "Revisado, integrado y renderizado en Ren’Py"
+  }
+]

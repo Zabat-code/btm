@@ -1,0 +1,1 @@
+v0.1.6 — compilación en curso. Windows/Linux/Android terminados; web y QA final pendientes. Nueva copia externa demo-v016; demo0.1.5 conservada. GitHub: autorizado nuevo release sin editar página.

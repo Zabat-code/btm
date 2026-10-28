@@ -1,0 +1,16 @@
+{
+  "modificados": [
+    "game/08_armas.rpy",
+    "game/09_combate.rpy",
+    "game/24_prueba_don_prota.rpy",
+    "game/26_templos_elementales.rpy",
+    "game/69_arcos_voces_autor.rpy",
+    "game/70_repertorio_combate.rpy",
+    "game/73_rituales_elementales.rpy",
+    "game/data/repertorio_20261011.json"
+  ],
+  "nuevos": [
+    "game/75_magia_acuerdos.rpy"
+  ],
+  "otros_archivos_previos_sin_cambios": 202
+}

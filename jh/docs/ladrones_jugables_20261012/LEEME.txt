@@ -1,0 +1,5 @@
+GREMIO DE LADRONES JUGABLE · JH
+
+Leer ENTREGA.txt para probar desde F10 o seguir la ruta normal tras Ren. VERIFICACION.json distingue pruebas reales, combates abreviados y balance pendiente. Copias anteriores en antes/, manifestadas en RESPALDO.json. Archivo principal nuevo: game/77_gremio_ladrones.rpy. No se publicaron ni reconstruyeron demos.
+
+Cierre del autor: trabajo terminado por ahora. Punto de continuidad en CIERRE_Y_CONTINUIDAD.txt; esperar nuevas instrucciones.

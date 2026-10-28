@@ -1,0 +1,79 @@
+RECORRIDO CON BALANCE FEROZ · RESULTADOS
+Fácil desactivado; Chispa sin Calor; escoltas originales, encuentros animales modificados.
+Ver METODO.txt y CAMBIOS.txt.
+
+Rutas: 90. Preparación completa: 0. Asaltos completos simulados: 0.
+Bloqueos de la estrategia del bot: {'sable': 90}.
+No se fuerza el reclutamiento ni se declara imposible para humanos.
+
+LABORATORIO: perfiles anteriores de niveles13–25; no son niveles certificados con las reglas nuevas.
+11745batallas independientes del recorrido actual, grupo descansado, mochilas asumidas.
+
+Dragón de la Falla
+Objetos0 | 10 | 30: 1305/1305 (100.0%) | 1305/1305 (100.0%) | 1305/1305 (100.0%)
+Pareja (siempre Kael) | 0objetos | 10objetos | 30objetos
+Dorian + Elyra | 100.0% | 100.0% | 100.0%
+Dorian + Sable | 100.0% | 100.0% | 100.0%
+Dorian + Theron | 100.0% | 100.0% | 100.0%
+Dorian + Wren | 100.0% | 100.0% | 100.0%
+Elyra + Sable | 100.0% | 100.0% | 100.0%
+Mira + Dorian | 100.0% | 100.0% | 100.0%
+Mira + Elyra | 100.0% | 100.0% | 100.0%
+Mira + Sable | 100.0% | 100.0% | 100.0%
+Mira + Theron | 100.0% | 100.0% | 100.0%
+Mira + Wren | 100.0% | 100.0% | 100.0%
+Theron + Elyra | 100.0% | 100.0% | 100.0%
+Theron + Sable | 100.0% | 100.0% | 100.0%
+Theron + Wren | 100.0% | 100.0% | 100.0%
+Wren + Elyra | 100.0% | 100.0% | 100.0%
+Wren + Sable | 100.0% | 100.0% | 100.0%
+Cortes por2000acciones: 0
+
+Rey de los ladrones
+Objetos0 | 10 | 30: 1305/1305 (100.0%) | 1305/1305 (100.0%) | 1305/1305 (100.0%)
+Pareja (siempre Kael) | 0objetos | 10objetos | 30objetos
+Dorian + Elyra | 100.0% | 100.0% | 100.0%
+Dorian + Sable | 100.0% | 100.0% | 100.0%
+Dorian + Theron | 100.0% | 100.0% | 100.0%
+Dorian + Wren | 100.0% | 100.0% | 100.0%
+Elyra + Sable | 100.0% | 100.0% | 100.0%
+Mira + Dorian | 100.0% | 100.0% | 100.0%
+Mira + Elyra | 100.0% | 100.0% | 100.0%
+Mira + Sable | 100.0% | 100.0% | 100.0%
+Mira + Theron | 100.0% | 100.0% | 100.0%
+Mira + Wren | 100.0% | 100.0% | 100.0%
+Theron + Elyra | 100.0% | 100.0% | 100.0%
+Theron + Sable | 100.0% | 100.0% | 100.0%
+Theron + Wren | 100.0% | 100.0% | 100.0%
+Wren + Elyra | 100.0% | 100.0% | 100.0%
+Wren + Sable | 100.0% | 100.0% | 100.0%
+Cortes por2000acciones: 0
+
+Destigio
+Objetos0 | 10 | 30: 329/1305 (25.2%) | 455/1305 (34.9%) | 617/1305 (47.3%)
+Pareja (siempre Kael) | 0objetos | 10objetos | 30objetos
+Dorian + Elyra | 2.3% | 14.9% | 36.8%
+Dorian + Sable | 2.3% | 3.4% | 14.9%
+Dorian + Theron | 44.8% | 52.9% | 67.8%
+Dorian + Wren | 20.7% | 27.6% | 35.6%
+Elyra + Sable | 0.0% | 9.2% | 26.4%
+Mira + Dorian | 10.3% | 14.9% | 26.4%
+Mira + Elyra | 23.0% | 41.4% | 63.2%
+Mira + Sable | 0.0% | 21.8% | 29.9%
+Mira + Theron | 67.8% | 74.7% | 77.0%
+Mira + Wren | 32.2% | 37.9% | 55.2%
+Theron + Elyra | 57.5% | 74.7% | 75.9%
+Theron + Sable | 26.4% | 27.6% | 37.9%
+Theron + Wren | 57.5% | 60.9% | 81.6%
+Wren + Elyra | 17.2% | 29.9% | 41.4%
+Wren + Sable | 16.1% | 31.0% | 39.1%
+Cortes por2000acciones: 0
+
+Encuentros del recorrido con derrota completa (enemigos exactos):
+
+Derrotas estrictamente aleatorias: {}
+Estos conteos incluyen rutas correlacionadas/reintentos y algunos combates de encargos.
+El dragón se vence en combate, pero se retira vivo en la historia. Rey incluye2imitadores.
+Los porcentajes describen esta política del bot y niveles dados; no prueban balance universal.
+
+PASADA SUPLEMENTARIA:1/30rutas completa preparación usando cambio de compañeros. KaelAire+Dorian+Theron vencenSable nivel16. Esa ruta vence dragón y rey. Sus45asaltos llegan aDestigio y pierden allí. Ver adaptativo/RESULTADOS.txt.

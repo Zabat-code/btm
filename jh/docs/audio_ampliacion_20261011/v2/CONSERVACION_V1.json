@@ -1,0 +1,207 @@
+[
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/tools/audio_ampliacion_20261011/efectos.py",
+    "copia": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/efectos-v1.py",
+    "sha256": "8418a9eccead5f5b971661072e2e35d3518ca1953dc3e61c369c9ad645bc6aaf"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/tools/audio_ampliacion_20261011/auditar.py",
+    "copia": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/auditar-v1.py",
+    "sha256": "389f5b192872c995cfcfcece5f4a20495deb49bc904ebdc52fde63fdd7ad6cb1"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/tools/audio_ampliacion_20261011/entregar.py",
+    "copia": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/entregar-v1.py",
+    "sha256": "58abfb58b40427ad4ddb92ce8213321e67577c1ee75ee4afa8978ab7ef5effb3"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/tools/audio_ampliacion_20261011/renderizar.py",
+    "copia": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/renderizar-v1.py",
+    "sha256": "d74b6c5e95e60d9b8e17fe69772e74657cdafa0f3b5cf3d525e8f0068919f722"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/tools/audio_ampliacion_20261011/componer.py",
+    "copia": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/componer-v1.py",
+    "sha256": "39c5ee86958df20ec5a3a010711fd0f2114651653ad273da81f0c9c678fefc26"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/tools/audio_ampliacion_20261011/diagnosticar_pulso.py",
+    "copia": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/diagnosticar_pulso-v1.py",
+    "sha256": "b030bb97cb991d67a8870d8a4eff773d03b1e1afa27fee4bf9dda921255fa179"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/tools/audio_ampliacion_20261011/specs.py",
+    "copia": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/specs-v1.py",
+    "sha256": "198bcd6078436dabfd144c4e0a1a77cf9a3d7d33c31ca611eee37b586e65a106"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/PARTITURAS.json",
+    "copia": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/PARTITURAS.json",
+    "sha256": "a32c0f99b5efde47c2a67c51730ef48e2ae15f69c8ef836688e4395f1cfea189"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/RENDERES.json",
+    "copia": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/RENDERES.json",
+    "sha256": "e5a977fffeb99ca9d86731778439b3980b1c099c19f0271afbb03f20b0336c28"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/MANIFIESTO.json",
+    "copia": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/MANIFIESTO.json",
+    "sha256": "1e889092c3a3a9ffea4ad074cc9d57ed0f0eb36ba3445c783155b5936fb83394"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/VERIFICACION.json",
+    "copia": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/VERIFICACION.json",
+    "sha256": "ac62e801ba1c54612f554f6f6047dc5bd6da6af26206a1d662331dc1173d2864"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/ENTREGA.txt",
+    "copia": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/ENTREGA.txt",
+    "sha256": "2fd7b2c54cdda7ebb6097d4b9f3f8180cb35de75a89694823254c6492bc2d023"
+  },
+  {
+    "original": "/home/gerardo/Desktop/Braviestale-Audio-revision-20261011/index.html",
+    "copia": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/index.html",
+    "sha256": "ce7d7ae23e1b206395a050c706d75c3f301bb6c4177c28b473aa8ba9f1fee3f3"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/ballenar_port-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "60a61c959ac4e1bcc67f98f2402af14ab56abf42d8783c029ffc2178b2616321"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/battle_dragon-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "76539a3d1e04e12a75d80701cb5d9ee1cafd1579ee238c5907bfd1085e6d5c93"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/battle_miasma-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "b98c510e36348271c575ed08ab8d3566cb12f44578502b8b21a60be97087f009"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/cavern_depths-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "53f0d176670d4d55b2b374f6eabbd0ad6b6930ac1e260ea1011996295ec7f965"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/extenia_frontier-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "19d27cdba965fa76d91343707723795239acd5c68af23a54076302cd4333c1af"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/flight_horizon-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "9a0b68b27cce8f196b59cd658961a328e2d551c4fc32a9df678e05f2c12f561b"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/forgotten_city-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "aed6551f63078bbe3928c73f13c3cb11d9bc8665f1be87b1fcdd6d59057563c8"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/lumensia_wind-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "6ca27dadb17be57adafc481b3f034e6af77c55bb496504a069c45fdba110e48b"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/quazelia_circuits-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "2f1904ee691ba9ec8b8a98e8399ef4f8d4ae7ee2fce27f286d9cd16c7856a727"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/rovena_tide-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "9bc592289423ec8957d796799cae41d9fb38ad6c9d5e2122cca8c98a6299e748"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/sea_voyage-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "aad28453f4306fc4f46daa0c384106a39802443f3493c01e540ba278977c6bfb"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/secta_whispers-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "64cbf05a3698c7ecbcba214b7d2fd1c4e42ded04ba99465ab01625a90f46910b"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/slevferia_veil-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "d15eeb6cc6f0deb4e1bfa30b0f4b4bdb69ee8a215005123859a605c34667984a"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/wyndmere_bay-v1.mid",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "c0bc1f60fa866991d7f8da124146b2c22238c252ca68bbd683b09f6b03a925d7"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/ballenar_port-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "96ec39eabc565c9325a6279cab28f754660b802e1236ffd612c5ba1729e5b02c"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/battle_dragon-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "2de7f9f3b96732227849d2693a062d51cb5470eda60a10e28653c137d697932f"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/battle_miasma-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "bfc050e86b1867550474c4bdcf6512a7da8274b057b59764761c66d045ea8ca2"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/cavern_depths-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "4cd6050e7d8f6dfdc224bcd227b7d32a2ac2352b3763c227b1252adb6dda959f"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/extenia_frontier-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "d881810d7bc9c136b3d9c001598466431b398275f2eb75d78edd51c8c014da1f"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/flight_horizon-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "206db853ecfee3baead6d27aec21da76d54e11f078c1dc4e290bbb6ef32851a1"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/forgotten_city-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "020937e3c21b1fb4f5ab250de294df981e8337df5fcb7b7fd14cc803ef3f2dd6"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/lumensia_wind-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "32de22cfbf3ab9db069e1b7aa91d461d2ad0ac50de8591b97723e1994b1422f9"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/quazelia_circuits-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "084b91a6d65dba43241c833fefd25d0efe5cc30920db62b9bcd4e8620caca4c9"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/rovena_tide-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "3e7066441fcaa1f7e8ddd905b07188d4bdd7646795d8fe0a5d904c2dfe5a892c"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/sea_voyage-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "a3d6019a1f4ea30fedfef1c0581601acef30ef0a0a518ed5ec548831fd900cad"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/secta_whispers-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "7c1c3ff233a14c4a1211040dd276075168077e198b0e099d53e90f36784ec8fc"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/slevferia_veil-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "a3bca747e50892a26801c7b2213e872dcecff3e9a8490806120b4b11cd7c6919"
+  },
+  {
+    "original": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/wyndmere_bay-v1.ogg",
+    "conservacion": "se mantiene con sufijo v1 y ruta original",
+    "sha256": "9fe7920332e608facd88183edc12056017557f14f2d4a8fa5a3cbb67463cc93e"
+  }
+]

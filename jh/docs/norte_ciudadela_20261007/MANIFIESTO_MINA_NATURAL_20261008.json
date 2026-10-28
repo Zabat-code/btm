@@ -1,0 +1,27 @@
+[
+  {
+    "archivo": "game/60_bosque_costa_mina.rpy",
+    "sha256": "6c27d04df11fc7b84b3eb6ac624634c384435a1138cf61bb3b4d8f5d0db5e78c",
+    "bytes": 8942
+  },
+  {
+    "archivo": "game/31_ciudadela_dialogos.rpy",
+    "sha256": "a7aa446f2da0e1bc5141436979789ab17b67cd854464013e7bcf37528ee8b9ca",
+    "bytes": 54279
+  },
+  {
+    "archivo": "game/images/bg/bg_subsuelo_roca_mixta-v1.png",
+    "sha256": "976da4075d311ab0b58792cea125a1d0ded8cf68306ec24fef5321a747caab6a",
+    "bytes": 2923123
+  },
+  {
+    "archivo": "game/images/bg/bg_subsuelo_roca_ocre-v1.png",
+    "sha256": "4cba2ce474f4d5b24887f289db9e8bd0f00d9a46b8998db3ed4701dff7e2ed4a",
+    "bytes": 2947467
+  },
+  {
+    "archivo": "game/images/bg/bg_cueva_rocas_minera-v1.png",
+    "sha256": "18f22f3caf5706d938544ab472afefe6dcecfd128edd43b1e7f3816d42840360",
+    "bytes": 2722316
+  }
+]

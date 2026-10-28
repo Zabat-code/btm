@@ -1,0 +1,13 @@
+DESTIGIO — Investigación narrativa del 11 octubre 2026
+
+Primera parte solicitada por el autor: investigar villanos de Persona, Final Fantasy y Chrono para construir la voz de Destigio.
+
+EVOLUCION_AUTOR.txt: aclaración posterior del autor; fuente activa para las fases de Destigio, alimentación, aprendizaje, refinamiento, objetivo de recuperar poder y afabilidad con Morwena/Karmilla.
+VOZ_Y_CRITICA.txt: definición del autor, lectura crítica, mejores referencias, reglas propuestas, frases originales y auditoría de guion existente.
+CATALOGO.txt: 48 fichas breves con fuentes, qué tomar y qué descartar. Incluye FF I–XVI y algunas secuelas/expansiones, Persona1–5/Royal/Strikers y Chrono Trigger/Cross/Radical Dreamers. Selección de principales y científicos secundarios pertinentes, no todos los jefes, derivados ni expansiones MMO.
+catalogo.json: el mismo material para reutilizarlo.
+integridad_antes.json / verificacion.json: comprobación de que esta investigación no cambia scripts ni datos de juego.
+
+La definición de Gerardo tiene autoridad para Destigio. Las similitudes, criterios y frases son propuestas nuestras, no canon externo ni nuevo guion de JH implementado. Resúmenes breves de fuentes comunitarias, con referencias a los juegos; no se presentan como citas oficiales ni lectura completa de todos sus guiones.
+
+Fuentes comunitarias consultadas: Final Fantasy Wiki, Megami Tensei Wiki, FFXIV Online Wiki, Chrono Wiki y resultados indexados de páginas que bloquearon su apertura. Se descartaron fanfics/mods, wikis con una falsa trilogía de Persona2 y explicaciones que mezclan variantes sin señalarlo. El guion de JH y su wiki local se leyeron directamente.

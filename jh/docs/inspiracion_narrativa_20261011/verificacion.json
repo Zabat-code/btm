@@ -1,0 +1,26 @@
+{
+  "fecha": "2026-10-11",
+  "archivos_protegidos_comparados": 215,
+  "archivos_protegidos_cambiados_o_ausentes": [],
+  "enlaces_locales_rotos": [],
+  "errores_datos": [],
+  "fichas_ff": 342,
+  "fichas_undertale": 77,
+  "entradas_breves_undertale": 69,
+  "inventario_habitantes": 166,
+  "ampliaciones_existentes": 28,
+  "complementos_cantera": 6,
+  "candidatos_nuevos": 7,
+  "propuestas_totales": 41,
+  "regiones_propuestas": {
+    "BAL": 4,
+    "ROV": 4,
+    "WYN": 4,
+    "LUM": 4,
+    "SLV": 4,
+    "EXT": 4,
+    "QAZ": 4
+  },
+  "documentos_markdown": 20,
+  "alcance": "Documentación nueva; sin integración ni cambios a canon."
+}

@@ -1,0 +1,3 @@
+PASS: prota seis armas, cuatro estados, alias y guardia
+PASS: sable seis armas, cuatro estados, alias y guardia
+PASS: duelo narrativo intacto, otros compañeros y equipo sin cambios

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Braviestale · Kael y Sable · armas y poses</title><link rel="stylesheet" href="/mapa-borrador/revision.css?v=0e2463c6feaf"></head>
+<body data-page="combate">
+<header class="top"><div class="eyebrow">Braviestale · JH · revisión local</div>
+<div class="headline"><h1>Kael y Sable · armas y poses</h1><span id="resumen" class="count"></span></div>
+<p class="intro">Compara las poses de combate y las cinco familias de armas. Kael a mano limpia usa guantes de cuero; Sable usa guanteletes metálicos.</p><nav class="tabs" aria-label="Visores de Braviestale"><a href="/mapa-borrador/">Mapas y fondos</a><a href="/mapa-borrador/enemigos/">Enemigos</a><a href="/mapa-borrador/npc/">Personajes y NPC</a><a href="/mapa-borrador/combate/" aria-current="page">Kael y Sable</a></nav></header>
+
+<main class="gallery-main"><div class="gallery-controls">
+  <label>Buscar<input id="busqueda" type="search" placeholder="Nombre o descripción…"></label>
+  <label>Región o grupo<select id="filtro-grupo"><option value="">Todos</option></select></label>
+  <label id="tipo-recurso-campo">Imagen<select id="tipo-recurso"><option value="sprite">Sprite de combate</option><option value="boceto">Boceto del bestiario</option></select></label>
+  <label id="tipo-combate-campo">Mostrar<select id="tipo-combate"><option value="">Armas y poses</option><option value="Armas">Variantes de armas</option><option value="Poses">Poses originales</option></select></label>
+  <label>Disponibilidad<select id="filtro-estado"><option value="">Todos los dibujos</option><option value="disponible">Con imagen</option></select></label>
+  <label>Fondo<select id="filtro-fondo"><option value="claro">Claro</option><option value="oscuro">Oscuro</option><option value="cuadricula">Cuadrícula</option></select></label>
+</div><p id="contador-resultados" class="meta" aria-live="polite"></p>
+<div id="galeria" class="gallery-grid" data-fondo="claro"></div><p id="galeria-vacia" class="empty" hidden>No hay imágenes que coincidan con estos filtros.</p>
+<nav class="pagination" aria-label="Páginas de imágenes"><button id="pagina-anterior" type="button">← Anterior</button><span id="paginacion-contador"></span><button id="pagina-siguiente" type="button">Siguiente →</button></nav></main>
+<footer class="footer">Pulsa una imagen para ampliarla. En el visor, ← y → recorren las imágenes y Esc cierra. Los originales del juego se conservan.</footer>
+
+    <dialog id="ampliacion" aria-labelledby="dialogo-titulo">
+      <div class="dialog-heading"><h2 id="dialogo-titulo"></h2><button id="cerrar-dialogo" type="button">Cerrar · Esc</button></div>
+      <div class="dialog-layout">
+        <div id="dialogo-imagen" class="dialog-art" data-fondo="claro"></div>
+        <aside class="dialog-aside">
+          <p id="dialogo-grupo" class="eyebrow"></p><p id="dialogo-nota"></p>
+          <label for="dialogo-variantes">Versión de la imagen</label><select id="dialogo-variantes"></select>
+          <label for="fondo-transparencia">Fondo del visor</label><select id="fondo-transparencia"><option value="claro">Claro</option><option value="oscuro">Oscuro</option><option value="cuadricula">Cuadrícula · transparencia</option></select>
+          <p id="dialogo-estado" class="badge"></p><p id="dialogo-tamano" class="meta"></p>
+          <div class="dialog-nav"><button id="dialogo-anterior" type="button" aria-label="Imagen anterior">←</button><span id="dialogo-contador"></span><button id="dialogo-siguiente" type="button" aria-label="Imagen siguiente">→</button></div>
+          <p><a id="dialogo-original" target="_blank" rel="noopener">Abrir imagen original</a></p><p id="dialogo-archivo" class="file"></p>
+        </aside>
+      </div>
+    </dialog>
+<script src="/mapa-borrador/revision-datos.js?v=c9ff71d136a9"></script><script src="/mapa-borrador/revision.js?v=3e16f97a98a6"></script></body></html>

@@ -1,0 +1,27 @@
+﻿Ren'Py 8.5.3.26051504 lint report, generated at: Tue Oct 13 05:28:17 2026
+
+game/86_companeros_caidos_visibilidad.rpy:2 The init priority (1000) is not in the -999 to 999 range.
+
+game/87_pruebas_dones_independientes.rpy:2 The init priority (1005) is not in the -999 to 999 range.
+
+
+Obsolete Image Manipulators:
+
+game/84_poses_armas_escala.rpy:
+    * line    28 im.Crop
+    * line    28 im.Crop
+    * line    28 im.Crop
+    * line    28 im.Crop
+    * and 29 more.
+
+
+Statistics:
+
+The game contains 3,238 dialogue blocks, containing 39,231 words and 229,022
+characters, for an average of 12.1 words and 71 characters per block.
+
+The game contains 163 menus, 289 images, and 124 screens.
+
+
+Lint is not a substitute for thorough testing. Remember to update Ren'Py
+before releasing. New releases fix bugs and improve compatibility.

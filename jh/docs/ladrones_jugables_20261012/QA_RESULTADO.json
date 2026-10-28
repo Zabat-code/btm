@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "pruebas": [
+    "Cabaña cerrada antes de completar Ren",
+    "Entrada automática, descanso, una franja y rehén excluido de party/NPC/reclutamiento",
+    "Elyra: rescate por diálogo, intercambio, huida, partida tras un día y casa sin barco",
+    "Sable: espera nocturna y jefe opcional tras intercambio",
+    "Theron: humo y evacuación por diálogos, sin minijuego",
+    "Wren: runa rota, liberación antes del jefe obligatorio",
+    "Mira: vigilancia nocturna y clave, liberación antes del jefe",
+    "Dorian: retirada y reintento; tres batallas de tres más rey y dos imitadores",
+    "Tres acompañantes: uno retenido y dos fuera; guardar/cargar REAL conserva rehén y elección",
+    "Plazo: ocho franjas siguen abiertas, nueve liberan al rehén y activan piratas",
+    "Asalto libera antes de construir roster de rescates",
+    "Sin misión, piratas igualmente; tres apariciones, sin repetir en un mismo viaje",
+    "Reunión en casa obtenida, una vez, sin resucitar a Ysolda/Gorrak",
+    "RECORRIDO UI REAL: entrada automática, caminos normales, NPC en plaza/biblioteca/cabaña e intercambio",
+    "Guardada posterior al asalto sin visitar cabaña activa piratas y conserva otras misiones",
+    "IA REAL: tres acciones de invisibilidad, stats iguales/PV normales, dos tiradas 50/25/25 y revelación de imitador",
+    "Combate REAL de rey/imitadores, HUD y salida; asistencia para comprobar flujo, no balance",
+    "F10: entrada a prueba completa con selección de plan y restauración de flags, grupo y nivel al terminar"
+  ],
+  "daga_3000_golpes": {
+    "ninguno": 1513,
+    "veneno": 731,
+    "sangrado": 756
+  }
+}

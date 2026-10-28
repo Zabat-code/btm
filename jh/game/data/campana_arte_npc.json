@@ -1,0 +1,341 @@
+{
+  "version": 1,
+  "personajes": {
+    "p": {
+      "file": "game/02_personajes.rpy",
+      "line": 8
+    },
+    "mira": {
+      "file": "game/02_personajes.rpy",
+      "line": 9
+    },
+    "irene": {
+      "file": "game/02_personajes.rpy",
+      "line": 10
+    },
+    "dorian": {
+      "file": "game/02_personajes.rpy",
+      "line": 12
+    },
+    "theron": {
+      "file": "game/02_personajes.rpy",
+      "line": 13
+    },
+    "wren": {
+      "file": "game/02_personajes.rpy",
+      "line": 14
+    },
+    "elyra": {
+      "file": "game/02_personajes.rpy",
+      "line": 15
+    },
+    "sable": {
+      "file": "game/02_personajes.rpy",
+      "line": 16
+    },
+    "gorrak": {
+      "file": "game/02_personajes.rpy",
+      "line": 17
+    },
+    "karmilla": {
+      "file": "game/02_personajes.rpy",
+      "line": 20
+    },
+    "morwena": {
+      "file": "game/02_personajes.rpy",
+      "line": 21
+    },
+    "destigio": {
+      "file": "game/02_personajes.rpy",
+      "line": 22
+    },
+    "occam": {
+      "file": "game/02_personajes.rpy",
+      "line": 23
+    },
+    "veltes": {
+      "file": "game/02_personajes.rpy",
+      "line": 24
+    },
+    "bram": {
+      "file": "game/02_personajes.rpy",
+      "line": 27
+    },
+    "ysolda": {
+      "file": "game/02_personajes.rpy",
+      "line": 28
+    },
+    "hector": {
+      "file": "game/02_personajes.rpy",
+      "line": 29
+    },
+    "tomas": {
+      "file": "game/02_personajes.rpy",
+      "line": 30
+    },
+    "aldric": {
+      "file": "game/02_personajes.rpy",
+      "line": 31
+    },
+    "perrin": {
+      "file": "game/02_personajes.rpy",
+      "line": 32
+    },
+    "lia": {
+      "file": "game/02_personajes.rpy",
+      "line": 33
+    },
+    "miranda": {
+      "file": "game/02_personajes.rpy",
+      "line": 34
+    },
+    "greta": {
+      "file": "game/02_personajes.rpy",
+      "line": 35
+    },
+    "elric": {
+      "file": "game/02_personajes.rpy",
+      "line": 36
+    },
+    "granjero": {
+      "file": "game/02_personajes.rpy",
+      "line": 37
+    },
+    "soldado": {
+      "file": "game/02_personajes.rpy",
+      "line": 38
+    },
+    "nadia": {
+      "file": "game/02_personajes.rpy",
+      "line": 39
+    },
+    "forastero": {
+      "file": "game/02_personajes.rpy",
+      "line": 40
+    },
+    "loba": {
+      "file": "game/02_personajes.rpy",
+      "line": 41
+    },
+    "thrain": {
+      "file": "game/02_personajes.rpy",
+      "line": 44
+    },
+    "lyanwe": {
+      "file": "game/02_personajes.rpy",
+      "line": 45
+    },
+    "old_nessa": {
+      "file": "game/02_personajes.rpy",
+      "line": 46
+    },
+    "tobbin": {
+      "file": "game/02_personajes.rpy",
+      "line": 47
+    },
+    "marta": {
+      "file": "game/02_personajes.rpy",
+      "line": 48
+    },
+    "ralf": {
+      "file": "game/02_personajes.rpy",
+      "line": 49
+    },
+    "thomas": {
+      "file": "game/02_personajes.rpy",
+      "line": 50
+    },
+    "alindras": {
+      "file": "game/02_personajes.rpy",
+      "line": 51
+    },
+    "aldous": {
+      "file": "game/02_personajes.rpy",
+      "line": 54
+    },
+    "coral": {
+      "file": "game/02_personajes.rpy",
+      "line": 55
+    },
+    "miro": {
+      "file": "game/02_personajes.rpy",
+      "line": 56
+    },
+    "predicadora": {
+      "file": "game/02_personajes.rpy",
+      "line": 57
+    },
+    "maese_ferro": {
+      "file": "game/02_personajes.rpy",
+      "line": 58
+    },
+    "marek": {
+      "file": "game/02_personajes.rpy",
+      "line": 59
+    },
+    "orin": {
+      "file": "game/02_personajes.rpy",
+      "line": 60
+    },
+    "geras": {
+      "file": "game/02_personajes.rpy",
+      "line": 61
+    },
+    "varin": {
+      "file": "game/02_personajes.rpy",
+      "line": 64
+    },
+    "sargento_kael": {
+      "file": "game/02_personajes.rpy",
+      "line": 65
+    },
+    "lothar": {
+      "file": "game/02_personajes.rpy",
+      "line": 66
+    },
+    "cedric": {
+      "file": "game/02_personajes.rpy",
+      "line": 67
+    },
+    "ree": {
+      "file": "game/02_personajes.rpy",
+      "line": 68
+    },
+    "ivo": {
+      "file": "game/02_personajes.rpy",
+      "line": 69
+    },
+    "lia_quazelia": {
+      "file": "game/02_personajes.rpy",
+      "line": 70
+    },
+    "jefe_ballenar": {
+      "file": "game/66_campana_historia.rpy",
+      "line": 2
+    },
+    "enlace_quazelia": {
+      "file": "game/66_campana_historia.rpy",
+      "line": 3
+    },
+    "sacerdote_ciudadela": {
+      "file": "game/31_ciudadela_dialogos.rpy",
+      "line": 9
+    },
+    "mercader_escolta": {
+      "file": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "line": 3
+    },
+    "viuda_marina": {
+      "file": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "line": 4
+    },
+    "aprendiz_sacerdote": {
+      "file": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "line": 5
+    },
+    "guardia_puerta": {
+      "file": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "line": 6
+    },
+    "vecina_elfa": {
+      "file": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "line": 7
+    },
+    "cargador_orco": {
+      "file": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "line": 8
+    },
+    "artesano_enano": {
+      "file": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "line": 9
+    },
+    "refugiada_costurera": {
+      "file": "game/36_ciudadela_vidas_y_misiones.rpy",
+      "line": 10
+    },
+    "showman_coliseo": {
+      "file": "game/37_coliseo_fugitivo.rpy",
+      "line": 6
+    },
+    "viajera_coliseo": {
+      "file": "game/37_coliseo_fugitivo.rpy",
+      "line": 7
+    },
+    "fugitivo_ren": {
+      "file": "game/37_coliseo_fugitivo.rpy",
+      "line": 8
+    },
+    "soldada_coliseo": {
+      "file": "game/37_coliseo_fugitivo.rpy",
+      "line": 9
+    },
+    "guardia_control_ren": {
+      "file": "game/37_coliseo_fugitivo.rpy",
+      "line": 10
+    },
+    "bardo_desmemoriado": {
+      "file": "game/38_bardo_memoria.rpy",
+      "line": 9
+    },
+    "marido_bardo": {
+      "file": "game/38_bardo_memoria.rpy",
+      "line": 10
+    },
+    "vecina_cueva": {
+      "file": "game/39_gremio_rutas_personales.rpy",
+      "line": 2
+    },
+    "milo_orfanato": {
+      "file": "game/59_orfanato_historias.rpy",
+      "line": 2
+    },
+    "nico_orfanato": {
+      "file": "game/59_orfanato_historias.rpy",
+      "line": 3
+    },
+    "minero_galeria": {
+      "file": "game/60_bosque_costa_mina.rpy",
+      "line": 2
+    },
+    "oficial_mayor_arcos": {
+      "file": "game/69_arcos_voces_autor.rpy",
+      "line": 2
+    },
+    "dueno_apuestas_arcos": {
+      "file": "game/69_arcos_voces_autor.rpy",
+      "line": 3
+    },
+    "espiritu_luz_arcos": {
+      "file": "game/69_arcos_voces_autor.rpy",
+      "line": 4
+    },
+    "ld_rey": {
+      "file": "game/77_gremio_ladrones.rpy",
+      "line": 4
+    },
+    "ld_vigia": {
+      "file": "game/77_gremio_ladrones.rpy",
+      "line": 5
+    },
+    "ld_cautivo": {
+      "file": "game/77_gremio_ladrones.rpy",
+      "line": 6
+    },
+    "ld_sabio": {
+      "file": "game/77_gremio_ladrones.rpy",
+      "line": 7
+    },
+    "ld_companero": {
+      "file": "game/77_gremio_ladrones.rpy",
+      "line": 8
+    },
+    "director_teatro": {
+      "file": "game/77_ocio_teatro_casino.rpy",
+      "line": 10
+    },
+    "payaso_teatro": {
+      "file": "game/77_ocio_teatro_casino.rpy",
+      "line": 11
+    }
+  }
+}

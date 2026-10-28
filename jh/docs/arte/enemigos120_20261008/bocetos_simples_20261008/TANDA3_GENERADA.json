@@ -1,0 +1,209 @@
+[
+  {
+    "id": "lobo_lider_huerto",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-d3c7855b-d00b-4c86-aac3-95d9e0c84e7e.png",
+    "prompt": "Use case: style-transfer. Asset type: ONE simple hand-pencil bestiary drawing for Kael's notebook in Braviestale. Image 1 is the EXACT CREATURE AND POSE TARGET. Image 2 is the USER-APPROVED SIMPLE SKETCH STYLE MASTER only: do NOT copy the goblin into this creature. Images 3 and 4 are approved project anatomy references only, NOT rendering detail. Redraw precisely the SAME target silhouette, recognizable face/species, number of limbs, stance and main equipment, without redesign or extra accessories. Match the APPROVED SIMPLE GOBLIN NOTEBOOK SKETCH style exactly: loose dark graphite pencil outlines with slight uneven pressure and occasionally doubled contours, blank transparent interiors, almost no shading and very few details. Keep main shapes recognizable but omit textures, individual fur/hair/feather strands, stitching, engravings, bark grain and detailed anatomy shading. NO crosshatching, color fill, solid black cutout, grayscale paint, gradients or professional engraving. The result should look like a quick amateur field drawing, not a polished illustration. Pencil contours must be clearly dark and readable on a white/parchment surface, not pale or ghostlike. One complete figure with full feet, tail, wings or held weapon and generous margins. Actual transparent PNG: pencil marks have clear opacity; empty space outside AND inside is alpha 0. No baked paper, white page, checkerboard, scenery, ground, fog, halo, cast shadow, frame, text, names, labels, UI, new logos or emblems. Creature: Lobo Líder del Huerto. Simplify the identity in this full visual record down to its major contours: Distinct elder pack leader of EXACT wild wolf species in reference, heavy four-legged gray-brown canine body, pale chest and muzzle, amber eyes and shaggy layered fur. Add visible old scar across one cheek, darker raised dorsal mane and chipped ear as natural battle wear; broader mature head and deliberate low braced threatening stance, entire paws and sweeping tail visible. No equipment or magic aura.",
+    "referencias": [
+      "game/images/enemigos/lobo_salvaje1.png",
+      "docs/arte/enemigos120_20261008/muestras/goblin-ratero-boceto-simple-muestra-v1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "alpha": [
+      0,
+      253
+    ],
+    "resolucion": [
+      1304,
+      1206
+    ]
+  },
+  {
+    "id": "cuervo_karmilla",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-56d064ae-a3e9-4069-a737-24b25f18494a.png",
+    "prompt": "Use case: style-transfer. Asset type: ONE simple hand-pencil bestiary drawing for Kael's notebook in Braviestale. Image 1 is the EXACT CREATURE AND POSE TARGET. Image 2 is the USER-APPROVED SIMPLE SKETCH STYLE MASTER only: do NOT copy the goblin into this creature. Images 3 and 4 are approved project anatomy references only, NOT rendering detail. Redraw precisely the SAME target silhouette, recognizable face/species, number of limbs, stance and main equipment, without redesign or extra accessories. Match the APPROVED SIMPLE GOBLIN NOTEBOOK SKETCH style exactly: loose dark graphite pencil outlines with slight uneven pressure and occasionally doubled contours, blank transparent interiors, almost no shading and very few details. Keep main shapes recognizable but omit textures, individual fur/hair/feather strands, stitching, engravings, bark grain and detailed anatomy shading. NO crosshatching, color fill, solid black cutout, grayscale paint, gradients or professional engraving. The result should look like a quick amateur field drawing, not a polished illustration. Pencil contours must be clearly dark and readable on a white/parchment surface, not pale or ghostlike. One complete figure with full feet, tail, wings or held weapon and generous margins. Actual transparent PNG: pencil marks have clear opacity; empty space outside AND inside is alpha 0. No baked paper, white page, checkerboard, scenery, ground, fog, halo, cast shadow, frame, text, names, labels, UI, new logos or emblems. Creature: Cuervo de Karmilla. Simplify the identity in this full visual record down to its major contours: Distinct Karmilla raven of EXACT dark raven species in reference, midnight black plumage with muted violet edge sheen, pale amber eyes, long sharp black beak, two partially raised wings and two raptor talons, long ragged feather tail. A thin existing natural-looking gray twisted cord tied at one ankle, no charm, logo or written symbol. More compact predatory forward glide than the woodland raven, fully visible wings and feet.",
+    "referencias": [
+      "game/images/enemigos/cuervo-bosque-v1.png",
+      "docs/arte/enemigos120_20261008/muestras/goblin-ratero-boceto-simple-muestra-v1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "alpha": [
+      0,
+      240
+    ],
+    "resolucion": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "sabueso_brasas",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-5f26f5f8-39ca-4523-8d5d-38d001d0db3c.png",
+    "prompt": "Use case: style-transfer. Asset type: ONE simple hand-pencil bestiary drawing for Kael's notebook in Braviestale. Image 1 is the EXACT CREATURE AND POSE TARGET. Image 2 is the USER-APPROVED SIMPLE SKETCH STYLE MASTER only: do NOT copy the goblin into this creature. Images 3 and 4 are approved project anatomy references only, NOT rendering detail. Redraw precisely the SAME target silhouette, recognizable face/species, number of limbs, stance and main equipment, without redesign or extra accessories. Match the APPROVED SIMPLE GOBLIN NOTEBOOK SKETCH style exactly: loose dark graphite pencil outlines with slight uneven pressure and occasionally doubled contours, blank transparent interiors, almost no shading and very few details. Keep main shapes recognizable but omit textures, individual fur/hair/feather strands, stitching, engravings, bark grain and detailed anatomy shading. NO crosshatching, color fill, solid black cutout, grayscale paint, gradients or professional engraving. The result should look like a quick amateur field drawing, not a polished illustration. Pencil contours must be clearly dark and readable on a white/parchment surface, not pale or ghostlike. One complete figure with full feet, tail, wings or held weapon and generous margins. Actual transparent PNG: pencil marks have clear opacity; empty space outside AND inside is alpha 0. No baked paper, white page, checkerboard, scenery, ground, fog, halo, cast shadow, frame, text, names, labels, UI, new logos or emblems. Creature: Sabueso de brasas. Simplify the identity in this full visual record down to its major contours: Exact ash-black four-legged assault hound, lean angular wolf head, pale fangs, glowing orange eyes, large pointed stone ears, molten ember seams through charcoal rock hide and contained flame mane and curling fiery tail. Preserve full lunging quadruped stance and existing body-attached fire only.",
+    "referencias": [
+      "game/images/enemigos/asalto-sabueso-v1.png",
+      "docs/arte/enemigos120_20261008/muestras/goblin-ratero-boceto-simple-muestra-v1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "alpha": [
+      0,
+      245
+    ],
+    "resolucion": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "serpiente_mareal",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-dbc01325-b379-45b7-807a-ad6c17714116.png",
+    "prompt": "Use case: style-transfer. Asset type: ONE simple hand-pencil bestiary drawing for Kael's notebook in Braviestale. Image 1 is the EXACT CREATURE AND POSE TARGET. Image 2 is the USER-APPROVED SIMPLE SKETCH STYLE MASTER only: do NOT copy the goblin into this creature. Images 3 and 4 are approved project anatomy references only, NOT rendering detail. Redraw precisely the SAME target silhouette, recognizable face/species, number of limbs, stance and main equipment, without redesign or extra accessories. Match the APPROVED SIMPLE GOBLIN NOTEBOOK SKETCH style exactly: loose dark graphite pencil outlines with slight uneven pressure and occasionally doubled contours, blank transparent interiors, almost no shading and very few details. Keep main shapes recognizable but omit textures, individual fur/hair/feather strands, stitching, engravings, bark grain and detailed anatomy shading. NO crosshatching, color fill, solid black cutout, grayscale paint, gradients or professional engraving. The result should look like a quick amateur field drawing, not a polished illustration. Pencil contours must be clearly dark and readable on a white/parchment surface, not pale or ghostlike. One complete figure with full feet, tail, wings or held weapon and generous margins. Actual transparent PNG: pencil marks have clear opacity; empty space outside AND inside is alpha 0. No baked paper, white page, checkerboard, scenery, ground, fog, halo, cast shadow, frame, text, names, labels, UI, new logos or emblems. Creature: Serpiente mareal. Simplify the identity in this full visual record down to its major contours: Exact huge blue-scaled mareal sea serpent, one long coiled legless body and broad curled tail with pale membrane fins, cream plated underside, horned reptilian head, layered blue dorsal fins and open toothy jaws. Preserve entire existing S-coil, fin count, pale amber eye and aquatic anatomy.",
+    "referencias": [
+      "game/images/enemigos/asalto-serpiente-v1.png",
+      "docs/arte/enemigos120_20261008/muestras/goblin-ratero-boceto-simple-muestra-v1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "alpha": [
+      0,
+      254
+    ],
+    "resolucion": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "coloso_raiz",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-c8fd5e16-e628-4845-bdae-d5bc8157c102.png",
+    "prompt": "Use case: style-transfer. Asset type: ONE simple hand-pencil bestiary drawing for Kael's notebook in Braviestale. Image 1 is the EXACT CREATURE AND POSE TARGET. Image 2 is the USER-APPROVED SIMPLE SKETCH STYLE MASTER only: do NOT copy the goblin into this creature. Images 3 and 4 are approved project anatomy references only, NOT rendering detail. Redraw precisely the SAME target silhouette, recognizable face/species, number of limbs, stance and main equipment, without redesign or extra accessories. Match the APPROVED SIMPLE GOBLIN NOTEBOOK SKETCH style exactly: loose dark graphite pencil outlines with slight uneven pressure and occasionally doubled contours, blank transparent interiors, almost no shading and very few details. Keep main shapes recognizable but omit textures, individual fur/hair/feather strands, stitching, engravings, bark grain and detailed anatomy shading. NO crosshatching, color fill, solid black cutout, grayscale paint, gradients or professional engraving. The result should look like a quick amateur field drawing, not a polished illustration. Pencil contours must be clearly dark and readable on a white/parchment surface, not pale or ghostlike. One complete figure with full feet, tail, wings or held weapon and generous margins. Actual transparent PNG: pencil marks have clear opacity; empty space outside AND inside is alpha 0. No baked paper, white page, checkerboard, scenery, ground, fog, halo, cast shadow, frame, text, names, labels, UI, new logos or emblems. Creature: Coloso de raíz. Simplify the identity in this full visual record down to its major contours: Exact colossal humanoid of interwoven thick brown roots, large pale limestone armor boulders, green moss, sharp stone face and amber eye slits, two massive hanging arms with stone fists and two thick rooted legs. Preserve current towering stance and all irregular rock slabs and vine joints.",
+    "referencias": [
+      "game/images/enemigos/asalto-coloso-v1.png",
+      "docs/arte/enemigos120_20261008/muestras/goblin-ratero-boceto-simple-muestra-v1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "alpha": [
+      0,
+      254
+    ],
+    "resolucion": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "id": "grifo_tormenta",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3d3a42c2-8a15-4fe5-ba68-439fb2549634.png",
+    "prompt": "Use case: style-transfer. Asset type: ONE simple hand-pencil bestiary drawing for Kael's notebook in Braviestale. Image 1 is the EXACT CREATURE AND POSE TARGET. Image 2 is the USER-APPROVED SIMPLE SKETCH STYLE MASTER only: do NOT copy the goblin into this creature. Images 3 and 4 are approved project anatomy references only, NOT rendering detail. Redraw precisely the SAME target silhouette, recognizable face/species, number of limbs, stance and main equipment, without redesign or extra accessories. Match the APPROVED SIMPLE GOBLIN NOTEBOOK SKETCH style exactly: loose dark graphite pencil outlines with slight uneven pressure and occasionally doubled contours, blank transparent interiors, almost no shading and very few details. Keep main shapes recognizable but omit textures, individual fur/hair/feather strands, stitching, engravings, bark grain and detailed anatomy shading. NO crosshatching, color fill, solid black cutout, grayscale paint, gradients or professional engraving. The result should look like a quick amateur field drawing, not a polished illustration. Pencil contours must be clearly dark and readable on a white/parchment surface, not pale or ghostlike. One complete figure with full feet, tail, wings or held weapon and generous margins. Actual transparent PNG: pencil marks have clear opacity; empty space outside AND inside is alpha 0. No baked paper, white page, checkerboard, scenery, ground, fog, halo, cast shadow, frame, text, names, labels, UI, new logos or emblems. Creature: Grifo de tormenta. Simplify the identity in this full visual record down to its major contours: Exact storm griffin with broad eagle head and ivory beak, blue-gray long feather crest and two huge raised blue-silver feather wings, tawny feline quadruped body with rear lion paws and front eagle talons, long tufted blue-gray tail. Preserve existing airborne guarding stance and all feather bands.",
+    "referencias": [
+      "game/images/enemigos/asalto-grifo-v1.png",
+      "docs/arte/enemigos120_20261008/muestras/goblin-ratero-boceto-simple-muestra-v1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "alpha": [
+      0,
+      254
+    ],
+    "resolucion": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "dragon_ceniza",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-c4c30a05-ea52-41ba-8172-0fe96bdf2f49.png",
+    "prompt": "Use case: style-transfer. Asset type: ONE simple hand-pencil bestiary drawing for Kael's notebook in Braviestale. Image 1 is the EXACT CREATURE AND POSE TARGET. Image 2 is the USER-APPROVED SIMPLE SKETCH STYLE MASTER only: do NOT copy the goblin into this creature. Images 3 and 4 are approved project anatomy references only, NOT rendering detail. Redraw precisely the SAME target silhouette, recognizable face/species, number of limbs, stance and main equipment, without redesign or extra accessories. Match the APPROVED SIMPLE GOBLIN NOTEBOOK SKETCH style exactly: loose dark graphite pencil outlines with slight uneven pressure and occasionally doubled contours, blank transparent interiors, almost no shading and very few details. Keep main shapes recognizable but omit textures, individual fur/hair/feather strands, stitching, engravings, bark grain and detailed anatomy shading. NO crosshatching, color fill, solid black cutout, grayscale paint, gradients or professional engraving. The result should look like a quick amateur field drawing, not a polished illustration. Pencil contours must be clearly dark and readable on a white/parchment surface, not pale or ghostlike. One complete figure with full feet, tail, wings or held weapon and generous margins. Actual transparent PNG: pencil marks have clear opacity; empty space outside AND inside is alpha 0. No baked paper, white page, checkerboard, scenery, ground, fog, halo, cast shadow, frame, text, names, labels, UI, new logos or emblems. Creature: Dragón de ceniza. Simplify the identity in this full visual record down to its major contours: Exact ash dragon, one horned black-gray dragon head with ivory curved horns and amber eyes, two huge leathery dark burgundy wings, four clawed reptilian legs and long coiled spiny tail. Layered charcoal scales and pale throat, small contained ember breath at jaws; preserve existing low standing pose and full wingspan.",
+    "referencias": [
+      "game/images/enemigos/asalto-dragon-v1.png",
+      "docs/arte/enemigos120_20261008/muestras/goblin-ratero-boceto-simple-muestra-v1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "alpha": [
+      0,
+      254
+    ],
+    "resolucion": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "caballero_zombi",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-8d2b3fda-6836-4239-9517-68d4af41b269.png",
+    "prompt": "Use case: illustration-story. Asset type: ONE original simple hand-pencil bestiary drawing for Kael's notebook in Braviestale. Image 1 is the USER-APPROVED SIMPLE SKETCH STYLE MASTER only; this subject is not a goblin. Images 2 and 3 are project anatomy reference masters only, not identity references and not polish/detail to imitate. The existing game gives this rival only a borrowed placeholder, so create his OWN specific canonical human design as described below, with no other characters or borrowed identity. Match the APPROVED SIMPLE GOBLIN NOTEBOOK SKETCH style exactly: loose dark graphite pencil outlines with slight uneven pressure and occasionally doubled contours, blank transparent interiors, almost no shading and very few details. Keep main shapes recognizable but omit textures, individual fur/hair/feather strands, stitching, engravings, bark grain and detailed anatomy shading. NO crosshatching, color fill, solid black cutout, grayscale paint, gradients or professional engraving. The result should look like a quick amateur field drawing, not a polished illustration. Pencil contours must be clearly dark and readable on a white/parchment surface, not pale or ghostlike. One complete figure with full feet, tail, wings or held weapon and generous margins. Actual transparent PNG: pencil marks have clear opacity; empty space outside AND inside is alpha 0. No baked paper, white page, checkerboard, scenery, ground, fog, halo, cast shadow, frame, text, names, labels, UI, new logos or emblems. Character: Caballero Zombi. Keep the full figure in a three-quarter battle-ready stance. Complete design, but render ONLY its simplified visible contours: Original undead adult human knight revived without original soul, weathered pale-gray face with hollow amber eyes, short ragged dark hair under cracked plain steel half-helm. Corroded chainmail and dull steel chestplate, torn unmarked faded crimson cloth, two plated legs in old boots and two armored arms. Chipped straight steel sword held low in one hand, other open, slumped stubborn walking combat stance. No exposed organs, gore, heraldic symbols or fresh magical aura.",
+    "referencias": [
+      "docs/arte/enemigos120_20261008/muestras/goblin-ratero-boceto-simple-muestra-v1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "alpha": [
+      0,
+      230
+    ],
+    "resolucion": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "id": "berto",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-97c03f8a-6594-463d-9914-e82d3b46f930.png",
+    "prompt": "Use case: illustration-story. Asset type: ONE original simple hand-pencil bestiary drawing for Kael's notebook in Braviestale. Image 1 is the USER-APPROVED SIMPLE SKETCH STYLE MASTER only; this subject is not a goblin. Images 2 and 3 are project anatomy reference masters only, not identity references and not polish/detail to imitate. The existing game gives this rival only a borrowed placeholder, so create his OWN specific canonical human design as described below, with no other characters or borrowed identity. Match the APPROVED SIMPLE GOBLIN NOTEBOOK SKETCH style exactly: loose dark graphite pencil outlines with slight uneven pressure and occasionally doubled contours, blank transparent interiors, almost no shading and very few details. Keep main shapes recognizable but omit textures, individual fur/hair/feather strands, stitching, engravings, bark grain and detailed anatomy shading. NO crosshatching, color fill, solid black cutout, grayscale paint, gradients or professional engraving. The result should look like a quick amateur field drawing, not a polished illustration. Pencil contours must be clearly dark and readable on a white/parchment surface, not pale or ghostlike. One complete figure with full feet, tail, wings or held weapon and generous margins. Actual transparent PNG: pencil marks have clear opacity; empty space outside AND inside is alpha 0. No baked paper, white page, checkerboard, scenery, ground, fog, halo, cast shadow, frame, text, names, labels, UI, new logos or emblems. Character: Berto. Keep the full figure in a three-quarter battle-ready stance. Complete design, but render ONLY its simplified visible contours: Original adult dockworker Berto, sturdy weathered human man around forty with short dark ash-brown hair and close beard, square tired face, brown eyes and strong calloused hands. Worn faded blue linen shirt with rolled sleeves, brown leather waist apron, coarse gray trousers and heavy work boots, simple rope belt. Two clenched bare fists held in a defensive unarmed stance, no weapons, armor or faction symbols. Angry protective expression, believable harbor worker, distinct from Marek.",
+    "referencias": [
+      "docs/arte/enemigos120_20261008/muestras/goblin-ratero-boceto-simple-muestra-v1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "alpha": [
+      0,
+      212
+    ],
+    "resolucion": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "id": "forastero",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b9cdeabe-ab27-4c81-8626-89af20100194.png",
+    "prompt": "Use case: style-transfer. Asset type: ONE simple hand-pencil bestiary drawing for Kael's notebook in Braviestale. Image 1 is the EXACT CREATURE AND POSE TARGET. Image 2 is the USER-APPROVED SIMPLE SKETCH STYLE MASTER only: do NOT copy the goblin into this creature. Images 3 and 4 are approved project anatomy references only, NOT rendering detail. Redraw precisely the SAME target silhouette, recognizable face/species, number of limbs, stance and main equipment, without redesign or extra accessories. Match the APPROVED SIMPLE GOBLIN NOTEBOOK SKETCH style exactly: loose dark graphite pencil outlines with slight uneven pressure and occasionally doubled contours, blank transparent interiors, almost no shading and very few details. Keep main shapes recognizable but omit textures, individual fur/hair/feather strands, stitching, engravings, bark grain and detailed anatomy shading. NO crosshatching, color fill, solid black cutout, grayscale paint, gradients or professional engraving. The result should look like a quick amateur field drawing, not a polished illustration. Pencil contours must be clearly dark and readable on a white/parchment surface, not pale or ghostlike. One complete figure with full feet, tail, wings or held weapon and generous margins. Actual transparent PNG: pencil marks have clear opacity; empty space outside AND inside is alpha 0. No baked paper, white page, checkerboard, scenery, ground, fog, halo, cast shadow, frame, text, names, labels, UI, new logos or emblems. Creature: Forastero. Simplify the identity in this full visual record down to its major contours: Exact adult white-haired mysterious stranger, pale angular face and cold gray eyes, long dark brown-black coat with muted gold floral trim, dark waistcoat and trousers, white high collar, black gloves and buckled boots, small golden chains. Current poised standing pose with one hand touching chin; preserve exact recognizable face and clothing.",
+    "referencias": [
+      "game/images/sprites/forastero1.png",
+      "docs/arte/enemigos120_20261008/muestras/goblin-ratero-boceto-simple-muestra-v1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "alpha": [
+      0,
+      254
+    ],
+    "resolucion": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "id": "troll_rocas",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b8ab753d-8f83-465d-98a7-23025cc4855e.png",
+    "prompt": "Use case: style-transfer. Asset type: ONE simple hand-pencil bestiary drawing for Kael's notebook in Braviestale. Image 1 is the EXACT CREATURE AND POSE TARGET. Image 2 is the USER-APPROVED SIMPLE SKETCH STYLE MASTER only: do NOT copy the goblin into this creature. Images 3 and 4 are approved project anatomy references only, NOT rendering detail. Redraw precisely the SAME target silhouette, recognizable face/species, number of limbs, stance and main equipment, without redesign or extra accessories. Match the APPROVED SIMPLE GOBLIN NOTEBOOK SKETCH style exactly: loose dark graphite pencil outlines with slight uneven pressure and occasionally doubled contours, blank transparent interiors, almost no shading and very few details. Keep main shapes recognizable but omit textures, individual fur/hair/feather strands, stitching, engravings, bark grain and detailed anatomy shading. NO crosshatching, color fill, solid black cutout, grayscale paint, gradients or professional engraving. The result should look like a quick amateur field drawing, not a polished illustration. Pencil contours must be clearly dark and readable on a white/parchment surface, not pale or ghostlike. One complete figure with full feet, tail, wings or held weapon and generous margins. Actual transparent PNG: pencil marks have clear opacity; empty space outside AND inside is alpha 0. No baked paper, white page, checkerboard, scenery, ground, fog, halo, cast shadow, frame, text, names, labels, UI, new logos or emblems. Creature: Troll de las Rocas. Simplify the identity in this full visual record down to its major contours: Distinct cavern troll of EXACT troll species in reference: massive gray stone-skinned adult giant, weathered long dark beard and hair with existing bone ties, ivory lower tusks, ragged brown hide waist wrap and leather wrist wraps. Ochre mineral plates along shoulders and knuckles instead of forest moss; broad blunt slate slab club held low in one hand, other open hand, two thick bare feet. Preserve recognizable troll face and anatomy but create clearly rock-adapted stocky silhouette.",
+    "referencias": [
+      "game/images/enemigos/troll1.png",
+      "docs/arte/enemigos120_20261008/muestras/goblin-ratero-boceto-simple-muestra-v1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "resolucion": [
+      1086,
+      1448
+    ]
+  }
+]

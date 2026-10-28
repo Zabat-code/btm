@@ -1,0 +1,106 @@
+{
+  "fecha": "2026-10-08",
+  "alcance": "Tres fondos base del mismo barco para JH. Arte autorizado por Gerardo; el nuevo capítulo, viajes, conversaciones y encuentros quedan como propuesta, sin activar rutas ni modificar demos.",
+  "modo": "image_gen integrado, una imagen por recurso",
+  "canon_tecnico": "docs/arte/BRAVIESTALE_BIBLIA_BG_v1.md",
+  "maestro_aprobado": "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+  "referencia_maritima": "game/images/bg/bg_muelle_ballenar-acuarela-dia-v1.png",
+  "identidad": {
+    "tipo": "Velero mercante costero de dos mástiles, casco ancho y cubierta de trabajo. Escala visual aproximada: 26–30 m de eslora. Diez plazas de descanso para el grupo, espacio de tripulación y provisiones para travesías de un día.",
+    "acabado": "Acuarela/anime de pincelada amplia, textura pictórica suave, formas claras; madera castaña y miel, velas marfil, barandilla de madera con fijaciones de hierro oscuro, pequeños faroles de latón envejecido.",
+    "estado": "Usado y bien mantenido, con reparaciones discretas. Sin lujo palaciego, cañones, maquinaria moderna ni apariencia de nave militar.",
+    "escala_gorrak": "Pasillos y escotilla anchos, cubierta despejada, una litera baja más ancha para el corpulento Gorrak.",
+    "simbolos": "Sin nombre pintado, logos, banderas, estandartes ni emblemas: excepción explícita vigente de Gerardo. No copiar la heráldica del maestro de Ciudadela.",
+    "hora": "Fondos base de día. No se producen variantes de tarde/noche en esta tanda de tres recursos posteriores a la demo.",
+    "continuidad": "Proa fija el diseño específico de esta tanda; camarotes y cubierta de combate utilizarán también su PNG revisado como referencia. Esto no reemplaza al maestro aprobado de acabado."
+  },
+  "recursos": [
+    {
+      "id": "bg_barco_proa",
+      "nombre": "Barco · proa y cubierta de convivencia",
+      "categoria": "fondo",
+      "region": "Mar costero entre puertos; embarcación del grupo, sin identidad estatal visible",
+      "fuente": "Propuesta de Gerardo del 8 octubre: barco grande para diez personas, Gorrak como capitán junto a Maese Ferro, travesías de un día y convivencia",
+      "destino": "game/images/bg/bg_barco_proa-v1.png",
+      "funcion": "Nodo de proa para conversaciones durante las travesías",
+      "composicion": "Vista desde la cubierta central mirando hacia la proa, con dos mástiles reconocibles en profundidad, vela marfil en la parte superior, barandillas de madera y mar abierto. Parte baja y zonas laterales libres para sprites y caja de diálogo.",
+      "elementos": "Madera reparada y cuidada, cuerdas correctamente estibadas junto a los costados, pequeño banco lateral, escotilla ancha y baja. Sin personajes, enemigos, cajas de medicina rotuladas ni escenas de historia integradas.",
+      "entrega": "PNG opaco, composición panorámica 16:9, petición 1920x1080; Ren'Py mostrará 1280x720 sin recortar",
+      "referencias": [
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-dia-v1.png"
+      ],
+      "estado_previo": "Material completo y revisado visualmente; logos omitidos por instrucción explícita",
+      "prompt": "Use case: illustration-story. Asset type: production background for the Spanish watercolor anime visual novel/RPG Braviestale, opaque PNG, landscape 16:9 composition, preferably 1920x1080. Create ONE full-frame background, no collage. Image 1 is the APPROVED painting finish reference: match its broad warm watercolor/anime brushwork, clear simplified forms, bright natural colors and soft painted edges, WITHOUT copying the city or its banners. Image 2 is supporting maritime material and scale reference, not the new scene: use its cared-for honey/chestnut timber, ivory canvas, dark iron fastenings, aged brass and believable wooden sailing craft; do not copy the harbor or city. Scene: aboard a sizeable, broad-beamed TWO-MAST coastal merchant sailing vessel at sea on a clear day, sufficient for a ten-person adventuring party plus small crew. This is a cared-for practical old ship, not a yacht, dinghy, warship, pirate ship or royal palace. Main request: the social PROW/deck node, a welcoming but purposeful place for companions to talk while carrying aid to another port. Camera on the broad central deck at ordinary adult eye height, looking forward toward the bow and clear blue sea; show the near mainmast partly framing the left upper side and a separate foremast farther ahead, not three masts. Cream canvas and rigging stay mainly above the characters; carved wooden bulwarks converge toward the bow. A low broad companionway hatch sits beside the left rail, a small wooden sitting bench along a side, neatly stowed ropes at the edges. Clear horizontal horizon and pale cloud shapes; no land destination specified. Give the boat real volume and broad walkable space, with a large clear timber floor in the lower half and calm lower-left/lower-right zones for standing character sprites and dialogue UI. Enough width and access for the burly champion Gorrak. Consistent identifying details: warm chestnut/honey deck, dark iron rail brackets, modest aged-brass lamps, plain ivory sails, subtle repaired plank sections. Sunlit maritime blues balanced with warm timber; lived-in, dependable, hopeful after a difficult battle, without ruins or casualties in the image. Details at readable medium-low density, painted organic grain only, no digital noise or photorealistic textures. No people, monsters, weapons, cannons, flags, emblems, heraldry, text, watermarks, modern machinery, extra vessels, dramatic fish-eye distortion or transparent background.",
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-f771ab6f-f0eb-4aea-bd95-b704148465e7.png",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "revision_visual": "Proa revisada: dos mástiles, barandillas y aparejos consistentes, mar abierto, cubierta ancha, acceso al interior a babor, ausencia de símbolos/personas. Acabado compatible con el maestro acuarela.",
+      "estado": "Generado, revisado e integrado en JH"
+    },
+    {
+      "id": "bg_barco_camarotes",
+      "nombre": "Barco · camarotes compartidos",
+      "categoria": "fondo",
+      "region": "Interior de la misma embarcación",
+      "fuente": "Tres nodos solicitados por Gerardo: recámaras, proa y fondo de batalla; capacidad para diez personas",
+      "destino": "game/images/bg/bg_barco_camarotes-v1.png",
+      "funcion": "Nodo de descanso y conversaciones personales",
+      "composicion": "Interior bajo cubierta ancho y de techo curvado, pasillo frontal despejado; cinco módulos de dos literas repartidos por las paredes, sin camas en el centro. Mesa comunitaria pequeña al fondo sin tapar el pasillo.",
+      "elementos": "Diez plazas de descanso, una cama inferior ancha para Gorrak, baúles sujetos bajo las literas, ropa de cama crema y azul apagado, luz diurna por portillos y faroles protegidos. No mostrar doce literas pequeñas ni un dormitorio de palacio.",
+      "entrega": "PNG opaco, composición panorámica 16:9, petición 1920x1080; Ren'Py mostrará 1280x720 sin recortar",
+      "referencias": [
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_barco_proa-v1.png"
+      ],
+      "estado_previo": "Edición: target inicial, maestro y diseño del barco revisados; se preserva el interior y se añade un módulo doble derecho",
+      "prompt": "Use case: precise-object-edit. Asset type: final production background for Braviestale, opaque PNG, preserve the full landscape 16:9 frame. Image 1 is the EDIT TARGET: the existing warm watercolor shared ship cabin. Image 2 is the approved watercolor/anime painting finish reference ONLY; do not copy its city or banners. Image 3 is design continuity for the same broad wooden sailing ship ONLY. Change only the right-side bunk layout needed to show TEN sleeping places. The target currently visibly has three double-bunk units on the left and ONE on the right: eight beds. Preserve the three left-hand units exactly, each with one upper and one lower mattress. Preserve the closest right-hand double-bunk and ADD a SECOND double-bunk immediately BEHIND IT along the starboard/right hull wall, in the depth of the scene beside the staircase. Remove the barrel and hanging coat at the right of the stair if necessary to reveal the new rear right-hand bunk. Both its UPPER and LOWER berth, each with a visible pillow and cream mattress, must be readable in perspective. Count the final result: THREE double-bunk modules on the LEFT (six beds), TWO double-bunk modules on the RIGHT (four beds), TEN beds TOTAL, no triple-stacked bunks. One existing lower foreground berth remains broad and sturdy for Gorrak. Keep the same watercolor painted wood, cream/sea-blue bedding, restrained iron brackets, round portholes, warm protected brass lamps, supporting ribs, floor planks, center mast, communal table at the back, daylight staircase and large clear foreground floor. If needed shift the staircase slightly toward the center to fit the extra right-wall bunk without blocking the stair or clear aisle. Preserve the ship interior's broad scale, camera height, lighting, colors, finish and every other part of the scene; do not redesign the room or shrink it into a cramped hallway. The new bunk pair must match the visible existing units' construction. No people, emblems, flags, text, logos, weapons, monsters, UI, photographic realism, grain or transparency. Produce a single consistent watercolor/anime cabin scene, not a contact sheet.",
+      "variantes_descartadas": [
+        {
+          "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-1dfd5cee-0e1b-44d2-81bd-a18441c5c8b3.png",
+          "motivo": "Solo se ven cuatro módulos de dos literas. Se solicita añadir el quinto al costado derecho para leer diez plazas."
+        }
+      ],
+      "prompt_generacion_inicial": "Use case: illustration-story. Asset type: production visual-novel/RPG background, opaque PNG, wide landscape 16:9, preferably 1920x1080. Create ONE full-frame scene, no collage or plans. Image 1 is the APPROVED Braviestale watercolor/anime finish reference only: broad organic brush strokes, gently simplified forms, readable medium-low detail, warm narrative painting, not photorealism or gritty grain; do not reproduce its city, flags or insignia. Image 2 is the inspected design-specific reference for THIS SAME broad two-mast merchant ship: retain the chestnut/honey timber, iron fastenings, cared-for repaired planks, aged brass lamps and practical generous scale; show its BELOW-DECK accommodation, not another boat's interior. Scene: a welcoming shared sleeping cabin for a ten-person fantasy adventuring party aboard a substantial coastal sailing ship. Ordinary standing eye-height camera inside the cabin with a broad perspective along a clear central aisle, gently curved wooden hull sides and substantial curved deck beams with adequate standing headroom. Show FIVE double-bunk units, TWO beds per unit: three units along the left wall receding into depth and two along the right wall, ten usable berths total. One lower berth is visibly broader and sturdier for a burly large champion. Beds have simple cream bedding and small muted sea-blue blankets, attached storage chests underneath, dark iron brackets and securing straps. Do not turn beds into hammocks or piles of cargo. A small communal table with a bench sits against the far end beyond the bunks, not across the open foreground aisle; mugs and an unlettered folded chart can be restrained incidental details. A broad stair/companionway opening in the rear hints at access to the deck. Small maritime portholes admit cool daylight onto warm honey-brown wood; a few protected brass lamps add soft local warmth. The space feels broad enough to belong to the deck reference, modest, lived-in, clean and practical rather than palatial or a narrow train compartment. Keep the large front floor and lower-side standing areas empty for two conversational sprites and a dialogue box. No people or monsters, no weapons, medicinal labels, in-image writing, logos, coats of arms, flags, banners, modern electrical equipment, medical victims, digital microtexture, photographic realism, fisheye distortion, or transparent background. Consistent watercolor/anime painting with the reference boat and the approved master.",
+      "estado": "Generado, corregido, revisado e integrado en JH",
+      "referencias_edicion": [
+        "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-1dfd5cee-0e1b-44d2-81bd-a18441c5c8b3.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_barco_proa-v1.png"
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-5651a600-eb01-4ecc-9cbb-1c708d9f3878.png",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "revision_visual": "Cinco módulos de dos literas: tres a babor y dos a estribor, diez camas visibles. Conserva suelo y pasillo anchos, escalera, vigas, portillos, mesa, iluminación y acabado del barco. La cama baja frontal es más amplia."
+    },
+    {
+      "id": "bg_barco_combate",
+      "nombre": "Barco · cubierta de combate",
+      "categoria": "fondo",
+      "region": "Cubierta central de la misma embarcación",
+      "fuente": "Encuentros ocasionales con enemigos marinos durante los viajes de un día propuestos por Gerardo",
+      "destino": "game/images/bg/bg_barco_combate-v1.png",
+      "funcion": "Fondo de batalla: escenario vacío para aliados y enemigos del motor",
+      "composicion": "Vista amplia de la cubierta mirando lateralmente al mar, perspectiva moderada. Mástiles y aparejos en los extremos o el plano posterior; zona central despejada para las dos formaciones de combate.",
+      "elementos": "Mismos tablones, barandillas y herrajes de la proa; mar visible tras la borda. No pintar enemigos, tentáculos, combatientes, interfaz, daños, cañones ni equipo suelto en el área de batalla.",
+      "entrega": "PNG opaco, composición panorámica 16:9, petición 1920x1080; Ren'Py mostrará 1280x720 sin recortar",
+      "referencias": [
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_barco_proa-v1.png"
+      ],
+      "estado_previo": "Material completo: maestro aprobado y proa revisados visualmente; diseño específico adjunto; logos omitidos por instrucción explícita",
+      "prompt": "Use case: illustration-story. Asset type: empty tactical battle background for Braviestale visual novel/RPG, opaque PNG, wide landscape 16:9, preferably 1920x1080. Create ONE full-frame image, no collage. Image 1 is the APPROVED watercolor/anime painting finish only: broad soft organic strokes, warmly luminous colors, clear simplified shapes, readable medium-low detail; do not copy the city's architecture, heraldry or banners. Image 2 is the inspected design-specific reference of the SAME substantial broad TWO-MAST coastal merchant ship; preserve its exact timber character, dark iron rail brackets, ivory canvas, aged brass rail lamps, discreet repaired deck planks and practical scale. Main request: the CENTRAL DECK as a combat stage for occasional marine attacks, seen from a wider, moderately elevated aft-quarter angle looking diagonally across the deck toward the open sea. This is another view of the reference ship, not a shipwreck, different ship, floating raft or land arena. Keep a large uninterrupted walkable timber floor covering the lower two thirds of the image, with clear left and right floor zones for player and enemy formations. The continuous wooden bulwark sits in the background with the blue sea visible beyond it; distant pale clouds, ordinary fair-weather afternoon daylight, modest waves. Put the near mast only as a cropped framing element at the extreme left edge and the second mast in the far background close to the right edge; rigging and portions of ivory sail remain above the battle floor. Position small crates, tied coils and one broad companionway hatch only against the far rails/edges; no large barrel, mast, table or cargo stack through the middle of either combat formation. Match the proa's wooden railing construction, rope fittings and scale; the center of the deck is open to fight, not a different design. A slight livelier breeze and sea can suggest possible danger without repainting the boat as damaged. Keep upper character-silhouette areas readable and floor perspective coherent, avoid sweeping fisheye lenses or extreme aerial views. No people, monsters, tentacles, corpses, blood, weapons, cannons, painted battle UI, paths or grid markings, text, flags, emblems, watermarks, modern machinery, extra ships, photographic texture, digital noise or transparency. The boat is sound and cared-for, watercolor/anime narrative painting identical in finish to the references.",
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-cffed925-ea2d-469c-99bb-e5fff612e4f9.png",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "revision_visual": "Mismo acabado, tablones, herrajes, velas y barandilla; dos mástiles en los extremos, suelo central y formaciones despejados; sin enemigos ni interfaz pintada.",
+      "estado": "Generado, revisado e integrado en JH"
+    }
+  ]
+}

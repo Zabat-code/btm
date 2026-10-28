@@ -1,0 +1,15 @@
+{
+  "modo": "herramienta integrada",
+  "prompt": "Use case: precise-object-edit. Edit the FIRST image (troll striking tree and Dorian sidestepping). Keep the entire composition, forest, bridge, Dorian, troll, poses, painterly finish, lighting and faces unchanged. Fix ONLY the axe: its broad crescent BLADE must be embedded in the CENTER of the troll's FOREHEAD (as a thrown axe), with the straight handle and pointed metal pommel sticking OUT away from the forehead toward upperRIGHT. The current image incorrectly has the handle/pommel touching his forehead and blade at the far end. Reverse the weapon so the cutting head touches forehead and the shaft extends out; keep the same authentic ONE axe from the SECOND reference (Dorian combat). Maintain solid rigid shaft and crescent head/rectangular riveted joint, not curved or doubled. References3/4 Kael/Mira provide approved painterly finish; reference5 troll identity. No words, bubbles, panels, banners, new people or extra axe. Full landscape16:9 1672x941.",
+  "objetivo": "Corrección puntual: hoja clavada, mango fuera; composición intacta.",
+  "destino": "game/images/escenas/puente/puente-1_arbol-v2.png",
+  "origen_seleccionado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ea4e5344-ee49-4232-9381-40be4651c703.png",
+  "referencias": [
+    "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-8d6f3ab0-ae5b-4f3f-beec-4001b4efed00.png",
+    "game/images/sprites/combate/dorian-base-izquierda-v1.png",
+    "game/images/sprites/prota1.png",
+    "game/images/sprites/mira_capas/base.png",
+    "game/images/enemigos/troll1.png"
+  ],
+  "tamano": [1672, 941]
+}

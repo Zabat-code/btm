@@ -1,0 +1,80 @@
+{
+  "publicacion": "PASS",
+  "version": "0.1.7",
+  "release": "https://github.com/Zabat-code/Braviestale-demo/releases/tag/v0.1.7",
+  "web": "https://zabat-code.github.io/Braviestale-demo/",
+  "commit_web": "d96e824938cbb22e6b50bb8b72dd0560cf6951f7",
+  "paquetes": [
+    {
+      "plataforma": "Windows",
+      "archivo": "/media/gerardo/1C02208A02206ACA/Braviestale-entregas-20261012/demo-auditoria-v017/Para-subir/Braviestale-demo-20261013-v017-win.zip",
+      "bytes": 434656390,
+      "recursos_verificados": 648,
+      "scripts_actualizados_verificados": 161,
+      "metodo_codigo": "SHA256 fuente y sello de fuente RenPy en rpyc",
+      "sha256": "cae635eb65627cb0ca65fdd1d7370819b32fd18c256418fd428958e22278a232",
+      "estado": "PASS"
+    },
+    {
+      "plataforma": "Linux",
+      "archivo": "/media/gerardo/1C02208A02206ACA/Braviestale-entregas-20261012/demo-auditoria-v017/Para-subir/Braviestale-demo-20261013-v017-linux64.tar.bz2",
+      "bytes": 428095657,
+      "recursos_verificados": 648,
+      "scripts_actualizados_verificados": 161,
+      "metodo_codigo": "SHA256 fuente y sello de fuente RenPy en rpyc",
+      "sha256": "2d8cc41feca2ae00f359a5f744cbe04435dec4868539fc79153e03c6400e1f66",
+      "estado": "PASS"
+    },
+    {
+      "plataforma": "Android",
+      "archivo": "/media/gerardo/1C02208A02206ACA/Braviestale-entregas-20261012/demo-auditoria-v017/Para-subir/Braviestale-demo-20261013-v017-android.apk",
+      "bytes": 459637883,
+      "recursos_verificados": 648,
+      "scripts_actualizados_verificados": 161,
+      "metodo_codigo": "SHA256 fuente y sello de fuente RenPy en rpyc",
+      "sha256": "f80f21fe16db9e878f267e13a123c1d7ccae0a4ecc743ea6d9e33a233ea05f2c",
+      "estado": "PASS",
+      "firma_verificada": true,
+      "manifest": [
+        "package: name='org.braviestale.demo' versionCode='1791885907' versionName='0.1.7' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+        "sdkVersion:'21'",
+        "targetSdkVersion:'36'",
+        "native-code: 'arm64-v8a' 'armeabi-v7a' 'x86_64'"
+      ]
+    },
+    {
+      "plataforma": "Web",
+      "archivo": "/media/gerardo/1C02208A02206ACA/Braviestale-entregas-20261012/demo-auditoria-v017/Para-subir/Braviestale-demo-20261013-v017-web.zip",
+      "bytes": 423778062,
+      "sha256": "bc262826941ffcc756ba6cb68e40ffe087215e39cd6c49d64aeab590272691b0",
+      "estado": "PASS",
+      "recursos_verificados": 648,
+      "arranque_guardar_cargar_navegador": true
+    }
+  ],
+  "web_nueva_partida_guardar_cargar": true,
+  "descargas_sin_404": true,
+  "digest_remoto_9_archivos": true,
+  "firma_android_conservada": true,
+  "cierre_hospital_luz_fuego": true,
+  "imagenes_decodificadas": 1333,
+  "recortes_verificados": 142,
+  "fondos_revision_contacto": 287,
+  "enemigos_revision_contacto": 107,
+  "canciones_analisis_completo": 46,
+  "partituras_nuevas": 14,
+  "audio_adicional_decodificado": 125,
+  "renderes_rituales": 288,
+  "pendientes_comerciales": [
+    "Escucha artística completa; análisis de señal no la sustituye.",
+    "Corregir deuda artística concreta de HALLAZGOS_ARTE.txt.",
+    "Portada web de carga propia.",
+    "Playtest humano del balance y dispositivos Windows/Android físicos.",
+    "Medir rendimiento con navegador y GPU de usuario: automatización SwiftShader/nice19 lenta."
+  ],
+  "limites": [
+    "Descargas: digest de servidor y rangos inicial/final; no descarga íntegra de los cuatro paquetes.",
+    "Matrices de render no equivalen a inspección visual de cada cuadro.",
+    "Goal anterior del gestor permanece pausado; no se declaró logrado."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "recursos": 620,
+  "bytes_demo": 351338444,
+  "excluidos_v3_posteriores": [
+    "audio/ampliacion_20261011/music/v3/ballenar_port-v3.ogg",
+    "audio/ampliacion_20261011/music/v3/battle_miasma-v3.ogg",
+    "audio/ampliacion_20261011/music/v3/extenia_frontier-v3.ogg",
+    "audio/ampliacion_20261011/music/v3/flight_horizon-v3.ogg",
+    "audio/ampliacion_20261011/music/v3/forgotten_city-v3.ogg",
+    "audio/ampliacion_20261011/music/v3/lumensia_wind-v3.ogg",
+    "audio/ampliacion_20261011/music/v3/quazelia_circuits-v3.ogg",
+    "audio/ampliacion_20261011/music/v3/rovena_tide-v3.ogg",
+    "audio/ampliacion_20261011/music/v3/sea_voyage-v3.ogg",
+    "audio/ampliacion_20261011/music/v3/secta_whispers-v3.ogg",
+    "audio/ampliacion_20261011/music/v3/slevferia_veil-v3.ogg",
+    "audio/ampliacion_20261011/music/v3/wyndmere_bay-v3.ogg"
+  ]
+}

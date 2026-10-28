@@ -1,0 +1,8 @@
+{
+  "estado": "PROPUESTA_DOCUMENTADA_SIN_IMPLEMENTAR",
+  "archivos_jugables_comprobados": 210,
+  "modificados": [],
+  "pregunta_pendiente": "Recuento de equipo incluye o excluye a Kael",
+  "preferencia_de_diseno": "Huida de ladrones al iniciar asalto; no aplazar ataque por defecto",
+  "fuente": "Último mensaje del autor"
+}

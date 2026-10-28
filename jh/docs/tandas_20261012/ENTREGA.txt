@@ -1,0 +1,33 @@
+TANDAS POR ACTIVIDADES · PRUEBA DEL AUTOR · 12 OCTUBRE 2026
+
+Autorización: una tanda cada diez peleas y una tanda por evento de arco, sólo para probar. Aplicado únicamente a JH. Un worker de prioridad baja; demos, audio, arte, armas y runas originales sin cambios.
+
+REGLAS
+Una formación de tres enemigos es UNA pelea. Cuenta cada pelea terminada (victoria, derrota o retirada) una vez. La audición teatral ficticia se excluye. Cada diez se acumula una tanda; el resto persiste al dormir y guardar/cargar. No reiniciar a cero cada mañana.
+Tiempo aplicado al volver a explorar: no corta el combate, sus textos finales ni una conversación abierta. Durante rescates del asalto se pospone hasta salir de ese tramo; no cambia el temporizador del asalto.
+Cada PASO NUEVO completado de un arco cuesta una tanda: etapas de compañeros, escenas de los 42 arcos de ciudades, pasos/fases del trío, etapas del arco de ladrones y eventos autorales identificados. Cancelar, repetir preguntas, abrir la mochila o revisitar un paso ya conocido no cobra. Conversaciones sin marcador de avance no se clasifican como paso nuevo.
+Deduplicación por identificador canónico: etapa, flag y cierre de campaña de una misma escena no suman tres costes. Si una actividad ya avanzaba el reloj (entrenamiento, noche de campamento, etc.), las franjas transcurridas durante esa visita cubren ese coste de arco. Las tandas por el grupo de diez peleas son independientes: coincidir con un paso de arco puede generar ambas.
+Caminar, compras, equipo, juegos rápidos y catálogo musical siguen libres. No se añade fatiga.
+Guardadas anteriores toman su progreso como base, sin cargos retroactivos. Guardadas nuevas conservan contador, pasos ya cobrados y costes pendientes. No se modificó la partida abierta del usuario.
+
+CALENDARIO
+En la entrada a los loops se concilian el día global y el día de Ciudadela para avances futuros anteriores al asalto: sólo se suman los días que faltan al cruzar medianoche, nunca se duplica el incremento que ya hacía dormir/esperar. Se mantiene el desfase inicial entre ambos calendarios. Después del asalto, la campaña usa su día global habitual.
+Si el avance nuevo alcanza el día 30, el controlador existente comprueba ese umbral al volver a explorar. No se dispara el ataque dentro de un combate ni se reintroducen diálogos antiguos diarios. Los disparadores narrativos originales permanecen.
+
+RUNAS Y ARMAS · REVISIÓN, SIN MODIFICACIÓN
+Runas utilizables: seis elementos, se consiguen por trueque/fabricación/objetos existentes; Combate → Objeto → Invocar elemento. Consume una runa y una acción, no PM. No se equipan ni se lanzan desde la mochila fuera de combate. Probadas contra objetivo normal, anulación y absorción; no basta un icono sin efecto. La runa común aplica el daño/efecto elemental que ya estaba definido; no todos los efectos son garantizados.
+Armas utilizables: Mochila → Armas; selecciona Kael, activo o reserva. Familias heredadas y 14 armas concretas de botín/forja, con bonificaciones. Las copias físicas del inventario limitan cuántos personajes pueden equipar el mismo objeto. La familia elegida y los bonus se usan al crear el combatiente. Cambiar equipo mantiene abierta la mochila. No todos los compañeros tienen variantes visuales para cada arma; Kael y Sable tienen variantes registradas.
+Limitación existente de fabricación: Nessa y Thrain fabrican automáticamente la PRIMERA receta disponible. Falta un selector de receta; no se cambió ese menú por esta consulta.
+
+IMPLEMENTACIÓN
+Nuevo game/78_tandas_actividad.rpy y game/python-packages/tiempo_tandas.py.
+Sólo cuatro conexiones de una línea a scripts existentes: contar al cerrar batalla en 09_combate, aplicar al volver a los loops de aldea/Ciudadela/campaña. No se reescribieron escenas ni se editaron scripts de la misión de ladrones de otro agente. Respaldos y hashes previos en antes/game y RESPALDO.json.
+El interruptor tiempo_prueba_activa y umbral TANDAS_PELEAS=10 permiten revisar después este balance; no se incorporó un nuevo menú de herramientas.
+
+VERIFICACIÓN
+Lint Ren’Py 8.5.3 sin errores. Prueba real aislada código 0: diez iniciar_batalla/battle_end completos, nueve sin coste y décimo una tanda; guardar/cargar después de nueve; resto conservado al dormir, idempotencia y audición excluida. Etapa de Mira ejecutada, repetición gratuita, cierre/flag/etapa sin triple cobro, dos pasos genéricos, práctica con coste previo y migración sin cargos. Medianoche sincroniza calendarios y dormir no duplica; umbral 30 alcanzado sin iniciar asalto dentro del cierre; aplazamiento durante rescate comprobado.
+Seis runas ejecutadas, inventario y PM verificados, nulo/absorbe comprobados. Equipo activo/reserva, una copia, bonificación FUE +3 de espada militar y familia del combatiente comprobados. Capturas de menús en qa/. Resultados en qa/RESULTADOS.json; herramienta de reglas en tools/tandas_20261012/verificar_eventos.py.
+Un fallo previo de fixture asignaba PV superiores al máximo escalado del blanco de absorción. Corregido a media vida máxima, no fue un defecto de la runa. Evidencia conservada con nombre fallo-fixture-salud-antes.txt.
+Esta verificación comprueba reglas y rutas usadas, no sustituye playtest de ritmo/dificultad de todos los arcos ni pruebas Android.
+
+Reiniciar JH y cargar la partida para activar los nuevos scripts.

@@ -1,0 +1,54 @@
+TEST DE DIFICULTAD: ATAQUE DE ALDENBROCK → CIUDADELA
+12 octubre 2026
+
+1080 recorridos simulados dentro del motor Ren’Py con las funciones de daño, IA, CTB, estados, habilidades, objetos y recursos persistentes del código actual. 30 semillas por Don y perfil; seis Dones y dos mochilas. No son 1080 partidas humanas ni una certificación de la interfaz.
+
+Condiciones: nivel 3 fijo todo el tramo; salud/PM completos al iniciar; primera espada (familia corte), sin equipo concreto adicional; dos puntos de nivel repartidos en fuerza y defensa. Mira y Dorian hasta el puente; Mira después. Sin regresar a la aldea, sin farmear ni comprar durante la huida. Se respeta el esfuerzo triple narrativo y el descanso/auxilio gratuito de Karmilla. La pausa en la cueva NO recupera recursos en el código. Se omite EXP y botín aleatorio para mantener nivel y presupuesto controlados. Esto es una prueba conservadora de preparación inicial.
+
+Objetos disponibles: pociones (18 monedas), antídotos (28) y estimulantes (70), vendidos en Aldenbrock. No se añaden tónicos de Ciudadela, baterías sin desfibrilador, runas ni objetos posteriores. Control: 0/5/10 pociones. Mezcla: 0; 4 pociones+1 estimulante; 8 pociones+1 antídoto+1 estimulante. No se certifica que cada ruta hacia el nivel 3 haya reunido el oro para comprar todo: ese punto requiere una prueba económica anterior al ataque.
+
+RESULTADO COMBATIENDO HASTA SUPERAR LOS UMBRALES NARRATIVOS
+
+Mochila solo pociones
+0 objetos: 64/180 (35.6%) completan las ocho peleas.
+Por Don: fuego 11/30, agua 11/30, tierra 10/30, aire 11/30, luz 10/30, sombra 11/30
+5 objetos: 130/180 (72.2%) completan las ocho peleas.
+Por Don: fuego 22/30, agua 22/30, tierra 22/30, aire 22/30, luz 20/30, sombra 22/30
+10 objetos: 180/180 (100.0%) completan las ocho peleas.
+Por Don: fuego 30/30, agua 30/30, tierra 30/30, aire 30/30, luz 30/30, sombra 30/30
+
+Mochila mixta
+0 objetos: 64/180 (35.6%) completan las ocho peleas.
+Por Don: fuego 11/30, agua 11/30, tierra 10/30, aire 11/30, luz 10/30, sombra 11/30
+5 objetos: 96/180 (53.3%) completan las ocho peleas.
+Por Don: fuego 16/30, agua 16/30, tierra 18/30, aire 16/30, luz 13/30, sombra 17/30
+10 objetos: 179/180 (99.4%) completan las ocho peleas.
+Por Don: fuego 30/30, agua 30/30, tierra 30/30, aire 30/30, luz 29/30, sombra 30/30
+
+DIFICULTAD POR TRAMO
+Goblins de la aldea: 1080/1080; 5.7 acciones de aliados+enemigos en promedio.
+Troll del puente: 1080/1080; 25.4 acciones de aliados+enemigos en promedio.
+Cuervos antes del refugio: 1080/1080; 6.1 acciones de aliados+enemigos en promedio.
+Karmilla del patio: 1080/1080; 6.0 acciones de aliados+enemigos en promedio.
+Oleada de cuervos 1: 1080/1080; 2.6 acciones de aliados+enemigos en promedio.
+Oleada de cuervos 2: 1080/1080; 2.7 acciones de aliados+enemigos en promedio.
+Oleada de cuervos 3: 1080/1080; 3.6 acciones de aliados+enemigos en promedio.
+Karmilla y cuervos de la cueva: 713/1080; 58.3 acciones de aliados+enemigos en promedio.
+
+Interpretación: todos los fallos se concentran en Karmilla y sus cuervos en la cueva. Las siete peleas anteriores pasan en todas las muestras, incluso sin objetos. Según la regla propuesta, el recorrido obligatorio antes de la última Karmilla es fácil; la pelea final cambia claramente con la preparación. 5 pociones logra 72.2%, pero una mezcla de cinco objetos solo 53.3%; no conviene llamarlo normal estable todavía. Diez objetos permite 99.4–100%. El jefe final es el pico real; no hay evidencia aquí que justifique endurecer cuervos comunes.
+
+CAUSAS DEL PICO FINAL
+Karmilla del patio: 340 PV base, ATQ10, AGI14, termina al 60% de PV. Karmilla de la cueva: 440 PV base, ATQ12, AGI20, termina al 35%, busca al aliado con menos PV y encadena 3–4 golpes; la acompañan dos cuervos con el doble de PV. Ambas tienen evasión física +0.60. Los valores efectivos se reducen por el modo Fácil fijo (PV×0.85, ATQ×0.75, AGI×0.90). En el patio no se asigna el perfil IA karmilla; en la cueva sí. La diferencia de comportamiento es mayor de lo que sugiere el cambio de ATQ.
+
+DISTINCIÓN: LLEGAR VS. GANAR
+El botón Huir no tiene restricción ni tirada en el motor actual. Las dos escenas de Karmilla aceptan una huida y continúan la historia. Por tanto, la dificultad de llegar a Ciudadela puede ser mucho menor que la de superar a Karmilla combatiendo. Las escenas anteriores, incluido el troll, exigen victoria para continuar: huir allí no equivale a completar el tramo. Es necesario clasificar Karmilla como jefe evitable o cambiar esta regla solamente si el autor lo pide.
+
+LÍMITES Y PRÓXIMA DECISIÓN
+La política automatizada concentra daño, cura aliados heridos, usa magia contra evasión y aprovecha la mochila entre peleas. No busca exhaustivamente la estrategia óptima ni representa a todas las personas competentes. No usa combos normales opcionales ni control de estados deliberado: una política más completa puede mejorar resultados. Las cifras describen estas condiciones, no probabilidades universales de victoria.
+No se modificó balance ni archivos jugables; copia aislada en /tmp. Herramienta reproducible en tools/dificultad_aldea_20261012; detalle por batalla en resultados.json; hashes de fuentes en fuentes.json.
+Recomendación para revisar: conservar peleas comunes; decidir si la huida de Karmilla es intencional; si se desea Normal para cinco objetos combatiendo, ajustar solamente el pico de la cueva (frecuencia del combo, foco persistente o umbral), después repetir la misma batería.
+
+VERIFICACIÓN NATIVA DE HUIDA
+Tres ejecuciones de iniciar_batalla real, con los recursos de entrada a la cueva del perfil Fuego/semilla0 para 0,5,10 objetos: el comando Huir devuelve False, ultima_batalla_huida=True y satisface la condición de continuidad de la escena. PASS 3/3. Registro huida_nativa.json. Combinado con las 1080 muestras que alcanzan la pelea final, llegar aprovechando esta salida es fácil bajo las condiciones de la prueba. No se automatizó la escena de llegada completa.
+
+Durante la prueba cambió externamente 84_poses_armas_escala.rpy: magia_aura_permitida consulta db_id en lugar de eid. Diferencia revisada: selección visual de aura, no modifica las reglas simuladas. La prueba usa la instantánea registrada en fuentes.json.

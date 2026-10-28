@@ -1,0 +1,464 @@
+[
+  {
+    "nombre": "Frisk",
+    "papel": "Principal",
+    "rasgo": "Agencia",
+    "voz_interpretada": "Silencio; conducta depende del jugador."
+  },
+  {
+    "nombre": "Flowey",
+    "papel": "Principal antagonista",
+    "rasgo": "Control",
+    "voz_interpretada": "Falsa cordialidad que se rompe."
+  },
+  {
+    "nombre": "Toriel",
+    "papel": "Principal",
+    "rasgo": "Cuidado y posesión",
+    "voz_interpretada": "Ternura; insistencia protectora."
+  },
+  {
+    "nombre": "Sans",
+    "papel": "Principal",
+    "rasgo": "Desgana y vigilancia",
+    "voz_interpretada": "Chiste corto; seriedad excepcional."
+  },
+  {
+    "nombre": "Papyrus",
+    "papel": "Principal",
+    "rasgo": "Reconocimiento y bondad",
+    "voz_interpretada": "Proclama, explica, invita."
+  },
+  {
+    "nombre": "Undyne",
+    "papel": "Principal",
+    "rasgo": "Convicción",
+    "voz_interpretada": "Desafío; entusiasmo invade vida doméstica."
+  },
+  {
+    "nombre": "Alphys",
+    "papel": "Principal",
+    "rasgo": "Vergüenza y afición",
+    "voz_interpretada": "Vacila, corrige, sobreexplica."
+  },
+  {
+    "nombre": "Mettaton",
+    "papel": "Principal",
+    "rasgo": "Fama y vínculo",
+    "voz_interpretada": "Presenta todo como espectáculo."
+  },
+  {
+    "nombre": "Asgore",
+    "papel": "Principal",
+    "rasgo": "Deber y culpa",
+    "voz_interpretada": "Hospitalidad incómoda, evita violencia verbal."
+  },
+  {
+    "nombre": "Asriel",
+    "papel": "Principal",
+    "rasgo": "Soledad",
+    "voz_interpretada": "Grandiosidad defensiva; petición íntima."
+  },
+  {
+    "nombre": "Chara",
+    "papel": "Principal",
+    "rasgo": "Identidad discutida",
+    "voz_interpretada": "No fijar moralidad universal."
+  },
+  {
+    "nombre": "Napstablook",
+    "papel": "Secundario",
+    "rasgo": "Timidez",
+    "voz_interpretada": "Se disculpa; entusiasmo musical discreto."
+  },
+  {
+    "nombre": "Monster Kid",
+    "papel": "Secundario recurrente",
+    "rasgo": "Admiración",
+    "voz_interpretada": "Entusiasmo; revisa a su ídolo."
+  },
+  {
+    "nombre": "Nice Cream guy",
+    "papel": "Vendedor recurrente",
+    "rasgo": "Optimismo comercial",
+    "voz_interpretada": "Oferta alegre, frustración laboral."
+  },
+  {
+    "nombre": "River Person",
+    "papel": "Servicio recurrente",
+    "rasgo": "Misterio",
+    "voz_interpretada": "Canto y aviso breve."
+  },
+  {
+    "nombre": "QC / vendedora de Snowdin",
+    "papel": "Vendedora",
+    "rasgo": "Pragmatismo",
+    "voz_interpretada": "Cordialidad comercial, límites claros."
+  },
+  {
+    "nombre": "Grillby",
+    "papel": "Tabernero",
+    "rasgo": "Reserva",
+    "voz_interpretada": "Presencia y servicio; casi sin diálogo."
+  },
+  {
+    "nombre": "Gerson",
+    "papel": "Vendedor",
+    "rasgo": "Experiencia",
+    "voz_interpretada": "Ríe, recuerda, no se intimida."
+  },
+  {
+    "nombre": "Bratty",
+    "papel": "Vendedora",
+    "rasgo": "Complicidad",
+    "voz_interpretada": "Completa y corrige a Catty."
+  },
+  {
+    "nombre": "Catty",
+    "papel": "Vendedora",
+    "rasgo": "Complicidad",
+    "voz_interpretada": "Entusiasmo y réplica compartida."
+  },
+  {
+    "nombre": "Burgerpants",
+    "papel": "Vendedor",
+    "rasgo": "Frustración",
+    "voz_interpretada": "Amabilidad laboral; descarga en confianza."
+  },
+  {
+    "nombre": "Temmie de la tienda",
+    "papel": "Vendedora",
+    "rasgo": "Ambición",
+    "voz_interpretada": "Registro peculiar y oferta cambiante."
+  },
+  {
+    "nombre": "Bob",
+    "papel": "Secundario",
+    "rasgo": "Contraste",
+    "voz_interpretada": "Registro normal entre Temmies."
+  },
+  {
+    "nombre": "Onionsan",
+    "papel": "Secundario",
+    "rasgo": "Soledad",
+    "voz_interpretada": "Repite saludo buscando compañía."
+  },
+  {
+    "nombre": "Snowman",
+    "papel": "Secundario",
+    "rasgo": "Deseo de viajar",
+    "voz_interpretada": "Petición pequeña con continuidad."
+  },
+  {
+    "nombre": "Muffet",
+    "papel": "Jefa secundaria",
+    "rasgo": "Negocio",
+    "voz_interpretada": "Dulzura que encubre coerción."
+  },
+  {
+    "nombre": "Mad Dummy",
+    "papel": "Jefe secundario",
+    "rasgo": "Ira",
+    "voz_interpretada": "Acusa, repite, escala."
+  },
+  {
+    "nombre": "Glad Dummy",
+    "papel": "Variante del anterior",
+    "rasgo": "Cambio corporal",
+    "voz_interpretada": "Cambio de conducta, mismo vínculo."
+  },
+  {
+    "nombre": "Mad Mew Mew",
+    "papel": "Jefa Switch",
+    "rasgo": "Identidad corporal",
+    "voz_interpretada": "Variante de edición; no doble persona."
+  },
+  {
+    "nombre": "Froggit",
+    "papel": "Enemigo",
+    "rasgo": "Reconocimiento",
+    "voz_interpretada": "Reacción a elogio o amenaza."
+  },
+  {
+    "nombre": "Whimsun",
+    "papel": "Enemigo",
+    "rasgo": "Miedo",
+    "voz_interpretada": "Vacilación, fragilidad."
+  },
+  {
+    "nombre": "Moldsmal",
+    "papel": "Enemigo",
+    "rasgo": "Expresión corporal",
+    "voz_interpretada": "Movimiento, poca voz."
+  },
+  {
+    "nombre": "Loox",
+    "papel": "Enemigo",
+    "rasgo": "Sensibilidad al trato",
+    "voz_interpretada": "Provocación y respuesta."
+  },
+  {
+    "nombre": "Vegetoid",
+    "papel": "Enemigo",
+    "rasgo": "Nutrición",
+    "voz_interpretada": "Interacción vinculada a comer."
+  },
+  {
+    "nombre": "Migosp",
+    "papel": "Enemigo",
+    "rasgo": "Presión grupal",
+    "voz_interpretada": "Cambia al quedarse solo."
+  },
+  {
+    "nombre": "Snowdrake",
+    "papel": "Enemigo",
+    "rasgo": "Aspiración cómica",
+    "voz_interpretada": "Chiste pide reconocimiento."
+  },
+  {
+    "nombre": "Chilldrake",
+    "papel": "Enemigo",
+    "rasgo": "Rebeldía",
+    "voz_interpretada": "Postura de inconformidad."
+  },
+  {
+    "nombre": "Ice Cap",
+    "papel": "Enemigo",
+    "rasgo": "Vanidad",
+    "voz_interpretada": "Reclama atención a apariencia."
+  },
+  {
+    "nombre": "Lesser Dog",
+    "papel": "Enemigo",
+    "rasgo": "Entusiasmo",
+    "voz_interpretada": "Respuesta corporal exagerada."
+  },
+  {
+    "nombre": "Doggo",
+    "papel": "Enemigo",
+    "rasgo": "Vigilancia",
+    "voz_interpretada": "Percepción condiciona reacción."
+  },
+  {
+    "nombre": "Dogamy",
+    "papel": "Enemigo",
+    "rasgo": "Vínculo",
+    "voz_interpretada": "Interacción de pareja."
+  },
+  {
+    "nombre": "Dogaressa",
+    "papel": "Enemiga",
+    "rasgo": "Vínculo",
+    "voz_interpretada": "Interacción de pareja."
+  },
+  {
+    "nombre": "Greater Dog",
+    "papel": "Enemigo",
+    "rasgo": "Juego",
+    "voz_interpretada": "Poder físico, necesidad simple."
+  },
+  {
+    "nombre": "Gyftrot",
+    "papel": "Enemigo",
+    "rasgo": "Fastidio",
+    "voz_interpretada": "Carga ajena genera conflicto."
+  },
+  {
+    "nombre": "Jerry",
+    "papel": "Enemigo",
+    "rasgo": "Incomodidad social",
+    "voz_interpretada": "Queja; grupo lo evita."
+  },
+  {
+    "nombre": "Glyde",
+    "papel": "Enemigo secreto",
+    "rasgo": "Vanidad",
+    "voz_interpretada": "Exige atención."
+  },
+  {
+    "nombre": "Aaron",
+    "papel": "Enemigo",
+    "rasgo": "Competencia",
+    "voz_interpretada": "Presume mediante cuerpo."
+  },
+  {
+    "nombre": "Woshua",
+    "papel": "Enemigo",
+    "rasgo": "Limpieza",
+    "voz_interpretada": "Objetivo condiciona trato."
+  },
+  {
+    "nombre": "Shyren",
+    "papel": "Enemiga",
+    "rasgo": "Timidez musical",
+    "voz_interpretada": "Participación crece con apoyo."
+  },
+  {
+    "nombre": "Temmie",
+    "papel": "Enemigo",
+    "rasgo": "Excentricidad",
+    "voz_interpretada": "Patrón peculiar; no voz cultural importable."
+  },
+  {
+    "nombre": "Moldbygg",
+    "papel": "Enemigo",
+    "rasgo": "Contacto",
+    "voz_interpretada": "Acción corporal modifica conflicto."
+  },
+  {
+    "nombre": "Vulkin",
+    "papel": "Enemigo",
+    "rasgo": "Entusiasmo",
+    "voz_interpretada": "Amabilidad puede causar daño."
+  },
+  {
+    "nombre": "Tsunderplane",
+    "papel": "Enemigo",
+    "rasgo": "Afecto negado",
+    "voz_interpretada": "Niega interés de forma insistente."
+  },
+  {
+    "nombre": "Pyrope",
+    "papel": "Enemigo",
+    "rasgo": "Calor",
+    "voz_interpretada": "Interacción ligada al entorno."
+  },
+  {
+    "nombre": "Royal Guard 01",
+    "papel": "Enemigo",
+    "rasgo": "Afecto oculto",
+    "voz_interpretada": "Deber y confesión."
+  },
+  {
+    "nombre": "Royal Guard 02",
+    "papel": "Enemigo",
+    "rasgo": "Reciprocidad",
+    "voz_interpretada": "Reacción abre otro trato."
+  },
+  {
+    "nombre": "So Sorry",
+    "papel": "Encuentro secreto",
+    "rasgo": "Torpeza artística",
+    "voz_interpretada": "Disculpa; gesto visual."
+  },
+  {
+    "nombre": "Madjick",
+    "papel": "Enemigo CORE",
+    "rasgo": "Extrañeza",
+    "voz_interpretada": "Regla mágica del encuentro."
+  },
+  {
+    "nombre": "Knight Knight",
+    "papel": "Enemigo CORE",
+    "rasgo": "Reposo",
+    "voz_interpretada": "Respuesta al canto."
+  },
+  {
+    "nombre": "Final Froggit",
+    "papel": "Enemigo CORE",
+    "rasgo": "Comprensión",
+    "voz_interpretada": "Variación del primer encuentro."
+  },
+  {
+    "nombre": "Whimsalot",
+    "papel": "Enemigo CORE",
+    "rasgo": "Convicción",
+    "voz_interpretada": "Reformula timidez previa."
+  },
+  {
+    "nombre": "Astigmatism",
+    "papel": "Enemigo CORE",
+    "rasgo": "Exigencia",
+    "voz_interpretada": "Individualizar lo que pide."
+  },
+  {
+    "nombre": "Memoryhead",
+    "papel": "Amalgama",
+    "rasgo": "Extrañeza",
+    "voz_interpretada": "Comunicación fragmentaria."
+  },
+  {
+    "nombre": "Reaper Bird",
+    "papel": "Amalgama",
+    "rasgo": "Identidad compuesta",
+    "voz_interpretada": "Reconocer componentes mediante acciones."
+  },
+  {
+    "nombre": "Endogeny",
+    "papel": "Amalgama",
+    "rasgo": "Vínculo",
+    "voz_interpretada": "Juego y reconocimiento corporal."
+  },
+  {
+    "nombre": "Lemon Bread",
+    "papel": "Amalgama",
+    "rasgo": "Identidad compuesta",
+    "voz_interpretada": "Gestos y familiaridad."
+  },
+  {
+    "nombre": "Snowdrake's mother",
+    "papel": "Amalgama",
+    "rasgo": "Familia",
+    "voz_interpretada": "Horror y cuidado coexisten."
+  },
+  {
+    "nombre": "Annoying Dog",
+    "papel": "Metapersonaje",
+    "rasgo": "Interferencia",
+    "voz_interpretada": "Acción cómica; no monólogo."
+  },
+  {
+    "nombre": "Rock / roca de Ruins",
+    "papel": "Secundario",
+    "rasgo": "Negociación",
+    "voz_interpretada": "Regatea una acción mínima."
+  },
+  {
+    "nombre": "Mouse / ratón recurrente",
+    "papel": "Secundario",
+    "rasgo": "Aspiración",
+    "voz_interpretada": "Entorno cuenta progreso sin diálogo."
+  },
+  {
+    "nombre": "Small bird",
+    "papel": "Servicio",
+    "rasgo": "Determinación",
+    "voz_interpretada": "Ayuda corporal, sin discurso."
+  },
+  {
+    "nombre": "Heats Flamesman",
+    "papel": "Secundario",
+    "rasgo": "Reconocimiento",
+    "voz_interpretada": "Pide recordar su nombre."
+  },
+  {
+    "nombre": "Dress Lion",
+    "papel": "Secundario",
+    "rasgo": "Expresión",
+    "voz_interpretada": "Interés propio fuera del conflicto."
+  },
+  {
+    "nombre": "Snowdrake's father",
+    "papel": "Secundario",
+    "rasgo": "Familia",
+    "voz_interpretada": "Contrapunto doméstico."
+  },
+  {
+    "nombre": "W.D. Gaster",
+    "papel": "Figura oculta",
+    "rasgo": "Ausencia",
+    "voz_interpretada": "Evidencia fragmentaria; no voz inventada."
+  },
+  {
+    "nombre": "Goner Kid",
+    "papel": "Secundario raro",
+    "rasgo": "Existencia",
+    "voz_interpretada": "Pregunta inquietante; evitar teorías como hechos."
+  },
+  {
+    "nombre": "Mystery man",
+    "papel": "Figura rara",
+    "rasgo": "Ambigüedad",
+    "voz_interpretada": "No identificarlo con certeza como Gaster."
+  }
+]

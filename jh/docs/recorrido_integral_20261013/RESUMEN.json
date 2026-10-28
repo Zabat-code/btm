@@ -1,0 +1,1272 @@
+{
+  "estado": {
+    "completo": true,
+    "rutas": 90,
+    "preparadas": 68,
+    "asaltos": 3060,
+    "piloto": false
+  },
+  "bloqueos": {
+    "Cuervos antes del refugio": 11,
+    "Troll del puente": 7,
+    "preparada": 68,
+    "ents_previos_incompletos": 4
+  },
+  "niveles_llegada": {
+    "3": 90
+  },
+  "niveles_finales_preparados": {
+    "15": 3,
+    "19": 20,
+    "17": 24,
+    "18": 15,
+    "16": 6
+  },
+  "asalto": {
+    "0": {
+      "total": 1020,
+      "victorias": 0,
+      "asequibles": 1020
+    },
+    "10": {
+      "total": 1020,
+      "victorias": 0,
+      "asequibles": 210
+    },
+    "30": {
+      "total": 1020,
+      "victorias": 61,
+      "asequibles": 0
+    }
+  },
+  "rankings": {
+    "bajas": [
+      {
+        "personaje": "Elyra",
+        "participaciones": 3339,
+        "acciones": 28373,
+        "muertes": 1130,
+        "dano": 1206033,
+        "curacion": 145835,
+        "estados": 1624,
+        "estados_nuevos": 1507,
+        "bajas_por100_combates": 33.84,
+        "dano_por_combate": 361.2,
+        "curacion_por_combate": 43.68,
+        "estados_por_combate": 0.49
+      },
+      {
+        "personaje": "Kael",
+        "participaciones": 30395,
+        "acciones": 139372,
+        "muertes": 6328,
+        "dano": 6214907,
+        "curacion": 502339,
+        "estados": 14450,
+        "estados_nuevos": 14167,
+        "bajas_por100_combates": 20.82,
+        "dano_por_combate": 204.47,
+        "curacion_por_combate": 16.53,
+        "estados_por_combate": 0.48
+      },
+      {
+        "personaje": "Dorian",
+        "participaciones": 5526,
+        "acciones": 40799,
+        "muertes": 1127,
+        "dano": 1456932,
+        "curacion": 149000,
+        "estados": 6222,
+        "estados_nuevos": 6213,
+        "bajas_por100_combates": 20.39,
+        "dano_por_combate": 263.65,
+        "curacion_por_combate": 26.96,
+        "estados_por_combate": 1.13
+      },
+      {
+        "personaje": "Mira",
+        "participaciones": 11572,
+        "acciones": 59605,
+        "muertes": 1868,
+        "dano": 2950391,
+        "curacion": 568569,
+        "estados": 6306,
+        "estados_nuevos": 5791,
+        "bajas_por100_combates": 16.14,
+        "dano_por_combate": 254.96,
+        "curacion_por_combate": 49.13,
+        "estados_por_combate": 0.54
+      },
+      {
+        "personaje": "Wren",
+        "participaciones": 14330,
+        "acciones": 75872,
+        "muertes": 1809,
+        "dano": 1109219,
+        "curacion": 1442054,
+        "estados": 24059,
+        "estados_nuevos": 23951,
+        "bajas_por100_combates": 12.62,
+        "dano_por_combate": 77.41,
+        "curacion_por_combate": 100.63,
+        "estados_por_combate": 1.68
+      },
+      {
+        "personaje": "Sable",
+        "participaciones": 9960,
+        "acciones": 53638,
+        "muertes": 1124,
+        "dano": 2908860,
+        "curacion": 117452,
+        "estados": 0,
+        "estados_nuevos": 0,
+        "bajas_por100_combates": 11.29,
+        "dano_por_combate": 292.05,
+        "curacion_por_combate": 11.79,
+        "estados_por_combate": 0.0
+      },
+      {
+        "personaje": "Theron",
+        "participaciones": 12535,
+        "acciones": 52908,
+        "muertes": 1300,
+        "dano": 6367811,
+        "curacion": 139240,
+        "estados": 2560,
+        "estados_nuevos": 2488,
+        "bajas_por100_combates": 10.37,
+        "dano_por_combate": 508.0,
+        "curacion_por_combate": 11.11,
+        "estados_por_combate": 0.2
+      }
+    ],
+    "dano": [
+      {
+        "personaje": "Theron",
+        "participaciones": 12535,
+        "acciones": 52908,
+        "muertes": 1300,
+        "dano": 6367811,
+        "curacion": 139240,
+        "estados": 2560,
+        "estados_nuevos": 2488,
+        "bajas_por100_combates": 10.37,
+        "dano_por_combate": 508.0,
+        "curacion_por_combate": 11.11,
+        "estados_por_combate": 0.2
+      },
+      {
+        "personaje": "Elyra",
+        "participaciones": 3339,
+        "acciones": 28373,
+        "muertes": 1130,
+        "dano": 1206033,
+        "curacion": 145835,
+        "estados": 1624,
+        "estados_nuevos": 1507,
+        "bajas_por100_combates": 33.84,
+        "dano_por_combate": 361.2,
+        "curacion_por_combate": 43.68,
+        "estados_por_combate": 0.49
+      },
+      {
+        "personaje": "Sable",
+        "participaciones": 9960,
+        "acciones": 53638,
+        "muertes": 1124,
+        "dano": 2908860,
+        "curacion": 117452,
+        "estados": 0,
+        "estados_nuevos": 0,
+        "bajas_por100_combates": 11.29,
+        "dano_por_combate": 292.05,
+        "curacion_por_combate": 11.79,
+        "estados_por_combate": 0.0
+      },
+      {
+        "personaje": "Dorian",
+        "participaciones": 5526,
+        "acciones": 40799,
+        "muertes": 1127,
+        "dano": 1456932,
+        "curacion": 149000,
+        "estados": 6222,
+        "estados_nuevos": 6213,
+        "bajas_por100_combates": 20.39,
+        "dano_por_combate": 263.65,
+        "curacion_por_combate": 26.96,
+        "estados_por_combate": 1.13
+      },
+      {
+        "personaje": "Mira",
+        "participaciones": 11572,
+        "acciones": 59605,
+        "muertes": 1868,
+        "dano": 2950391,
+        "curacion": 568569,
+        "estados": 6306,
+        "estados_nuevos": 5791,
+        "bajas_por100_combates": 16.14,
+        "dano_por_combate": 254.96,
+        "curacion_por_combate": 49.13,
+        "estados_por_combate": 0.54
+      },
+      {
+        "personaje": "Kael",
+        "participaciones": 30395,
+        "acciones": 139372,
+        "muertes": 6328,
+        "dano": 6214907,
+        "curacion": 502339,
+        "estados": 14450,
+        "estados_nuevos": 14167,
+        "bajas_por100_combates": 20.82,
+        "dano_por_combate": 204.47,
+        "curacion_por_combate": 16.53,
+        "estados_por_combate": 0.48
+      },
+      {
+        "personaje": "Wren",
+        "participaciones": 14330,
+        "acciones": 75872,
+        "muertes": 1809,
+        "dano": 1109219,
+        "curacion": 1442054,
+        "estados": 24059,
+        "estados_nuevos": 23951,
+        "bajas_por100_combates": 12.62,
+        "dano_por_combate": 77.41,
+        "curacion_por_combate": 100.63,
+        "estados_por_combate": 1.68
+      }
+    ],
+    "curacion": [
+      {
+        "personaje": "Wren",
+        "participaciones": 14330,
+        "acciones": 75872,
+        "muertes": 1809,
+        "dano": 1109219,
+        "curacion": 1442054,
+        "estados": 24059,
+        "estados_nuevos": 23951,
+        "bajas_por100_combates": 12.62,
+        "dano_por_combate": 77.41,
+        "curacion_por_combate": 100.63,
+        "estados_por_combate": 1.68
+      },
+      {
+        "personaje": "Mira",
+        "participaciones": 11572,
+        "acciones": 59605,
+        "muertes": 1868,
+        "dano": 2950391,
+        "curacion": 568569,
+        "estados": 6306,
+        "estados_nuevos": 5791,
+        "bajas_por100_combates": 16.14,
+        "dano_por_combate": 254.96,
+        "curacion_por_combate": 49.13,
+        "estados_por_combate": 0.54
+      },
+      {
+        "personaje": "Elyra",
+        "participaciones": 3339,
+        "acciones": 28373,
+        "muertes": 1130,
+        "dano": 1206033,
+        "curacion": 145835,
+        "estados": 1624,
+        "estados_nuevos": 1507,
+        "bajas_por100_combates": 33.84,
+        "dano_por_combate": 361.2,
+        "curacion_por_combate": 43.68,
+        "estados_por_combate": 0.49
+      },
+      {
+        "personaje": "Dorian",
+        "participaciones": 5526,
+        "acciones": 40799,
+        "muertes": 1127,
+        "dano": 1456932,
+        "curacion": 149000,
+        "estados": 6222,
+        "estados_nuevos": 6213,
+        "bajas_por100_combates": 20.39,
+        "dano_por_combate": 263.65,
+        "curacion_por_combate": 26.96,
+        "estados_por_combate": 1.13
+      },
+      {
+        "personaje": "Kael",
+        "participaciones": 30395,
+        "acciones": 139372,
+        "muertes": 6328,
+        "dano": 6214907,
+        "curacion": 502339,
+        "estados": 14450,
+        "estados_nuevos": 14167,
+        "bajas_por100_combates": 20.82,
+        "dano_por_combate": 204.47,
+        "curacion_por_combate": 16.53,
+        "estados_por_combate": 0.48
+      },
+      {
+        "personaje": "Sable",
+        "participaciones": 9960,
+        "acciones": 53638,
+        "muertes": 1124,
+        "dano": 2908860,
+        "curacion": 117452,
+        "estados": 0,
+        "estados_nuevos": 0,
+        "bajas_por100_combates": 11.29,
+        "dano_por_combate": 292.05,
+        "curacion_por_combate": 11.79,
+        "estados_por_combate": 0.0
+      },
+      {
+        "personaje": "Theron",
+        "participaciones": 12535,
+        "acciones": 52908,
+        "muertes": 1300,
+        "dano": 6367811,
+        "curacion": 139240,
+        "estados": 2560,
+        "estados_nuevos": 2488,
+        "bajas_por100_combates": 10.37,
+        "dano_por_combate": 508.0,
+        "curacion_por_combate": 11.11,
+        "estados_por_combate": 0.2
+      }
+    ],
+    "estados": [
+      {
+        "personaje": "Wren",
+        "participaciones": 14330,
+        "acciones": 75872,
+        "muertes": 1809,
+        "dano": 1109219,
+        "curacion": 1442054,
+        "estados": 24059,
+        "estados_nuevos": 23951,
+        "bajas_por100_combates": 12.62,
+        "dano_por_combate": 77.41,
+        "curacion_por_combate": 100.63,
+        "estados_por_combate": 1.68
+      },
+      {
+        "personaje": "Dorian",
+        "participaciones": 5526,
+        "acciones": 40799,
+        "muertes": 1127,
+        "dano": 1456932,
+        "curacion": 149000,
+        "estados": 6222,
+        "estados_nuevos": 6213,
+        "bajas_por100_combates": 20.39,
+        "dano_por_combate": 263.65,
+        "curacion_por_combate": 26.96,
+        "estados_por_combate": 1.13
+      },
+      {
+        "personaje": "Mira",
+        "participaciones": 11572,
+        "acciones": 59605,
+        "muertes": 1868,
+        "dano": 2950391,
+        "curacion": 568569,
+        "estados": 6306,
+        "estados_nuevos": 5791,
+        "bajas_por100_combates": 16.14,
+        "dano_por_combate": 254.96,
+        "curacion_por_combate": 49.13,
+        "estados_por_combate": 0.54
+      },
+      {
+        "personaje": "Elyra",
+        "participaciones": 3339,
+        "acciones": 28373,
+        "muertes": 1130,
+        "dano": 1206033,
+        "curacion": 145835,
+        "estados": 1624,
+        "estados_nuevos": 1507,
+        "bajas_por100_combates": 33.84,
+        "dano_por_combate": 361.2,
+        "curacion_por_combate": 43.68,
+        "estados_por_combate": 0.49
+      },
+      {
+        "personaje": "Kael",
+        "participaciones": 30395,
+        "acciones": 139372,
+        "muertes": 6328,
+        "dano": 6214907,
+        "curacion": 502339,
+        "estados": 14450,
+        "estados_nuevos": 14167,
+        "bajas_por100_combates": 20.82,
+        "dano_por_combate": 204.47,
+        "curacion_por_combate": 16.53,
+        "estados_por_combate": 0.48
+      },
+      {
+        "personaje": "Theron",
+        "participaciones": 12535,
+        "acciones": 52908,
+        "muertes": 1300,
+        "dano": 6367811,
+        "curacion": 139240,
+        "estados": 2560,
+        "estados_nuevos": 2488,
+        "bajas_por100_combates": 10.37,
+        "dano_por_combate": 508.0,
+        "curacion_por_combate": 11.11,
+        "estados_por_combate": 0.2
+      },
+      {
+        "personaje": "Sable",
+        "participaciones": 9960,
+        "acciones": 53638,
+        "muertes": 1124,
+        "dano": 2908860,
+        "curacion": 117452,
+        "estados": 0,
+        "estados_nuevos": 0,
+        "bajas_por100_combates": 11.29,
+        "dano_por_combate": 292.05,
+        "curacion_por_combate": 11.79,
+        "estados_por_combate": 0.0
+      }
+    ]
+  },
+  "totales": {
+    "prota": {
+      "participaciones": 30395,
+      "acciones": 139372,
+      "muertes": 6328,
+      "dano": 6214907,
+      "curacion": 502339,
+      "estados": 14450,
+      "estados_nuevos": 14167,
+      "bajas_por100_combates": 20.82,
+      "dano_por_combate": 204.47,
+      "curacion_por_combate": 16.53,
+      "estados_por_combate": 0.48
+    },
+    "mira": {
+      "participaciones": 11572,
+      "acciones": 59605,
+      "muertes": 1868,
+      "dano": 2950391,
+      "curacion": 568569,
+      "estados": 6306,
+      "estados_nuevos": 5791,
+      "bajas_por100_combates": 16.14,
+      "dano_por_combate": 254.96,
+      "curacion_por_combate": 49.13,
+      "estados_por_combate": 0.54
+    },
+    "dorian": {
+      "participaciones": 5526,
+      "acciones": 40799,
+      "muertes": 1127,
+      "dano": 1456932,
+      "curacion": 149000,
+      "estados": 6222,
+      "estados_nuevos": 6213,
+      "bajas_por100_combates": 20.39,
+      "dano_por_combate": 263.65,
+      "curacion_por_combate": 26.96,
+      "estados_por_combate": 1.13
+    },
+    "wren": {
+      "participaciones": 14330,
+      "acciones": 75872,
+      "muertes": 1809,
+      "dano": 1109219,
+      "curacion": 1442054,
+      "estados": 24059,
+      "estados_nuevos": 23951,
+      "bajas_por100_combates": 12.62,
+      "dano_por_combate": 77.41,
+      "curacion_por_combate": 100.63,
+      "estados_por_combate": 1.68
+    },
+    "theron": {
+      "participaciones": 12535,
+      "acciones": 52908,
+      "muertes": 1300,
+      "dano": 6367811,
+      "curacion": 139240,
+      "estados": 2560,
+      "estados_nuevos": 2488,
+      "bajas_por100_combates": 10.37,
+      "dano_por_combate": 508.0,
+      "curacion_por_combate": 11.11,
+      "estados_por_combate": 0.2
+    },
+    "sable": {
+      "participaciones": 9960,
+      "acciones": 53638,
+      "muertes": 1124,
+      "dano": 2908860,
+      "curacion": 117452,
+      "estados": 0,
+      "estados_nuevos": 0,
+      "bajas_por100_combates": 11.29,
+      "dano_por_combate": 292.05,
+      "curacion_por_combate": 11.79,
+      "estados_por_combate": 0.0
+    },
+    "gorrak_temporal": {
+      "participaciones": 3060,
+      "acciones": 32554,
+      "muertes": 0,
+      "dano": 1190083,
+      "curacion": 1749,
+      "estados": 0,
+      "estados_nuevos": 0,
+      "bajas_por100_combates": 0.0,
+      "dano_por_combate": 388.92,
+      "curacion_por_combate": 0.57,
+      "estados_por_combate": 0.0
+    },
+    "combo_compartido": {
+      "participaciones": 0,
+      "acciones": 0,
+      "muertes": 0,
+      "dano": 193894,
+      "curacion": 0,
+      "estados": 2156,
+      "estados_nuevos": 1214,
+      "bajas_por100_combates": null,
+      "dano_por_combate": null,
+      "curacion_por_combate": null,
+      "estados_por_combate": null
+    },
+    "elyra": {
+      "participaciones": 3339,
+      "acciones": 28373,
+      "muertes": 1130,
+      "dano": 1206033,
+      "curacion": 145835,
+      "estados": 1624,
+      "estados_nuevos": 1507,
+      "bajas_por100_combates": 33.84,
+      "dano_por_combate": 361.2,
+      "curacion_por_combate": 43.68,
+      "estados_por_combate": 0.49
+    }
+  },
+  "recorrido": {
+    "prota": {
+      "participaciones": 5915,
+      "acciones": 21989,
+      "muertes": 357,
+      "dano": 529996,
+      "curacion": 167798,
+      "estados": 2049,
+      "estados_nuevos": 1991,
+      "bajas_por100_combates": 6.04,
+      "dano_por_combate": 89.6,
+      "curacion_por_combate": 28.37,
+      "estados_por_combate": 0.35
+    },
+    "mira": {
+      "participaciones": 5743,
+      "acciones": 23514,
+      "muertes": 291,
+      "dano": 883479,
+      "curacion": 230134,
+      "estados": 3253,
+      "estados_nuevos": 3117,
+      "bajas_por100_combates": 5.07,
+      "dano_por_combate": 153.84,
+      "curacion_por_combate": 40.07,
+      "estados_por_combate": 0.57
+    },
+    "dorian": {
+      "participaciones": 180,
+      "acciones": 1163,
+      "muertes": 12,
+      "dano": 15056,
+      "curacion": 7826,
+      "estados": 0,
+      "estados_nuevos": 0,
+      "bajas_por100_combates": 6.67,
+      "dano_por_combate": 83.64,
+      "curacion_por_combate": 43.48,
+      "estados_por_combate": 0.0
+    },
+    "wren": {
+      "participaciones": 4916,
+      "acciones": 18496,
+      "muertes": 168,
+      "dano": 199703,
+      "curacion": 283510,
+      "estados": 3067,
+      "estados_nuevos": 3039,
+      "bajas_por100_combates": 3.42,
+      "dano_por_combate": 40.62,
+      "curacion_por_combate": 57.67,
+      "estados_por_combate": 0.62
+    },
+    "theron": {
+      "participaciones": 523,
+      "acciones": 2892,
+      "muertes": 68,
+      "dano": 226577,
+      "curacion": 31353,
+      "estados": 155,
+      "estados_nuevos": 142,
+      "bajas_por100_combates": 13.0,
+      "dano_por_combate": 433.23,
+      "curacion_por_combate": 59.95,
+      "estados_por_combate": 0.3
+    }
+  },
+  "asaltos": {
+    "prota": {
+      "participaciones": 24480,
+      "acciones": 117383,
+      "muertes": 5971,
+      "dano": 5684911,
+      "curacion": 334541,
+      "estados": 12401,
+      "estados_nuevos": 12176,
+      "bajas_por100_combates": 24.39,
+      "dano_por_combate": 232.23,
+      "curacion_por_combate": 13.67,
+      "estados_por_combate": 0.51
+    },
+    "theron": {
+      "participaciones": 12012,
+      "acciones": 50016,
+      "muertes": 1232,
+      "dano": 6141234,
+      "curacion": 107887,
+      "estados": 2405,
+      "estados_nuevos": 2346,
+      "bajas_por100_combates": 10.26,
+      "dano_por_combate": 511.26,
+      "curacion_por_combate": 8.98,
+      "estados_por_combate": 0.2
+    },
+    "sable": {
+      "participaciones": 9960,
+      "acciones": 53638,
+      "muertes": 1124,
+      "dano": 2908860,
+      "curacion": 117452,
+      "estados": 0,
+      "estados_nuevos": 0,
+      "bajas_por100_combates": 11.29,
+      "dano_por_combate": 292.05,
+      "curacion_por_combate": 11.79,
+      "estados_por_combate": 0.0
+    },
+    "wren": {
+      "participaciones": 9414,
+      "acciones": 57376,
+      "muertes": 1641,
+      "dano": 909516,
+      "curacion": 1158544,
+      "estados": 20992,
+      "estados_nuevos": 20912,
+      "bajas_por100_combates": 17.43,
+      "dano_por_combate": 96.61,
+      "curacion_por_combate": 123.07,
+      "estados_por_combate": 2.23
+    },
+    "mira": {
+      "participaciones": 5829,
+      "acciones": 36091,
+      "muertes": 1577,
+      "dano": 2066912,
+      "curacion": 338435,
+      "estados": 3053,
+      "estados_nuevos": 2674,
+      "bajas_por100_combates": 27.05,
+      "dano_por_combate": 354.59,
+      "curacion_por_combate": 58.06,
+      "estados_por_combate": 0.52
+    },
+    "dorian": {
+      "participaciones": 5346,
+      "acciones": 39636,
+      "muertes": 1115,
+      "dano": 1441876,
+      "curacion": 141174,
+      "estados": 6222,
+      "estados_nuevos": 6213,
+      "bajas_por100_combates": 20.86,
+      "dano_por_combate": 269.71,
+      "curacion_por_combate": 26.41,
+      "estados_por_combate": 1.16
+    },
+    "gorrak_temporal": {
+      "participaciones": 3060,
+      "acciones": 32554,
+      "muertes": 0,
+      "dano": 1190083,
+      "curacion": 1749,
+      "estados": 0,
+      "estados_nuevos": 0,
+      "bajas_por100_combates": 0.0,
+      "dano_por_combate": 388.92,
+      "curacion_por_combate": 0.57,
+      "estados_por_combate": 0.0
+    },
+    "combo_compartido": {
+      "participaciones": 0,
+      "acciones": 0,
+      "muertes": 0,
+      "dano": 193894,
+      "curacion": 0,
+      "estados": 2156,
+      "estados_nuevos": 1214,
+      "bajas_por100_combates": null,
+      "dano_por_combate": null,
+      "curacion_por_combate": null,
+      "estados_por_combate": null
+    },
+    "elyra": {
+      "participaciones": 3339,
+      "acciones": 28373,
+      "muertes": 1130,
+      "dano": 1206033,
+      "curacion": 145835,
+      "estados": 1624,
+      "estados_nuevos": 1507,
+      "bajas_por100_combates": 33.84,
+      "dano_por_combate": 361.2,
+      "curacion_por_combate": 43.68,
+      "estados_por_combate": 0.49
+    }
+  },
+  "destigio": {
+    "prota": {
+      "participaciones": 3060,
+      "acciones": 50888,
+      "muertes": 5969,
+      "dano": 1214296,
+      "curacion": 334141,
+      "estados": 1661,
+      "estados_nuevos": 1640,
+      "bajas_por100_combates": 195.07,
+      "dano_por_combate": 396.83,
+      "curacion_por_combate": 109.2,
+      "estados_por_combate": 0.54
+    },
+    "mira": {
+      "participaciones": 1020,
+      "acciones": 19841,
+      "muertes": 1577,
+      "dano": 647480,
+      "curacion": 322397,
+      "estados": 1174,
+      "estados_nuevos": 1063,
+      "bajas_por100_combates": 154.61,
+      "dano_por_combate": 634.78,
+      "curacion_por_combate": 316.08,
+      "estados_por_combate": 1.15
+    },
+    "dorian": {
+      "participaciones": 1020,
+      "acciones": 21826,
+      "muertes": 1115,
+      "dano": 675245,
+      "curacion": 140708,
+      "estados": 1022,
+      "estados_nuevos": 1020,
+      "bajas_por100_combates": 109.31,
+      "dano_por_combate": 662.0,
+      "curacion_por_combate": 137.95,
+      "estados_por_combate": 1.0
+    },
+    "combo_compartido": {
+      "participaciones": 0,
+      "acciones": 0,
+      "muertes": 0,
+      "dano": 55270,
+      "curacion": 0,
+      "estados": 586,
+      "estados_nuevos": 407,
+      "bajas_por100_combates": null,
+      "dano_por_combate": null,
+      "curacion_por_combate": null,
+      "estados_por_combate": null
+    },
+    "theron": {
+      "participaciones": 1020,
+      "acciones": 15597,
+      "muertes": 1232,
+      "dano": 945603,
+      "curacion": 107887,
+      "estados": 592,
+      "estados_nuevos": 566,
+      "bajas_por100_combates": 120.78,
+      "dano_por_combate": 927.06,
+      "curacion_por_combate": 105.77,
+      "estados_por_combate": 0.58
+    },
+    "wren": {
+      "participaciones": 1020,
+      "acciones": 21342,
+      "muertes": 1641,
+      "dano": 149372,
+      "curacion": 1138199,
+      "estados": 4472,
+      "estados_nuevos": 4462,
+      "bajas_por100_combates": 160.88,
+      "dano_por_combate": 146.44,
+      "curacion_por_combate": 1115.88,
+      "estados_por_combate": 4.38
+    },
+    "elyra": {
+      "participaciones": 1020,
+      "acciones": 20486,
+      "muertes": 1130,
+      "dano": 725838,
+      "curacion": 145835,
+      "estados": 900,
+      "estados_nuevos": 854,
+      "bajas_por100_combates": 110.78,
+      "dano_por_combate": 711.61,
+      "curacion_por_combate": 142.98,
+      "estados_por_combate": 0.88
+    },
+    "sable": {
+      "participaciones": 1020,
+      "acciones": 21543,
+      "muertes": 1124,
+      "dano": 499765,
+      "curacion": 117452,
+      "estados": 0,
+      "estados_nuevos": 0,
+      "bajas_por100_combates": 110.2,
+      "dano_por_combate": 489.97,
+      "curacion_por_combate": 115.15,
+      "estados_por_combate": 0.0
+    }
+  },
+  "combates": {
+    "Goblins de la aldea": {
+      "batallas": 90,
+      "victorias": 90,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Troll del puente": {
+      "batallas": 90,
+      "victorias": 83,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 51
+    },
+    "Cuervos antes del refugio": {
+      "batallas": 83,
+      "victorias": 72,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 30
+    },
+    "Karmilla del patio": {
+      "batallas": 72,
+      "victorias": 72,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Oleada de cuervos 1": {
+      "batallas": 72,
+      "victorias": 72,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Oleada de cuervos 2": {
+      "batallas": 72,
+      "victorias": 72,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Oleada de cuervos 3": {
+      "batallas": 72,
+      "victorias": 72,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Karmilla y cuervos de la cueva": {
+      "batallas": 72,
+      "victorias": 0,
+      "huidas": 72,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Cacería de goblins / contrato Wren": {
+      "batallas": 233,
+      "victorias": 233,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "contrato Wren sendero_karmilla": {
+      "batallas": 252,
+      "victorias": 252,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "contrato Wren cruce_cueva_huida": {
+      "batallas": 324,
+      "victorias": 324,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Silvan manada 1": {
+      "batallas": 72,
+      "victorias": 72,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Silvan manada 2": {
+      "batallas": 72,
+      "victorias": 72,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Silvan alfa": {
+      "batallas": 72,
+      "victorias": 72,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Viaje Registro robado cruce_cueva_huida": {
+      "batallas": 20,
+      "victorias": 20,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Viaje Registro robado sendero_karmilla": {
+      "batallas": 30,
+      "victorias": 30,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Registro robado": {
+      "batallas": 72,
+      "victorias": 72,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Viaje Guardián del códice sendero_karmilla": {
+      "batallas": 22,
+      "victorias": 22,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Guardián del códice": {
+      "batallas": 72,
+      "victorias": 72,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Misión veinte ents previa a jefes sendero_karmilla": {
+      "batallas": 836,
+      "victorias": 836,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Misión veinte ents previa a jefes cruce_cueva_huida": {
+      "batallas": 927,
+      "victorias": 927,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Troll rescate Dorian": {
+      "batallas": 156,
+      "victorias": 68,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 386
+    },
+    "entrenamiento sendero_karmilla": {
+      "batallas": 195,
+      "victorias": 195,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "entrenamiento cruce_cueva_huida": {
+      "batallas": 202,
+      "victorias": 202,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Gorrak 1": {
+      "batallas": 68,
+      "victorias": 68,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 31
+    },
+    "Gorrak 2": {
+      "batallas": 111,
+      "victorias": 68,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 156
+    },
+    "Duelo recluta Sable": {
+      "batallas": 68,
+      "victorias": 68,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 6
+    },
+    "Viaje Dragón de la Falla subsuelo_tramo_3": {
+      "batallas": 20,
+      "victorias": 19,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 2
+    },
+    "Dragón de la Falla": {
+      "batallas": 65,
+      "victorias": 15,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 181
+    },
+    "Regreso al refugio subsuelo_tramo_3": {
+      "batallas": 17,
+      "victorias": 15,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 6
+    },
+    "Rey de los ladrones": {
+      "batallas": 68,
+      "victorias": 68,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Exploración opcional sendero_karmilla": {
+      "batallas": 507,
+      "victorias": 507,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Viaje Cacería de goblins / contrato Wren cruce_cueva_huida": {
+      "batallas": 42,
+      "victorias": 42,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Regreso al refugio cruce_cueva_huida": {
+      "batallas": 45,
+      "victorias": 38,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 14
+    },
+    "Regreso al refugio sendero_karmilla": {
+      "batallas": 32,
+      "victorias": 32,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Viaje códice cruce_cueva_huida": {
+      "batallas": 35,
+      "victorias": 35,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Viaje códice sendero_karmilla": {
+      "batallas": 33,
+      "victorias": 33,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Viaje Dragón de la Falla subsuelo_tramo_1": {
+      "batallas": 24,
+      "victorias": 24,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Viaje Dragón de la Falla subsuelo_tramo_4": {
+      "batallas": 20,
+      "victorias": 18,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 4
+    },
+    "Regreso al refugio subsuelo_tramo_4": {
+      "batallas": 18,
+      "victorias": 13,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 18
+    },
+    "Regreso al refugio subsuelo_tramo_2": {
+      "batallas": 12,
+      "victorias": 12,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 8
+    },
+    "Exploración opcional cruce_cueva_huida": {
+      "batallas": 488,
+      "victorias": 488,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Viaje Dragón de la Falla subsuelo_tramo_2": {
+      "batallas": 19,
+      "victorias": 19,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Viaje Cacería de goblins / contrato Wren sendero_karmilla": {
+      "batallas": 13,
+      "victorias": 13,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Viaje Guardián del códice cruce_cueva_huida": {
+      "batallas": 10,
+      "victorias": 10,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Regreso al refugio subsuelo_tramo_1": {
+      "batallas": 11,
+      "victorias": 11,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Regreso al refugio sendero_montana": {
+      "batallas": 7,
+      "victorias": 7,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 1
+    },
+    "Regreso al refugio sendero_rocas_ciudadela": {
+      "batallas": 2,
+      "victorias": 1,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 2
+    },
+    "Rescate taberna_marta": {
+      "batallas": 3060,
+      "victorias": 3060,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Rescate barrio_refugiados": {
+      "batallas": 3060,
+      "victorias": 3060,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Rescate muralla": {
+      "batallas": 3060,
+      "victorias": 3060,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Incursión taberna_marta": {
+      "batallas": 1935,
+      "victorias": 1935,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Rescate muelle_ciudadela": {
+      "batallas": 3060,
+      "victorias": 3060,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Incursión coliseo": {
+      "batallas": 765,
+      "victorias": 765,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Rescate coliseo": {
+      "batallas": 3060,
+      "victorias": 3060,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 2
+    },
+    "Destigio": {
+      "batallas": 3060,
+      "victorias": 61,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 13788
+    },
+    "Incursión avenida_principal": {
+      "batallas": 2205,
+      "victorias": 2205,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Incursión ciudadela_plaza": {
+      "batallas": 585,
+      "victorias": 585,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    },
+    "Incursión muelle_ciudadela": {
+      "batallas": 630,
+      "victorias": 630,
+      "huidas": 0,
+      "cortes": 0,
+      "bajas": 0
+    }
+  },
+  "enemigos": {},
+  "enemigos_destigio": {}
+}

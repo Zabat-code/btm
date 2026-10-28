@@ -1,0 +1,21 @@
+{
+  "resultado": "PASS",
+  "audio": "qa/audio-y-recorrido-pass.json",
+  "visual": "qa/resultado.json",
+  "gotera_segundos": [
+    90.0060239880113
+  ],
+  "carga": "qa/carga-pass.txt",
+  "capturas": [
+    "duo-kael.png",
+    "duo-mira.png",
+    "enano.png",
+    "karmilla-mira-kael.png",
+    "nino.png",
+    "trio-dorian.png",
+    "trio-kael.png",
+    "trio-mira.png",
+    "trio-theron.png"
+  ],
+  "lint": "lint.txt"
+}

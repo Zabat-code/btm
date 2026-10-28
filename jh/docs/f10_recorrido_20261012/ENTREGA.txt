@@ -1,0 +1,14 @@
+F10 y mochila — JH, 12 octubre 2026
+
+Acceso: reiniciar JH; F10 o botón Pruebas desde el menú inicial.
+Recorrido y mochila: seis puntos aproximados (aldea1, puente10, llegada8, norte10, cueva12, víspera18), con días/grupo/recursos temporales. Selector de los seis Dones y Sin Don. Pruebas dedicadas de mochila, Theron normal primera/segunda pelea, Gorrak y tres enemigos con estados.
+F9 regresa al selector desde cualquier prueba, incluida batalla. Salir restaura datos/RNG/página de guardado. Guardados escritos dentro de pruebas reciben prefijo F10; no reemplazan slots ordinarios. GameShark conserva su aviso: modifica la partida actual.
+Catálogo: todos los hablantes Character presentes en diálogos escritos, filtro por etiqueta de escena. Lectura de Say en etiquetas/If/Menu/While, incluye variantes en orden de guion; no ejecuta Python, llamadas, premios, combate ni flags. No equivale a recorrer todas las rutas jugables. F9 vuelve al catálogo durante lectura. Interpolaciones de variables locales indisponibles muestran puntos suspensivos. Las escenas futuras contienen spoilers.
+
+Mochila aplicada: cuero exterior, iconos vectoriales incrustados; objeto cuero, magia gris azulado, mapa papel amarillo envejecido, grupo oliva, atributos pergamino, armas metal, diario/bestiario/manual crema, guardar translúcido. Títulos y cuerpo con tinta oscura. No depende del Don. Cambios conservan comprar/equipar/grupo y pestañas.
+Jefes nunca tienen tarjeta (incluido Gorrak conocido/analizado). Aliado activo con ornamento; demás rectángulos sencillos. Theron Analizar mantiene coste2PM y notas en bestiario; no revela ficha en primera pelea ni jefe. Estados siguen a los pies y ocultos durante animaciones.
+
+Verificación: lint completo sin incidencias en copia del código JH, RenPy8.5.3. Prueba nativa: restauración datos/azar/página, guardar con prefijo, seis preparaciones, catálogo de seis compañeros, lectura de tres intervenciones reales, equipo de compañero, retirar/reagregar grupo, Analizar coste y notas, HUD normal/desconocido/jefe e iconos. Suite visual Sombra/Tierra: diez pestañas cada una, tres turnos, compras reales y mapa solo visitados. Balance y recorrido íntegro requieren playtest del autor.
+Capturas e índice: Desktop/Braviestale-Interfaz-revision-20261012/index.html. Capturas viejas de Gorrak con ficha preservadas en historico-anterior y retiradas de galería vigente.
+Respaldo: docs/mochila_ui_20261012/antes y docs/f10_recorrido_20261012/antes.
+No se reconstruyen demos ni publica GitHub por esta fase; siguiente paso lo decide el usuario tras probar JH.

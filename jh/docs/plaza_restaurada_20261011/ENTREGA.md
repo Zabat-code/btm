@@ -1,0 +1,13 @@
+# Plaza y Avenida restauradas · 11 octubre 2026
+
+Gerardo aclara que borró la plaza y duplicó la muralla por error en su borrador. Se recupera el plano urbano anterior del respaldo `docs/ciudadela_autor_20261010/antes/game/59_ciudadela_norte.rpy`: Plaza Central (2,2), Avenida Principal (2,4), 18 lugares. Plaza entre muralla y avenida, gremio al oeste y entrada del Coliseo al este. Se recuperan las conexiones urbanas anteriores, incluida la situación anterior de templo/orfanato. El Coliseo sale a su entrada para conservar reciprocidad. Bosque/costa/mina y salida Puerta Principal–Camino Exterior permanecen conectados.
+
+Plaza y Avenida vuelven a ser objetos y ubicaciones separados. Perrin, Lia y la vendedora vuelven a la plaza; Dorian conserva plaza por la mañana, barrio por la tarde y taberna por la noche. Rebeca, Ari y cronista permanecen en la avenida según sus horarios y estados. No se cambian reclutamiento, afinidad ni misiones completadas. Se deshacen exclusivamente referencias de plaza trasladadas por la fusión, incluidos bardo, asalto, destino del avión y textos de orientación. Los retratos y combos posteriores se conservan.
+
+Carga de partidas: volver a aplicar los datos urbanos originales separa los objetos compartidos por la versión fusionada. Avenida y Plaza no se convierten una en otra. Los aliases históricos este/oeste corresponden a la plaza. Si una partida ya guardó una visita de plaza como avenida, esa información histórica perdida no se puede distinguir; se conserva su ubicación Avenida para que pueda caminar a la Plaza.
+
+El fallo negro del soldado se reprodujo en la prueba: `alto_caja_dialogo` devolvía 149.0 para su texto largo. Esa dimensión decimal del Composite de la caja cubría el fotograma. Convertir a entero conserva 149 píxeles y corrige la imagen. Se retiró una primera hipótesis sobre la medición de sprites porque no resolvió el fallo. La voz compartida de los guardias usa el interlocutor clicado, evitando dibujar dos veces al mismo soldado.
+
+Prueba real aislada: rutas recíprocas, posiciones, tres horarios de NPC, permisos del orfanato, defensa del día 30 en Plaza, guardar/cargar datos fusionados, conversaciones del soldado interior y guardia exterior, Ruk y capturas de los dos nodos. PASS en `qa/resultado.json`; revisión de píxeles comprueba que las cuatro capturas de diálogo tienen escena visible, además de comprobar estado lógico. Lint sin errores. Esto no es un playtest completo de balance.
+
+Solo JH. No se cambia la partida abierta, las demos ni el borrador local del navegador del autor. Respaldo de los scripts tocados en `antes/game`; prueba reproducible en `tools/puente_emocional_20261010/qa_plaza_soldado.rpy`.

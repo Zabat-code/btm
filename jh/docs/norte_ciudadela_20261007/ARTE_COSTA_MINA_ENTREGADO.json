@@ -1,0 +1,44 @@
+[
+  {
+    "id": "bg_costa_claro",
+    "generated_original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-0b15dc5f-eed5-4da0-93f2-679aef35ff33.png",
+    "destination": "game/images/bg/bg_costa_claro-v1.png",
+    "status": "Generado mediante herramienta integrada, revisado visualmente, integrado y renderizado en Ren’Py"
+  },
+  {
+    "id": "bg_costa_barranco",
+    "generated_original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-634aa628-c354-4760-b79e-094d4728dc67.png",
+    "destination": "game/images/bg/bg_costa_barranco-v1.png",
+    "status": "Generado mediante herramienta integrada, revisado visualmente, integrado y renderizado en Ren’Py"
+  },
+  {
+    "id": "bg_costa_cabana",
+    "generated_original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-f8a3070e-f63b-40dc-aa37-e316f072520c.png",
+    "destination": "game/images/bg/bg_costa_cabana-v1.png",
+    "status": "Generado mediante herramienta integrada, revisado visualmente, integrado y renderizado en Ren’Py"
+  },
+  {
+    "id": "bg_mina_entrada",
+    "generated_original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-0097b259-2d04-410b-b1e4-8a4ef85c966f.png",
+    "destination": "game/images/bg/bg_mina_entrada-v1.png",
+    "status": "Generado mediante herramienta integrada, revisado visualmente, integrado y renderizado en Ren’Py"
+  },
+  {
+    "id": "bg_mina_tunel_1",
+    "generated_original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-a263e4ce-98ae-4ce0-80e6-10668574a0da.png",
+    "destination": "game/images/bg/bg_mina_tunel_1-v1.png",
+    "status": "Generado mediante herramienta integrada, revisado visualmente, integrado y renderizado en Ren’Py"
+  },
+  {
+    "id": "bg_mina_tunel_2",
+    "generated_original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3f366e1d-dc3e-497a-a7cb-1edb7992ac0b.png",
+    "destination": "game/images/bg/bg_mina_tunel_2-v1.png",
+    "status": "Generado mediante herramienta integrada, revisado visualmente, integrado y renderizado en Ren’Py"
+  },
+  {
+    "id": "bg_mina_refugio",
+    "generated_original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-a6497355-e16b-4a6e-b346-621fbf7d33f6.png",
+    "destination": "game/images/bg/bg_mina_refugio-v1.png",
+    "status": "Generado mediante herramienta integrada, revisado visualmente, integrado y renderizado en Ren’Py"
+  }
+]

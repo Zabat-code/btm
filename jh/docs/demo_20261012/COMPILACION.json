@@ -1,0 +1,32 @@
+[
+  {
+    "fase": "lint",
+    "codigo": 0,
+    "segundos": 11.0,
+    "log": "/home/gerardo/Desktop/btm/jh/docs/demo_20261012/build-lint.log"
+  },
+  {
+    "fase": "PC",
+    "codigo": 0,
+    "segundos": 200.5,
+    "log": "/home/gerardo/Desktop/btm/jh/docs/demo_20261012/build-PC.log"
+  },
+  {
+    "fase": "Android",
+    "codigo": 255,
+    "segundos": 32.6,
+    "log": "/home/gerardo/Desktop/btm/jh/docs/demo_20261012/build-Android.log"
+  },
+  {
+    "fase": "Android",
+    "codigo": 0,
+    "segundos": 174.9,
+    "log": "/home/gerardo/Desktop/btm/jh/docs/demo_20261012/build-Android.log"
+  },
+  {
+    "fase": "Web",
+    "codigo": 0,
+    "segundos": 70.2,
+    "log": "/home/gerardo/Desktop/btm/jh/docs/demo_20261012/build-Web.log"
+  }
+]

@@ -1,0 +1,94 @@
+init 999 python:
+    config.developer = True
+    config.image_cache_size_mb = 48
+    config.label_overrides['_main_menu'] = 'qa_noches_entrada'
+    config.label_overrides['start'] = 'qa_noches_inicio'
+    def qa_noches_ruta(alias):
+        obj = renpy.get_registered_image(alias)
+        for intento in range(30):
+            filename = getattr(obj, 'filename', None)
+            if isinstance(filename, str):
+                return filename
+            if isinstance(obj, renpy.display.layout.DynamicDisplayable):
+                obj.update(0, 0)
+            child = getattr(obj, 'child', None)
+            if child is not None:
+                obj = child
+            elif getattr(obj, 'name', None):
+                obj = renpy.get_registered_image(obj.name)
+            else:
+                raise AssertionError((alias, type(obj)))
+        raise AssertionError(('Demasiados niveles', alias))
+
+label qa_noches_entrada:
+    jump qa_noches_inicio
+
+label qa_noches_inicio:
+    python:
+        from pathlib import Path
+        import json
+        base = Path(config.basedir)
+        reporte = []
+        usados = set(n['bg'] for n in NODOS.values())
+        assert len(NODOS) == 92 and len(usados) == 62
+        assert usados <= set(BG_VARIANTES_NOCTURNAS)
+        assert len(BG_VARIANTES_NOCTURNAS) == 65
+        constantes = {a for a,v in BG_VARIANTES_NOCTURNAS.items() if v.get('constante')}
+        assert constantes == {'bg_combate_cueva','bg_cueva_rocas_minera','bg_mina_tunel_1','bg_mina_tunel_2','bg_mina_refugio','bg_subsuelo_roca_mixta','bg_subsuelo_roca_ocre'}
+        for alias, rutas in BG_VARIANTES_NOCTURNAS.items():
+            assert renpy.loadable(rutas['dia']) and renpy.loadable(rutas['noche']), alias
+            assert rutas['noche'] in DEV_ARTE_ARCHIVOS, alias
+        reporte.append('PASS: 92 nodos / 62 fondos cubiertos, más los 3 fondos del barco; 58 pares día/noche y 7 interiores de luz constante; archivos disponibles en F10')
+        for hora in ('mañana', 'tarde', 'noche', 'mañana'):
+            bloque = hora
+            karmilla_tanda = 'cena' if hora == 'noche' else 'desayuno'
+            for alias, rutas in BG_VARIANTES_NOCTURNAS.items():
+                esperado = rutas['noche' if hora == 'noche' else 'dia']
+                obtenido = qa_noches_ruta(alias)
+                assert obtenido == esperado, (alias, hora, esperado, obtenido)
+        reporte.append('PASS: selección real de los 65 fondos en mañana, tarde, noche y vuelta a mañana; hora propia de Karmilla conservada')
+        for alias in constantes:
+            renpy.scene()
+            renpy.show(alias)
+            assert fondo_luz_constante_activo() and fondo_nocturno_pintado_activo(), alias
+            assert BG_VARIANTES_NOCTURNAS[alias]['dia'] == BG_VARIANTES_NOCTURNAS[alias]['noche'], alias
+        reporte.append('PASS: minas, galerías y cavernas cerradas conservan iluminación propia sin filtros de tarde o noche')
+        bloque = 'noche'
+        karmilla_tanda = 'desayuno'
+        renpy.scene()
+        renpy.show('bg_casa_karmilla_interior')
+        assert not fondo_nocturno_pintado_activo()
+        karmilla_tanda = 'cena'
+        assert fondo_nocturno_pintado_activo()
+        renpy.scene()
+        renpy.show('bg_continente_olvidado')
+        assert not fondo_nocturno_pintado_activo()
+        reporte.append('PASS: detección de fondo pintado; se conserva el filtro de respaldo para fondos sin variante y la condición de cena de Karmilla')
+        main_menu = False
+        combate_actual = None
+        renpy.scene()
+        renpy.show('bg_escuela_interior')
+        assert fondo_nocturno_pintado_activo()
+    $ renpy.pause(.35, hard=True)
+    $ renpy.screenshot(config.basedir+'/escuela-noche-en-motor.png')
+    scene bg_norte_cresta
+    $ renpy.pause(.35, hard=True)
+    $ renpy.screenshot(config.basedir+'/montana-noche-en-motor.png')
+    $ bloque = 'mañana'
+    scene bg_subsuelo_roca_ocre
+    $ renpy.pause(.35, hard=True)
+    $ renpy.screenshot(config.basedir+'/subsuelo-manana-en-motor.png')
+    $ bloque = 'tarde'
+    $ renpy.pause(.35, hard=True)
+    $ renpy.screenshot(config.basedir+'/subsuelo-tarde-en-motor.png')
+    $ bloque = 'noche'
+    $ renpy.pause(.35, hard=True)
+    $ renpy.screenshot(config.basedir+'/subsuelo-noche-en-motor.png')
+    scene bg_barco_combate
+    $ renpy.pause(.35, hard=True)
+    $ renpy.screenshot(config.basedir+'/barco-noche-en-motor.png')
+    python:
+        reporte.append('PASS: interiores, montaña, subsuelo y barco renderizados a tamaño de juego sin segundo oscurecimiento')
+        base.joinpath('NOCHES_RESULTADO.txt').write_text('\n'.join(reporte)+'\n')
+        base.joinpath('NOCHES_NODOS.json').write_text(json.dumps({n:{'bg':v['bg'],'nombre':MAPA_NOMBRE.get(n,n),'horarios':BG_VARIANTES_NOCTURNAS[v['bg']]} for n,v in NODOS.items()},ensure_ascii=False,indent=2))
+    $ renpy.quit()

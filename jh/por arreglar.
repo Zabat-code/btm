@@ -1,0 +1,28 @@
+hay que cambiar el bg de la boticaria
+hay que ajustaras las expresiones de los personajes, solo la 1 se presenta en el juego.
+hay que cambiales los dialogos a nadia y hector, hay que cambiar el proite de hector. hay que actualizar un poco a mira. darle mas personalidad que solo la hija  de la boticaria.
+al comprar en la boticaria no aparece el dinero que el jugador tiene ni los objetos que el jugador tiene, si yo tengo en mi inventario 5 pociones, no lo se, o si me quedo sin dinero tampoco.
+el personaje de destigio huele a malo desde el principio y el bestiario lo delata. 
+algo que me fije los nombres en los dialogos d elos personajes estan muy mal pocicionado, hay que ajustarlos.
+la tabla que dice el nombre de los enemigos le tapa los pies , lo ideal es que no se solapen sino que donde termina el sprite cominza el tablero de informacion.
+creo que omitimos la parte de poder ver la salud y mp del jugador, creo que es importante, cuando se use algun objeto curativo seria viable usar la misma plantilla y con esta plantilla poder verse cuanto restauro y cuanto le falta al jugador por recuperar, creo podriamos usar party para poner al prota y asi ver su salud y que arma usa. y asi solo dejamos inventario para el oro y los objetos.
+ el objeto que mira nos manda a entregar aparece con un formato difernete, creo que aunque sea un objeto no utilizable y solo para la historia deberia tener todos el mismo formato,
+el grajero deberia de dar 50 monedas por matar a todos los lobos.
+si los personaje te dan algun objeto seria bueno que un un mensaje de texto te lo dijera, al igual que subil de nivel o coasa llamativas para darle emocion al juego.
+y cuales son las pruebas de ysolda o de don sombra.
+apesar de hacer la mision de mira ella nunca se unio a mi grupo.
+el jabaliy acorazado no tiene sprite, hay que agregar mas sprite almenos los que el juego llama para encuentros.
+poner cuanta experiencia se tiene y cuanto le falta para subir de nivel.
+si es el turno de mira, y eligo una pocion o cualquier objetoseria bueno que se pueda elegir a quien darselo ya que automaticamente lo consume el que llama el comando.
+no aplicante la funcion de que al tenr arma,don, y alguien en el equipo el guardia deje de revisarte antes de entrar al bosque gris. ya tengo un don y el guardia no me propusi venderme su espada.
+al pasarse para continuar la historia, 1 creo que no hay suficiente contenido en el juego para poder pasar al nivel 5, creo que con que el juego este a nivel 3. 
+al continuar la historia solo se ve dialogo y no aparencen sprites, habia dicho que la los chicso estaban en el claro de entrenamiento cando comienza el ataque.
+karmilla no deberia ser tan famosa como para que la mencionen en el gremio.
+seria rentable hacer algo con el mapa. no quiero ponser nombre a las flechas pero deberiamos jhacer los mapas mas intuitivos. aparte de que limita un poco que hayan zonas que solo se puedan navegar de oeste-este, aun teniendo lugares al norte y sur. creo que habira que ser un poco mas flexibles.
+el dia tres intente habar con un gardi ay no pude.
+los npc del coliseo son mas chicos, hay que hacer los bg de batalla que no se vena raros, el coliseo los personajes estan volabdo en el aire.
+los dialogos de theron son muy abrutos y delantan mala escritura.
+ se usa el mismo bg con la biblioteca y el monaterio. eso no tiene sentido. se supone que se hacia una mision para entrar al monaterio no solo un boton y listo. aparte de que si theron esta en la biblioteca porqu/e tambien esta en el monasterio en la misma tanda.
+mira con curacion puede resucitar a kael, se supone que solo el reanimador y en un templo se puede hacer eso.
+
+el mapa actual es confuzo.

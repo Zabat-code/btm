@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Braviestale · El puente — prueba de escenas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="visor.js?v=grandes-gotera-2" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">BRAVIESTALE <span>PRUEBA VISUAL · 10 OCTUBRE</span></div>
+      <h1>Cuando el puente se rompe.</h1>
+      <p>Dos formas de contar la caída de Dorian y el dolor de Mira. También puedes comparar el tamaño de los personajes en los diálogos.</p>
+      <a class="other" href="../interfaz-combate/" target="_blank" rel="noopener">Ver la interfaz y cada don ↗</a>
+    </header>
+    <nav class="tabs" aria-label="Muestras">
+      <button type="button" class="selected" data-view="comic" aria-pressed="true">1 · Cómic</button>
+      <button type="button" data-view="escena" aria-pressed="false">2 · Fondo y expresiones</button>
+      <button type="button" data-view="dialogos" aria-pressed="false">Diálogos más grandes</button>
+      <button type="button" data-view="trio" aria-pressed="false">Tres a la izquierda</button>
+    </nav>
+
+    <section id="comic" class="view" aria-label="Prototipo de cómic">
+      <div class="view-heading"><div><h2>La acción en cuatro viñetas</h2><p>Distracción → caída → intento de alcanzarlo → Kael sostiene a Mira.</p></div><button type="button" class="quiet" data-enlarge="assets/comic-v1.png" data-alt="Cómic del puente">Ampliar cómic</button></div>
+      <figure><img src="assets/comic-v1.png" alt="Cómic: Dorian distrae al troll, cae entre la niebla y Mira llora junto a Kael." width="1672" height="941"><figcaption>La última viñeta se queda en la emoción. Dorian desaparece en la niebla.</figcaption></figure>
+    </section>
+
+    <section id="escena" class="view" aria-label="Prototipo con fondo y expresiones" hidden>
+      <div class="view-heading"><div><h2>Dejar respirar el momento</h2><p>Mismo encuadre, dos gestos. Pulsa «Mira» y «Kael» para ver el cambio.</p></div><button type="button" class="quiet" data-enlarge="assets/escena-v1.png" id="enlarge-scene" data-alt="Escena de Mira y Kael tras la caída">Ampliar escena</button></div>
+      <div class="stage scene-stage">
+        <img class="scene-image" id="scene-first" src="assets/escena-v1.png" alt="Mira llora mirando al puente, mientras Kael la sostiene." width="1672" height="941">
+        <img class="scene-image second" id="scene-second" src="assets/escena-v2.png" alt="Mira mira a Kael, que comienza a hablarle con cuidado." width="1672" height="941" aria-hidden="true">
+        <div class="dialogue-overlay"><strong id="scene-name">Mira</strong><p id="scene-line">Podemos bajar. Tiene que haber un camino.</p><span>↵</span></div>
+      </div>
+      <div class="controls"><button type="button" data-expression="0" class="selected" aria-pressed="true">Mira · intentando volver</button><button type="button" data-expression="1" aria-pressed="false">Kael · «Mira…»</button><button type="button" id="transition">Ver transición</button></div>
+      <p class="note">El cambio es pequeño: ojos, barbilla y boca. La pausa, el texto y el sonido sostienen la escena.</p>
+    </section>
+
+    <section id="dialogos" class="view" aria-label="Comparación de encuadres de diálogo" hidden>
+      <div class="view-heading"><div><h2>Ambos personajes, desde el ombligo</h2><p>El tamaño aprobado ya está aplicado a los diálogos de JH.</p></div><button type="button" class="quiet" id="enlarge-dialogue" data-enlarge="assets/dialogo-aplicado-mira.png" data-alt="Diálogo con personajes más grandes">Ampliar diálogo</button></div>
+      <div class="controls before"><button type="button" data-dialogue="actual" aria-pressed="false">Tamaño anterior</button><button type="button" data-dialogue="mira" class="selected" aria-pressed="true">Más grandes · habla Mira</button><button type="button" data-dialogue="kael" aria-pressed="false">Más grandes · habla Kael</button></div>
+      <figure><img id="dialogue-image" src="assets/dialogo-aplicado-mira.png" alt="Mira y Kael ampliados desde el ombligo, con el diálogo de Mira visible." width="1178" height="663"><figcaption id="dialogue-caption">Tamaño aplicado: cabezas completas y ambos rostros visibles.</figcaption></figure>
+    </section>
+
+    <section id="trio" class="view" aria-label="Tres personajes escalonados a la izquierda" hidden>
+      <div class="view-heading"><div><h2>Tres a la izquierda, Kael a la derecha</h2><p>El que habla pasa al frente. Los otros dos permanecen detrás, con sus rostros visibles.</p></div><button type="button" class="quiet" id="enlarge-trio" data-enlarge="assets/trio-mira.png" data-alt="Tres compañeros a la izquierda y Kael a la derecha">Ampliar grupo</button></div>
+      <div class="controls before"><button type="button" data-trio="mira" class="selected" aria-pressed="true">Habla Mira</button><button type="button" data-trio="dorian" aria-pressed="false">Habla Dorian</button><button type="button" data-trio="theron" aria-pressed="false">Habla Theron</button><button type="button" data-trio="kael" aria-pressed="false">Habla Kael</button></div>
+      <figure><img id="trio-image" src="assets/trio-mira.png" alt="Mira delante de Dorian y Theron a la izquierda; Kael escucha a la derecha." width="1178" height="663"><figcaption id="trio-caption">Mira al frente; Dorian y Theron detrás.</figcaption></figure>
+    </section>
+
+    <section class="sound" aria-label="Secuencia de audio del puente">
+      <div class="sound-intro"><div><h2>Escucha la secuencia</h2><p>Los sonidos empiezan al pulsar. Puedes revisar cada momento por separado.</p></div><button type="button" id="stop-audio" class="quiet">Detener sonido</button></div>
+      <div class="audio-steps">
+        <button type="button" data-cue="battle" aria-pressed="false"><span>01</span><strong>Combate y distracción</strong><small>Batalla contra el troll</small></button>
+        <button type="button" data-cue="fall" aria-pressed="false"><span>02</span><strong>El puente cede</strong><small>Corte breve a silencio</small></button>
+        <button type="button" data-cue="grief" aria-pressed="false"><span>03</span><strong>Mira llora</strong><small>Música de pérdida</small></button>
+        <button type="button" data-cue="escape" aria-pressed="false"><span>04</span><strong>Huida por el bosque</strong><small>Silencio musical</small></button>
+        <button type="button" data-cue="rain" aria-pressed="false"><span>05</span><strong>Empieza a llover</strong><small>Solo lluvia suave</small></button>
+        <button type="button" data-cue="shelter" aria-pressed="false"><span>06</span><strong>Casa de Karmilla</strong><small>Solo lluvia y gotera</small></button>
+      </div>
+      <div class="controls"><button type="button" id="hear-drip" class="quiet">Escuchar una gota</button><p>En la casa se oye una gota tenue cada 90 segundos. Sin truenos.</p></div>
+      <p id="audio-status" class="status" role="status">Sin sonido. Selecciona un momento.</p>
+      <audio id="music" preload="none" loop></audio><audio id="ambience" preload="none" loop></audio><audio id="drip" preload="none"></audio>
+    </section>
+    <footer>El tamaño de los diálogos y el audio están aplicados en JH. El cómic y la ilustración emocional siguen como muestras.</footer>
+  </main>
+  <dialog id="zoom"><button type="button" id="close-zoom" autofocus>Cerrar ✕</button><img id="zoom-image" alt=""><a id="download-image" download>Guardar imagen</a></dialog>
+</body>
+</html>

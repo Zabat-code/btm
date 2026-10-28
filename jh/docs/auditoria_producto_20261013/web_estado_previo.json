@@ -1,0 +1,59 @@
+{
+  "url": "https://zabat-code.github.io/Braviestale-demo/",
+  "status": 200,
+  "links": [
+    "#historia",
+    "#inicio",
+    "#companeros",
+    "#como-jugar",
+    "#descargar",
+    "#jugar",
+    "#jugar",
+    "#descargar",
+    "#feedback",
+    "#escenas",
+    "#historia",
+    "#instalar",
+    "https://github.com/Zabat-code/Braviestale-demo/releases/download/v0.1.6/Braviestale-demo-20261012-v016-win.zip",
+    "https://github.com/Zabat-code/Braviestale-demo/releases/download/v0.1.6/Braviestale-demo-20261012-v016-linux64.tar.bz2",
+    "https://github.com/Zabat-code/Braviestale-demo/releases/download/v0.1.6/Braviestale-demo-20261012-v016-android.apk",
+    "#jugar",
+    "jugar/",
+    "https://github.com/Zabat-code/Braviestale-demo/releases/download/v0.1.6/Braviestale-demo-20261012-v016-web.zip",
+    "manual.html",
+    "guia.html",
+    "https://github.com/Zabat-code/Braviestale-demo/releases/tag/v0.1.6",
+    "https://github.com/Zabat-code/Braviestale-demo/releases",
+    "https://docs.google.com/forms/d/1zlJ3Kmif0oL7CGwoQfYrqyVuAhP5IyDl5G7-eD8bMSU/viewform",
+    "#inicio",
+    "https://github.com/Zabat-code/Braviestale-demo/releases",
+    "https://github.com/Zabat-code/Braviestale-demo",
+    "#inicio"
+  ],
+  "descargas_muestra": [
+    {
+      "url": "https://github.com/Zabat-code/Braviestale-demo/releases/download/v0.1.6/Braviestale-demo-20261012-v016-win.zip",
+      "status": 206,
+      "bytes_muestra": 1024,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "url": "https://github.com/Zabat-code/Braviestale-demo/releases/download/v0.1.6/Braviestale-demo-20261012-v016-linux64.tar.bz2",
+      "status": 206,
+      "bytes_muestra": 1024,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "url": "https://github.com/Zabat-code/Braviestale-demo/releases/download/v0.1.6/Braviestale-demo-20261012-v016-android.apk",
+      "status": 206,
+      "bytes_muestra": 1024,
+      "content_type": "application/vnd.android.package-archive"
+    },
+    {
+      "url": "https://github.com/Zabat-code/Braviestale-demo/releases/download/v0.1.6/Braviestale-demo-20261012-v016-web.zip",
+      "status": 206,
+      "bytes_muestra": 1024,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

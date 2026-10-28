@@ -1,0 +1,596 @@
+{
+  "fecha": "2026-10-08",
+  "modo": "herramienta integrada image_gen, edición de iluminación con referencias",
+  "nodos": 92,
+  "fondos_en_nodos": 62,
+  "fondos_barco": 3,
+  "variantes_nuevas_activas": 41,
+  "noches_anteriores_conservadas": 17,
+  "interiores_luz_constante": 7,
+  "originales_sha256_verificados": 93,
+  "archivos": [
+    {
+      "id": "bg_barco_proa",
+      "dia": "game/images/bg/bg_barco_proa-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_barco_proa-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_barco_proa-noche-v1.png",
+      "sha256": "8e3b6112c013535642b17eb0237e7ec0832c6c75cf0c352e0e2c60a1100e88f6",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-08320fde-796c-479d-a1db-8d07a28141b6.png"
+    },
+    {
+      "id": "bg_barco_camarotes",
+      "dia": "game/images/bg/bg_barco_camarotes-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_barco_camarotes-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_barco_camarotes-noche-v1.png",
+      "sha256": "45366083f65393735f221ce39df81ab0d1525e23aa76fbc2b6ba9cd894386d91",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-05c87e48-4ef3-44e7-87aa-c5040d505cf1.png"
+    },
+    {
+      "id": "bg_barco_combate",
+      "dia": "game/images/bg/bg_barco_combate-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_barco_combate-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_barco_combate-noche-v1.png",
+      "sha256": "2bc186d4f046c9fadc52bb6763fca6a8ea1804c15e3bd65ce3cd450c5e6bc514",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ce4d0126-9176-4f9c-b4b2-03d3ea8b8c2b.png"
+    },
+    {
+      "id": "bg_puente_troll",
+      "dia": "game/images/bg/bg_puente_troll.png",
+      "seleccion_nocturna": "game/images/bg/bg_puente_troll-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_puente_troll-noche-v1.png",
+      "sha256": "7963cbcbf4865fd1091d164d041712ad74bea042ad169ba334cbca1faf08a287",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-f32f424a-76bd-4472-9a44-ad31cbe8c8f7.png"
+    },
+    {
+      "id": "bg_bosque_gris",
+      "dia": "game/images/bg/bg_bosque_gris.png",
+      "seleccion_nocturna": "game/images/bg/bg_bosque_gris-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_bosque_gris-noche-v1.png",
+      "sha256": "ac41fdd69367f9d45476e066226b5b6941ae33bc825a58bd13b5cf565d18d702",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-fb26c3b5-b075-429b-9ffb-79abc113fae6.png"
+    },
+    {
+      "id": "bg_casa_mira",
+      "dia": "game/images/bg/bg_casa_mira.png",
+      "seleccion_nocturna": "game/images/bg/bg_casa_mira-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_casa_mira-noche-v1.png",
+      "sha256": "d013ec90476217958238bb774740c704c7ec00595c909be5b347718a46265def",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ebf1653a-b35a-46a5-b261-7b81b7f0a6ef.png"
+    },
+    {
+      "id": "bg_escuela_interior",
+      "dia": "game/images/bg/bg_escuela_interior.png",
+      "seleccion_nocturna": "game/images/bg/bg_escuela_interior-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_escuela_interior-noche-v1.png",
+      "sha256": "d329a449f2f5c595d298088847978d2a646948d76771dccfb73bb3c7d07a3863",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-0ac58325-ed0e-48a8-90f3-445e60d01c34.png"
+    },
+    {
+      "id": "bg_claro_entrenamiento",
+      "dia": "game/images/bg/bg_claro_entrenamiento.png",
+      "seleccion_nocturna": "game/images/bg/bg_claro_entrenamiento-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_claro_entrenamiento-noche-v1.png",
+      "sha256": "3e0f6ed3c89a1d03a23db815bd7025230b107feb6342dc6c9d70e800c263f228",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3d0c4702-90dd-4d5d-a145-877c871e8146.png"
+    },
+    {
+      "id": "bg_casa_dorian",
+      "dia": "game/images/bg/bg_casa_dorian.png",
+      "seleccion_nocturna": "game/images/bg/bg_casa_dorian-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_casa_dorian-noche-v1.png",
+      "sha256": "780d6e111625b65bda43dd7c2593cffbb2ff4dc7d654176765f898e328842dd5",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-5dfb5af2-a61e-4f64-8a0f-854b55cee73c.png"
+    },
+    {
+      "id": "bg_huerto_plantacion",
+      "dia": "game/images/bg/bg_huerto_plantacion.png",
+      "seleccion_nocturna": "game/images/bg/bg_huerto_plantacion-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_huerto_plantacion-noche-v1.png",
+      "sha256": "bda9ef763f209e7b773978ad8dcd74b2ad3582ddc2660ef07bb21b7ac9959743",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-e23ca183-49dd-4006-84b2-2c522157d789.png"
+    },
+    {
+      "id": "bg_boticaria_interior",
+      "dia": "game/images/bg/bg_boticaria_revision.png",
+      "seleccion_nocturna": "game/images/bg/bg_boticaria_interior-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_boticaria_interior-noche-v1.png",
+      "sha256": "8dc7bb2bc01cba40e6ef8ebdd3b86cc411b9970e98e1df9442f28134ac1f3488",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-5c6b1d8d-3c77-460b-8a96-c48415dfc1f7.png"
+    },
+    {
+      "id": "bg_templo",
+      "dia": "game/images/bg/bg_templo.png",
+      "seleccion_nocturna": "game/images/bg/bg_templo-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_templo-noche-v1.png",
+      "sha256": "05aa11e4af24508228f6fde1f843792d8905595fd85e93f4ade629cdd28b1211",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-000bbbf1-0631-4ebe-9b4b-661847ae639d.png"
+    },
+    {
+      "id": "bg_plaza_aldenbrock",
+      "dia": "game/images/bg/bg_plaza_aldenbrock.png",
+      "seleccion_nocturna": "game/images/bg/bg_plaza_aldenbrock-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_plaza_aldenbrock-noche-v1.png",
+      "sha256": "a3b46e6eb1f1ed83f59dbac4053bac59b09ada21458fb18cad059f5b7b244c8f",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-29047339-4404-4f8c-9762-9001948714cd.png"
+    },
+    {
+      "id": "bg_forja_interior",
+      "dia": "game/images/bg/bg_forja_interior.png",
+      "seleccion_nocturna": "game/images/bg/bg_forja_interior-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_forja_interior-noche-v1.png",
+      "sha256": "926066b1ddcd0fadc2409025691bea569827d3bf7d51a53b03ce99ef3299d8d6",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-fc1f9176-1905-4493-a573-728c5248aa53.png"
+    },
+    {
+      "id": "bg_habitacion_kael",
+      "dia": "game/images/bg/bg_habitacion_kael.png",
+      "seleccion_nocturna": "game/images/bg/bg_habitacion_kael-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_habitacion_kael-noche-v1.png",
+      "sha256": "c781c2adedb853b8a8a17867f0f0f179f4f400cd820d91adbfd75abb11c63928",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-a651b3c3-1c36-45ba-b934-68810295369a.png"
+    },
+    {
+      "id": "bg_avenida_comercial",
+      "dia": "game/images/bg/bg_avenida_comercial-v2.png",
+      "seleccion_nocturna": "game/images/bg/bg_avenida_comercial-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_avenida_comercial-noche-v1.png",
+      "sha256": "06f99b0304b82b926b6356a2e250ea16ae7e808eb63b495bf8438e588ee60084",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b6165761-42bb-4bfc-bdb6-5d49dbb47a00.png"
+    },
+    {
+      "id": "bg_puerto_ballenar",
+      "dia": "game/images/bg/bg_puerto_ballenar.png",
+      "seleccion_nocturna": "game/images/bg/bg_puerto_ballenar-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_puerto_ballenar-noche-v1.png",
+      "sha256": "cc0dd68946cf21f4ec6fce96e65c6c191fbb82ae45c2e1929116e9202dbe1252",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ea0ff7f9-fc66-491f-8ceb-2fbc60380829.png"
+    },
+    {
+      "id": "bg_taberna_ballenar",
+      "dia": "game/images/bg/bg_taberna_ballenar.png",
+      "seleccion_nocturna": "game/images/bg/bg_taberna_ballenar-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_taberna_ballenar-noche-v1.png",
+      "sha256": "46414cabb2f63adc050bb9576f4222f210b7672d9bf08d647f8857aeeb9be4f2",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-75151e74-f4aa-4d2d-b068-923025429956.png"
+    },
+    {
+      "id": "bg_mercado_ballenar",
+      "dia": "game/images/bg/bg_mercado_ballenar.png",
+      "seleccion_nocturna": "game/images/bg/bg_mercado_ballenar-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_mercado_ballenar-noche-v1.png",
+      "sha256": "8ccf04d3802c287a1eb25e7d4fef5681a5f407105f44b2931e3e24a5c0d193f8",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ccf2e3ec-cbbe-49cb-8f2e-feacefe53e2f.png"
+    },
+    {
+      "id": "bg_playa_ballenar",
+      "dia": "game/images/bg/bg_playa_ballenar.png",
+      "seleccion_nocturna": "game/images/bg/bg_playa_ballenar-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_playa_ballenar-noche-v1.png",
+      "sha256": "1b43405311e91dd409dc0893c298ee661f4d5a7dd0bfe2ed10706c1ab5c153b9",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-65eb3672-62c0-415e-a2cc-7298f14227fe.png"
+    },
+    {
+      "id": "bg_cuartel_ballenar",
+      "dia": "game/images/bg/bg_cuartel_ballenar.png",
+      "seleccion_nocturna": "game/images/bg/bg_cuartel_ballenar-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_cuartel_ballenar-noche-v1.png",
+      "sha256": "16013c990f3640ac839d77d013d9a755f39908972ec3e22f36794cf2230617e1",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-9e1a3c49-cc66-4a79-8e22-e49b30877916.png"
+    },
+    {
+      "id": "bg_templo_ballenar",
+      "dia": "game/images/bg/bg_templo_ballenar.png",
+      "seleccion_nocturna": "game/images/bg/bg_templo_ballenar-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_templo_ballenar-noche-v1.png",
+      "sha256": "3a3f1f7d022ca7d722cad924ae40cfd0fa1a0157a15a37ad1cb8a3dfaf6df99a",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3c8ca1d0-5788-4d96-bc0e-cca8146bd273.png"
+    },
+    {
+      "id": "bg_sotano_bram",
+      "dia": "game/images/bg/bg_sotano_bram.png",
+      "seleccion_nocturna": "game/images/bg/bg_sotano_bram-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_sotano_bram-noche-v1.png",
+      "sha256": "aca17122ab2c705b0756c6eccb4643554079ed9caf6f410892436984bb09990e",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-e623f774-1a8a-4bf9-bd07-947a290dde78.png"
+    },
+    {
+      "id": "bg_caleta_rovena",
+      "dia": "game/images/bg/bg_caleta_rovena.png",
+      "seleccion_nocturna": "game/images/bg/bg_caleta_rovena-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_caleta_rovena-noche-v1.png",
+      "sha256": "95ce6350fb0f24c8ce78dc6ce95dbeb78d1a2aa13b7c59fdd8a53c48a77d323e",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-7d3fa8c3-f370-4ed4-beb8-294591c1d9d7.png"
+    },
+    {
+      "id": "bg_bahia_wyndmere",
+      "dia": "game/images/bg/bg_bahia_wyndmere.png",
+      "seleccion_nocturna": "game/images/bg/bg_bahia_wyndmere-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_bahia_wyndmere-noche-v1.png",
+      "sha256": "ecbaf5c75a2d6838521521ce2b49035de407aa13f11cc200549e815634787e0f",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3bcc4d19-aeda-4f10-8175-5abdc477f3aa.png"
+    },
+    {
+      "id": "bg_lumenia",
+      "dia": "game/images/bg/bg_lumenia.png",
+      "seleccion_nocturna": "game/images/bg/bg_lumenia-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_lumenia-noche-v1.png",
+      "sha256": "f71b169ba5bc8b63dd4bd03fc8edb4fb630888fcc2881d3d5ecf2f5345fd96a5",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b68018cc-f721-4908-98cd-28e793f3b37c.png"
+    },
+    {
+      "id": "bg_slevferia",
+      "dia": "game/images/bg/bg_slevferia.png",
+      "seleccion_nocturna": "game/images/bg/bg_slevferia-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_slevferia-noche-v1.png",
+      "sha256": "65dba95f6dc6fd738e5055668b8c4e8056fc17608562b3293d528ed4469892ba",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-0956e570-64ae-4012-8448-f3842be6b7e6.png"
+    },
+    {
+      "id": "bg_extenia",
+      "dia": "game/images/bg/bg_extenia.png",
+      "seleccion_nocturna": "game/images/bg/bg_extenia-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_extenia-noche-v1.png",
+      "sha256": "4a3af81ac0690f2dba864023c8eb1df7c4abf834ec7f2efb19ad71de5fec0453",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-05de1035-e3c6-49fe-a8a1-d6ebe548ff08.png"
+    },
+    {
+      "id": "bg_combate_cueva",
+      "dia": "game/images/bg/bg_combate_cueva.png",
+      "seleccion_nocturna": "game/images/bg/bg_combate_cueva.png",
+      "estado": "integrado_opcional",
+      "arte_nuevo": "game/images/bg/bg_combate_cueva-noche-v1.png",
+      "sha256": "afd2c3abd6f446f946149a853da88dec89d5cbb68b3b3191a08b189432cd7b07",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-a395b782-41db-4179-80fa-4dfcbdbaf324.png"
+    },
+    {
+      "id": "bg_norte_bosque_rocas",
+      "dia": "game/images/bg/bg_norte_bosque_rocas-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_norte_bosque_rocas-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_norte_bosque_rocas-noche-v1.png",
+      "sha256": "778615598874f1dbb35efef02e2f81021819eb8e35f7e8661e04836c04dd0db8",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-0ef6f766-66c4-426f-91dc-1345213ca172.png"
+    },
+    {
+      "id": "bg_orfanato",
+      "dia": "game/images/bg/bg_orfanato-ciudadela-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_orfanato-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_orfanato-noche-v1.png",
+      "sha256": "c6d5d13859f38c03e1b9ba289f478a358d7bea10feb0ea174d8a4463b8dc59be",
+      "resolucion": [
+        1536,
+        1024
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-1c55770d-b3d2-4fd4-8956-be02ccfd563d.png"
+    },
+    {
+      "id": "bg_coliseo_exterior",
+      "dia": "game/images/bg/bg_coliseo_exterior-v2.png",
+      "seleccion_nocturna": "game/images/bg/bg_coliseo_exterior-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_coliseo_exterior-noche-v1.png",
+      "sha256": "55c619ed17e8f43962590f257402108bb992968b1f34e8650c9e97d6b40d2229",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-89d29d1a-f59e-45a1-a39e-296272fb8ba6.png"
+    },
+    {
+      "id": "bg_norte_senderos",
+      "dia": "game/images/bg/bg_norte_senderos-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_norte_senderos-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_norte_senderos-noche-v1.png",
+      "sha256": "b1ce61b783940f0aff6501e695c04d7961915469892735df79e418b55e4d2894",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-e09866e9-b7c4-4a1f-b146-a11ac3b2d751.png"
+    },
+    {
+      "id": "bg_norte_campamento",
+      "dia": "game/images/bg/bg_norte_campamento-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_norte_campamento-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_norte_campamento-noche-v1.png",
+      "sha256": "013f71511950f680855694f8eb691ebf17f1295e1c5acca55bac24317681c02e",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-da3412db-a95f-47b5-bd04-96736749fa1a.png"
+    },
+    {
+      "id": "bg_montana_cantera",
+      "dia": "game/images/bg/bg_montana_cantera-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_montana_cantera-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_montana_cantera-noche-v1.png",
+      "sha256": "c3acad0dbae6a6f5839c4d197b2cdd7f82a20c80edc9c37c5fb557dbb87a38d8",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-a8a4745f-2b69-4f03-8192-de9e0af9fc3f.png"
+    },
+    {
+      "id": "bg_norte_ladera_alta",
+      "dia": "game/images/bg/bg_norte_ladera_alta-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_norte_ladera_alta-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_norte_ladera_alta-noche-v1.png",
+      "sha256": "8b9cb6b771afbeca7c0f9bb5a3fd7478afb16008abfad2b09de4bef6c040e054",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3dbb5455-6641-4c1d-a1b1-1fc05567a34f.png"
+    },
+    {
+      "id": "bg_norte_desfiladero",
+      "dia": "game/images/bg/bg_norte_desfiladero-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_norte_desfiladero-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_norte_desfiladero-noche-v1.png",
+      "sha256": "a183620303d54ff670e768b27afe71e57db8c73d3af86227982f1092a4406f96",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-1e53a125-48ed-4236-9d0c-b30f1bd332ce.png"
+    },
+    {
+      "id": "bg_norte_cresta",
+      "dia": "game/images/bg/bg_norte_cresta-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_norte_cresta-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_norte_cresta-noche-v1.png",
+      "sha256": "9866f23e5951ba3f094c401c69231f5aae4bce480ed3661a1b7780ebd10ff391",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-6a04abf6-4bb8-4d3d-aced-c27c334f1eec.png"
+    },
+    {
+      "id": "bg_cueva_rocas_minera",
+      "dia": "game/images/bg/bg_cueva_rocas_minera-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_cueva_rocas_minera-v1.png",
+      "estado": "luz_constante"
+    },
+    {
+      "id": "bg_costa_claro",
+      "dia": "game/images/bg/bg_costa_claro-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_costa_claro-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_costa_claro-noche-v1.png",
+      "sha256": "aa8da63e7b4d0b474a1035b23fdf33699338082a2217652b5a1fa5a45520da44",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3ce2de41-1426-4363-b19c-21146a54708b.png"
+    },
+    {
+      "id": "bg_costa_barranco",
+      "dia": "game/images/bg/bg_costa_barranco-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_costa_barranco-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_costa_barranco-noche-v1.png",
+      "sha256": "29aa620f61c18ec2aa88032601c2c6eb2408579e7ed4850a855efe4013802ea8",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-7c0c1a24-afbd-4506-baf1-84068ea7a9cc.png"
+    },
+    {
+      "id": "bg_costa_cabana",
+      "dia": "game/images/bg/bg_costa_cabana-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_costa_cabana-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_costa_cabana-noche-v1.png",
+      "sha256": "c488c1bb2f0f5cde9e55baf9d0367b84f896e308258d13ee9641a1003cb1a04c",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-4ba69568-5653-494b-a796-95e9f7c50ec9.png"
+    },
+    {
+      "id": "bg_mina_entrada",
+      "dia": "game/images/bg/bg_mina_entrada-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_mina_entrada-noche-v1.png",
+      "estado": "integrado",
+      "arte_nuevo": "game/images/bg/bg_mina_entrada-noche-v1.png",
+      "sha256": "fe178b4606d85d286429d8b5e176c3c4a835a0f907e5c37cbb734844e48036c3",
+      "resolucion": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-9ac3a8b7-4fb1-405d-9724-8dc83542ad81.png"
+    },
+    {
+      "id": "bg_mina_tunel_1",
+      "dia": "game/images/bg/bg_mina_tunel_1-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_mina_tunel_1-v1.png",
+      "estado": "luz_constante"
+    },
+    {
+      "id": "bg_mina_tunel_2",
+      "dia": "game/images/bg/bg_mina_tunel_2-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_mina_tunel_2-v1.png",
+      "estado": "luz_constante"
+    },
+    {
+      "id": "bg_mina_refugio",
+      "dia": "game/images/bg/bg_mina_refugio-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_mina_refugio-v1.png",
+      "estado": "luz_constante"
+    },
+    {
+      "id": "bg_subsuelo_roca_mixta",
+      "dia": "game/images/bg/bg_subsuelo_roca_mixta-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_subsuelo_roca_mixta-v1.png",
+      "estado": "luz_constante"
+    },
+    {
+      "id": "bg_subsuelo_roca_ocre",
+      "dia": "game/images/bg/bg_subsuelo_roca_ocre-v1.png",
+      "seleccion_nocturna": "game/images/bg/bg_subsuelo_roca_ocre-v1.png",
+      "estado": "luz_constante"
+    }
+  ],
+  "nota": "La cueva nocturna creada antes de la aclaración permanece opcional en F10. No se usa por hora. Los otros seis interiores constantes no generan PNG nocturno."
+}

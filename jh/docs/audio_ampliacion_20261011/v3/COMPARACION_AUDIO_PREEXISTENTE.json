@@ -1,0 +1,488 @@
+[
+  {
+    "file": "game/audio/ambience/amb_aldenbrock_day.ogg",
+    "baseline_sha256": "37aa0221a7eda115a2c40be1ef26fe72671f0a9d1558642f7b2c164e1b324809",
+    "current_sha256": "37aa0221a7eda115a2c40be1ef26fe72671f0a9d1558642f7b2c164e1b324809",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/ambience/amb_aldenbrock_night.ogg",
+    "baseline_sha256": "def240a494bbdfce61925eb9f295b18867989191cc8b840a41e2be25d00df0fc",
+    "current_sha256": "def240a494bbdfce61925eb9f295b18867989191cc8b840a41e2be25d00df0fc",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/ambience/amb_apothecary.ogg",
+    "baseline_sha256": "38160cbf1be9b0695614896d8564b2784df68ad654e96d140eadb92f50ff9d55",
+    "current_sha256": "38160cbf1be9b0695614896d8564b2784df68ad654e96d140eadb92f50ff9d55",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/ambience/amb_forge.ogg",
+    "baseline_sha256": "63747e9f0c30334c975cc2ff9c199424b181db23871c6b4308a3867b33b299ee",
+    "current_sha256": "63747e9f0c30334c975cc2ff9c199424b181db23871c6b4308a3867b33b299ee",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/ambience/amb_gray_forest.ogg",
+    "baseline_sha256": "4de6f63311c9d4ced5b60611dcff376f01746afd3708ddc51e9c2cbc36926007",
+    "current_sha256": "4de6f63311c9d4ced5b60611dcff376f01746afd3708ddc51e9c2cbc36926007",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/ambience/amb_lluvia_suave-v1.ogg",
+    "baseline_sha256": "df4592605806182fe6bd38da98e16fb02035af844f50d265dfa23503f3c08efd",
+    "current_sha256": "df4592605806182fe6bd38da98e16fb02035af844f50d265dfa23503f3c08efd",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/ambience/amb_temple.ogg",
+    "baseline_sha256": "728c61027954d540b2418a334d6a21e6d5c260359e8757a04051eb14624dff77",
+    "current_sha256": "728c61027954d540b2418a334d6a21e6d5c260359e8757a04051eb14624dff77",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/ambience/gotera_karmilla-v1.ogg",
+    "baseline_sha256": "abe74533149db2d2b532fc8e6ef0b2592d56c92dca1163d777622d3cad185d38",
+    "current_sha256": "abe74533149db2d2b532fc8e6ef0b2592d56c92dca1163d777622d3cad185d38",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/aldenbrock_day.ogg",
+    "baseline_sha256": "4d39a0fbcbcb635196564d7b6e8fc75e61f83c85bce344430f534ee97189dc25",
+    "current_sha256": "4d39a0fbcbcb635196564d7b6e8fc75e61f83c85bce344430f534ee97189dc25",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/aldenbrock_night.ogg",
+    "baseline_sha256": "453575c4765f7950c8c4d169c54dc3e5c67cca3e8ef244ef3fb39a44f5df25cf",
+    "current_sha256": "453575c4765f7950c8c4d169c54dc3e5c67cca3e8ef244ef3fb39a44f5df25cf",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/battle_boss.ogg",
+    "baseline_sha256": "c2636a61ab2ade60af7e2ce4dcea33c8a9125432c7ccba02df06795a88f44357",
+    "current_sha256": "c2636a61ab2ade60af7e2ce4dcea33c8a9125432c7ccba02df06795a88f44357",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/battle_early.ogg",
+    "baseline_sha256": "f7ff66e29331e62b7aba4a0709398c74ab95899be7518dc7192c6544a1ba4187",
+    "current_sha256": "f7ff66e29331e62b7aba4a0709398c74ab95899be7518dc7192c6544a1ba4187",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/battle_folk.ogg",
+    "baseline_sha256": "f9bea84b5f560bda8fe81955133bf7cc9928f359e9fb960c80bc0783c280adb1",
+    "current_sha256": "f9bea84b5f560bda8fe81955133bf7cc9928f359e9fb960c80bc0783c280adb1",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/battle_hunt.ogg",
+    "baseline_sha256": "97821e1920a8d12ce1b63f5b05ac3f5e793e20bb70c193c1943115d49c850928",
+    "current_sha256": "97821e1920a8d12ce1b63f5b05ac3f5e793e20bb70c193c1943115d49c850928",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/battle_unknown.ogg",
+    "baseline_sha256": "6f7319afd1ec6b7dff116e84f1677f86dbffcb5e9aa644c3a95a5e0a49b7b8fc",
+    "current_sha256": "6f7319afd1ec6b7dff116e84f1677f86dbffcb5e9aa644c3a95a5e0a49b7b8fc",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/bram_memory.ogg",
+    "baseline_sha256": "f3a7ac2b243a10d82b34bf7885fd5497f6148c938be918ca8ddb00064f413b8d",
+    "current_sha256": "f3a7ac2b243a10d82b34bf7885fd5497f6148c938be918ca8ddb00064f413b8d",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/bridge_boundary.ogg",
+    "baseline_sha256": "6bf41a0e894f8be0e7f09d1b2fa3368cef1403f2b2f7e4bca7e7f73c8232c9d1",
+    "current_sha256": "6bf41a0e894f8be0e7f09d1b2fa3368cef1403f2b2f7e4bca7e7f73c8232c9d1",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/citadel_day.ogg",
+    "baseline_sha256": "c6aef890a05352d78b67f75ab651ea5de273336b8ef75b49a6f82b7e3de4acd6",
+    "current_sha256": "c6aef890a05352d78b67f75ab651ea5de273336b8ef75b49a6f82b7e3de4acd6",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/coliseum_duel.ogg",
+    "baseline_sha256": "66ef4b2a5dd639424aabfbf12613b9ed12ace460729a6f4b593230991a41a842",
+    "current_sha256": "66ef4b2a5dd639424aabfbf12613b9ed12ace460729a6f4b593230991a41a842",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/defeat_sting.ogg",
+    "baseline_sha256": "34103eed1ef01c7a996d300ec03580a980e3eca6a418533cc2ab8e499931bfd0",
+    "current_sha256": "34103eed1ef01c7a996d300ec03580a980e3eca6a418533cc2ab8e499931bfd0",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/dorian_learning.ogg",
+    "baseline_sha256": "306c1e3357363c48b0d87cd20b1aecf9abb83aa03d944a79c721bbaf9d50e6b0",
+    "current_sha256": "306c1e3357363c48b0d87cd20b1aecf9abb83aa03d944a79c721bbaf9d50e6b0",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/elyra_old_home.ogg",
+    "baseline_sha256": "df52dd35eaf464812218c64c571fdda6c1c9bd0a3a607c3009702110368579d8",
+    "current_sha256": "df52dd35eaf464812218c64c571fdda6c1c9bd0a3a607c3009702110368579d8",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/gift_air.ogg",
+    "baseline_sha256": "7128d7eeeefe23e16d8630d070f434e73c2bba741fd9ab07f37be5c0a36cfc57",
+    "current_sha256": "7128d7eeeefe23e16d8630d070f434e73c2bba741fd9ab07f37be5c0a36cfc57",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/gift_earth.ogg",
+    "baseline_sha256": "87a502b9923e6f65b526ea20ae76b4c7ac3c4be79650b2fd42e90a68fae27bbc",
+    "current_sha256": "87a502b9923e6f65b526ea20ae76b4c7ac3c4be79650b2fd42e90a68fae27bbc",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/gift_fire.ogg",
+    "baseline_sha256": "f835fd3025f60b6b6ced4d8d3f5fd22d88f9613c0f205455eadd7b5bdccf429a",
+    "current_sha256": "f835fd3025f60b6b6ced4d8d3f5fd22d88f9613c0f205455eadd7b5bdccf429a",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/gift_light.ogg",
+    "baseline_sha256": "9aa2330f19fac4490540a259cc504fd848ad3f55269fdd5fa85cd0e24f49151d",
+    "current_sha256": "9aa2330f19fac4490540a259cc504fd848ad3f55269fdd5fa85cd0e24f49151d",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/gift_shadow.ogg",
+    "baseline_sha256": "9cd9f7aaa55a1abe1ddd19c2586f158804d7b0c61277e57a72ab3e3ff7d22d44",
+    "current_sha256": "9cd9f7aaa55a1abe1ddd19c2586f158804d7b0c61277e57a72ab3e3ff7d22d44",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/gift_water.ogg",
+    "baseline_sha256": "cee0a75b9774aa17a85d679fad66b5d6e29afa7eb2fa452f2deb2892872d442f",
+    "current_sha256": "cee0a75b9774aa17a85d679fad66b5d6e29afa7eb2fa452f2deb2892872d442f",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/gray_forest.ogg",
+    "baseline_sha256": "65bda1fc8dff40df4caae8a3f8fd09edd4f36976b1c9f4bbe5d3f94992c9ef8d",
+    "current_sha256": "65bda1fc8dff40df4caae8a3f8fd09edd4f36976b1c9f4bbe5d3f94992c9ef8d",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/guild_irene.ogg",
+    "baseline_sha256": "5cb1ca124290bf343f4c973cae33f3e2373b9fedbf2d1634a0c2a23abb4e906c",
+    "current_sha256": "5cb1ca124290bf343f4c973cae33f3e2373b9fedbf2d1634a0c2a23abb4e906c",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/inn_home.ogg",
+    "baseline_sha256": "dfb6cac97dd34b2a6bafa53af808ea58d81723abbd46da7c98c69ea0a9bb0ac8",
+    "current_sha256": "dfb6cac97dd34b2a6bafa53af808ea58d81723abbd46da7c98c69ea0a9bb0ac8",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/library_theron.ogg",
+    "baseline_sha256": "73f34c47d8de8f4ae505ee0ac1105c8e92b62608e46641282207974831002c3c",
+    "current_sha256": "73f34c47d8de8f4ae505ee0ac1105c8e92b62608e46641282207974831002c3c",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/loss_farewell.ogg",
+    "baseline_sha256": "3fece6ba48eb242732e07dbcc2667d9f970cdaef43e9f77103d2e10255cd8b06",
+    "current_sha256": "3fece6ba48eb242732e07dbcc2667d9f970cdaef43e9f77103d2e10255cd8b06",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/main_theme.ogg",
+    "baseline_sha256": "11674d57052b1abc0d27be54fe5188436df50e4dbcb35bd5308679e3454af6cd",
+    "current_sha256": "11674d57052b1abc0d27be54fe5188436df50e4dbcb35bd5308679e3454af6cd",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/mira_water.ogg",
+    "baseline_sha256": "bed04be1594ca281a798982d8d9f29b6ae3e4bc8af9c21187c33b123d10c226a",
+    "current_sha256": "bed04be1594ca281a798982d8d9f29b6ae3e4bc8af9c21187c33b123d10c226a",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/monastery_records.ogg",
+    "baseline_sha256": "2321775efab27e5b897abbdedb85a689ef6deea9235ae9c59a6dcf079cfdd36e",
+    "current_sha256": "2321775efab27e5b897abbdedb85a689ef6deea9235ae9c59a6dcf079cfdd36e",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/rest_sting.ogg",
+    "baseline_sha256": "86fcf60d44a2f3fa3c2581c02d5700920b0c7fef87fc7061f7f734143adbcf7b",
+    "current_sha256": "86fcf60d44a2f3fa3c2581c02d5700920b0c7fef87fc7061f7f734143adbcf7b",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/romance_quiet.ogg",
+    "baseline_sha256": "93ae11a94d7819c2585f3c1345ed5ea6311cbeac951ee20cfc690efe004b2e30",
+    "current_sha256": "93ae11a94d7819c2585f3c1345ed5ea6311cbeac951ee20cfc690efe004b2e30",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/sable_stillness.ogg",
+    "baseline_sha256": "c43d8033f5e9feeacc9ef155e4149cf20589fd2ab43f1d4aef870a36b9d4498c",
+    "current_sha256": "c43d8033f5e9feeacc9ef155e4149cf20589fd2ab43f1d4aef870a36b9d4498c",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/temple_shelter.ogg",
+    "baseline_sha256": "468de353a1655fd2ed08a47f8c5c32e27f32f9336611373245d02c610400b0b0",
+    "current_sha256": "468de353a1655fd2ed08a47f8c5c32e27f32f9336611373245d02c610400b0b0",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/victory_sting.ogg",
+    "baseline_sha256": "88cde57081f61058b15e722cdf7c02ab225ba2ea169dfa7be6a7c967d2dde4c9",
+    "current_sha256": "88cde57081f61058b15e722cdf7c02ab225ba2ea169dfa7be6a7c967d2dde4c9",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/music/wren_treatment.ogg",
+    "baseline_sha256": "91e5c7a79e3af11093175b49dea94d1ae9727aeee8940f510fc99b926d77eae1",
+    "current_sha256": "91e5c7a79e3af11093175b49dea94d1ae9727aeee8940f510fc99b926d77eae1",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/axe_hit.wav",
+    "baseline_sha256": "3e05b430eb08d52e45f98a6d33ac6ff99ba99db983a4e1982c3d658b4e263a34",
+    "current_sha256": "3e05b430eb08d52e45f98a6d33ac6ff99ba99db983a4e1982c3d658b4e263a34",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/axe_swing.wav",
+    "baseline_sha256": "26386fb609c29bac06182887ec1cda1379eaf82469444567cf836fb6767a977a",
+    "current_sha256": "26386fb609c29bac06182887ec1cda1379eaf82469444567cf836fb6767a977a",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/critical.wav",
+    "baseline_sha256": "04e6f8d1abc45767dae273b56d8be67f6a2b6696795a9bd41514074c8c7c0551",
+    "current_sha256": "04e6f8d1abc45767dae273b56d8be67f6a2b6696795a9bd41514074c8c7c0551",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/dodge.wav",
+    "baseline_sha256": "91d66b66b114c4d865dc3d64d41603c28d70bda1befe6abc894a33473cfbcc22",
+    "current_sha256": "91d66b66b114c4d865dc3d64d41603c28d70bda1befe6abc894a33473cfbcc22",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/guard.wav",
+    "baseline_sha256": "a4a426d16af843ed3e8637ef5ffd67894ea819e59d6dcde8465a3043a43b484c",
+    "current_sha256": "a4a426d16af843ed3e8637ef5ffd67894ea819e59d6dcde8465a3043a43b484c",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/mace_hit.wav",
+    "baseline_sha256": "db1c5fdf4106659670677aaa023d6130ae4a1cfd8f0a1401d28e11f50446cc98",
+    "current_sha256": "db1c5fdf4106659670677aaa023d6130ae4a1cfd8f0a1401d28e11f50446cc98",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/mace_swing.wav",
+    "baseline_sha256": "bd9799d69f2363bb440a2d8f378713bf65f13c5c42972f8ee095410f71e45b1c",
+    "current_sha256": "bd9799d69f2363bb440a2d8f378713bf65f13c5c42972f8ee095410f71e45b1c",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/spear_hit.wav",
+    "baseline_sha256": "0439d8754b1fcff7af6946ef99d7fc9715007d19b6eb04ebdd7014a22b7d45d5",
+    "current_sha256": "0439d8754b1fcff7af6946ef99d7fc9715007d19b6eb04ebdd7014a22b7d45d5",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/spear_thrust.wav",
+    "baseline_sha256": "ffcb12cac4e4e6d63a1a69f19163b1d6e2636543c16b6209d852bca05988817e",
+    "current_sha256": "ffcb12cac4e4e6d63a1a69f19163b1d6e2636543c16b6209d852bca05988817e",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/sword_hit.wav",
+    "baseline_sha256": "1c22d19b8f04748a31e5d4e1440189b6d1e8b2e93c56e2d8badc4ee6ef9e614e",
+    "current_sha256": "1c22d19b8f04748a31e5d4e1440189b6d1e8b2e93c56e2d8badc4ee6ef9e614e",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/sword_swing.wav",
+    "baseline_sha256": "7ba5cf28f5beb5b782b5fdbd272e06abb2cd0f336aa28fa41dd7b8590dcb4e2a",
+    "current_sha256": "7ba5cf28f5beb5b782b5fdbd272e06abb2cd0f336aa28fa41dd7b8590dcb4e2a",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/wolf_attack.wav",
+    "baseline_sha256": "55942d8ac7b5f23d8685c5a25a59ffc7c74f57c22604cb95888b804d2795e6ef",
+    "current_sha256": "55942d8ac7b5f23d8685c5a25a59ffc7c74f57c22604cb95888b804d2795e6ef",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/wolf_growl.wav",
+    "baseline_sha256": "675d951022c9a76e279d7bac9eb5b0228eb0da3eb3a829851592e64c440d6897",
+    "current_sha256": "675d951022c9a76e279d7bac9eb5b0228eb0da3eb3a829851592e64c440d6897",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/combat/wolf_hit.wav",
+    "baseline_sha256": "3d5277bdb802fae758d64c33940b5a72da0b2a6e8b5139c5c11559925b1078f2",
+    "current_sha256": "3d5277bdb802fae758d64c33940b5a72da0b2a6e8b5139c5c11559925b1078f2",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/magic/air_cast.wav",
+    "baseline_sha256": "0fe329df840ca0677ec0a273ce48b28b1093e35b40133bd874c21cdc591d9a2c",
+    "current_sha256": "0fe329df840ca0677ec0a273ce48b28b1093e35b40133bd874c21cdc591d9a2c",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/magic/earth_cast.wav",
+    "baseline_sha256": "4813bad5397c6046553adce9efdf2e9284dafb993fafa2434695556389505766",
+    "current_sha256": "4813bad5397c6046553adce9efdf2e9284dafb993fafa2434695556389505766",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/magic/fire_cast.wav",
+    "baseline_sha256": "970e4f37e5ed66aded88628832554829b4b66f8a85d33a9d4515829f308cbd1d",
+    "current_sha256": "970e4f37e5ed66aded88628832554829b4b66f8a85d33a9d4515829f308cbd1d",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/magic/light_heal.wav",
+    "baseline_sha256": "a41f9cbfc58041191387decc99a9d444cfdeb2c223ef999cfec7d054de6e09bb",
+    "current_sha256": "a41f9cbfc58041191387decc99a9d444cfdeb2c223ef999cfec7d054de6e09bb",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/magic/shadow_cast.wav",
+    "baseline_sha256": "221d2149f77c42a900cc00f7217c9262ea772147b241a37c63cc1d98d5e3004b",
+    "current_sha256": "221d2149f77c42a900cc00f7217c9262ea772147b241a37c63cc1d98d5e3004b",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/magic/water_cast.wav",
+    "baseline_sha256": "443e317adce558e8b7392be79aa908c41bc3dd6a0e86cf2099ce01aea7d67b58",
+    "current_sha256": "443e317adce558e8b7392be79aa908c41bc3dd6a0e86cf2099ce01aea7d67b58",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/system/level_up.wav",
+    "baseline_sha256": "5a9b3d033d0b447579d374e0ab2f9b713cda478393546c00d0e1389650129722",
+    "current_sha256": "5a9b3d033d0b447579d374e0ab2f9b713cda478393546c00d0e1389650129722",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/system/weapon_acquired.wav",
+    "baseline_sha256": "6732eb8ab8fd7abd4e6e3a38fc5f81f552bb67152f2700fd9106a0e1c794925e",
+    "current_sha256": "6732eb8ab8fd7abd4e6e3a38fc5f81f552bb67152f2700fd9106a0e1c794925e",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/ui/ui_cancel.wav",
+    "baseline_sha256": "3fbb9a5542771f1e29f2dca52262898cc552c49e61c59f6661f252e5e374c594",
+    "current_sha256": "3fbb9a5542771f1e29f2dca52262898cc552c49e61c59f6661f252e5e374c594",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/ui/ui_close_menu.wav",
+    "baseline_sha256": "dc27f6ace3ba2be1dc65fddc2f6e9c2275d84cc5f8df9c66d1a453114c765039",
+    "current_sha256": "dc27f6ace3ba2be1dc65fddc2f6e9c2275d84cc5f8df9c66d1a453114c765039",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/ui/ui_confirm.wav",
+    "baseline_sha256": "d72fca3d816fbd0c0f833745c831326e977d0fafab995c22bb3967d5b775795b",
+    "current_sha256": "d72fca3d816fbd0c0f833745c831326e977d0fafab995c22bb3967d5b775795b",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/ui/ui_error.wav",
+    "baseline_sha256": "a1e5c29cc3bf5a4532f115ece4008749215827ed8c52683084d76ec273e52940",
+    "current_sha256": "a1e5c29cc3bf5a4532f115ece4008749215827ed8c52683084d76ec273e52940",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/ui/ui_move.wav",
+    "baseline_sha256": "78dbdcda5d387dffac576f608ac4e61da386f3f3cf49a752166f5a355ca16f41",
+    "current_sha256": "78dbdcda5d387dffac576f608ac4e61da386f3f3cf49a752166f5a355ca16f41",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/ui/ui_open_menu.wav",
+    "baseline_sha256": "37fe2ed2bb636ca5af8b6313ddb82d412f3d40f1a61c2da6bcac3b1ca7f989bc",
+    "current_sha256": "37fe2ed2bb636ca5af8b6313ddb82d412f3d40f1a61c2da6bcac3b1ca7f989bc",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/ui/ui_quest_complete.wav",
+    "baseline_sha256": "3739608b201aea098b95893596fc4c8cc3e840990624847e5e0595306d1bb68b",
+    "current_sha256": "3739608b201aea098b95893596fc4c8cc3e840990624847e5e0595306d1bb68b",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/ui/ui_quest_update.wav",
+    "baseline_sha256": "33fb86690fa8d79c4b146e95a21ccdac55f09e9ce563b21aa2a94053ed3251b6",
+    "current_sha256": "33fb86690fa8d79c4b146e95a21ccdac55f09e9ce563b21aa2a94053ed3251b6",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/ui/ui_shop_buy.wav",
+    "baseline_sha256": "a20cd31ccf34d954ac0f6468a8ce2f9603a0a2ff7ac80d3c51a9c2ed3bf7cfd4",
+    "current_sha256": "a20cd31ccf34d954ac0f6468a8ce2f9603a0a2ff7ac80d3c51a9c2ed3bf7cfd4",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/ui/ui_shop_sell.wav",
+    "baseline_sha256": "6cfa84444004058f24b976c56053096417d272b86a89313a7950a17fdefa9488",
+    "current_sha256": "6cfa84444004058f24b976c56053096417d272b86a89313a7950a17fdefa9488",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/world/campanas_asalto.wav",
+    "baseline_sha256": "7c5865f524e946cd7c3aad16f5a8c23767be755054a086fef77c50fbfa04dd6a",
+    "current_sha256": "7c5865f524e946cd7c3aad16f5a8c23767be755054a086fef77c50fbfa04dd6a",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/world/coins.wav",
+    "baseline_sha256": "6e130533dc1e9d37a2e306d53bb2501fba580052dbeee7f7f81f732e8341021f",
+    "current_sha256": "6e130533dc1e9d37a2e306d53bb2501fba580052dbeee7f7f81f732e8341021f",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/world/door_close.wav",
+    "baseline_sha256": "61f3f7ac0a81fc48abcbe53d94ac22494c44b4eac682579ee80362f71411fc41",
+    "current_sha256": "61f3f7ac0a81fc48abcbe53d94ac22494c44b4eac682579ee80362f71411fc41",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/world/door_open.wav",
+    "baseline_sha256": "b79ab5ad87c739395ab6197dfcecd4e9c2eabee3cf9bc251d1efe38d128d1dca",
+    "current_sha256": "b79ab5ad87c739395ab6197dfcecd4e9c2eabee3cf9bc251d1efe38d128d1dca",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/world/page_turn.wav",
+    "baseline_sha256": "4d1c098d7670c17416ee46513f07fb760771426ebb9cd4e18b26b687efdaefc1",
+    "current_sha256": "4d1c098d7670c17416ee46513f07fb760771426ebb9cd4e18b26b687efdaefc1",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/world/potion_drink.wav",
+    "baseline_sha256": "b2782446ec21e3a0354c852523d34b63482c258eaf40fa15a04a8f2164dfc5e8",
+    "current_sha256": "b2782446ec21e3a0354c852523d34b63482c258eaf40fa15a04a8f2164dfc5e8",
+    "unchanged": true
+  },
+  {
+    "file": "game/audio/sfx/world/rest_sleep.wav",
+    "baseline_sha256": "89f8616fed77fd67dd0b888cfe3b51b6a2293a71a93a796449caba0d5237fe8e",
+    "current_sha256": "89f8616fed77fd67dd0b888cfe3b51b6a2293a71a93a796449caba0d5237fe8e",
+    "unchanged": true
+  }
+]

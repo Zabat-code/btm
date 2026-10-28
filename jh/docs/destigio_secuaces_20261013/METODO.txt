@@ -1,0 +1,25 @@
+DESTIGIO: SECUACES NUEVOS · 13 octubre 2026
+Aplicado solo a JH, game/46_asalto_ciudadela.rpy. Demos sin reconstruir.
+Seis enemigos barajados con renpy.random.shuffle, entran por parejas:
+Sabueso de brasas (guardián taberna), Coloso de raíz (guardián refugiados), Grifo de tormenta (guardián coliseo), Troll de las Rocas (factoría exacta del rescate de Dorian), Lince de Cristal y Cuervo Montañés (fauna norte).
+Sin retocar sus estadísticas, IA ni ataques. Sin cambiar Destigio ni condiciones de victoria.
+Sable se conserva por decisión explícita del autor.
+
+Prueba de la batalla final aislada con grupo descansado. No incluye desgaste ni reloj del rescate.
+87 perfiles que completaron preparación en el benchmark anterior, de 90 rutas. Los 3 bloqueados por Sable no aportan grupo final.
+Cada perfil conserva modo de recorrido, nivel final, Don y semilla; se reconstruyen estadísticas con el reparto cíclico del arnés y equipo local anterior.
+15 parejas de los 6 compañeros + Kael; 3 mochilas (0/10/30) = 3915 batallas previstas.
+0: sin consumibles. 10: 5 pociones,3 tónicos,1 antídoto,1 estimulante. 30: 10 pociones,10 tónicos,5 antídotos,5 estimulantes.
+La compra de mochilas se supone: esta prueba no certifica financiación.
+Armas locales, reclutamientos y técnicas de la configuración de calibración previa; no se concede afinidad máxima ni todas las técnicas posteriores.
+Estado actual de reglas nativas a fecha de la instantánea fuentes.json. No comparar como si SOLO el cambio de escoltas hubiese ocurrido desde el 12: hubo otras modificaciones de magia/combos en JH.
+Motor Easy fijo y ajuste adaptativo neutral, misma estrategia heurística del benchmark anterior, animaciones omitidas.
+Cinco semillas de combate por Don; mismo orden aleatorio para comparar parejas/mochilas dentro de cada semilla. Los perfiles están correlacionados, no son 3915 jugadores independientes.
+Se registran orden de los seis enemigos, victoria, acciones, caídos al final, recursos y condición de victoria.
+Una baja recuperada dentro de la batalla no aparece en caidos: este campo describe el estado final.
+
+Ejecución aislada, un worker nice19:
+CQ_CALIBRATION=1 SDL_AUDIODRIVER=dummy SDL_VIDEODRIVER=x11 nice -n19 xvfb-run -a /home/gerardo/renpy-8.5.3-sdk/renpy.sh /tmp/btm-destigio-secuaces-20261013 run --savedir /tmp/btm-destigio-secuaces-saves
+Arnés conservado en tools/destigio_secuaces_20261013/.
+
+Lectura de porcentajes: son promedios de perfiles de distinto nivel. Un número mayor de objetos puede dar algún resultado peor por decisiones del bot, turnos consumidos y divergencia del azar; no implica que el objeto reduzca estadísticas.

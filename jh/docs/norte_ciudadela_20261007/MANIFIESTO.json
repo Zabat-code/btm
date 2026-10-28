@@ -1,0 +1,14 @@
+{
+  "game/images/bg/bg_montana_sendero-v1.png": {
+    "bytes": 2910499,
+    "sha256": "54615c88636db8158261abb69f9ca4a111010cb6a858fa947a56a037285db921"
+  },
+  "game/images/bg/bg_montana_cantera-v1.png": {
+    "bytes": 2861112,
+    "sha256": "8460756a75aedb9a8ffd476608b0f5bb7a87df4aacc1cb0c3ad8b72ccb571876"
+  },
+  "game/59_ciudadela_norte.rpy": {
+    "bytes": 16676,
+    "sha256": "bf7c1cc0ff206cd482b296b37becde2b72f3fe6fc043f9c67508307decf7e29f"
+  }
+}

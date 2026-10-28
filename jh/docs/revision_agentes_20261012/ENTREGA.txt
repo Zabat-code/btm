@@ -1,0 +1,27 @@
+REVISIÓN DE TRABAJOS DEL 11 Y 12 OCTUBRE 2026 · JH
+
+RESULTADO
+Las diecinueve suites de regresión finales pasan con el código actual de JH; lint sin incidencias. No se encontró una regresión jugable atribuible a las integraciones recientes en el alcance probado. Los scripts/datos de game coinciden con el inventario tomado al abrir esta revisión: no se revirtió ni sobrescribió trabajo de otros agentes.
+
+COMPARACIÓN
+Se revisaron 27 registros de entrega/cierre de estos dos días. Las demos mantienen base anterior: el único script exclusivo de demo es su delimitador. La copia del disco es anterior; no contiene cambios de ayer/hoy por integrar. En wiki visual test, los tres scripts exclusivos son delimitador de demo y dos laboratorios; su cambio reciente en screens corresponde a WebP/controles de laboratorio. Las poses aprobadas (incluido Kael v7), espíritus y materiales de ritual ya están en JH y conservan las huellas de su entrega. No había una mejora reciente aprobada pendiente de traslado desde esas copias.
+Los 142 fondos nuevos de ciudades y el interior de avión están íntegros y conservados en JH/escritorio como revisión. La integración de esos fondos y el requisito jugable de dos pilotos siguen pendientes; no se convirtieron muestras en arte activo sin revisión.
+
+COMPROBACIONES NATIVAS
+Magia, templos, Holy, Proteger/Disipar, estados, costes/turnos de combos, render, armas/botín/forja, daño físico, casino/teatro, catorce canciones V3, diez peleas por tanda, arcos/calendarios/día30, mochila, diálogos/Milo, encuentros, fauna norte/galerías, escolta Ren, diez goblins, dos ramas del trío, formación Dorian, diecisiete escenas de convivencia, Destigio/prueba Sombra/laboratorio, seis planes de ladrones, jefe/imitadores, plazos, F10 y bendición/despedida de Ralf compatibles con Holy tardío. Guardar/cargar representativo en las suites correspondientes.
+Pruebas en una copia aislada, un proceso de RenPy cada vez, CPU limitada y nice19. No se usaron partidas del autor. No es un recorrido completo de campaña ni un balance aprobado; el arnés de Destigio simula sus fases finales, y las rutas de ladrones abrevian combates narrativos aunque incluyen un combate real de rey/imitadores.
+
+DOCUMENTACIÓN Y FUENTES
+Wiki actualizada al 12: elimina contradicciones de Holy/Disipar/templos/Sombra ya implementados; registra diecinueve combos, dieciséis armas, música V3 activa, casino/teatro, tandas, ladrones y 142 fondos. Conserva pendientes reales (balance, UI por Don, arte definitivo, emblemas y revisión de fondos/avión). Fuentes previas intactas; fuentes nuevas con SHA-256 y lector/buscador regenerado. El índice local incluye ahora las páginas vigentes de wiki, además de sus fuentes anteriores. La recopilación wiki_lore del 8 apunta a la wiki vigente.
+Invisibilidad tiene comportamiento/icono y reutiliza provisionalmente Vuelo: dibujo exclusivo pendiente; no se produjo nuevo arte en esta revisión.
+
+ARNÉSES ANTIGUOS
+Conservados los intentos anteriores. Se reconciliaron expectativas de 14→16 armas y 38→39 estados (38 dibujos + alias Invisibilidad), despedida explícita del soldado, Holy de Wren por nivel y la preparación aislada de la prueba de ladrones (alias del combate real y controlador automático dentro del contexto F10). Sus fallos/esperas no se atribuyeron al juego ni se ocultaron. Los ajustes solo viven en herramientas/copias de QA.
+
+LÍMITES Y ENTREGA
+Demos, originales de arte/audio y partida abierta conservados. No se recompiló ni reinició el juego del autor. Reiniciar JH para cargar cambios recientes de otros agentes si seguía abierto desde antes.
+Plaza: topología/carga y primer diálogo del soldado verificados; el controlador antiguo de clics se detuvo antes de completar esa suite. Sus intentos quedan como cobertura parcial, no PASS, y se conserva como pendiente de automatización. El retorno de conversaciones sí pasa en la suite de Milo/Rebeca.
+Balance humano de post-game, rutas completas, precios/tandas, y Windows/APK nativos quedan para playtest. No se garantiza ausencia de cualquier bug fuera del alcance probado.
+Evidencia: RESULTADO_FINAL.json, COMPARACION.json, INTEGRIDAD_RECURSOS.json, QA_*_SNAPSHOT.json, lint.log, qa/*, WIKI_VERIFICACION.json y respaldos antes/.
+
+CIERRE POSTERIOR: Plaza completa PASS; resultado agregado veinte suites. La nota de cobertura parcial anterior queda sustituida por PLAZA_CIERRE.txt (fuente S141), conservando intentos anteriores.

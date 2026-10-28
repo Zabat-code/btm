@@ -1,0 +1,231 @@
+init 999 python:
+    config.developer = False
+    def qa_archivo_bg(alias):
+        obj = renpy.get_registered_image(alias)
+        for intento in range(20):
+            filename = getattr(obj, "filename", None)
+            if isinstance(filename, str):
+                return filename
+            if getattr(obj, "child", None) is None and callable(getattr(obj, "update", None)):
+                obj.update(0,0)
+            child = getattr(obj, "child", None)
+            if child is not None:
+                obj = child
+            else:
+                name = getattr(obj, "name", None)
+                if name:
+                    obj = renpy.get_registered_image(name)
+                else:
+                    return None
+        return None
+init 999 python:
+    qa_minero_textos = []
+    qa_minero_ultima = None
+    def qa_minero_tick():
+        pantalla = renpy.get_screen("say")
+        if pantalla:
+            texto = str(pantalla.scope.get("what", ""))
+            if texto != store.qa_minero_ultima:
+                store.qa_minero_textos.append(texto)
+                store.qa_minero_ultima = texto
+                if texto.startswith("A veces oigo"):
+                    renpy.screenshot(config.basedir+"/minero-rugidos.png")
+                if texto.startswith("Así que los rugidos"):
+                    renpy.screenshot(config.basedir+"/minero-alivio.png")
+            return renpy.end_interaction(True)
+screen qa_minero_auto():
+    timer .15 repeat True action Function(qa_minero_tick)
+screen qa_mapa_norte():
+    add Solid("#0e1017")
+    frame:
+        xpos 290 ypos 70 padding (20,15)
+        use mochila_mapa
+label _main_menu:
+    jump start
+label start:
+    python:
+        from pathlib import Path
+        import json
+        msgs=[]
+        flags["llegada_ciudadela"]=True
+        bloque="mañana"
+        current_node="ciudadela_plaza"
+        gremio_encargos.clear()
+        opuestos={"norte":"sur","sur":"norte","este":"oeste","oeste":"este"}
+        coords={}
+        for region, grid in MAPAS_CIUDADELA.items():
+            ox,oy=MAPAS_CIUDADELA_OFFSETS[region]
+            for n,(c,r) in grid.items():
+                xy=(c+ox,r+oy)
+                assert n not in coords or coords[n]==xy,(n,xy,coords.get(n))
+                coords[n]=xy
+        assert len(set(coords.values()))==len(coords)
+        for n,xy in coords.items():
+            for direccion,d in NODOS[n]["conexiones"].items():
+                if d not in coords: continue
+                assert NODOS[d]["conexiones"].get(opuestos[direccion])==n,(n,d,direccion)
+                dx,dy=coords[d][0]-xy[0],coords[d][1]-xy[1]
+                assert {"norte":dx==0 and dy<0,"sur":dx==0 and dy>0,"este":dy==0 and dx>0,"oeste":dy==0 and dx<0}[direccion],(n,d,direccion,dx,dy)
+        msgs.append("PASS: todos los enlaces de los cuatro mapas son recíprocos y cardinales, sin nodos superpuestos")
+        base=nodos_alcanzables_desde(current_node)
+        assert "sendero_montana" in base
+        assert "mirador_montana" not in base and "paso_montanoso" not in base and "cantera_norte" not in base
+        assert not encargo_gremio_disponible("patrulla_norte")
+        gremio_encargos["goblins"]="cobrado"
+        assert aceptar_encargo_gremio("patrulla_norte")
+        assert "paso_montanoso" in nodos_alcanzables_desde(current_node)
+        assert "cantera_norte" not in nodos_alcanzables_desde(current_node)
+        resolver_encargo_gremio("patrulla_norte")
+        assert "cantera_norte" in nodos_alcanzables_desde(current_node)
+        antes=oro
+        assert cobrar_encargo_gremio("patrulla_norte")
+        assert oro==antes+25
+        assert not cobrar_encargo_gremio("patrulla_norte")
+        assert aceptar_encargo_gremio("cantera_norte")
+        resolver_encargo_gremio("cantera_norte")
+        antes=oro
+        assert cobrar_encargo_gremio("cantera_norte") and oro==antes+35
+        assert not cobrar_encargo_gremio("cantera_norte")
+        assert "fondo_cantera" not in nodos_alcanzables_desde(current_node)
+        gremio_encargos.update({"escolta":"cobrado","objeto":"cobrado"})
+        assert aceptar_encargo_gremio("ciclope")
+        assert "fondo_cantera" in nodos_alcanzables_desde(current_node)
+        assert not nodo_destino_disponible("paso_montanoso","camino_norte_escolta")
+        flags["fugitivo_ruta_abierta"]=True
+        assert "campamento_escolta" in nodos_alcanzables_desde(current_node)
+        assert not aviso_exploracion_nodo("cantera_norte")
+        msgs.append("PASS: autorizaciones progresivas, dos contratos y pagos únicos, Cíclope y escolta Ren")
+        assert aceptar_flores_rebeca()
+        assert "mirador_montana" in nodos_alcanzables_desde(current_node)
+        flags["dorian_perdido"]=True
+        assert aceptar_busqueda_dorian_cueva()
+        assert "cueva_dorian_ciudadela" in nodos_alcanzables_desde(current_node)
+        actualizar_rutas_diario_norte()
+        assert "muralla" in diario_misiones_secundarias["flores_rebeca"]["objetivo"]
+        flags["viuda_flores_recogidas"]=True
+        diario_misiones_secundarias["flores_rebeca"]["objetivo"]="Entregar a Rebeca"
+        actualizar_rutas_diario_norte()
+        assert diario_misiones_secundarias["flores_rebeca"]["objetivo"]=="Entregar a Rebeca"
+        msgs.append("PASS: misiones antiguas, flags y regreso con flores conservados")
+        for n in NORTE_FORMACIONES:
+            current_node=n
+            for i in range(25):
+                enemies=generar_encuentro_zona(zona_encuentro_actual())
+                assert enemies and all(e.db_id in ("cuervo_del_bosque","lobo_ceniza","goblin_ratero","goblin_merodeador") for e in enemies)
+                for e in enemies: renpy.load_surface(renpy.get_registered_image(e.img))
+            assert fondo_encuentro_actual()==NODOS[n]["bg"]
+        for imagen in ("bg_montana_sendero","bg_montana_cantera","bg_norte_bosque_rocas","bg_norte_senderos","bg_norte_ladera_alta","bg_norte_campamento","bg_norte_desfiladero","bg_norte_cresta"):
+            assert renpy.render(renpy.get_registered_image(imagen),1280,720,0,0).get_size()==(1280,720)
+        current_node="sendero_karmilla"
+        assert zona_encuentro_actual()=="ciudadela"
+        flags["llegada_ciudadela"]=False
+        assert zona_encuentro_actual()=="aldenbrock"
+        flags["llegada_ciudadela"]=True
+        msgs.append("PASS: 175 encuentros de montaña con especies y arte válidos; bosque y huida mantienen su zona")
+        visited={"ciudadela_plaza"}
+        todo=["ciudadela_plaza"]
+        while todo:
+            for d in NODOS[todo.pop()]["conexiones"].values():
+                if d in ASALTO_NODOS and d not in visited: visited.add(d);todo.append(d)
+        assert set(ASALTO_NODOS)<=visited
+        msgs.append("PASS: todos los destinos de rescate del asalto siguen conectados")
+        assert NODOS["muralla"]["conexiones"]["este"] == "distrito_artesanal"
+        assert NODOS["gremio"]["conexiones"]["sur"] == "barrio_refugiados"
+        assert NODOS["biblioteca"]["conexiones"] == {"sur":"gremio","este":"muralla","norte":"monasterio_eruditos"}
+        assert NODOS["monasterio_eruditos"]["conexiones"] == {"sur":"biblioteca"}
+        assert NODOS["taberna_marta"]["conexiones"]["este"] == "muelle_ciudadela"
+        ruta=["llegada_puente_ciudadela","sendero_karmilla","casa_karmilla_exterior","cruce_cueva_huida"]
+        assert all(NODOS[a]["conexiones"]["este"] == b for a,b in zip(ruta,ruta[1:]))
+        assert NODOS["cruce_cueva_huida"]["conexiones"]["norte"] == "cueva_refugio"
+        assert NODOS["casa_karmilla_exterior"]["conexiones"]["norte"] == "casa_karmilla_interior"
+        assert NODOS["cueva_refugio"]["conexiones"]["norte"] == "camino_exterior_ciudadela"
+        assert nodo_destino_disponible("cruce_cueva_huida", "cueva_refugio")
+        assert not nodo_destino_disponible("camino_exterior_ciudadela", "cueva_refugio")
+        assert NODOS["camino_exterior_ciudadela"]["conexiones"]["este"] == "costa_claro"
+        assert NODOS["costa_claro"]["conexiones"]["este"] == "costa_barranco"
+        assert NODOS["costa_barranco"]["conexiones"]["sur"] == "costa_cabana"
+        assert nodo_de_npc("vecina_cueva") == "bosque_adela"
+        assert len([n for n in coords if n.startswith("subsuelo_tramo_")]) == 7
+        assert not nodo_destino_disponible("cueva_rocas_norte","subsuelo_tramo_7")
+        flags["dorian_recuperado"]=True
+        assert nodo_destino_disponible("cueva_rocas_norte","subsuelo_tramo_7")
+        assert "cueva_dorian_ciudadela" in nodos_alcanzables_desde("cueva_rocas_norte")
+        assert NODOS["mina_tunel_2"]["conexiones"]["oeste"] == "mina_refugio"
+        assert not NODOS["costa_cabana"].get("npcs")
+        for imagen in ("bg_costa_claro","bg_costa_barranco","bg_costa_cabana","bg_mina_entrada","bg_mina_tunel_1","bg_mina_tunel_2","bg_mina_refugio"):
+            assert renpy.render(renpy.get_registered_image(imagen),1280,720,0,0).get_size()==(1280,720)
+        assert MAPA_NOMBRE["cueva_dorian_ciudadela"] == "Cueva del Eco"
+        assert NODOS["cueva_dorian_ciudadela"]["bg"] == "bg_combate_cueva"
+        assert NODOS["cueva_refugio"]["bg"] == "bg_combate_cueva"
+        assert not nodo_destino_disponible("subsuelo_tramo_5","subsuelo_tramo_6")
+        assert not nodo_destino_disponible("subsuelo_tramo_6","subsuelo_tramo_5")
+        flags["dragon_subsuelo_derrotado"] = True
+        assert nodo_destino_disponible("subsuelo_tramo_5","subsuelo_tramo_6")
+        assert nodo_destino_disponible("subsuelo_tramo_6","subsuelo_tramo_5")
+        flags["dragon_subsuelo_derrotado"] = False
+        assert NODOS["subsuelo_tramo_6"]["npcs"] == ["minero_galeria"]
+        assert nodo_de_npc("minero_galeria") == "subsuelo_tramo_6"
+        assert "minero_galeria" in npcs_visibles_nodo("subsuelo_tramo_6")
+        for bg in ("bg_subsuelo_roca_mixta","bg_subsuelo_roca_ocre","bg_cueva_rocas_minera"):
+            assert renpy.render(renpy.get_registered_image(bg),1280,720,0,0).get_size()==(1280,720)
+        assert [NODOS["subsuelo_tramo_%d"%i]["bg"] for i in range(1,8)] == ["bg_subsuelo_roca_mixta","bg_subsuelo_roca_mixta","bg_subsuelo_roca_ocre","bg_subsuelo_roca_ocre","bg_subsuelo_roca_ocre","bg_mina_tunel_2","bg_mina_tunel_1"]
+        msgs.append("PASS: cueva original conservada con nombre geográfico, transición natural a ocre, galerías mineras 6–7, minero visible y bloqueo bilateral 5–6")
+        msgs.append("PASS: ramales de bosque/costa, Adela y misión Dorian conservados; siete tramos subterráneos, mina y permisos verificados; siete fondos nuevos renderizados")
+        flags["fugitivo_ruta_abierta"]=False
+        assert "campamento_escolta" not in nodos_alcanzables_desde("paso_montanoso")
+        flags["fugitivo_ruta_abierta"]=True
+        assert "cresta_norte" in nodos_alcanzables_desde("ciudadela_plaza")
+        Path(config.basedir+"/bg-debug.txt").write_text("\n".join(str((n,NODOS[n]["bg"],qa_archivo_bg(NODOS[n]["bg"]),type(renpy.get_registered_image(NODOS[n]["bg"])),getattr(renpy.get_registered_image(NODOS[n]["bg"]),"__dict__",{}))) for n in coords if not qa_archivo_bg(NODOS[n]["bg"])))
+        msgs.append("PASS: distribución de Ciudadela conservada, tramo recto del puente y accesos de casa/cueva; el collado no permite eludir la escolta")
+        export={"mapas":MAPAS_CIUDADELA,"nodos":{n:{"nombre":MAPA_NOMBRE.get(n,n),"pos":coords[n],"conexiones":NODOS[n]["conexiones"],"bg":NODOS[n]["bg"],"bg_archivo":qa_archivo_bg(NODOS[n]["bg"])} for n in coords},"misiones":{m:{k:d[k] for k in ("titulo","nodo","descripcion","objetivo")} for m,d in ENCARGOS_GREMIO.items()}}
+        Path(config.basedir+"/mapa-datos.json").write_text(json.dumps(export,ensure_ascii=False,indent=2))
+        Path(config.basedir+"/RESULTADO.txt").write_text("\n".join(msgs)+"\n")
+        nodos_visitados=list(coords)
+        current_node="sendero_montana"
+    $ renpy.hide_screen("notify")
+    show screen qa_mapa_norte
+    $ renpy.pause(.4,hard=True)
+    $ renpy.screenshot(config.basedir+"/mapa-norte-en-motor.png")
+    hide screen qa_mapa_norte
+    $ current_node="ciudadela_plaza"
+    $ renpy.hide_screen("notify")
+    show screen qa_mapa_norte
+    $ renpy.pause(.4,hard=True)
+    $ renpy.screenshot(config.basedir+"/mapa-ciudad-en-motor.png")
+    hide screen qa_mapa_norte
+    $ current_node="cruce_cueva_huida"
+    show screen qa_mapa_norte
+    $ renpy.pause(.4,hard=True)
+    $ renpy.screenshot(config.basedir+"/mapa-bosque-en-motor.png")
+    hide screen qa_mapa_norte
+    $ current_node="subsuelo_tramo_4"
+    show screen qa_mapa_norte
+    $ renpy.pause(.4,hard=True)
+    $ renpy.screenshot(config.basedir+"/mapa-subsuelo-en-motor.png")
+    hide screen qa_mapa_norte
+    $ flags["llegada_ciudadela"]=False
+    $ current_node="cueva_refugio"
+    show screen qa_mapa_norte
+    $ renpy.pause(.4,hard=True)
+    $ renpy.screenshot(config.basedir+"/mapa-huida-en-motor.png")
+    hide screen qa_mapa_norte
+    $ flags["llegada_ciudadela"] = True
+    $ current_node = "subsuelo_tramo_6"
+    $ preferences.text_cps = 0
+    scene expression NODOS[current_node]["bg"]
+    show screen qa_minero_auto
+    call conversacion_npc_ciudadela("minero_galeria")
+    $ assert not flags.get("minero_alivio_comentado")
+    $ assert any("mina está embrujada" in t for t in qa_minero_textos)
+    $ flags["dragon_subsuelo_derrotado"] = True
+    call conversacion_npc_ciudadela("minero_galeria")
+    $ assert flags.get("minero_alivio_comentado")
+    $ assert any("no fuera yo quien lo encontrara" in t for t in qa_minero_textos)
+    $ _qa_alivios = len(qa_minero_textos)
+    call conversacion_npc_ciudadela("minero_galeria")
+    $ assert len(qa_minero_textos) == _qa_alivios + 1
+    hide screen qa_minero_auto
+    python:
+        Path(config.basedir+"/RESULTADO.txt").write_text(Path(config.basedir+"/RESULTADO.txt").read_text()+"PASS: conversación real del minero antes y después, alivio único y frase posterior sin repetición\n")
+        Path(config.basedir+"/minero-dialogos.txt").write_text("\n".join(qa_minero_textos))
+    $ renpy.quit()

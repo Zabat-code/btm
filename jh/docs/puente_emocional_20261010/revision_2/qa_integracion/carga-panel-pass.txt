@@ -1,0 +1,1 @@
+PASS: cargar restaura la ilustracion, el dialogo normal y el audio de distraccion.

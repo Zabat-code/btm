@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bg_norte_bosque_rocas",
+    "description": "Ladera baja: transición de bosque gris a claros pedregosos. Árboles gris verdosos agrupados a los lados, grandes rocas cálidas, claro abierto y sendero ancho hacia una ladera suave. Se conserva una mezcla visible de bosque y piedra, sin ciudad dominante.",
+    "category": "fondo",
+    "region": "Norte de Ciudadela",
+    "reference": "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "logos": "Sin emblemas ni banderas por instrucción vigente",
+    "destination": "game/images/bg/bg_norte_bosque_rocas-v1.png",
+    "technical": "Opaco; presentación Ren'Py 1280×720; horizontal",
+    "prompt": "Fondo individual de videojuego Braviestale, región montañas templadas al norte de Ciudadela del Valle Hondo. Maestro visual adjunto aprobado: reproducir su acabado acuarela/anime luminoso, pinceladas amplias orgánicas, formas legibles, atmósfera pintada a mano y sombras simplificadas; no copiar la plaza ni su heráldica. Ladera baja: transición de bosque gris a claros pedregosos. Árboles gris verdosos agrupados a los lados, grandes rocas cálidas, claro abierto y sendero ancho hacia una ladera suave. Se conserva una mezcla visible de bosque y piedra, sin ciudad dominante. Luz de día, encuadre panorámico horizontal 16:9, 1536x864, fondo opaco. Primer plano ancho despejado para sprites y tercio inferior sencillo para diálogos. Sin personajes, criaturas, letras, interfaz, logos, emblemas, banderas ni marcas de agua. No fotografía ni render 3D, sin micrograno digital.",
+    "status": "Ficha completa; maestro revisado y adjunto"
+  },
+  {
+    "id": "bg_norte_senderos",
+    "description": "Franja media: una red legible de senderos de tierra y roca en laderas suaves abiertas. Un cruce con tres ramales transitables, solo dos o tres árboles dispersos al fondo y muy poco bosque. Sin cantera excavada, sin casas, sin campamento.",
+    "category": "fondo",
+    "region": "Norte de Ciudadela",
+    "reference": "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "logos": "Sin emblemas ni banderas por instrucción vigente",
+    "destination": "game/images/bg/bg_norte_senderos-v1.png",
+    "technical": "Opaco; presentación Ren'Py 1280×720; horizontal",
+    "prompt": "Fondo individual de videojuego Braviestale, región montañas templadas al norte de Ciudadela del Valle Hondo. Maestro visual adjunto aprobado: reproducir su acabado acuarela/anime luminoso, pinceladas amplias orgánicas, formas legibles, atmósfera pintada a mano y sombras simplificadas; no copiar la plaza ni su heráldica. Franja media: una red legible de senderos de tierra y roca en laderas suaves abiertas. Un cruce con tres ramales transitables, solo dos o tres árboles dispersos al fondo y muy poco bosque. Sin cantera excavada, sin casas, sin campamento. Luz de día, encuadre panorámico horizontal 16:9, 1536x864, fondo opaco. Primer plano ancho despejado para sprites y tercio inferior sencillo para diálogos. Sin personajes, criaturas, letras, interfaz, logos, emblemas, banderas ni marcas de agua. No fotografía ni render 3D, sin micrograno digital.",
+    "status": "Ficha completa; maestro revisado y adjunto"
+  },
+  {
+    "id": "bg_norte_ladera_alta",
+    "description": "Collado entre cantera y caravana: una ladera rocosa que asciende de forma clara, camino ancho en zigzag suave y grandes bloques naturales, apenas arbustos bajos. Pendiente perceptible, roca domina, bosque queda lejos abajo. Sin cantera ni tiendas.",
+    "category": "fondo",
+    "region": "Norte de Ciudadela",
+    "reference": "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "logos": "Sin emblemas ni banderas por instrucción vigente",
+    "destination": "game/images/bg/bg_norte_ladera_alta-v1.png",
+    "technical": "Opaco; presentación Ren'Py 1280×720; horizontal",
+    "prompt": "Fondo individual de videojuego Braviestale, región montañas templadas al norte de Ciudadela del Valle Hondo. Maestro visual adjunto aprobado: reproducir su acabado acuarela/anime luminoso, pinceladas amplias orgánicas, formas legibles, atmósfera pintada a mano y sombras simplificadas; no copiar la plaza ni su heráldica. Collado entre cantera y caravana: una ladera rocosa que asciende de forma clara, camino ancho en zigzag suave y grandes bloques naturales, apenas arbustos bajos. Pendiente perceptible, roca domina, bosque queda lejos abajo. Sin cantera ni tiendas. Luz de día, encuadre panorámico horizontal 16:9, 1536x864, fondo opaco. Primer plano ancho despejado para sprites y tercio inferior sencillo para diálogos. Sin personajes, criaturas, letras, interfaz, logos, emblemas, banderas ni marcas de agua. No fotografía ni render 3D, sin micrograno digital.",
+    "status": "Ficha completa; maestro revisado y adjunto"
+  },
+  {
+    "id": "bg_norte_campamento",
+    "description": "Campamento de la caravana: descansadero en una ladera rocosa ascendente, camino que continúa hacia arriba al fondo, dos pequeñas tiendas de lona sencilla y un carro estacionado al borde, piedras grandes, vegetación baja escasa. Centro y primer plano despejados. Sin personas ni caballos integrados.",
+    "category": "fondo",
+    "region": "Norte de Ciudadela",
+    "reference": "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "logos": "Sin emblemas ni banderas por instrucción vigente",
+    "destination": "game/images/bg/bg_norte_campamento-v1.png",
+    "technical": "Opaco; presentación Ren'Py 1280×720; horizontal",
+    "prompt": "Fondo individual de videojuego Braviestale, región montañas templadas al norte de Ciudadela del Valle Hondo. Maestro visual adjunto aprobado: reproducir su acabado acuarela/anime luminoso, pinceladas amplias orgánicas, formas legibles, atmósfera pintada a mano y sombras simplificadas; no copiar la plaza ni su heráldica. Campamento de la caravana: descansadero en una ladera rocosa ascendente, camino que continúa hacia arriba al fondo, dos pequeñas tiendas de lona sencilla y un carro estacionado al borde, piedras grandes, vegetación baja escasa. Centro y primer plano despejados. Sin personas ni caballos integrados. Luz de día, encuadre panorámico horizontal 16:9, 1536x864, fondo opaco. Primer plano ancho despejado para sprites y tercio inferior sencillo para diálogos. Sin personajes, criaturas, letras, interfaz, logos, emblemas, banderas ni marcas de agua. No fotografía ni render 3D, sin micrograno digital.",
+    "status": "Ficha completa; maestro revisado y adjunto"
+  },
+  {
+    "id": "bg_norte_desfiladero",
+    "description": "Primer nodo al norte de la caravana: desfiladero de roca montañosa, paredes altas gris azulado y ocre, camino ancho serpenteando cuesta arriba entre los riscos. Muy escasa vegetación, montaña claramente más alta que la ladera del campamento. Sin nieve, construcciones ni campamento.",
+    "category": "fondo",
+    "region": "Norte de Ciudadela",
+    "reference": "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "logos": "Sin emblemas ni banderas por instrucción vigente",
+    "destination": "game/images/bg/bg_norte_desfiladero-v1.png",
+    "technical": "Opaco; presentación Ren'Py 1280×720; horizontal",
+    "prompt": "Fondo individual de videojuego Braviestale, región montañas templadas al norte de Ciudadela del Valle Hondo. Maestro visual adjunto aprobado: reproducir su acabado acuarela/anime luminoso, pinceladas amplias orgánicas, formas legibles, atmósfera pintada a mano y sombras simplificadas; no copiar la plaza ni su heráldica. Primer nodo al norte de la caravana: desfiladero de roca montañosa, paredes altas gris azulado y ocre, camino ancho serpenteando cuesta arriba entre los riscos. Muy escasa vegetación, montaña claramente más alta que la ladera del campamento. Sin nieve, construcciones ni campamento. Luz de día, encuadre panorámico horizontal 16:9, 1536x864, fondo opaco. Primer plano ancho despejado para sprites y tercio inferior sencillo para diálogos. Sin personajes, criaturas, letras, interfaz, logos, emblemas, banderas ni marcas de agua. No fotografía ni render 3D, sin micrograno digital.",
+    "status": "Ficha completa; maestro revisado y adjunto"
+  },
+  {
+    "id": "bg_norte_cresta",
+    "description": "Segundo nodo al norte de la caravana: cresta montañosa de roca desnuda y un sendero alto sobre un horizonte de cadenas montañosas, pendiente ascendente visible y un rellano ancho estable para personajes. Luz diurna clara, aire limpio, pocas hierbas resistentes. Sin nieve, construcciones ni campamento.",
+    "category": "fondo",
+    "region": "Norte de Ciudadela",
+    "reference": "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "logos": "Sin emblemas ni banderas por instrucción vigente",
+    "destination": "game/images/bg/bg_norte_cresta-v1.png",
+    "technical": "Opaco; presentación Ren'Py 1280×720; horizontal",
+    "prompt": "Fondo individual de videojuego Braviestale, región montañas templadas al norte de Ciudadela del Valle Hondo. Maestro visual adjunto aprobado: reproducir su acabado acuarela/anime luminoso, pinceladas amplias orgánicas, formas legibles, atmósfera pintada a mano y sombras simplificadas; no copiar la plaza ni su heráldica. Segundo nodo al norte de la caravana: cresta montañosa de roca desnuda y un sendero alto sobre un horizonte de cadenas montañosas, pendiente ascendente visible y un rellano ancho estable para personajes. Luz diurna clara, aire limpio, pocas hierbas resistentes. Sin nieve, construcciones ni campamento. Luz de día, encuadre panorámico horizontal 16:9, 1536x864, fondo opaco. Primer plano ancho despejado para sprites y tercio inferior sencillo para diálogos. Sin personajes, criaturas, letras, interfaz, logos, emblemas, banderas ni marcas de agua. No fotografía ni render 3D, sin micrograno digital.",
+    "status": "Ficha completa; maestro revisado y adjunto"
+  }
+]

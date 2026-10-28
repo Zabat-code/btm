@@ -1,0 +1,212 @@
+{
+  "id": "lumensia_wind",
+  "title": "Lumensia · Jardines del viento",
+  "version": 3,
+  "seconds": 246.31589569160997,
+  "file": "game/audio/ampliacion_20261011/music/v3/lumensia_wind-v3.ogg",
+  "sha256": "2faffee4f0ec02332df1c5414cbd231828edddefc75c0deed141caf087e1063c",
+  "master": "docs/audio_ampliacion_20261011/v3/masters/lumensia_wind-v3.flac",
+  "master_sha256": "74d40f0508fb17c2e8ed5a88e5c420d2e892a62166eff8c899d2184ea2af03ed",
+  "midi": "docs/audio_ampliacion_20261011/v3/midi/lumensia_wind-v3.mid",
+  "midi_sha256": "87e81051ab5c90bf9e29b1a3b139f457836f1baa4b04d509d23bd32b4dd2dc13",
+  "gain_db": 32.33,
+  "loudness": {
+    "input_i": "-19.98",
+    "input_tp": "-7.07",
+    "input_lra": "4.90",
+    "input_thresh": "-30.13",
+    "output_i": "-19.68",
+    "output_tp": "-7.06",
+    "output_lra": "4.80",
+    "output_thresh": "-29.82",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.32"
+  },
+  "frames": 10862531,
+  "loop_master": {
+    "seam_delta": 0.0017491364851593971,
+    "natural_delta_p999": 0.006789488717913628,
+    "rms_before": 0.019809510558843613,
+    "rms_after": 0.02561393566429615,
+    "no_gap_samples": true,
+    "boundary_peak": 0.07566876709461212
+  },
+  "loop_ogg": {
+    "seam_delta": 0.0016086138784885406,
+    "natural_delta_p999": 0.006667887791991234,
+    "rms_before": 0.01983778551220894,
+    "rms_after": 0.025516603142023087,
+    "no_gap_samples": true,
+    "boundary_peak": 0.07702906429767609
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 37.89473922902494,
+      "rms_dbfs": -22.686318827875226,
+      "peak": 0.36757540702819824
+    },
+    {
+      "name": "B",
+      "start": 37.89473922902494,
+      "end": 75.78947845804989,
+      "rms_dbfs": -24.01179709835139,
+      "peak": 0.3594757914543152
+    },
+    {
+      "name": "C",
+      "start": 75.78947845804989,
+      "end": 113.68421768707483,
+      "rms_dbfs": -26.017380166223614,
+      "peak": 0.28053519129753113
+    },
+    {
+      "name": "Avar",
+      "start": 113.68421768707483,
+      "end": 151.57895691609977,
+      "rms_dbfs": -21.641528711497145,
+      "peak": 0.4022343158721924
+    },
+    {
+      "name": "D",
+      "start": 151.57895691609977,
+      "end": 189.47367346938776,
+      "rms_dbfs": -22.832554233007826,
+      "peak": 0.38124987483024597
+    },
+    {
+      "name": "Return",
+      "start": 189.47367346938776,
+      "end": 227.3684126984127,
+      "rms_dbfs": -21.466625473223623,
+      "peak": 0.4428655505180359
+    },
+    {
+      "name": "Link",
+      "start": 227.3684126984127,
+      "end": 246.31578231292517,
+      "rms_dbfs": -22.332914358094918,
+      "peak": 0.3491322100162506
+    }
+  ],
+  "musical_score": {
+    "id": "lumensia_wind",
+    "result": "PASS musical de partitura completa",
+    "bars": 104,
+    "seconds": 246.315888,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 149760
+      },
+      {
+        "track": 1,
+        "notes": 267,
+        "first_tick": 0,
+        "end_tick": 149760
+      },
+      {
+        "track": 2,
+        "notes": 576,
+        "first_tick": 0,
+        "end_tick": 149760
+      },
+      {
+        "track": 3,
+        "notes": 38,
+        "first_tick": 28800,
+        "end_tick": 149760
+      },
+      {
+        "track": 4,
+        "notes": 192,
+        "first_tick": 0,
+        "end_tick": 149760
+      },
+      {
+        "track": 5,
+        "notes": 144,
+        "first_tick": 0,
+        "end_tick": 149760
+      },
+      {
+        "track": 6,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 149760
+      }
+    ],
+    "notes": 1217,
+    "anchors_checked": 234,
+    "harmonic_events_checked": 1146,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 16,
+        "notes": 196,
+        "signature": "a4100139c4f360bbc7e683454cf0e8fd381b07e0aafc34438860bb2cad5afc7c"
+      },
+      {
+        "name": "B",
+        "start_bar": 17,
+        "bars": 16,
+        "notes": 196,
+        "signature": "26cb14f0b391d00409952b1e26c5cb8a1cff3909e77358da88ae46edd8237835"
+      },
+      {
+        "name": "C",
+        "start_bar": 33,
+        "bars": 16,
+        "notes": 112,
+        "signature": "562e8487db22a9d7e4aae27350e9f4b25786136eccd8948a99d2244aa64deb6e"
+      },
+      {
+        "name": "Avar",
+        "start_bar": 49,
+        "bars": 16,
+        "notes": 200,
+        "signature": "a774dfa637a0ec8eb79bef45f830e90eec67b58d0149665f98aa7e1056fd1d0c"
+      },
+      {
+        "name": "D",
+        "start_bar": 65,
+        "bars": 16,
+        "notes": 200,
+        "signature": "3a16ffe5793458dbfe3d5aab6774532f8f827de6a4564afdd3e3084276e6d91f"
+      },
+      {
+        "name": "Return",
+        "start_bar": 81,
+        "bars": 16,
+        "notes": 216,
+        "signature": "084af033315fd6bf0df47cffdc6803a86d7e4df1f7d759399936c84819657aca"
+      },
+      {
+        "name": "Link",
+        "start_bar": 97,
+        "bars": 8,
+        "notes": 97,
+        "signature": "f23580f43c415cb83195647ccc5f521371f3703e33b0084dd9ece56a140509aa"
+      }
+    ],
+    "end_chord": [
+      2,
+      7,
+      11
+    ],
+    "start_chord": [
+      0,
+      4,
+      7
+    ],
+    "loop_last_melody": 59,
+    "loop_first_melody": 60
+  },
+  "culture": "Ciudad sagrada del aprendizaje; Templo de Viento.",
+  "status": "corregida para revisión; sin integrar"
+}

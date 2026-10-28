@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="only light">
+  <meta name="darkreader-lock">
+  <title>Braviestale · Enemigos y cuaderno de Kael</title>
+  <link rel="stylesheet" href="visor.css">
+</head>
+<body>
+  <header>
+    <a href="../">← Mapas y fondos</a>
+    <p class="eyebrow">BRAVIESTALE · JH · VISOR DE ARTE</p>
+    <h1>Las criaturas del viaje</h1>
+    <p>Compara cada sprite de combate con el dibujo del cuaderno de Kael. Pulsa una ficha para ver ambos a mayor tamaño.</p>
+    <p id="avance" role="status"></p>
+    <p><a href="simples/">Ver los bocetos sencillos de aldea y Ciudadela →</a></p>
+  </header>
+  <main>
+    <form id="filtros" role="search">
+      <label>Buscar <input id="buscar" type="search" placeholder="Nombre de criatura…"></label>
+      <label>Entorno <select id="region"><option value="">Todos los entornos</option></select></label>
+      <label>Vista <select id="modo"><option value="sprite">Sprite de combate</option><option value="boceto">Boceto del bestiario</option></select></label>
+      <label class="check"><input id="listos" type="checkbox" checked> Solo imágenes terminadas</label>
+    </form>
+    <p id="resumen" aria-live="polite"></p>
+    <div id="catalogo" class="grid"></div>
+    <p id="vacio" hidden>No hay imágenes con estos filtros.</p>
+  </main>
+  <dialog id="detalle" aria-labelledby="nombre">
+    <div class="dialog-head"><div><small id="entorno"></small><h2 id="nombre"></h2></div><button id="cerrar" type="button">Cerrar</button></div>
+    <div class="comparacion">
+      <figure><figcaption>Sprite de combate</figcaption><div class="lamina sprite"><img id="sprite" alt=""><span id="sprite-pendiente" hidden>Sprite en preparación</span></div><a id="original-sprite" target="_blank" rel="noopener">Abrir PNG</a></figure>
+      <figure><figcaption>Cuaderno de Kael</figcaption><div class="lamina boceto"><img id="boceto" alt=""><span id="boceto-pendiente" hidden>Boceto en preparación</span></div><a id="original-boceto" target="_blank" rel="noopener">Abrir PNG</a></figure>
+    </div>
+    <blockquote><p id="nota"></p><cite>— Kael, notas de campo</cite></blockquote>
+    <div class="dialog-foot"><button id="anterior" type="button">← Anterior</button><span id="posicion"></span><button id="siguiente" type="button">Siguiente →</button></div>
+  </dialog>
+  <script src="catalogo.js"></script>
+  <script src="visor.js"></script>
+</body>
+</html>

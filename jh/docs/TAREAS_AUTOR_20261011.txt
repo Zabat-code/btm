@@ -1,0 +1,21 @@
+Tareas encomendadas por Gerardo · 11 octubre 2026
+
+1. Arco de los tres jóvenes (Índigo, Azucena y Bautista).
+Cada misión ayuda a uno con sus problemas personales. Después forman un equipo y el jugador puede enfrentarlo en el Coliseo.
+Más tarde aceptan el encargo de matar al Dragón de la Falla, el de la cueva.
+Si el jugador venció antes a ese dragón y lo dejó herido al huir, ellos lo matan, regresan vivos y hay fiesta en la TABERNA.
+Si el jugador no lo enfrentó antes de que partan, los tres mueren. Se abre una búsqueda en la misma cámara del dragón; combate contra sus zombis.
+Los zombis conservan las habilidades y roles que mostraron en el Coliseo. Sus ataques físicos drenan PV y sus ataques mágicos drenan PM; conservar la magia del equipo.
+El desenlace se fija cuando parten; combatir al dragón después no resucita al equipo ni modifica retroactivamente la rama.
+
+Estado al recibir la petición: game/68_trio_y_subsuelo.rpy ya contiene las misiones individuales, formación, duelo, decisión al partir, búsqueda y combate con cuerpos poseídos. Faltan drenajes; la celebración está en el gremio en vez de la taberna. Revisar las transiciones y recompensa única antes de darlo por terminado.
+
+2. Arte propio para el trío, con guiños sutiles.
+Índigo/pícaro: inspiración en Flynn Rider de Enredados, reinterpretada como anime.
+Azucena/maga: inspiración en Elsa de Frozen.
+Bautista/aprendiz de sacerdote: inspiración en Heiter de Frieren.
+El jugador debe percibir cierto parecido sin una copia obvia. Vestuario con guiños, rasgos y siluetas propios; acabado maestro de Mira y Kael. Conservar su condición de jóvenes y roles establecidos. Registrar fichas y prompts antes de producir.
+
+Entrega posterior: historia reconciliada, fiesta trasladada a taberna y drenajes implementados. Tres sprites propios generados/integrados, originales conservados. Ver docs/trio_20261011/ENTREGA.txt y docs/arte/trio_20261011/FICHAS_Y_PROMPTS.json.
+
+Nueva encomienda al descansar: investigar Persona 5, FF IV PSP, Chrono Trigger y jobs FF V; pulir magia, armas y enemigos con dificultad que permita contrajuego. Después completar BG de las ciudades restantes conforme al mapa del autor y fuentes de países/épocas/lore. Solo JH; demos conservadas. Bautista revisión 2 mezcla guiños Heiter/Sein de Frieren; autor confirmó Sein.

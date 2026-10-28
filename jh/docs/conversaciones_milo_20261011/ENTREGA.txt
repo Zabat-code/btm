@@ -1,0 +1,7 @@
+Conversaciones y Milo · JH · 11 octubre 2026
+Estándar común: al agotar un tema vuelve al menú, Despedirse termina. Saludos de apertura no se repiten al volver a temas; submenús conservan Volver y las elecciones obligatorias de historia/arma no reciben salidas extra. Cambio de nodo por viaje cierra esa visita.
+Aplicado a routers de aldea, Ciudadela, Ballenar, campaña y conversaciones de casa Karmilla/Mira. Menús de Irene y panel de vecinos comparten el estándar. Diálogos sin temas reciben despedida explícita.
+Milo: escala .46 frente a .82 de adultos, origen vertical 140 px; cuerpo sigue detrás de caja/borde. Historia y misión cuentan sombreros de paja. Migración del título/diario antiguo preserva etapas y recompensas.
+Bug de combo: un retorno booleano del selector ya no llega al acceso por índice de diccionario. Retorno inválido/cancelación no cobra PM ni turnos; selección válida se verifica de nuevo antes de ejecutar.
+QA PASS en copia: nueve recorridos de conversaciones, submenús, primera arma obligatoria, saludo único, cuatro temas de Rebeca sin salir, Milo y misión, guardar/cargar desde su menú, vieja misión migrada, retornos True/False/ID ajeno y selección válida de combo. Captura qa/milo_menu.png e informe qa/resultado.json.
+Solo JH; demos conservadas. Reiniciar para ver los cambios.

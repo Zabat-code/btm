@@ -1,0 +1,55 @@
+[
+  {
+    "grupo": "plaza_final",
+    "codigo": 0,
+    "resultado": {
+      "resultado": "PASS",
+      "guardada_cargada": true,
+      "capturas": [
+        {
+          "archivo": "dialogo-00.png",
+          "nodo": "coliseo",
+          "texto": "La plaza está al norte. Desde allí, al oeste está el gremio y más al oeste el templo. Al este está el Coliseo; la botica queda al este del distrito artesanal, al norte de su entrada. La taberna está al este de la avenida. No cierro el paso de los vecinos cuando cae la noche; cierro las tiendas que ya terminaron su jornada.",
+          "bg": "bg_coliseo",
+          "reparto": [
+            "p",
+            "soldado"
+          ]
+        },
+        {
+          "archivo": "dialogo-01.png",
+          "nodo": "entrada_coliseo",
+          "texto": "Controlamos la entrada. El cartel del monasterio ofrece doscientas monedas por el fugitivo, vivo o muerto. Si lo reconoces, avisanos.",
+          "bg": "bg_coliseo_exterior",
+          "reparto": [
+            "p",
+            "guardia_coliseo_izq"
+          ]
+        },
+        {
+          "archivo": "dialogo-02.png",
+          "nodo": "muelle_ciudadela",
+          "texto": "Mi turno empieza cuando llega un barco, no cuando lo dice un reloj. Hoy llegaron dos. Si me ves sentado, déjame cinco minutos.",
+          "bg": "bg_muelle_ballenar",
+          "reparto": [
+            "p",
+            "cargador_orco"
+          ]
+        },
+        {
+          "archivo": "dialogo-03.png",
+          "nodo": "muelle_ciudadela",
+          "texto": "Rebeca suele venir por aquí. No hace falta contarle una historia triste cada vez; también sabe reírse.",
+          "bg": "bg_muelle_ballenar",
+          "reparto": [
+            "p",
+            "cargador_orco"
+          ]
+        }
+      ],
+      "plaza_y_avenida_separadas": true
+    },
+    "fixture": "tools/puente_emocional_20261010/qa_plaza_soldado.rpy",
+    "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/plaza_menu_verificado"
+  }
+]

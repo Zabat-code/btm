@@ -1,0 +1,21 @@
+PROPUESTA DEL REY DE LOS LADRONES · SOLO DOCUMENTACIÓN
+
+Empieza por RESUMEN_Y_DECISIONES.txt. PROPUESTA.txt desarrolla personajes, motivaciones, acceso, dos misiones, variantes de gobierno y base de operaciones. FUENTES.txt distingue fuentes originales consultadas, evidencia local y límites de la investigación. VERIFICACION.json e INTEGRIDAD_ANTES.json registran la comprobación de que el juego conserva su contenido.
+
+No se implementó esta historia. No se modificaron AGENTS.md, wiki existente, mapa, arte, Ren, Destigio, otros arcos ni demos. Todo el contenido nuevo está en esta carpeta y requiere decisión del autor.
+
+Marco político del autor actualizado; documento de canon: ../politica_autor_20261011/SISTEMAS_POLITICOS.txt. El borrador previo a la aclaración queda en antes_aclaracion_politica/.
+
+REVISIÓN VIGENTE, 12 octubre: comenzar por REVISION_2_AUTOR_20261012.txt. Sustituye revolución sincera/toma de poder por engaño, golpe al monasterio, cautiverio y rutas por acompañante. PROPUESTA.txt y RESUMEN_Y_DECISIONES.txt conservan el borrador previo, NO el desenlace ahora solicitado.
+
+REVISIÓN 3, 12 octubre: leer REVISION_3_AUTOR_20261012.txt antes de revisión 2. Activación automática, liberación una franja después, plazo de tres días y alternativas ante el asalto. Recuento de personas preguntado al autor; no resuelto por suposición.
+
+REVISIÓN 4, 12 octubre: leer primero REVISION_4_AUTOR_20261012.txt. Aclarado: Kael más dos/tres compañeros, uno retenido; diálogo en Ciudadela para elegir un plan cuando salen dos; segundo en apoyo genérico. Dorian rompe la puerta y provoca batalla más difícil contra casi toda la banda.
+
+REVISIÓN 5, 12 octubre: leer REVISION_5_AUTOR_20261012.txt primero. Wren localiza el mecanismo y rompe la runa. Mira/Wren liberan al grupo y luego enfrentan obligatoriamente al rey. Dorian: tres batallas de tres ladrones y después el rey. Resto según revisiones anteriores.
+
+REVISIÓN 6, 12 octubre: REVISION_6_REY_COMBATE_20261012.txt añade el jefe: Sombra, invisibilidad, dos imitadores con sus mismos stats mientras están disfrazados y daga con veneno o sangrado garantizado. Contraataques y parámetros sugeridos se distinguen de reglas del autor. Sigue sin implementarse.
+
+REVISIÓN 7, 12 octubre: leer REVISION_7_REY_COMBATE_20261012.txt antes de revisión 6. Invisibilidad de tres turnos, estados sin garantía (50% cada uno, procedimiento por aclarar), imitadores con PV normales y revelación de un segundo al caer.
+
+IMPLEMENTACIÓN AUTORIZADA, 12 octubre: la misión ya está integrada en JH. El alcance vigente y decisiones resueltas están en ../ladrones_jugables_20261012/ENTREGA.txt. Estos documentos y verificaciones anteriores conservan el estado histórico de propuesta; no describen por sí solos el estado actual del juego.

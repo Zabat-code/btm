@@ -1,0 +1,137 @@
+DIAGNÓSTICO DE RITMO · BRAVIESTALE · 14 CANCIONES V1
+11 octubre 2026
+
+Conclusión: la causa principal está en el generador de composición. La melodía
+y algunas respuestas usan duraciones reescaladas que no comparten la cuadrícula
+rítmica del acompañamiento. Hay además una consulta incorrecta del acorde
+activo en las secciones B y puente. El reloj MIDI compartido no presenta deriva.
+
+ALCANCE Y EVIDENCIA
+Se examinaron TODOS los eventos MIDI de las 14 piezas (20,04 minutos), todas las
+pistas, los cuatro bloques de cada audio y la decodificación íntegra de los 14
+OGG con SoundFile y FFmpeg. Se conservaron los SHA-256 de las versiones v1.
+Este informe no afirma escucha humana completa: combina la escucha reportada
+por Gerardo con análisis de partituras, código, muestras y pruebas de timbre.
+No se ejecutó componer.py ni se reemplazó/integró música o código del juego.
+
+1. DURACIONES MELODICAS REESCALADAS · CAUSA PRINCIPAL
+componer.py:91–106 toma el ritmo escrito y lo multiplica por un factor para
+ocupar 64%, 73% u 83% de cuatro compases. El bajo/arpegio/percusión no reciben
+esa transformación. Así aparecen subdivisiones arbitrarias sin una relación
+rítmica planificada con el pulso. La frase empieza en un compás exacto, luego
+sus ataques se van apartando de las subdivisiones, y se reinicia en la próxima
+frase. Esto explica que el inicio resulte convincente y después se pierda el
+ritmo. No es una deriva acumulada de relojes independientes.
+
+Ejemplo Vuelo: ataques iniciales en negras 0, 0,6833, 1,3646, 1,7063 y 2,7313.
+El arpegio utiliza posiciones de corcheas regulares. Su factor melódico es
+0,682667. En la melodía principal de esta pieza, 87,34% de los ataques quedan
+fuera de una cuadrícula de semicorcheas incluso tolerando 6 ticks de diferencia.
+Ejemplo Miasma: factor 1,328; las figuras originalmente de media negra pasan
+a aproximadamente 0,664 negras mientras la percusión conserva sus corcheas.
+
+La métrica de cuadrícula es un indicador, no una regla universal: síncopas,
+tresillos, swing y rubato pueden ser válidos. Aquí el defecto lo confirma el
+reescalado automático y desigual entre partes, sin diseñar esa polirritmia.
+
+2. ACORDE CONSULTADO CON INDICE DIFERENTE · ERROR CONFIRMADO
+El acompañamiento usa chords[(compás + shift) % longitud] (líneas 35–38), con
+desplazamiento 2 en B y 4 en el puente. La selección de notas objetivo de la
+melodía usa el compás sin shift (líneas 96–100). No comparten el acorde activo.
+Se verificaron 120 arranques de frase en sus MIDI exportados: 51 consultan una
+armonía distinta de la realmente tocada; 28 notas objetivo resultantes no son
+notas del acorde activo. No se afirma que toda nota ajena al acorde sea mala:
+el fallo es consultar una progresión distinta de la programada.
+Ejemplo Vuelo, compás 9, 21,818 s: el acompañamiento toca E–G#–B (Mi mayor),
+pero la melodía calcula su ancla con D–F#–A (Re mayor) y elige A.
+
+3. RESPUESTAS, METRO Y ATAQUE DE INSTRUMENTOS · FACTORES ADICIONALES
+Las respuestas se colocan al 81% de la frase y se separan por 18% de un compás
+(líneas 107–110), también fuera de figuras musicales explícitas.
+El patrón del arpegio elige según bar==3: trata igual 3/4 y 6/8. Ambos duran
+tres negras, pero sus acentos deben organizarse de forma distinta. En 6/8 la
+metainformación clocks_per_click quedó a 24 y no 36. Esto afecta el metrónomo
+del MIDI, no cambia por sí mismo la velocidad del OGG.
+El 5/4 de la cueva tampoco declara una agrupación de pulso de 3+2 o 2+3.
+En B algunas melodías se entregan al instrumento de respuesta (línea 93).
+Slevferia, Quazelia y Vuelo usan Warm pad, que tarda en desarrollarse. Una
+prueba del banco real con C5/velocidad70 midió ~310 ms hasta 50% de su máximo,
+frente a ~0–10 ms en arpa/vibráfono/music box. Las notas de respuesta B tienen
+medianas de 392–415 ms en esas piezas: el ataque ocupa gran parte de la nota.
+Es una articulación poco apropiada para esas frases, no un atraso del MIDI.
+
+4. TIEMPOS, TEMPO, ENTRADAS Y SECCIONES · LO VERIFICADO
+- Un tempo por MIDI, sin cambios posteriores: no hay aceleraciones ocultas.
+- Todos los deltas son no negativos y cada pista termina en el tick previsto.
+- Note_on/off emparejados, sin notas colgadas ni note_off huérfanos.
+- Entradas de acompañamiento/bajo/pad alineadas al compás; siete pistas de
+  percusión sin notas en piezas tranquilas son silencios programados.
+- Secciones de 32 compases: empiezan en 1/9/17/25. Las de 48: 1/13/25/37.
+- El render suma tiempos globales del MIDI: error aritmético máximo ~3,6e-13 s.
+  Redondeo a muestras máximo ~0,5 muestra (11,34 microsegundos a 44,1 kHz).
+- Cada OGG mezcla todos los instrumentos en un único flujo estéreo. Ningún
+  instrumento tiene un reproductor independiente que cambie su tempo.
+
+5. ANOMALIA DE OGG DE LA SECTA · SEPARADA DEL PROBLEMA GENERAL
+Las otras 13 decodificaciones coinciden con la duración MIDI a escala de una
+muestra. secta_whispers tiene cabecera de 106,666621 s, pero produce PCM de
+106,633243 s: faltan 1472 muestras (33,38 ms). FFmpeg y SoundFile coinciden.
+El examen de timestamps localiza un salto neto de 1472 muestras cerca de
+102,906 s; los demás saltos ±448 se compensan. Hay que aislar la causa en el
+OGG/exportación y verificar su bucle al volver a renderizar. No se atribuye
+ese defecto al tempo ni se afirma aquí un origen del códec no demostrado.
+No explica el problema de coordinación de todas las canciones, pero el umbral
+anterior de duración ±50 ms lo admitía y debe endurecerse.
+
+6. CORRECCIONES PROPUESTAS · NO APLICADAS
+A. Conservar motivos e instrumentación inicial que gustaron, pero escribir las
+   duraciones en figuras y silencios musicales explícitos. Mantener una
+   cuadrícula compartida y cerrar frases de 4/8 compases con silencios definidos.
+   Retirar los factores .64/.73/.83 y las posiciones porcentuales de respuesta.
+B. Construir una sola línea de armonía por compás/sección y compartirla entre
+   melodía, bajo, pad y arpegio. Diseñar y resolver notas de paso/suspensiones.
+C. Distinguir acentos 3/4, 6/8 y 5/4. Mantener BPM actuales si se conserva la
+   velocidad aprobada, indicando su unidad; en 6/8 organizar 3+3 corcheas y
+   metrónomo de negra con puntillo, sin multiplicar el tempo por accidente.
+D. Escribir entradas, respuestas y cadencias en beats/ticks explícitos. Reservar
+   pads/cuerdas lentas para notas sostenidas y usar ataques definidos en figuras
+   cortas. No desplazar todos los instrumentos 310 ms como parche universal.
+E. Revisar secciones completas, incluidos traspasos de voz y retorno del bucle.
+   Las futuras pruebas deben comparar partes aisladas con un metrónomo, validar
+   armonía por sección y escuchar el arreglo completo y dos repeticiones.
+F. Revisar muestras/timestamps decodificados, además del tamaño y duración de
+   cabecera. Corregir la anomalía de la secta y validar el cierre musical, no
+   solo igualar primer/último sample mediante una rampa de 5 ms.
+G. Producir futuras correcciones como v2 separadas. No reemplazar la música
+   original del juego ni las v1 sin revisión del autor.
+
+La comprobación anterior de integridad, volumen, duraciones y note_off fue
+insuficiente para certificar coherencia musical. Su PASS técnico no significa
+que el arreglo mantuviera el pulso; estos controles musicales faltaban.
+
+RESUMEN POR CANCION · MELODIA PRINCIPAL / CUADRÍCULA DE SEMICORCHEAS
+Nombre                         BPM  Compás  Fuera grid  Lookup erróneo / arranques
+ballenar_port                  92.0  6/8      84.81%        3/8
+rovena_tide                    70.0  3/4      81.94%        3/8
+wyndmere_bay                  112.0  6/8      85.71%        4/8
+lumensia_wind                  76.0  3/4      80.56%        4/8
+slevferia_veil                 66.0  6/8      90.28%        4/8
+extenia_frontier               96.0  4/4      54.76%        3/8
+quazelia_circuits              90.0  4/4      81.94%        4/8
+sea_voyage                     80.0  6/8      69.62%        2/8
+flight_horizon                 88.0  4/4      87.34%        4/8
+cavern_depths                  64.0  5/4      73.33%        3/8
+secta_whispers                 72.0  4/4      86.11%        3/8
+forgotten_city                 58.0  3/4      84.72%        2/8
+battle_dragon                 138.0  4/4      87.50%        6/12
+battle_miasma                 146.0  4/4      87.50%        6/12
+
+EVIDENCIA REPRODUCIBLE
+RESULTADOS.json: relojes, compases, pistas, grid y armonía de las 14 piezas.
+*-eventos.csv: todos los ataques exportados con tick, compás y sección.
+ATAQUES_INSTRUMENTOS.json: prueba del banco real, sin guardar nuevo audio.
+DECODIFICACION_FFMPEG.json: decodificación PCM completa de cada OGG.
+OGG_SECTA_TIMESTAMPS.json: detalle de la discontinuidad detectada.
+Script: tools/audio_ampliacion_20261011/diagnosticar_pulso.py
+Generador analizado: tools/audio_ampliacion_20261011/componer.py
+Render analizado: tools/audio_ampliacion_20261011/renderizar.py

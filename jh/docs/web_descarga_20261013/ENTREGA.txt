@@ -1,0 +1,11 @@
+Recuperación de descarga web publicada · 13 octubre 2026
+
+Causa observada: corte real de conexión al descargar parte000 de64MiB. Requests informa IncompleteRead con25872192bytes y41221394pendientes; navegador falló igualmente. Sin evidencia de conflicto de guardadas/versiones como origen del corte. Cargador anterior tenía cero reintentos y quitaba la dependencia incluso después de error.
+
+Nuevo cargador:26partes≤8MiB, mismoZIP/SHA256 total70693f7aa97839a393a86719b71409f074cf08d6d6fc9b2bcd78529e19d65e14. Cuatro intentos por parte, espera1/2/4s, límite30s sin datos; reinicia solo parte fallida conservando anteriores en archivo. CacheStorage guarda partes terminadas, con identidadSHA del archivo y URLs distintas de las antiguas; SHA256 por parte al leer red/caché. Partida IndexedDB intacta. Si falla definitivamente ofrece botónReintentar; motor no arranca conZIPincompleto. Persistencia depende de que navegador permitaCacheStorage.
+
+CuatroURLs anteriores64MiB conservadas para lanzadores antiguos en caché, sin eliminar paquetes/release anteriores. Caché del serviceworker distinta, código de futuras exportaciones actualizado. No mirror nuevo: partes pequeñas y reintentos ya arrancan en conexión donde64MiBfallaba.
+
+Pruebas Node con fallo red/caché corrupto/composiciónexacta/reanudación/rechazotras4fallos PASS. Chromium público real llega al menú;26partesguardadas; recarga al menú sin peticiones de red para partes (listener de contexto incluidoSW). Sin erroresJS. PUBLICO.json. Antes hubo dos fallos reales documentados en FALLO_RED.json y luego el cambio8MiB los supera; no confundir conPASS anterior.
+
+Publicación commits3577ba5/13de882/6857d8b en main/docs. Solo transporte de versión0.1.6; no nuevocontenido de JH ni demos017 por esta publicación.

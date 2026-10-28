@@ -1,0 +1,10 @@
+Braviestale0.1.6 publicada: cuatro demos, página actualizada y pruebas públicas completadas.
+
+Release: https://github.com/Zabat-code/Braviestale-demo/releases/tag/v0.1.6
+Página: https://zabat-code.github.io/Braviestale-demo/
+
+633recursos,23scripts y9archivos remotos verificados. Diecisieteenlaces, transportewebSHA256 exacto, UI escritorio/móvil, nueva partida, guardar/cargar web, Linux real y firmaAPK compatibles pasan.
+
+Windows/Android físicos y balance completo no certificados. Juego maestro, demos previas, arte y fuentes de la otra IA conservados. Escritorio/Braviestale/02_Demo_actual apunta a0.1.6.
+
+Ver RESULTADO_FINAL.json, GITHUB_ARCHIVOS.json, ENLACES_PUBLICOS.json, TRANSPORTE_PUBLICO.json, qa/PAQUETES.json, qa/pagina-publica/RESULTADO.json y docs/parches_playtest_20261012.

@@ -1,0 +1,184 @@
+{
+  "id": "secta_whispers",
+  "title": "Secta · Bajo la puerta",
+  "version": 2,
+  "seconds": 239.99990929705214,
+  "file": "game/audio/ampliacion_20261011/music/v2/secta_whispers-v2.ogg",
+  "sha256": "4894ba2a6e4ee70c8e0a0838ce698a8eb91bc63fbad2d091f99ec6f9dd84cd3e",
+  "master": "docs/audio_ampliacion_20261011/v2/masters/secta_whispers-v2.flac",
+  "master_sha256": "7849971599c5475ea6d02c5db91853046c9d7971fd1ee627c555d87a60d8c2e9",
+  "midi": "docs/audio_ampliacion_20261011/v2/midi/secta_whispers-v2.mid",
+  "midi_sha256": "9f61f0b9130dddce750de4667d5f78fc95d43301239e6026c77bb15f354a8de6",
+  "gain_db": 38.17,
+  "loudness": {
+    "input_i": "-20.20",
+    "input_tp": "-3.38",
+    "input_lra": "5.20",
+    "input_thresh": "-30.20",
+    "output_i": "-20.07",
+    "output_tp": "-3.50",
+    "output_lra": "5.00",
+    "output_thresh": "-30.07",
+    "normalization_type": "dynamic",
+    "target_offset": "0.07"
+  },
+  "frames": 10583996,
+  "loop_master": {
+    "seam_delta": 0.0007590912282466888,
+    "natural_delta_p999": 0.047553353011608124,
+    "rms_before": 0.022199124097824097,
+    "rms_after": 0.10054956376552582,
+    "no_gap_samples": true,
+    "boundary_peak": 0.32474493980407715
+  },
+  "loop_ogg": {
+    "seam_delta": 0.0014876406639814377,
+    "natural_delta_p999": 0.047328073531389236,
+    "rms_before": 0.022115420550107956,
+    "rms_after": 0.10054738819599152,
+    "no_gap_samples": true,
+    "boundary_peak": 0.3245013952255249
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 53.333333333333336,
+      "rms_dbfs": -22.069241567997018,
+      "peak": 0.596189558506012
+    },
+    {
+      "name": "B",
+      "start": 53.333333333333336,
+      "end": 106.66666666666667,
+      "rms_dbfs": -21.87573785908998,
+      "peak": 0.5390418767929077
+    },
+    {
+      "name": "C",
+      "start": 106.66666666666667,
+      "end": 160.0,
+      "rms_dbfs": -23.690390074367045,
+      "peak": 0.4348328709602356
+    },
+    {
+      "name": "Return",
+      "start": 160.0,
+      "end": 213.33333333333334,
+      "rms_dbfs": -21.267493895188135,
+      "peak": 0.6765040159225464
+    },
+    {
+      "name": "Link",
+      "start": 213.33333333333334,
+      "end": 240.0,
+      "rms_dbfs": -22.409749561771054,
+      "peak": 0.5402838587760925
+    }
+  ],
+  "musical_score": {
+    "id": "secta_whispers",
+    "result": "PASS musical de partitura completa",
+    "bars": 72,
+    "seconds": 239.999904,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 138240
+      },
+      {
+        "track": 1,
+        "notes": 185,
+        "first_tick": 0,
+        "end_tick": 138240
+      },
+      {
+        "track": 2,
+        "notes": 128,
+        "first_tick": 0,
+        "end_tick": 138240
+      },
+      {
+        "track": 3,
+        "notes": 34,
+        "first_tick": 38400,
+        "end_tick": 138240
+      },
+      {
+        "track": 4,
+        "notes": 144,
+        "first_tick": 0,
+        "end_tick": 138240
+      },
+      {
+        "track": 5,
+        "notes": 112,
+        "first_tick": 0,
+        "end_tick": 138240
+      },
+      {
+        "track": 6,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 138240
+      }
+    ],
+    "notes": 603,
+    "anchors_checked": 167,
+    "harmonic_events_checked": 551,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 16,
+        "notes": 140,
+        "signature": "1adffba70dd98dc49722deb3c1947eca0c84ca25cff41b73a2d17a3fff17fd7c"
+      },
+      {
+        "name": "B",
+        "start_bar": 17,
+        "bars": 16,
+        "notes": 140,
+        "signature": "bcb4f9e45b2ee4a3c6e214c25170e7e02f77a7c6c7ca3161c42c83873b99e6a5"
+      },
+      {
+        "name": "C",
+        "start_bar": 33,
+        "bars": 16,
+        "notes": 96,
+        "signature": "13ee99b031eeed4b8d1b39f44cf1da3d68c47bc36815c4166314f80941cacf65"
+      },
+      {
+        "name": "Return",
+        "start_bar": 49,
+        "bars": 16,
+        "notes": 160,
+        "signature": "43716da4bcfe9cf315de5b1829cc780b0d0205d366bd5a576a9f5fefd603c47c"
+      },
+      {
+        "name": "Link",
+        "start_bar": 65,
+        "bars": 8,
+        "notes": 67,
+        "signature": "991870957f8533320f9378bec1ead9c6357118231004bd6925a9f2bd24097b0f"
+      }
+    ],
+    "end_chord": [
+      2,
+      5,
+      10
+    ],
+    "start_chord": [
+      0,
+      4,
+      9
+    ],
+    "loop_last_melody": 70,
+    "loop_first_melody": 69
+  },
+  "culture": "Infiltración: amenaza contenida, espacio sin perder el pulso.",
+  "status": "corregida para revisión; sin integrar"
+}

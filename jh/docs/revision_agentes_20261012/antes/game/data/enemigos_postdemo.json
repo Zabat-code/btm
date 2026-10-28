@@ -1,0 +1,1445 @@
+{
+  "version": 1,
+  "enemigos": {
+    "cabra_pizarra": {
+      "nombre": "Cabra de Pizarra",
+      "zona": "norte_ciudadela",
+      "job": "tanque",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 17,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_cabra_pizarra",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "cuero_duro",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "lince_cristal": {
+      "nombre": "Lince de Cristal",
+      "zona": "norte_ciudadela",
+      "job": "ladron",
+      "elemento": "aire",
+      "arma": "manolimpia",
+      "nivel": 17,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_lince_cristal",
+      "afin": {
+        "tierra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "piel_manchada",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "buitre_risco": {
+      "nombre": "Buitre del Risco",
+      "zona": "norte_ciudadela",
+      "job": "arquero",
+      "elemento": "aire",
+      "arma": "manolimpia",
+      "nivel": 17,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_buitre_risco",
+      "afin": {
+        "tierra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "pluma_negra",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "salamandra_basalto": {
+      "nombre": "Salamandra de Basalto",
+      "zona": "subsuelo",
+      "job": "mago",
+      "elemento": "fuego",
+      "arma": "manolimpia",
+      "nivel": 20,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_salamandra_basalto",
+      "afin": {
+        "agua": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "mineral_bruto",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "armadillo_ocre": {
+      "nombre": "Armadillo Ocre",
+      "zona": "subsuelo",
+      "job": "tanque",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 20,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_armadillo_ocre",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "caparazon_duro",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "arana_pedernal": {
+      "nombre": "Araña de Pedernal",
+      "zona": "subsuelo",
+      "job": "saboteador",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 20,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_arana_pedernal",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "placa_osea",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "geko_fosil": {
+      "nombre": "Geco Fósil",
+      "zona": "subsuelo",
+      "job": "ladron",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 20,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_geko_fosil",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "escama_ceniza",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "escarabajo_cuarzo": {
+      "nombre": "Escarabajo de Cuarzo",
+      "zona": "subsuelo",
+      "job": "tanque",
+      "elemento": "luz",
+      "arma": "manolimpia",
+      "nivel": 20,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_escarabajo_cuarzo",
+      "afin": {
+        "sombra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "mineral_bruto",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "dragon_falla": {
+      "nombre": "Dragón de la Falla",
+      "zona": "subsuelo",
+      "job": "berserker",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 29,
+      "jefe": true,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_dragon_falla",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "escama_dragon",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "mantarraya_veladora": {
+      "nombre": "Mantarraya Veladora",
+      "zona": "mar_abierto",
+      "job": "arquero",
+      "elemento": "aire",
+      "arma": "manolimpia",
+      "nivel": 22,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_mantarraya_veladora",
+      "afin": {
+        "tierra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "aleta_dura",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "pez_espada_abismal": {
+      "nombre": "Pez Espada Abismal",
+      "zona": "mar_abierto",
+      "job": "berserker",
+      "elemento": "agua",
+      "arma": "manolimpia",
+      "nivel": 22,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_pez_espada_abismal",
+      "afin": {
+        "fuego": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "aleta_dura",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "anguila_farol": {
+      "nombre": "Anguila Farol",
+      "zona": "mar_abierto",
+      "job": "saboteador",
+      "elemento": "luz",
+      "arma": "manolimpia",
+      "nivel": 22,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_anguila_farol",
+      "afin": {
+        "agua": "resiste",
+        "sombra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "escama_azul",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "pulpo_corsario": {
+      "nombre": "Pulpo Corsario",
+      "zona": "mar_abierto",
+      "job": "monje",
+      "elemento": "agua",
+      "arma": "manolimpia",
+      "nivel": 22,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_pulpo_corsario",
+      "afin": {
+        "fuego": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "perla_turbia",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "medusa_campana": {
+      "nombre": "Medusa Campana",
+      "zona": "mar_abierto",
+      "job": "mago",
+      "elemento": "agua",
+      "arma": "manolimpia",
+      "nivel": 22,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_medusa_campana",
+      "afin": {
+        "agua": "resiste",
+        "fuego": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "cristal_marino",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "tortuga_arrecife": {
+      "nombre": "Tortuga de Arrecife",
+      "zona": "caleta_rovena",
+      "job": "tanque",
+      "elemento": "agua",
+      "arma": "manolimpia",
+      "nivel": 19,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_tortuga_arrecife",
+      "afin": {
+        "fuego": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "caparazon_duro",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "garza_lancera": {
+      "nombre": "Garza Lancera",
+      "zona": "bosque_costero",
+      "job": "arquero",
+      "elemento": "aire",
+      "arma": "manolimpia",
+      "nivel": 18,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_garza_lancera",
+      "afin": {
+        "tierra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "pluma_salina",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "leon_marino_escarcha": {
+      "nombre": "León Marino de Escarcha",
+      "zona": "bahia_wyndmere",
+      "job": "bestia",
+      "elemento": "agua",
+      "arma": "manolimpia",
+      "nivel": 23,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_leon_marino_escarcha",
+      "afin": {
+        "fuego": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "cuero_salado",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "nautilo_baluarte": {
+      "nombre": "Nautilo Baluarte",
+      "zona": "mar_abierto",
+      "job": "tanque",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 22,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_nautilo_baluarte",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "caparazon_duro",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "ciervo_espino": {
+      "nombre": "Ciervo de Espino",
+      "zona": "lumenia",
+      "job": "guerrero",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 30,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_ciervo_espino",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "madera_dura",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "zorro_linternas": {
+      "nombre": "Zorro de las Linternas",
+      "zona": "slevferia",
+      "job": "saboteador",
+      "elemento": "luz",
+      "arma": "manolimpia",
+      "nivel": 32,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_zorro_linternas",
+      "afin": {
+        "sombra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "piel_manchada",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "oso_colmenar": {
+      "nombre": "Oso Colmenar",
+      "zona": "lumenia",
+      "job": "tanque",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 30,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_oso_colmenar",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "cuero_duro",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "polilla_oraculo": {
+      "nombre": "Polilla Oráculo",
+      "zona": "slevferia",
+      "job": "mago",
+      "elemento": "aire",
+      "arma": "manolimpia",
+      "nivel": 32,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_polilla_oraculo",
+      "afin": {
+        "tierra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "polvo_sombra",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "mantis_orquidea": {
+      "nombre": "Mantis Orquídea",
+      "zona": "lumenia",
+      "job": "ladron",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 30,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_mantis_orquidea",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "petalo_alraune",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "buho_musgoso": {
+      "nombre": "Búho Musgoso",
+      "zona": "slevferia",
+      "job": "arquero",
+      "elemento": "aire",
+      "arma": "manolimpia",
+      "nivel": 32,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_buho_musgoso",
+      "afin": {
+        "tierra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "pluma_negra",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "tejon_ferromante": {
+      "nombre": "Tejón Ferromante",
+      "zona": "slevferia",
+      "job": "monje",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 32,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_tejon_ferromante",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "mineral_bruto",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "hongo_peregrino": {
+      "nombre": "Hongo Peregrino",
+      "zona": "lumenia",
+      "job": "curandero",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 30,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_hongo_peregrino",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "savia_eterea",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "centinela_sauce": {
+      "nombre": "Centinela de Sauce",
+      "zona": "slevferia",
+      "job": "guerrero",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 32,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_centinela_sauce",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "madera_elfica",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "minotauro_alfarero": {
+      "nombre": "Minotauro Alfarero",
+      "zona": "extenia",
+      "job": "tanque",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 26,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_minotauro_alfarero",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "cuero_duro",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "esfinge_marfil": {
+      "nombre": "Esfinge de Marfil",
+      "zona": "extenia",
+      "job": "mago",
+      "elemento": "luz",
+      "arma": "manolimpia",
+      "nivel": 26,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_esfinge_marfil",
+      "afin": {
+        "sombra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "cristal_espiritual",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "camaleon_vitreo": {
+      "nombre": "Camaleón Vítreo",
+      "zona": "extenia",
+      "job": "saboteador",
+      "elemento": "luz",
+      "arma": "manolimpia",
+      "nivel": 26,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_camaleon_vitreo",
+      "afin": {
+        "sombra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "cristal_marino",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "fenix_ceramica": {
+      "nombre": "Fénix de Cerámica",
+      "zona": "extenia",
+      "job": "berserker",
+      "elemento": "fuego",
+      "arma": "manolimpia",
+      "nivel": 26,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_fenix_ceramica",
+      "afin": {
+        "agua": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "cristal_fuego",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "gargola_carillon": {
+      "nombre": "Gárgola del Carillón",
+      "zona": "extenia",
+      "job": "tanque",
+      "elemento": "aire",
+      "arma": "manolimpia",
+      "nivel": 26,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_gargola_carillon",
+      "afin": {
+        "tierra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "mineral_bruto",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "duelista_mantis": {
+      "nombre": "Duelista Mantis",
+      "zona": "extenia",
+      "job": "guerrero",
+      "elemento": "aire",
+      "arma": "manolimpia",
+      "nivel": 26,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_duelista_mantis",
+      "afin": {
+        "tierra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "placa_osea",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "hidra_salobre": {
+      "nombre": "Hidra Salobre",
+      "zona": "continente_olvidado",
+      "job": "bestia",
+      "elemento": "agua",
+      "arma": "manolimpia",
+      "nivel": 40,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_hidra_salobre",
+      "afin": {
+        "fuego": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "escama_azul",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "acechador_pangolin": {
+      "nombre": "Acechador Pangolín",
+      "zona": "continente_olvidado",
+      "job": "ladron",
+      "elemento": "sombra",
+      "arma": "manolimpia",
+      "nivel": 40,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_acechador_pangolin",
+      "afin": {
+        "luz": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "placa_osea",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "escorpion_espejo": {
+      "nombre": "Escorpión Espejo",
+      "zona": "continente_olvidado",
+      "job": "saboteador",
+      "elemento": "sombra",
+      "arma": "manolimpia",
+      "nivel": 40,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_escorpion_espejo",
+      "afin": {
+        "luz": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "aguijon_manticora",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "quimera_cuervo": {
+      "nombre": "Quimera de Cuervo",
+      "zona": "continente_olvidado",
+      "job": "arquero",
+      "elemento": "aire",
+      "arma": "manolimpia",
+      "nivel": 40,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_quimera_cuervo",
+      "afin": {
+        "tierra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "pluma_negra",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "automata_libelula": {
+      "nombre": "Autómata Libélula",
+      "zona": "quazelia",
+      "job": "arquero",
+      "elemento": "aire",
+      "arma": "manolimpia",
+      "nivel": 31,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_automata_libelula",
+      "afin": {
+        "tierra": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "chatarra",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "topo_ferreo": {
+      "nombre": "Topo Férreo",
+      "zona": "quazelia",
+      "job": "maquinista",
+      "elemento": "tierra",
+      "arma": "manolimpia",
+      "nivel": 31,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_topo_ferreo",
+      "afin": {
+        "aire": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "mineral_bruto",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "monstruo_marino": {
+      "nombre": "Monstruo Marino",
+      "zona": "bahia_wyndmere",
+      "job": "bestia",
+      "elemento": "agua",
+      "arma": "manolimpia",
+      "nivel": 22,
+      "jefe": true,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_monstruo_marino",
+      "afin": {
+        "agua": "resiste",
+        "fuego": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "aleta_dura",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    },
+    "caballero_zombi": {
+      "nombre": "Caballero Zombi",
+      "zona": "extenia",
+      "job": "tanque",
+      "elemento": "sombra",
+      "arma": "manolimpia",
+      "nivel": 17,
+      "jefe": false,
+      "encuentro_aleatorio": false,
+      "sprite": "hist_enemy_caballero_zombi",
+      "afin": {
+        "luz": "debil"
+      },
+      "oro_min": 2,
+      "oro_max": 5,
+      "drops": [
+        {
+          "item": "tela_gruesa",
+          "probabilidad": 0.25,
+          "cantidad_min": 1,
+          "cantidad_max": 1,
+          "valor": 3
+        }
+      ]
+    }
+  },
+  "arte": {
+    "cabra_pizarra": {
+      "id": "cabra_pizarra",
+      "nombre": "Cabra de Pizarra",
+      "sprite": "images/enemigos/catalogo120/cabra_pizarra-v1.png",
+      "alias": "hist_enemy_cabra_pizarra",
+      "boceto": "game/images/bestiario/bocetos120/cabra_pizarra-boceto-v1.png",
+      "nota_kael": "Las placas de sus hombros parecen parte del risco. Antes de embestir, apoya las cuatro patas y baja la cabeza.",
+      "region": "norte_ciudadela",
+      "sha256": "b25336424fd224f6cef8d97ccf51129ef7edefdb80d4fcb9219467aa207b2db5"
+    },
+    "lince_cristal": {
+      "id": "lince_cristal",
+      "nombre": "Lince de Cristal",
+      "sprite": "images/enemigos/catalogo120/lince_cristal-v1.png",
+      "alias": "hist_enemy_lince_cristal",
+      "boceto": "game/images/bestiario/bocetos120/lince_cristal-boceto-v1.png",
+      "nota_kael": "Sus orejas se mueven antes de que cambie el viento. Los cristales del lomo lo delatan cuando sale al sol.",
+      "region": "norte_ciudadela",
+      "sha256": "042992d28561473359ea75cc36b46ca554b1c7b6a1ed30473627a832ad584441"
+    },
+    "buitre_risco": {
+      "id": "buitre_risco",
+      "nombre": "Buitre del Risco",
+      "sprite": "images/enemigos/catalogo120/buitre_risco-v1.png",
+      "alias": "hist_enemy_buitre_risco",
+      "boceto": "game/images/bestiario/bocetos120/buitre_risco-boceto-v1.png",
+      "nota_kael": "No espera a que uno caiga para acercarse. Levanta polvo con las alas y aprovecha la tos para atacar.",
+      "region": "norte_ciudadela",
+      "sha256": "100a6a821ef3be325927713d74c1e780b4c602650170c716924d59b02a27b070"
+    },
+    "salamandra_basalto": {
+      "id": "salamandra_basalto",
+      "nombre": "Salamandra de Basalto",
+      "sprite": "images/enemigos/catalogo120/salamandra_basalto-v1.png",
+      "alias": "hist_enemy_salamandra_basalto",
+      "boceto": "game/images/bestiario/bocetos120/salamandra_basalto-boceto-v1.png",
+      "nota_kael": "La piedra de su piel retiene calor mucho después de que se aleja. Los mineros confunden su respiración con una corriente del horno.",
+      "region": "subsuelo",
+      "sha256": "69ee412b0d282142768e867e97d1dae2eb818970a5f11b3e0952b1e35ff1dfe9"
+    },
+    "armadillo_ocre": {
+      "id": "armadillo_ocre",
+      "nombre": "Armadillo Ocre",
+      "sprite": "images/enemigos/catalogo120/armadillo_ocre-v1.png",
+      "alias": "hist_enemy_armadillo_ocre",
+      "boceto": "game/images/bestiario/bocetos120/armadillo_ocre-boceto-v1.png",
+      "nota_kael": "Cuando se encoge, apenas se distingue de un montón de grava. Golpear el caparazón de frente solo sirve para avisarle.",
+      "region": "subsuelo",
+      "sha256": "c322add567ec83d136e7a8635bcff24ccfc01f00c28a0276ca3afa9da74b7798"
+    },
+    "arana_pedernal": {
+      "id": "arana_pedernal",
+      "nombre": "Araña de Pedernal",
+      "sprite": "images/enemigos/catalogo120/arana_pedernal-v1.png",
+      "alias": "hist_enemy_arana_pedernal",
+      "boceto": "game/images/bestiario/bocetos120/arana_pedernal-boceto-v1.png",
+      "nota_kael": "Sus hilos se pegan al polvo y parecen grietas de la pared. Las patas delanteras buscan el suelo antes de que el resto del cuerpo se mueva.",
+      "region": "subsuelo",
+      "sha256": "02801acf9b4803688e5f7f3fe2dad0c74f02df22156ad70d813d8be7ae3a1062"
+    },
+    "geko_fosil": {
+      "id": "geko_fosil",
+      "nombre": "Geco Fósil",
+      "sprite": "images/enemigos/catalogo120/geko_fosil-v1.png",
+      "alias": "hist_enemy_geko_fosil",
+      "boceto": "game/images/bestiario/bocetos120/geko_fosil-boceto-v1.png",
+      "nota_kael": "Puede quedarse inmóvil en una pared durante horas. Esos círculos del lomo no son ojos, aunque de lejos lo parecen.",
+      "region": "subsuelo",
+      "sha256": "aa0ffa8c3742d7cd6e3f3080724a9c81441e67199d1299601097db4753237331"
+    },
+    "escarabajo_cuarzo": {
+      "id": "escarabajo_cuarzo",
+      "nombre": "Escarabajo de Cuarzo",
+      "sprite": "images/enemigos/catalogo120/escarabajo_cuarzo-v1.png",
+      "alias": "hist_enemy_escarabajo_cuarzo",
+      "boceto": "game/images/bestiario/bocetos120/escarabajo_cuarzo-boceto-v1.png",
+      "nota_kael": "Los faroles se reflejan en su caparazón y engañan sobre dónde está la cabeza. No conviene perseguir el brillo.",
+      "region": "subsuelo",
+      "sha256": "bc46d338e5cb0665328f06acc98bd7a05ca03aa55b3d2c246c6e4b6aa4c105ed"
+    },
+    "dragon_falla": {
+      "id": "dragon_falla",
+      "nombre": "Dragón de la Falla",
+      "sprite": "images/enemigos/catalogo120/dragon_falla-v1.png",
+      "alias": "hist_enemy_dragon_falla",
+      "boceto": "game/images/bestiario/bocetos120/dragon_falla-boceto-v1.png",
+      "nota_kael": "La roca alrededor vibra cuando respira. Si sus garras pueden abrir la pared, entiendo por qué los mineros prefieren no buscarlo.",
+      "region": "subsuelo",
+      "sha256": "78cc72462ffcdac8bdc601bb5e190ad24af1dbfcb6ca9ebd33658cd5f3d120cf"
+    },
+    "mantarraya_veladora": {
+      "id": "mantarraya_veladora",
+      "nombre": "Mantarraya Veladora",
+      "sprite": "images/enemigos/catalogo120/mantarraya_veladora-v1.png",
+      "alias": "hist_enemy_mantarraya_veladora",
+      "boceto": "game/images/bestiario/bocetos120/mantarraya_veladora-boceto-v1.png",
+      "nota_kael": "Se desliza sobre las olas como si el aire fuera agua. Cambia de dirección con un movimiento mínimo de las aletas.",
+      "region": "mar_abierto",
+      "sha256": "a33896384f58505d0c87a3ce75658df37e29ee8340b432e3fc88c2c733c64bae"
+    },
+    "pez_espada_abismal": {
+      "id": "pez_espada_abismal",
+      "nombre": "Pez Espada Abismal",
+      "sprite": "images/enemigos/catalogo120/pez_espada_abismal-v1.png",
+      "alias": "hist_enemy_pez_espada_abismal",
+      "boceto": "game/images/bestiario/bocetos120/pez_espada_abismal-boceto-v1.png",
+      "nota_kael": "Su pico deja un corte limpio en la madera. Lo peligroso es la velocidad con que vuelve a cruzar el mismo sitio.",
+      "region": "mar_abierto",
+      "sha256": "a5b3474a90a1e6f16d7841b3b977f1968d5cf2c5c906e7a4b4e85cc17edde1c0"
+    },
+    "anguila_farol": {
+      "id": "anguila_farol",
+      "nombre": "Anguila Farol",
+      "sprite": "images/enemigos/catalogo120/anguila_farol-v1.png",
+      "alias": "hist_enemy_anguila_farol",
+      "boceto": "game/images/bestiario/bocetos120/anguila_farol-boceto-v1.png",
+      "nota_kael": "La luz frente a su boca parece un farol perdido. Seguirla de noche es una manera rápida de separarse del barco.",
+      "region": "mar_abierto",
+      "sha256": "219c3ec9c2c94d949ef1473b653e0492ec05109e65836d93ba154afb0102426b"
+    },
+    "pulpo_corsario": {
+      "id": "pulpo_corsario",
+      "nombre": "Pulpo Corsario",
+      "sprite": "images/enemigos/catalogo120/pulpo_corsario-v1.png",
+      "alias": "hist_enemy_pulpo_corsario",
+      "boceto": "game/images/bestiario/bocetos120/pulpo_corsario-boceto-v1.png",
+      "nota_kael": "Recoge metal del fondo y lo usa mejor de lo que esperaba. Tiene demasiadas manos para confiarse cuando parece desarmado.",
+      "region": "mar_abierto",
+      "sha256": "22e153c67187ce7a76bf719ae47c864e7ca0125672de9e3df52995eb0bdd1a94"
+    },
+    "medusa_campana": {
+      "id": "medusa_campana",
+      "nombre": "Medusa Campana",
+      "sprite": "images/enemigos/catalogo120/medusa_campana-v1.png",
+      "alias": "hist_enemy_medusa_campana",
+      "boceto": "game/images/bestiario/bocetos120/medusa_campana-boceto-v1.png",
+      "nota_kael": "Sus filamentos siguen moviéndose aunque el mar esté quieto. Prefiero observarla desde el lado del viento.",
+      "region": "mar_abierto",
+      "sha256": "df7960ca82fd48dc3f159c0fa6d6dc174d50c771b119841c7cdb4a74fb373f2c"
+    },
+    "tortuga_arrecife": {
+      "id": "tortuga_arrecife",
+      "nombre": "Tortuga de Arrecife",
+      "sprite": "images/enemigos/catalogo120/tortuga_arrecife-v1.png",
+      "alias": "hist_enemy_tortuga_arrecife",
+      "boceto": "game/images/bestiario/bocetos120/tortuga_arrecife-boceto-v1.png",
+      "nota_kael": "Carga un pequeño arrecife en el lomo. Parece tranquila, pero una sola aleta puede apartar a todo el grupo.",
+      "region": "caleta_rovena",
+      "sha256": "a7cdca630bb6e17c80fb54211350a2f4e0f17b33b48d07f2c4032ace5801dc46"
+    },
+    "garza_lancera": {
+      "id": "garza_lancera",
+      "nombre": "Garza Lancera",
+      "sprite": "images/enemigos/catalogo120/garza_lancera-v1.png",
+      "alias": "hist_enemy_garza_lancera",
+      "boceto": "game/images/bestiario/bocetos120/garza_lancera-boceto-v1.png",
+      "nota_kael": "Su pico no falla por casualidad. He visto que primero sigue la respiración de quien tiene enfrente.",
+      "region": "bosque_costero",
+      "sha256": "7f7aaaa0d055063ca2425260bc144a172e2109d58804e37f96799dd12a6b3f6f"
+    },
+    "leon_marino_escarcha": {
+      "id": "leon_marino_escarcha",
+      "nombre": "León Marino de Escarcha",
+      "sprite": "images/enemigos/catalogo120/leon_marino_escarcha-v1.png",
+      "alias": "hist_enemy_leon_marino_escarcha",
+      "boceto": "game/images/bestiario/bocetos120/leon_marino_escarcha-boceto-v1.png",
+      "nota_kael": "El aliento deja escarcha en las cuerdas. Su cuerpo es pesado, pero sobre la cubierta se mueve con una fuerza sorprendente.",
+      "region": "bahia_wyndmere",
+      "sha256": "19be53333e211a82832139ba535d11f2d82987203bb797d0f7463beddc324492"
+    },
+    "nautilo_baluarte": {
+      "id": "nautilo_baluarte",
+      "nombre": "Nautilo Baluarte",
+      "sprite": "images/enemigos/catalogo120/nautilo_baluarte-v1.png",
+      "alias": "hist_enemy_nautilo_baluarte",
+      "boceto": "game/images/bestiario/bocetos120/nautilo_baluarte-boceto-v1.png",
+      "nota_kael": "La espiral resiste golpes que romperían una coraza. Solo asoma los tentáculos cuando cree que ya hemos bajado la guardia.",
+      "region": "mar_abierto",
+      "sha256": "72ff8a6c963e996bb8963a1cd0921cb7ea0eaed4377135cb91c8af0c97644d98"
+    },
+    "ciervo_espino": {
+      "id": "ciervo_espino",
+      "nombre": "Ciervo de Espino",
+      "sprite": "images/enemigos/catalogo120/ciervo_espino-v1.png",
+      "alias": "hist_enemy_ciervo_espino",
+      "boceto": "game/images/bestiario/bocetos120/ciervo_espino-boceto-v1.png",
+      "nota_kael": "Las ramas de su cornamenta crecen hacia donde menos espacio queda. Cerca de los árboles, es difícil apartarse de su carga.",
+      "region": "lumenia",
+      "sha256": "a752e44dc75fcfcf65475ccad45b21278c2424bca9839f15841840e548591b14"
+    },
+    "zorro_linternas": {
+      "id": "zorro_linternas",
+      "nombre": "Zorro de las Linternas",
+      "sprite": "images/enemigos/catalogo120/zorro_linternas-v1.png",
+      "alias": "hist_enemy_zorro_linternas",
+      "boceto": "game/images/bestiario/bocetos120/zorro_linternas-boceto-v1.png",
+      "nota_kael": "Las semillas de su cola alumbran como luciérnagas grandes. Cuando se detiene, cuesta saber cuál de esas luces es la que hay que vigilar.",
+      "region": "slevferia",
+      "sha256": "e381feb18d2cabf7ecf1fa8154f0b034d327d1ebc2221f8c73fd0d6c3b783343"
+    },
+    "oso_colmenar": {
+      "id": "oso_colmenar",
+      "nombre": "Oso Colmenar",
+      "sprite": "images/enemigos/catalogo120/oso_colmenar-v1.png",
+      "alias": "hist_enemy_oso_colmenar",
+      "boceto": "game/images/bestiario/bocetos120/oso_colmenar-boceto-v1.png",
+      "nota_kael": "La cera endurecida le protege el lomo. No sé si las colmenas lo eligieron o si él aprendió a llevárselas.",
+      "region": "lumenia",
+      "sha256": "a27055d03a775b20683f675061ccbf3a5369c6046f0b5036fb5ebfeb053fd914"
+    },
+    "polilla_oraculo": {
+      "id": "polilla_oraculo",
+      "nombre": "Polilla Oráculo",
+      "sprite": "images/enemigos/catalogo120/polilla_oraculo-v1.png",
+      "alias": "hist_enemy_polilla_oraculo",
+      "boceto": "game/images/bestiario/bocetos120/polilla_oraculo-boceto-v1.png",
+      "nota_kael": "Las manchas de las alas parecen mirar en direcciones distintas. Es mejor seguir el cuerpo y dejar de intentar devolverles la mirada.",
+      "region": "slevferia",
+      "sha256": "5c3713f2be26eb85a62e18cdaf7adc9cc6b244b30af1c423b8da7aeae4e8e37f"
+    },
+    "mantis_orquidea": {
+      "id": "mantis_orquidea",
+      "nombre": "Mantis Orquídea",
+      "sprite": "images/enemigos/catalogo120/mantis_orquidea-v1.png",
+      "alias": "hist_enemy_mantis_orquidea",
+      "boceto": "game/images/bestiario/bocetos120/mantis_orquidea-boceto-v1.png",
+      "nota_kael": "La flor que se cierra antes de que la toque probablemente no es una flor. Sus patas delanteras llegan mucho más lejos de lo que aparentan.",
+      "region": "lumenia",
+      "sha256": "51c518e54e613f1b59b5a0348d2a849cca58a2ec735e7e6fdde3cf2d14663bc5"
+    },
+    "buho_musgoso": {
+      "id": "buho_musgoso",
+      "nombre": "Búho Musgoso",
+      "sprite": "images/enemigos/catalogo120/buho_musgoso-v1.png",
+      "alias": "hist_enemy_buho_musgoso",
+      "boceto": "game/images/bestiario/bocetos120/buho_musgoso-boceto-v1.png",
+      "nota_kael": "Entre las hojas apenas se ve su cara. El ruido de nuestras botas le basta para saber dónde estamos.",
+      "region": "slevferia",
+      "sha256": "8e3bb1b01a94cd408ea9b0ecb173194a85703d38367ee72149d0026ed5994d26"
+    },
+    "tejon_ferromante": {
+      "id": "tejon_ferromante",
+      "nombre": "Tejón Ferromante",
+      "sprite": "images/enemigos/catalogo120/tejon_ferromante-v1.png",
+      "alias": "hist_enemy_tejon_ferromante",
+      "boceto": "game/images/bestiario/bocetos120/tejon_ferromante-boceto-v1.png",
+      "nota_kael": "Golpea la piedra como si escuchara algo dentro. Sus manos parecen torpes hasta que cambia el martillo de lado.",
+      "region": "slevferia",
+      "sha256": "ba0dcb919e5ce0f3e97a32bcda616f123ccf0ef0cc91fe3c5caebf28885cdfe6"
+    },
+    "hongo_peregrino": {
+      "id": "hongo_peregrino",
+      "nombre": "Hongo Peregrino",
+      "sprite": "images/enemigos/catalogo120/hongo_peregrino-v1.png",
+      "alias": "hist_enemy_hongo_peregrino",
+      "boceto": "game/images/bestiario/bocetos120/hongo_peregrino-boceto-v1.png",
+      "nota_kael": "Lo seguí un rato creyendo que alguien lo llevaba. Las huellas de sus raíces desaparecen casi tan rápido como las hace.",
+      "region": "lumenia",
+      "sha256": "cbe00fcd1da5538fd5711cdc9db68000fa6da5737966f5f6a1baa8d0697c40cf"
+    },
+    "centinela_sauce": {
+      "id": "centinela_sauce",
+      "nombre": "Centinela de Sauce",
+      "sprite": "images/enemigos/catalogo120/centinela_sauce-v1.png",
+      "alias": "hist_enemy_centinela_sauce",
+      "boceto": "game/images/bestiario/bocetos120/centinela_sauce-boceto-v1.png",
+      "nota_kael": "Sus hojas tapan el rostro incluso cuando se inclina. El brazo y el arma crecen de la misma rama.",
+      "region": "slevferia",
+      "sha256": "3f19e5ae5add24a955fccc2ef2f91bcca2e1e1edf731ac75258f8707d5ea6d5f"
+    },
+    "minotauro_alfarero": {
+      "id": "minotauro_alfarero",
+      "nombre": "Minotauro Alfarero",
+      "sprite": "images/enemigos/catalogo120/minotauro_alfarero-v1.png",
+      "alias": "hist_enemy_minotauro_alfarero",
+      "boceto": "game/images/bestiario/bocetos120/minotauro_alfarero-boceto-v1.png",
+      "nota_kael": "La armadura está cocida, no forjada. Aun rota, cada placa sigue protegiendo algo; no basta con abrir una grieta.",
+      "region": "extenia",
+      "sha256": "64ddf36a802c24f5a58f3c7b2b54f24b2f48b2dad7d4f4564726a5e7de31c798"
+    },
+    "esfinge_marfil": {
+      "id": "esfinge_marfil",
+      "nombre": "Esfinge de Marfil",
+      "sprite": "images/enemigos/catalogo120/esfinge_marfil-v1.png",
+      "alias": "hist_enemy_esfinge_marfil",
+      "boceto": "game/images/bestiario/bocetos120/esfinge_marfil-boceto-v1.png",
+      "nota_kael": "Antes de moverse parece estar esperando una respuesta. No pienso averiguar qué ocurre si uno responde sin haber entendido la pregunta.",
+      "region": "extenia",
+      "sha256": "cd4d69869d95e11b1a9cd0d62dd7b54146c607e345048461b6378abe42ae2d55"
+    },
+    "camaleon_vitreo": {
+      "id": "camaleon_vitreo",
+      "nombre": "Camaleón Vítreo",
+      "sprite": "images/enemigos/catalogo120/camaleon_vitreo-v1.png",
+      "alias": "hist_enemy_camaleon_vitreo",
+      "boceto": "game/images/bestiario/bocetos120/camaleon_vitreo-boceto-v1.png",
+      "nota_kael": "No desaparece: rompe su contorno entre los reflejos. Lo encontré por la sombra que dejó bajo una pata.",
+      "region": "extenia",
+      "sha256": "f385370b1938820ba4949b9b1f631bb5171e42b6f354a6b00313218f6dcbb563"
+    },
+    "fenix_ceramica": {
+      "id": "fenix_ceramica",
+      "nombre": "Fénix de Cerámica",
+      "sprite": "images/enemigos/catalogo120/fenix_ceramica-v1.png",
+      "alias": "hist_enemy_fenix_ceramica",
+      "boceto": "game/images/bestiario/bocetos120/fenix_ceramica-boceto-v1.png",
+      "nota_kael": "Cuando bate las alas suena como vajilla que se rompe. Las piezas vuelven a encajar antes de tocar el suelo.",
+      "region": "extenia",
+      "sha256": "7d5d0adf3da30a71bea77440a0de8a2ca7ebefb56ff7cf2995ca0f320ca9cf25"
+    },
+    "gargola_carillon": {
+      "id": "gargola_carillon",
+      "nombre": "Gárgola del Carillón",
+      "sprite": "images/enemigos/catalogo120/gargola_carillon-v1.png",
+      "alias": "hist_enemy_gargola_carillon",
+      "boceto": "game/images/bestiario/bocetos120/gargola_carillon-boceto-v1.png",
+      "nota_kael": "La campana de su cola suena antes del golpe. Agradezco el aviso, aunque sospecho que esa no es su intención.",
+      "region": "extenia",
+      "sha256": "462cf0a1f57baeace6ebf7bbd9ac17b6d5108dffd5ae466a805a1b3fe5f5283a"
+    },
+    "duelista_mantis": {
+      "id": "duelista_mantis",
+      "nombre": "Duelista Mantis",
+      "sprite": "images/enemigos/catalogo120/duelista_mantis-v1.png",
+      "alias": "hist_enemy_duelista_mantis",
+      "boceto": "game/images/bestiario/bocetos120/duelista_mantis-boceto-v1.png",
+      "nota_kael": "Sus hojas son parte del cuerpo. No necesita buscar el mango después de bloquear; ya está preparando el siguiente corte.",
+      "region": "extenia",
+      "sha256": "bc1c98fa1f2b546f50d10979c315d7b86837cb13560ac29ea611324abf98e1e5"
+    },
+    "hidra_salobre": {
+      "id": "hidra_salobre",
+      "nombre": "Hidra Salobre",
+      "sprite": "images/enemigos/catalogo120/hidra_salobre-v1.png",
+      "alias": "hist_enemy_hidra_salobre",
+      "boceto": "game/images/bestiario/bocetos120/hidra_salobre-boceto-v1.png",
+      "nota_kael": "Las tres cabezas no siempre miran al mismo sitio. La del centro espera mientras las otras obligan a moverse.",
+      "region": "continente_olvidado",
+      "sha256": "441514fff8782f118421b5f305c3632879d2435ea5a44c287f6e155a32a9af68"
+    },
+    "acechador_pangolin": {
+      "id": "acechador_pangolin",
+      "nombre": "Acechador Pangolín",
+      "sprite": "images/enemigos/catalogo120/acechador_pangolin-v1.png",
+      "alias": "hist_enemy_acechador_pangolin",
+      "boceto": "game/images/bestiario/bocetos120/acechador_pangolin-boceto-v1.png",
+      "nota_kael": "Las escamas apenas hacen ruido al rozarse. Vi las marcas de sus uñas mucho antes de encontrarlo.",
+      "region": "continente_olvidado",
+      "sha256": "5dfc7708df912fb8a3fd725f82545ba1d4c1c7512fa4c78605e9ae08028b6950"
+    },
+    "escorpion_espejo": {
+      "id": "escorpion_espejo",
+      "nombre": "Escorpión Espejo",
+      "sprite": "images/enemigos/catalogo120/escorpion_espejo-v1.png",
+      "alias": "hist_enemy_escorpion_espejo",
+      "boceto": "game/images/bestiario/bocetos120/escorpion_espejo-boceto-v1.png",
+      "nota_kael": "Su caparazón devuelve una imagen torcida del que se acerca. La cola se ve mejor mirando el suelo que mirándolo a él.",
+      "region": "continente_olvidado",
+      "sha256": "a4b2c5d112fc66114eb23a0f32db47b52fb2aab8718872eb5850d6f3b4b2c459"
+    },
+    "quimera_cuervo": {
+      "id": "quimera_cuervo",
+      "nombre": "Quimera de Cuervo",
+      "sprite": "images/enemigos/catalogo120/quimera_cuervo-v1.png",
+      "alias": "hist_enemy_quimera_cuervo",
+      "boceto": "game/images/bestiario/bocetos120/quimera_cuervo-boceto-v1.png",
+      "nota_kael": "Tiene patas para correr y alas para no respetar los caminos. El pico es lo único que nunca aparta de su objetivo.",
+      "region": "continente_olvidado",
+      "sha256": "d4ca2b5fbc61c144b285ec0d79119b029be442606645b06dddced9dbc5808264"
+    },
+    "automata_libelula": {
+      "id": "automata_libelula",
+      "nombre": "Autómata Libélula",
+      "sprite": "images/enemigos/catalogo120/automata_libelula-v1.png",
+      "alias": "hist_enemy_automata_libelula",
+      "boceto": "game/images/bestiario/bocetos120/automata_libelula-boceto-v1.png",
+      "nota_kael": "El zumbido se corta justo antes de que cambie de altura. Las lentes giran aunque las alas no se muevan.",
+      "region": "quazelia",
+      "sha256": "1a0bcabb28358b6926dbfc4aa783971c067a93df196f1daf786c5a2a38b8af52"
+    },
+    "topo_ferreo": {
+      "id": "topo_ferreo",
+      "nombre": "Topo Férreo",
+      "sprite": "images/enemigos/catalogo120/topo_ferreo-v1.png",
+      "alias": "hist_enemy_topo_ferreo",
+      "boceto": "game/images/bestiario/bocetos120/topo_ferreo-boceto-v1.png",
+      "nota_kael": "Todavía lleva tierra entre las juntas. No sé quién le dio la última orden, pero sigue buscando algo debajo de nuestros pies.",
+      "region": "quazelia",
+      "sha256": "a6e51cce52891ca41eb69810a0038470ed0e2869e138ec87323494c5066d7314"
+    },
+    "monstruo_marino": {
+      "id": "monstruo_marino",
+      "nombre": "Monstruo Marino",
+      "sprite": "images/enemigos/historias/monstruo_marino-v1.png",
+      "alias": "hist_enemy_monstruo_marino",
+      "boceto": "game/images/bestiario/bocetos120/monstruo_marino-boceto-v1.png",
+      "nota_kael": "Lo que vive bajo la bahía. Sube cuando el barco se llena de confianza.",
+      "region": "bahia_wyndmere",
+      "sha256": "e71e275ceb65b75f62f1c1e45e3b872477b2f1f7376b309ff5c1a4ab78f778de"
+    },
+    "caballero_zombi": {
+      "id": "caballero_zombi",
+      "nombre": "Caballero Zombi",
+      "sprite": "images/enemigos/historias/caballero_zombi-v1.png",
+      "alias": "hist_enemy_caballero_zombi",
+      "boceto": "game/images/bestiario/bocetos_simples/caballero_zombi-boceto-simple-v1.png",
+      "nota_kael": "La armadura conoce mejor el paso que su dueño. Sostiene la espada aunque ya no queda nadie mirando desde dentro.",
+      "region": "extenia",
+      "sha256": "4b50b29fde061c906ed0943b09c21adb7fd2c0cc4b2611a53bc1f67168c25c07"
+    }
+  }
+}

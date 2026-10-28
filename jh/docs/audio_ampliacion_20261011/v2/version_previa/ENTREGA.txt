@@ -1,0 +1,15 @@
+Braviestale · audio nuevo para revisión, 11 octubre 2026.
+
+14 composiciones originales, 28 SFX y 6 ambientes.
+20.04 minutos de música; 29.17 MiB de audio.
+Música: OGG Vorbis estéreo 44,1 kHz, aproximadamente -20 LUFS.
+Ambientes: OGG, aproximadamente -30 LUFS. SFX: PCM16 WAV, pico -9 dBFS.
+Fuentes: partituras MIDI originales con cuatro secciones y arreglos diferentes.
+Banco: FluidR3 GM, misma base que la banda sonora previa; licencia adjunta.
+Efectos: síntesis procedural propia, sin grabaciones externas.
+
+Verificación técnica aprobada. Escucha del autor y prueba RenPy en contexto pendientes.
+Canciones/SFX nuevos sin registro ni activación. Combate, viajes y demos no editados por esta tarea.
+Selector de SFX existente corregido: seis elementos españoles mapean a claves inglesas del catálogo.
+Reproductor: /home/gerardo/Desktop/Braviestale-Audio-revision-20261011/index.html
+Auditoría: AUDITORIA.json. Recursos/propuestas: MANIFIESTO.json. Métricas: VERIFICACION.json.

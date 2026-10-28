@@ -1,0 +1,51 @@
+init 999 python:
+    config.developer = False
+screen qa_armas_vista(arma):
+    add "bg_combate_bosque" xysize (1280,720)
+    for i, pid in enumerate(("prota", "sable")):
+        add imagen_combate("combate_"+pid+"_"+arma, 300, 500) xpos (400+i*450) ypos 620 xanchor .5 yanchor 1.
+    text arma xpos 640 ypos 50 xanchor .5 size 26 color "#fff"
+label _main_menu:
+    jump start
+label start:
+    python:
+        from pathlib import Path
+        assert len(SPRITES_COMBATE_ARMAS) == 10
+        qa_antes = dict(armas_equipo)
+        qa_msgs = []
+        for pid in ("prota", "sable"):
+            hero = crear_heroe(pid,100,20,10,5,10,"tierra","corte",img="combate_"+pid,pid=pid)
+            for arma in ("corte","punzante","mazas","impacto","proyectil","manolimpia"):
+                hero.arma = arma
+                for pose in (None,"ataque","defensa","dano"):
+                    hero.pose_arte = pose
+                    img = sprite_pose_combate(hero)
+                    expected = ("combate_"+pid+("_"+pose if pose else "")) if arma=="corte" else "combate_"+pid+"_"+arma
+                    assert img == expected, (pid,arma,pose,img,expected)
+                    renpy.load_surface(renpy.get_registered_image(img))
+                    d=imagen_combate(img,205,395)
+                    w,h=renpy.render(d,1280,720,0,0).get_size()
+                    assert 0<w<=205 and 0<h<=395, (img,w,h)
+            hero.arma="hacha"
+            assert sprite_pose_combate(hero)=="combate_"+pid+"_impacto"
+            hero.arma="manolimpia"
+            hero.defendiendo=True
+            assert sprite_pose_combate(hero)=="combate_"+pid+"_manolimpia"
+            qa_msgs.append("PASS: "+pid+" seis armas, cuatro estados, alias y guardia")
+        rival=enemigo_sable_coliseo()
+        assert sprite_pose_combate(rival)=="combate_sable"
+        otro=crear_heroe("Mira",100,20,10,5,10,"agua","mazas",img="combate_mira",pid="mira")
+        otro.pose_arte="ataque"
+        assert sprite_pose_combate(otro)=="combate_mira_ataque"
+        assert armas_equipo==qa_antes
+        qa_msgs.append("PASS: duelo narrativo intacto, otros compañeros y equipo sin cambios")
+    show screen qa_armas_vista("manolimpia")
+    $ renpy.pause(.4, hard=True)
+    $ renpy.screenshot(config.basedir+"/guantes-en-motor.png")
+    hide screen qa_armas_vista
+    show screen qa_armas_vista("impacto")
+    $ renpy.pause(.4, hard=True)
+    $ renpy.screenshot(config.basedir+"/hachas-en-motor.png")
+    python:
+        Path(config.basedir,"RESULTADO.txt").write_text("\n".join(qa_msgs)+"\n")
+    $ renpy.quit()

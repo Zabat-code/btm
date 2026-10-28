@@ -1,0 +1,7252 @@
+{
+  "resumen": {
+    "canciones": 14,
+    "minutos_revisados": 20.0391792,
+    "cambios_de_tempo": 0,
+    "errores_final_pistas": 0,
+    "max_error_reloj_segundos": 3.552713678800501e-13,
+    "max_error_redondeo_muestras": 0.5000000004656613,
+    "cambios_seccion_correctos": true,
+    "lookup_armonia_incorrecto": 51,
+    "ataques_frase_fuera_del_acorde": 28,
+    "evidencia_completa": "Todos los note_on/off de las 14 piezas, cuatro secciones de cada audio decodificado y reloj de todos los eventos. No se afirma escucha humana ni evaluación perceptual completa.",
+    "audios_conservados": true
+  },
+  "canciones": [
+    {
+      "id": "ballenar_port",
+      "title": "Ballenar · Mercado de las mareas",
+      "meter": [
+        6,
+        8
+      ],
+      "bpm_quarter": 91.99998773333498,
+      "duration_midi": 62.60870399999999,
+      "duration_ogg": 62.608707482993196,
+      "audio_duration_error_ms": 0.00348,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 652174,
+          "bpm": 91.99998773333498
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 6,
+          "denominator": 8,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 11520,
+          "name": "B",
+          "bar_1based": 9.0
+        },
+        {
+          "tick": 23040,
+          "name": "A prima",
+          "bar_1based": 17.0
+        },
+        {
+          "tick": 34560,
+          "name": "Puente y retorno",
+          "bar_1based": 25.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Ballenar · Mercado de las mareas",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            24
+          ],
+          "notes": 79,
+          "first_tick": 0,
+          "last_tick": 43760,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 67,
+          "off_sixteenth_grid_pct": 84.81
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            40
+          ],
+          "notes": 192,
+          "first_tick": 0,
+          "last_tick": 45840,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            21
+          ],
+          "notes": 31,
+          "first_tick": 16186,
+          "last_tick": 45245,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 23,
+          "off_sixteenth_grid_pct": 74.19
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            32
+          ],
+          "notes": 64,
+          "first_tick": 0,
+          "last_tick": 45360,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            48
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 43200,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 64,
+          "first_tick": 0,
+          "last_tick": 45360,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        }
+      ],
+      "clock_max_error_seconds": 6.394884621840902e-14,
+      "sample_clock_max_error_frames": 0.4994450001977384,
+      "melody_rhythm_scale": 0.9733333333333333,
+      "lead_off_grid_pct": 84.81,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 26,
+          "off_grid": 22,
+          "off_pct": 84.62
+        },
+        {
+          "section": "B",
+          "notes": 32,
+          "off_grid": 26,
+          "off_pct": 81.25
+        },
+        {
+          "section": "A prima",
+          "notes": 34,
+          "off_grid": 28,
+          "off_pct": 82.35
+        },
+        {
+          "section": "Puente",
+          "notes": 18,
+          "off_grid": 14,
+          "off_pct": 77.78
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 0.4875,
+          "seconds": 0.3179,
+          "nearest_eighth": 0.5,
+          "error_to_eighth_beats": 0.0125
+        },
+        {
+          "beat": 0.9729166666666667,
+          "seconds": 0.6345,
+          "nearest_eighth": 1.0,
+          "error_to_eighth_beats": 0.0271
+        },
+        {
+          "beat": 1.9458333333333333,
+          "seconds": 1.269,
+          "nearest_eighth": 2.0,
+          "error_to_eighth_beats": 0.0542
+        },
+        {
+          "beat": 2.433333333333333,
+          "seconds": 1.587,
+          "nearest_eighth": 2.5,
+          "error_to_eighth_beats": 0.0667
+        },
+        {
+          "beat": 2.9208333333333334,
+          "seconds": 1.9049,
+          "nearest_eighth": 3.0,
+          "error_to_eighth_beats": 0.0792
+        },
+        {
+          "beat": 3.89375,
+          "seconds": 2.5394,
+          "nearest_eighth": 4.0,
+          "error_to_eighth_beats": 0.1063
+        },
+        {
+          "beat": 4.866666666666666,
+          "seconds": 3.1739,
+          "nearest_eighth": 5.0,
+          "error_to_eighth_beats": 0.1333
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "G",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 7.826,
+          "note": "E",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 15.652,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 23.478,
+          "note": "E",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "A prima",
+          "seconds": 31.304,
+          "note": "G",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 21,
+          "section": "A prima",
+          "seconds": 39.13,
+          "note": "E",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 46.957,
+          "note": "G",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 54.783,
+          "note": "E",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 23.478,
+          "note": "E",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 46.957,
+          "note": "G",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 54.783,
+          "note": "E",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 54.783,
+          "note": "E",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "B_response_median_duration_ms": 285.326,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 15.6522,
+          "rms_dbfs": -22.217,
+          "peak": 0.46192511916160583,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 15.6522,
+          "end_seconds": 31.3044,
+          "rms_dbfs": -22.701,
+          "peak": 0.3998700976371765,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 31.3044,
+          "end_seconds": 46.9565,
+          "rms_dbfs": -22.269,
+          "peak": 0.4505714476108551,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 46.9565,
+          "end_seconds": 62.6087,
+          "rms_dbfs": -22.899,
+          "peak": 0.4232960641384125,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "60a61c959ac4e1bcc67f98f2402af14ab56abf42d8783c029ffc2178b2616321",
+      "ogg_sha256": "96ec39eabc565c9325a6279cab28f754660b802e1236ffd612c5ba1729e5b02c"
+    },
+    {
+      "id": "rovena_tide",
+      "title": "Rovena · Caleta resguardada",
+      "meter": [
+        3,
+        4
+      ],
+      "bpm_quarter": 69.99998833333528,
+      "duration_midi": 82.285728,
+      "duration_ogg": 82.28573696145125,
+      "audio_duration_error_ms": 0.00896,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 857143,
+          "bpm": 69.99998833333528
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 3,
+          "denominator": 4,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 11520,
+          "name": "B",
+          "bar_1based": 9.0
+        },
+        {
+          "tick": 23040,
+          "name": "A prima",
+          "bar_1based": 17.0
+        },
+        {
+          "tick": 34560,
+          "name": "Puente y retorno",
+          "bar_1based": 25.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Rovena · Caleta resguardada",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            74
+          ],
+          "notes": 72,
+          "first_tick": 0,
+          "last_tick": 42778,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 59,
+          "off_sixteenth_grid_pct": 81.94
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            24
+          ],
+          "notes": 128,
+          "first_tick": 0,
+          "last_tick": 45600,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            42
+          ],
+          "notes": 28,
+          "first_tick": 16186,
+          "last_tick": 45245,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 21,
+          "off_sixteenth_grid_pct": 75.0
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            32
+          ],
+          "notes": 64,
+          "first_tick": 0,
+          "last_tick": 45360,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            48
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 43200,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        }
+      ],
+      "clock_max_error_seconds": 5.684341886080802e-14,
+      "sample_clock_max_error_frames": 0.49914999958127737,
+      "melody_rhythm_scale": 0.5485714285714286,
+      "lead_off_grid_pct": 81.94,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 24,
+          "off_grid": 20,
+          "off_pct": 83.33
+        },
+        {
+          "section": "B",
+          "notes": 30,
+          "off_grid": 22,
+          "off_pct": 73.33
+        },
+        {
+          "section": "A prima",
+          "notes": 30,
+          "off_grid": 26,
+          "off_pct": 86.67
+        },
+        {
+          "section": "Puente",
+          "notes": 16,
+          "off_grid": 12,
+          "off_pct": 75.0
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 0.5479166666666667,
+          "seconds": 0.4696,
+          "nearest_eighth": 0.5,
+          "error_to_eighth_beats": 0.0479
+        },
+        {
+          "beat": 1.0979166666666667,
+          "seconds": 0.9411,
+          "nearest_eighth": 1.0,
+          "error_to_eighth_beats": 0.0979
+        },
+        {
+          "beat": 1.3708333333333333,
+          "seconds": 1.175,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.1292
+        },
+        {
+          "beat": 2.19375,
+          "seconds": 1.8804,
+          "nearest_eighth": 2.0,
+          "error_to_eighth_beats": 0.1938
+        },
+        {
+          "beat": 2.74375,
+          "seconds": 2.3518,
+          "nearest_eighth": 2.5,
+          "error_to_eighth_beats": 0.2437
+        },
+        {
+          "beat": 3.839583333333333,
+          "seconds": 3.2911,
+          "nearest_eighth": 4.0,
+          "error_to_eighth_beats": 0.1604
+        },
+        {
+          "beat": 4.114583333333333,
+          "seconds": 3.5268,
+          "nearest_eighth": 4.0,
+          "error_to_eighth_beats": 0.1146
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 10.286,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 20.571,
+          "note": "F",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 30.857,
+          "note": "F",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "A prima",
+          "seconds": 41.143,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 21,
+          "section": "A prima",
+          "seconds": 51.429,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 61.714,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 72.0,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 30.857,
+          "note": "F",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 61.714,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 72.0,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 30.857,
+          "note": "F",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "B_response_median_duration_ms": 416.071,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 20.5714,
+          "rms_dbfs": -21.797,
+          "peak": 0.4504495859146118,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 20.5714,
+          "end_seconds": 41.1429,
+          "rms_dbfs": -22.679,
+          "peak": 0.4364708364009857,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 41.1429,
+          "end_seconds": 61.7143,
+          "rms_dbfs": -21.823,
+          "peak": 0.48270732164382935,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 61.7143,
+          "end_seconds": 82.2857,
+          "rms_dbfs": -21.867,
+          "peak": 0.4661029279232025,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "9bc592289423ec8957d796799cae41d9fb38ad6c9d5e2122cca8c98a6299e748",
+      "ogg_sha256": "3e7066441fcaa1f7e8ddd905b07188d4bdd7646795d8fe0a5d904c2dfe5a892c"
+    },
+    {
+      "id": "wyndmere_bay",
+      "title": "Wyndmere · Rumbos abiertos",
+      "meter": [
+        6,
+        8
+      ],
+      "bpm_quarter": 112.00005973336519,
+      "duration_midi": 51.428544,
+      "duration_ogg": 51.428548752834466,
+      "audio_duration_error_ms": 0.00475,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 535714,
+          "bpm": 112.00005973336519
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 6,
+          "denominator": 8,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 11520,
+          "name": "B",
+          "bar_1based": 9.0
+        },
+        {
+          "tick": 23040,
+          "name": "A prima",
+          "bar_1based": 17.0
+        },
+        {
+          "tick": 34560,
+          "name": "Puente y retorno",
+          "bar_1based": 25.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Wyndmere · Rumbos abiertos",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            40
+          ],
+          "notes": 84,
+          "first_tick": 0,
+          "last_tick": 44058,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 72,
+          "off_sixteenth_grid_pct": 85.71
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            25
+          ],
+          "notes": 192,
+          "first_tick": 0,
+          "last_tick": 45840,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            73
+          ],
+          "notes": 32,
+          "first_tick": 16186,
+          "last_tick": 45245,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 26,
+          "off_sixteenth_grid_pct": 81.25
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            32
+          ],
+          "notes": 64,
+          "first_tick": 0,
+          "last_tick": 45360,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            48
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 43200,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 96,
+          "first_tick": 0,
+          "last_tick": 45840,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        }
+      ],
+      "clock_max_error_seconds": 1.0658141036401503e-13,
+      "sample_clock_max_error_frames": 0.4999800000805408,
+      "melody_rhythm_scale": 0.9733333333333333,
+      "lead_off_grid_pct": 85.71,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 28,
+          "off_grid": 24,
+          "off_pct": 85.71
+        },
+        {
+          "section": "B",
+          "notes": 34,
+          "off_grid": 28,
+          "off_pct": 82.35
+        },
+        {
+          "section": "A prima",
+          "notes": 36,
+          "off_grid": 32,
+          "off_pct": 88.89
+        },
+        {
+          "section": "Puente",
+          "notes": 18,
+          "off_grid": 14,
+          "off_pct": 77.78
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 0.4875,
+          "seconds": 0.2612,
+          "nearest_eighth": 0.5,
+          "error_to_eighth_beats": 0.0125
+        },
+        {
+          "beat": 0.9729166666666667,
+          "seconds": 0.5212,
+          "nearest_eighth": 1.0,
+          "error_to_eighth_beats": 0.0271
+        },
+        {
+          "beat": 1.4604166666666667,
+          "seconds": 0.7824,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.0396
+        },
+        {
+          "beat": 1.9458333333333333,
+          "seconds": 1.0424,
+          "nearest_eighth": 2.0,
+          "error_to_eighth_beats": 0.0542
+        },
+        {
+          "beat": 2.9208333333333334,
+          "seconds": 1.5647,
+          "nearest_eighth": 3.0,
+          "error_to_eighth_beats": 0.0792
+        },
+        {
+          "beat": 3.40625,
+          "seconds": 1.8248,
+          "nearest_eighth": 3.5,
+          "error_to_eighth_beats": 0.0938
+        },
+        {
+          "beat": 4.379166666666666,
+          "seconds": 2.346,
+          "nearest_eighth": 4.5,
+          "error_to_eighth_beats": 0.1208
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 6.429,
+          "note": "C",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 12.857,
+          "note": "E",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 19.286,
+          "note": "E",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "A prima",
+          "seconds": 25.714,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 21,
+          "section": "A prima",
+          "seconds": 32.143,
+          "note": "C",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 38.571,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 45.0,
+          "note": "C",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 12.857,
+          "note": "E",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 19.286,
+          "note": "E",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 38.571,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 45.0,
+          "note": "C",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 12.857,
+          "note": "E",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 19.286,
+          "note": "E",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 38.571,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "B_response_median_duration_ms": 232.701,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 12.8571,
+          "rms_dbfs": -23.363,
+          "peak": 0.42190027236938477,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 12.8571,
+          "end_seconds": 25.7143,
+          "rms_dbfs": -23.242,
+          "peak": 0.38422292470932007,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 25.7143,
+          "end_seconds": 38.5714,
+          "rms_dbfs": -23.106,
+          "peak": 0.3965630829334259,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 38.5714,
+          "end_seconds": 51.4285,
+          "rms_dbfs": -22.187,
+          "peak": 0.472353994846344,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "c0bc1f60fa866991d7f8da124146b2c22238c252ca68bbd683b09f6b03a925d7",
+      "ogg_sha256": "9fe7920332e608facd88183edc12056017557f14f2d4a8fa5a3cbb67463cc93e"
+    },
+    {
+      "id": "lumensia_wind",
+      "title": "Lumensia · Jardines del viento",
+      "meter": [
+        3,
+        4
+      ],
+      "bpm_quarter": 75.99996960001216,
+      "duration_midi": 75.78950400000001,
+      "duration_ogg": 75.78950113378684,
+      "audio_duration_error_ms": -0.00287,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 789474,
+          "bpm": 75.99996960001216
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 3,
+          "denominator": 4,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 11520,
+          "name": "B",
+          "bar_1based": 9.0
+        },
+        {
+          "tick": 23040,
+          "name": "A prima",
+          "bar_1based": 17.0
+        },
+        {
+          "tick": 34560,
+          "name": "Puente y retorno",
+          "bar_1based": 25.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Lumensia · Jardines del viento",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            73
+          ],
+          "notes": 72,
+          "first_tick": 0,
+          "last_tick": 43480,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 58,
+          "off_sixteenth_grid_pct": 80.56
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            46
+          ],
+          "notes": 128,
+          "first_tick": 0,
+          "last_tick": 45600,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            48
+          ],
+          "notes": 28,
+          "first_tick": 16186,
+          "last_tick": 45245,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 20,
+          "off_sixteenth_grid_pct": 71.43
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            42
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 44640,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            48
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 43200,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        }
+      ],
+      "clock_max_error_seconds": 8.526512829121202e-14,
+      "sample_clock_max_error_frames": 0.49890000000596046,
+      "melody_rhythm_scale": 0.5485714285714286,
+      "lead_off_grid_pct": 80.56,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 24,
+          "off_grid": 20,
+          "off_pct": 83.33
+        },
+        {
+          "section": "B",
+          "notes": 30,
+          "off_grid": 24,
+          "off_pct": 80.0
+        },
+        {
+          "section": "A prima",
+          "notes": 30,
+          "off_grid": 24,
+          "off_pct": 80.0
+        },
+        {
+          "section": "Puente",
+          "notes": 16,
+          "off_grid": 10,
+          "off_pct": 62.5
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 0.5479166666666667,
+          "seconds": 0.4326,
+          "nearest_eighth": 0.5,
+          "error_to_eighth_beats": 0.0479
+        },
+        {
+          "beat": 0.8229166666666666,
+          "seconds": 0.6497,
+          "nearest_eighth": 1.0,
+          "error_to_eighth_beats": 0.1771
+        },
+        {
+          "beat": 1.6458333333333333,
+          "seconds": 1.2993,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.1458
+        },
+        {
+          "beat": 2.19375,
+          "seconds": 1.7319,
+          "nearest_eighth": 2.0,
+          "error_to_eighth_beats": 0.1938
+        },
+        {
+          "beat": 2.74375,
+          "seconds": 2.1661,
+          "nearest_eighth": 2.5,
+          "error_to_eighth_beats": 0.2437
+        },
+        {
+          "beat": 3.839583333333333,
+          "seconds": 3.0313,
+          "nearest_eighth": 4.0,
+          "error_to_eighth_beats": 0.1604
+        },
+        {
+          "beat": 4.389583333333333,
+          "seconds": 3.4655,
+          "nearest_eighth": 4.5,
+          "error_to_eighth_beats": 0.1104
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "E",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 9.474,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 18.947,
+          "note": "G",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 28.421,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "A prima",
+          "seconds": 37.895,
+          "note": "E",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 21,
+          "section": "A prima",
+          "seconds": 47.368,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 56.842,
+          "note": "E",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 66.316,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 18.947,
+          "note": "G",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 28.421,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 56.842,
+          "note": "E",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 66.316,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 18.947,
+          "note": "G",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 28.421,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 56.842,
+          "note": "E",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 66.316,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "G"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "B_response_median_duration_ms": 384.046,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 18.9474,
+          "rms_dbfs": -22.381,
+          "peak": 0.37861695885658264,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 18.9474,
+          "end_seconds": 37.8948,
+          "rms_dbfs": -22.516,
+          "peak": 0.3794555366039276,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 37.8948,
+          "end_seconds": 56.8421,
+          "rms_dbfs": -22.239,
+          "peak": 0.369956910610199,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 56.8421,
+          "end_seconds": 75.7895,
+          "rms_dbfs": -22.048,
+          "peak": 0.397980272769928,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "6ca27dadb17be57adafc481b3f034e6af77c55bb496504a069c45fdba110e48b",
+      "ogg_sha256": "32de22cfbf3ab9db069e1b7aa91d461d2ad0ac50de8591b97723e1994b1422f9"
+    },
+    {
+      "id": "slevferia_veil",
+      "title": "Slevferia · Entre dos mundos",
+      "meter": [
+        6,
+        8
+      ],
+      "bpm_quarter": 65.99999340000066,
+      "duration_midi": 87.272736,
+      "duration_ogg": 87.27274376417233,
+      "audio_duration_error_ms": 0.00776,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 909091,
+          "bpm": 65.99999340000066
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 6,
+          "denominator": 8,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 11520,
+          "name": "B",
+          "bar_1based": 9.0
+        },
+        {
+          "tick": 23040,
+          "name": "A prima",
+          "bar_1based": 17.0
+        },
+        {
+          "tick": 34560,
+          "name": "Puente y retorno",
+          "bar_1based": 25.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Slevferia · Entre dos mundos",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            46
+          ],
+          "notes": 72,
+          "first_tick": 0,
+          "last_tick": 43269,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 65,
+          "off_sixteenth_grid_pct": 90.28
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            8
+          ],
+          "notes": 128,
+          "first_tick": 0,
+          "last_tick": 45600,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            89
+          ],
+          "notes": 28,
+          "first_tick": 16186,
+          "last_tick": 45245,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 23,
+          "off_sixteenth_grid_pct": 82.14
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            42
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 44640,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            89
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 43200,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        }
+      ],
+      "clock_max_error_seconds": 1.8474111129762605e-13,
+      "sample_clock_max_error_frames": 0.49814874993171543,
+      "melody_rhythm_scale": 0.512,
+      "lead_off_grid_pct": 90.28,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 24,
+          "off_grid": 22,
+          "off_pct": 91.67
+        },
+        {
+          "section": "B",
+          "notes": 30,
+          "off_grid": 26,
+          "off_pct": 86.67
+        },
+        {
+          "section": "A prima",
+          "notes": 30,
+          "off_grid": 28,
+          "off_pct": 93.33
+        },
+        {
+          "section": "Puente",
+          "notes": 16,
+          "off_grid": 12,
+          "off_pct": 75.0
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 0.76875,
+          "seconds": 0.6989,
+          "nearest_eighth": 1.0,
+          "error_to_eighth_beats": 0.2312
+        },
+        {
+          "beat": 1.025,
+          "seconds": 0.9318,
+          "nearest_eighth": 1.0,
+          "error_to_eighth_beats": 0.025
+        },
+        {
+          "beat": 1.5354166666666667,
+          "seconds": 1.3958,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.0354
+        },
+        {
+          "beat": 2.560416666666667,
+          "seconds": 2.3277,
+          "nearest_eighth": 2.5,
+          "error_to_eighth_beats": 0.0604
+        },
+        {
+          "beat": 3.0729166666666665,
+          "seconds": 2.7936,
+          "nearest_eighth": 3.0,
+          "error_to_eighth_beats": 0.0729
+        },
+        {
+          "beat": 3.839583333333333,
+          "seconds": 3.4905,
+          "nearest_eighth": 4.0,
+          "error_to_eighth_beats": 0.1604
+        },
+        {
+          "beat": 4.095833333333333,
+          "seconds": 3.7235,
+          "nearest_eighth": 4.0,
+          "error_to_eighth_beats": 0.0958
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "E",
+          "actual_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 10.909,
+          "note": "C#",
+          "actual_chord_notes": [
+            "C#",
+            "E",
+            "G#"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "E",
+            "G#"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 21.818,
+          "note": "B",
+          "actual_chord_notes": [
+            "D#",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 32.727,
+          "note": "C#",
+          "actual_chord_notes": [
+            "D#",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "E",
+            "G#"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "A prima",
+          "seconds": 43.636,
+          "note": "E",
+          "actual_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 21,
+          "section": "A prima",
+          "seconds": 54.545,
+          "note": "C#",
+          "actual_chord_notes": [
+            "C#",
+            "E",
+            "G#"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "E",
+            "G#"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 65.455,
+          "note": "E",
+          "actual_chord_notes": [
+            "C#",
+            "E",
+            "G#"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 76.364,
+          "note": "C#",
+          "actual_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "E",
+            "G#"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 21.818,
+          "note": "B",
+          "actual_chord_notes": [
+            "D#",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 32.727,
+          "note": "C#",
+          "actual_chord_notes": [
+            "D#",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "E",
+            "G#"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 65.455,
+          "note": "E",
+          "actual_chord_notes": [
+            "C#",
+            "E",
+            "G#"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 76.364,
+          "note": "C#",
+          "actual_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "E",
+            "G#"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 32.727,
+          "note": "C#",
+          "actual_chord_notes": [
+            "D#",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "E",
+            "G#"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 76.364,
+          "note": "C#",
+          "actual_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "E",
+            "G#"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "B_response_median_duration_ms": 410.985,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 21.8182,
+          "rms_dbfs": -21.936,
+          "peak": 0.41025012731552124,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 21.8182,
+          "end_seconds": 43.6364,
+          "rms_dbfs": -21.782,
+          "peak": 0.3894394636154175,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 43.6364,
+          "end_seconds": 65.4546,
+          "rms_dbfs": -22.0,
+          "peak": 0.41897568106651306,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 65.4546,
+          "end_seconds": 87.2727,
+          "rms_dbfs": -22.373,
+          "peak": 0.41736501455307007,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "d15eeb6cc6f0deb4e1bfa30b0f4b4bdb69ee8a215005123859a605c34667984a",
+      "ogg_sha256": "a3bca747e50892a26801c7b2213e872dcecff3e9a8490806120b4b11cd7c6919"
+    },
+    {
+      "id": "extenia_frontier",
+      "title": "Extenia · Avenida de hierro",
+      "meter": [
+        4,
+        4
+      ],
+      "bpm_quarter": 96.0,
+      "duration_midi": 80.0,
+      "duration_ogg": 80.0,
+      "audio_duration_error_ms": 0.0,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 625000,
+          "bpm": 96.0
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 4,
+          "denominator": 4,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 15360,
+          "name": "B",
+          "bar_1based": 9.0
+        },
+        {
+          "tick": 30720,
+          "name": "A prima",
+          "bar_1based": 17.0
+        },
+        {
+          "tick": 46080,
+          "name": "Puente y retorno",
+          "bar_1based": 25.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Extenia · Avenida de hierro",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            25
+          ],
+          "notes": 84,
+          "first_tick": 0,
+          "last_tick": 58565,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 46,
+          "off_sixteenth_grid_pct": 54.76
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            60
+          ],
+          "notes": 192,
+          "first_tick": 0,
+          "last_tick": 61200,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            70
+          ],
+          "notes": 32,
+          "first_tick": 21581,
+          "last_tick": 60326,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 24,
+          "off_sixteenth_grid_pct": 75.0
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            32
+          ],
+          "notes": 64,
+          "first_tick": 0,
+          "last_tick": 60480,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            48
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 57600,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 80,
+          "first_tick": 0,
+          "last_tick": 61200,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        }
+      ],
+      "clock_max_error_seconds": 5.684341886080802e-14,
+      "sample_clock_max_error_frames": 0.48437500023283064,
+      "melody_rhythm_scale": 0.8342857142857143,
+      "lead_off_grid_pct": 54.76,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 28,
+          "off_grid": 16,
+          "off_pct": 57.14
+        },
+        {
+          "section": "B",
+          "notes": 34,
+          "off_grid": 22,
+          "off_pct": 64.71
+        },
+        {
+          "section": "A prima",
+          "notes": 36,
+          "off_grid": 22,
+          "off_pct": 61.11
+        },
+        {
+          "section": "Puente",
+          "notes": 18,
+          "off_grid": 10,
+          "off_pct": 55.56
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 0.8333333333333334,
+          "seconds": 0.5208,
+          "nearest_eighth": 1.0,
+          "error_to_eighth_beats": 0.1667
+        },
+        {
+          "beat": 1.2520833333333334,
+          "seconds": 0.7826,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.2479
+        },
+        {
+          "beat": 1.66875,
+          "seconds": 1.043,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.1687
+        },
+        {
+          "beat": 2.502083333333333,
+          "seconds": 1.5638,
+          "nearest_eighth": 2.5,
+          "error_to_eighth_beats": 0.0021
+        },
+        {
+          "beat": 3.3375,
+          "seconds": 2.0859,
+          "nearest_eighth": 3.5,
+          "error_to_eighth_beats": 0.1625
+        },
+        {
+          "beat": 4.170833333333333,
+          "seconds": 2.6068,
+          "nearest_eighth": 4.0,
+          "error_to_eighth_beats": 0.1708
+        },
+        {
+          "beat": 5.839583333333334,
+          "seconds": 3.6497,
+          "nearest_eighth": 6.0,
+          "error_to_eighth_beats": 0.1604
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "F",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 10.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 20.0,
+          "note": "C",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 30.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "A#"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "A prima",
+          "seconds": 40.0,
+          "note": "F",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 21,
+          "section": "A prima",
+          "seconds": 50.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 60.0,
+          "note": "F",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 70.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 30.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "A#"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 60.0,
+          "note": "F",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 70.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 70.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "B_response_median_duration_ms": 416.667,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 20.0,
+          "rms_dbfs": -22.149,
+          "peak": 0.46795788407325745,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 20.0,
+          "end_seconds": 40.0,
+          "rms_dbfs": -22.1,
+          "peak": 0.47585436701774597,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 40.0,
+          "end_seconds": 60.0,
+          "rms_dbfs": -22.169,
+          "peak": 0.4983208477497101,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 60.0,
+          "end_seconds": 80.0,
+          "rms_dbfs": -22.673,
+          "peak": 0.525649905204773,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "19d27cdba965fa76d91343707723795239acd5c68af23a54076302cd4333c1af",
+      "ogg_sha256": "d881810d7bc9c136b3d9c001598466431b398275f2eb75d78edd51c8c014da1f"
+    },
+    {
+      "id": "quazelia_circuits",
+      "title": "Quazelia · Circuitos vivos",
+      "meter": [
+        4,
+        4
+      ],
+      "bpm_quarter": 89.9999550000225,
+      "duration_midi": 85.333376,
+      "duration_ogg": 85.33337868480726,
+      "audio_duration_error_ms": 0.00268,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 666667,
+          "bpm": 89.9999550000225
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 4,
+          "denominator": 4,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 15360,
+          "name": "B",
+          "bar_1based": 9.0
+        },
+        {
+          "tick": 30720,
+          "name": "A prima",
+          "bar_1based": 17.0
+        },
+        {
+          "tick": 46080,
+          "name": "Puente y retorno",
+          "bar_1based": 25.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Quazelia · Circuitos vivos",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            11
+          ],
+          "notes": 72,
+          "first_tick": 0,
+          "last_tick": 58743,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 59,
+          "off_sixteenth_grid_pct": 81.94
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            10
+          ],
+          "notes": 192,
+          "first_tick": 0,
+          "last_tick": 61080,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            89
+          ],
+          "notes": 28,
+          "first_tick": 21581,
+          "last_tick": 60326,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 25,
+          "off_sixteenth_grid_pct": 89.29
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            33
+          ],
+          "notes": 64,
+          "first_tick": 0,
+          "last_tick": 60480,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            89
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 57600,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 64,
+          "first_tick": 0,
+          "last_tick": 60480,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        }
+      ],
+      "clock_max_error_seconds": 5.684341886080802e-14,
+      "sample_clock_max_error_frames": 0.4999306250247173,
+      "melody_rhythm_scale": 1.0618181818181818,
+      "lead_off_grid_pct": 81.94,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 24,
+          "off_grid": 20,
+          "off_pct": 83.33
+        },
+        {
+          "section": "B",
+          "notes": 30,
+          "off_grid": 28,
+          "off_pct": 93.33
+        },
+        {
+          "section": "A prima",
+          "notes": 30,
+          "off_grid": 24,
+          "off_pct": 80.0
+        },
+        {
+          "section": "Puente",
+          "notes": 16,
+          "off_grid": 12,
+          "off_pct": 75.0
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 0.53125,
+          "seconds": 0.3542,
+          "nearest_eighth": 0.5,
+          "error_to_eighth_beats": 0.0312
+        },
+        {
+          "beat": 1.0625,
+          "seconds": 0.7083,
+          "nearest_eighth": 1.0,
+          "error_to_eighth_beats": 0.0625
+        },
+        {
+          "beat": 2.122916666666667,
+          "seconds": 1.4153,
+          "nearest_eighth": 2.0,
+          "error_to_eighth_beats": 0.1229
+        },
+        {
+          "beat": 2.654166666666667,
+          "seconds": 1.7694,
+          "nearest_eighth": 2.5,
+          "error_to_eighth_beats": 0.1542
+        },
+        {
+          "beat": 3.716666666666667,
+          "seconds": 2.4778,
+          "nearest_eighth": 3.5,
+          "error_to_eighth_beats": 0.2167
+        },
+        {
+          "beat": 4.247916666666667,
+          "seconds": 2.8319,
+          "nearest_eighth": 4.0,
+          "error_to_eighth_beats": 0.2479
+        },
+        {
+          "beat": 5.308333333333334,
+          "seconds": 3.5389,
+          "nearest_eighth": 5.5,
+          "error_to_eighth_beats": 0.1917
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 10.667,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 21.333,
+          "note": "A",
+          "actual_chord_notes": [
+            "C#",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 32.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "A prima",
+          "seconds": 42.667,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 21,
+          "section": "A prima",
+          "seconds": 53.333,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 64.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 74.667,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 21.333,
+          "note": "A",
+          "actual_chord_notes": [
+            "C#",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 32.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 64.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 74.667,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 32.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 74.667,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "B_response_median_duration_ms": 391.667,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 21.3333,
+          "rms_dbfs": -22.118,
+          "peak": 0.5507757663726807,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 21.3333,
+          "end_seconds": 42.6667,
+          "rms_dbfs": -21.983,
+          "peak": 0.5285822153091431,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 42.6667,
+          "end_seconds": 64.0,
+          "rms_dbfs": -22.144,
+          "peak": 0.5423259735107422,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 64.0,
+          "end_seconds": 85.3334,
+          "rms_dbfs": -22.424,
+          "peak": 0.5185824632644653,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "2f1904ee691ba9ec8b8a98e8399ef4f8d4ae7ee2fce27f286d9cd16c7856a727",
+      "ogg_sha256": "084b91a6d65dba43241c833fefd25d0efe5cc30920db62b9bcd4e8620caca4c9"
+    },
+    {
+      "id": "sea_voyage",
+      "title": "Viaje · Horizonte de sal",
+      "meter": [
+        6,
+        8
+      ],
+      "bpm_quarter": 80.0,
+      "duration_midi": 72.0,
+      "duration_ogg": 72.0,
+      "audio_duration_error_ms": 0.0,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 750000,
+          "bpm": 80.0
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 6,
+          "denominator": 8,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 11520,
+          "name": "B",
+          "bar_1based": 9.0
+        },
+        {
+          "tick": 23040,
+          "name": "A prima",
+          "bar_1based": 17.0
+        },
+        {
+          "tick": 34560,
+          "name": "Puente y retorno",
+          "bar_1based": 25.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Viaje · Horizonte de sal",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            24
+          ],
+          "notes": 79,
+          "first_tick": 0,
+          "last_tick": 43684,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 55,
+          "off_sixteenth_grid_pct": 69.62
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            73
+          ],
+          "notes": 192,
+          "first_tick": 0,
+          "last_tick": 45840,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            48
+          ],
+          "notes": 31,
+          "first_tick": 16186,
+          "last_tick": 45245,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 23,
+          "off_sixteenth_grid_pct": 74.19
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            42
+          ],
+          "notes": 64,
+          "first_tick": 0,
+          "last_tick": 45360,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            48
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 43200,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 64,
+          "first_tick": 0,
+          "last_tick": 45360,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        }
+      ],
+      "clock_max_error_seconds": 1.4210854715202004e-13,
+      "sample_clock_max_error_frames": 0.5000000004656613,
+      "melody_rhythm_scale": 0.584,
+      "lead_off_grid_pct": 69.62,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 26,
+          "off_grid": 18,
+          "off_pct": 69.23
+        },
+        {
+          "section": "B",
+          "notes": 32,
+          "off_grid": 22,
+          "off_pct": 68.75
+        },
+        {
+          "section": "A prima",
+          "notes": 34,
+          "off_grid": 26,
+          "off_pct": 76.47
+        },
+        {
+          "section": "Puente",
+          "notes": 18,
+          "off_grid": 12,
+          "off_pct": 66.67
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 0.5833333333333334,
+          "seconds": 0.4375,
+          "nearest_eighth": 0.5,
+          "error_to_eighth_beats": 0.0833
+        },
+        {
+          "beat": 0.875,
+          "seconds": 0.6562,
+          "nearest_eighth": 1.0,
+          "error_to_eighth_beats": 0.125
+        },
+        {
+          "beat": 1.7520833333333334,
+          "seconds": 1.3141,
+          "nearest_eighth": 2.0,
+          "error_to_eighth_beats": 0.2479
+        },
+        {
+          "beat": 2.3354166666666667,
+          "seconds": 1.7516,
+          "nearest_eighth": 2.5,
+          "error_to_eighth_beats": 0.1646
+        },
+        {
+          "beat": 2.9208333333333334,
+          "seconds": 2.1906,
+          "nearest_eighth": 3.0,
+          "error_to_eighth_beats": 0.0792
+        },
+        {
+          "beat": 3.504166666666667,
+          "seconds": 2.6281,
+          "nearest_eighth": 3.5,
+          "error_to_eighth_beats": 0.0042
+        },
+        {
+          "beat": 4.672916666666667,
+          "seconds": 3.5047,
+          "nearest_eighth": 4.5,
+          "error_to_eighth_beats": 0.1729
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "G",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 9.0,
+          "note": "G",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 18.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 27.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "A prima",
+          "seconds": 36.0,
+          "note": "G",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 21,
+          "section": "A prima",
+          "seconds": 45.0,
+          "note": "G",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 54.0,
+          "note": "G",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 63.0,
+          "note": "G",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 18.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 27.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 18.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "B_response_median_duration_ms": 389.063,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 18.0,
+          "rms_dbfs": -22.381,
+          "peak": 0.5002135038375854,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 18.0,
+          "end_seconds": 36.0,
+          "rms_dbfs": -22.565,
+          "peak": 0.45444434881210327,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 36.0,
+          "end_seconds": 54.0,
+          "rms_dbfs": -22.261,
+          "peak": 0.3879849314689636,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 54.0,
+          "end_seconds": 72.0,
+          "rms_dbfs": -22.83,
+          "peak": 0.43207061290740967,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "aad28453f4306fc4f46daa0c384106a39802443f3493c01e540ba278977c6bfb",
+      "ogg_sha256": "a3d6019a1f4ea30fedfef1c0581601acef30ef0a0a518ed5ec548831fd900cad"
+    },
+    {
+      "id": "flight_horizon",
+      "title": "Vuelo · Por encima de las nubes",
+      "meter": [
+        4,
+        4
+      ],
+      "bpm_quarter": 88.00002346667293,
+      "duration_midi": 87.27270399999999,
+      "duration_ogg": 87.27269841269842,
+      "audio_duration_error_ms": -0.00559,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 681818,
+          "bpm": 88.00002346667293
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 4,
+          "denominator": 4,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 15360,
+          "name": "B",
+          "bar_1based": 9.0
+        },
+        {
+          "tick": 30720,
+          "name": "A prima",
+          "bar_1based": 17.0
+        },
+        {
+          "tick": 46080,
+          "name": "Puente y retorno",
+          "bar_1based": 25.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Vuelo · Por encima de las nubes",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            10
+          ],
+          "notes": 79,
+          "first_tick": 0,
+          "last_tick": 57446,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 69,
+          "off_sixteenth_grid_pct": 87.34
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            46
+          ],
+          "notes": 192,
+          "first_tick": 0,
+          "last_tick": 61200,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            89
+          ],
+          "notes": 31,
+          "first_tick": 21581,
+          "last_tick": 60326,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 29,
+          "off_sixteenth_grid_pct": 93.55
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            42
+          ],
+          "notes": 64,
+          "first_tick": 0,
+          "last_tick": 60480,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            89
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 57600,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        }
+      ],
+      "clock_max_error_seconds": 1.1368683772161603e-13,
+      "sample_clock_max_error_frames": 0.49969749990850687,
+      "melody_rhythm_scale": 0.6826666666666666,
+      "lead_off_grid_pct": 87.34,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 26,
+          "off_grid": 24,
+          "off_pct": 92.31
+        },
+        {
+          "section": "B",
+          "notes": 32,
+          "off_grid": 28,
+          "off_pct": 87.5
+        },
+        {
+          "section": "A prima",
+          "notes": 34,
+          "off_grid": 32,
+          "off_pct": 94.12
+        },
+        {
+          "section": "Puente",
+          "notes": 18,
+          "off_grid": 14,
+          "off_pct": 77.78
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 0.6833333333333333,
+          "seconds": 0.4659,
+          "nearest_eighth": 0.5,
+          "error_to_eighth_beats": 0.1833
+        },
+        {
+          "beat": 1.3645833333333333,
+          "seconds": 0.9304,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.1354
+        },
+        {
+          "beat": 1.70625,
+          "seconds": 1.1634,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.2063
+        },
+        {
+          "beat": 2.73125,
+          "seconds": 1.8622,
+          "nearest_eighth": 2.5,
+          "error_to_eighth_beats": 0.2313
+        },
+        {
+          "beat": 3.4125,
+          "seconds": 2.3267,
+          "nearest_eighth": 3.5,
+          "error_to_eighth_beats": 0.0875
+        },
+        {
+          "beat": 4.779166666666667,
+          "seconds": 3.2585,
+          "nearest_eighth": 5.0,
+          "error_to_eighth_beats": 0.2208
+        },
+        {
+          "beat": 5.460416666666666,
+          "seconds": 3.723,
+          "nearest_eighth": 5.5,
+          "error_to_eighth_beats": 0.0396
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 10.909,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 21.818,
+          "note": "A",
+          "actual_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 32.727,
+          "note": "D",
+          "actual_chord_notes": [
+            "C#",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "A prima",
+          "seconds": 43.636,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 21,
+          "section": "A prima",
+          "seconds": 54.545,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 65.455,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 76.364,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 21.818,
+          "note": "A",
+          "actual_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 32.727,
+          "note": "D",
+          "actual_chord_notes": [
+            "C#",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 65.455,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 76.364,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 21.818,
+          "note": "A",
+          "actual_chord_notes": [
+            "E",
+            "G#",
+            "B"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 32.727,
+          "note": "D",
+          "actual_chord_notes": [
+            "C#",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 76.364,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "B_response_median_duration_ms": 414.773,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 21.8182,
+          "rms_dbfs": -22.147,
+          "peak": 0.38710635900497437,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 21.8182,
+          "end_seconds": 43.6363,
+          "rms_dbfs": -21.933,
+          "peak": 0.3795010447502136,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 43.6363,
+          "end_seconds": 65.4545,
+          "rms_dbfs": -22.054,
+          "peak": 0.46221742033958435,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 65.4545,
+          "end_seconds": 87.2727,
+          "rms_dbfs": -22.355,
+          "peak": 0.3911512792110443,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "9a0b68b27cce8f196b59cd658961a328e2d551c4fc32a9df678e05f2c12f561b",
+      "ogg_sha256": "206db853ecfee3baead6d27aec21da76d54e11f078c1dc4e290bbb6ef32851a1"
+    },
+    {
+      "id": "cavern_depths",
+      "title": "Subsuelo · La roca escucha",
+      "meter": [
+        5,
+        4
+      ],
+      "bpm_quarter": 64.0,
+      "duration_midi": 150.0,
+      "duration_ogg": 150.0,
+      "audio_duration_error_ms": 0.0,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 937500,
+          "bpm": 64.0
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 5,
+          "denominator": 4,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 19200,
+          "name": "B",
+          "bar_1based": 9.0
+        },
+        {
+          "tick": 38400,
+          "name": "A prima",
+          "bar_1based": 17.0
+        },
+        {
+          "tick": 57600,
+          "name": "Puente y retorno",
+          "bar_1based": 25.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Subsuelo · La roca escucha",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 76800,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            42
+          ],
+          "notes": 60,
+          "first_tick": 0,
+          "last_tick": 72576,
+          "end_tick": 76800,
+          "off_sixteenth_grid_count": 44,
+          "off_sixteenth_grid_pct": 73.33
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            15
+          ],
+          "notes": 48,
+          "first_tick": 0,
+          "last_tick": 75120,
+          "end_tick": 76800,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            8
+          ],
+          "notes": 26,
+          "first_tick": 26976,
+          "last_tick": 75408,
+          "end_tick": 76800,
+          "off_sixteenth_grid_count": 22,
+          "off_sixteenth_grid_pct": 84.62
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            43
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 74400,
+          "end_tick": 76800,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            48
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 72000,
+          "end_tick": 76800,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 76800,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        }
+      ],
+      "clock_max_error_seconds": 0.0,
+      "sample_clock_max_error_frames": 0.5,
+      "melody_rhythm_scale": 0.8,
+      "lead_off_grid_pct": 73.33,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 20,
+          "off_grid": 14,
+          "off_pct": 70.0
+        },
+        {
+          "section": "B",
+          "notes": 26,
+          "off_grid": 20,
+          "off_pct": 76.92
+        },
+        {
+          "section": "A prima",
+          "notes": 26,
+          "off_grid": 20,
+          "off_pct": 76.92
+        },
+        {
+          "section": "Puente",
+          "notes": 14,
+          "off_grid": 12,
+          "off_pct": 85.71
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 1.6,
+          "seconds": 1.5,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.1
+        },
+        {
+          "beat": 2.4,
+          "seconds": 2.25,
+          "nearest_eighth": 2.5,
+          "error_to_eighth_beats": 0.1
+        },
+        {
+          "beat": 4.0,
+          "seconds": 3.75,
+          "nearest_eighth": 4.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 4.8,
+          "seconds": 4.5,
+          "nearest_eighth": 5.0,
+          "error_to_eighth_beats": 0.2
+        },
+        {
+          "beat": 6.4,
+          "seconds": 6.0,
+          "nearest_eighth": 6.5,
+          "error_to_eighth_beats": 0.1
+        },
+        {
+          "beat": 8.0,
+          "seconds": 7.5,
+          "nearest_eighth": 8.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 8.8,
+          "seconds": 8.25,
+          "nearest_eighth": 9.0,
+          "error_to_eighth_beats": 0.2
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 18.75,
+          "note": "F",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 37.5,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 56.25,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "A prima",
+          "seconds": 75.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 21,
+          "section": "A prima",
+          "seconds": 93.75,
+          "note": "F",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 112.5,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 131.25,
+          "note": "F",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 56.25,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 112.5,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 131.25,
+          "note": "F",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 112.5,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "B_response_median_duration_ms": 691.406,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 37.5,
+          "rms_dbfs": -22.053,
+          "peak": 0.420672744512558,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 37.5,
+          "end_seconds": 75.0,
+          "rms_dbfs": -22.339,
+          "peak": 0.40603557229042053,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 75.0,
+          "end_seconds": 112.5,
+          "rms_dbfs": -21.972,
+          "peak": 0.40530577301979065,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 112.5,
+          "end_seconds": 150.0,
+          "rms_dbfs": -21.794,
+          "peak": 0.42733579874038696,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "53f0d176670d4d55b2b374f6eabbd0ad6b6930ac1e260ea1011996295ec7f965",
+      "ogg_sha256": "4cd6050e7d8f6dfdc224bcd227b7d32a2ac2352b3763c227b1252adb6dda959f"
+    },
+    {
+      "id": "secta_whispers",
+      "title": "Secta · Bajo la puerta",
+      "meter": [
+        4,
+        4
+      ],
+      "bpm_quarter": 72.00002880001152,
+      "duration_midi": 106.666624,
+      "duration_ogg": 106.63324263038548,
+      "audio_duration_error_ms": -33.38137,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 833333,
+          "bpm": 72.00002880001152
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 4,
+          "denominator": 4,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 15360,
+          "name": "B",
+          "bar_1based": 9.0
+        },
+        {
+          "tick": 30720,
+          "name": "A prima",
+          "bar_1based": 17.0
+        },
+        {
+          "tick": 46080,
+          "name": "Puente y retorno",
+          "bar_1based": 25.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Secta · Bajo la puerta",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            42
+          ],
+          "notes": 72,
+          "first_tick": 0,
+          "last_tick": 58061,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 62,
+          "off_sixteenth_grid_pct": 86.11
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            24
+          ],
+          "notes": 48,
+          "first_tick": 0,
+          "last_tick": 60096,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 32,
+          "off_sixteenth_grid_pct": 66.67
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            92
+          ],
+          "notes": 28,
+          "first_tick": 21581,
+          "last_tick": 60326,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 26,
+          "off_sixteenth_grid_pct": 92.86
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            43
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 59520,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            89
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 57600,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 61440,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        }
+      ],
+      "clock_max_error_seconds": 5.684341886080802e-14,
+      "sample_clock_max_error_frames": 0.49937749980017543,
+      "melody_rhythm_scale": 0.64,
+      "lead_off_grid_pct": 86.11,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 24,
+          "off_grid": 22,
+          "off_pct": 91.67
+        },
+        {
+          "section": "B",
+          "notes": 30,
+          "off_grid": 26,
+          "off_pct": 86.67
+        },
+        {
+          "section": "A prima",
+          "notes": 30,
+          "off_grid": 28,
+          "off_pct": 93.33
+        },
+        {
+          "section": "Puente",
+          "notes": 16,
+          "off_grid": 12,
+          "off_pct": 75.0
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 1.2791666666666666,
+          "seconds": 1.066,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.2208
+        },
+        {
+          "beat": 1.6,
+          "seconds": 1.3333,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.1
+        },
+        {
+          "beat": 2.560416666666667,
+          "seconds": 2.1337,
+          "nearest_eighth": 2.5,
+          "error_to_eighth_beats": 0.0604
+        },
+        {
+          "beat": 3.2,
+          "seconds": 2.6667,
+          "nearest_eighth": 3.0,
+          "error_to_eighth_beats": 0.2
+        },
+        {
+          "beat": 3.839583333333333,
+          "seconds": 3.1997,
+          "nearest_eighth": 4.0,
+          "error_to_eighth_beats": 0.1604
+        },
+        {
+          "beat": 5.120833333333334,
+          "seconds": 4.2674,
+          "nearest_eighth": 5.0,
+          "error_to_eighth_beats": 0.1208
+        },
+        {
+          "beat": 5.439583333333333,
+          "seconds": 4.533,
+          "nearest_eighth": 5.5,
+          "error_to_eighth_beats": 0.0604
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 13.333,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 26.667,
+          "note": "E",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 40.0,
+          "note": "F",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "A#"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "A prima",
+          "seconds": 53.333,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 21,
+          "section": "A prima",
+          "seconds": 66.667,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 80.0,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 93.333,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 40.0,
+          "note": "F",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "A#"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 80.0,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 93.333,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 40.0,
+          "note": "F",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "A#"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 93.333,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "E",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "B_response_median_duration_ms": 489.583,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 26.6667,
+          "rms_dbfs": -23.705,
+          "peak": 0.3984745144844055,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 26.6667,
+          "end_seconds": 53.3333,
+          "rms_dbfs": -20.579,
+          "peak": 0.7116764187812805,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 53.3333,
+          "end_seconds": 80.0,
+          "rms_dbfs": -24.042,
+          "peak": 0.4223056137561798,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 80.0,
+          "end_seconds": 106.6666,
+          "rms_dbfs": -23.828,
+          "peak": 0.3586123585700989,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "64cbf05a3698c7ecbcba214b7d2fd1c4e42ded04ba99465ab01625a90f46910b",
+      "ogg_sha256": "7c1c3ff233a14c4a1211040dd276075168077e198b0e099d53e90f36784ec8fc"
+    },
+    {
+      "id": "forgotten_city",
+      "title": "Continente Olvidado · Lo que quedó",
+      "meter": [
+        3,
+        4
+      ],
+      "bpm_quarter": 57.999986466669824,
+      "duration_midi": 99.31036800000001,
+      "duration_ogg": 99.31036281179138,
+      "audio_duration_error_ms": -0.00519,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 1034483,
+          "bpm": 57.999986466669824
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 3,
+          "denominator": 4,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 11520,
+          "name": "B",
+          "bar_1based": 9.0
+        },
+        {
+          "tick": 23040,
+          "name": "A prima",
+          "bar_1based": 17.0
+        },
+        {
+          "tick": 34560,
+          "name": "Puente y retorno",
+          "bar_1based": 25.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Continente Olvidado · Lo que quedó",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            0
+          ],
+          "notes": 72,
+          "first_tick": 0,
+          "last_tick": 43187,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 61,
+          "off_sixteenth_grid_pct": 84.72
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            42
+          ],
+          "notes": 48,
+          "first_tick": 0,
+          "last_tick": 45072,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 32,
+          "off_sixteenth_grid_pct": 66.67
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            46
+          ],
+          "notes": 28,
+          "first_tick": 16186,
+          "last_tick": 45245,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 21,
+          "off_sixteenth_grid_pct": 75.0
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            48
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 44640,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            48
+          ],
+          "notes": 32,
+          "first_tick": 0,
+          "last_tick": 43200,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 46080,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        }
+      ],
+      "clock_max_error_seconds": 8.526512829121202e-14,
+      "sample_clock_max_error_frames": 0.49738937511574477,
+      "melody_rhythm_scale": 0.40421052631578946,
+      "lead_off_grid_pct": 84.72,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 24,
+          "off_grid": 20,
+          "off_pct": 83.33
+        },
+        {
+          "section": "B",
+          "notes": 30,
+          "off_grid": 26,
+          "off_pct": 86.67
+        },
+        {
+          "section": "A prima",
+          "notes": 30,
+          "off_grid": 24,
+          "off_pct": 80.0
+        },
+        {
+          "section": "Puente",
+          "notes": 16,
+          "off_grid": 12,
+          "off_pct": 75.0
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 0.8083333333333333,
+          "seconds": 0.8362,
+          "nearest_eighth": 1.0,
+          "error_to_eighth_beats": 0.1917
+        },
+        {
+          "beat": 1.2125,
+          "seconds": 1.2543,
+          "nearest_eighth": 1.0,
+          "error_to_eighth_beats": 0.2125
+        },
+        {
+          "beat": 1.6166666666666667,
+          "seconds": 1.6724,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.1167
+        },
+        {
+          "beat": 2.425,
+          "seconds": 2.5086,
+          "nearest_eighth": 2.5,
+          "error_to_eighth_beats": 0.075
+        },
+        {
+          "beat": 2.8291666666666666,
+          "seconds": 2.9267,
+          "nearest_eighth": 3.0,
+          "error_to_eighth_beats": 0.1708
+        },
+        {
+          "beat": 3.6375,
+          "seconds": 3.7629,
+          "nearest_eighth": 3.5,
+          "error_to_eighth_beats": 0.1375
+        },
+        {
+          "beat": 4.041666666666667,
+          "seconds": 4.181,
+          "nearest_eighth": 4.0,
+          "error_to_eighth_beats": 0.0417
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "E",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 12.414,
+          "note": "E",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 24.828,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 37.241,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "A prima",
+          "seconds": 49.655,
+          "note": "E",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 21,
+          "section": "A prima",
+          "seconds": 62.069,
+          "note": "E",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 25,
+          "section": "Puente",
+          "seconds": 74.483,
+          "note": "E",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 29,
+          "section": "Puente",
+          "seconds": 86.897,
+          "note": "E",
+          "actual_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": true
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 9,
+          "section": "B",
+          "seconds": 24.828,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 37.241,
+          "note": "B",
+          "actual_chord_notes": [
+            "D",
+            "F#",
+            "B"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "E",
+            "G",
+            "B"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [],
+      "B_response_median_duration_ms": 452.586,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 24.8276,
+          "rms_dbfs": -22.197,
+          "peak": 0.4525434970855713,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 24.8276,
+          "end_seconds": 49.6552,
+          "rms_dbfs": -21.926,
+          "peak": 0.46484196186065674,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 49.6552,
+          "end_seconds": 74.4828,
+          "rms_dbfs": -22.138,
+          "peak": 0.42445284128189087,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 74.4828,
+          "end_seconds": 99.3104,
+          "rms_dbfs": -22.423,
+          "peak": 0.4181864857673645,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "aed6551f63078bbe3928c73f13c3cb11d9bc8665f1be87b1fcdd6d59057563c8",
+      "ogg_sha256": "020937e3c21b1fb4f5ab250de294df981e8337df5fcb7b7fd14cc803ef3f2dd6"
+    },
+    {
+      "id": "battle_dragon",
+      "title": "Jefe · El despertar de la falla",
+      "meter": [
+        4,
+        4
+      ],
+      "bpm_quarter": 137.99987580011177,
+      "duration_midi": 83.478336,
+      "duration_ogg": 83.47834467120181,
+      "audio_duration_error_ms": 0.00867,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 434783,
+          "bpm": 137.99987580011177
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 4,
+          "denominator": 4,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 23040,
+          "name": "B",
+          "bar_1based": 13.0
+        },
+        {
+          "tick": 46080,
+          "name": "A prima",
+          "bar_1based": 25.0
+        },
+        {
+          "tick": 69120,
+          "name": "Puente y retorno",
+          "bar_1based": 37.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Jefe · El despertar de la falla",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            48
+          ],
+          "notes": 136,
+          "first_tick": 0,
+          "last_tick": 90217,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 119,
+          "off_sixteenth_grid_pct": 87.5
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            60
+          ],
+          "notes": 384,
+          "first_tick": 0,
+          "last_tick": 91920,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            40
+          ],
+          "notes": 59,
+          "first_tick": 23040,
+          "last_tick": 91046,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 55,
+          "off_sixteenth_grid_pct": 93.22
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            33
+          ],
+          "notes": 96,
+          "first_tick": 0,
+          "last_tick": 91200,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            48
+          ],
+          "notes": 96,
+          "first_tick": 0,
+          "last_tick": 90240,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 594,
+          "first_tick": 0,
+          "last_tick": 91920,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        }
+      ],
+      "clock_max_error_seconds": 3.552713678800501e-13,
+      "sample_clock_max_error_frames": 0.4994999999180436,
+      "melody_rhythm_scale": 1.3279999999999998,
+      "lead_off_grid_pct": 87.5,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 48,
+          "off_grid": 42,
+          "off_pct": 87.5
+        },
+        {
+          "section": "B",
+          "notes": 57,
+          "off_grid": 51,
+          "off_pct": 89.47
+        },
+        {
+          "section": "A prima",
+          "notes": 60,
+          "off_grid": 54,
+          "off_pct": 90.0
+        },
+        {
+          "section": "Puente",
+          "notes": 30,
+          "off_grid": 27,
+          "off_pct": 90.0
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 0.6645833333333333,
+          "seconds": 0.2889,
+          "nearest_eighth": 0.5,
+          "error_to_eighth_beats": 0.1646
+        },
+        {
+          "beat": 1.3270833333333334,
+          "seconds": 0.577,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.1729
+        },
+        {
+          "beat": 1.9916666666666667,
+          "seconds": 0.8659,
+          "nearest_eighth": 2.0,
+          "error_to_eighth_beats": 0.0083
+        },
+        {
+          "beat": 2.65625,
+          "seconds": 1.1549,
+          "nearest_eighth": 2.5,
+          "error_to_eighth_beats": 0.1562
+        },
+        {
+          "beat": 3.9833333333333334,
+          "seconds": 1.7319,
+          "nearest_eighth": 4.0,
+          "error_to_eighth_beats": 0.0167
+        },
+        {
+          "beat": 4.647916666666666,
+          "seconds": 2.0208,
+          "nearest_eighth": 4.5,
+          "error_to_eighth_beats": 0.1479
+        },
+        {
+          "beat": 5.3125,
+          "seconds": 2.3098,
+          "nearest_eighth": 5.5,
+          "error_to_eighth_beats": 0.1875
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 6.957,
+          "note": "F",
+          "actual_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "A",
+          "seconds": 13.913,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 20.87,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "A#"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "B",
+          "seconds": 27.826,
+          "note": "A",
+          "actual_chord_notes": [
+            "C#",
+            "E",
+            "G"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 21,
+          "section": "B",
+          "seconds": 34.783,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "A#"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "A prima",
+          "seconds": 41.739,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 29,
+          "section": "A prima",
+          "seconds": 48.696,
+          "note": "F",
+          "actual_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 33,
+          "section": "A prima",
+          "seconds": 55.652,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 37,
+          "section": "Puente",
+          "seconds": 62.609,
+          "note": "F",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 41,
+          "section": "Puente",
+          "seconds": 69.565,
+          "note": "D",
+          "actual_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 45,
+          "section": "Puente",
+          "seconds": 76.522,
+          "note": "F",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 20.87,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "A#"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "B",
+          "seconds": 27.826,
+          "note": "A",
+          "actual_chord_notes": [
+            "C#",
+            "E",
+            "G"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 21,
+          "section": "B",
+          "seconds": 34.783,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "A#"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 37,
+          "section": "Puente",
+          "seconds": 62.609,
+          "note": "F",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 41,
+          "section": "Puente",
+          "seconds": 69.565,
+          "note": "D",
+          "actual_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 45,
+          "section": "Puente",
+          "seconds": 76.522,
+          "note": "F",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 20.87,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "A#"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "B",
+          "seconds": 27.826,
+          "note": "A",
+          "actual_chord_notes": [
+            "C#",
+            "E",
+            "G"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 21,
+          "section": "B",
+          "seconds": 34.783,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "G",
+            "A#"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 41,
+          "section": "Puente",
+          "seconds": 69.565,
+          "note": "D",
+          "actual_chord_notes": [
+            "C#",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "B_response_median_duration_ms": 231.884,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 20.8696,
+          "rms_dbfs": -22.382,
+          "peak": 0.40867897868156433,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 20.8696,
+          "end_seconds": 41.7392,
+          "rms_dbfs": -22.872,
+          "peak": 0.4575435519218445,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 41.7392,
+          "end_seconds": 62.6088,
+          "rms_dbfs": -22.345,
+          "peak": 0.3986550569534302,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 62.6088,
+          "end_seconds": 83.4783,
+          "rms_dbfs": -22.269,
+          "peak": 0.4061295688152313,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "76539a3d1e04e12a75d80701cb5d9ee1cafd1579ee238c5907bfd1085e6d5c93",
+      "ogg_sha256": "2de7f9f3b96732227849d2693a062d51cb5470eda60a10e28653c137d697932f"
+    },
+    {
+      "id": "battle_miasma",
+      "title": "Jefe · Cuerpo del Miasma",
+      "meter": [
+        4,
+        4
+      ],
+      "bpm_quarter": 145.9999659333413,
+      "duration_midi": 78.90412799999999,
+      "duration_ogg": 78.90412698412699,
+      "audio_duration_error_ms": -0.00102,
+      "tempo_events": [
+        {
+          "tick": 0,
+          "microseconds": 410959,
+          "bpm": 145.9999659333413
+        }
+      ],
+      "meter_events": [
+        {
+          "tick": 0,
+          "numerator": 4,
+          "denominator": 4,
+          "clocks_per_click": 24
+        }
+      ],
+      "markers": [
+        {
+          "tick": 0,
+          "name": "A",
+          "bar_1based": 1.0
+        },
+        {
+          "tick": 23040,
+          "name": "B",
+          "bar_1based": 13.0
+        },
+        {
+          "tick": 46080,
+          "name": "A prima",
+          "bar_1based": 25.0
+        },
+        {
+          "tick": 69120,
+          "name": "Puente y retorno",
+          "bar_1based": 37.0
+        }
+      ],
+      "tracks": [
+        {
+          "index": 0,
+          "name": "Jefe · Cuerpo del Miasma",
+          "programs": [],
+          "notes": 0,
+          "first_tick": null,
+          "last_tick": null,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": null
+        },
+        {
+          "index": 1,
+          "name": "Motivo principal",
+          "programs": [
+            40
+          ],
+          "notes": 136,
+          "first_tick": 0,
+          "last_tick": 89438,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 119,
+          "off_sixteenth_grid_pct": 87.5
+        },
+        {
+          "index": 2,
+          "name": "Pulso y armonia",
+          "programs": [
+            30
+          ],
+          "notes": 480,
+          "first_tick": 0,
+          "last_tick": 91920,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 3,
+          "name": "Respuesta",
+          "programs": [
+            92
+          ],
+          "notes": 59,
+          "first_tick": 23040,
+          "last_tick": 91046,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 55,
+          "off_sixteenth_grid_pct": 93.22
+        },
+        {
+          "index": 4,
+          "name": "Fundamento",
+          "programs": [
+            33
+          ],
+          "notes": 96,
+          "first_tick": 0,
+          "last_tick": 91200,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 5,
+          "name": "Sostenido",
+          "programs": [
+            89
+          ],
+          "notes": 96,
+          "first_tick": 0,
+          "last_tick": 90240,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        },
+        {
+          "index": 6,
+          "name": "Percusion",
+          "programs": [],
+          "notes": 738,
+          "first_tick": 0,
+          "last_tick": 91920,
+          "end_tick": 92160,
+          "off_sixteenth_grid_count": 0,
+          "off_sixteenth_grid_pct": 0.0
+        }
+      ],
+      "clock_max_error_seconds": 2.1316282072803006e-13,
+      "sample_clock_max_error_frames": 0.499691249569878,
+      "melody_rhythm_scale": 1.3279999999999998,
+      "lead_off_grid_pct": 87.5,
+      "section_grid": [
+        {
+          "section": "A",
+          "notes": 48,
+          "off_grid": 42,
+          "off_pct": 87.5
+        },
+        {
+          "section": "B",
+          "notes": 57,
+          "off_grid": 51,
+          "off_pct": 89.47
+        },
+        {
+          "section": "A prima",
+          "notes": 60,
+          "off_grid": 54,
+          "off_pct": 90.0
+        },
+        {
+          "section": "Puente",
+          "notes": 30,
+          "off_grid": 27,
+          "off_pct": 90.0
+        }
+      ],
+      "first_phrase_onsets": [
+        {
+          "beat": 0.0,
+          "seconds": 0.0,
+          "nearest_eighth": 0.0,
+          "error_to_eighth_beats": 0.0
+        },
+        {
+          "beat": 0.6645833333333333,
+          "seconds": 0.2731,
+          "nearest_eighth": 0.5,
+          "error_to_eighth_beats": 0.1646
+        },
+        {
+          "beat": 1.3270833333333334,
+          "seconds": 0.5454,
+          "nearest_eighth": 1.5,
+          "error_to_eighth_beats": 0.1729
+        },
+        {
+          "beat": 1.9916666666666667,
+          "seconds": 0.8185,
+          "nearest_eighth": 2.0,
+          "error_to_eighth_beats": 0.0083
+        },
+        {
+          "beat": 3.3208333333333333,
+          "seconds": 1.3647,
+          "nearest_eighth": 3.5,
+          "error_to_eighth_beats": 0.1792
+        },
+        {
+          "beat": 3.9833333333333334,
+          "seconds": 1.637,
+          "nearest_eighth": 4.0,
+          "error_to_eighth_beats": 0.0167
+        },
+        {
+          "beat": 4.647916666666666,
+          "seconds": 1.9101,
+          "nearest_eighth": 4.5,
+          "error_to_eighth_beats": 0.1479
+        },
+        {
+          "beat": 5.3125,
+          "seconds": 2.1832,
+          "nearest_eighth": 5.5,
+          "error_to_eighth_beats": 0.1875
+        }
+      ],
+      "anchors": [
+        {
+          "bar_1based": 1,
+          "section": "A",
+          "seconds": 0.0,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 5,
+          "section": "A",
+          "seconds": 6.575,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 9,
+          "section": "A",
+          "seconds": 13.151,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 19.726,
+          "note": "F",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A#"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "B",
+          "seconds": 26.301,
+          "note": "D#",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 21,
+          "section": "B",
+          "seconds": 32.877,
+          "note": "F",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A#"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 25,
+          "section": "A prima",
+          "seconds": 39.452,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 29,
+          "section": "A prima",
+          "seconds": 46.027,
+          "note": "D",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 33,
+          "section": "A prima",
+          "seconds": 52.603,
+          "note": "A",
+          "actual_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "lookup_chord_correct": true
+        },
+        {
+          "bar_1based": 37,
+          "section": "Puente",
+          "seconds": 59.178,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 41,
+          "section": "Puente",
+          "seconds": 65.753,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 45,
+          "section": "Puente",
+          "seconds": 72.329,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchor_wrong_chord_lookup": [
+        {
+          "bar_1based": 13,
+          "section": "B",
+          "seconds": 19.726,
+          "note": "F",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A#"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 17,
+          "section": "B",
+          "seconds": 26.301,
+          "note": "D#",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 21,
+          "section": "B",
+          "seconds": 32.877,
+          "note": "F",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A#"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 37,
+          "section": "Puente",
+          "seconds": 59.178,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 41,
+          "section": "Puente",
+          "seconds": 65.753,
+          "note": "A",
+          "actual_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": true,
+          "composer_anchor_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 45,
+          "section": "Puente",
+          "seconds": 72.329,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "anchors_non_chord_tone": [
+        {
+          "bar_1based": 17,
+          "section": "B",
+          "seconds": 26.301,
+          "note": "D#",
+          "actual_chord_notes": [
+            "C",
+            "F",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 37,
+          "section": "Puente",
+          "seconds": 59.178,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        },
+        {
+          "bar_1based": 45,
+          "section": "Puente",
+          "seconds": 72.329,
+          "note": "D",
+          "actual_chord_notes": [
+            "C",
+            "D#",
+            "A"
+          ],
+          "note_in_actual_chord": false,
+          "composer_anchor_chord_notes": [
+            "D",
+            "F",
+            "A"
+          ],
+          "lookup_chord_correct": false
+        }
+      ],
+      "B_response_median_duration_ms": 219.178,
+      "all_audio_sections": [
+        {
+          "section": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 19.726,
+          "rms_dbfs": -24.148,
+          "peak": 0.3970842957496643,
+          "finite": true
+        },
+        {
+          "section": 1,
+          "start_seconds": 19.726,
+          "end_seconds": 39.4521,
+          "rms_dbfs": -22.672,
+          "peak": 0.47179943323135376,
+          "finite": true
+        },
+        {
+          "section": 2,
+          "start_seconds": 39.4521,
+          "end_seconds": 59.1781,
+          "rms_dbfs": -24.07,
+          "peak": 0.3655807375907898,
+          "finite": true
+        },
+        {
+          "section": 3,
+          "start_seconds": 59.1781,
+          "end_seconds": 78.9041,
+          "rms_dbfs": -23.758,
+          "peak": 0.3962209224700928,
+          "finite": true
+        }
+      ],
+      "midi_sha256": "b98c510e36348271c575ed08ab8d3566cb12f44578502b8b21a60be97087f009",
+      "ogg_sha256": "bfc050e86b1867550474c4bdcf6512a7da8274b057b59764761c66d045ea8ca2"
+    }
+  ]
+}

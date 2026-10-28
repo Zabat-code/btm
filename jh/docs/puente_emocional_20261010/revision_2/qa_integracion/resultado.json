@@ -1,0 +1,253 @@
+{
+  "resultado": "PASS",
+  "capturas": [
+    {
+      "archivo": "troll-historia.png",
+      "fondo": "bg_bosque_gris",
+      "rects": {
+        "enemigo-0": [
+          150,
+          80,
+          339.0,
+          459.8442687988281
+        ],
+        "heroe-0": [
+          857,
+          232,
+          205.0,
+          307.5
+        ],
+        "heroe-1": [
+          1057,
+          232,
+          205.0,
+          307.5
+        ],
+        "heroe-2": [
+          657,
+          232,
+          205.0,
+          307.5
+        ]
+      },
+      "fichas": {
+        "0": false
+      },
+      "previos": [
+        0
+      ]
+    }
+  ],
+  "batallas_guion": [
+    {
+      "fondo": "bg_claro_entrenamiento",
+      "nombres": [
+        "Goblin Ratero",
+        "Goblin Ratero",
+        "Goblin Ratero"
+      ]
+    },
+    {
+      "fondo": "bg_bosque_gris",
+      "nombres": [
+        "Troll del Bosque"
+      ]
+    }
+  ],
+  "paneles": [
+    {
+      "linea": 20,
+      "escena": "previa",
+      "archivo": "puente-01-previa.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 21,
+      "escena": "previa",
+      "archivo": "puente-02-previa.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 22,
+      "escena": "previa",
+      "archivo": "puente-03-previa.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 23,
+      "escena": "previa",
+      "archivo": "puente-04-previa.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 24,
+      "escena": "previa",
+      "archivo": "puente-05-previa.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 25,
+      "escena": "previa",
+      "archivo": "puente-06-previa.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 29,
+      "escena": "hacha",
+      "archivo": "puente-07-hacha.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 30,
+      "escena": "hacha",
+      "archivo": "puente-08-hacha.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 31,
+      "escena": "hacha",
+      "archivo": "puente-09-hacha.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 35,
+      "escena": "arbol",
+      "archivo": "puente-10-arbol.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 36,
+      "escena": "arbol",
+      "archivo": "puente-11-arbol.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 37,
+      "escena": "arbol",
+      "archivo": "puente-12-arbol.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 38,
+      "escena": "arbol",
+      "archivo": "puente-13-arbol.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 42,
+      "escena": "persecucion",
+      "archivo": "puente-14-persecucion.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 43,
+      "escena": "persecucion",
+      "archivo": "puente-15-persecucion.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 47,
+      "escena": "golpe",
+      "archivo": "puente-16-golpe.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 48,
+      "escena": "golpe",
+      "archivo": "puente-17-golpe.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 49,
+      "escena": "golpe",
+      "archivo": "puente-18-golpe.png",
+      "audio": "distraccion"
+    },
+    {
+      "linea": 54,
+      "escena": "caida",
+      "archivo": "puente-19-caida.png",
+      "audio": "caida"
+    },
+    {
+      "linea": 59,
+      "escena": "manos",
+      "archivo": "puente-20-manos.png",
+      "audio": "duelo"
+    },
+    {
+      "linea": 60,
+      "escena": "manos",
+      "archivo": "puente-21-manos.png",
+      "audio": "duelo"
+    },
+    {
+      "linea": 61,
+      "escena": "manos",
+      "archivo": "puente-22-manos.png",
+      "audio": "duelo"
+    },
+    {
+      "linea": 62,
+      "escena": "manos",
+      "archivo": "puente-23-manos.png",
+      "audio": "duelo"
+    },
+    {
+      "linea": 66,
+      "escena": "duelo",
+      "archivo": "puente-24-duelo.png",
+      "audio": "duelo"
+    },
+    {
+      "linea": 67,
+      "escena": "duelo",
+      "archivo": "puente-25-duelo.png",
+      "audio": "duelo"
+    },
+    {
+      "linea": 68,
+      "escena": "duelo",
+      "archivo": "puente-26-duelo.png",
+      "audio": "duelo"
+    },
+    {
+      "linea": 69,
+      "escena": "duelo",
+      "archivo": "puente-27-duelo.png",
+      "audio": "duelo"
+    },
+    {
+      "linea": 70,
+      "escena": "duelo",
+      "archivo": "puente-28-duelo.png",
+      "audio": "duelo"
+    },
+    {
+      "linea": 71,
+      "escena": "duelo",
+      "archivo": "puente-29-duelo.png",
+      "audio": "duelo"
+    }
+  ],
+  "guardar_cargar_panel": true,
+  "orden": [
+    "previa",
+    "hacha",
+    "arbol",
+    "persecucion",
+    "golpe",
+    "caida",
+    "manos",
+    "duelo"
+  ],
+  "dorian_perdido": true,
+  "reglas": [
+    "ocho escenas, sin recuperacion del hacha",
+    "dialogos normales sin retratos superpuestos",
+    "distraccion, silencio de caida, duelo y silencio de huida",
+    "carga real en el panel del arbol",
+    "troll en Bosque Gris en el guion real"
+  ],
+  "alcance": "recorrido real hasta huida; batallas abreviadas solo en esta copia, sin prueba de balance"
+}

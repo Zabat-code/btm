@@ -1,0 +1,166 @@
+[
+  {
+    "id": "mar_guardia",
+    "contexto": "barco",
+    "reparto": [
+      "sable",
+      "elyra"
+    ],
+    "etapas": {
+      "sable": 2
+    }
+  },
+  {
+    "id": "mar_frascos",
+    "contexto": "barco",
+    "reparto": [
+      "mira",
+      "wren"
+    ]
+  },
+  {
+    "id": "aire_costa",
+    "contexto": "avion",
+    "reparto": [
+      "elyra",
+      "theron"
+    ]
+  },
+  {
+    "id": "aire_nombre",
+    "contexto": "avion",
+    "reparto": [
+      "sable",
+      "mira"
+    ],
+    "etapas": {
+      "sable": 2
+    }
+  },
+  {
+    "id": "casa_tazas",
+    "contexto": "casa_elyra",
+    "reparto": [
+      "elyra",
+      "wren"
+    ]
+  },
+  {
+    "id": "casa_regreso",
+    "contexto": "casa_elyra",
+    "reparto": [
+      "elyra",
+      "wren"
+    ],
+    "etapas": {
+      "elyra": 4
+    },
+    "previa": "casa_tazas"
+  },
+  {
+    "id": "casa_relevo",
+    "contexto": "casa_wren",
+    "reparto": [
+      "sable",
+      "wren"
+    ]
+  },
+  {
+    "id": "posada_baile",
+    "contexto": "posada",
+    "reparto": [
+      "mira",
+      "elyra"
+    ]
+  },
+  {
+    "id": "posada_mapa",
+    "contexto": "posada",
+    "reparto": [
+      "sable",
+      "dorian"
+    ],
+    "flag": "dorian_formacion_regreso"
+  },
+  {
+    "id": "refugio_mantas",
+    "contexto": "refugio_aldea",
+    "reparto": [
+      "sable",
+      "elyra"
+    ]
+  },
+  {
+    "id": "casa_silla",
+    "contexto": "casa_elyra",
+    "reparto": [
+      "elyra",
+      "theron"
+    ]
+  },
+  {
+    "id": "casa_cucharas",
+    "contexto": "casa_wren",
+    "reparto": [
+      "mira",
+      "wren",
+      "dorian"
+    ],
+    "flag": "dorian_formacion_regreso"
+  },
+  {
+    "id": "posada_pastel",
+    "contexto": "posada",
+    "reparto": [
+      "mira",
+      "sable",
+      "elyra"
+    ]
+  },
+  {
+    "id": "refugio_ronquidos",
+    "contexto": "refugio_aldea",
+    "reparto": [
+      "dorian",
+      "theron"
+    ]
+  },
+  {
+    "id": "familia_remo",
+    "contexto": "familia_sable",
+    "reparto": [
+      "sable",
+      "marek"
+    ],
+    "etapas": {
+      "sable": 4
+    }
+  },
+  {
+    "id": "madre_escucha",
+    "contexto": "familia_elyra",
+    "reparto": [
+      "elyra",
+      "alindras"
+    ],
+    "etapas": {
+      "elyra": 4
+    }
+  },
+  {
+    "id": "cena_cocineros",
+    "contexto": [
+      "casa_elyra",
+      "casa_wren",
+      "posada",
+      "refugio_aldea"
+    ],
+    "reparto": [
+      "sable",
+      "wren",
+      "dorian",
+      "theron",
+      "elyra"
+    ]
+  }
+]

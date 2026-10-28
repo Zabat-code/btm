@@ -1,0 +1,11 @@
+Revisión autorizada tras prueba, 2026-10-06. Sin banderas ni emblemas.
+Maestros sprites: game/images/sprites/prota1.png y game/images/sprites/mira_capas/base.png. Maestros revisados visualmente en lámina de auditoría; adjuntos en cada generación.
+Maestro fondos: docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png, revisado y adjunto.
+
+Sprites transparentes individuales de cuerpo entero, estilo anime pictórico idéntico a Kael/Mira: civil_archivero-v2, humano mayor con libro y túnica azul; civil_vecina-v2, mujer humana de mediana edad con delantal; civil_elfa-v2, elfa adulta joven con trenza y vestido verde; civil_artesano-v2, enano adulto joven con delantal de cuero, proporciones robustas, cabello corto. Son civiles locales sin identidad de personajes relevantes. No armas ni símbolos. Sustituyen retratos v1 de estilo realista.
+
+Fondos 16:9, acuarela anime, arquitectura clara y techos azules propios de Ciudadela; suelo despejado para NPC/UI, sin personajes ni banderas: exterior del Coliseo, entrada de gran edificio circular con arcadas; avenida comercial, calle con escaparates, toldos, panadería, telas y taller, sin texto legible.
+
+Ren: humano joven adulto, delgado, ladrón fugitivo de Ciudadela, participante antiguo de exhibiciones de Bastián. Fuente game/37_coliseo_fugitivo.rpy. En la entrada lleva vestido y peluca para ocultar identidad; en campamento retira peluca, conserva mismo cuerpo, rostro y vestido. No copiar al Forastero ni Coral. Sprite original cuerpo entero transparente; maestro acabado Kael y Mira. Sin símbolos.
+
+NPC con misiones: reservar identidades propias, no compartir caras con transeúntes. Fuentes: game/36_ciudadela_vidas_y_misiones.rpy y game/37_coliseo_fugitivo.rpy. Bastián, humano adulto animador/representante de Gorrak, abrigo ocre expresivo; Silvan, mercader humano adulto, chaleco verde, libro de cuentas y anillo; Rebeca, viuda humana mayor de marinero, pañuelo azul y falda simple; Celia, costurera refugiada humana adulta, ropa remendada y costurero; Nerea, aprendiz religiosa humana joven adulta, túnica crema y vendas; Borin, artesano enano de mediana edad, barba cobriza y herramientas; sacerdote de Ciudadela, humano mayor formal, túnica clara. Sin símbolos ni banderas, cuerpo entero transparente, referencias Kael/Mira revisadas y adjuntas.

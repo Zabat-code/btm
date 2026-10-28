@@ -1,0 +1,117 @@
+{
+  "estado": "PASS",
+  "version": "0.1.7",
+  "release_publica": true,
+  "sha256_servidor_coincide": true,
+  "rangos_inicio_final": [
+    {
+      "archivo": "Braviestale-demo-20261013-v017-android.apk",
+      "offset": 0,
+      "http": 206,
+      "bytes_comparados": 1024
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-android.apk",
+      "offset": 459636859,
+      "http": 206,
+      "bytes_comparados": 1024
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-android.apk.sha256",
+      "offset": 0,
+      "http": 206,
+      "bytes_comparados": 109
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-android.apk.sha256",
+      "offset": 0,
+      "http": 206,
+      "bytes_comparados": 109
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-linux64.tar.bz2",
+      "offset": 0,
+      "http": 206,
+      "bytes_comparados": 1024
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-linux64.tar.bz2",
+      "offset": 428094633,
+      "http": 206,
+      "bytes_comparados": 1024
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-linux64.tar.bz2.sha256",
+      "offset": 0,
+      "http": 206,
+      "bytes_comparados": 113
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-linux64.tar.bz2.sha256",
+      "offset": 0,
+      "http": 206,
+      "bytes_comparados": 113
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-web.zip",
+      "offset": 0,
+      "http": 206,
+      "bytes_comparados": 1024
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-web.zip",
+      "offset": 423777038,
+      "http": 206,
+      "bytes_comparados": 1024
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-web.zip.sha256",
+      "offset": 0,
+      "http": 206,
+      "bytes_comparados": 105
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-web.zip.sha256",
+      "offset": 0,
+      "http": 206,
+      "bytes_comparados": 105
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-win.zip",
+      "offset": 0,
+      "http": 206,
+      "bytes_comparados": 1024
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-win.zip",
+      "offset": 434655366,
+      "http": 206,
+      "bytes_comparados": 1024
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-win.zip.sha256",
+      "offset": 0,
+      "http": 206,
+      "bytes_comparados": 105
+    },
+    {
+      "archivo": "Braviestale-demo-20261013-v017-win.zip.sha256",
+      "offset": 0,
+      "http": 206,
+      "bytes_comparados": 105
+    },
+    {
+      "archivo": "LEEME.txt",
+      "offset": 0,
+      "http": 206,
+      "bytes_comparados": 1024
+    },
+    {
+      "archivo": "LEEME.txt",
+      "offset": 30,
+      "http": 206,
+      "bytes_comparados": 1024
+    }
+  ],
+  "limite": "No se redescargaron completos los cuatro paquetes: digest de servidor y bytes iniciales/finales comparados."
+}

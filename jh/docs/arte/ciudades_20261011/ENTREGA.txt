@@ -1,0 +1,12 @@
+Entrega de BG para revisión, 11 de octubre de 2026.
+
+109 ubicaciones: 90 nodos existentes y 19 propuestos.
+109 fondos de día/interiores y 33 variantes nocturnas: 142 imágenes vigentes.
+8 versiones anteriores conservadas; originales de generación conservados.
+Verificación: archivos, tamaños, SHA-256 y enlaces de galería correctos.
+Galería: /home/gerardo/Desktop/Braviestale-BG-revision/index.html
+
+Entrega de arte para revisión; integración pendiente.
+Extenia requiere revisar su inspiración estadounidense y materiales/suelos.
+Quazelia debe ser futurista; Slevferia, muy mística.
+Alcance cerrado en fondos y registros de esta tanda. No continuar con otras áreas del juego.

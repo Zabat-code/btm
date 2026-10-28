@@ -1,0 +1,82 @@
+ACTUALIZACIÓN: V3 aplicada en JH el 12 octubre 2026. Integración: docs/audio_ampliacion_20261011/integracion_20261012/ENTREGA.txt. El informe de composición que sigue conserva el contexto histórico anterior a la integración.
+
+BRAVIESTALE — CORRECCIÓN MUSICAL V3 — 12 octubre 2026 UTC
+14 canciones completas, para revisión, sin integración al juego.
+
+CAUSA REAL DE V1
+No había deriva del reloj MIDI. Las melodías se estiraban/comprimían por porcentajes de frase, mientras el acompañamiento seguía su cuadrícula. Además, 51 de 120 comienzos de frase consultaban una armonía diferente de la que sonaba; 28 notas ancla quedaban fuera del acorde real.
+Respuestas colocadas en porcentajes arbitrarios y pads de ataque lento con notas breves contribuían a la sensación de instrumentos extraviados. El OGG de Secta perdía 1472 muestras al decodificar; es una discontinuidad distinta del problema compositivo. El diagnóstico previo conserva todos los datos.
+
+QUÉ CAMBIÓ
+V2: reescritura de las 14 partituras. Un tempo y un plan armónico por canción alimentan TODAS las voces. Células rítmicas explícitas, sin escalado de duración; ataques en cuadrícula de corcheas/semicorcheas. Articulación separada del pulso.
+6/8 tiene apoyo 3+3; 3/4 tiene apoyo de vals; 5/4 tiene apoyo 3+2. Entradas de segunda voz por frases de cuatro compases y cambios en límites de compás. Los timbres lentos sólo sostienen; melodías y respuestas usan ataques definidos.
+Entre cinco y nueve secciones: presentación, respuesta, contraste menos denso, variaciones, desarrollo/segundo timbre cuando corresponde, retorno y enlace. No se ha concatenado o repetido un clip para rellenar cuatro minutos. Las recapitulaciones y algunas repeticiones internas son deliberadas; no se promete ausencia total de repetición musical.
+V3: al revisar el cierre se detectó que doce melodías resolvían con un salto de registro de 10/11 semitonos. Se baja la última nota de esas doce una octava. Ahora las catorce resuelven por 1/2 semitonos; Secta y Miasma ya tenían vecina frigia correcta. Todo el resto del material y las velocidades se conserva idéntico a V2.
+Mezcla: ganancia constante, sin normalización dinámica durante la canción. Cola y reverberación periódicas para el bucle. Máster FLAC24 y OGG Vorbis Q5 estéreo, 44,1 kHz. Se eliminó el recorte temporal del encoder que coincidía con la pérdida de muestras de V1; no se atribuye la causa interna del codec sin evidencia.
+
+IDENTIDAD Y FUENTES
+Slevferia es el hogar élfico canónico según docs/arte/BRAVIESTALE_IDENTIDAD_VISUAL_REGIONAL_v1.md y la wiki de regiones. No se halló una región llamada «Ocelfo»: la asociación es una inferencia de transcripción pendiente de confirmación, no canon nuevo.
+El Prelude de Final Fantasy I es la referencia conceptual indicada por el autor: textura de arpa/arpegios, no copia de melodía, armonía ni grabación. No se descargó ni usó una grabación ajena.
+Extenia: nombre confirmado; jazz clásico contenido con piano, clarinete, contrabajo y trompeta apagada, pulso recto/riguroso. No se inventa un período histórico concreto.
+Islas: tools/historias_ciudades/nombres_regionales.json documenta ROV=España, WYN=Francia y BAL=Europa costera/tradición ibérica. Es un perfil de nombres, NO una confirmación completa de la geografía cultural. Se usan como indicios: guitarra española en Rovena, acordeón/vals en Wyndmere y guitarras costeras ibéricas en Ballenar. El país preciso de Ballenar sigue sin estar documentado; no se asigna uno por suposición.
+Las progresiones y motivos están escritos por canción. Sólo Continente Olvidado incluye una breve transformación de dos compases del motivo propio Hogar; no se reutiliza constantemente la progresión principal del juego.
+La investigación externa con Brave no pudo completarse: la navegación de búsqueda fue rechazada por la política del navegador. No se eludió ese rechazo; la composición usa las fuentes locales y las referencias del autor.
+
+DURACIONES / FORMA / PULSO
+Ballenar · Mercado de las mareas: 3:55 (234.783 s); 120 compases; 6/8; negra=92.
+  Presentación → Respuesta → Variación A → Contraste → Variación B → Desarrollo → Retorno → Enlace al inicio
+Rovena · Caleta resguardada: 4:07 (246.857 s); 96 compases; 3/4; negra=70.
+  Presentación → Respuesta → Variación A → Contraste → Variación B → Enlace al inicio
+Wyndmere · Rumbos abiertos: 3:51 (231.428 s); 144 compases; 3/4; negra=112.
+  Presentación → Respuesta → Variación A → Contraste → Variación B → Desarrollo → Segundo timbre → Retorno → Enlace al inicio
+Lumensia · Jardines del viento: 4:06 (246.316 s); 104 compases; 3/4; negra=76.
+  Presentación → Respuesta → Contraste → Variación A → Desarrollo → Retorno → Enlace al inicio
+Slevferia · Entre dos mundos: 4:00 (240.000 s); 88 compases; 6/8; negra=66.
+  Presentación → Respuesta → Contraste → Variación A → Retorno → Enlace al inicio
+Extenia · Orden de bronce: 4:00 (240.000 s); 96 compases; 4/4; negra=96.
+  Presentación → Respuesta → Contraste → Variación A → Segundo timbre → Enlace al inicio
+Quazelia · Circuitos vivos: 3:55 (234.667 s); 88 compases; 4/4; negra=90.
+  Presentación → Respuesta → Contraste → Variación A → Retorno → Enlace al inicio
+Viaje · Horizonte de sal: 3:54 (234.000 s); 104 compases; 6/8; negra=80.
+  Presentación → Respuesta → Variación A → Contraste → Variación B → Retorno → Enlace al inicio
+Vuelo · Por encima de las nubes: 4:00 (240.000 s); 88 compases; 4/4; negra=88.
+  Presentación → Respuesta → Contraste → Variación A → Retorno → Enlace al inicio
+Subsuelo · La roca escucha: 3:45 (225.000 s); 48 compases; 5/4; negra=64.
+  Presentación → Respuesta → Contraste → Variación A → Retorno → Enlace al inicio
+Secta · Bajo la puerta: 4:00 (240.000 s); 72 compases; 4/4; negra=72.
+  Presentación → Respuesta → Contraste → Retorno → Enlace al inicio
+Continente Olvidado · Lo que quedó: 3:43 (223.448 s); 72 compases; 3/4; negra=58.
+  Presentación → Respuesta → Contraste → Retorno → Enlace al inicio
+Jefe · El despertar de la falla: 3:57 (236.522 s); 136 compases; 4/4; negra=138.
+  Presentación → Respuesta → Variación A → Contraste → Variación B → Desarrollo → Segundo timbre → Retorno → Enlace al inicio
+Jefe · Cuerpo del Miasma: 3:57 (236.712 s); 144 compases; 4/4; negra=146.
+  Presentación → Respuesta → Variación A → Contraste → Variación B → Desarrollo → Segundo timbre → Retorno → Enlace al inicio
+
+Total: 55.16 minutos; rango 3:43–4:07.
+
+VERIFICACIÓN COMPLETA Y LÍMITES
+Se recorren las 14 partituras de principio a fin: 1400 compases, 23898 ataques MIDI y 3181 anclajes melódicos. Un único tempo, compás y reloj; todas las pistas terminan en el mismo tick; 0 ataques fuera de cuadrícula y 0 diferencias de acorde en los eventos estructurales auditados.
+Se revisan tonalidad de anclajes, células rítmicas, entradas de voces, agrupación del bajo, secciones y cadencias. Las notas de paso melódicas no tienen que pertenecer al acorde; no se confunde consonancia de todos los sonidos con coherencia armónica.
+Se decodifican y comprueban los 55.16 minutos completos, además de todos los bloques de sección: muestras finitas, niveles, ausencia de huecos añadidos y número EXACTO de frames esperado. Se vuelve a leer el OGG final antes de publicar. Picos y LUFS constan por canción en RENDERES_V3.json.
+La unión se verifica tanto musicalmente (acorde final, tónica inicial, resolución por grado conjunto) como en el PCM (salto entre muestras comparado con diferencias naturales). El visor ofrece catorce muestras de dos compases finales unidos a dos iniciales sin fundido para escucharla.
+Prueba del reproductor en Brave: el servidor general 8765 ignoraba Range (respondía 200), causando duración estimada incorrecta y salto fallido. El acceso a un servidor nuevo en 8768 fue rechazado por la política del navegador; ese servidor se detuvo y no se usa. Se conserva el origen autorizado 8765: el visor descarga COMPLETA sólo la canción elegida a un Blob local antes de activar controles y saltos. No se modifica el servidor de mapas ni se elude el rechazo del puerto nuevo.
+Esto es revisión de partitura completa y análisis del audio completo, no una afirmación de escucha humana de cada minuto. La valoración artística por el autor y la escucha/prueba dentro de RenPy quedan pendientes. Un archivo técnicamente correcto no certifica por sí solo que el arreglo le guste al autor.
+
+CONSERVACIÓN / ALCANCE
+117 archivos previos y respaldos comprobados mediante SHA-256: V1 intacta, V2 intacta, 28 SFX y 6 ambientes intactos. No se borró ninguna versión.
+81 de 81 audios preexistentes coinciden con la auditoría previa. Diferencias concurrentes: ninguna.
+V1 conserva nombres y rutas originales *-v1. V2 queda en music/v2, y V3 en music/v3. Partituras, másteres, renderes y generadores se conservan por versión. Los catálogos V1 históricos quedan explícitamente marcados en ESTADO_VERSIONES.json; MANIFIESTO.json y el reproductor apuntan a V3 e incluyen historial.
+Un solo worker, nice 19 y afinidad a un núcleo; FFmpeg hereda la prioridad. No se modificaron scripts de combate, escenas, mapas ni registro de música para integrar estas maquetas. No se reconstruyeron demos.
+
+ARCHIVOS DE REFERENCIA
+tools/audio_ampliacion_20261011/v3/{plan,compose,verify,render,publish}.py. player_server.py conserva la propuesta descartada; no se necesita ni se ejecuta.
+docs/audio_ampliacion_20261011/v3/{CATALOGO_V3,RENDERES_V3,VERIFICACION_FINAL,CONSERVACION_VERSIONES,COMPARACION_AUDIO_PREEXISTENTE}.json
+docs/audio_ampliacion_20261011/ESTADO_VERSIONES.json
+Reproductor: http://127.0.0.1:8765/audio-revision-20261011/
+Banco de instrumentos: FluidR3 GM. Licencia: game/docs_audio/FLUIDR3_GM_CREDITOS_LICENCIA.txt.
+Los previews de unión son material de revisión, no nuevos temas del juego.
+
+COMPROBACIÓN FINAL DEL VISOR
+90 enlaces de audio/historial comprobados (14 canciones × 3 versiones, 14 muestras de unión y 34 efectos/ambientes). En Brave real: versiones V1/V2/V3 cargan; búsqueda de sección funciona; bucle vuelve al inicio; Detener todo funciona; consola sin errores. La ficha actualiza título, descripción, duración, compás y número de compases al cambiar de versión.
+Evidencia: v3/VERIFICACION_BRAVE.json, v3/VERIFICACION_ENLACES_REPRODUCTOR.json y v3/REPRODUCTOR_V3.png.
+El navegador incluye unos 2,9 ms de preroll Vorbis al indicar duración, frente al PCM decodificado. La estimación errónea anterior (~30 segundos menos) quedó corregida al cargar el archivo completo seleccionado.

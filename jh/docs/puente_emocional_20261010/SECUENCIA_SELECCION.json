@@ -1,0 +1,47 @@
+[
+  {
+    "id": "previa",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-8c9e3c7e-44c7-44ec-b7b2-493725e50262.png",
+    "destino": "game/images/escenas/puente/puente-previa-v1.png"
+  },
+  {
+    "id": "0_hacha",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-cb3b0566-89ba-44e5-8c52-56d19e4e663b.png",
+    "destino": "game/images/escenas/puente/puente-0_hacha-v1.png"
+  },
+  {
+    "id": "1_arbol",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ea4e5344-ee49-4232-9381-40be4651c703.png",
+    "destino": "game/images/escenas/puente/puente-1_arbol-v2.png"
+  },
+  {
+    "id": "1_5_recupera",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-dc432243-56c0-4641-a437-578de5994155.png",
+    "destino": "game/images/escenas/puente/puente-1_5_recupera-v1.png"
+  },
+  {
+    "id": "2_persecucion",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-161ecbc7-98ff-40bd-a8c2-4c8f451e8153.png",
+    "destino": "game/images/escenas/puente/puente-2_persecucion-v1.png"
+  },
+  {
+    "id": "3_golpe",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-4ee371be-ea9a-48d8-884a-1dd49ab578e4.png",
+    "destino": "game/images/escenas/puente/puente-3_golpe-v1.png"
+  },
+  {
+    "id": "4_caida",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-fa91d285-b2c2-40d9-a27b-e22f4da4a9c4.png",
+    "destino": "game/images/escenas/puente/puente-4_caida-v1.png"
+  },
+  {
+    "id": "4_5_manos",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-6d7291ed-fd3e-47f9-8bee-e0730218eb66.png",
+    "destino": "game/images/escenas/puente/puente-4_5_manos-v1.png"
+  },
+  {
+    "id": "5_duelo",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-49784b07-ec86-4608-9f29-70a2d45abe08.png",
+    "destino": "game/images/escenas/puente/puente-5_duelo-v1.png"
+  }
+]

@@ -1,0 +1,51 @@
+# Ajustes autorizados por Gerardo: Gorrak II y escoltas de Destigio.
+# Probabilidad por impacto dañino, físico o mágico. Crítico: daño x1.5.
+init 980 python:
+    _jefes_dano_magico_base = dano_magico
+    def dano_magico(actor, objetivo, poder, elemento=None, no_elemental=False):
+        dano, absorbido = _jefes_dano_magico_base(actor, objetivo, poder, elemento, no_elemental)
+        reduccion = getattr(objetivo, "reduccion_magica_jefes", 0.0)
+        if dano > 0 and reduccion:
+            dano = max(1, int(dano * (1.0 - reduccion)))
+        return dano, absorbido
+
+    _jefes_recibir_dano_base = Combatiente.recibir_dano
+    def jefes_recibir_dano(self, dano, atacante=None):
+        probabilidad = getattr(atacante, "prob_critico_jefes", 0.0)
+        if dano > 0 and probabilidad and renpy.random.random() < probabilidad:
+            dano = max(1, int(dano * 1.5))
+            self.impacto_critico = True
+        return _jefes_recibir_dano_base(self, dano, atacante)
+    Combatiente.recibir_dano = jefes_recibir_dano
+
+# Misma configuración en encuentros originales y escoltas, una sola aplicación.
+init 992 python:
+    def reforzar_animal_asalto(e):
+        if not getattr(e, "animal_asalto_reforzado", False):
+            e.hp_max *= 2
+            e.hp = e.hp_max
+            e.prob_critico_jefes = .50
+            e.animal_asalto_reforzado = True
+        return e
+
+    _feroz_crear_base = crear_enemigo
+    def crear_enemigo(nombre,hp,mp,atk,df,agi,elemento,arma,es_jefe=False,img=None):
+        e = _feroz_crear_base(nombre,hp,mp,atk,df,agi,elemento,arma,es_jefe,img)
+        if not e.es_jefe:
+            e.agi = max(1, int(e.agi * 1.40))
+            e.prob_critico_jefes = .25
+        return e
+
+    _feroz_db_base = crear_enemigo_db
+    def crear_enemigo_db(eid,nivel_objetivo=None):
+        e = _feroz_db_base(eid,nivel_objetivo)
+        if eid in ("lince_cristal","cuervo_montanes","asalto_sabueso","asalto_coloso","asalto_grifo","asalto_grifo_avanzada"):
+            reforzar_animal_asalto(e)
+        return e
+
+    _feroz_guardian_base = asalto_guardian
+    def asalto_guardian(nodo):
+        e = _feroz_guardian_base(nodo)
+        if nodo in ("taberna_marta","barrio_refugiados","coliseo","muralla"):
+            reforzar_animal_asalto(e)
+        return e

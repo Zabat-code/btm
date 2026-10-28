@@ -1,0 +1,58 @@
+init 999 python:
+    import json as iq_json
+    from pathlib import Path as iq_Path
+    IQ_DIR=iq_Path('/home/gerardo/Desktop/btm/jh/docs/iconos_estados_20261012')
+    config.label_overrides['start']='iq_start'
+    config.label_overrides['_main_menu']='iq_menu'
+    config.save_directory='jh-iconos-aislado-20261012'
+    def iq_setup():
+        store.nivel=65;store.player_name='Kael';store.player_don='fuego';store.party_activa=['wren','mira']
+        store.flags={};store.recursos_party={};store.caidos={};store.estados_party={};store.armas_equipo={};store.armas_objetos_equipo={}
+        store.combate_actual=None;store.current_node='templo';store.gameshark_one_hit=False;store.gameshark_god_mode=False
+        enemigos=[crear_enemigo('Prueba '+str(i),1000,100,15,20,10,'tierra','impacto',False,'ritual_espiritu_tierra') for i in range(3)]
+        b=preparar_batalla(enemigos)
+        for h in b.heroes+b.enemies:
+            h.pose_arte=None;h.reaccion_inicio=-100
+        for h in b.heroes:h.estados={'escudo':3,'coraza':3,'prisa':3,'veneno':3,'silencio':3,'vulnerable':3}
+        for e in b.enemies:e.estados={'quemadura':3,'mojado':3,'frio':3,'pesado':3,'ceguera':3,'fuerza':3}
+        return b
+screen iq_wait():
+    timer .3 action Return()
+label iq_menu:
+    return
+label iq_start:
+    $ b=iq_setup()
+    python:
+        assert set(ICONOS_ESTADOS)==set(ESTADOS), 'Faltan iconos de estados'
+        assert len(ICONOS_ESTADOS)==38
+        assert not iconos_estados_ocultos(b)
+        assert len(iconos_estados_actor(b.heroes[0]))==6
+        b.heroes[0].estados.pop('veneno')
+        assert 'veneno' not in iconos_estados_actor(b.heroes[0])
+        b.heroes[0].estados['veneno']=3
+        b.enemies[0].vivo=False
+        assert not iconos_estados_actor(b.enemies[0])
+        b.enemies[0].vivo=True
+        assert iconos_estados_actor(b.enemies[0])
+    show screen battle_hud
+    show screen ritual_ritmo
+    call screen iq_wait
+    $ renpy.screenshot(str(IQ_DIR/'BATALLA.png'))
+    $ ritual_actor_activo=b.heroes[0]
+    $ assert iconos_estados_ocultos(b)
+    call screen iq_wait
+    $ renpy.screenshot(str(IQ_DIR/'ANIMACION_OCULTOS.png'))
+    $ ritual_actor_activo=None
+    python:
+        for h in b.heroes+b.enemies:h.estados={}
+        assert not iconos_estados_actor(b.heroes[0])
+        b.heroes[0].pose_arte='ataque'
+        assert iconos_estados_ocultos(b)
+        b.heroes[0].pose_arte=None
+        assert not iconos_estados_ocultos(b)
+        b.enemies[0].reaccion_inicio=renpy.display.core.get_time()
+        assert iconos_estados_ocultos(b)
+        b.enemies[0].reaccion_inicio=-100
+        assert not iconos_estados_ocultos(b)
+        (IQ_DIR/'RESULTADO.json').write_text(iq_json.dumps({'estado':'PASS','iconos':38,'cobertura':['Todos los estados registrados','Seis simultáneos por actor','Aliados y enemigos','Retirada inmediata y estados vacíos','Caídos sin iconos','Ocultación en ritual, ataque y reacción','Capturas nativas del HUD'],'nota':'Cambio visual: no modifica efectos ni duraciones.'},ensure_ascii=False,indent=2))
+    $ renpy.quit()

@@ -1,0 +1,20 @@
+DESTIGIO APLICADO A JH · 11 octubre 2026
+
+Solicitud vigente: aplicar la evolución parasitaria del autor, ajustar moderadamente la prueba de Sombra y mencionar el diario de Ysolda en el laboratorio.
+
+Aplicación:
+- Aldenbrock: el forastero disfruta encontrar variables nuevas. Presenta investigación, preguntas y comprobación de combate con cortesía aprendida. Anuncia la pelea antes de aceptar el encargo; se elimina la promesa contradictoria de que solo entregar el libro bastaba.
+- Tres dilemas: experimentar para salvarse, alimentarse de humanos y disponer de una criatura creada. Cada respuesta recibe una reacción distinta. Su consideración especial por la criatura consciente expone su propio interés; no constituye una regla ética imparcial.
+- Combate de prueba: observa intentos y reacciones, no exige odio ni disfruta humillando. Transmisión: Sombra es un Don, no una moral. Conservados menús, tres valores de respuesta, desaprobaciones, tinte, robo nocturno, cinco turnos, derrota, huida, Don y recursos.
+- Ciudadela: reconoce a Kael si eligió Sombra; revisa a Sable como resultado que había descartado; reconoce la tolerancia de Ysolda a Holy como oportunidad de investigación. Conservados vínculo, debilidad, batallas, rescates y secuestro.
+- Extenia: registros muestran adaptación en el minero, envejecimiento acelerado, acceso a prisioneros del científico real y dos cuerpos perdidos por el Miasma. Objetivo: recuperar potencia y eliminar límites del huésped. No se fija la cronología de la visita aldeana frente al científico del reino.
+- Diario personal de Ysolda en otro cajón: casa de acogida, gran familia, versos y deseo de cantar una noche en el teatro, pequeña broma sobre apuestas. El grupo lo guarda aparte y lo anota en el diario de campaña. Es pertenencia encontrada, no nueva cura ni misión. Textos originales nuevos para revisión del autor; no son citas de material antiguo.
+- El libro antiguo sobre el alma sigue siendo otro objeto: solo aparece en el laboratorio si realmente se entregó al forastero. Ninguna ruta diferente queda acusada del robo.
+- Final: preocupación al acelerarse la degradación y búsqueda desesperada de otro cuerpo en el último instante. Tres fases, fusión forzada, Holy de Ysolda, destrucción definitiva de Destigio y despedida/muerte de Ysolda conservadas.
+
+Compatibilidad y alcance:
+Solo seis scripts activos de JH; no se reactivan desenlaces heredados ni se añade afinidad, posesión simultánea, transferencia automática de recuerdos, culto o redención. El flag nuevo ysolda_diario_laboratorio_visto usa flags existente sin exigir migración. Guardadas que ya superaron el laboratorio conservan su etapa; no se obliga a repetir la escena ni sus recompensas para mostrarles el diario retrospectivamente. No se tocaron demos, recursos artísticos, editor de mapas ni partida del autor.
+
+Respaldo: antes/ conserva los seis scripts y la documentación previa. MANIFIESTO_ANTES.json registra SHA-256. Fuente narrativa: docs/destigio_referencias_20261011/EVOLUCION_AUTOR.txt, junto al canon previo de cosmología y final.
+
+Verificación: véase VERIFICACION.json y evidencia de QA. Los combates finales se abrevian solo en la copia de prueba; no se afirma prueba nueva de balance.

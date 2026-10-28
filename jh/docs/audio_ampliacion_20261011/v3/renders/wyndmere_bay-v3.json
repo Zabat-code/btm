@@ -1,0 +1,240 @@
+{
+  "id": "wyndmere_bay",
+  "title": "Wyndmere · Rumbos abiertos",
+  "version": 3,
+  "seconds": 231.42845804988661,
+  "file": "game/audio/ampliacion_20261011/music/v3/wyndmere_bay-v3.ogg",
+  "sha256": "25c795c678290352f7f0c6a852c61f5e80cdcd4a56c267c46a2e7860645dff7e",
+  "master": "docs/audio_ampliacion_20261011/v3/masters/wyndmere_bay-v3.flac",
+  "master_sha256": "551f9223e2bd6de391b08b63d7d7a54620d37b47be92796406120867d7e88b90",
+  "midi": "docs/audio_ampliacion_20261011/v3/midi/wyndmere_bay-v3.mid",
+  "midi_sha256": "91745452aba396d20c9e6d7f732c7d7a2dc86107517404145ca2abc9f7170469",
+  "gain_db": 29.97,
+  "loudness": {
+    "input_i": "-19.98",
+    "input_tp": "-7.16",
+    "input_lra": "3.50",
+    "input_thresh": "-30.05",
+    "output_i": "-19.82",
+    "output_tp": "-6.97",
+    "output_lra": "3.60",
+    "output_thresh": "-29.90",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.18"
+  },
+  "frames": 10205995,
+  "loop_master": {
+    "seam_delta": 0.0003683902323246002,
+    "natural_delta_p999": 0.01114340778440237,
+    "rms_before": 0.012538416311144829,
+    "rms_after": 0.034561704844236374,
+    "no_gap_samples": true,
+    "boundary_peak": 0.12504245340824127
+  },
+  "loop_ogg": {
+    "seam_delta": 0.0010172533802688122,
+    "natural_delta_p999": 0.011328947730362415,
+    "rms_before": 0.012475230731070042,
+    "rms_after": 0.03458414226770401,
+    "no_gap_samples": true,
+    "boundary_peak": 0.1285237818956375
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 25.714285714285715,
+      "rms_dbfs": -23.88764553415683,
+      "peak": 0.38391467928886414
+    },
+    {
+      "name": "B",
+      "start": 25.714285714285715,
+      "end": 51.42857142857143,
+      "rms_dbfs": -23.18665263214711,
+      "peak": 0.3600577116012573
+    },
+    {
+      "name": "Avar",
+      "start": 51.42857142857143,
+      "end": 77.14285714285714,
+      "rms_dbfs": -22.24585322877028,
+      "peak": 0.43323343992233276
+    },
+    {
+      "name": "C",
+      "start": 77.14285714285714,
+      "end": 102.85714285714286,
+      "rms_dbfs": -26.995707128913843,
+      "peak": 0.3041423559188843
+    },
+    {
+      "name": "Bvar",
+      "start": 102.85714285714286,
+      "end": 128.57142857142858,
+      "rms_dbfs": -21.96290650405964,
+      "peak": 0.4269710183143616
+    },
+    {
+      "name": "D",
+      "start": 128.57142857142858,
+      "end": 154.28571428571428,
+      "rms_dbfs": -23.98721337980878,
+      "peak": 0.3939935266971588
+    },
+    {
+      "name": "Solo",
+      "start": 154.28571428571428,
+      "end": 180.0,
+      "rms_dbfs": -22.102849774504065,
+      "peak": 0.4204411208629608
+    },
+    {
+      "name": "Return",
+      "start": 180.0,
+      "end": 205.71428571428572,
+      "rms_dbfs": -22.511520493355746,
+      "peak": 0.4375324845314026
+    },
+    {
+      "name": "Link",
+      "start": 205.71428571428572,
+      "end": 231.42857142857142,
+      "rms_dbfs": -23.758924532306125,
+      "peak": 0.38521480560302734
+    }
+  ],
+  "musical_score": {
+    "id": "wyndmere_bay",
+    "result": "PASS musical de partitura completa",
+    "bars": 144,
+    "seconds": 231.428448,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 207360
+      },
+      {
+        "track": 1,
+        "notes": 345,
+        "first_tick": 0,
+        "end_tick": 207360
+      },
+      {
+        "track": 2,
+        "notes": 816,
+        "first_tick": 0,
+        "end_tick": 207360
+      },
+      {
+        "track": 3,
+        "notes": 90,
+        "first_tick": 28800,
+        "end_tick": 207360
+      },
+      {
+        "track": 4,
+        "notes": 272,
+        "first_tick": 0,
+        "end_tick": 207360
+      },
+      {
+        "track": 5,
+        "notes": 192,
+        "first_tick": 0,
+        "end_tick": 207360
+      },
+      {
+        "track": 6,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 207360
+      }
+    ],
+    "notes": 1715,
+    "anchors_checked": 334,
+    "harmonic_events_checked": 1614,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 16,
+        "notes": 196,
+        "signature": "4d413fcd454212572512f810c2c38917e4cd85288707aeb5b10baae81f6802a0"
+      },
+      {
+        "name": "B",
+        "start_bar": 17,
+        "bars": 16,
+        "notes": 196,
+        "signature": "659dc7df96a613a4511015c4f55525c4f8fcfaeee7430e361242eb4c2bd394be"
+      },
+      {
+        "name": "Avar",
+        "start_bar": 33,
+        "bars": 16,
+        "notes": 200,
+        "signature": "4daaf96e95a9db351e2ad9fe6eb1a22eca51b6093322e40856fcf319255eda8c"
+      },
+      {
+        "name": "C",
+        "start_bar": 49,
+        "bars": 16,
+        "notes": 112,
+        "signature": "7a1830f3e2cf80481672da1deb43a84b400e6d307c66178be8d4eb5aea8d7b1f"
+      },
+      {
+        "name": "Bvar",
+        "start_bar": 65,
+        "bars": 16,
+        "notes": 196,
+        "signature": "442601320fee9a40573dbf96fd5d7dd8975ab7b2036032096bcd6a48995f950b"
+      },
+      {
+        "name": "D",
+        "start_bar": 81,
+        "bars": 16,
+        "notes": 200,
+        "signature": "38194727ab5f9d583fffffd309c8d6b39536201a0764978ed58d3e71258af7a7"
+      },
+      {
+        "name": "Solo",
+        "start_bar": 97,
+        "bars": 16,
+        "notes": 196,
+        "signature": "e100dc7ac647888403cf185dd9bdeeb721139cafcdcf8026a8da6bb2b89cb9e1"
+      },
+      {
+        "name": "Return",
+        "start_bar": 113,
+        "bars": 16,
+        "notes": 216,
+        "signature": "383c854ac8240f9d9b21115a6e15fa021fe86dec8e8ab4fc92a4758daabd664a"
+      },
+      {
+        "name": "Link",
+        "start_bar": 129,
+        "bars": 16,
+        "notes": 203,
+        "signature": "74f58427cce95e3eb270a8f76bef18a277f1ccaf7b8bd7b05b3127383fa73e8a"
+      }
+    ],
+    "end_chord": [
+      4,
+      7,
+      11
+    ],
+    "start_chord": [
+      0,
+      4,
+      9
+    ],
+    "loop_last_melody": 67,
+    "loop_first_melody": 69
+  },
+  "culture": "Fuente: perfil de nombres WYN=Francia. Toque de musette/acordeón y vals 3/4 ágil, sin citar melodías ajenas ni atribuir una ciudad francesa concreta.",
+  "status": "corregida para revisión; sin integrar"
+}

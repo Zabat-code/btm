@@ -1,0 +1,240 @@
+{
+  "id": "battle_dragon",
+  "title": "Jefe · El despertar de la falla",
+  "version": 2,
+  "seconds": 236.5219501133787,
+  "file": "game/audio/ampliacion_20261011/music/v2/battle_dragon-v2.ogg",
+  "sha256": "cb7d23b1be7142939ca2d5bef49977d893f11b257a46120e96ba0f4e340dfe40",
+  "master": "docs/audio_ampliacion_20261011/v2/masters/battle_dragon-v2.flac",
+  "master_sha256": "eef8e2c50112d324d63983236603a17318233c0b5ae47ca147efa29c0d511fd8",
+  "midi": "docs/audio_ampliacion_20261011/v2/midi/battle_dragon-v2.mid",
+  "midi_sha256": "476c2d4436eded664365deff7725d22b50360a6137c8c0c6ddfd024e6a102117",
+  "gain_db": 24.479999999999997,
+  "loudness": {
+    "input_i": "-20.04",
+    "input_tp": "-4.63",
+    "input_lra": "2.90",
+    "input_thresh": "-30.04",
+    "output_i": "-19.89",
+    "output_tp": "-4.40",
+    "output_lra": "2.90",
+    "output_thresh": "-29.89",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.11"
+  },
+  "frames": 10430618,
+  "loop_master": {
+    "seam_delta": 0.0010510673746466637,
+    "natural_delta_p999": 0.10718560963869095,
+    "rms_before": 0.028713349252939224,
+    "rms_after": 0.11255568265914917,
+    "no_gap_samples": true,
+    "boundary_peak": 0.3255923092365265
+  },
+  "loop_ogg": {
+    "seam_delta": 0.002968231216073036,
+    "natural_delta_p999": 0.1140742376446724,
+    "rms_before": 0.028907034546136856,
+    "rms_after": 0.11262483894824982,
+    "no_gap_samples": true,
+    "boundary_peak": 0.32542499899864197
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 27.826077097505667,
+      "rms_dbfs": -22.86715197496921,
+      "peak": 0.5239866375923157
+    },
+    {
+      "name": "B",
+      "start": 27.826077097505667,
+      "end": 55.6521768707483,
+      "rms_dbfs": -23.251336494643944,
+      "peak": 0.5374074578285217
+    },
+    {
+      "name": "Avar",
+      "start": 55.6521768707483,
+      "end": 83.47825396825397,
+      "rms_dbfs": -22.270666296334326,
+      "peak": 0.5755716562271118
+    },
+    {
+      "name": "C",
+      "start": 83.47825396825397,
+      "end": 111.3043537414966,
+      "rms_dbfs": -24.830581597590434,
+      "peak": 0.49473774433135986
+    },
+    {
+      "name": "Bvar",
+      "start": 111.3043537414966,
+      "end": 139.13043083900226,
+      "rms_dbfs": -22.364981351871933,
+      "peak": 0.5729561448097229
+    },
+    {
+      "name": "D",
+      "start": 139.13043083900226,
+      "end": 166.9565306122449,
+      "rms_dbfs": -23.117642152832303,
+      "peak": 0.4887859523296356
+    },
+    {
+      "name": "Solo",
+      "start": 166.9565306122449,
+      "end": 194.78260770975058,
+      "rms_dbfs": -22.541830924910315,
+      "peak": 0.4609604477882385
+    },
+    {
+      "name": "Return",
+      "start": 194.78260770975058,
+      "end": 222.60868480725622,
+      "rms_dbfs": -21.988701662408978,
+      "peak": 0.5871008038520813
+    },
+    {
+      "name": "Link",
+      "start": 222.60868480725622,
+      "end": 236.52174603174603,
+      "rms_dbfs": -23.49939504832792,
+      "peak": 0.5014769434928894
+    }
+  ],
+  "musical_score": {
+    "id": "battle_dragon",
+    "result": "PASS musical de partitura completa",
+    "bars": 136,
+    "seconds": 236.521952,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 261120
+      },
+      {
+        "track": 1,
+        "notes": 365,
+        "first_tick": 0,
+        "end_tick": 261120
+      },
+      {
+        "track": 2,
+        "notes": 1360,
+        "first_tick": 0,
+        "end_tick": 261120
+      },
+      {
+        "track": 3,
+        "notes": 102,
+        "first_tick": 38400,
+        "end_tick": 261120
+      },
+      {
+        "track": 4,
+        "notes": 272,
+        "first_tick": 0,
+        "end_tick": 261120
+      },
+      {
+        "track": 5,
+        "notes": 176,
+        "first_tick": 0,
+        "end_tick": 261120
+      },
+      {
+        "track": 6,
+        "notes": 1674,
+        "first_tick": 0,
+        "end_tick": 261120
+      }
+    ],
+    "notes": 3949,
+    "anchors_checked": 351,
+    "harmonic_events_checked": 2159,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 16,
+        "notes": 466,
+        "signature": "5ba322bcc795425c7a49f6016c88f88e481dd1826a3a1fe765ee2f1fa8bc69c6"
+      },
+      {
+        "name": "B",
+        "start_bar": 17,
+        "bars": 16,
+        "notes": 466,
+        "signature": "c1826d054b31bbf0e90b751a09dd992df15c1622bcc44bf2450eacd21b13f3e8"
+      },
+      {
+        "name": "Avar",
+        "start_bar": 33,
+        "bars": 16,
+        "notes": 470,
+        "signature": "71118b5965314c9f62e90adf22f007d8795f677f2f85ff70a10d2d448db2a80b"
+      },
+      {
+        "name": "C",
+        "start_bar": 49,
+        "bars": 16,
+        "notes": 432,
+        "signature": "897f2c953626fdba4d698c19637aac9a215922e7584ef6eddc30ddda6e7c9cd1"
+      },
+      {
+        "name": "Bvar",
+        "start_bar": 65,
+        "bars": 16,
+        "notes": 466,
+        "signature": "1cafd03884368be78659e83a76125f713eae28cc13427b6d2c03654dc0857ce2"
+      },
+      {
+        "name": "D",
+        "start_bar": 81,
+        "bars": 16,
+        "notes": 470,
+        "signature": "5e521f551cc93909e7ca70b5a0d904d03b5003464519a9a7c87781e336e9f3bb"
+      },
+      {
+        "name": "Solo",
+        "start_bar": 97,
+        "bars": 16,
+        "notes": 466,
+        "signature": "ecdbe58d4cf4ce3db6c24536bf63cee5e7b2a4ad90c18a3fe869213b61053756"
+      },
+      {
+        "name": "Return",
+        "start_bar": 113,
+        "bars": 16,
+        "notes": 486,
+        "signature": "95e065448dd2609050e3822f96d4e1ed4321edec23b2537e42d13d70027bdcdc"
+      },
+      {
+        "name": "Link",
+        "start_bar": 129,
+        "bars": 8,
+        "notes": 227,
+        "signature": "e1d26afbb64fb907e7e9a95009ec90916686bf39341396d97a8eadbde90ca22e"
+      }
+    ],
+    "end_chord": [
+      1,
+      4,
+      9
+    ],
+    "start_chord": [
+      2,
+      5,
+      9
+    ],
+    "loop_last_melody": 73,
+    "loop_first_melody": 62
+  },
+  "culture": "Folk rock pesado de jefe, cuerdas pulsadas claras y cuerdas sostenidas; no tema de dragón dormido.",
+  "status": "corregida para revisión; sin integrar"
+}

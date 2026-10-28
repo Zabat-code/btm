@@ -1,0 +1,57 @@
+{
+  "fecha": "2026-10-09",
+  "proyecto": "/home/gerardo/Desktop/btm/jh",
+  "demos_reconstruidas": false,
+  "arcos": 42,
+  "escenas": 168,
+  "personajes_provisionales": 166,
+  "lugares_con_reparto": 81,
+  "enemigos_adicionales": 41,
+  "datos_enemigos_base_conservados": true,
+  "scripts_previos_modificados": [
+    "game/09_combate.rpy",
+    "game/69_campana_final.rpy",
+    "game/66_campana_historia.rpy",
+    "game/68_campana_arcos.rpy",
+    "game/64_campana_estado.rpy",
+    "game/65_campana_nodos.rpy",
+    "game/python-packages/campana_mundo.py",
+    "tools/generar_placeholders.py",
+    "docs/continuacion_jugable_20261008/exportar_visores.py"
+  ],
+  "qa": {
+    "recorrido_historias": "PASS · 42 arcos, dos desenlaces del trío y guardar/cargar",
+    "campana": "PASS: 1",
+    "adicional": "PASS · Tablón, charla con marcador, MP del trío y arte de Lothar humano separado"
+  },
+  "balance": [
+    {
+      "nivel": 26,
+      "casos": 12,
+      "victorias_completas": 6
+    },
+    {
+      "nivel": 33,
+      "casos": 12,
+      "victorias_completas": 12
+    },
+    {
+      "nivel": 38,
+      "casos": 12,
+      "victorias_completas": 12
+    }
+  ],
+  "huellas": {
+    "game/68_aldea_habitantes.rpy": "f74657edb9d2b1e70b2512abf8fe65458e7d81f77ae50ef872e270f9f98dda85",
+    "game/68_enemigos_postdemo.rpy": "80d9836b289c141a7efab7b4f9ca1b5d962b0cac985a3c1f1b742ed52cf49ba1",
+    "game/68_historias_ciudades.rpy": "3373a26db083666ce9c054cfa4473c3bb4046f06c5ea039204f7d66bc79109ed",
+    "game/68_trio_y_subsuelo.rpy": "d1e30190baa0e6e6291ee937588ebe96ffd4dfad311597c3df40ef7e55bd58a1",
+    "game/data/historias_postdemo.json": "a124175fd4ed51ea5c0d93dcdd610386c154d5e60c1da91de0a17f1361071f62",
+    "game/data/enemigos_postdemo.json": "47a8f2eb5aa7a1d51e2d05ff883bbb996aa51b840388500a7bfc62fe37c8b49a",
+    "game/python-packages/historias_ciudades.py": "39a54356d34fa4d90049f35b070af651e664e72f89e3b4c8dca6332aee236ef3",
+    "game/python-packages/campana_mundo.py": "9459d5dbb8dca865ee43e36dc086165c39ea816979f6c4cb6577bc7e97fa472a",
+    "game/66_campana_historia.rpy": "76c4a002a4f779a94a2e5e97d6140ce87170b26a73db0a9d41aaabd706cd7d27",
+    "game/69_campana_final.rpy": "9401fd492d63905db8aa98ab714598fda6dc053fc6f6b59b02a4f531a0cd82eb",
+    "game/68_campana_arcos.rpy": "c8b063705e967f8a42a66ad5655b1d14c46fa5cf2061b46e693336e481b6616f"
+  }
+}

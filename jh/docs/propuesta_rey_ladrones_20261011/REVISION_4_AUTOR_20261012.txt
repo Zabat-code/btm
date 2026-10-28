@@ -1,0 +1,46 @@
+REY DE LOS LADRONES · REVISIÓN 4 DEL AUTOR
+12 octubre 2026 · DIRECCIÓN DOCUMENTADA, SIN IMPLEMENTACIÓN
+Prevalece sobre las dudas de recuento y acompañante de revisión 3, y sobre la ausencia de ruta de Dorian en revisión 2. Leer en orden: revisión 4 → revisión 3 → revisión 2. El borrador original de revolución sincera permanece archivado.
+
+RECUENTO CONFIRMADO
+La finalidad es que quede UNA persona como rehén de la banda.
+Kael + dos acompañantes: uno queda retenido; Kael sale con el otro.
+Kael + tres acompañantes: uno queda retenido; Kael sale con los otros dos.
+Así, las cantidades de dos y tres se referían a ACOMPAÑANTES además de Kael. Se resuelve la pregunta anterior. No se añade condición de que el jugador tenga exactamente dos compañeros para activar toda la historia.
+
+SELECCIÓN DEL PLAN CONFIRMADA
+Si Kael sale con dos acompañantes, cuando ya están en Ciudadela se realiza un diálogo para elegir uno de los dos planes que proponen. No se ejecutan ambos, no se rescata dos veces a un mismo cautivo y no se cobran dos recompensas.
+La escena sigue casi el mismo plan individual, usando al otro personaje en una función que cualquiera podría desempeñar. Ejemplo explícito del autor: si se elige el plan de Sable, el otro queda de guardia afuera. La función de apoyo no debe exigir un Don, contactos o habilidades especiales del segundo personaje por defecto.
+La interacción ocurre al llegar a Ciudadela, antes de ejecutar el rescate. Si solo sale un compañero, se conserva su plan. Cambia quién propone y quién presta apoyo; no hay que escribir una versión distinta completa para cada pareja.
+
+DORIAN · PLAN NUEVO CONFIRMADO POR EL AUTOR
+Se dirige a la cabaña y empieza a romper cosas. Sin darse cuenta rompe la puerta secreta, descubriendo el acceso por la fuerza. Esta ruta lleva a una batalla contra CASI TODOS los ladrones y es más difícil.
+Es una vía de rescate DIRECTO del rehén del grupo, junto a las de Wren y Mira. No se sustituye por infiltración nocturna en el monasterio ni se convierte en un uso nuevo de magia para Dorian. Romper la entrada evita depender de aprender la contraseña en esta ruta.
+No se ha precisado si el rey participa en esta batalla, si es el mismo combate de jefe del final o un encuentro distinto, ni qué consecuencias tiene perderlo. No imponer dos peleas difíciles consecutivas contra la misma banda sin definirlo.
+
+CATÁLOGO DE PLANES VIGENTE
+Elyra: inspección del monasterio con guardias conocidos; Kael saca al prisionero mientras ella distrae.
+Sable: infiltración nocturna en el monasterio; segundo acompañante de guardia afuera si lo hay.
+Theron: entrada con excusa de objeto olvidado, fuego/humo y salida del prisionero entre la evacuación.
+Wren: busca directamente al rehén del grupo; disipación de la ilusión de la cabaña. Sigue pendiente resolver la clave tras revelar la puerta y la disponibilidad narrativa de esa magia.
+Mira: busca directamente al rehén del grupo; vigila la casa de noche y observa el acceso. Sigue pendiente precisar cómo descubre también su activación.
+Dorian: rescate directo; destroza accidentalmente la entrada secreta durante su acción deliberada de romper cosas y enfrenta casi toda la banda. Mayor dificultad.
+
+APOYO GENÉRICO · SUGERENCIAS DE DISEÑO, NO DETALLES YA APROBADOS
+Vigilar el exterior, avisar de un regreso o acompañar al rescatado tras salir son puestos intercambiables. Mantener pequeñas respuestas propias del segundo personaje en vez de darle un papel que lo haga parecer experto en la especialidad del primero. El autor solo concretó el guardia exterior para Sable; las otras asignaciones se definirán al escribir cada plan.
+En rescates directos con batalla, resolver primero qué participantes pueden combatir; no convertir al vigía en una tercera plaza de batalla si el sistema activo no lo admite. Retener a un personaje por esta misión no equivale a morir, caer, despedirlo o perderlo por otro arco.
+
+PENDIENTES QUE NO RESUELVE ESTE MENSAJE
+— Quién se elige como rehén: una interfaz de selección o criterio narrativo, siempre conservando uno en los dos casos confirmados.
+— Caso de Kael con cero o un acompañante, o con más de tres presentes; no inventar una composición obligatoria ni capturar todo el roster de reserva.
+— Qué comitiva se considera físicamente presente al entrar: no traer automáticamente personajes ausentes, muertos, cautivos de otra trama o Dorian en formación.
+— Vencimiento de tres días sin asalto, instante exacto del reloj y transición nocturna.
+— Fuente de la revelación del barco/golpe en rutas que no llevan al ladrón al intercambio.
+— Resolución del combate directo de Dorian y su relación con el combate opcional del intercambio.
+— Consecuencias de la huida/asalto, obtención de base y encuentros piratas según revisión 3.
+
+VALORACIÓN PROPUESTA
+La elección combina una decisión sobre el rehén con otra sobre el plan disponible. El segundo compañero tiene participación visible sin cambiar la identidad del plan. Dorian ofrece una opción impaciente y de fuerza con un coste de combate claro; describir qué intenta romper y por qué ayudará a que la entrada accidental no parezca falta de inteligencia general ni borre su desarrollo anterior.
+
+ESTADO
+Solo documentación. Ninguna modificación al party, a la cabaña, a Dorian, a otros arcos, al reloj, al asalto o a las tablas de enemigos/viajes. Esta revisión no implementa la misión ni constituye una prueba de su balance.

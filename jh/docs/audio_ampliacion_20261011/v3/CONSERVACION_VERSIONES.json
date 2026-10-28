@@ -1,0 +1,587 @@
+[
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/efectos-v1.py",
+    "sha256": "8418a9eccead5f5b971661072e2e35d3518ca1953dc3e61c369c9ad645bc6aaf",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/auditar-v1.py",
+    "sha256": "389f5b192872c995cfcfcece5f4a20495deb49bc904ebdc52fde63fdd7ad6cb1",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/entregar-v1.py",
+    "sha256": "58abfb58b40427ad4ddb92ce8213321e67577c1ee75ee4afa8978ab7ef5effb3",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/renderizar-v1.py",
+    "sha256": "d74b6c5e95e60d9b8e17fe69772e74657cdafa0f3b5cf3d525e8f0068919f722",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/componer-v1.py",
+    "sha256": "39c5ee86958df20ec5a3a010711fd0f2114651653ad273da81f0c9c678fefc26",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/diagnosticar_pulso-v1.py",
+    "sha256": "b030bb97cb991d67a8870d8a4eff773d03b1e1afa27fee4bf9dda921255fa179",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/specs-v1.py",
+    "sha256": "198bcd6078436dabfd144c4e0a1a77cf9a3d7d33c31ca611eee37b586e65a106",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/PARTITURAS.json",
+    "sha256": "a32c0f99b5efde47c2a67c51730ef48e2ae15f69c8ef836688e4395f1cfea189",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/RENDERES.json",
+    "sha256": "e5a977fffeb99ca9d86731778439b3980b1c099c19f0271afbb03f20b0336c28",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/MANIFIESTO.json",
+    "sha256": "1e889092c3a3a9ffea4ad074cc9d57ed0f0eb36ba3445c783155b5936fb83394",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/VERIFICACION.json",
+    "sha256": "ac62e801ba1c54612f554f6f6047dc5bd6da6af26206a1d662331dc1173d2864",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/ENTREGA.txt",
+    "sha256": "2fd7b2c54cdda7ebb6097d4b9f3f8180cb35de75a89694823254c6492bc2d023",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/v2/version_previa/index.html",
+    "sha256": "ce7d7ae23e1b206395a050c706d75c3f301bb6c4177c28b473aa8ba9f1fee3f3",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/ballenar_port-v1.mid",
+    "sha256": "60a61c959ac4e1bcc67f98f2402af14ab56abf42d8783c029ffc2178b2616321",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/battle_dragon-v1.mid",
+    "sha256": "76539a3d1e04e12a75d80701cb5d9ee1cafd1579ee238c5907bfd1085e6d5c93",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/battle_miasma-v1.mid",
+    "sha256": "b98c510e36348271c575ed08ab8d3566cb12f44578502b8b21a60be97087f009",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/cavern_depths-v1.mid",
+    "sha256": "53f0d176670d4d55b2b374f6eabbd0ad6b6930ac1e260ea1011996295ec7f965",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/extenia_frontier-v1.mid",
+    "sha256": "19d27cdba965fa76d91343707723795239acd5c68af23a54076302cd4333c1af",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/flight_horizon-v1.mid",
+    "sha256": "9a0b68b27cce8f196b59cd658961a328e2d551c4fc32a9df678e05f2c12f561b",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/forgotten_city-v1.mid",
+    "sha256": "aed6551f63078bbe3928c73f13c3cb11d9bc8665f1be87b1fcdd6d59057563c8",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/lumensia_wind-v1.mid",
+    "sha256": "6ca27dadb17be57adafc481b3f034e6af77c55bb496504a069c45fdba110e48b",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/quazelia_circuits-v1.mid",
+    "sha256": "2f1904ee691ba9ec8b8a98e8399ef4f8d4ae7ee2fce27f286d9cd16c7856a727",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/rovena_tide-v1.mid",
+    "sha256": "9bc592289423ec8957d796799cae41d9fb38ad6c9d5e2122cca8c98a6299e748",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/sea_voyage-v1.mid",
+    "sha256": "aad28453f4306fc4f46daa0c384106a39802443f3493c01e540ba278977c6bfb",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/secta_whispers-v1.mid",
+    "sha256": "64cbf05a3698c7ecbcba214b7d2fd1c4e42ded04ba99465ab01625a90f46910b",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/slevferia_veil-v1.mid",
+    "sha256": "d15eeb6cc6f0deb4e1bfa30b0f4b4bdb69ee8a215005123859a605c34667984a",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/docs/audio_ampliacion_20261011/midi/wyndmere_bay-v1.mid",
+    "sha256": "c0bc1f60fa866991d7f8da124146b2c22238c252ca68bbd683b09f6b03a925d7",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/ballenar_port-v1.ogg",
+    "sha256": "96ec39eabc565c9325a6279cab28f754660b802e1236ffd612c5ba1729e5b02c",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/battle_dragon-v1.ogg",
+    "sha256": "2de7f9f3b96732227849d2693a062d51cb5470eda60a10e28653c137d697932f",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/battle_miasma-v1.ogg",
+    "sha256": "bfc050e86b1867550474c4bdcf6512a7da8274b057b59764761c66d045ea8ca2",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/cavern_depths-v1.ogg",
+    "sha256": "4cd6050e7d8f6dfdc224bcd227b7d32a2ac2352b3763c227b1252adb6dda959f",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/extenia_frontier-v1.ogg",
+    "sha256": "d881810d7bc9c136b3d9c001598466431b398275f2eb75d78edd51c8c014da1f",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/flight_horizon-v1.ogg",
+    "sha256": "206db853ecfee3baead6d27aec21da76d54e11f078c1dc4e290bbb6ef32851a1",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/forgotten_city-v1.ogg",
+    "sha256": "020937e3c21b1fb4f5ab250de294df981e8337df5fcb7b7fd14cc803ef3f2dd6",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/lumensia_wind-v1.ogg",
+    "sha256": "32de22cfbf3ab9db069e1b7aa91d461d2ad0ac50de8591b97723e1994b1422f9",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/quazelia_circuits-v1.ogg",
+    "sha256": "084b91a6d65dba43241c833fefd25d0efe5cc30920db62b9bcd4e8620caca4c9",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/rovena_tide-v1.ogg",
+    "sha256": "3e7066441fcaa1f7e8ddd905b07188d4bdd7646795d8fe0a5d904c2dfe5a892c",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/sea_voyage-v1.ogg",
+    "sha256": "a3d6019a1f4ea30fedfef1c0581601acef30ef0a0a518ed5ec548831fd900cad",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/secta_whispers-v1.ogg",
+    "sha256": "7c1c3ff233a14c4a1211040dd276075168077e198b0e099d53e90f36784ec8fc",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/slevferia_veil-v1.ogg",
+    "sha256": "a3bca747e50892a26801c7b2213e872dcecff3e9a8490806120b4b11cd7c6919",
+    "result": "intacta"
+  },
+  {
+    "file": "/home/gerardo/Desktop/btm/jh/game/audio/ampliacion_20261011/music/wyndmere_bay-v1.ogg",
+    "sha256": "9fe7920332e608facd88183edc12056017557f14f2d4a8fa5a3cbb67463cc93e",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/bow_release-v1.wav",
+    "sha256": "1e8bfa771235c520c1257f34651ebf3b231c543ec658de472590737976ce3b78",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/arrow_hit-v1.wav",
+    "sha256": "2b1a5302bd287baedf60db75d74c60207fdadbd19bb4c158168f671fc0d45320",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/fist_hit-v1.wav",
+    "sha256": "10fe929876dc8a9c684d6e7b5b1b7c7c62c38860e98542db6d74bbd2455a4fc3",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/ice_cast-v1.wav",
+    "sha256": "773c4fa340e9d5f95b71644a98ee85b7301cac441c167a97fc906b57b738ca6a",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/lightning_cast-v1.wav",
+    "sha256": "9cd71d8b41d4ebfbd2ddf631f9cf9d20cceb11e24da45065d3a99c14ff926435",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/healing_water-v1.wav",
+    "sha256": "31f84ee7df6c90b2b6147cbc5eaa67d5484b0fcb3faf15f1818deb7b202a4267",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/resurrection_magic-v1.wav",
+    "sha256": "b0cf3f1ecc2017eb42f92e3cc5602434e2deea5bd0383e661ab4a8db54335fa8",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/status_poison-v1.wav",
+    "sha256": "61c1dd6aacf638841cc9d66467b8ec0068b28879059c998e7ecaac7c96a676db",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/status_confusion-v1.wav",
+    "sha256": "8717705e2cea14b12d18c256e490ec61afedf424f85b845cf7e0e490646ac851",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/status_haste-v1.wav",
+    "sha256": "b7172b889d013d24cadb6c42ff7e8852a1b555da25dd1bd02445294dec4eea3f",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/status_shield-v1.wav",
+    "sha256": "018ee5e4d4d7626f19bbf1258bab8479cbe09f9f89ff37713c32e172ee93c166",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/drain_vital-v1.wav",
+    "sha256": "d776674569e5704d2a39d6b2479c0103910d0fac7f80768b0b14ff360817142b",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/combo_link-v1.wav",
+    "sha256": "80b8118c78f543dc8778ceec18a74173839b1dde0869fddd3a20f77e737a3ff3",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/combo_impact-v1.wav",
+    "sha256": "1ef7b9e04624a4566a148030c1fe24327314fa7f6f41606b7f99a9001efa2751",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/defib_charge-v1.wav",
+    "sha256": "5c2d0447340337a0b7f85d996127acd691ddd7062e115d1f395eb3534fc55760",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/defib_discharge-v1.wav",
+    "sha256": "5a8cd3c62eacc187231f786ec63ac0405e51a65a32b3dbcd70678e67740b2450",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/injector_use-v1.wav",
+    "sha256": "854c9954faf5a8b30076d7342706393b931f0cf8438dc67ca9dbaf7fcbe326d3",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/dragon_breath-v1.wav",
+    "sha256": "72b990b0e9f9e17c05cf54f9358036879e0a5b5bec9603526f5de271c1c75047",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/dragon_roar-v1.wav",
+    "sha256": "58d259ee82cca99662eeb0af42c7baaa89de87937ce6f2c04a9f6aeeabb34a42",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/goblin_call-v1.wav",
+    "sha256": "f36074e0e4d7c171a35455f10e720f4f2c172cefae90f95aa43266f667825edf",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/bat_flutter-v1.wav",
+    "sha256": "7a74a3e040b6855a45066d8d9bb0b24ecd8bb741444355b14a1640460a163c87",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/spider_scuttle-v1.wav",
+    "sha256": "e4e008442939d88e83a0b2db610527171eb6a7a4f0afd6e3240c6c4782c9add2",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/stone_impact-v1.wav",
+    "sha256": "ad83409fd80055d2678d108fb0e14bde7bd9cf03b859791a68b4c6d9f04efeed",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/bridge_crack-v1.wav",
+    "sha256": "3ee7adddee8ec61c9e24728faa560787be01b9978486467bcbc9f24f51418d3e",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/bridge_collapse-v1.wav",
+    "sha256": "c2349eba3d38ec0cef505f00e960a8b7cd54d5ffa7938b4c823280ddd34401c7",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/aircraft_start-v1.wav",
+    "sha256": "d1f99bd3156bf7c38e3b34966bc57cd13afde51825ce88784fba68558ab07ee8",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/hatch_open-v1.wav",
+    "sha256": "e6128e2649cbcebbeb234863d700771e400592e828c9d3755888f06900ba2fd0",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/sfx/ship_rope-v1.wav",
+    "sha256": "1db5e2664bd28e079e6b4ea5d0aaa6137009f5da83c25cd491016455887f5c09",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/ambience/harbor_waves-v1.ogg",
+    "sha256": "99d625f2bb2e0cec371c31e2716ef859b3976a5ce65c2f270522475a920b7ac3",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/ambience/cavern_air-v1.ogg",
+    "sha256": "f56aa70f26c93e13e38d759ead83c1dc14d87eb7e4ac33de8ed380842d67bad8",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/ambience/mountain_wind-v1.ogg",
+    "sha256": "7dc519ffdcd7d38cc7c7fc0e536a0f979f0815b9de6daab84a5a7329bfe90dbf",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/ambience/ship_hull-v1.ogg",
+    "sha256": "5628726615090404a3175885bb934812abc0846ba2ab6abe588fbca37a0a0e34",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/ambience/aircraft_cabin-v1.ogg",
+    "sha256": "1f50c0fea7a4ff64665d0b83cc5fda1dae52986687b0e4d3dd2e8c4e8e144134",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/ambience/quazelia_hum-v1.ogg",
+    "sha256": "653068e3b2cd486ca42e1fb353e7f9bb2642ebbdf173b1b59de61f14a12d9060",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/lumensia_wind-v2.ogg",
+    "sha256": "34e6c6b637e3f08d8eeb7ba04731804113cfa88ab41147281c00a0cbd0f65e88",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/lumensia_wind-v2.mid",
+    "sha256": "8a4beb991482d69fc4bc7f543633accd509eea58bd4be8935f522b70c6b85c36",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/lumensia_wind-v2.flac",
+    "sha256": "c8681d6cbda1f13d95c0e45a8cbc56fc680c6d312e78a0bd271449a2093f6987",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/slevferia_veil-v2.ogg",
+    "sha256": "f48a75f6e83d8e93f259b757069e0170e2a8416244781da07469f726e47a8991",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/slevferia_veil-v2.mid",
+    "sha256": "caa4bc03a43aa2bfe65e9c0f09e0c1f794c3c50668b0399b0768565d8496f513",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/slevferia_veil-v2.flac",
+    "sha256": "3b106efb3ec8239b11c968fba37878c10dabf519ec245ab5143c47cd7b241007",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/extenia_frontier-v2.ogg",
+    "sha256": "599929b4643e7418cbef4ed8ea9617e9ecacf46adcc07d949a5a19ccc69468b3",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/extenia_frontier-v2.mid",
+    "sha256": "85c472f52c14127e9a24a9ffeb57eca0e3cde3257fbd520515b413eb67617be1",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/extenia_frontier-v2.flac",
+    "sha256": "0d7a93964cf54b973da0f7e42aa3775b6c93bf1798b50c461dd581baaeb7f987",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/quazelia_circuits-v2.ogg",
+    "sha256": "56f495e33c701cb49d523630da535064014e0c553c9912b140261787a0628c8a",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/quazelia_circuits-v2.mid",
+    "sha256": "a0ff4ab77071b7a0c64ac856d6920f3a4c3d6454578f39dffab8af1cfe1c35c8",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/quazelia_circuits-v2.flac",
+    "sha256": "77cde2a8e7854662da999c647344c38f6287ff25970aa9af153adb6d783005fc",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/sea_voyage-v2.ogg",
+    "sha256": "5731cf6d6b3e08fc5e7f67ae058e8a7d91fa9dca351e74be2c5306c4024047c5",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/sea_voyage-v2.mid",
+    "sha256": "039451d458926feeedfbb4170150b2aa28eb0ec2961645755bb20fa2f929dd7d",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/sea_voyage-v2.flac",
+    "sha256": "2c41eed3d52a2cc57c63f0996cdad285a8714610438295763782cc502bda4ba1",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/flight_horizon-v2.ogg",
+    "sha256": "e9a9a45e40af1be427bb4477e002a21be034ad7565a78eb49988105705866dcd",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/flight_horizon-v2.mid",
+    "sha256": "ae7cbc56156664ab927d372f80a4edbaa14b13b04ffb2b2db8a672c852d9ad90",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/flight_horizon-v2.flac",
+    "sha256": "919e7a77d0c044a3f50c46e7d12459a35e74d941c45947e5e496ff399a197fa9",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/cavern_depths-v2.ogg",
+    "sha256": "bd3c2f567efc20ee4bb476284b99bc8f9f74706cda607ccbdb991279f15aba1f",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/cavern_depths-v2.mid",
+    "sha256": "9b9937f9a5c8ccf1580fe567f14fb8ac71b7e2f3f50963bad6173699377ad9c4",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/cavern_depths-v2.flac",
+    "sha256": "e16b8cca0ce5cc38d5a3cbed5b307de2636bfd278d14960373bcb73e358c2981",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/secta_whispers-v2.ogg",
+    "sha256": "4894ba2a6e4ee70c8e0a0838ce698a8eb91bc63fbad2d091f99ec6f9dd84cd3e",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/secta_whispers-v2.mid",
+    "sha256": "9f61f0b9130dddce750de4667d5f78fc95d43301239e6026c77bb15f354a8de6",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/secta_whispers-v2.flac",
+    "sha256": "7849971599c5475ea6d02c5db91853046c9d7971fd1ee627c555d87a60d8c2e9",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/forgotten_city-v2.ogg",
+    "sha256": "974e153155abac6145807821ddfdbdb8be8747bb88e83ab74bb4db71978aa843",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/forgotten_city-v2.mid",
+    "sha256": "bf064e719985e743dfc08dd2dfe96d7381667ba552f25dd5569e9df75248b8c4",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/forgotten_city-v2.flac",
+    "sha256": "fdd8cd6b6528fca5a095fc07b75b488d95309a1ce81eae8ed1c06cc14c926316",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/battle_dragon-v2.ogg",
+    "sha256": "cb7d23b1be7142939ca2d5bef49977d893f11b257a46120e96ba0f4e340dfe40",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/battle_dragon-v2.mid",
+    "sha256": "476c2d4436eded664365deff7725d22b50360a6137c8c0c6ddfd024e6a102117",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/battle_dragon-v2.flac",
+    "sha256": "eef8e2c50112d324d63983236603a17318233c0b5ae47ca147efa29c0d511fd8",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/battle_miasma-v2.ogg",
+    "sha256": "e1b9627cbee2c3d8d46e3a34bde95161cbe77f776dbc30d3a063359d837bb113",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/battle_miasma-v2.mid",
+    "sha256": "ba49b3f336b905a58cac7d97ea706a1ad0ba87a608a84df95791462270b0bbf7",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/battle_miasma-v2.flac",
+    "sha256": "17b3e583ef072fad06b25f58edd583e3c47d762c6b0038be4b529727013dd3d1",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/ballenar_port-v2.ogg",
+    "sha256": "3f1da7bf6d8cdfa8d7ce052fe6997f80781ca3f829ef6c276d912471b8e90173",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/ballenar_port-v2.mid",
+    "sha256": "0a4190e75ffe0890b29fd617a5d29a396186f53546926c491b707c12ad373d8f",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/ballenar_port-v2.flac",
+    "sha256": "520d8371db84ed0d4fc161d5658bfb84177e910af1b4744477faaf7464ca0274",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/rovena_tide-v2.ogg",
+    "sha256": "333f92b4607887e5773886b87efc9791908dea763e4828c9d14ac69161f89ce7",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/rovena_tide-v2.mid",
+    "sha256": "f35c94bbff259ca6a52a4d594f42ecd51a206c8a7db80ae085a9824161e428c0",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/rovena_tide-v2.flac",
+    "sha256": "10801f9d93d4091d4f2b138c89392ee03886fa51883e88bd868b9381ff20fff3",
+    "result": "intacta"
+  },
+  {
+    "file": "game/audio/ampliacion_20261011/music/v2/wyndmere_bay-v2.ogg",
+    "sha256": "f55b9c933088ee9bd7380b2ec8adedeb064376030495cb0f490eb9d484aadee2",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/midi/wyndmere_bay-v2.mid",
+    "sha256": "b5eaeb28708e739b255dfdf05642b2d8cb7ff4427be53cf9bd63ae20d9207969",
+    "result": "intacta"
+  },
+  {
+    "file": "docs/audio_ampliacion_20261011/v2/masters/wyndmere_bay-v2.flac",
+    "sha256": "5e48d4e62f5d2ac24fd88db6178d9559928f0962b68d6ae2f72926f4150d8c43",
+    "result": "intacta"
+  }
+]

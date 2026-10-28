@@ -1,0 +1,48 @@
+BRAVIESTALE / JH — Desarrollo narrativo autorizado, 11 octubre 2026
+
+ESTADO
+Cambios de guion y lógica en JH. Este registro actualiza las propuestas de docs/inspiracion_narrativa_20261011; aquel inventario sigue siendo una referencia histórica, no el estado actual del juego. No se reconstruyen demos ni se modifica la partida abierta.
+
+RALF Y WREN
+La crítica anterior exageró la ausencia de autonomía de Ralf: su diálogo existente ya decía que no podía vivir únicamente para evitar el miedo de Wren. Se conserva esa frase y las referencias a su agotamiento; las acciones nuevas muestran a Wren sentarse a comer, negociar una salida, dejar que él elija el muelle y ofrecer compañía sin convertir cada visita en tratamiento.
+El pez dibujado y el pan dan continuidad a sus deseos. Ralf conserva humor y proyectos propios.
+En Extenia, la acción «Wren · Visitar al Espíritu de Luz» concede Holy a Wren, respetando su Don. Se conserva el coste elevado de 30 PM. El requisito es la visita, sin exigir nivel 56 ni vencer al espíritu. La prueba de combate elemental sigue siendo una acción independiente; visitar no registra una victoria falsa.
+Mientras Ralf vive y el arco está pendiente, esa visita bendice el collar mediante el vínculo con el de Wren. No exige traer al enfermo a Extenia. La bendición se concede una vez y no puede prepararse después de la muerte ni de un desenlace ya completado.
+Con bendición, Wren abre el vínculo con Fénix y Ralf elige volver. Recuerda a ambos padres, que le hablaron de lo que aún podía vivir. Quiere estar con Wren, pero también vivir por sus propias ganas de pescar y salir. Wren no lo convierte en responsable exclusivo de su bienestar. Los colgantes se rompen y se consume la oportunidad.
+Sin bendición, Ralf muere acompañado por Wren. Esta es una rama nueva: el guion anterior lo devolvía a la vida incondicionalmente. La visita final advierte que continuar la despedida cerrará la preparación y permite posponerla. No se mata por dejar correr el calendario.
+Ambos desenlaces completan el arco y desbloquean Fénix; no se concede más experiencia por uno de ellos. La casa y el epílogo reconocen vida o duelo. Los arcos ya completados de una partida anterior no se reescriben.
+
+DORIAN
+Oferta optativa en la plaza de Ciudadela tras recuperarse del ataque, solo si Dorian fue rescatado, vive y está disponible. El oficial lo confunde con el líder; Dorian reconoce el trabajo del grupo y recibe la propuesta por su propia participación en la barricada.
+Se propone formación para mando de división, sin convertirlo instantáneamente en comandante. Él desea probarla. Es posible conversar antes de despedirse.
+Al partir se queda en Ciudadela y sale de activos, reservas y roster de viaje. La normalización del equipo y la carga no lo devuelven durante la formación. Visitarlo en las puertas el mismo día no hace avanzar su decisión.
+En dos visitas posteriores, en días distintos, habla de lo que aprende y de extrañar a sus amigos. Decide regresar porque desea compartir el camino con Kael y Mira; conserva la aspiración de ser caballero y tareas de entrenamiento. Si Mira murió, su diálogo reconoce la pérdida.
+Regresa una vez a reserva, disponible para equiparlo. No se completa ni se sustituye su arco familiar con Héctor. Una muerte o captura posterior no se borra para forzar su regreso.
+
+MIRA
+Nuevos temas de conversación en Ciudadela y durante la campaña: quiere probar vestidos, aprender a bailar, conocer una ciudad por placer y compartir una salida con su madre. Puede tener deseos ordinarios y sentir culpa a la vez.
+Pide compañía y cercanía con humor propio; el jugador puede ofrecer el brazo, conversar o seguir su camino. No obliga a iniciar romance ni genera afinidad repetible. Ser cariñosa no sustituye su oficio, criterio o capacidad de decidir.
+El cierre con Miranda da espacio al abrazo y a lo que quieren contarse; el comienzo de romance muestra una petición de cercanía. No se cambia la curación materna ni sus recompensas.
+
+YSOLDA
+La dueña del orfanato la acogió cuando solo tenía pérdida. Quiere ofrecer esa luz a otros, tener una gran familia y abrir una casa de acogida. La cuidadora permanece sin nombre nuevo ni destino inventado.
+Canta en privado, ha practicado mucho, teme que la escuchen ensayar y desea cantar en un teatro por una noche. Admite que también quiere aplausos. Su deseo artístico tiene valor propio.
+El amigo del orfanato organizaba apuestas por cosas cotidianas para divertirlos. Lo adoptaron y nunca volvieron a verse. Apostar le recuerda a él; además, a ella le gusta competir y le molesta perder. No se atribuye su afición a la muerte del amigo ni se elimina su gusto personal.
+Estos temas están accesibles en Aldenbrock y Ciudadela. El juego de cara o cruz sigue cobrando cinco monedas y usando los resultados originales; añade el recuerdo en la primera conversación sobre apuestas.
+
+EL DUEÑO DE LA CASA DE APUESTAS
+Canon del autor: es ese amigo adoptado. Se usa el oficio como nombre visible, pendiente de que el autor le dé uno propio.
+La casa ya estaba en los bocetos de Ballenar y tiene un fondo existente. Se ofrece una visita desde el mercado; no se redibuja el mapa urbano ni se inventan conexiones incompatibles con los planos. El fondo muestra el interior y al salir se vuelve al mercado.
+Al presentarse Kael como vecino de Aldenbrock, al dueño le suena la aldea y pregunta por Ysolda. En la ruta habitual ella está desaparecida: Kael se lo dice; el dueño no conoce su ubicación ni entrega una pista inventada.
+Recuerda cómo ella negaba querer jugar, discutía las reglas al perder y celebraba durante días al ganar. Perdió una apuesta de silencio por preguntarle si estaba triste. Cantaba al recoger el patio y disimulaba dando órdenes cuando descubría un oyente. En su despedida por la adopción apostaron quién lloraría primero, pero nunca quisieron comprobar el resultado.
+Así se conserva una Ysolda de antes del sacerdocio: competitiva, afectuosa, necesitada de compañía y tímida al cantar. Los recuerdos son escenas breves, no un elogio uniforme.
+Solo se cuenta al dueño lo que Ysolda ya reveló al jugador sobre acogida o canto. Una visita posterior a su muerte comunica la noticia una vez y adapta su respuesta. Su muerte final existente permanece.
+No se añaden juegos nuevos de apuestas, retrato nuevo, reencuentro físico, nombre propio ni subtrama de búsqueda del amigo.
+
+ARCHIVOS
+Guion nuevo: game/69_arcos_voces_autor.rpy.
+Integraciones: 19_progresion, 21_aldenbrock_dialogos, 26_templos_elementales, 31_ciudadela_dialogos, 36_ciudadela_vidas_y_misiones, 50_arcos_mira, 52_arcos_wren, 68_campana_arcos y 71_epilogos.
+Copias anteriores en antes/. Prueba automatizada y resultados en qa/.
+
+LIMITES DE VALIDACION
+Se prueban ramas de guion y estado, no el balance completo del combate ni una partida de principio a fin. La casa usa acceso por acción narrativa desde el mercado; la ubicación como nodo propio queda para una conciliación completa con el mapa del autor. Reiniciar el juego es necesario para incorporar estos scripts; no se toca el proceso abierto del autor.

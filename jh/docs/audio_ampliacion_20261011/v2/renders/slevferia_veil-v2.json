@@ -1,0 +1,198 @@
+{
+  "id": "slevferia_veil",
+  "title": "Slevferia · Entre dos mundos",
+  "version": 2,
+  "seconds": 240.00002267573697,
+  "file": "game/audio/ampliacion_20261011/music/v2/slevferia_veil-v2.ogg",
+  "sha256": "f48a75f6e83d8e93f259b757069e0170e2a8416244781da07469f726e47a8991",
+  "master": "docs/audio_ampliacion_20261011/v2/masters/slevferia_veil-v2.flac",
+  "master_sha256": "3b106efb3ec8239b11c968fba37878c10dabf519ec245ab5143c47cd7b241007",
+  "midi": "docs/audio_ampliacion_20261011/v2/midi/slevferia_veil-v2.mid",
+  "midi_sha256": "caa4bc03a43aa2bfe65e9c0f09e0c1f794c3c50668b0399b0768565d8496f513",
+  "gain_db": 34.26,
+  "loudness": {
+    "input_i": "-19.97",
+    "input_tp": "-4.26",
+    "input_lra": "4.80",
+    "input_thresh": "-29.97",
+    "output_i": "-19.84",
+    "output_tp": "-3.93",
+    "output_lra": "4.60",
+    "output_thresh": "-29.84",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.16"
+  },
+  "frames": 10584001,
+  "loop_master": {
+    "seam_delta": 0.00176239013671875,
+    "natural_delta_p999": 0.019409265369176865,
+    "rms_before": 0.040810711681842804,
+    "rms_after": 0.13715249300003052,
+    "no_gap_samples": true,
+    "boundary_peak": 0.30306294560432434
+  },
+  "loop_ogg": {
+    "seam_delta": 0.005672100465744734,
+    "natural_delta_p999": 0.019412368535995483,
+    "rms_before": 0.040890756994485855,
+    "rms_after": 0.13786952197551727,
+    "no_gap_samples": true,
+    "boundary_peak": 0.30565863847732544
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 43.636371882086166,
+      "rms_dbfs": -22.083314939297498,
+      "peak": 0.4759504795074463
+    },
+    {
+      "name": "B",
+      "start": 43.636371882086166,
+      "end": 87.27272108843538,
+      "rms_dbfs": -22.631384079970815,
+      "peak": 0.4895660877227783
+    },
+    {
+      "name": "C",
+      "start": 87.27272108843538,
+      "end": 130.90909297052156,
+      "rms_dbfs": -24.91048887001568,
+      "peak": 0.3520592451095581
+    },
+    {
+      "name": "Avar",
+      "start": 130.90909297052156,
+      "end": 174.54546485260772,
+      "rms_dbfs": -21.131031452873476,
+      "peak": 0.5981377363204956
+    },
+    {
+      "name": "Return",
+      "start": 174.54546485260772,
+      "end": 218.18181405895692,
+      "rms_dbfs": -20.99154678162131,
+      "peak": 0.6125743985176086
+    },
+    {
+      "name": "Link",
+      "start": 218.18181405895692,
+      "end": 240.0,
+      "rms_dbfs": -22.815192358781285,
+      "peak": 0.4622928500175476
+    }
+  ],
+  "musical_score": {
+    "id": "slevferia_veil",
+    "result": "PASS musical de partitura completa",
+    "bars": 88,
+    "seconds": 240.000024,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 126720
+      },
+      {
+        "track": 1,
+        "notes": 245,
+        "first_tick": 0,
+        "end_tick": 126720
+      },
+      {
+        "track": 2,
+        "notes": 480,
+        "first_tick": 0,
+        "end_tick": 126720
+      },
+      {
+        "track": 3,
+        "notes": 38,
+        "first_tick": 28800,
+        "end_tick": 126720
+      },
+      {
+        "track": 4,
+        "notes": 176,
+        "first_tick": 0,
+        "end_tick": 126720
+      },
+      {
+        "track": 5,
+        "notes": 128,
+        "first_tick": 0,
+        "end_tick": 126720
+      },
+      {
+        "track": 6,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 126720
+      }
+    ],
+    "notes": 1067,
+    "anchors_checked": 156,
+    "harmonic_events_checked": 940,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 16,
+        "notes": 204,
+        "signature": "4ba8d3c52b944e1eb39b40ba67e24214433c6472c1389c82d3d4f65fa1b3aa7a"
+      },
+      {
+        "name": "B",
+        "start_bar": 17,
+        "bars": 16,
+        "notes": 204,
+        "signature": "9dff8aeb95c96e77adc1b014a4f4617e23fc3aaedd7e08e032325e272c595bdb"
+      },
+      {
+        "name": "C",
+        "start_bar": 33,
+        "bars": 16,
+        "notes": 128,
+        "signature": "2a106db4dcc5c5528b314cce01deea9bf4ed487d51d48bb9997a6959a511950c"
+      },
+      {
+        "name": "Avar",
+        "start_bar": 49,
+        "bars": 16,
+        "notes": 208,
+        "signature": "88291fc7d696a60883f4b340bde7b1a82ab27dd6e59013ca7246ec7013b9c375"
+      },
+      {
+        "name": "Return",
+        "start_bar": 65,
+        "bars": 16,
+        "notes": 224,
+        "signature": "fee06ba78218cb92e569eb9e01a1553ed7d12dcfb079b201d83ef10e2a00467f"
+      },
+      {
+        "name": "Link",
+        "start_bar": 81,
+        "bars": 8,
+        "notes": 99,
+        "signature": "52026d8331cd8614cd9e0399cf4923123db866a6a7d4adcc995eb490d1e27a50"
+      }
+    ],
+    "end_chord": [
+      3,
+      6,
+      11
+    ],
+    "start_chord": [
+      4,
+      8,
+      11
+    ],
+    "loop_last_melody": 75,
+    "loop_first_melody": 64
+  },
+  "culture": "Hogar élfico canónico. «Ocelfo» se interpreta como transcripción pendiente de confirmación. Referencia solicitada: textura arpegiada del Prelude de FF I; melodías y armonía originales, sin grabación ajena.",
+  "status": "corregida para revisión; sin integrar"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "objetos": 0,
+    "retorno": false,
+    "huida": true,
+    "escena_permite_continuar": true
+  },
+  {
+    "objetos": 5,
+    "retorno": false,
+    "huida": true,
+    "escena_permite_continuar": true
+  },
+  {
+    "objetos": 10,
+    "retorno": false,
+    "huida": true,
+    "escena_permite_continuar": true
+  }
+]

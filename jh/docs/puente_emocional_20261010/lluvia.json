@@ -1,0 +1,10 @@
+{
+  "archivo": "game/audio/ambience/amb_lluvia_suave-v1.ogg",
+  "duracion_segundos": 16,
+  "frecuencia": 48000,
+  "canales": 2,
+  "semilla": 20261010,
+  "rms_dbfs": -28.72,
+  "pico_dbfs": -14.22,
+  "origen": "Síntesis propia; ruido filtrado periódico y gotas discretas; sin recursos externos."
+}

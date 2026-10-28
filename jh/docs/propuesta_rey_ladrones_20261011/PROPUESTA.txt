@@ -1,0 +1,189 @@
+VERSIÓN ANTERIOR PARA COMPARAR. El objetivo, misiones y desenlaces vigentes están en REVISION_2_AUTOR_20261012.txt; esta versión no debe implementarse como canon actual.
+
+EL REY DE LOS LADRONES Y LA CABAÑA DEL BARRANCO
+Propuesta narrativa y jugable para revisión del autor · 11 octubre 2026
+ESTADO: PROPUESTA. NINGUNA ESCENA NI MECÁNICA IMPLEMENTADA.
+ACTUALIZACIÓN: el gobierno local de Ciudadela y la relación con Extenia ya fueron aclarados por el autor; véase docs/politica_autor_20261011/SISTEMAS_POLITICOS.txt. Los demás detalles de esta historia siguen siendo propuestas.
+
+1. AUTORIDAD Y PUNTO DE PARTIDA
+
+EXISTENTE EN JH: Ciudadela, su gremio de aventureros, guardias, refugiados, talleres, templo, orfanato, biblioteca, monasterio, Coliseo y muelle. La Cabaña del barranco existe como costa_cabana, al sur del barranco y al este del Camino Exterior. El código le asigna un fondo, ningún NPC y una salida al norte. La entrega de costa dejó pendientes un gremio secreto de ladrones, pasadizo, dos misiones y conversión en base.
+
+DIRECCIÓN EXPRESA DEL USUARIO PARA ESTA PROPUESTA: la banda ya existe y sus seguidores ya pertenecen al grupo. Quiere impulsar una revolución para tomar el poder de Ciudadela. Su líder es carismático; sus seguidores tienen moral cuestionable y buscan una vida fácil. La base está en la cabaña/pasadizo al sureste. No se fija un número de integrantes. Ali Baba y RDR2 son referencias estructurales.
+
+NUEVO, TODAVÍA SIN APROBAR: todos los personajes funcionales, causas políticas, conversaciones, misiones, resultados y sistemas descritos desde aquí. «Rey de los ladrones» se usa como título de trabajo solicitado; no supone que Ciudadela ya tenga monarquía ni que el líder tenga sangre real. No se asigna aún nombre personal al rey ni nombre oficial a la banda. No se interpreta el color azul como identificación de ciudad.
+
+LECTURA CRÍTICA: la idea necesita mostrar por qué estos ladrones pueden gobernar y por qué alguien ajeno querría seguirlos. El carisma no puede consistir solo en afirmar que todos lo admiran. Tampoco basta un botín y una pelea para explicar que una ciudad entera cae en sus manos. Las dos misiones pueden contener varios encuentros y mostrar apoyos, rechazo y una disputa institucional concreta.
+
+2. REFERENCIAS VERIFICADAS Y TRANSFORMACIÓN
+
+ALI BABA: en la versión de J. Wrigley consultada, el acceso secreto permite descubrir una riqueza oculta; la codicia aumenta el peligro y Morgiana detecta amenazas que otros no ven. Lectura estructural: conocer una entrada cambia la relación entre visitante y dueños; quien comprende el lugar puede ser más decisivo que quien manda. Para JH se transforma en un refugio habitado, acceso que se aprende y una encargada de intendencia que detecta contradicciones. No se reproducen contraseña, cuarenta miembros, hermano codicioso, tinajas, danza ni asesinatos del cuento. No se atribuye al relato original una revolución política: esa idea pertenece al usuario. Fuente: https://www.gutenberg.org/cache/epub/37679/pg37679-images.html
+
+RDR2: las presentaciones oficiales describen un líder carismático e idealista, una banda con vida compartida y una tensión entre lealtad y principios bajo divisiones internas. Lectura para diseño: la convivencia hace comprensible la adhesión antes de que una decisión la cuestione. Para JH, la comodidad cotidiana y el reconocimiento personal sostienen el poder del rey; su revolución busca conquistar una ciudad, no reproducir la huida de otra banda. No se trasplantan Dutch, Arthur, otros miembros ni escenas o diálogos. Fuentes oficiales: https://store.rockstargames.com/game/buy-red-dead-redemption-2 y https://blog.playstation.com/2018/09/07/red-dead-redemption-2-meet-the-van-der-linde-gang/
+
+Estas conclusiones de diseño son interpretación y propuesta, no afirmaciones de que las referencias cuentan la historia nueva.
+
+Con el marco político aclarado, el rey puede atacar la pretensión de que estudiar otorgue derecho a decidir por otros. Es una opción de discurso original. La crítica de la banda no prueba que todos los sabios sean incompetentes o corruptos; desplazar su asamblea por seguidores privilegiados conserva la contradicción central. La corona de Extenia puede aceptar, negociar o rechazar un cambio local, según atribuciones que el autor aún debe definir. Ninguna respuesta se impone como canon.
+
+3. EL REY: DISCURSO, AMBICIÓN Y CARISMA
+
+Motivación propuesta: está cansado de vivir bien mientras otros pueden decidir cuándo perseguirlo, expulsarlo o quitarle el botín. Quiere que la banda deje de esconderse y convierta su comodidad en un derecho garantizado por su propio poder. Una bolsa de oro compra una temporada; mandar en la ciudad parece comprar el futuro. Su deseo principal es autoridad y reconocimiento entre personas.
+
+Discurso público: Ciudadela se sostiene gracias a quienes cargan, remiendan y sobreviven, pero otros deciden quién merece protección. Promete seguridad material, entrada al comercio y una voz para los ignorados. Esos agravios específicos deberán escribirse como nuevas propuestas, no como hechos ya demostrados de toda la administración.
+
+Ambición concreta: controlar ingresos urbanos, reparto de mercancías y nombramientos; dar posiciones lucrativas a los suyos y reservarse la última decisión. Puede creer sinceramente que sus reglas serían mejores, pero equipara demasiado pronto el bien de la ciudad con lo que conviene a su grupo.
+
+Carisma mostrado: recibe al recién llegado sin ridiculizarlo; recuerda necesidades de sus miembros; comparte una buena comida; resuelve una discusión pequeña con una propuesta que beneficia a ambos. Cuando alguien duda, primero ofrece pertenencia o una explicación seductora. Esa cara cálida puede ser real. Su problema aparece cuando confunde agradecimiento con obligación de obedecer.
+
+Contradicción central: predica que nadie debería pedir permiso para vivir, pero espera que todos consulten con él antes de cambiar el reparto. Habla de igualdad hacia fuera y de antigüedad, mérito o sacrificio hacia dentro.
+
+Voz propuesta: habla con ejemplos domésticos, convierte una pérdida en promesa y sabe cuándo dejar que otro remate el chiste. No necesita discursos en cada visita. Bajo presión acorta frases y pregunta quién seguirá a su lado, en vez de responder qué hará con el desacuerdo.
+
+Frases ORIGINALES de prueba, no guion implementado:
+— «La ciudad sabe cobrarte una cama. Aquí primero te preguntamos si has dormido.»
+— «Claro que habrá un reparto. Lo que discutimos es quién tendrá derecho a decidirlo.»
+— «No voy a pedirles que vuelvan a esconderse después de prometerles una puerta abierta.»
+
+4. LA BANDA YA FORMADA: REPARTO PROPUESTO
+
+Los siguientes son papeles dramáticos, no un censo ni nombres oficiales. Sus relaciones preceden a Kael. No hay misión de reclutarlos ni fase donde el jugador funda el grupo.
+
+REY: quiere mandar y conservar el vínculo que lo hace importante. Demuestra atención auténtica; recibe mal que le nieguen autoridad después de recibir su ayuda.
+
+INTENDENTE: administra comida, camas y botín. Quiere una vida cómoda y estable; participa en robos y no se vuelve moralmente inocente por llevar las cuentas. Ve que una promesa nueva puede arruinar el abastecimiento. Voz: enumera costes, interrumpe con platos o mantas que faltan. Conflicto: proteger a la banda o financiar el prestigio del rey.
+
+NEGOCIADOR: sabe tratar con compradores y vecinos. Quiere poder hacer sus negocios sin esconderse. Habla de favores y beneficios mutuos; sustituye «extorsión» por «acuerdo». Puede preferir un pacto con la autoridad antes que una revolución que cambie sus ganancias.
+
+COBRADOR: disfruta que le teman y espera un cargo que legitime ese trato. Voz directa, bromas desagradables y preguntas sobre quién pagará. Puede admirar al rey y desafiarlo si repartir entre civiles reduce su parte. No es un traidor obligatorio ni el culpable único de todo.
+
+MIEMBRO ENTUSIASTA: ya lleva tiempo dentro; no es un recluta creado para explicar el grupo. Le gustan la fiesta y las ganancias rápidas, y cree que su lealtad bastará para vivir bien después. Voz exagerada, planes de compras, chismes. La revolución deja de parecerle divertida cuando debe trabajar o asumir pérdidas.
+
+MIEMBRO CON AGRAVIO REAL: quiere comodidad y admite haber perjudicado a gente. También tiene una razón concreta para desconfiar de la autoridad, por ejemplo un antiguo abuso sobre su oficio, que sería NUEVO. Le molesta que el rey use ese agravio para justificar privilegios. No se convierte automáticamente en líder virtuoso.
+
+Interacciones pequeñas: discutir quién lava una olla mientras se debate el futuro reparto; alguien finge que una chaqueta robada le queda bien; el intendente le retira al rey una segunda ración reservada a un compañero. Primero hay humor y hábitos; después esas mismas relaciones revelan favoritismos. No todos los momentos deben acabar con una lección.
+
+5. CIUDADELA: ENCAJE Y CONTRADICCIONES
+
+La ciudad documentada funciona como refugio y lugar de trabajo. El conflicto propuesto enfrenta la autoridad del saber institucional con una adhesión carismática que promete bienestar. Una banda que promete una vida fácil encaja como alternativa tentadora para quienes están agotados; no hace falta convertir a todos los habitantes en simpatizantes ni a todos los guardias en corruptos.
+
+Propuesta concreta de agravio para el primer borrador: un intermediario con atribuciones NUEVAS retiene pagos o mercancías de trabajadores, y una instancia administrativa tarda en resolverlo. Esto permite discutir un abuso probado sin inventar que Irene, Nerea o el templo participan en él. Si el autor prefiere otro agravio, puede sustituirse sin cambiar la estructura.
+
+ACLARACIÓN CONFIRMADA DEL AUTOR: Ciudadela está dirigida por una asamblea de sabios, los responsables del monasterio; uno es superior directo de Occam. Extenia es la sede del rey del continente. Las analogías Atenas/Ciudadela y Roma/Extenia orientan el marco, sin importar cargos o leyes históricas. La banda pretende tomar el gobierno local de los sabios; no derroca por ello automáticamente al rey continental. Occam no se convierte en gobernante ni culpable de esta trama. Quedan por definir composición de la asamblea, regla de decisión y competencias frente a la corona. Para esta propuesta, un sabio portavoz y representantes de trabajadores/comerciantes pueden intervenir como personajes nuevos, todavía sin nombre.
+
+La base no comunica automáticamente con las galerías mineras, el monasterio ni la base de la secta de Wyndmere. El pasadizo propuesto desemboca inicialmente en cámaras bajo la cabaña. Un túnel a Ciudadela sería otra ampliación para revisar, no un acceso existente.
+
+Ren no es miembro, contacto, reclutador ni prueba política de esta banda. Destigio no la creó, financió ni dirige. No se añaden vínculos con la secta. El arco de Dorian no determina qué posición debe tomar ante esta revolución. Si más tarde hay comentarios de compañeros, serán optativos y respetarán disponibilidad sin alterar sus arcos.
+
+6. DESCUBRIMIENTO Y ENTRADA AL PASADIZO
+
+Ruta existente: Puerta Principal → Camino Exterior → este al Claro costero → este al Mirador del barranco → sur a Cabaña del barranco.
+
+Entrada principal propuesta: al examinar la cabaña, un residente nuevo pide ayuda con una discusión sobre un lote recuperado y decide presentarte a quien lo reclama. El jugador aprende que es una fachada habitada y recibe una invitación, no una misión para reunir integrantes.
+
+Entrada alternativa propuesta: observación de dos indicios dentro del nodo —corriente de aire bajo una pared y huellas hacia una despensa aparentemente cerrada— permite preguntar por lo que hay detrás. El anfitrión puede invitar al curioso o mantenerlo en la sala exterior. La diferencia inicial es la recepción, no una condena automática por explorar.
+
+Acceso como pequeño juego de observación: tres placas con símbolos del propio refugio. Una pista del anfitrión enseña la secuencia. Tras resolverlo una vez, «Abrir el pasadizo» evita repetirlo. Esta solución evoca el valor de conocer una entrada, sin copiar una palabra del cuento. Una alternativa de cerradura mecánica puede sustituir el acertijo; no se impone magia ni un Don requerido.
+
+Fallar propone pista adicional y una recepción más vigilante; no game over, puerta de salida bloqueada ni hora secreta obligatoria. Estas son decisiones de diseño ofrecidas al autor, no restricciones que él haya exigido. La banda conserva su existencia aunque Kael decline entrar.
+
+7. MISIÓN UNO — «LA PARTE DE CADA UNO» (TÍTULO PROVISIONAL)
+
+Función: conocer el atractivo real del grupo y descubrir que el destino del botín importa más que el lema de quien lo tomó.
+
+Encuentro 1, cabaña/base: una comida compartida presenta al rey y las relaciones. Ofrece ayudar a resolver el lote en disputa; no exige jurar fidelidad. Dice que devolverán a trabajadores lo que el intermediario les retuvo. La banda ya obtuvo el lote: no se describen procedimientos reales para robarlo.
+
+Encuentro 2, distrito artesanal o muelle: hablar con un portavoz NUEVO y revisar un recibo propuesto. Se confirma una deuda concreta, pero el lote contiene además dinero de terceros y mercancía cuyo retraso afecta a personas ajenas al abuso. La documentación puede respaldar una reclamación real sin autorizar a la banda a quedarse con todo.
+
+Encuentro 3, base: la intendencia revela cuánto necesita el refugio; el cobrador exige su paga y el negociador ofrece colocar las mercancías. El rey promete que el siguiente ingreso compensará a los perjudicados. El jugador ya vio quiénes serían esos perjudicados.
+
+Decisión de reparto: (A) devolver la parte identificada a sus dueños y financiar el refugio con una parte discutida explícitamente; (B) apoyar que la banda retenga el lote para financiar la revolución; (C) procurar restitución completa a través de la autoridad de los sabios, con recibos y riesgo de que esta tampoco actúe correctamente; (D) apropiarse de una parte conocida y aceptar que eso perjudica relaciones y abastecimiento. Son cuatro tratamientos del conflicto, no necesidad de usar cuatro botones en el juego final.
+
+Consecuencias: cambia qué personas comen/cobran, qué miembros consideran a Kael útil, el inventario visible de la base y el apoyo exterior al rey. No convertir automáticamente una restitución en aceptación popular de toda la banda. La vía institucional debe mostrar entrega efectiva, retención o compromiso incumplido; no una absolución por seleccionar «denunciar».
+
+Cierre: el rey revela su ambición de gobierno, distinta de ayudar en un caso concreto. La hospitalidad puede continuar aunque Kael rechace apoyarlo, según cómo haya resuelto el conflicto. Si la delación deja la base descubierta, la misión dos empieza por una negociación bajo presión, sin exigir volver a infiltrarse como amigo.
+
+Recompensa propuesta: una paga fija de 40 monedas por el encargo si se acuerda y se cumple; devolución al jugador de gastos previamente autorizados y registrados; 120 XP por cerrar la investigación en cualquier posición, una sola vez. La apropiación de botín es otra consecuencia visible, no se suma automáticamente a la paga. Cifras de trabajo, pendientes de balance.
+
+8. MISIÓN DOS — «QUIÉN MANDA MAÑANA» (TÍTULO PROVISIONAL)
+
+Función: decidir qué forma de poder se acepta, usando los apoyos y conflictos de la misión uno. No es una repetición de «robar otro lote».
+
+Encuentro 1, base o cabaña bajo presión: el rey presenta una convocatoria de cambio de mando. Promete distribución y protección; sus compañeros ya se asignan cargos y exenciones. El intendente pregunta quién abastecerá la ciudad una vez termine el festejo. Si el escondite se hizo público, el mismo debate se produce en una reunión de negociación, no en un escondite supuestamente intacto.
+
+Encuentro 2, Ciudadela: visitar un portavoz civil NUEVO en muelle/distrito y un sabio portavoz NUEVO de la asamblea, en un encuentro situado en Plaza Central. El monasterio ya es el centro institucional confirmado; no es preciso inventar un ayuntamiento. Mostrar al menos un abuso verificable y una función pública que sí sirve. La ciudad no queda descrita únicamente por la propaganda del rey.
+
+Encuentro 3, reunión de decisión: los miembros apoyan o discuten según reparto y beneficios. El rey ofrece a Kael una ventaja concreta: acceso permanente, paga y una voz junto a él. Si propone límites, debe responder si los aceptará también cuando le hagan perder poder. Esta es la prueba de carácter, no una revelación de que era malvado desde el primer saludo.
+
+Encuentro 4, desenlace: reunión pública y enfrentamiento de posiciones; combate opcional según negociación, coerción o ruptura, no obligatorio en todas las ramas. La conquista necesita apoyos civiles y una resolución del conflicto con la asamblea de sabios; ganar un duelo al jefe de guardia no convierte por sí solo a la banda en gobierno.
+
+Posiciones del jugador:
+A. APOYAR AL REY: defender la toma de poder pese a sus privilegios. Con apoyos suficientes propuestos, gobierna realmente Ciudadela. Si la banda solo tiene fuerza, el resultado es un mando disputado con protesta y costes, no una victoria celebrada por todos. Kael recibe influencia sin convertirse automáticamente en rey.
+B. CONDICIONAR EL CAMBIO: apoyar las demandas y exigir reparto público, límites y representación ajena a la banda. El rey puede aceptar a cambio de menos autoridad o rechazarlo y perder parte de sus apoyos. No conseguir que todos cooperen con una única tirada de Carisma.
+C. IMPEDIR LA TOMA: apoyar restitución y actuación de la autoridad contra la coerción, pero conservar las pruebas del abuso inicial. El grupo puede romperse, negociar retirada o terminar detenido según los compromisos. No se añade una ejecución obligatoria.
+D. APROVECHAR LA CRISIS: obtener una concesión personal o facilitar al negociador un pacto que beneficie a la banda sin revolución. La población puede quedar con los mismos problemas; la intimidad con la banda no equivale a una mejora pública.
+E. RETIRARSE: dejar de prestar ayuda. Permite abandonar antes del cierre; un eventual resultado autónomo deberá ser definido por el autor y anunciado al jugador, no disparado mediante un temporizador secreto. Mientras no se diseñe, la negociación puede quedar pendiente.
+
+La misión dos debe poder empezarse aun si Kael no aceptó ser miembro o terminó enfrentado al grupo en la primera. El lugar de reunión y el interlocutor cambian, no se pierde la posibilidad de entender el conflicto.
+
+Recompensas propuestas: 220 XP por un cierre, una vez; paga/concesión de 80 monedas si la facción elegida la ofrece y mantiene el acuerdo; botín y objetos recuperados solo de aquello que las escenas establezcan. Base permanente o compartida es una recompensa política distinta, no un premio garantizado por completar dos misiones. No hay mejor paga obligatoria por matar.
+
+9. MECÁNICAS QUE HACEN VISIBLE LA CONTRADICCIÓN
+
+Libro de reparto: seleccionar destinos de un lote finito con propietario, reclamación y saldo. La suma nunca puede conceder a la vez reparto completo y botín completo. El jugador ve qué parte tiene dueño y qué se disputa.
+
+Dos relaciones independientes: confianza de la banda y respaldo civil, descritas por hechos y comentarios. Alimentar al grupo puede subir la primera y bajar la segunda. No usar una barra universal de bondad. La lealtad personal al rey y los pactos se guardan aparte para que criticarlo no equivalga a perder amistad con todos.
+
+Promesas comprobables: el diario registra quién prometió qué. En otra visita se ve si llegó el pago, si sigue reservado un saco o si un puesto fue entregado a un favorito. Tres o cuatro promesas concretas bastan; no hace falta un simulador político entero.
+
+Inteligencia social: escuchar a dos miembros en momentos distintos da una opción de negociación basada en su interés; Carisma ofrece una respuesta adicional, no sustituye pruebas ni convierte a todos en partidarios.
+
+Combate de facción: una discusión puede separar aliados y objetivos de pelea sin convertir a todos los residentes en enemigos. Derrota o retirada debe conservar lo averiguado y ofrecer otra negociación, salvo un cierre irreversible explicado previamente.
+
+Convivencia: escenas breves, probabilísticas y únicas, con humor, trabajo evitado y reparto de lujos. Su estilo puede dialogar con la convivencia ya existente, pero la propuesta no altera esos labels ni fuerza escenas al dormir.
+
+10. BASE DE OPERACIONES Y CIUDAD DESPUÉS
+
+La base se compone, como diseño nuevo, de sala común bajo la cabaña, almacén y rincón de descanso. No convertirla en palacio ni dar por creada una salida urbana. Sus rastros cotidianos cambian según la misión uno.
+
+Uso compartido si sigue la banda: descanso, baúl y mesa de encargos con coste o contribución negociados. La ventaja es reunir servicios y personajes; el grupo conserva derecho sobre el espacio. No se le entrega todo el escondite a Kael por haber hecho dos favores.
+
+Uso autónomo: si la banda abandona el lugar o cede su uso como parte del acuerdo, la cabaña pasa a base del grupo. Si interviene la autoridad, puede quedar incautada y requerir un permiso acordado; tomarla no se confunde con un título legal automático.
+
+Uso denegado: si el desenlace conserva al rey hostil o a la base sellada, Kael no recibe acceso permanente. Compensaciones alternativas acordadas: contactos, información, paga o materiales. Tener una base no debe obligar al autor a declarar buena a la facción que la proporciona.
+
+Mejoras modestas: cama, mesa de preparación y almacén; costes y beneficios de trabajo. Ni oro infinito, duplicación de inventario ni curación de muertos por instalar una cama. Los suministros del baúl se consumen; los objetos de misión y diario conservan sus restricciones actuales.
+
+Consecuencias urbanas concretas, según rama: turnos del muelle, recibos de pagos, presencia de portavoces, guardias que responden a un acuerdo diferente, favoritismos para afiliados y abastecimiento. Si el rey gana, al menos una mejora real y un privilegio visible muestran por qué unos lo apoyan y otros no. Si pierde, que vuelva una patrulla no demuestra que se reparó el abuso original.
+
+El golpe puede no ser sangriento. Si el autor prefiere víctimas, habrá que definirlas y revisar su efecto sobre disponibilidad; no se añaden muertes de NPC existentes como decoración. La nueva trama tiene causas propias y no explica ni sustituye el ataque de Destigio.
+
+11. CRONOLOGÍA: OPCIONES, NO UNA RESTRICCIÓN NUEVA
+
+OPCIÓN PREASALTO: descubrimiento y primera misión durante la estancia en Ciudadela; la segunda antes del día 30. Obliga a representar cómo llega una Ciudadela con mando diferente al asalto existente. El ataque conserva sus disparadores y destinos, pero integrar esta variante después requeriría diálogos de contexto y coherencia institucional. No hacerlo ahora.
+
+OPCIÓN EN DOS ETAPAS: primera misión antes del asalto; segunda al regresar, con supervivientes y circunstancias comprobadas. La banda puede aprovechar necesidad de reorganización, pero no se le adjudica causar la destrucción. Exige mantener una trama pendiente mientras el grupo tiene otros objetivos; conviene que no secuestre la urgencia de buscar a Ysolda.
+
+OPCIÓN POSTDEMO/RETORNO: ambas misiones al volver a Ciudadela; la banda ya existía, aunque Kael recién la conoce. Evita cambiar el mando antes del cierre de demo. Consecuencias definitivas de gobierno pueden situarse al final de la misión o mostrarse en el epílogo, según lo que apruebe el autor.
+
+Preferencia de este borrador: dos misiones en un retorno elegido por el jugador, con la toma efectiva de poder disponible como desenlace. Es una recomendación de integración, no requisito aprobado, ni prohibición de terminar antes del asalto. Una toma total de Ciudadela es válida si el autor la elige; conlleva revisar consecuencias globales más amplias que unas líneas ambientales.
+
+12. DATOS FUTUROS PROPUESTOS, NO VARIABLES EXISTENTES
+
+Un estado separado ladrones_historia, versión 1: etapa (no_descubierta/entrada/mision_1/reparto/mision_2/cerrada), acceso_aprendido, indicios, reparto, compromisos, confianza_banda, respaldo_civil, posicion_jugador, autoridad_resultante, base_estado y recompensas_pagadas por misión.
+
+Valores de autoridad_resultante posibles: sin_resolver/rey/reforma_acordada/autoridad_previa/mando_disputado/pacto_privado. Base_estado: desconocida/invitado/compartida/cedida/incautada/hostil. Son dimensiones distintas: no toda victoria da base, ni toda amistad da gobierno.
+
+Labels de diseño que PODRÍAN crearse tras aprobación: ladrones_descubrir_cabana, ladrones_entrada, ladrones_mision_1, ladrones_reparto, ladrones_mision_2, ladrones_resolucion y ladrones_base. No existen ni se han añadido. Los IDs costa_cabana, costa_barranco, costa_claro y camino_exterior_ciudadela sí existen.
+
+Integración futura: lecturas con valores por defecto para partidas antiguas, recompensas únicas, salida segura si se carga dentro de una base cuyo acceso cambió, escenas con participantes vivos/disponibles, diario que indique el siguiente lugar y posibilidad explícita de posponer. Si el asalto está en curso, su rescate no debe ser reemplazado accidentalmente por una escena de esta misión. Son criterios técnicos de coherencia, no un nuevo horario restrictivo.
+
+13. DECISIONES QUE ESTE BORRADOR DEJA AL AUTOR
+
+— Nombre, apariencia y pasado del rey; si el título lo inventó él, se lo dio la banda o es irónico.
+— Composición y reglas internas de la asamblea de sabios, alcance de la corona de Extenia y agravio inicial. El gobierno local y la sede del rey continental ya están confirmados.
+— Momento cronológico y amplitud de la toma de poder, incluida la opción de que gobierne realmente la ciudad.
+— Si su afecto por la banda puede llevarlo a aceptar límites, o si prefiere romperla antes que perder mando.
+— Qué finales permiten base compartida, cesión o pérdida del lugar; cuánto cambiará Ciudadela.
+— Número de integrantes y reparto definitivo: no es literalmente cuarenta por defecto.
+
+El núcleo recomendado es conservar un rey que sabe hacer agradable la vida de los suyos y una banda capaz de confundir esa comodidad con una revolución para todos. La pregunta que las misiones vuelven jugable es quién recibe los beneficios y quién puede negarse a pagar su coste.

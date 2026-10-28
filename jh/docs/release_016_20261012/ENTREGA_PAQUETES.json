@@ -1,0 +1,59 @@
+{
+  "estado": "PASS",
+  "version": "0.1.6",
+  "corte": "hospital posterior al asalto de Ciudadela",
+  "paquetes": [
+    {
+      "plataforma": "Windows",
+      "archivo": "/media/gerardo/1C02208A02206ACA/Braviestale-entregas-20261012/demo-v016/Para-subir/Braviestale-demo-20261012-v016-win.zip",
+      "bytes": 413868252,
+      "recursos_verificados": 633,
+      "scripts_actualizados_verificados": 23,
+      "metodo_codigo": "SHA256 fuente y sello de fuente RenPy en rpyc",
+      "sha256": "a516fa8dc1d46e819a78239f3d90aebbb1f7a1cc7a53c44e3ac1c6260b997c5e",
+      "estado": "PASS"
+    },
+    {
+      "plataforma": "Linux",
+      "archivo": "/media/gerardo/1C02208A02206ACA/Braviestale-entregas-20261012/demo-v016/Para-subir/Braviestale-demo-20261012-v016-linux64.tar.bz2",
+      "bytes": 407274050,
+      "recursos_verificados": 633,
+      "scripts_actualizados_verificados": 23,
+      "metodo_codigo": "SHA256 fuente y sello de fuente RenPy en rpyc",
+      "sha256": "1e181ec9cfe5b1c507fdb1c97b8110d1ce482bb6c53733652b78e81d31be9a7d",
+      "estado": "PASS"
+    },
+    {
+      "plataforma": "Android",
+      "archivo": "/media/gerardo/1C02208A02206ACA/Braviestale-entregas-20261012/demo-v016/Para-subir/Braviestale-demo-20261012-v016-android.apk",
+      "bytes": 438845095,
+      "recursos_verificados": 633,
+      "scripts_actualizados_verificados": 23,
+      "metodo_codigo": "SHA256 fuente y sello de fuente RenPy en rpyc",
+      "sha256": "87d84eeb2dc67f0c91f92c3d59dfee4f39c92d36ff322dc610fa616b05d4a57f",
+      "estado": "PASS",
+      "firma_verificada": true,
+      "manifest": [
+        "package: name='org.braviestale.demo' versionCode='1791853145' versionName='0.1.6' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+        "sdkVersion:'21'",
+        "targetSdkVersion:'36'",
+        "native-code: 'arm64-v8a' 'armeabi-v7a' 'x86_64'"
+      ]
+    },
+    {
+      "plataforma": "Web",
+      "archivo": "/media/gerardo/1C02208A02206ACA/Braviestale-entregas-20261012/demo-v016/Para-subir/Braviestale-demo-20261012-v016-web.zip",
+      "bytes": 402941775,
+      "sha256": "58372efc5889fa9282aa3fc3e2deb1f6bbbf286cdea5aec4f76743cf36178784",
+      "estado": "PASS",
+      "recursos_verificados": 633,
+      "arranque_guardar_cargar_navegador": false
+    }
+  ],
+  "fuente": {
+    "archivo": "/media/gerardo/1C02208A02206ACA/Braviestale-entregas-20261012/demo-v016/Braviestale-demo-20261012-v016-fuentes-optimizadas.zip",
+    "bytes": 382928843,
+    "sha256": "98101f3c5b0c362ae095d291884c3459f6b2329a9a6f080a4002268293c9b0a3",
+    "sin_claves": true
+  }
+}

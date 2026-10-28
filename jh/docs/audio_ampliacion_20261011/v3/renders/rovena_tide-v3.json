@@ -1,0 +1,198 @@
+{
+  "id": "rovena_tide",
+  "title": "Rovena · Caleta resguardada",
+  "version": 3,
+  "seconds": 246.85718820861678,
+  "file": "game/audio/ampliacion_20261011/music/v3/rovena_tide-v3.ogg",
+  "sha256": "7d147b91bb5690ac3698466913e22f7cfc2a05b43dec31da3fe19ffd46545676",
+  "master": "docs/audio_ampliacion_20261011/v3/masters/rovena_tide-v3.flac",
+  "master_sha256": "9e3b64bc2a77214c14c00554c0b26277f9b48cf3379411d9cb784d8fca98b166",
+  "midi": "docs/audio_ampliacion_20261011/v3/midi/rovena_tide-v3.mid",
+  "midi_sha256": "0bf3211efbd06876ebff70411ea71da432a05a25578903e12a16d0e6d5f92cea",
+  "gain_db": 34.23,
+  "loudness": {
+    "input_i": "-21.89",
+    "input_tp": "-3.37",
+    "input_lra": "6.20",
+    "input_thresh": "-32.02",
+    "output_i": "-19.90",
+    "output_tp": "-3.50",
+    "output_lra": "6.20",
+    "output_thresh": "-30.02",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.10"
+  },
+  "frames": 10886402,
+  "loop_master": {
+    "seam_delta": 0.00022102706134319305,
+    "natural_delta_p999": 0.03278585523366928,
+    "rms_before": 0.009639105759561062,
+    "rms_after": 0.11315436661243439,
+    "no_gap_samples": true,
+    "boundary_peak": 0.32287782430648804
+  },
+  "loop_ogg": {
+    "seam_delta": 0.0008304519578814507,
+    "natural_delta_p999": 0.032118964940309525,
+    "rms_before": 0.009679240174591541,
+    "rms_after": 0.11287783086299896,
+    "no_gap_samples": true,
+    "boundary_peak": 0.3125949800014496
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 41.142857142857146,
+      "rms_dbfs": -24.7098090370206,
+      "peak": 0.5557272434234619
+    },
+    {
+      "name": "B",
+      "start": 41.142857142857146,
+      "end": 82.28571428571429,
+      "rms_dbfs": -23.823329492993388,
+      "peak": 0.507921040058136
+    },
+    {
+      "name": "Avar",
+      "start": 82.28571428571429,
+      "end": 123.42857142857143,
+      "rms_dbfs": -23.32838238676107,
+      "peak": 0.6781399846076965
+    },
+    {
+      "name": "C",
+      "start": 123.42857142857143,
+      "end": 164.57142857142858,
+      "rms_dbfs": -28.159404275404857,
+      "peak": 0.3523363173007965
+    },
+    {
+      "name": "Bvar",
+      "start": 164.57142857142858,
+      "end": 205.71428571428572,
+      "rms_dbfs": -22.655288259824935,
+      "peak": 0.5885055661201477
+    },
+    {
+      "name": "Link",
+      "start": 205.71428571428572,
+      "end": 246.85714285714286,
+      "rms_dbfs": -25.0173566191884,
+      "peak": 0.4565911591053009
+    }
+  ],
+  "musical_score": {
+    "id": "rovena_tide",
+    "result": "PASS musical de partitura completa",
+    "bars": 96,
+    "seconds": 246.85718400000002,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 138240
+      },
+      {
+        "track": 1,
+        "notes": 215,
+        "first_tick": 0,
+        "end_tick": 138240
+      },
+      {
+        "track": 2,
+        "notes": 528,
+        "first_tick": 0,
+        "end_tick": 138240
+      },
+      {
+        "track": 3,
+        "notes": 56,
+        "first_tick": 28800,
+        "end_tick": 138240
+      },
+      {
+        "track": 4,
+        "notes": 176,
+        "first_tick": 0,
+        "end_tick": 138240
+      },
+      {
+        "track": 5,
+        "notes": 128,
+        "first_tick": 0,
+        "end_tick": 138240
+      },
+      {
+        "track": 6,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 138240
+      }
+    ],
+    "notes": 1103,
+    "anchors_checked": 206,
+    "harmonic_events_checked": 1038,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 16,
+        "notes": 196,
+        "signature": "277f864f6bbe4642b776d675cddb526617d7be1604c738bf771f46485378b7ad"
+      },
+      {
+        "name": "B",
+        "start_bar": 17,
+        "bars": 16,
+        "notes": 196,
+        "signature": "8014dfa45921efea899fc01b948b7a1eb3342cd57ae02938c749a75239ef570f"
+      },
+      {
+        "name": "Avar",
+        "start_bar": 33,
+        "bars": 16,
+        "notes": 200,
+        "signature": "b1d6b3d55ea7eb9218b8aee0ce0b2c6df7ce092bdb191c2ecce3bf0c8fff0463"
+      },
+      {
+        "name": "C",
+        "start_bar": 49,
+        "bars": 16,
+        "notes": 112,
+        "signature": "f43c1ee3fda4ba7efa765ba3d1582884b0fb42afc84df203e474403cdbb94e70"
+      },
+      {
+        "name": "Bvar",
+        "start_bar": 65,
+        "bars": 16,
+        "notes": 196,
+        "signature": "c06f56e84114d15f8a6ac3ad90a2a831c93333e5795f52a5c8272d2197430a2a"
+      },
+      {
+        "name": "Link",
+        "start_bar": 81,
+        "bars": 16,
+        "notes": 203,
+        "signature": "6ad0ee27f73d8982ee1a51913204423c073fad0f76b700c16e556a509c07da36"
+      }
+    ],
+    "end_chord": [
+      0,
+      4,
+      9
+    ],
+    "start_chord": [
+      2,
+      5,
+      9
+    ],
+    "loop_last_melody": 60,
+    "loop_first_melody": 62
+  },
+  "culture": "Fuente: perfil de nombres ROV=España. Toque de guitarra española y cadencia descendente en B, conservando costa fría y sobriedad. La fuente musical usa el indicio de nombres, sin inventar una provincia.",
+  "status": "corregida para revisión; sin integrar"
+}

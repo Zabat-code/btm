@@ -1,0 +1,13 @@
+Arco del equipo y arte propio · JH · 11 octubre 2026
+
+Índigo, Azucena y Bautista conservan IDs y su ubicación original (Rovena/Wyndmere). Tres misiones personales: aprender defensa para dejar el hurto; aceptar especialidad de hielo frente a expectativas familiares; retomar aprendizaje sacerdotal con apoyo tras cautiverio. Formación en templo de Ciudadela tras completar las tres; duelo amistoso en Coliseo antes del encargo.
+
+El desenlace se fija al confirmar que parten. Si el protagonista venció al Dragón de la Falla en la cueva y lo dejó herido al escapar, el equipo logra matarlo y vuelve: Irene anuncia el regreso y dirige a la taberna de Marta, con celebración única. Sin victoria previa, desaparecen y se busca en cámara 5. Sus zombis conservan pícaro/maga/sanador, carga de hielo y asistencia. Ataques físicos recuperan PV por daño realmente infligido; magia conserva daño y drena PM hasta lo disponible en objetivo. Topes de vida/PM respetados, nada se absorbe al fallar o contra nulidad/absorción elemental. La noticia no cambia por pelear con el dragón después de que partan. Hallazgo y combate abren 5↔6, se registran muertes y se devuelven pertenencias a Irene; cierre sin premio mayor por perderlos.
+
+Arte: tres originales con guiños discretos a Flynn Rider (Índigo), Elsa (Azucena), Heiter joven (Bautista). Sprites completos 1024×1536 con transparencia real en game/images/sprites/{arven_rovena,ilis_rovena,fael_wyndmere}-v1.png. Mismo acabado Mira/Kael, sin emblemas: prendas civiles/aprendices. Registrados para nodo, retrato grande y combate. Zombis usan los mismos diseños desaturados y teñidos en el render de Ren’Py; no son tres PNG nuevos. Se conservan marcadores y originales.
+
+Herramienta de producción: image_gen integrado. Fichas y prompts completos: docs/arte/trio_20261011/FICHAS_Y_PROMPTS.json. Originales, hashes y alpha: MANIFIESTO.json del mismo directorio. Referencias maestras Mira/Kael adjuntas, identidad Rovena C/Wyndmere B revisada.
+
+QA: siete pruebas existentes de historia pasan. Fixture aislada qa_trio.rpy recorre las tres misiones, formación, duelo, rama de fiesta, rama de desaparecidos, congelación/asistencia, drenajes y topes, guardar/cargar, hallazgo y despedida. Combates con CTB/IA reales, modo Auto y GameShark apagado. Informe y capturas en qa/. No verifica balance completo de campaña ni aprueba artísticamente por el autor los tres diseños.
+
+Solo JH. Reiniciar el juego para cargar cambios; partida abierta y demos conservadas.

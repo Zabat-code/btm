@@ -1,0 +1,14 @@
+{
+  "estado": "PASS",
+  "iconos": 38,
+  "cobertura": [
+    "Todos los estados registrados",
+    "Seis simultáneos por actor",
+    "Aliados y enemigos",
+    "Retirada inmediata y estados vacíos",
+    "Caídos sin iconos",
+    "Ocultación en ritual, ataque y reacción",
+    "Capturas nativas del HUD"
+  ],
+  "nota": "Cambio visual: no modifica efectos ni duraciones."
+}

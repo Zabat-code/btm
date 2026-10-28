@@ -1,0 +1,26 @@
+[
+  {
+    "path": "game/78_tandas_actividad.rpy",
+    "sha256": "ffa962befe5eeb934f9b323ef3b73ac8b93121c84b775267e47a6f496449c5f9"
+  },
+  {
+    "path": "game/python-packages/tiempo_tandas.py",
+    "sha256": "9096d975cd3706c99d098ef6083db2f92817ebf495db528eeef3f0aeb5aed618"
+  },
+  {
+    "path": "game/09_combate.rpy",
+    "sha256": "0c91535a5000bde8938d332f38775dc3a79ac819503caa976a7eafd1ceb4337a"
+  },
+  {
+    "path": "game/04_nodos_base.rpy",
+    "sha256": "90640a77508aa303d1f462042c1f95a93b6888f1a05a33bd03a80f553fb9ddb8"
+  },
+  {
+    "path": "game/31_ciudadela_dialogos.rpy",
+    "sha256": "f1ee656a68bc789ca640807a75f8614acbc0fc66493b11cb82f447759ec2bc97"
+  },
+  {
+    "path": "game/65_campana_nodos.rpy",
+    "sha256": "16da6407b3643ebd4817222ec31e03301b075854dbcd0cd3f7e343ff521c8435"
+  }
+]

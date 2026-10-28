@@ -1,0 +1,8 @@
+Ronda de auditoría y publicación terminada · 13 octubre 2026.
+JH y cuatro demos versión0.1.7.
+Release: https://github.com/Zabat-code/Braviestale-demo/releases/tag/v0.1.7
+Web: https://zabat-code.github.io/Braviestale-demo/
+Nueve archivos remotos con digest SHA256 coincidente; descargas Windows/Linux/APK/Web responden sin404. Navegador público: menú, nueva partida, forja, guardar y cargar PASS; interfaces de página PASS. FirmaAPK conservada.
+Evidencia: RESULTADO_FINAL.json, INFORME.txt y qa/.
+No equivale a campaña lista para venta: pendientes artísticos concretos, escucha humana completa y pruebas físicas/rendimiento/balance detallados en el informe.
+Goal anterior del gestor sigue pausado, sin marcarlo terminado.

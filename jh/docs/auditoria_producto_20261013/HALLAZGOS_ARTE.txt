@@ -1,0 +1,11 @@
+Revisión visual de 287 fondos en 12 hojas de contacto. Inventario y hojas en catalogo/.
+
+Hallazgos: bg_plaza_aldenbrock-noche-v1.png representa una plaza monumental urbana distinta al entorno rural diurno bg_plaza_aldenbrock.png. Necesita variante nocturna de la composición diurna. No regenerado en esta auditoría.
+
+Extenia sigue teniendo abundante pavimento de piedra e interiores palaciegos; su diferenciación con la referencia estadounidense solicitada no está conseguida en todos los fondos. Quazelia introduce líneas luminosas y detalles tecnológicos, pero varios exteriores mantienen la arquitectura de otras regiones. Lumensia/Slevferia tienen vegetación y arcos propios, aunque muchos interiores siguen siendo muy similares. Son pendientes de dirección artística, no errores de decodificación.
+
+Se conservaron variantes antiguas: tener un archivo en disco no prueba que sea la variante activa. Las hojas incluyen estas variantes para hacer visible la deuda de arte. No se eliminaron ni sustituyeron fondos aprobados por inferencia. No declarar toda la producción lista para venta.
+
+Recortes corregidos y revisados en capturas nativas: Kael corte, punzante, mazas, proyectil; Sable ritual. Hacha y mano limpia conservan máscaras previas. Los originales PNG permanecen intactos; se ajustaron metadatos de recorte y máscaras en el motor.
+
+Revisión de 107 sprites de enemigos en cinco hojas. Hay archivos antiguos con fondos residuales: loba1.png (panel ilustrado rectangular) y morwena1.png (triángulos oscuros laterales). Loba1 además se referencia como Tiburón de Arena en 40_puerto_ballenar.rpy:184; Morwena humanoide se usa como Morwena — Grifo en 60_secta_morwena.rpy:87. Son hallazgos de la continuación fuera del recorrido de la demo, pendientes de corregir antes de vender la campaña completa. No convertir estos archivos antiguos en maestros nuevos.

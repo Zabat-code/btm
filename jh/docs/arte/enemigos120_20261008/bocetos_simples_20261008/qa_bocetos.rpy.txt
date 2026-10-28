@@ -1,0 +1,78 @@
+# Prueba aislada de carga PNG y compatibilidad de la guardada anterior.
+init 999 python:
+    config.label_overrides['_main_menu'] = 'qa_bocetos_iniciales'
+    config.label_overrides['start'] = 'qa_bocetos_iniciales'
+
+label qa_bocetos_iniciales:
+    python:
+        import json, os, copy
+        assert len(ENEMIGOS_DB) == 49
+        assert 'ARTE_ENEMIGOS_120' not in globals()
+        assert len(BOCETOS_INICIALES) == 32
+        assert len(set(BOCETOS_INICIALES.values())) == 32
+        estado_original = copy.deepcopy((dict(bestiario_encuentros), dict(bestiario_derrotados), dict(bajas_por_personaje), dict(citas_bestiario)))
+        for eid in BOCETOS_INICIALES:
+            assert boceto_bestiario(eid) is None, ('Entrada sin combatir revelada', eid)
+        dimensiones = {}
+        for eid, archivo in BOCETOS_INICIALES.items():
+            renpy.not_infinite_loop(30)
+            bestiario_encuentros[eid] = 1
+            dibujo = boceto_bestiario(eid)
+            assert getattr(dibujo, 'filename', None) == archivo, eid
+            assert renpy.loadable(archivo), archivo
+            superficie = renpy.load_surface(archivo)
+            dimensiones[eid] = list(superficie.get_size())
+            assert min(superficie.get_size()) >= 768, (eid, dimensiones[eid])
+            del superficie
+            del bestiario_encuentros[eid]
+        for alias, eid in ALIAS_BOCETOS_INICIALES.items():
+            bestiario_derrotados[alias] = 1
+            assert getattr(boceto_bestiario(alias), 'filename', None) == BOCETOS_INICIALES[eid], alias
+            del bestiario_derrotados[alias]
+        for eid in ('morwena', 'destigio_ascendido', 'lothar', 'robot_jefe', 'monstruo_marino', 'harpia_salina', 'lagarto_cuarcita'):
+            assert archivo_boceto_inicial(eid) is None, eid
+            bestiario_encuentros[eid] = 1
+            dibujo = boceto_bestiario(eid)
+            imagen = imagen_bestiario(eid)
+            registrado = renpy.get_registered_image(imagen) if imagen else None
+            archivo = getattr(registrado, 'filename', None)
+            if archivo and renpy.loadable(archivo):
+                assert isinstance(dibujo, im.MatrixColor), eid
+            else:
+                assert dibujo is None, eid
+            del bestiario_encuentros[eid]
+        assert estado_original == (dict(bestiario_encuentros), dict(bestiario_derrotados), dict(bajas_por_personaje), dict(citas_bestiario))
+        assert len(ENEMIGOS_DB) == 49
+        with open(os.path.join(config.basedir, 'qa_bocetos_png.json'), 'w') as informe:
+            json.dump({'png_cargados':dimensiones, 'alias_comprobados':dict(ALIAS_BOCETOS_INICIALES), 'entradas_ocultas':True, 'otras_regiones_conservadas':True, 'enemigos_runtime':len(ENEMIGOS_DB)}, informe, ensure_ascii=False, indent=2)
+        renpy.not_infinite_loop(30)
+        renpy.load('qa120-compatibilidad')
+
+# Estos dos nombres y el punto de guardado coinciden con la prueba anterior.
+label qa120_guardado_anterior:
+    $ renpy.save('qa120-compatibilidad', extra_info='Antes de integrar 120 enemigos')
+    jump qa120_reanudar_guardado
+
+label qa120_reanudar_guardado:
+    python:
+        import json, os
+        assert flags.get('qa120_guardada_previa')
+        assert len(ENEMIGOS_DB) == 49
+        assert bestiario_encuentros['goblin_ratero'] == 3
+        assert bestiario_derrotados['goblin_ratero'] == 7
+        assert bestiario_theron['goblin_ratero'] is True
+        assert bajas_por_personaje['mira'] == 20
+        assert bajas_por_especie['mira']['goblin_ratero'] == 20
+        assert citas_bestiario['goblin_ratero']['mira']['frase'] == 'Se ve tan lindo cuando duerme.'
+        assert ('mira', 'goblin_ratero') in frases_bajas_dichas
+        assert BESTIARIO_DB['entrada_guardada_antigua']['nombre'] == 'Registro antiguo guardado'
+        assert bestiario_encuentros['asalto_sabueso'] == 2
+        assert bestiario_derrotados['asalto_sabueso'] == 3
+        assert citas_bestiario['asalto_sabueso']['sable']['frase'] == 'Demasiado caliente para acercarse sin pensar.'
+        assert len(BOCETOS_INICIALES) == 32
+        assert getattr(boceto_bestiario('goblin_ratero'), 'filename', None) == BOCETOS_INICIALES['goblin_ratero']
+        assert getattr(boceto_bestiario('asalto_sabueso'), 'filename', None) == BOCETOS_INICIALES['sabueso_brasas']
+        assert boceto_bestiario('destigio_ascendido') is None
+        with open(os.path.join(config.basedir, 'qa_bocetos_guardada.json'), 'w') as informe:
+            json.dump({'guardada_anterior_cargada':True,'contadores_conservados':True,'citas_conservadas':True,'registro_antiguo_conservado':True,'arte_nuevo_disponible':True,'enemigos_runtime':len(ENEMIGOS_DB)}, informe, ensure_ascii=False, indent=2)
+        renpy.quit()

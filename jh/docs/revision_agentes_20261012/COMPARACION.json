@@ -1,0 +1,2472 @@
+{
+  "alcance": "Trabajos 11 y 12 octubre 2026; copias anteriores solo para detectar mejoras recientes sin integrar",
+  "copias": {
+    "demo": [
+      {
+        "archivo": "00_audio.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/00_audio.rpy",
+        "fecha": "2026-10-10T20:50:07.973735",
+        "estado": "version_distinta",
+        "sha256": "18334b23812c9de1b4532c09cc17659a0b0ea0311fbadacdde867eb310d46dc4"
+      },
+      {
+        "archivo": "00_core.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/00_core.rpy",
+        "fecha": "2026-10-10T20:50:07.962935",
+        "estado": "version_distinta",
+        "sha256": "1b0b784dc94a4a28d7c0849b829d61753a67cd7e5aaaef478307a74dce1aa1f5"
+      },
+      {
+        "archivo": "00_demo_edicion.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/00_demo_edicion.rpy",
+        "fecha": "2026-10-10T20:50:07.981422",
+        "estado": "solo_copia",
+        "sha256": "675ff11b2de2fc2b064e87858e86f17531f002885c07604dbc07b755f1b73fdf"
+      },
+      {
+        "archivo": "00_design.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/00_design.rpy",
+        "fecha": "2026-10-10T20:50:07.959884",
+        "estado": "identico",
+        "sha256": "657c8538cdc84d0311f42f42a63c4314dc8a5ab43789c72ec87d40a10cc235f1"
+      },
+      {
+        "archivo": "00_dev_flags.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/00_dev_flags.rpy",
+        "fecha": "2026-10-10T20:50:07.970336",
+        "estado": "identico",
+        "sha256": "77906ab75354c23ab555df1889e6b749dd9b74dfccec6d63b996a8d1cdb02333"
+      },
+      {
+        "archivo": "01_composicion_expresiones.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/01_composicion_expresiones.rpy",
+        "fecha": "2026-10-10T20:50:07.942161",
+        "estado": "version_distinta",
+        "sha256": "4f23b5823b5c29f4b95020801bc7c3dc4fc45705b59f12c6ccbbaf9745a039f6"
+      },
+      {
+        "archivo": "01_config.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/01_config.rpy",
+        "fecha": "2026-10-10T20:50:07.847581",
+        "estado": "identico",
+        "sha256": "37387b02f845d6c361d8ff33e8f014ee75fa71351e042d024197b68894afa547"
+      },
+      {
+        "archivo": "02_companeros_expresiones.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/02_companeros_expresiones.rpy",
+        "fecha": "2026-10-10T20:50:07.900805",
+        "estado": "version_distinta",
+        "sha256": "798520e57c124227ca4a1d283806ee27c5761ae37cd3d06127568b46f3948cfb"
+      },
+      {
+        "archivo": "02_dorian_expresiones.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/02_dorian_expresiones.rpy",
+        "fecha": "2026-10-10T20:50:07.913939",
+        "estado": "version_distinta",
+        "sha256": "0782af0545402bb6154c6a7fd8130e5da7db53b3b3946032efa2f30d5ad48654"
+      },
+      {
+        "archivo": "02_enemigos_revision.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/02_enemigos_revision.rpy",
+        "fecha": "2026-10-10T20:50:07.942779",
+        "estado": "version_distinta",
+        "sha256": "798bc4488c7550d8ffd2ebeb1e19f5a3fe06a58e9727210b1f2b6dd1f34d3031"
+      },
+      {
+        "archivo": "02_mira_expresiones.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/02_mira_expresiones.rpy",
+        "fecha": "2026-10-10T20:50:07.948415",
+        "estado": "version_distinta",
+        "sha256": "71f853f39f346e62840dabbd501378db3e355342ddda98f1aa4314b9fc0c19f6"
+      },
+      {
+        "archivo": "02_personajes.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/02_personajes.rpy",
+        "fecha": "2026-10-10T20:50:07.846210",
+        "estado": "version_distinta",
+        "sha256": "ba3660a04e281b5239fb26176655f3d01b07714f5a7e7ecb5c86dfea56ab4a05"
+      },
+      {
+        "archivo": "03_tiempo.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/03_tiempo.rpy",
+        "fecha": "2026-10-10T20:50:07.772497",
+        "estado": "identico",
+        "sha256": "b8fd4b8368112f93005ee9dbf8f053ce95aec9a6e1d2abc474e0bdc5437df981"
+      },
+      {
+        "archivo": "04_nodos_base.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/04_nodos_base.rpy",
+        "fecha": "2026-10-10T20:50:07.804997",
+        "estado": "version_distinta",
+        "sha256": "7bfb30309fb3d2cf8b73dc5b2c66eaae880433f7016c8c39ec387e2387a967ab"
+      },
+      {
+        "archivo": "05_niveles.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/05_niveles.rpy",
+        "fecha": "2026-10-10T20:50:07.875666",
+        "estado": "identico",
+        "sha256": "747b3cbe4821fa6acc442d9bf5025bd9f4746a37222aaf1fc688cea0c8d29c88"
+      },
+      {
+        "archivo": "06_afinidad.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/06_afinidad.rpy",
+        "fecha": "2026-10-10T20:50:07.915271",
+        "estado": "identico",
+        "sha256": "86482544eeade1efcee6e0d80bc2d9aebed2edf801a26dfff55ba2524f270d67"
+      },
+      {
+        "archivo": "06_progresion_ff4.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/06_progresion_ff4.rpy",
+        "fecha": "2026-10-10T20:50:07.892930",
+        "estado": "identico",
+        "sha256": "f50ee2e11738f475b1ef6deb711a6d485f3098946e8ff4ac26193b314d49bb56"
+      },
+      {
+        "archivo": "07_habilidades.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/07_habilidades.rpy",
+        "fecha": "2026-10-10T20:50:07.894612",
+        "estado": "identico",
+        "sha256": "52ba641dd414d6bc76dae725524a0269c6e89cc81bcf4f6514cf2a64caa52c3b"
+      },
+      {
+        "archivo": "08_armas.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/08_armas.rpy",
+        "fecha": "2026-10-10T20:50:07.822668",
+        "estado": "version_distinta",
+        "sha256": "23f6253030b76e3cd9f1799a932beb707518466a61e2d41639419015ca141219"
+      },
+      {
+        "archivo": "09_combate.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/09_combate.rpy",
+        "fecha": "2026-10-10T20:50:07.844134",
+        "estado": "version_distinta",
+        "sha256": "8c8623af21d66ef8e13b0840333f704f4c27c7710328e2ed35437ffe653e8f76"
+      },
+      {
+        "archivo": "10_party.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/10_party.rpy",
+        "fecha": "2026-10-10T20:50:07.810861",
+        "estado": "identico",
+        "sha256": "f11617648c7d9e0e953e5baf5f24f6edab08426d824c645cf5e4aaf6a60fc4ba"
+      },
+      {
+        "archivo": "11_mochila.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/11_mochila.rpy",
+        "fecha": "2026-10-10T20:50:07.815252",
+        "estado": "version_distinta",
+        "sha256": "9b03a82594e5bd916606e6e4d1f0a489c22303fbc836e4e59fc567063e8577a0"
+      },
+      {
+        "archivo": "12_diario.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/12_diario.rpy",
+        "fecha": "2026-10-10T20:50:07.917468",
+        "estado": "identico",
+        "sha256": "db66ac29f25fb4ffc464c503cb8eb8a5238a473bbb4558c07d9a4480976b9a98"
+      },
+      {
+        "archivo": "12_encargos_equipo.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/12_encargos_equipo.rpy",
+        "fecha": "2026-10-10T20:50:07.926530",
+        "estado": "identico",
+        "sha256": "0fba8e7f3eaaec174b5815115b093fb296e5f56ed3dae7fb361729ebc33dc55b"
+      },
+      {
+        "archivo": "13_bestiario.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/13_bestiario.rpy",
+        "fecha": "2026-10-10T20:50:07.870048",
+        "estado": "identico",
+        "sha256": "f03b8981ef4b96990a9d254b66935a94c75fa22712f379b868426c7ea91ce174"
+      },
+      {
+        "archivo": "13_diario_campo.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/13_diario_campo.rpy",
+        "fecha": "2026-10-10T20:50:07.913213",
+        "estado": "identico",
+        "sha256": "5aa3b843a13febdcff8f055785b96f63a5826935b6f0c68e7d5c58a493087ae3"
+      },
+      {
+        "archivo": "14_estados.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/14_estados.rpy",
+        "fecha": "2026-10-10T20:50:07.907191",
+        "estado": "identico",
+        "sha256": "a0a456dee242e15f152ba6e5c1e4d4445902ad9c5b6d315bd21ed632e6fc0bf3"
+      },
+      {
+        "archivo": "15_tecnicas_combinadas.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/15_tecnicas_combinadas.rpy",
+        "fecha": "2026-10-10T20:50:07.936428",
+        "estado": "version_distinta",
+        "sha256": "24801debde149735857645ead6aebf23e9212497aae11b67635f94c78dfea6d2"
+      },
+      {
+        "archivo": "16_eventos_stats_economia.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/16_eventos_stats_economia.rpy",
+        "fecha": "2026-10-10T20:50:07.807788",
+        "estado": "identico",
+        "sha256": "9ea9d168a406b2ca4de4d45c94d81ea44946634f78a94cfcfc5a799b77caa331"
+      },
+      {
+        "archivo": "17_magia.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/17_magia.rpy",
+        "fecha": "2026-10-10T20:50:07.778930",
+        "estado": "identico",
+        "sha256": "a40cc499b1814594e21a92679eaebab1ca29506e97a91b4bbedd52e21d191e9e"
+      },
+      {
+        "archivo": "18_enemigos_economia.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/18_enemigos_economia.rpy",
+        "fecha": "2026-10-10T20:50:07.790155",
+        "estado": "version_distinta",
+        "sha256": "658bba746d252cb8ddb1ac9f24da15eda1aef9c893e0c91b331d1cb8510dc749"
+      },
+      {
+        "archivo": "19_progresion.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/19_progresion.rpy",
+        "fecha": "2026-10-10T20:50:07.809154",
+        "estado": "version_distinta",
+        "sha256": "8dc5f0ee1ed15b5568e4af0cc3f42e9825b2d8d37ab43d1401c64e8a7f216457"
+      },
+      {
+        "archivo": "20_dificultad_fatiga.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/20_dificultad_fatiga.rpy",
+        "fecha": "2026-10-10T20:50:07.779837",
+        "estado": "identico",
+        "sha256": "4ead37d18d1e244fd1dbb26956874d793dea4e104fd05d940e324bf805751199"
+      },
+      {
+        "archivo": "20_presentacion_don.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/20_presentacion_don.rpy",
+        "fecha": "2026-10-10T20:50:07.933864",
+        "estado": "identico",
+        "sha256": "838e6c070d2d077badd311801125a138e40b2e7abf0c750a484c478a3be3e407"
+      },
+      {
+        "archivo": "20_tutorial.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/20_tutorial.rpy",
+        "fecha": "2026-10-10T20:50:07.781891",
+        "estado": "version_distinta",
+        "sha256": "b3aaae70b735fccd5d3f69c7579ec79beffb0010dce7873d2b0a7b9a5d59d035"
+      },
+      {
+        "archivo": "21_aldenbrock_dialogos.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/21_aldenbrock_dialogos.rpy",
+        "fecha": "2026-10-10T20:50:07.892075",
+        "estado": "version_distinta",
+        "sha256": "33c8442a0b498ac7c243281639d74f642185bb233955c120bdb28eb75c0bdcb7"
+      },
+      {
+        "archivo": "22_aldenbrock_nodos.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/22_aldenbrock_nodos.rpy",
+        "fecha": "2026-10-10T20:50:07.783087",
+        "estado": "identico",
+        "sha256": "023a681afd5ce5775d7a75e671e0e68bc1962d4db61d28f6c8417831ca6052fd"
+      },
+      {
+        "archivo": "23_recursos_manual.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/23_recursos_manual.rpy",
+        "fecha": "2026-10-10T20:50:07.793668",
+        "estado": "version_distinta",
+        "sha256": "f7c9c557a2dbe5bd0fc799f3cceeb50b735b0f28ec9d44983cd35131eb27ab68"
+      },
+      {
+        "archivo": "24_prueba_don_prota.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/24_prueba_don_prota.rpy",
+        "fecha": "2026-10-10T20:50:07.960784",
+        "estado": "version_distinta",
+        "sha256": "2bd07ab51b27deadda0277d9a20de9870b69b912010ae0393c0a181dfb0a4fcf"
+      },
+      {
+        "archivo": "24_tutorial_pertenencias.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/24_tutorial_pertenencias.rpy",
+        "fecha": "2026-10-10T20:50:07.919593",
+        "estado": "identico",
+        "sha256": "0d3f567d0a2e9f17e84a6b42bfafd0076c8da629bf5d743f8211da1e9b25fadc"
+      },
+      {
+        "archivo": "25_guardado_jefes.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/25_guardado_jefes.rpy",
+        "fecha": "2026-10-10T20:50:07.901384",
+        "estado": "identico",
+        "sha256": "05684ae81a16ce289a8b710e0aa39517ec6f148bc280b0db4eadf5a319c38547"
+      },
+      {
+        "archivo": "26_templos_elementales.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/26_templos_elementales.rpy",
+        "fecha": "2026-10-10T20:50:07.975557",
+        "estado": "version_distinta",
+        "sha256": "664d648bcfc286db9d98612419cb197677523831946c8bc55228690f4b12c463"
+      },
+      {
+        "archivo": "27_mejoras_arcos.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/27_mejoras_arcos.rpy",
+        "fecha": "2026-10-10T20:50:07.799217",
+        "estado": "identico",
+        "sha256": "e7333952f1369b989164f509a30ae591d91a9eba6451e8978064d582713db9c9"
+      },
+      {
+        "archivo": "28_revision_jugabilidad.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/28_revision_jugabilidad.rpy",
+        "fecha": "2026-10-10T20:50:07.977431",
+        "estado": "identico",
+        "sha256": "5671c8851794b886e49a0d801d86190aaa59f6fb490610a94e47a5dedb83cd28"
+      },
+      {
+        "archivo": "28_stats_companeros.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/28_stats_companeros.rpy",
+        "fecha": "2026-10-10T20:50:07.928530",
+        "estado": "identico",
+        "sha256": "77656d178d01de7d7f791eb9a9ebd64976541cf3804368e744d3220837f48c68"
+      },
+      {
+        "archivo": "29_avisos_combate.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/29_avisos_combate.rpy",
+        "fecha": "2026-10-10T20:50:07.927220",
+        "estado": "identico",
+        "sha256": "00bca56167b4f9af236144f18dc9e7d08b8855a518d602114080dc7db3f40c50"
+      },
+      {
+        "archivo": "29_compras_cantidad.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/29_compras_cantidad.rpy",
+        "fecha": "2026-10-10T20:50:07.904343",
+        "estado": "identico",
+        "sha256": "d1aa5f2fa54774030a874f5ec298efd91f4d66834eda43f11f6c1da02d9aa511"
+      },
+      {
+        "archivo": "29_examen_aldric.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/29_examen_aldric.rpy",
+        "fecha": "2026-10-10T20:50:07.968671",
+        "estado": "identico",
+        "sha256": "9e56097a4fd190e7016be0b4a28437b694f3ec7fdccb5f71d6bf065a88723b81"
+      },
+      {
+        "archivo": "29_nodos_historia.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/29_nodos_historia.rpy",
+        "fecha": "2026-10-10T20:50:07.861669",
+        "estado": "version_distinta",
+        "sha256": "499e5bddfd34779ac66f71cd9a612d656e5561508c9d9ac91c4b3dca123da516"
+      },
+      {
+        "archivo": "29_progreso_rutas_don.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/29_progreso_rutas_don.rpy",
+        "fecha": "2026-10-10T20:50:07.824574",
+        "estado": "identico",
+        "sha256": "54dc7d0dbbc4aae15679154f48289d270aea530111ad59bf4ba0becbda66513f"
+      },
+      {
+        "archivo": "29_visual_entrenamiento.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/29_visual_entrenamiento.rpy",
+        "fecha": "2026-10-10T20:50:07.860456",
+        "estado": "version_distinta",
+        "sha256": "20036cc2c74c0f2f96c5abf01df1fc680e6ed19dfddd071a101e70df6a51d82f"
+      },
+      {
+        "archivo": "30_ciudadela_nodos.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/30_ciudadela_nodos.rpy",
+        "fecha": "2026-10-10T20:50:07.953156",
+        "estado": "identico",
+        "sha256": "ad1df22e2fd2834064092c40b0472f2956d2960c559c2c089e0b5e7f548da0cb"
+      },
+      {
+        "archivo": "31_ciudadela_dialogos.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/31_ciudadela_dialogos.rpy",
+        "fecha": "2026-10-10T20:50:07.833669",
+        "estado": "version_distinta",
+        "sha256": "c1f596078583d130591fed1a68ab6cc626c58c24ad72462327c4c7037e927073"
+      },
+      {
+        "archivo": "32_ciudadela_reclutas.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/32_ciudadela_reclutas.rpy",
+        "fecha": "2026-10-10T20:50:07.920927",
+        "estado": "identico",
+        "sha256": "fdc75be85c7cd31b8b6c8ddd095a0d080486ae95efe7e037f428a4cf6ae6d23d"
+      },
+      {
+        "archivo": "32_irene_gremio.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/32_irene_gremio.rpy",
+        "fecha": "2026-10-10T20:50:07.923670",
+        "estado": "version_distinta",
+        "sha256": "bd828f0eb4b35aa1e1496342ff95aa9458ccaffb1aa132c8612892fb790aa8f1"
+      },
+      {
+        "archivo": "33_gremio_minijefes.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/33_gremio_minijefes.rpy",
+        "fecha": "2026-10-10T20:50:07.943523",
+        "estado": "identico",
+        "sha256": "36bb9f8c6c21a8f7bdac5fccdf92e99099862268107884a02ed9c52a15c70d06"
+      },
+      {
+        "archivo": "34_misiones_arcos_ciudadela.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/34_misiones_arcos_ciudadela.rpy",
+        "fecha": "2026-10-10T20:50:07.896670",
+        "estado": "identico",
+        "sha256": "026c08f29be1a6a9817cfac55e3f657d6d39ec8fdebf00aade379b9d863153a0"
+      },
+      {
+        "archivo": "35_ajustes_sin_arte.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/35_ajustes_sin_arte.rpy",
+        "fecha": "2026-10-10T20:50:07.911190",
+        "estado": "identico",
+        "sha256": "22f7b8e8b4b01a5437c1858f32f6fa212ed19f44e813051d4fd5835152a32962"
+      },
+      {
+        "archivo": "36_ciudadela_vidas_y_misiones.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/36_ciudadela_vidas_y_misiones.rpy",
+        "fecha": "2026-10-10T20:50:07.822003",
+        "estado": "version_distinta",
+        "sha256": "46234b7b9d8dd068906928fe3ae6204e29da4d2d77d807bda9cc33510915f016"
+      },
+      {
+        "archivo": "37_coliseo_fugitivo.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/37_coliseo_fugitivo.rpy",
+        "fecha": "2026-10-10T20:50:07.947504",
+        "estado": "version_distinta",
+        "sha256": "13ee88020936e538d35ad8282816fe17300ad413da0921f4e783077eac5e17ee"
+      },
+      {
+        "archivo": "38_bardo_memoria.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/38_bardo_memoria.rpy",
+        "fecha": "2026-10-10T20:50:07.958942",
+        "estado": "version_distinta",
+        "sha256": "ee35ec2011f09c3a8a9c095a6af9ae7cc1b62492c89e7bbe52c92211ecaa61c8"
+      },
+      {
+        "archivo": "39_gremio_rutas_personales.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/39_gremio_rutas_personales.rpy",
+        "fecha": "2026-10-10T20:50:07.786368",
+        "estado": "version_distinta",
+        "sha256": "3b8d29884904c6c9754c206219e31b7669e3523d2318919aeac26e8d6b58eff7"
+      },
+      {
+        "archivo": "43_arte_retornado.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/43_arte_retornado.rpy",
+        "fecha": "2026-10-10T20:50:07.827558",
+        "estado": "version_distinta",
+        "sha256": "e096f489b4503a75fd8cd3b428837bc96e91359688ed2d0eb5f3aa46b1cc71cf"
+      },
+      {
+        "archivo": "44_ciudadela_acuarela.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/44_ciudadela_acuarela.rpy",
+        "fecha": "2026-10-10T20:50:07.905626",
+        "estado": "version_distinta",
+        "sha256": "1a999becde5d5ce316524d161ad00e447fd4f054b9071e9f876eb5410c8713da"
+      },
+      {
+        "archivo": "45_avenida_principal.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/45_avenida_principal.rpy",
+        "fecha": "2026-10-10T20:50:07.927883",
+        "estado": "version_distinta",
+        "sha256": "ec15d1d77712a33e833c2c8329ce94d75a17fc58ba09d6fcf7bd16eff93dba2f"
+      },
+      {
+        "archivo": "46_asalto_ciudadela.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/46_asalto_ciudadela.rpy",
+        "fecha": "2026-10-10T20:50:07.851669",
+        "estado": "version_distinta",
+        "sha256": "e5ece6853df66b0a2a5a27f2ba91047bf4f9187150274a3e0bb17c1feda167ef"
+      },
+      {
+        "archivo": "47_asalto_escenas.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/47_asalto_escenas.rpy",
+        "fecha": "2026-10-10T20:50:07.837995",
+        "estado": "version_distinta",
+        "sha256": "86de37b5ec0a2ecdc0e966629a3a451a3643b1d865029eebd6b75b3c68e482be"
+      },
+      {
+        "archivo": "48_arte_asalto.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/48_arte_asalto.rpy",
+        "fecha": "2026-10-10T20:50:07.790930",
+        "estado": "version_distinta",
+        "sha256": "511d2eb7dc92075357723ff0e32f96ebec438c4ce87fde5fbac199b119400a91"
+      },
+      {
+        "archivo": "50_arcos_mira.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/50_arcos_mira.rpy",
+        "fecha": "2026-10-10T20:50:07.974352",
+        "estado": "version_distinta",
+        "sha256": "e74ca6a3f63f33358fda53e8cddfad8755921bf635ff53a32a9d41011adb4e38"
+      },
+      {
+        "archivo": "51_arcos_dorian.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/51_arcos_dorian.rpy",
+        "fecha": "2026-10-10T20:50:07.882504",
+        "estado": "version_distinta",
+        "sha256": "d337a762d6e28d9df02f879fbcc2583a00abaaac89713788e1fd8e23daa3dffc"
+      },
+      {
+        "archivo": "52_arcos_wren.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/52_arcos_wren.rpy",
+        "fecha": "2026-10-10T20:50:07.958942",
+        "estado": "version_distinta",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "archivo": "53_arcos_theron.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/53_arcos_theron.rpy",
+        "fecha": "2026-10-10T20:50:07.918348",
+        "estado": "version_distinta",
+        "sha256": "0f527cfb55f7854a98ff129442e82a8f53e7b1fb8ef4a6c949b6713a4150d60b"
+      },
+      {
+        "archivo": "54_arcos_elyra.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/54_arcos_elyra.rpy",
+        "fecha": "2026-10-10T20:50:07.883885",
+        "estado": "version_distinta",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "archivo": "55_arcos_sable.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/55_arcos_sable.rpy",
+        "fecha": "2026-10-10T20:50:07.929194",
+        "estado": "version_distinta",
+        "sha256": "76fec6570569fd08978aaf6fd65e8abb06fc04ca28422e6de88e509af0e3e035"
+      },
+      {
+        "archivo": "56_arcos_bram.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/56_arcos_bram.rpy",
+        "fecha": "2026-10-10T20:50:07.963549",
+        "estado": "version_distinta",
+        "sha256": "57aafe257031a8b137ca63a57ac1c0dd1f7d82b88e2c66b2a0378b51dd926b85"
+      },
+      {
+        "archivo": "57_eventos_secundarios_v2.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/57_eventos_secundarios_v2.rpy",
+        "fecha": "2026-10-10T20:50:07.857546",
+        "estado": "version_distinta",
+        "sha256": "9df806cafcd7b9c6e657acb79b2b0a112997e16511110293d78d2031711b360f"
+      },
+      {
+        "archivo": "58_revision_aldea.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/58_revision_aldea.rpy",
+        "fecha": "2026-10-10T20:50:07.932807",
+        "estado": "version_distinta",
+        "sha256": "9a997ccd09dea146e622892fd27c6f35d6e82f0d8694a16cb16906d0e4b0590b"
+      },
+      {
+        "archivo": "59_audio_puente_emocional.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_audio_puente_emocional.rpy",
+        "fecha": "2026-10-10T20:50:07.965811",
+        "estado": "identico",
+        "sha256": "c37605f6e5a724e69f9eb904b2b97646c298f94d3a305a78a25eeacc9dc271fd"
+      },
+      {
+        "archivo": "59_bosque_escalones.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_bosque_escalones.rpy",
+        "fecha": "2026-10-10T20:50:07.800350",
+        "estado": "version_distinta",
+        "sha256": "3688cd9e82fd6c4ce2d0ed10b5dcddb0a28738bb8ef639f9885c130a1132ce97"
+      },
+      {
+        "archivo": "59_citas_bestiario.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_citas_bestiario.rpy",
+        "fecha": "2026-10-10T20:50:07.954942",
+        "estado": "identico",
+        "sha256": "1e5987041a169007849ff5da3077493c1b294a5f806aee6af0e3a88c4a1a5ea4"
+      },
+      {
+        "archivo": "59_ciudadela_autor.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_ciudadela_autor.rpy",
+        "fecha": "2026-10-10T20:50:07.858669",
+        "estado": "version_distinta",
+        "sha256": "9403a5222e4f7cc7261e726405f4cf23d772f5f18b3a08e2a620a217fb54544d"
+      },
+      {
+        "archivo": "59_ciudadela_norte.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_ciudadela_norte.rpy",
+        "fecha": "2026-10-10T20:50:07.941440",
+        "estado": "version_distinta",
+        "sha256": "0c479247cdfcd618f09749304ad459fb417140bb9e59c340bb8b99a2ac56b638"
+      },
+      {
+        "archivo": "59_colores_dialogo.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_colores_dialogo.rpy",
+        "fecha": "2026-10-10T20:50:07.881844",
+        "estado": "identico",
+        "sha256": "a2118a3f3217316e3252660bc9b480f874387d8ebf3316e20dbe2356d31532cf"
+      },
+      {
+        "archivo": "59_combo_puente.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_combo_puente.rpy",
+        "fecha": "2026-10-10T20:50:07.883885",
+        "estado": "version_distinta",
+        "sha256": "6dfc23c63c9653a37ddaa89f2f56cb78095d486ca8bd6eb967c464f8c224aa1e"
+      },
+      {
+        "archivo": "59_combos_freemium.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_combos_freemium.rpy",
+        "fecha": "2026-10-10T20:50:07.980770",
+        "estado": "version_distinta",
+        "sha256": "d6523bbd73934791d66f06add6551741c4c644738680ee462fb89463a3f25137"
+      },
+      {
+        "archivo": "59_cuervos_karmilla.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_cuervos_karmilla.rpy",
+        "fecha": "2026-10-10T20:50:07.864230",
+        "estado": "version_distinta",
+        "sha256": "dfbcfb8ae4411fa10912354679dd00918e9d5b6f20dd410ad7f2f9287ad59f1d"
+      },
+      {
+        "archivo": "59_dialogos_visibles.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_dialogos_visibles.rpy",
+        "fecha": "2026-10-10T20:50:07.798428",
+        "estado": "version_distinta",
+        "sha256": "dc324827ea1cd5f9ee6d52cbfba92ee4437a2ea80e8bc4e3035260b268af0dba"
+      },
+      {
+        "archivo": "59_ents_tierra.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_ents_tierra.rpy",
+        "fecha": "2026-10-10T20:50:07.774554",
+        "estado": "identico",
+        "sha256": "37aedb8c3fd635327a16f9a9bddbabcffd7d7c0db3796aa2f1323e628ed44f8a"
+      },
+      {
+        "archivo": "59_escolta_silvan.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_escolta_silvan.rpy",
+        "fecha": "2026-10-10T20:50:07.865893",
+        "estado": "version_distinta",
+        "sha256": "4eeb4c746414f3b2d960c47014820301ee66a7112987659882b1ce9b068e1986"
+      },
+      {
+        "archivo": "59_expresiones_kael.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_expresiones_kael.rpy",
+        "fecha": "2026-10-10T20:50:07.846833",
+        "estado": "version_distinta",
+        "sha256": "d3d4b6129af7b8dc2dd83bdbba0d1cf8bd9ff53edf408a847830281ed00d6243"
+      },
+      {
+        "archivo": "59_hacha_hector.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_hacha_hector.rpy",
+        "fecha": "2026-10-10T20:50:07.773615",
+        "estado": "identico",
+        "sha256": "5ea7878819bd8f288983928dc79da2d49599260a7590b85ff8b66062a55280e4"
+      },
+      {
+        "archivo": "59_karmilla_auxilio.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_karmilla_auxilio.rpy",
+        "fecha": "2026-10-10T20:50:07.839712",
+        "estado": "identico",
+        "sha256": "6fa2a80feb10d2d48c4a8a616b9cf9ade2270a449f75cf9275e093e9f1ca97f7"
+      },
+      {
+        "archivo": "59_mapa_cierres.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_mapa_cierres.rpy",
+        "fecha": "2026-10-10T20:50:07.903449",
+        "estado": "identico",
+        "sha256": "115698d11005746422bf9b6bf5e9cbfacec99a1e9fe289c58b629e0d81da6000"
+      },
+      {
+        "archivo": "59_orfanato_historias.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_orfanato_historias.rpy",
+        "fecha": "2026-10-10T20:50:07.951847",
+        "estado": "version_distinta",
+        "sha256": "f13a30d12d3977b23728cffb1f7e122d587fbcfc00a571020498e09339342296"
+      },
+      {
+        "archivo": "59_reacciones_combate.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_reacciones_combate.rpy",
+        "fecha": "2026-10-10T20:50:07.937462",
+        "estado": "identico",
+        "sha256": "2a32842e0a932a52658ee838d87e72a1d7524ea8e37c70be2033c68bb09511fa"
+      },
+      {
+        "archivo": "59_revision_playtest.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_revision_playtest.rpy",
+        "fecha": "2026-10-10T20:50:07.880861",
+        "estado": "version_distinta",
+        "sha256": "1d2ad4fe0dac846312209817ae3750971efc0608f16a488b5c7a41ad63df53b6"
+      },
+      {
+        "archivo": "59_sable_coliseo.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_sable_coliseo.rpy",
+        "fecha": "2026-10-10T20:50:07.899925",
+        "estado": "identico",
+        "sha256": "625a0ca628e0738761f6c77d5d121cefb46616ec2c6c2dbcf5c816dabaa7f381"
+      },
+      {
+        "archivo": "59_secuencia_puente.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_secuencia_puente.rpy",
+        "fecha": "2026-10-10T20:50:07.770082",
+        "estado": "version_distinta",
+        "sha256": "3e661080ded855045a319f8321d547855dc0800748690e5c6f5cb3e4ea3a4f75"
+      },
+      {
+        "archivo": "59_sprites_armas.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_sprites_armas.rpy",
+        "fecha": "2026-10-10T20:50:07.838896",
+        "estado": "version_distinta",
+        "sha256": "df5e19a4250b0b9af10bccc7d11fa4ca5a3d0cad259815fedb2c23dc5216c111"
+      },
+      {
+        "archivo": "59_tonicos_nessa.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_tonicos_nessa.rpy",
+        "fecha": "2026-10-10T20:50:07.825901",
+        "estado": "identico",
+        "sha256": "81d9d9bfea558b2d995ee25cef6821988ac5f2f6fb7d9ce315954d14a67d0793"
+      },
+      {
+        "archivo": "59_troll_dorian.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/59_troll_dorian.rpy",
+        "fecha": "2026-10-10T20:50:07.964360",
+        "estado": "identico",
+        "sha256": "14ff5f453c2776ca82749e865ad0fd5e0dbc44fb235e1c130d97059341784558"
+      },
+      {
+        "archivo": "60_bosque_costa_mina.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/60_bosque_costa_mina.rpy",
+        "fecha": "2026-10-10T20:50:07.806999",
+        "estado": "version_distinta",
+        "sha256": "c3dbd0d5b8134c7c767c1b9d8a91e569bd2c5999670ca6abc30981a16e40a899"
+      },
+      {
+        "archivo": "89_bocetos_iniciales.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/89_bocetos_iniciales.rpy",
+        "fecha": "2026-10-10T20:50:07.944211",
+        "estado": "identico",
+        "sha256": "1d47ba38c34149b9209ea51c0e986f4338f0f56ee5dd13053c4bef1aa77bddf7"
+      },
+      {
+        "archivo": "89_fondos_horarios.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/89_fondos_horarios.rpy",
+        "fecha": "2026-10-10T20:50:07.878804",
+        "estado": "version_distinta",
+        "sha256": "56e548a08f2eb9800fcaa275ba205d8ef28c0c27fb4e10ffdca6f53bf0061827"
+      },
+      {
+        "archivo": "90_errores.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/90_errores.rpy",
+        "fecha": "2026-10-10T20:50:07.854778",
+        "estado": "version_distinta",
+        "sha256": "9d148ecdd348888574ed66c99d1b085b330fb4c38696b9fa07b71d5cdffbbce3"
+      },
+      {
+        "archivo": "91_integracion_arcos.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/91_integracion_arcos.rpy",
+        "fecha": "2026-10-10T20:50:07.964819",
+        "estado": "version_distinta",
+        "sha256": "561d103d6064c0d271eec75dfd53dbce2cc37b2972ae4e69cb4cb5d54197d2d4"
+      },
+      {
+        "archivo": "gui.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/gui.rpy",
+        "fecha": "2026-10-10T20:50:07.893830",
+        "estado": "identico",
+        "sha256": "5d640f0c4878f934c1c55ff48f04f5ce1d66cdb8665ba197368824d300bb68d4"
+      },
+      {
+        "archivo": "guisupport.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/guisupport.rpy",
+        "fecha": "2026-10-10T20:50:07.855398",
+        "estado": "identico",
+        "sha256": "94c11e6010c6593061755e9d2158759f524d905fe4411fb7b064c2dfbe2ebd0e"
+      },
+      {
+        "archivo": "options.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/options.rpy",
+        "fecha": "2026-10-10T20:50:07.981772",
+        "estado": "version_distinta",
+        "sha256": "0e68b15c4448953b509e775a17d02693c0aeb8e027677a52f0b54ca622c28f8e"
+      },
+      {
+        "archivo": "screens.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/screens.rpy",
+        "fecha": "2026-10-10T20:50:07.874236",
+        "estado": "version_distinta",
+        "sha256": "64f6ab06fac34d6ae7ae0dca7a82cbef2d369c9c09af51f7af3e5fdbfb700382"
+      },
+      {
+        "archivo": "script.rpy",
+        "origen": "/home/gerardo/Desktop/Braviestale-demo-20261010/proyecto/game/script.rpy",
+        "fecha": "2026-10-10T20:50:07.874849",
+        "estado": "version_distinta",
+        "sha256": "30f3977b6c35bda264c6ea8c723ad73003cde040d4bcb8d0b3764600d1a6e7e6"
+      }
+    ],
+    "visual": [
+      {
+        "archivo": "00_audio.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/00_audio.rpy",
+        "fecha": "2026-10-10T20:50:07.973735",
+        "estado": "version_distinta",
+        "sha256": "18334b23812c9de1b4532c09cc17659a0b0ea0311fbadacdde867eb310d46dc4"
+      },
+      {
+        "archivo": "00_core.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/00_core.rpy",
+        "fecha": "2026-10-10T20:50:07.962935",
+        "estado": "version_distinta",
+        "sha256": "1b0b784dc94a4a28d7c0849b829d61753a67cd7e5aaaef478307a74dce1aa1f5"
+      },
+      {
+        "archivo": "00_demo_edicion.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/00_demo_edicion.rpy",
+        "fecha": "2026-10-10T20:50:07.981422",
+        "estado": "solo_copia",
+        "sha256": "675ff11b2de2fc2b064e87858e86f17531f002885c07604dbc07b755f1b73fdf"
+      },
+      {
+        "archivo": "00_design.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/00_design.rpy",
+        "fecha": "2026-10-10T20:50:07.959884",
+        "estado": "identico",
+        "sha256": "657c8538cdc84d0311f42f42a63c4314dc8a5ab43789c72ec87d40a10cc235f1"
+      },
+      {
+        "archivo": "00_dev_flags.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/00_dev_flags.rpy",
+        "fecha": "2026-10-10T20:50:07.970336",
+        "estado": "identico",
+        "sha256": "77906ab75354c23ab555df1889e6b749dd9b74dfccec6d63b996a8d1cdb02333"
+      },
+      {
+        "archivo": "01_composicion_expresiones.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/01_composicion_expresiones.rpy",
+        "fecha": "2026-10-10T20:50:07.942161",
+        "estado": "version_distinta",
+        "sha256": "4f23b5823b5c29f4b95020801bc7c3dc4fc45705b59f12c6ccbbaf9745a039f6"
+      },
+      {
+        "archivo": "01_config.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/01_config.rpy",
+        "fecha": "2026-10-10T20:50:07.847581",
+        "estado": "identico",
+        "sha256": "37387b02f845d6c361d8ff33e8f014ee75fa71351e042d024197b68894afa547"
+      },
+      {
+        "archivo": "02_companeros_expresiones.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/02_companeros_expresiones.rpy",
+        "fecha": "2026-10-10T20:50:07.900805",
+        "estado": "version_distinta",
+        "sha256": "798520e57c124227ca4a1d283806ee27c5761ae37cd3d06127568b46f3948cfb"
+      },
+      {
+        "archivo": "02_dorian_expresiones.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/02_dorian_expresiones.rpy",
+        "fecha": "2026-10-10T20:50:07.913939",
+        "estado": "version_distinta",
+        "sha256": "0782af0545402bb6154c6a7fd8130e5da7db53b3b3946032efa2f30d5ad48654"
+      },
+      {
+        "archivo": "02_enemigos_revision.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/02_enemigos_revision.rpy",
+        "fecha": "2026-10-10T20:50:07.942779",
+        "estado": "version_distinta",
+        "sha256": "798bc4488c7550d8ffd2ebeb1e19f5a3fe06a58e9727210b1f2b6dd1f34d3031"
+      },
+      {
+        "archivo": "02_mira_expresiones.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/02_mira_expresiones.rpy",
+        "fecha": "2026-10-10T20:50:07.948415",
+        "estado": "version_distinta",
+        "sha256": "71f853f39f346e62840dabbd501378db3e355342ddda98f1aa4314b9fc0c19f6"
+      },
+      {
+        "archivo": "02_personajes.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/02_personajes.rpy",
+        "fecha": "2026-10-10T20:50:07.846210",
+        "estado": "version_distinta",
+        "sha256": "ba3660a04e281b5239fb26176655f3d01b07714f5a7e7ecb5c86dfea56ab4a05"
+      },
+      {
+        "archivo": "03_tiempo.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/03_tiempo.rpy",
+        "fecha": "2026-10-10T20:50:07.772497",
+        "estado": "identico",
+        "sha256": "b8fd4b8368112f93005ee9dbf8f053ce95aec9a6e1d2abc474e0bdc5437df981"
+      },
+      {
+        "archivo": "04_nodos_base.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/04_nodos_base.rpy",
+        "fecha": "2026-10-10T20:50:07.804997",
+        "estado": "version_distinta",
+        "sha256": "7bfb30309fb3d2cf8b73dc5b2c66eaae880433f7016c8c39ec387e2387a967ab"
+      },
+      {
+        "archivo": "05_niveles.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/05_niveles.rpy",
+        "fecha": "2026-10-10T20:50:07.875666",
+        "estado": "identico",
+        "sha256": "747b3cbe4821fa6acc442d9bf5025bd9f4746a37222aaf1fc688cea0c8d29c88"
+      },
+      {
+        "archivo": "06_afinidad.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/06_afinidad.rpy",
+        "fecha": "2026-10-10T20:50:07.915271",
+        "estado": "identico",
+        "sha256": "86482544eeade1efcee6e0d80bc2d9aebed2edf801a26dfff55ba2524f270d67"
+      },
+      {
+        "archivo": "06_progresion_ff4.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/06_progresion_ff4.rpy",
+        "fecha": "2026-10-10T20:50:07.892930",
+        "estado": "identico",
+        "sha256": "f50ee2e11738f475b1ef6deb711a6d485f3098946e8ff4ac26193b314d49bb56"
+      },
+      {
+        "archivo": "07_habilidades.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/07_habilidades.rpy",
+        "fecha": "2026-10-10T20:50:07.894612",
+        "estado": "identico",
+        "sha256": "52ba641dd414d6bc76dae725524a0269c6e89cc81bcf4f6514cf2a64caa52c3b"
+      },
+      {
+        "archivo": "08_armas.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/08_armas.rpy",
+        "fecha": "2026-10-10T20:50:07.822668",
+        "estado": "version_distinta",
+        "sha256": "23f6253030b76e3cd9f1799a932beb707518466a61e2d41639419015ca141219"
+      },
+      {
+        "archivo": "09_combate.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/09_combate.rpy",
+        "fecha": "2026-10-10T20:50:07.844134",
+        "estado": "version_distinta",
+        "sha256": "8c8623af21d66ef8e13b0840333f704f4c27c7710328e2ed35437ffe653e8f76"
+      },
+      {
+        "archivo": "10_party.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/10_party.rpy",
+        "fecha": "2026-10-10T20:50:07.810861",
+        "estado": "identico",
+        "sha256": "f11617648c7d9e0e953e5baf5f24f6edab08426d824c645cf5e4aaf6a60fc4ba"
+      },
+      {
+        "archivo": "11_mochila.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/11_mochila.rpy",
+        "fecha": "2026-10-10T20:50:07.815252",
+        "estado": "version_distinta",
+        "sha256": "9b03a82594e5bd916606e6e4d1f0a489c22303fbc836e4e59fc567063e8577a0"
+      },
+      {
+        "archivo": "12_diario.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/12_diario.rpy",
+        "fecha": "2026-10-10T20:50:07.917468",
+        "estado": "identico",
+        "sha256": "db66ac29f25fb4ffc464c503cb8eb8a5238a473bbb4558c07d9a4480976b9a98"
+      },
+      {
+        "archivo": "12_encargos_equipo.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/12_encargos_equipo.rpy",
+        "fecha": "2026-10-10T20:50:07.926530",
+        "estado": "identico",
+        "sha256": "0fba8e7f3eaaec174b5815115b093fb296e5f56ed3dae7fb361729ebc33dc55b"
+      },
+      {
+        "archivo": "13_bestiario.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/13_bestiario.rpy",
+        "fecha": "2026-10-10T20:50:07.870048",
+        "estado": "identico",
+        "sha256": "f03b8981ef4b96990a9d254b66935a94c75fa22712f379b868426c7ea91ce174"
+      },
+      {
+        "archivo": "13_diario_campo.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/13_diario_campo.rpy",
+        "fecha": "2026-10-10T20:50:07.913213",
+        "estado": "identico",
+        "sha256": "5aa3b843a13febdcff8f055785b96f63a5826935b6f0c68e7d5c58a493087ae3"
+      },
+      {
+        "archivo": "14_estados.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/14_estados.rpy",
+        "fecha": "2026-10-10T20:50:07.907191",
+        "estado": "identico",
+        "sha256": "a0a456dee242e15f152ba6e5c1e4d4445902ad9c5b6d315bd21ed632e6fc0bf3"
+      },
+      {
+        "archivo": "15_tecnicas_combinadas.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/15_tecnicas_combinadas.rpy",
+        "fecha": "2026-10-10T20:50:07.936428",
+        "estado": "version_distinta",
+        "sha256": "24801debde149735857645ead6aebf23e9212497aae11b67635f94c78dfea6d2"
+      },
+      {
+        "archivo": "16_eventos_stats_economia.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/16_eventos_stats_economia.rpy",
+        "fecha": "2026-10-10T20:50:07.807788",
+        "estado": "identico",
+        "sha256": "9ea9d168a406b2ca4de4d45c94d81ea44946634f78a94cfcfc5a799b77caa331"
+      },
+      {
+        "archivo": "17_magia.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/17_magia.rpy",
+        "fecha": "2026-10-10T20:50:07.778930",
+        "estado": "identico",
+        "sha256": "a40cc499b1814594e21a92679eaebab1ca29506e97a91b4bbedd52e21d191e9e"
+      },
+      {
+        "archivo": "18_enemigos_economia.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/18_enemigos_economia.rpy",
+        "fecha": "2026-10-10T20:50:07.790155",
+        "estado": "version_distinta",
+        "sha256": "658bba746d252cb8ddb1ac9f24da15eda1aef9c893e0c91b331d1cb8510dc749"
+      },
+      {
+        "archivo": "19_progresion.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/19_progresion.rpy",
+        "fecha": "2026-10-10T20:50:07.809154",
+        "estado": "version_distinta",
+        "sha256": "8dc5f0ee1ed15b5568e4af0cc3f42e9825b2d8d37ab43d1401c64e8a7f216457"
+      },
+      {
+        "archivo": "20_dificultad_fatiga.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/20_dificultad_fatiga.rpy",
+        "fecha": "2026-10-10T20:50:07.779837",
+        "estado": "identico",
+        "sha256": "4ead37d18d1e244fd1dbb26956874d793dea4e104fd05d940e324bf805751199"
+      },
+      {
+        "archivo": "20_presentacion_don.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/20_presentacion_don.rpy",
+        "fecha": "2026-10-10T20:50:07.933864",
+        "estado": "identico",
+        "sha256": "838e6c070d2d077badd311801125a138e40b2e7abf0c750a484c478a3be3e407"
+      },
+      {
+        "archivo": "20_tutorial.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/20_tutorial.rpy",
+        "fecha": "2026-10-10T20:50:07.781891",
+        "estado": "version_distinta",
+        "sha256": "b3aaae70b735fccd5d3f69c7579ec79beffb0010dce7873d2b0a7b9a5d59d035"
+      },
+      {
+        "archivo": "21_aldenbrock_dialogos.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/21_aldenbrock_dialogos.rpy",
+        "fecha": "2026-10-10T20:50:07.892075",
+        "estado": "version_distinta",
+        "sha256": "33c8442a0b498ac7c243281639d74f642185bb233955c120bdb28eb75c0bdcb7"
+      },
+      {
+        "archivo": "22_aldenbrock_nodos.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/22_aldenbrock_nodos.rpy",
+        "fecha": "2026-10-10T20:50:07.783087",
+        "estado": "identico",
+        "sha256": "023a681afd5ce5775d7a75e671e0e68bc1962d4db61d28f6c8417831ca6052fd"
+      },
+      {
+        "archivo": "23_recursos_manual.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/23_recursos_manual.rpy",
+        "fecha": "2026-10-10T20:50:07.793668",
+        "estado": "version_distinta",
+        "sha256": "f7c9c557a2dbe5bd0fc799f3cceeb50b735b0f28ec9d44983cd35131eb27ab68"
+      },
+      {
+        "archivo": "24_prueba_don_prota.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/24_prueba_don_prota.rpy",
+        "fecha": "2026-10-10T20:50:07.960784",
+        "estado": "version_distinta",
+        "sha256": "2bd07ab51b27deadda0277d9a20de9870b69b912010ae0393c0a181dfb0a4fcf"
+      },
+      {
+        "archivo": "24_tutorial_pertenencias.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/24_tutorial_pertenencias.rpy",
+        "fecha": "2026-10-10T20:50:07.919593",
+        "estado": "identico",
+        "sha256": "0d3f567d0a2e9f17e84a6b42bfafd0076c8da629bf5d743f8211da1e9b25fadc"
+      },
+      {
+        "archivo": "25_guardado_jefes.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/25_guardado_jefes.rpy",
+        "fecha": "2026-10-10T20:50:07.901384",
+        "estado": "identico",
+        "sha256": "05684ae81a16ce289a8b710e0aa39517ec6f148bc280b0db4eadf5a319c38547"
+      },
+      {
+        "archivo": "26_templos_elementales.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/26_templos_elementales.rpy",
+        "fecha": "2026-10-10T20:50:07.975557",
+        "estado": "version_distinta",
+        "sha256": "664d648bcfc286db9d98612419cb197677523831946c8bc55228690f4b12c463"
+      },
+      {
+        "archivo": "27_mejoras_arcos.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/27_mejoras_arcos.rpy",
+        "fecha": "2026-10-10T20:50:07.799217",
+        "estado": "identico",
+        "sha256": "e7333952f1369b989164f509a30ae591d91a9eba6451e8978064d582713db9c9"
+      },
+      {
+        "archivo": "28_revision_jugabilidad.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/28_revision_jugabilidad.rpy",
+        "fecha": "2026-10-10T20:50:07.977431",
+        "estado": "identico",
+        "sha256": "5671c8851794b886e49a0d801d86190aaa59f6fb490610a94e47a5dedb83cd28"
+      },
+      {
+        "archivo": "28_stats_companeros.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/28_stats_companeros.rpy",
+        "fecha": "2026-10-10T20:50:07.928530",
+        "estado": "identico",
+        "sha256": "77656d178d01de7d7f791eb9a9ebd64976541cf3804368e744d3220837f48c68"
+      },
+      {
+        "archivo": "29_avisos_combate.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/29_avisos_combate.rpy",
+        "fecha": "2026-10-10T20:50:07.927220",
+        "estado": "identico",
+        "sha256": "00bca56167b4f9af236144f18dc9e7d08b8855a518d602114080dc7db3f40c50"
+      },
+      {
+        "archivo": "29_compras_cantidad.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/29_compras_cantidad.rpy",
+        "fecha": "2026-10-10T20:50:07.904343",
+        "estado": "identico",
+        "sha256": "d1aa5f2fa54774030a874f5ec298efd91f4d66834eda43f11f6c1da02d9aa511"
+      },
+      {
+        "archivo": "29_examen_aldric.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/29_examen_aldric.rpy",
+        "fecha": "2026-10-10T20:50:07.968671",
+        "estado": "identico",
+        "sha256": "9e56097a4fd190e7016be0b4a28437b694f3ec7fdccb5f71d6bf065a88723b81"
+      },
+      {
+        "archivo": "29_nodos_historia.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/29_nodos_historia.rpy",
+        "fecha": "2026-10-10T20:50:07.861669",
+        "estado": "version_distinta",
+        "sha256": "499e5bddfd34779ac66f71cd9a612d656e5561508c9d9ac91c4b3dca123da516"
+      },
+      {
+        "archivo": "29_progreso_rutas_don.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/29_progreso_rutas_don.rpy",
+        "fecha": "2026-10-10T20:50:07.824574",
+        "estado": "identico",
+        "sha256": "54dc7d0dbbc4aae15679154f48289d270aea530111ad59bf4ba0becbda66513f"
+      },
+      {
+        "archivo": "29_visual_entrenamiento.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/29_visual_entrenamiento.rpy",
+        "fecha": "2026-10-10T20:50:07.860456",
+        "estado": "version_distinta",
+        "sha256": "20036cc2c74c0f2f96c5abf01df1fc680e6ed19dfddd071a101e70df6a51d82f"
+      },
+      {
+        "archivo": "30_ciudadela_nodos.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/30_ciudadela_nodos.rpy",
+        "fecha": "2026-10-10T20:50:07.953156",
+        "estado": "identico",
+        "sha256": "ad1df22e2fd2834064092c40b0472f2956d2960c559c2c089e0b5e7f548da0cb"
+      },
+      {
+        "archivo": "31_ciudadela_dialogos.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/31_ciudadela_dialogos.rpy",
+        "fecha": "2026-10-10T20:50:07.833669",
+        "estado": "version_distinta",
+        "sha256": "c1f596078583d130591fed1a68ab6cc626c58c24ad72462327c4c7037e927073"
+      },
+      {
+        "archivo": "32_ciudadela_reclutas.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/32_ciudadela_reclutas.rpy",
+        "fecha": "2026-10-10T20:50:07.920927",
+        "estado": "identico",
+        "sha256": "fdc75be85c7cd31b8b6c8ddd095a0d080486ae95efe7e037f428a4cf6ae6d23d"
+      },
+      {
+        "archivo": "32_irene_gremio.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/32_irene_gremio.rpy",
+        "fecha": "2026-10-10T20:50:07.923670",
+        "estado": "version_distinta",
+        "sha256": "bd828f0eb4b35aa1e1496342ff95aa9458ccaffb1aa132c8612892fb790aa8f1"
+      },
+      {
+        "archivo": "33_gremio_minijefes.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/33_gremio_minijefes.rpy",
+        "fecha": "2026-10-10T20:50:07.943523",
+        "estado": "identico",
+        "sha256": "36bb9f8c6c21a8f7bdac5fccdf92e99099862268107884a02ed9c52a15c70d06"
+      },
+      {
+        "archivo": "34_misiones_arcos_ciudadela.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/34_misiones_arcos_ciudadela.rpy",
+        "fecha": "2026-10-10T20:50:07.896670",
+        "estado": "identico",
+        "sha256": "026c08f29be1a6a9817cfac55e3f657d6d39ec8fdebf00aade379b9d863153a0"
+      },
+      {
+        "archivo": "35_ajustes_sin_arte.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/35_ajustes_sin_arte.rpy",
+        "fecha": "2026-10-10T20:50:07.911190",
+        "estado": "identico",
+        "sha256": "22f7b8e8b4b01a5437c1858f32f6fa212ed19f44e813051d4fd5835152a32962"
+      },
+      {
+        "archivo": "36_ciudadela_vidas_y_misiones.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/36_ciudadela_vidas_y_misiones.rpy",
+        "fecha": "2026-10-10T20:50:07.822003",
+        "estado": "version_distinta",
+        "sha256": "46234b7b9d8dd068906928fe3ae6204e29da4d2d77d807bda9cc33510915f016"
+      },
+      {
+        "archivo": "37_coliseo_fugitivo.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/37_coliseo_fugitivo.rpy",
+        "fecha": "2026-10-10T20:50:07.947504",
+        "estado": "version_distinta",
+        "sha256": "13ee88020936e538d35ad8282816fe17300ad413da0921f4e783077eac5e17ee"
+      },
+      {
+        "archivo": "38_bardo_memoria.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/38_bardo_memoria.rpy",
+        "fecha": "2026-10-10T20:50:07.958942",
+        "estado": "version_distinta",
+        "sha256": "ee35ec2011f09c3a8a9c095a6af9ae7cc1b62492c89e7bbe52c92211ecaa61c8"
+      },
+      {
+        "archivo": "39_gremio_rutas_personales.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/39_gremio_rutas_personales.rpy",
+        "fecha": "2026-10-10T20:50:07.786368",
+        "estado": "version_distinta",
+        "sha256": "3b8d29884904c6c9754c206219e31b7669e3523d2318919aeac26e8d6b58eff7"
+      },
+      {
+        "archivo": "43_arte_retornado.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/43_arte_retornado.rpy",
+        "fecha": "2026-10-10T20:50:07.827558",
+        "estado": "version_distinta",
+        "sha256": "e096f489b4503a75fd8cd3b428837bc96e91359688ed2d0eb5f3aa46b1cc71cf"
+      },
+      {
+        "archivo": "44_ciudadela_acuarela.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/44_ciudadela_acuarela.rpy",
+        "fecha": "2026-10-10T20:50:07.905626",
+        "estado": "version_distinta",
+        "sha256": "1a999becde5d5ce316524d161ad00e447fd4f054b9071e9f876eb5410c8713da"
+      },
+      {
+        "archivo": "45_avenida_principal.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/45_avenida_principal.rpy",
+        "fecha": "2026-10-10T20:50:07.927883",
+        "estado": "version_distinta",
+        "sha256": "ec15d1d77712a33e833c2c8329ce94d75a17fc58ba09d6fcf7bd16eff93dba2f"
+      },
+      {
+        "archivo": "46_asalto_ciudadela.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/46_asalto_ciudadela.rpy",
+        "fecha": "2026-10-10T20:50:07.851669",
+        "estado": "version_distinta",
+        "sha256": "e5ece6853df66b0a2a5a27f2ba91047bf4f9187150274a3e0bb17c1feda167ef"
+      },
+      {
+        "archivo": "47_asalto_escenas.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/47_asalto_escenas.rpy",
+        "fecha": "2026-10-10T20:50:07.837995",
+        "estado": "version_distinta",
+        "sha256": "86de37b5ec0a2ecdc0e966629a3a451a3643b1d865029eebd6b75b3c68e482be"
+      },
+      {
+        "archivo": "48_arte_asalto.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/48_arte_asalto.rpy",
+        "fecha": "2026-10-10T20:50:07.790930",
+        "estado": "version_distinta",
+        "sha256": "511d2eb7dc92075357723ff0e32f96ebec438c4ce87fde5fbac199b119400a91"
+      },
+      {
+        "archivo": "50_arcos_mira.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/50_arcos_mira.rpy",
+        "fecha": "2026-10-10T20:50:07.974352",
+        "estado": "version_distinta",
+        "sha256": "e74ca6a3f63f33358fda53e8cddfad8755921bf635ff53a32a9d41011adb4e38"
+      },
+      {
+        "archivo": "51_arcos_dorian.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/51_arcos_dorian.rpy",
+        "fecha": "2026-10-10T20:50:07.882504",
+        "estado": "version_distinta",
+        "sha256": "d337a762d6e28d9df02f879fbcc2583a00abaaac89713788e1fd8e23daa3dffc"
+      },
+      {
+        "archivo": "52_arcos_wren.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/52_arcos_wren.rpy",
+        "fecha": "2026-10-10T20:50:07.958942",
+        "estado": "version_distinta",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "archivo": "53_arcos_theron.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/53_arcos_theron.rpy",
+        "fecha": "2026-10-10T20:50:07.918348",
+        "estado": "version_distinta",
+        "sha256": "0f527cfb55f7854a98ff129442e82a8f53e7b1fb8ef4a6c949b6713a4150d60b"
+      },
+      {
+        "archivo": "54_arcos_elyra.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/54_arcos_elyra.rpy",
+        "fecha": "2026-10-10T20:50:07.883885",
+        "estado": "version_distinta",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "archivo": "55_arcos_sable.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/55_arcos_sable.rpy",
+        "fecha": "2026-10-10T20:50:07.929194",
+        "estado": "version_distinta",
+        "sha256": "76fec6570569fd08978aaf6fd65e8abb06fc04ca28422e6de88e509af0e3e035"
+      },
+      {
+        "archivo": "56_arcos_bram.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/56_arcos_bram.rpy",
+        "fecha": "2026-10-10T20:50:07.963549",
+        "estado": "version_distinta",
+        "sha256": "57aafe257031a8b137ca63a57ac1c0dd1f7d82b88e2c66b2a0378b51dd926b85"
+      },
+      {
+        "archivo": "57_eventos_secundarios_v2.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/57_eventos_secundarios_v2.rpy",
+        "fecha": "2026-10-10T20:50:07.857546",
+        "estado": "version_distinta",
+        "sha256": "9df806cafcd7b9c6e657acb79b2b0a112997e16511110293d78d2031711b360f"
+      },
+      {
+        "archivo": "58_revision_aldea.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/58_revision_aldea.rpy",
+        "fecha": "2026-10-10T20:50:07.932807",
+        "estado": "version_distinta",
+        "sha256": "9a997ccd09dea146e622892fd27c6f35d6e82f0d8694a16cb16906d0e4b0590b"
+      },
+      {
+        "archivo": "59_audio_puente_emocional.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_audio_puente_emocional.rpy",
+        "fecha": "2026-10-10T20:50:07.965811",
+        "estado": "identico",
+        "sha256": "c37605f6e5a724e69f9eb904b2b97646c298f94d3a305a78a25eeacc9dc271fd"
+      },
+      {
+        "archivo": "59_bosque_escalones.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_bosque_escalones.rpy",
+        "fecha": "2026-10-10T20:50:07.800350",
+        "estado": "version_distinta",
+        "sha256": "3688cd9e82fd6c4ce2d0ed10b5dcddb0a28738bb8ef639f9885c130a1132ce97"
+      },
+      {
+        "archivo": "59_citas_bestiario.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_citas_bestiario.rpy",
+        "fecha": "2026-10-10T20:50:07.954942",
+        "estado": "identico",
+        "sha256": "1e5987041a169007849ff5da3077493c1b294a5f806aee6af0e3a88c4a1a5ea4"
+      },
+      {
+        "archivo": "59_ciudadela_autor.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_ciudadela_autor.rpy",
+        "fecha": "2026-10-10T20:50:07.858669",
+        "estado": "version_distinta",
+        "sha256": "9403a5222e4f7cc7261e726405f4cf23d772f5f18b3a08e2a620a217fb54544d"
+      },
+      {
+        "archivo": "59_ciudadela_norte.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_ciudadela_norte.rpy",
+        "fecha": "2026-10-10T20:50:07.941440",
+        "estado": "version_distinta",
+        "sha256": "0c479247cdfcd618f09749304ad459fb417140bb9e59c340bb8b99a2ac56b638"
+      },
+      {
+        "archivo": "59_colores_dialogo.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_colores_dialogo.rpy",
+        "fecha": "2026-10-10T20:50:07.881844",
+        "estado": "identico",
+        "sha256": "a2118a3f3217316e3252660bc9b480f874387d8ebf3316e20dbe2356d31532cf"
+      },
+      {
+        "archivo": "59_combo_puente.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_combo_puente.rpy",
+        "fecha": "2026-10-10T20:50:07.883885",
+        "estado": "version_distinta",
+        "sha256": "6dfc23c63c9653a37ddaa89f2f56cb78095d486ca8bd6eb967c464f8c224aa1e"
+      },
+      {
+        "archivo": "59_combos_freemium.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_combos_freemium.rpy",
+        "fecha": "2026-10-10T20:50:07.980770",
+        "estado": "version_distinta",
+        "sha256": "d6523bbd73934791d66f06add6551741c4c644738680ee462fb89463a3f25137"
+      },
+      {
+        "archivo": "59_cuervos_karmilla.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_cuervos_karmilla.rpy",
+        "fecha": "2026-10-10T20:50:07.864230",
+        "estado": "version_distinta",
+        "sha256": "dfbcfb8ae4411fa10912354679dd00918e9d5b6f20dd410ad7f2f9287ad59f1d"
+      },
+      {
+        "archivo": "59_dialogos_visibles.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_dialogos_visibles.rpy",
+        "fecha": "2026-10-10T20:50:07.798428",
+        "estado": "version_distinta",
+        "sha256": "dc324827ea1cd5f9ee6d52cbfba92ee4437a2ea80e8bc4e3035260b268af0dba"
+      },
+      {
+        "archivo": "59_ents_tierra.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_ents_tierra.rpy",
+        "fecha": "2026-10-10T20:50:07.774554",
+        "estado": "identico",
+        "sha256": "37aedb8c3fd635327a16f9a9bddbabcffd7d7c0db3796aa2f1323e628ed44f8a"
+      },
+      {
+        "archivo": "59_escolta_silvan.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_escolta_silvan.rpy",
+        "fecha": "2026-10-10T20:50:07.865893",
+        "estado": "version_distinta",
+        "sha256": "4eeb4c746414f3b2d960c47014820301ee66a7112987659882b1ce9b068e1986"
+      },
+      {
+        "archivo": "59_expresiones_kael.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_expresiones_kael.rpy",
+        "fecha": "2026-10-10T20:50:07.846833",
+        "estado": "version_distinta",
+        "sha256": "d3d4b6129af7b8dc2dd83bdbba0d1cf8bd9ff53edf408a847830281ed00d6243"
+      },
+      {
+        "archivo": "59_hacha_hector.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_hacha_hector.rpy",
+        "fecha": "2026-10-10T20:50:07.773615",
+        "estado": "identico",
+        "sha256": "5ea7878819bd8f288983928dc79da2d49599260a7590b85ff8b66062a55280e4"
+      },
+      {
+        "archivo": "59_karmilla_auxilio.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_karmilla_auxilio.rpy",
+        "fecha": "2026-10-10T20:50:07.839712",
+        "estado": "identico",
+        "sha256": "6fa2a80feb10d2d48c4a8a616b9cf9ade2270a449f75cf9275e093e9f1ca97f7"
+      },
+      {
+        "archivo": "59_mapa_cierres.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_mapa_cierres.rpy",
+        "fecha": "2026-10-10T20:50:07.903449",
+        "estado": "identico",
+        "sha256": "115698d11005746422bf9b6bf5e9cbfacec99a1e9fe289c58b629e0d81da6000"
+      },
+      {
+        "archivo": "59_orfanato_historias.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_orfanato_historias.rpy",
+        "fecha": "2026-10-10T20:50:07.951847",
+        "estado": "version_distinta",
+        "sha256": "f13a30d12d3977b23728cffb1f7e122d587fbcfc00a571020498e09339342296"
+      },
+      {
+        "archivo": "59_reacciones_combate.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_reacciones_combate.rpy",
+        "fecha": "2026-10-10T20:50:07.937462",
+        "estado": "identico",
+        "sha256": "2a32842e0a932a52658ee838d87e72a1d7524ea8e37c70be2033c68bb09511fa"
+      },
+      {
+        "archivo": "59_revision_playtest.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_revision_playtest.rpy",
+        "fecha": "2026-10-10T20:50:07.880861",
+        "estado": "version_distinta",
+        "sha256": "1d2ad4fe0dac846312209817ae3750971efc0608f16a488b5c7a41ad63df53b6"
+      },
+      {
+        "archivo": "59_sable_coliseo.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_sable_coliseo.rpy",
+        "fecha": "2026-10-10T20:50:07.899925",
+        "estado": "identico",
+        "sha256": "625a0ca628e0738761f6c77d5d121cefb46616ec2c6c2dbcf5c816dabaa7f381"
+      },
+      {
+        "archivo": "59_secuencia_puente.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_secuencia_puente.rpy",
+        "fecha": "2026-10-10T20:50:07.770082",
+        "estado": "version_distinta",
+        "sha256": "3e661080ded855045a319f8321d547855dc0800748690e5c6f5cb3e4ea3a4f75"
+      },
+      {
+        "archivo": "59_sprites_armas.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_sprites_armas.rpy",
+        "fecha": "2026-10-10T20:50:07.838896",
+        "estado": "version_distinta",
+        "sha256": "df5e19a4250b0b9af10bccc7d11fa4ca5a3d0cad259815fedb2c23dc5216c111"
+      },
+      {
+        "archivo": "59_tonicos_nessa.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_tonicos_nessa.rpy",
+        "fecha": "2026-10-10T20:50:07.825901",
+        "estado": "identico",
+        "sha256": "81d9d9bfea558b2d995ee25cef6821988ac5f2f6fb7d9ce315954d14a67d0793"
+      },
+      {
+        "archivo": "59_troll_dorian.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/59_troll_dorian.rpy",
+        "fecha": "2026-10-10T20:50:07.964360",
+        "estado": "identico",
+        "sha256": "14ff5f453c2776ca82749e865ad0fd5e0dbc44fb235e1c130d97059341784558"
+      },
+      {
+        "archivo": "60_bosque_costa_mina.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/60_bosque_costa_mina.rpy",
+        "fecha": "2026-10-10T20:50:07.806999",
+        "estado": "version_distinta",
+        "sha256": "c3dbd0d5b8134c7c767c1b9d8a91e569bd2c5999670ca6abc30981a16e40a899"
+      },
+      {
+        "archivo": "89_bocetos_iniciales.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/89_bocetos_iniciales.rpy",
+        "fecha": "2026-10-10T20:50:07.944211",
+        "estado": "identico",
+        "sha256": "1d47ba38c34149b9209ea51c0e986f4338f0f56ee5dd13053c4bef1aa77bddf7"
+      },
+      {
+        "archivo": "89_fondos_horarios.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/89_fondos_horarios.rpy",
+        "fecha": "2026-10-10T20:50:07.878804",
+        "estado": "version_distinta",
+        "sha256": "56e548a08f2eb9800fcaa275ba205d8ef28c0c27fb4e10ffdca6f53bf0061827"
+      },
+      {
+        "archivo": "90_errores.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/90_errores.rpy",
+        "fecha": "2026-10-10T20:50:07.854778",
+        "estado": "version_distinta",
+        "sha256": "9d148ecdd348888574ed66c99d1b085b330fb4c38696b9fa07b71d5cdffbbce3"
+      },
+      {
+        "archivo": "91_integracion_arcos.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/91_integracion_arcos.rpy",
+        "fecha": "2026-10-10T20:50:07.964819",
+        "estado": "version_distinta",
+        "sha256": "561d103d6064c0d271eec75dfd53dbce2cc37b2972ae4e69cb4cb5d54197d2d4"
+      },
+      {
+        "archivo": "96_visual_battle_lab.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/96_visual_battle_lab.rpy",
+        "fecha": "2026-10-11T15:27:16.142447",
+        "estado": "solo_copia",
+        "sha256": "800aa8885736d6588246edbd5d5f19c971d09cb45ae94c3292873026fb61cb15"
+      },
+      {
+        "archivo": "99_wiki_visual_test.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/99_wiki_visual_test.rpy",
+        "fecha": "2026-10-11T15:27:16.142759",
+        "estado": "solo_copia",
+        "sha256": "47d3c5c3f20a05720477728242da8fc945447c184d0ea834d8fb67d09834b9dc"
+      },
+      {
+        "archivo": "gui.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/gui.rpy",
+        "fecha": "2026-10-10T20:50:07.893830",
+        "estado": "identico",
+        "sha256": "5d640f0c4878f934c1c55ff48f04f5ce1d66cdb8665ba197368824d300bb68d4"
+      },
+      {
+        "archivo": "guisupport.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/guisupport.rpy",
+        "fecha": "2026-10-10T20:50:07.855398",
+        "estado": "identico",
+        "sha256": "94c11e6010c6593061755e9d2158759f524d905fe4411fb7b064c2dfbe2ebd0e"
+      },
+      {
+        "archivo": "options.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/options.rpy",
+        "fecha": "2026-10-10T20:50:07.981772",
+        "estado": "version_distinta",
+        "sha256": "0e68b15c4448953b509e775a17d02693c0aeb8e027677a52f0b54ca622c28f8e"
+      },
+      {
+        "archivo": "screens.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/screens.rpy",
+        "fecha": "2026-10-11T15:20:33.036311",
+        "estado": "version_distinta",
+        "sha256": "1b0406349cf4ed1f6095352d5204f6e34c69f0ab2930f09d5ac4bef13e49d7bb"
+      },
+      {
+        "archivo": "script.rpy",
+        "origen": "/home/gerardo/Desktop/wiki visual test/game/script.rpy",
+        "fecha": "2026-10-10T20:50:07.874849",
+        "estado": "version_distinta",
+        "sha256": "30f3977b6c35bda264c6ea8c723ad73003cde040d4bcb8d0b3764600d1a6e7e6"
+      }
+    ],
+    "disco": [
+      {
+        "archivo": "00_audio.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/00_audio.rpy",
+        "fecha": "2026-10-01T11:47:46",
+        "estado": "version_distinta",
+        "sha256": "4b2d28091e7af94a5c93c0ce158bfa31a8a12b8c685f184b11ba4fae76c1c6fb"
+      },
+      {
+        "archivo": "00_core.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/00_core.rpy",
+        "fecha": "2026-10-01T02:29:04",
+        "estado": "version_distinta",
+        "sha256": "d5aefc459f51e34c846cd484d3506b24ca7fe27e1368a1911b8f4ae6994bb122"
+      },
+      {
+        "archivo": "00_design.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/00_design.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "identico",
+        "sha256": "657c8538cdc84d0311f42f42a63c4314dc8a5ab43789c72ec87d40a10cc235f1"
+      },
+      {
+        "archivo": "01_composicion_expresiones.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/01_composicion_expresiones.rpy",
+        "fecha": "2026-10-01T10:55:56",
+        "estado": "version_distinta",
+        "sha256": "555a438ae35177a87c5bdd95bfcdb69bd93ea5afa47c1785f0019654cb2a9d20"
+      },
+      {
+        "archivo": "01_config.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/01_config.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "4a3e3200ba161746293cb9ad7225e6fe54d9f9f76830ce5a781805aa99777cb0"
+      },
+      {
+        "archivo": "02_companeros_expresiones.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/02_companeros_expresiones.rpy",
+        "fecha": "2026-10-01T10:57:14",
+        "estado": "version_distinta",
+        "sha256": "6ad27dd6698da2d87a2863e8c9067bb7b1028e96dd8cd3c56d1940ad47406594"
+      },
+      {
+        "archivo": "02_dorian_expresiones.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/02_dorian_expresiones.rpy",
+        "fecha": "2026-10-01T10:57:14",
+        "estado": "version_distinta",
+        "sha256": "f22bf29791fa304af86055ea17d87e19be48da26de056709b59349c045b91e70"
+      },
+      {
+        "archivo": "02_mira_expresiones.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/02_mira_expresiones.rpy",
+        "fecha": "2026-10-01T10:57:14",
+        "estado": "version_distinta",
+        "sha256": "c3d5dffda46dca7169f4fd13d85f8d519c4e6febc52894c1baec32602dd87213"
+      },
+      {
+        "archivo": "02_personajes.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/02_personajes.rpy",
+        "fecha": "2026-10-01T10:57:14",
+        "estado": "version_distinta",
+        "sha256": "7ce5376402d4f6a5712c3881aa3040f8a204936cda848835aafb5552850a14bb"
+      },
+      {
+        "archivo": "03_tiempo.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/03_tiempo.rpy",
+        "fecha": "2026-10-01T04:41:44",
+        "estado": "version_distinta",
+        "sha256": "61743a994d9adb15d1539ea8b1984807120ac7b81863e97d62a17b358a448152"
+      },
+      {
+        "archivo": "04_nodos_base.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/04_nodos_base.rpy",
+        "fecha": "2026-10-01T11:37:38",
+        "estado": "version_distinta",
+        "sha256": "f28e74dc3486f28f0423e6f5bf17736497341356c1e0f76fd09cc0ce1bb19411"
+      },
+      {
+        "archivo": "05_niveles.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/05_niveles.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "4bd8ea459f1ee8540bf3115395492172de1055a82165ef8468165792b6ca4595"
+      },
+      {
+        "archivo": "06_afinidad.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/06_afinidad.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "identico",
+        "sha256": "86482544eeade1efcee6e0d80bc2d9aebed2edf801a26dfff55ba2524f270d67"
+      },
+      {
+        "archivo": "07_habilidades.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/07_habilidades.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "identico",
+        "sha256": "52ba641dd414d6bc76dae725524a0269c6e89cc81bcf4f6514cf2a64caa52c3b"
+      },
+      {
+        "archivo": "08_armas.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/08_armas.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "7f41fe6afa3bee9ae075b017cf8385291b2f3c856c701ef634b6036776d9dda9"
+      },
+      {
+        "archivo": "09_combate.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/09_combate.rpy",
+        "fecha": "2026-10-01T04:35:56",
+        "estado": "version_distinta",
+        "sha256": "66111563024f90c2b9a8db705368dd6ee32fd727665352cb76611321236de430"
+      },
+      {
+        "archivo": "10_party.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/10_party.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "20097aedbc68b387c710b52f842bc3a6292565f505e8381075ad63521aef683a"
+      },
+      {
+        "archivo": "11_mochila.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/11_mochila.rpy",
+        "fecha": "2026-10-01T03:11:48",
+        "estado": "version_distinta",
+        "sha256": "9c84ca933f499a8cf6279b8874ca893c3dbfc521a64eeb8353af18c383d41c2c"
+      },
+      {
+        "archivo": "12_diario.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/12_diario.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "c461f261332e5bc8297b0bb2e9a1f8d8db8b7309100d1edea69f1d9485739967"
+      },
+      {
+        "archivo": "12_encargos_equipo.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/12_encargos_equipo.rpy",
+        "fecha": "2026-10-01T03:48:06",
+        "estado": "version_distinta",
+        "sha256": "85058da4bb3b625508d9b4700b38c23efcbf526df52c3684b09b333c40de5f2e"
+      },
+      {
+        "archivo": "13_bestiario.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/13_bestiario.rpy",
+        "fecha": "2026-10-01T05:04:06",
+        "estado": "version_distinta",
+        "sha256": "c7c1950b324767be377104d5111f2baa526df321a641df038342b589d3b05e99"
+      },
+      {
+        "archivo": "13_diario_campo.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/13_diario_campo.rpy",
+        "fecha": "2026-10-01T02:42:18",
+        "estado": "version_distinta",
+        "sha256": "8ed0b5bb27b6b2846f093aed6b9d602a86d68b1d491a4cc9c780472209576d11"
+      },
+      {
+        "archivo": "14_estados.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/14_estados.rpy",
+        "fecha": "2026-10-01T02:37:00",
+        "estado": "version_distinta",
+        "sha256": "dd7d39eb68a181e426bc2283ff6e869ca1506582a62f5802874ba4a35ea1bbfe"
+      },
+      {
+        "archivo": "15_tecnicas_combinadas.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/15_tecnicas_combinadas.rpy",
+        "fecha": "2026-10-01T02:34:10",
+        "estado": "version_distinta",
+        "sha256": "d58b99e69cd1ec4b893bbdcd42e1e604a769fa0263832d4a7f05d1097701154c"
+      },
+      {
+        "archivo": "16_eventos_stats_economia.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/16_eventos_stats_economia.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "identico",
+        "sha256": "9ea9d168a406b2ca4de4d45c94d81ea44946634f78a94cfcfc5a799b77caa331"
+      },
+      {
+        "archivo": "17_magia.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/17_magia.rpy",
+        "fecha": "2026-10-01T04:08:52",
+        "estado": "version_distinta",
+        "sha256": "3ddd54ec6e17950a6f7547dd6ed46559f69c906926fed6a0b35c86242360278e"
+      },
+      {
+        "archivo": "18_enemigos_economia.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/18_enemigos_economia.rpy",
+        "fecha": "2026-10-01T05:25:06",
+        "estado": "version_distinta",
+        "sha256": "1f0e0938ff7e220d28fc8a8f0cde2fd92903e10f887f0d571fee63f9e411894a"
+      },
+      {
+        "archivo": "19_progresion.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/19_progresion.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "8dc5f0ee1ed15b5568e4af0cc3f42e9825b2d8d37ab43d1401c64e8a7f216457"
+      },
+      {
+        "archivo": "20_dificultad_fatiga.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/20_dificultad_fatiga.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "identico",
+        "sha256": "4ead37d18d1e244fd1dbb26956874d793dea4e104fd05d940e324bf805751199"
+      },
+      {
+        "archivo": "20_presentacion_don.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/20_presentacion_don.rpy",
+        "fecha": "2026-10-01T11:37:38",
+        "estado": "identico",
+        "sha256": "838e6c070d2d077badd311801125a138e40b2e7abf0c750a484c478a3be3e407"
+      },
+      {
+        "archivo": "20_tutorial.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/20_tutorial.rpy",
+        "fecha": "2026-10-01T04:08:52",
+        "estado": "version_distinta",
+        "sha256": "50bf80eb1a8e0fa93a2ee2877207ccce48d52c981bb80d33634be4d30b856ac3"
+      },
+      {
+        "archivo": "21_aldenbrock_dialogos.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/21_aldenbrock_dialogos.rpy",
+        "fecha": "2026-10-01T05:21:06",
+        "estado": "version_distinta",
+        "sha256": "d6c15eb2e83778579ea339582439aaa66e1ded455092b4c234f066d211d863e6"
+      },
+      {
+        "archivo": "22_aldenbrock_nodos.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/22_aldenbrock_nodos.rpy",
+        "fecha": "2026-10-01T02:58:10",
+        "estado": "identico",
+        "sha256": "023a681afd5ce5775d7a75e671e0e68bc1962d4db61d28f6c8417831ca6052fd"
+      },
+      {
+        "archivo": "23_recursos_manual.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/23_recursos_manual.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "76b35a3779daabcc290b895d612ae97f3984b8ea13eab3940cb521032074d75a"
+      },
+      {
+        "archivo": "24_prueba_don_prota.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/24_prueba_don_prota.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "91d6672707e1829ea2b3e1a40214f22929dbb7974d5350c292a4fa4dfaec9598"
+      },
+      {
+        "archivo": "24_tutorial_pertenencias.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/24_tutorial_pertenencias.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "identico",
+        "sha256": "0d3f567d0a2e9f17e84a6b42bfafd0076c8da629bf5d743f8211da1e9b25fadc"
+      },
+      {
+        "archivo": "25_guardado_jefes.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/25_guardado_jefes.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "identico",
+        "sha256": "05684ae81a16ce289a8b710e0aa39517ec6f148bc280b0db4eadf5a319c38547"
+      },
+      {
+        "archivo": "26_templos_elementales.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/26_templos_elementales.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "664d648bcfc286db9d98612419cb197677523831946c8bc55228690f4b12c463"
+      },
+      {
+        "archivo": "27_mejoras_arcos.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/27_mejoras_arcos.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "identico",
+        "sha256": "e7333952f1369b989164f509a30ae591d91a9eba6451e8978064d582713db9c9"
+      },
+      {
+        "archivo": "30_ciudadela_nodos.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/30_ciudadela_nodos.rpy",
+        "fecha": "2026-10-01T03:41:12",
+        "estado": "version_distinta",
+        "sha256": "1c79bad728213900eae85f51681bfff15aebb46185fb00023ff777482cba8db3"
+      },
+      {
+        "archivo": "31_ciudadela_dialogos.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/31_ciudadela_dialogos.rpy",
+        "fecha": "2026-10-01T11:37:38",
+        "estado": "version_distinta",
+        "sha256": "9e9b7b63d7e4e1fc310ddac214723c7119c3a58b9f8cc3c4ebfb65a002f5940f"
+      },
+      {
+        "archivo": "32_ciudadela_reclutas.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/32_ciudadela_reclutas.rpy",
+        "fecha": "2026-10-01T05:25:06",
+        "estado": "version_distinta",
+        "sha256": "2252b24e8dc087dea6f6265774208cc9c22f54e8a42642015fa493b639a177cd"
+      },
+      {
+        "archivo": "32_irene_gremio.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/32_irene_gremio.rpy",
+        "fecha": "2026-10-01T04:51:52",
+        "estado": "version_distinta",
+        "sha256": "9ea5d91c28e478fc2eaf45027ecdff383b163cbd220808906f9e2388f71683fd"
+      },
+      {
+        "archivo": "33_gremio_minijefes.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/33_gremio_minijefes.rpy",
+        "fecha": "2026-10-01T05:25:06",
+        "estado": "version_distinta",
+        "sha256": "ae4e42caa9753da642ecdc7d2f867a660139ca7a5eb1f045882c44b81cffaf03"
+      },
+      {
+        "archivo": "34_misiones_arcos_ciudadela.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/34_misiones_arcos_ciudadela.rpy",
+        "fecha": "2026-10-01T11:37:38",
+        "estado": "version_distinta",
+        "sha256": "4f9f47384dbab5087ace57c92990b686b40068bf320b290ea757992017109216"
+      },
+      {
+        "archivo": "40_puerto_ballenar.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/40_puerto_ballenar.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "dda11bde723bc099f165a6b8aaa4c14eaeb822ddeff5fd38d5dd804062272dec"
+      },
+      {
+        "archivo": "41_regreso_aldenbrock.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/41_regreso_aldenbrock.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "identico",
+        "sha256": "c9d70a8ccc1d6a6eb56438b1896eb44b120d6986b6e4ec58de26259c1bec58fe"
+      },
+      {
+        "archivo": "42_transiciones_capitulos.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/42_transiciones_capitulos.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "0de18614b01a7eb233c76d6f94f7f888fb003c05f6d52c3d94e673ec71b978ca"
+      },
+      {
+        "archivo": "50_arcos_mira.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/50_arcos_mira.rpy",
+        "fecha": "2026-10-01T11:37:38",
+        "estado": "version_distinta",
+        "sha256": "1ef3dbae79286be03f706356307d9f2cfed61a791465ee2abac032c34f6f94c2"
+      },
+      {
+        "archivo": "51_arcos_dorian.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/51_arcos_dorian.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "b9d649252e9c322938cc26d108e87014c9a58ca964db7f050cf4b509e6483525"
+      },
+      {
+        "archivo": "52_arcos_wren.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/52_arcos_wren.rpy",
+        "fecha": "2026-10-01T11:37:38",
+        "estado": "version_distinta",
+        "sha256": "1f6aaea0d15b13f8a658644f3710e3ae8be547844d54c4d23eae648ee80fe38f"
+      },
+      {
+        "archivo": "53_arcos_theron.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/53_arcos_theron.rpy",
+        "fecha": "2026-10-01T05:21:06",
+        "estado": "version_distinta",
+        "sha256": "012afaeccff5373836afc3518f5ce41ca0fb7b540aa70b83e096fc2f69ad040a"
+      },
+      {
+        "archivo": "54_arcos_elyra.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/54_arcos_elyra.rpy",
+        "fecha": "2026-10-01T11:37:38",
+        "estado": "version_distinta",
+        "sha256": "a8247b1ccdeb6dce63bf7e4324e97272048130c824abe3e55233f5117b42fdb2"
+      },
+      {
+        "archivo": "55_arcos_sable.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/55_arcos_sable.rpy",
+        "fecha": "2026-10-01T11:37:38",
+        "estado": "version_distinta",
+        "sha256": "c28d16dedb0a09979c0cb245915239bcdd5efdf7237e87109c039ed9eea7f392"
+      },
+      {
+        "archivo": "56_arcos_bram.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/56_arcos_bram.rpy",
+        "fecha": "2026-10-01T05:21:06",
+        "estado": "version_distinta",
+        "sha256": "8817d91a0d987055f679f06da8588ae928b32ffebc55ea21d59be4fc1f8adf38"
+      },
+      {
+        "archivo": "57_eventos_secundarios_v2.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/57_eventos_secundarios_v2.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "ccd3fb54840b2753152b3d67dfeb509e7a7e9bb4249d303716e528d83e233e8f"
+      },
+      {
+        "archivo": "60_secta_morwena.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/60_secta_morwena.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "300c46adc38eb13b885a879c34f7d11efaba5123da959bec91a0b923ae0d75c4"
+      },
+      {
+        "archivo": "61_ysolda_destigio.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/61_ysolda_destigio.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "939f45232ce324e39ece96735b732e14ec7b4916a8d0e203ee8a5b323957667e"
+      },
+      {
+        "archivo": "62_finales.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/62_finales.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "1322b22db69f62deb3848c7ff90083c7935a3a8f6b3a045565f8335ccb2c9cc9"
+      },
+      {
+        "archivo": "63_destigio_ciudadela.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/63_destigio_ciudadela.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "182f1231a3b3f8623326250ebf6ec5984b9cfcbf54f7a9f6b9431223b285a653"
+      },
+      {
+        "archivo": "70_postgame_veltes.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/70_postgame_veltes.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "ba22f52a61161589cf18d2b827317ce10f35594197b3be422c8f80185c543722"
+      },
+      {
+        "archivo": "71_epilogos.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/71_epilogos.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "9421191c9379d27e9c6a14436f23bce9f1849e5a93fcc35539fe2ac0c0ab7426"
+      },
+      {
+        "archivo": "72_reunion_final.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/72_reunion_final.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "31b85ec614ff98af7f9d4861077bac9e449f3c5363a1c7c570c00b113dd8b8fc"
+      },
+      {
+        "archivo": "73_cierre.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/73_cierre.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "identico",
+        "sha256": "9c07303b3d09ceba0e5a6cd10174577fde709cd33d0ecb86dc30d6a63ef7c950"
+      },
+      {
+        "archivo": "74_postgame_final.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/74_postgame_final.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "identico",
+        "sha256": "44664a5669c622ffaf4297923c8be3dcf7c4239f590f612cad5c62cdb31d4053"
+      },
+      {
+        "archivo": "90_errores.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/90_errores.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "7cafd9156000ed39eeeedffb7932e70ae3bc365ea9c497340b1628d4ae7fda59"
+      },
+      {
+        "archivo": "91_integracion_arcos.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/91_integracion_arcos.rpy",
+        "fecha": "2026-10-01T04:41:44",
+        "estado": "version_distinta",
+        "sha256": "2489fbb9b3d95b2d71bb5a5ec6a8aa9f8ff543243692172aac8eb09631565a49"
+      },
+      {
+        "archivo": "95_qa_audio_pdf.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/95_qa_audio_pdf.rpy",
+        "fecha": "2026-10-01T11:45:10",
+        "estado": "version_distinta",
+        "sha256": "952a2c35fb5b70aef0b5fc0dd7933da85f49370613edff4b8bcebd3b884c6d7d"
+      },
+      {
+        "archivo": "96_qa_expresiones.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/96_qa_expresiones.rpy",
+        "fecha": "2026-10-01T10:49:36",
+        "estado": "identico",
+        "sha256": "80174b49e5fa050551f97e7eddafde83b0eb3601ad013621c157342776ad3cf5"
+      },
+      {
+        "archivo": "97_regresion_aldea.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/97_regresion_aldea.rpy",
+        "fecha": "2026-10-01T05:37:06",
+        "estado": "version_distinta",
+        "sha256": "437ad8cb33313721232bcd821c0d8e4f22e7cd9b9585b6bcc12ffab733a2b054"
+      },
+      {
+        "archivo": "98_battle_lab.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/98_battle_lab.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "4dd7dbeb3c8f859abe092120edb4f869638638edee649e78c74f4f79e776db4a"
+      },
+      {
+        "archivo": "98_recursos_provisionales.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/98_recursos_provisionales.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "identico",
+        "sha256": "f718abdc5e6880db54985d68590946e2435104acb88bbbc713cf6bbc489ef3b6"
+      },
+      {
+        "archivo": "99_gameshark.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/99_gameshark.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "a1b71a432d4b1a26a9d38db5cf3f3f1970eeedae2e0d149452628b4e3e8bd9f7"
+      },
+      {
+        "archivo": "gui.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/gui.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "d42a95a233bbe2ccd497ee811529d81c7f71be7d7ae628a290d931e90f23ffd8"
+      },
+      {
+        "archivo": "options.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/options.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "version_distinta",
+        "sha256": "abe07126e3759337c3690bb6ddde08aed69bbc7a86fd4fbb9c0393e42f29b03d"
+      },
+      {
+        "archivo": "screens.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/screens.rpy",
+        "fecha": "2026-10-01T02:46:16",
+        "estado": "version_distinta",
+        "sha256": "890dfb71fc16bd94492569e869c99f342551d56f327cf5b645d4306a46883232"
+      },
+      {
+        "archivo": "script.rpy",
+        "origen": "/media/gerardo/1C02208A02206ACA/EXUSB/btm/jh/game/script.rpy",
+        "fecha": "2026-10-01T02:18:48",
+        "estado": "identico",
+        "sha256": "8dd1c17bc5f96abf6f9ebb062f68b14dce8f6c9dd7e7373f9164518018f474d6"
+      }
+    ]
+  },
+  "entregas": [
+    {
+      "archivo": "docs/trio_20261011/ENTREGA.txt",
+      "sha256": "f95152ac713951f59d369ca030aebed393265cefbd2cd55a3ad9f92a6bc98166",
+      "fecha": "2026-10-11T04:01:53.415622"
+    },
+    {
+      "archivo": "docs/rituales_20261011/ENTREGA.md",
+      "sha256": "1d985f39dc205995778d5d5648eb2393758e8c23dc8f4fda40324220286c6ef5",
+      "fecha": "2026-10-11T20:30:56.533156"
+    },
+    {
+      "archivo": "docs/tandas_20261012/ENTREGA.txt",
+      "sha256": "7a490c9b10418bd125457a20573a513f2b2315c6314e6871e578010d5073c040",
+      "fecha": "2026-10-12T02:30:17.537434"
+    },
+    {
+      "archivo": "docs/entrada_ciudadela_lados_20261011/ENTREGA.md",
+      "sha256": "fc21a985279242303ccbf62521eb638e4ae3af2d4bc359054b48a7b589676c6d",
+      "fecha": "2026-10-11T01:41:33.762934"
+    },
+    {
+      "archivo": "docs/fauna_norte_20261011/ENTREGA.txt",
+      "sha256": "c74e8a518154fd655e9ec8cc78a231232d7d76901382ef8ccfe2e92690a06278",
+      "fecha": "2026-10-11T03:57:04.960259"
+    },
+    {
+      "archivo": "docs/mochila_grupo_20261011/ENTREGA.md",
+      "sha256": "25f8bf05883277e3dab166852f14418ee709fd6725e3b45a238ebb02c9f82b0b",
+      "fecha": "2026-10-11T01:30:06.613518"
+    },
+    {
+      "archivo": "docs/combos_estrategicos_20261012/ENTREGA.md",
+      "sha256": "ed9643d48597c4d67de6582afda76402f78e942d72f83aa7fb4387525f10ac22",
+      "fecha": "2026-10-12T01:45:09.224567"
+    },
+    {
+      "archivo": "docs/audio_ampliacion_20261011/ENTREGA.txt",
+      "sha256": "2e8fe6401395450395f12d7d35468326d61304c94a2903cba8298705f99d5b98",
+      "fecha": "2026-10-12T00:44:42.706658"
+    },
+    {
+      "archivo": "docs/wren_invocacion_20261012/ENTREGA.md",
+      "sha256": "1f764105c4ad70e3e6c6863e7a268a4e7c5917aa0916dc942ab0fc0cc6f57c5f",
+      "fecha": "2026-10-11T23:24:26.108094"
+    },
+    {
+      "archivo": "docs/iconos_estados_20261012/ENTREGA.md",
+      "sha256": "02cbadd834d6952d59f653425a37a992c40e5ecb47182cf0e35701de6b3c04e9",
+      "fecha": "2026-10-12T00:56:30.647488"
+    },
+    {
+      "archivo": "docs/conversaciones_milo_20261011/ENTREGA.txt",
+      "sha256": "1636cd2be05cbb4e209f44d7d4a8611a9162bc1980867f5313b033f6be8b5e35",
+      "fecha": "2026-10-11T03:57:04.960448"
+    },
+    {
+      "archivo": "docs/armas_accesibles_20261012/ENTREGA.txt",
+      "sha256": "9999f7674d2695d0f1b04d8e73c3083ede4f2081bc5fe09cc87c2da70c55c82f",
+      "fecha": "2026-10-12T02:54:27.455332"
+    },
+    {
+      "archivo": "docs/dialogos_borde_20261011/ENTREGA.md",
+      "sha256": "02420f5a6bc76b9cf599a7adb52ea865c8693924b0458cd0503ce7682b51018d",
+      "fecha": "2026-10-11T01:03:40.352904"
+    },
+    {
+      "archivo": "docs/ocio_20261012/ENTREGA.txt",
+      "sha256": "baa4a69772268bdda8503d782eaee93bacecaf9a48aa5f3da595b2a7c43a467e",
+      "fecha": "2026-10-12T01:49:15.554235"
+    },
+    {
+      "archivo": "docs/encuentros_locales_20261011/ENTREGA.txt",
+      "sha256": "313719ee97a13897ecb2b909de13649ed404a057cfa5da4f6c744f55b6d186b6",
+      "fecha": "2026-10-11T02:27:27.874510"
+    },
+    {
+      "archivo": "docs/ladrones_jugables_20261012/ENTREGA.txt",
+      "sha256": "9832b88bc2ee4801a8c535f25b8d9e602b122e4be07b7d765727c0677b56b056",
+      "fecha": "2026-10-12T01:56:12.406360"
+    },
+    {
+      "archivo": "docs/ladrones_jugables_20261012/CIERRE_Y_CONTINUIDAD.txt",
+      "sha256": "73264559f89f0240804ae1a1cf93a64e27022b1dfad3c9982ab4a49e6ba5244b",
+      "fecha": "2026-10-12T02:10:52.232301"
+    },
+    {
+      "archivo": "docs/dorian_continuidad_20261011/ENTREGA.txt",
+      "sha256": "40c711a8fe24381d4cfa56b880ba6c9d5ae0eb63c29d4531e984e06c54220c96",
+      "fecha": "2026-10-11T18:20:38.180917"
+    },
+    {
+      "archivo": "docs/destigio_aplicado_20261011/ENTREGA.txt",
+      "sha256": "dac3e73c9a67685a2993c4589670a1d300ac61fc60ac447b3d762b1ba91b29e5",
+      "fecha": "2026-10-11T20:07:23.725052"
+    },
+    {
+      "archivo": "docs/convivencia_20261011/ENTREGA.txt",
+      "sha256": "16b2354de9fa4db43b6098128016dd886c1e4b80bfbd2e591eb4e84aa8eafc53",
+      "fecha": "2026-10-11T18:54:48.134611"
+    },
+    {
+      "archivo": "docs/ren_y_goblins_20261011/ENTREGA.txt",
+      "sha256": "f94cc5c029ce006403d60da4760a07aaabfb10d0a051417474cc14947b7b3101",
+      "fecha": "2026-10-11T04:00:01.576718"
+    },
+    {
+      "archivo": "docs/magia_acuerdos_20261012/ENTREGA.md",
+      "sha256": "31856f5b60f61ecc7b0d6f5eb031681252d218450012056f0f31933a6c954e38",
+      "fecha": "2026-10-11T23:26:24.157152"
+    },
+    {
+      "archivo": "docs/plaza_restaurada_20261011/ENTREGA.md",
+      "sha256": "9165b1f178c039fc54a9565f7717291671040448202ab8e46ba14faeff5d7930",
+      "fecha": "2026-10-11T02:01:53.704597"
+    },
+    {
+      "archivo": "docs/arte/identidad_regional_20261011/ENTREGA.md",
+      "sha256": "7ce2fb1eba35b044d8f55f49f591f1bef5e31c44c35fa9bf5f0591fe9d611f0d",
+      "fecha": "2026-10-11T00:36:40.896371"
+    },
+    {
+      "archivo": "docs/arte/ciudades_20261011/ENTREGA.txt",
+      "sha256": "8de49b2950e22539851110deba7915cdc60b938f411e3326e42d45a6665d73a1",
+      "fecha": "2026-10-11T18:31:44.366904"
+    },
+    {
+      "archivo": "docs/arte/ruk_civil_20261011/ENTREGA.md",
+      "sha256": "b93123960820a189fabecc2c4235b3205d6b7c70f81c5b03f244680e6264a237",
+      "fecha": "2026-10-11T02:01:53.704917"
+    },
+    {
+      "archivo": "docs/audio_ampliacion_20261011/integracion_20261012/ENTREGA.txt",
+      "sha256": "2e8fe6401395450395f12d7d35468326d61304c94a2903cba8298705f99d5b98",
+      "fecha": "2026-10-12T00:44:42.706515"
+    }
+  ],
+  "documentos_escritorio": [
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Avion-revision-20261011/FICHA_Y_PROMPT.json",
+      "sha256": "7be6c11d34f8c5ae1f4782acfbb7855445cbc57e0552fb348d2519379439ca0a",
+      "fecha": "2026-10-11T19:13:46.677805"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-fuentes-locales/LEEME.txt",
+      "sha256": "5403f0a78d044d4ba592fc4d4a9aef40ada8f6bc76df69c65e47419c284dc561",
+      "fecha": "2026-10-11T00:43:08.523969"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/RESULTADO_LIMPIEZA.txt",
+      "sha256": "bb01f0a9dd0e6623d36e2095005a9921e5b47b14fba880c8131b7817a45f1e4c",
+      "fecha": "2026-10-11T13:44:13.331581"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/arte-regional.md",
+      "sha256": "0654d6bd2f642b1868e07226c2b74e9e2c81ec9b170e39f7afbfe4011d63563e",
+      "fecha": "2026-10-11T13:17:45.523841"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/magia-acuerdos.md",
+      "sha256": "8eb2294fe243a3dffd4bb17efa48c97d4d6112b99f644d4c100d8148a81155c1",
+      "fecha": "2026-10-11T23:26:24.157385"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/pueblos-tecnologia.md",
+      "sha256": "b9343d56846e6a27d95f43a73d1ee8b817919eb3e48d3733571bdb519c1354b3",
+      "fecha": "2026-10-11T13:17:45.508106"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/estado-implementacion.md",
+      "sha256": "3003a5c5f98126b06077afb10c189cb8d5da4dea63222fce31ff9c9bc5d4fa5c",
+      "fecha": "2026-10-11T23:24:25.867181"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/enemigos.md",
+      "sha256": "858151d6c0b720289ff419c03e09aca895c20e7d8e808085413ebc749e13a34a",
+      "fecha": "2026-10-11T19:21:47.096062"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/historia.md",
+      "sha256": "993dd44c66fa971bccb174adae2f107cde40eeace6ffd44c133ae7a954435a3f",
+      "fecha": "2026-10-11T13:17:45.515014"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/fuentes.md",
+      "sha256": "233ac8b7a041cee7f64b294a1817fba8ca5d5ef4f14985e6053725e0d70e54be",
+      "fecha": "2026-10-12T01:40:03.841040"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/README.md",
+      "sha256": "ce3e705f503c6bd3c08070c7e95e9da80ed04cb783a6f542485879c3b35075f8",
+      "fecha": "2026-10-11T19:21:47.095475"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/espiritus-templos.md",
+      "sha256": "a0a279f65d578d634f863408184dc0196d35f64ec33ce110a11cfe848dd02de8",
+      "fecha": "2026-10-11T23:24:25.866647"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/misiones.md",
+      "sha256": "5a910746bc142354fda51072bc407f35c667bd7f9b0ca4f6177f1c6a3af07765",
+      "fecha": "2026-10-11T13:17:45.517782"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/personajes.md",
+      "sha256": "c487b8e196e6914c90b8ae60643f754de08b3e43d4bee5a4f9bb783a80f7849e",
+      "fecha": "2026-10-11T13:17:45.513919"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/destigio.md",
+      "sha256": "2726d79025a047766768a024de4ad40159ba35e7c259726c456438ef5e83accd",
+      "fecha": "2026-10-11T13:17:45.515358"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/almas-dioses.md",
+      "sha256": "7164d856c5414280fd49c8895b2afddedc743f92ced845d9908431aa7ab2896c",
+      "fecha": "2026-10-11T13:17:45.503985"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/archivo.md",
+      "sha256": "10f46cb1bfd5625e51fa95971b0311bb969ad7788e8085376960532366c3abbf",
+      "fecha": "2026-10-11T13:44:13.331281"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/mundo.md",
+      "sha256": "bf00f6a9ff1fa3659469c0e9a87ed13d0807119261fcd2eb99d3db8129b2412e",
+      "fecha": "2026-10-11T13:17:45.502424"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/autoridad.md",
+      "sha256": "81822897a24e7e4cf866b27465b688723b9a7c3cb1e2382264e9cbf74b286f3d",
+      "fecha": "2026-10-11T13:17:45.500549"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/combate-magia.md",
+      "sha256": "216eb3acf52ff5950bfff4ec05e2a1cad54e9dfdae85a2dc8cdba7e57a6db2b7",
+      "fecha": "2026-10-11T23:24:25.866324"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/interfaz-audio.md",
+      "sha256": "a3c77a8c44f51e4f330360271a67e67c704085b7ad15d851348ee1fc96885350",
+      "fecha": "2026-10-11T13:17:45.521877"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/decisiones-sustituidas.md",
+      "sha256": "bc99e174f9cafaf0664cd7d9a66ebe50fb1331beea6ae674961e2bf60753e534",
+      "fecha": "2026-10-11T22:22:02.215824"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/combos.md",
+      "sha256": "5167c5645da57053f2bcdf28926c7463442a909451883edaddba52b6573c37a7",
+      "fecha": "2026-10-12T01:45:09.225625"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/regiones.md",
+      "sha256": "61c4776ccd764d1bcf49bbb96154e2b0428ccbc3b315f3205f640b1c74acb493",
+      "fecha": "2026-10-11T22:20:41.042354"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/tiempo-viajes.md",
+      "sha256": "8aeec0c046e3a44bc17f9a5ea62bf76bcc79627e9edc37e3c98f61736e5cbd89",
+      "fecha": "2026-10-11T13:17:45.524516"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Wiki/pendientes.md",
+      "sha256": "64b843ea3f01c58071d26e3cada0c2283f19b6c850ca291f01bb6c065ac1d50d",
+      "fecha": "2026-10-11T23:24:25.866922"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/BRAVIESTALE_PROPUESTAS_CONTINUACION/README.md",
+      "sha256": "f6ea9a0f8710e70d944d69b4a7713784ba0d1b54b7f95232b663dbe060616f0c",
+      "fecha": "2026-10-11T13:33:29.770292"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/BRAVIESTALE_PROPUESTAS_CONTINUACION/00_ALCANCE_Y_CRITERIOS.md",
+      "sha256": "a8e39e2817552c44f7cc755b8dae1c9658c9d45d08ae47f317f6fc78afed47d4",
+      "fecha": "2026-10-11T13:33:23.431857"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/BRAVIESTALE_PROPUESTAS_CONTINUACION/01_INVARIANTES_DE_CANON.md",
+      "sha256": "86d1fd0397faa04ebdaeb3820a129863a424bc6ee5e370265753ce50505fc21e",
+      "fecha": "2026-10-11T13:33:20.490315"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/wiki visual test/traceback.txt",
+      "sha256": "60067b3a09ec20d9588346eab0a76ce354a6a856ecde9a39da219dc9d545e7b2",
+      "fecha": "2026-10-11T15:20:54.040748"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/wiki visual test/log.txt",
+      "sha256": "4314d3cf57bd4e9a30c50cae1e401bf3c93b736ff4813012db35b21a8dd7f43f",
+      "fecha": "2026-10-11T15:28:19.686102"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/wiki visual test/LEEME.txt",
+      "sha256": "8907ef09c9931c5326ce6a5391dec3862c6d02b73f33b79d0f4489140012c2bd",
+      "fecha": "2026-10-11T15:33:27.262773"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/wiki visual test/progressive_download.txt",
+      "sha256": "ef597f20f2b2f5e10ee8a4ac3befe2b3da9c8d8a9929ab8ba7d16a95eed8421f",
+      "fecha": "2026-10-11T15:21:56.869740"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Archivo/DUPLICADOS_ELIMINADOS.json",
+      "sha256": "0e598e3bbed24bc57821729f5b41bd2466c61b4ca9e035912681a13dff37a49a",
+      "fecha": "2026-10-11T13:34:13.948469"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Archivo/LEEME.txt",
+      "sha256": "8c9dc5c7cb0e1b203bdb129fab418c86d0d8d55f7f0aea2f2402f17e815d9379",
+      "fecha": "2026-10-11T13:33:51.151186"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Archivo/MANIFIESTO.json",
+      "sha256": "37ea6a6bda6e1132974eec92625b49f9996dc0a7207e027cd537a5ce8f165a5b",
+      "fecha": "2026-10-11T13:44:12.730232"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Archivo/RESULTADO.json",
+      "sha256": "e08a7330157f7b6e8568c88f49bc0ed6a7044f43255caeb6b7891643fb5ca7fa",
+      "fecha": "2026-10-11T13:44:13.329503"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Archivo/SUPLEMENTO.json",
+      "sha256": "46e622345905d2d41e3b03ccbdd242da48c654a49f6b369b63f7009e4dbbe981",
+      "fecha": "2026-10-11T13:44:12.638954"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Audio-revision-20261011/INTEGRACION_JH_V3.txt",
+      "sha256": "2e8fe6401395450395f12d7d35468326d61304c94a2903cba8298705f99d5b98",
+      "fecha": "2026-10-12T00:44:42.706798"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Audio-revision-20261011/INFORME_CAMBIOS_V3.txt",
+      "sha256": "69eea8bcb986c26dc4a1534fcecc6ba8d460eece78ed4dd586a744bf99ffee48",
+      "fecha": "2026-10-12T00:44:42.707366"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Audio-revision-20261011/catalogo-v3.json",
+      "sha256": "1b93657ea14e802186068b7f2fd320e33778b3d97ce3b9850b21dc33e493596c",
+      "fecha": "2026-10-12T00:44:42.705210"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Audio-revision-20261011/LEEME.txt",
+      "sha256": "2605aeec87fa99fe26d72d8060409813a79a073972f1ec9f002a98febca3aff1",
+      "fecha": "2026-10-12T00:44:42.706313"
+    },
+    {
+      "archivo": "/home/gerardo/Desktop/Braviestale-Audio-revision-20261011/DIAGNOSTICO_Y_PROPUESTAS.txt",
+      "sha256": "d9590572e9b0bd76ab1270d994cde464eafb3b8199fd948c8f1d98ac4dc31162",
+      "fecha": "2026-10-11T22:29:23.550094"
+    }
+  ]
+}

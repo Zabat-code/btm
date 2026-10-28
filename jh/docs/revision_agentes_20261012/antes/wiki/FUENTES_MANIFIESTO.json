@@ -1,0 +1,905 @@
+[
+  {
+    "id": "S001",
+    "copia": "fuentes/S001.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/AUTORIDAD_Y_ESTADOS.md",
+    "sha256": "0d66dcd103d026ee61e3c198f664d7317ef16efc54dba13c2ca9ab3b345bfafb",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S002",
+    "copia": "fuentes/S002.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/CANON_CONFIRMADO.md",
+    "sha256": "332d1f5c05e32448f53fc0391eee5ac8ce669221c9be4d395749c4c95ecc38e0",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S003",
+    "copia": "fuentes/S003.md",
+    "original": "/home/gerardo/Desktop/btm/jh/AGENTS.md",
+    "sha256": "89b628c8ac8961a869568076b772127db81c1ad49ff016f028ff89809f6cc1eb",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S004",
+    "copia": "fuentes/S004.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/mundo/cronologia.md",
+    "sha256": "d3ab91b861ec3780ac8d9079ac3c73227baf0c6a9529afed02eb133a1b4a008c",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S005",
+    "copia": "fuentes/S005.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/mundo/apocalipsis.md",
+    "sha256": "5808fbef255dae011b0fdf60cac162ef56af92fff51d5c5e793a1e5aa3f3b560",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S006",
+    "copia": "fuentes/S006.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/mundo/geografia_antigua.md",
+    "sha256": "914bf61773e6ad7681de40202d9dda0d7a34cf293c70999657513c595485626d",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S007",
+    "copia": "fuentes/S007.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/mundo/cosmologia.md",
+    "sha256": "6339cfe4f6ecb71dabedfeaf732e28aafdb72bdfd6ed653ce5c62104af8b43ff",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S008",
+    "copia": "fuentes/S008.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/sistemas/almas_y_muerte.md",
+    "sha256": "8d002add031bbcbb21e0b7ceecf3ddf4fc7507eea2e89f369ee73c12241048f3",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S009",
+    "copia": "fuentes/S009.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/pueblos/humanos.md",
+    "sha256": "fdc8adcec0c147b13987d2712ba5db84710d7a226b1f07c0d84f066f73b906b2",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S010",
+    "copia": "fuentes/S010.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/pueblos/enanos.md",
+    "sha256": "ffee3b2413d64617c5d499d730b8bc151ee05aca46af7a3bd82a540f501b3f09",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S011",
+    "copia": "fuentes/S011.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/pueblos/elfos.md",
+    "sha256": "e25b4a95340ce8909dafe84961ba82007dbe7a171dc0df1ff45caf5e7434537a",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S012",
+    "copia": "fuentes/S012.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/pueblos/orcos.md",
+    "sha256": "eeb8be45d25bd1adfd90e7bb4aaccb22111dd42228e3db57d8dc4bafd00a09bd",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S013",
+    "copia": "fuentes/S013.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/conflictos/runas_enanos_elfos.md",
+    "sha256": "cf26c821fde550b269fff5ec79135211670a39723240c83762d706f0e1ab8061",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S014",
+    "copia": "fuentes/S014.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/sistemas/tecnologia.md",
+    "sha256": "ef8fb600d1c34ca7c270ee5d211864f0256ffa5406a109b68d0dd6f53e5ddb64",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S015",
+    "copia": "fuentes/S015.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/misiones/secuencia_principal_ballenar_final.md",
+    "sha256": "85fe4ded4f4ac7b80d3dcd69e532ef8f937853f41864e19248116e5090425b32",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S016",
+    "copia": "fuentes/S016.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/plaza_restaurada_20261011/ENTREGA.md",
+    "sha256": "9165b1f178c039fc54a9565f7717291671040448202ab8e46ba14faeff5d7930",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S017",
+    "copia": "fuentes/S017.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/relaciones.md",
+    "sha256": "d8de2ff6d1aa5d46b27fc1bae3c0470873c6567d624a6404fb681f2d92a0260e",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S018",
+    "copia": "fuentes/S018.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/KAEL__Protagonista.md",
+    "sha256": "e0281a431432dd42e6b2759f09791a78be5783342c2f54369edf1dddc625f74b",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S019",
+    "copia": "fuentes/S019.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/MIRA__Mira.md",
+    "sha256": "76d35cbba82c7984b7e340cdce3abb0adbd7a066985921e3af3e68fd99dedb33",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S020",
+    "copia": "fuentes/S020.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/DORIAN__Dorian.md",
+    "sha256": "924fe621f57ae9f4105d770773f3262674cb5dcb6339ea56aa05439267352580",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S021",
+    "copia": "fuentes/S021.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/THERON__Theron.md",
+    "sha256": "3fd23417202cd1ad9a64b6bdea281c169cef510a2146d3b3df1182f060924f0b",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S022",
+    "copia": "fuentes/S022.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/ELYRA__Elyra.md",
+    "sha256": "061b0128deeefd2f178dbcba51769c1d5a17184163d8de6b60313673cd1d2905",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S023",
+    "copia": "fuentes/S023.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/SABLE__Sable.md",
+    "sha256": "ad5772f56765d28a71e6798a185d82ae5113c4812804daf7a9ae8edc9b1f0085",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S024",
+    "copia": "fuentes/S024.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/WREN__Wren.md",
+    "sha256": "3e05f6647dd9f7285f3f0799516cdc3d71589ed20e0897208e8d5c41c5e834dc",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S025",
+    "copia": "fuentes/S025.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/ELRIC_CARTA_PENDIENTE_20261011.md",
+    "sha256": "65a6cfd1a11cbb496de91c25e05e6c13c1afb4dabaa5bad552a64ed310265fd6",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S026",
+    "copia": "fuentes/S026.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/conflictos/destigio_y_secta.md",
+    "sha256": "2bfa8cf316eb43446652538bfa3bfb39c60d6b2949b477f3b0458dae0d658cec",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S027",
+    "copia": "fuentes/S027.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/sistemas/viaje_avion.md",
+    "sha256": "119966181aa249f94d4f554e388a1d7c48613ff750dfa2518a5788503942aa11",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S028",
+    "copia": "fuentes/S028.txt",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/TAREAS_AUTOR_20261011.txt",
+    "sha256": "69b7721e95bafeca1203d68a4a25e86a493704677cd43e058d4feebabc0dcd20",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S029",
+    "copia": "fuentes/S029.txt",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/trio_20261011/ENTREGA.txt",
+    "sha256": "f95152ac713951f59d369ca030aebed393265cefbd2cd55a3ad9f92a6bc98166",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S030",
+    "copia": "fuentes/S030.txt",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/ren_y_goblins_20261011/ENTREGA.txt",
+    "sha256": "f94cc5c029ce006403d60da4760a07aaabfb10d0a051417474cc14947b7b3101",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S031",
+    "copia": "fuentes/S031.txt",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/encuentros_locales_20261011/ENTREGA.txt",
+    "sha256": "313719ee97a13897ecb2b909de13649ed404a057cfa5da4f6c744f55b6d186b6",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S032",
+    "copia": "fuentes/S032.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/regiones/mina.md",
+    "sha256": "583f569775b13da5627445a4146fa1175d8aa0583710d4fc1a257749b05bf1e4",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S033",
+    "copia": "fuentes/S033.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/misiones/mina.md",
+    "sha256": "58b35aca0b08d823560da0bd5c2679ef0cf1ba509be3483d5284e9e4a80a31cf",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S034",
+    "copia": "fuentes/S034.txt",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/combate_repertorio_20261011/FUENTES_Y_DECISIONES.txt",
+    "sha256": "89bc30be1d751caf2c6e7d40b54db2e30eb4d66e215d99e9a728e2a401e64e3c",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S035",
+    "copia": "fuentes/S035.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/combos_freemium_20261010/ENTREGA.md",
+    "sha256": "378201623bb14e5e12aba3a13ab6e40126264e778f030e428ba0411dd1a41560",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S036",
+    "copia": "fuentes/S036.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/combo_mira_20261010/ENTREGA.md",
+    "sha256": "ae5e09e8f81e3defea23dff7ad6659428cd66091265b19b2dfc0120dba24c605",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S037",
+    "copia": "fuentes/S037.txt",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/fauna_norte_20261011/ENTREGA.txt",
+    "sha256": "c74e8a518154fd655e9ec8cc78a231232d7d76901382ef8ccfe2e92690a06278",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S038",
+    "copia": "fuentes/S038.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/dialogos_borde_20261011/ENTREGA.md",
+    "sha256": "02420f5a6bc76b9cf599a7adb52ea865c8693924b0458cd0503ce7682b51018d",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S039",
+    "copia": "fuentes/S039.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/entrada_ciudadela_lados_20261011/ENTREGA.md",
+    "sha256": "fc21a985279242303ccbf62521eb638e4ae3af2d4bc359054b48a7b589676c6d",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S040",
+    "copia": "fuentes/S040.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/mochila_grupo_20261011/ENTREGA.md",
+    "sha256": "25f8bf05883277e3dab166852f14418ee709fd6725e3b45a238ebb02c9f82b0b",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S041",
+    "copia": "fuentes/S041.txt",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/conversaciones_milo_20261011/ENTREGA.txt",
+    "sha256": "1636cd2be05cbb4e209f44d7d4a8611a9162bc1980867f5313b033f6be8b5e35",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S042",
+    "copia": "fuentes/S042.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/arte/BRAVIESTALE_IDENTIDAD_VISUAL_REGIONAL_v1.md",
+    "sha256": "5dda762deb566b807084df7128d00fedf0bc80e80cb88b00b2e291735f6a5fef",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S043",
+    "copia": "fuentes/S043.json",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/arte/identidad_regional_20261011/LOGOS_CONFIRMADOS.json",
+    "sha256": "0938e680b6416f57390a22bdc5e55d3f2fd3122158c3dc7fdde4504d93aa9e04",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S044",
+    "copia": "fuentes/S044.json",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/arte/ciudades_20261011/GENERADAS.json",
+    "sha256": "a31caf72ed661f941d072f224c4b1e20f67bbd2351be064a91393db2bfc57e7b",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S045",
+    "copia": "fuentes/S045.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/sistemas/tiempo_y_relaciones.md",
+    "sha256": "9057c211ffdd118fce86e87e08cf9eaac7f7d7b1b34fa33ce8bac0c510a05337",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S046",
+    "copia": "fuentes/S046.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/PENDIENTES_CANON.md",
+    "sha256": "dc6b9a724c27f0db7d641a28639816c1a3ded57bffafa40e554f9c9edf87d22b",
+    "tipo": "decisiones y registro"
+  },
+  {
+    "id": "S047",
+    "copia": "fuentes/S047.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/ALDOUS__Sabio_Aldous.md",
+    "sha256": "a1276e9ab7739fda0366a346369b6ad2045879a467f5184dafc6fad1bb4bc2d7",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S048",
+    "copia": "fuentes/S048.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/ALDRIC__Aldric.md",
+    "sha256": "4ee674453de95c7c611778911247e49590877e42ba0d9e612df6e24c874152a0",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S049",
+    "copia": "fuentes/S049.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/ALINDRAS__Alindras.md",
+    "sha256": "9d72122f89c362ff03735123bbbbc0a33a5966e0ab0607efb1d462939c95cd5a",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S050",
+    "copia": "fuentes/S050.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/Adela.md",
+    "sha256": "cf4f60bb2a18f4f50f1bb814319ca00939f14966bb90e601e192a946879f8170",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S051",
+    "copia": "fuentes/S051.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/Ari.md",
+    "sha256": "30adcbf00be069546154020b989b8ff842c71cb3e508bf49171a7be567573f00",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S052",
+    "copia": "fuentes/S052.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/BELIOS__Belios.md",
+    "sha256": "917069fb8bee7c2ceaf346f5797cd01dab80e758b54bef77fc3113996d6000be",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S053",
+    "copia": "fuentes/S053.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/BRAM__Bram.md",
+    "sha256": "ddf0d70aed765b9a6656b6dd9f922aa6ec4c8ac0db44131ed2a5f804af800734",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S054",
+    "copia": "fuentes/S054.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/Bastián.md",
+    "sha256": "cb5de3ea192d0359576029aee89a04f4eb9e76f4079eda942532c4aebb163ec6",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S055",
+    "copia": "fuentes/S055.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/Berto.md",
+    "sha256": "1da2de180953a58b96626639f3026380ad73135d1ef5b81e7c39753f9a20604d",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S056",
+    "copia": "fuentes/S056.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/Borin.md",
+    "sha256": "2faec51f91e151334603ffe51f44fa63263ad5a7f06b34114ff59e5d11ed3254",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S057",
+    "copia": "fuentes/S057.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/CEDRIC__Pr_ncipe_Cedric.md",
+    "sha256": "c7e8db63571000088660b891b079e0381d700f6ee433872eca4f85d6da5540a3",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S058",
+    "copia": "fuentes/S058.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/CORAL__Coral.md",
+    "sha256": "e599de56282743a846519de73d16c0ae2da045f25f6cbb9134c095e882534fa4",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S059",
+    "copia": "fuentes/S059.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/Celia.md",
+    "sha256": "54c1730938db47dbb4f74f47c1dc57fcbb676ca53bfd897424a4ea9e90f019a6",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S060",
+    "copia": "fuentes/S060.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/DESTIGIO__Destigio.md",
+    "sha256": "fe4c23a32337317bd00445ee3b61198a87448c3c7797f56553831516b850c85a",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S061",
+    "copia": "fuentes/S061.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/DIARA__Diara.md",
+    "sha256": "c9efec4d1ff0b4d7f5f0a63e18a2ff92903a46a1f669358c5cdcc3f182104882",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S062",
+    "copia": "fuentes/S062.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/ELRIC__Elric.md",
+    "sha256": "b8794914efff19f8c5db7b4a7e3d4db9d0939d01ec43418777ff1ba06871fd54",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S063",
+    "copia": "fuentes/S063.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/FORASTERO__Forastero.md",
+    "sha256": "6ef944545adc40042a27b53d08d7bbc9f25a1978c105cbdb22a4f7781e302ee3",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S064",
+    "copia": "fuentes/S064.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/GERAS__Geras.md",
+    "sha256": "fc7f5dfe198ef86e1d9b4c487933de6c91e7e345554890d885230426a5d662ef",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S065",
+    "copia": "fuentes/S065.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/GORRAK__Gorrak.md",
+    "sha256": "149266473053e60c88b1b8fa10cc9b899e72f734beae6d3a52404148ee65a9f0",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S066",
+    "copia": "fuentes/S066.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/GRANJERO__Granjero.md",
+    "sha256": "d3a053b2b558eacd91107e3bdfcbf4422c9f15349595eb529af1ff8265f2f744",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S067",
+    "copia": "fuentes/S067.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/GRETA__Greta.md",
+    "sha256": "da4bf5a75a670a2dc955736823071385f8574d595f957eac92f34ce9c72ef71f",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S068",
+    "copia": "fuentes/S068.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/HECTOR__H_ctor.md",
+    "sha256": "5189e2c212039b14dc84f1c73a039c3eb107bb1b8c53c87760df13d55d2fb14f",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S069",
+    "copia": "fuentes/S069.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/HERNES__Hernes.md",
+    "sha256": "8dc039ef43f57bb16a5192e7f60387919ed344b6e7acf2e7ff32af4e3d08c0b6",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S070",
+    "copia": "fuentes/S070.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/IVO__Ivo.md",
+    "sha256": "e5eb1ced4402ebcc0f7eeb46d38bd791dc67ac3c5d6af6acd95448d7de296b68",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S071",
+    "copia": "fuentes/S071.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/Irene.md",
+    "sha256": "bf6bd7bba6d72793128a439533ea6d4af99cc1c87286f053bbcf30a770839b58",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S072",
+    "copia": "fuentes/S072.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/KARMILLA__Karmilla.md",
+    "sha256": "a843241079c4fe39ed45e6009968bb2ed8898ec8771b20ab175e8804e2ef185b",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S073",
+    "copia": "fuentes/S073.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/LIA_QUAZELIA__L_a_de_Quazelia.md",
+    "sha256": "74622a5c80ba0f3a44c96f3dc01df8c6196e52d5ff6329ddc2360b530ddff806",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S074",
+    "copia": "fuentes/S074.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/LIA__L_a.md",
+    "sha256": "50856c0a9b0cc7f0dab70bacd11f68845e7ebb882521c65ae9c5f3f4dcd11c56",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S075",
+    "copia": "fuentes/S075.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/LOBA__Loba.md",
+    "sha256": "e7bd7fb67542bad80cbc864197633cec98c426da812a7886bb47538fcf998f13",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S076",
+    "copia": "fuentes/S076.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/LOTHAR__Rey_Lothar.md",
+    "sha256": "39730bb8138a802b7df81ae2a8f2051f42b7f58dc2ee4062820bd60adf89b012",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S077",
+    "copia": "fuentes/S077.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/LYANWE__Lyanwe.md",
+    "sha256": "a7b9a32d97d65ea1de734e3074a4ee314a615741d47c87cf406a623623ea41a0",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S078",
+    "copia": "fuentes/S078.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/Leandro.md",
+    "sha256": "c6d96f7d092bc31e88bd727c331dae2f8de8722f4b0e7386a6f927d999267e62",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S079",
+    "copia": "fuentes/S079.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/MAESE_FERRO__Maese_Ferro.md",
+    "sha256": "a7022c070951cc26293e8e6bb7cab05d5e2c7eaf43c15fcf8131f94d42a4fcd8",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S080",
+    "copia": "fuentes/S080.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/MAREK__Marek.md",
+    "sha256": "3250ff3d8c81d2bb9d3c9bd9b15dab1a383b95ed40a62f684adfcca512e84155",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S081",
+    "copia": "fuentes/S081.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/MARTA__Marta.md",
+    "sha256": "2da34a52cc37d00b6c9f9a3009143d0947d66a689ebef738fb800e928a44ec64",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S082",
+    "copia": "fuentes/S082.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/MILO__Milo.md",
+    "sha256": "1de0fe5eda53f7daa510d9d963a4592b9f390a0a704e75ea54452d9322d28a5a",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S083",
+    "copia": "fuentes/S083.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/MIRANDA__Miranda.md",
+    "sha256": "451d383869ff2adfd9180dae6515cfeb5f111803cfab063423e0fb5538204430",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S084",
+    "copia": "fuentes/S084.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/MIRO__Miro.md",
+    "sha256": "04f7a6dcc608b428b2d5fed6f201b99e30b171ca7e073a1315ccc557ac0daf16",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S085",
+    "copia": "fuentes/S085.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/MORWENA__Morwena.md",
+    "sha256": "c456f9979d4aac564b0ddc36df3dac9ee2e5980259b6eb15d6161fef24ca8731",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S086",
+    "copia": "fuentes/S086.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/NADIA__Nadia.md",
+    "sha256": "84a45140ef578507add8271cce3d5c6967c1c67ddc20f0103424dfab1110f266",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S087",
+    "copia": "fuentes/S087.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/NICO__Nico.md",
+    "sha256": "52b46894a0bdaaefae54206bfa420f0d48f327221dcc89b0ff95937663e37ffa",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S088",
+    "copia": "fuentes/S088.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/Nerea.md",
+    "sha256": "e3ba9a9461491eb720f4848fd79f6c5a49ba09f388b878687f32c6edb79a2136",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S089",
+    "copia": "fuentes/S089.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/OCCAM__Occam.md",
+    "sha256": "3f5715239228b25e189b3c601b997c540f7f668e1a9525e57c52120f3a40a689",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S090",
+    "copia": "fuentes/S090.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/OLD_NESSA__Old_Nessa.md",
+    "sha256": "23efb70d5f05d90d81b1aa14a333b5bfbaedcc84459c14cbff66196edd51917d",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S091",
+    "copia": "fuentes/S091.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/ORIN__Orin.md",
+    "sha256": "0a512ce73126092af409348888e3baac31a9b7f8782521f7a02c6a63ef85f879",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S092",
+    "copia": "fuentes/S092.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/PERRIN__Perrin.md",
+    "sha256": "8f32d69c1f6c073f955bc239af8027a5749ee72cdd5a370c8c97be453ae3b7db",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S093",
+    "copia": "fuentes/S093.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/PREDICADORA__La_Predicadora.md",
+    "sha256": "a7bbc0503950cca0ed7fbb97fd64dbf45efaf4a8992fb6284f8b301e11ca2a4b",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S094",
+    "copia": "fuentes/S094.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/RALF__Ralf.md",
+    "sha256": "e4394a0278eb7caf7268cc99c6e1836e29ad6b1557a402f9da2e693aa517d23f",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S095",
+    "copia": "fuentes/S095.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/README.md",
+    "sha256": "1ff93ffd9affa39675d4caddac646acfd722860339c27298b22ad3f25df0adc7",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S096",
+    "copia": "fuentes/S096.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/REE__Capitana_Ree.md",
+    "sha256": "ff93881ad098dccab6a3a9572939342ade0956627d421bdbe8a7d7d61dcd59a2",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S097",
+    "copia": "fuentes/S097.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/Rebeca.md",
+    "sha256": "9fba3b760bb5b1037028d7530850029c8b2ba75b11ce44c8e7a446ae2c9192de",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S098",
+    "copia": "fuentes/S098.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/Ren.md",
+    "sha256": "072cf8f7b5096e74ed5e58840be531b8f22d172cb2ea56470fff753e7e3ae5a3",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S099",
+    "copia": "fuentes/S099.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/Ruk.md",
+    "sha256": "26815650bb65e00b3ac88468897f91e188e5151e8f59720f1b66341348b40645",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S100",
+    "copia": "fuentes/S100.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/SACERDOTE_CIUDADELA__Sacerdote_del_Templo.md",
+    "sha256": "b5ca20c307bac662ec79a8024fc51c8a14116118f5a84ff4317d5d786895c522",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S101",
+    "copia": "fuentes/S101.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/SARGENTO_KAEL__Sargento_Kael.md",
+    "sha256": "158b4ba5410dc0b30b61215d4596cd82d7ac632334ce2174b7ce3a7e6a81a963",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S102",
+    "copia": "fuentes/S102.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/SOLDADO__Soldado.md",
+    "sha256": "5a9d766208b98083f36fd37a0a9aea970b23015d958a5641ee34eff113ae0774",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S103",
+    "copia": "fuentes/S103.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/Silvan.md",
+    "sha256": "40834afcd7af29951dc35739d924695424de73e9ce36a684fe9613db82691761",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S104",
+    "copia": "fuentes/S104.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/THOMAS__Thomas.md",
+    "sha256": "79252a57984e38a2bf8bfe9fd51a9d964ab1d0e12ec361779d8d25fe73f51336",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S105",
+    "copia": "fuentes/S105.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/THRAIN__Thrain.md",
+    "sha256": "c4da4f403d47090488cd22fec5713e199f194a2ec604aa916ee6659d7f9b7ed5",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S106",
+    "copia": "fuentes/S106.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/TOBBIN__Tobbin.md",
+    "sha256": "ee0dc5e2158efe67fd39abd10015c1709909b3b83d2c95d7012189c46cd5dad4",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S107",
+    "copia": "fuentes/S107.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/TOMAS__Tomas.md",
+    "sha256": "18206903c042a612bbd41794caf55001b0902a5f20c1e1bb5d863ee76c40c0a6",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S108",
+    "copia": "fuentes/S108.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/VARIN__Lord_Varin.md",
+    "sha256": "f729b6b6241fa18dd026f20c92db6319c00296375f30d46b4f8db57de2361407",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S109",
+    "copia": "fuentes/S109.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/VELTES__Veltes.md",
+    "sha256": "31eac900346b517dede3ac0f5c4344f53f657189bee64b8377055394ada391d1",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S110",
+    "copia": "fuentes/S110.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/personajes/YSOLDA__Ysolda.md",
+    "sha256": "28f5cbd3998447ec7e93b36b4b86d7484ea47c63958586fab15625f5b253ca40",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S111",
+    "copia": "fuentes/S111.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/regiones/README.md",
+    "sha256": "70629aef7139213c67feb209a47f54e2624d84c5f5125f4b4943a10b51db8841",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S112",
+    "copia": "fuentes/S112.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/regiones/aldenbrock.md",
+    "sha256": "9aedacdafb24415c229b72cc0674355b4c10d236c44a888d0b31eafd1b32e814",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S113",
+    "copia": "fuentes/S113.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/regiones/ballenar.md",
+    "sha256": "a97d26e676b62964a59eeeb57e9e26fcf288e137ccf116d39d90e6e047152c00",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S114",
+    "copia": "fuentes/S114.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/regiones/ciudadela.md",
+    "sha256": "626ee11cbd0d8453d4610bb235d92e8121273d184e8c4442d1391a14cb454a65",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S115",
+    "copia": "fuentes/S115.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/regiones/continente_olvidado.md",
+    "sha256": "a10cb7e1f3b43f6d3301fcb41cc4fec51a4d86747caf97d314357e1b92d28eca",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S116",
+    "copia": "fuentes/S116.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/regiones/extenia.md",
+    "sha256": "9ec0d447db0621de5a7e3386649cf86ff7feaf8af3fb2371d1cd19187496ed9f",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S117",
+    "copia": "fuentes/S117.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/regiones/lumensia.md",
+    "sha256": "f0758979f4036f729d21fbb4659ab413135eddb93c75a410e28da99bded86df9",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S118",
+    "copia": "fuentes/S118.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/regiones/quazelia.md",
+    "sha256": "e87e1482bf623a41ff01c13351bc8a066af96316bf46476f7a254476519d0382",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S119",
+    "copia": "fuentes/S119.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/regiones/rovena.md",
+    "sha256": "d7cac39d01e7a4ab30d5ae63ffb1781244fea19807e9ba027540e4924eed480f",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S120",
+    "copia": "fuentes/S120.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/regiones/rutas_ciudadela.md",
+    "sha256": "2d26d0fbadf5f0db37a546ef2673089872a54d3c14d90618bbe29b513dcbf1d1",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S121",
+    "copia": "fuentes/S121.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/regiones/slevferia.md",
+    "sha256": "7b91a126985794da005727231fc606a2e30523d8c8a5a97ef8dfef9019abd0be",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S122",
+    "copia": "fuentes/S122.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wiki_lore/regiones/wyndmere.md",
+    "sha256": "85554a48d83e14bb899ba251c0df53293f1c096a147b64074673ac8c00effb50",
+    "tipo": "ficha documentada; apartados históricos no ratificados automáticamente"
+  },
+  {
+    "id": "S123",
+    "copia": "fuentes/S123.csv",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/combate_repertorio_20261011/CATALOGO.csv",
+    "sha256": "0c1c75e2cd1ff84361b985551573a2de2969e172ed85c562f2f08b80d368f1a4",
+    "tipo": "catálogo de implementación"
+  },
+  {
+    "id": "S124",
+    "copia": "fuentes/S124.md",
+    "original": "/home/gerardo/Desktop/wiki visual test/espiritus/DECISIONES_AUTOR.md",
+    "sha256": "6a2bdf0efe3312fe5c66e81aceb3c77f90eb0097128d652a9a0ead0768bf5442",
+    "tipo": "decisión explícita del autor, registro de conversación"
+  },
+  {
+    "id": "S125",
+    "copia": "fuentes/S125.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/rituales_20261011/DECISIONES_AUTOR.md",
+    "sha256": "10c487b7c5ffbc64909e1e2bb6318688777b3dfb5c78e2244a4d49b9e8d5fba0",
+    "tipo": "decisiones y autorización del autor"
+  },
+  {
+    "id": "S126",
+    "copia": "fuentes/S126.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/wren_invocacion_20261012/DECISIONES_AUTOR.md",
+    "sha256": "0a8c454b888da97e7177ea85def24fac86075abab9286033d1c5cb6c542e1ca9",
+    "tipo": "decisiones y alcance del autor"
+  },
+  {
+    "id": "S127",
+    "copia": "fuentes/S127.md",
+    "original": "/home/gerardo/Desktop/btm/jh/docs/canon_templos_20261012/DECISIONES_AUTOR.md",
+    "sha256": "9023dfe8650ce380ee98ff40739afddb05fa9f664df65708ec5347a31924e749",
+    "tipo": "aclaración canónica del autor"
+  },
+  {
+    "id": "S128",
+    "copia": "fuentes/S128.md",
+    "original": "Conversación con Gerardo: autorización de magia/progresión",
+    "sha256": "66e7cbbbc46e338c2bf26db6a20ec8543223e2c81237c9f5057bc7772e5d0b01",
+    "tipo": "decisión explícita del usuario"
+  },
+  {
+    "id": "S129",
+    "copia": "fuentes/S129.md",
+    "original": "Conversación con Gerardo, 12 octubre 2026: diseño y aplicación de combos estratégicos",
+    "sha256": "01cfd7459a7cb8853c7e9cd85a80eb44a50c8ec6fa544abee604840453754377",
+    "tipo": "autorización y entrega"
+  }
+]

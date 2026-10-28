@@ -1,0 +1,114 @@
+[
+  {
+    "id": "kael_defensa",
+    "destination": "game/images/sprites/combate/kael-defensa-v1.png",
+    "references": [
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/combate/kael-v1.png"
+    ],
+    "prompt": "Use case: stylized-concept. Asset: single full-body battle pose PNG, vertical 1024x1536, TRUE transparent background. Images 1 and 2 are approved finish references; image 3 is the exact character/weapon reference. Match the soft painterly anime shading and texture exactly, original dark fantasy character design. Preserve face, hair, clothes, all asymmetric accessories and weapon. Single character only, facing LEFT, both feet and the entire weapon visible, generous 5% transparent margins. No text, heraldry, watermark, glow, vignette, floor or background. Character: Dark-haired young man, olive cloak, ivory shirt, brown leather straps and boots, olive trousers, straight sword with golden guard. Pose: Defensive crouch facing LEFT, straight sword raised diagonally to parry incoming attack from left, both hands on hilt. No shield.",
+    "estado": "generado; seleccionado",
+    "logos": "No aplicables: conservar ropa aventurera del diseño específico, sin símbolos institucionales; identidad regional consultada.",
+    "source": "docs/arte/canon_personajes/KAEL__Protagonista.md",
+    "selected_file": "game/images/sprites/combate/kael-defensa-v1.png"
+  },
+  {
+    "id": "kael_dano",
+    "destination": "game/images/sprites/combate/kael-dano-v1.png",
+    "references": [
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/combate/kael-v1.png"
+    ],
+    "prompt": "Use case: stylized-concept. Asset: single full-body battle pose PNG, vertical 1024x1536, TRUE transparent background. Images 1 and 2 are approved finish references; image 3 is the exact character/weapon reference. Match the soft painterly anime shading and texture exactly, original dark fantasy character design. Preserve face, hair, clothes, all asymmetric accessories and weapon. Single character only, facing LEFT, both feet and the entire weapon visible, generous 5% transparent margins. No text, heraldry, watermark, glow, vignette, floor or background. Character: Dark-haired young man, olive cloak, ivory shirt, brown leather straps and boots, olive trousers, straight sword with golden guard. Pose: Recoiling from an unseen hit coming from the LEFT, eyes toward LEFT, pained determined expression, knees bent, weapon kept in hand and lowered. No blood, no wound, no attacker.",
+    "estado": "generado; seleccionado",
+    "logos": "No aplicables: conservar ropa aventurera del diseño específico, sin símbolos institucionales; identidad regional consultada.",
+    "source": "docs/arte/canon_personajes/KAEL__Protagonista.md",
+    "selected_file": "game/images/sprites/combate/kael-dano-v1.png"
+  },
+  {
+    "id": "mira_ataque",
+    "destination": "game/images/sprites/combate/mira-ataque-v1.png",
+    "references": [
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/combate/mira-v1.png"
+    ],
+    "prompt": "Use case: stylized-concept. Asset: single full-body battle pose PNG, vertical 1024x1536, TRUE transparent background. Images 1 and 2 are approved finish references; image 3 is the exact character/weapon reference. Match the soft painterly anime shading and texture exactly, original dark fantasy character design. Preserve face, hair, clothes, all asymmetric accessories and weapon. Single character only, facing LEFT, both feet and the entire weapon visible, generous 5% transparent margins. No text, heraldry, watermark, glow, vignette, floor or background. Character: Young woman, long dark blue hair, white flower, blue and ivory dress, brown boots, golden-accented wooden bow and quiver. Pose: Release one arrow toward the LEFT, bow held forward in left hand, right hand finishing the release near cheek. Drawn bowstring anatomically correct; arrow just leaving the bow, fully within the canvas.",
+    "estado": "generado; seleccionado",
+    "logos": "No aplicables: conservar ropa aventurera del diseño específico, sin símbolos institucionales; identidad regional consultada.",
+    "source": "docs/arte/canon_personajes/MIRA__Mira.md",
+    "selected_file": "game/images/sprites/combate/mira-ataque-v1.png"
+  },
+  {
+    "id": "mira_defensa",
+    "destination": "game/images/sprites/combate/mira-defensa-v1.png",
+    "references": [
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/combate/mira-v1.png"
+    ],
+    "prompt": "Use case: stylized-concept. Asset: single full-body battle pose PNG, vertical 1024x1536, TRUE transparent background. Images 1 and 2 are approved finish references; image 3 is the exact character/weapon reference. Match the soft painterly anime shading and texture exactly, original dark fantasy character design. Preserve face, hair, clothes, all asymmetric accessories and weapon. Single character only, facing LEFT, both feet and the entire weapon visible, generous 5% transparent margins. No text, heraldry, watermark, glow, vignette, floor or background. Character: Young woman, long dark blue hair, white flower, blue and ivory dress, brown boots, golden-accented wooden bow and quiver. Pose: Defensive evasive step back, facing LEFT, holding bow low and sideways clear of face, free arm protecting upper body. No shield.",
+    "estado": "generado; seleccionado",
+    "logos": "No aplicables: conservar ropa aventurera del diseño específico, sin símbolos institucionales; identidad regional consultada.",
+    "source": "docs/arte/canon_personajes/MIRA__Mira.md",
+    "selected_file": "game/images/sprites/combate/mira-defensa-v1.png"
+  },
+  {
+    "id": "mira_dano",
+    "destination": "game/images/sprites/combate/mira-dano-v1.png",
+    "references": [
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/combate/mira-v1.png"
+    ],
+    "prompt": "Use case: stylized-concept. Asset: single full-body battle pose PNG, vertical 1024x1536, TRUE transparent background. Images 1 and 2 are approved finish references; image 3 is the exact character/weapon reference. Match the soft painterly anime shading and texture exactly, original dark fantasy character design. Preserve face, hair, clothes, all asymmetric accessories and weapon. Single character only, facing LEFT, both feet and the entire weapon visible, generous 5% transparent margins. No text, heraldry, watermark, glow, vignette, floor or background. Character: Young woman, long dark blue hair, white flower, blue and ivory dress, brown boots, golden-accented wooden bow and quiver. Pose: Recoiling from an unseen hit coming from the LEFT, eyes toward LEFT, pained determined expression, knees bent, weapon kept in hand and lowered. No blood, no wound, no attacker.",
+    "estado": "generado; seleccionado",
+    "logos": "No aplicables: conservar ropa aventurera del diseño específico, sin símbolos institucionales; identidad regional consultada.",
+    "source": "docs/arte/canon_personajes/MIRA__Mira.md",
+    "selected_file": "game/images/sprites/combate/mira-dano-v1.png"
+  },
+  {
+    "id": "dorian_ataque",
+    "destination": "game/images/sprites/combate/dorian-ataque-v1.png",
+    "references": [
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/combate/dorian-v1.png"
+    ],
+    "prompt": "Use case: stylized-concept. Asset: single full-body battle pose PNG, vertical 1024x1536, TRUE transparent background. Images 1 and 2 are approved finish references; image 3 is the exact character/weapon reference. Match the soft painterly anime shading and texture exactly, original dark fantasy character design. Preserve face, hair, clothes, all asymmetric accessories and weapon. Single character only, facing LEFT, both feet and the entire weapon visible, generous 5% transparent margins. No text, heraldry, watermark, glow, vignette, floor or background. Character: Brown-haired muscular young man, worn iron shoulder armor, dark green clothes, brown leather straps and fur-trimmed boots, large single-bladed axe. Pose: Decisive two-handed axe swing toward the LEFT, eyes and face toward the left opponent, dynamic but readable full-body pose.",
+    "estado": "generado; sustituido por variante corregida de orientación/asimetría",
+    "logos": "No aplicables: conservar ropa aventurera del diseño específico, sin símbolos institucionales; identidad regional consultada.",
+    "source": "docs/arte/canon_personajes/DORIAN__Dorian.md",
+    "selected_file": "game/images/sprites/combate/dorian-ataque-v2.png"
+  },
+  {
+    "id": "dorian_defensa",
+    "destination": "game/images/sprites/combate/dorian-defensa-v1.png",
+    "references": [
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/combate/dorian-v1.png"
+    ],
+    "prompt": "Use case: stylized-concept. Asset: single full-body battle pose PNG, vertical 1024x1536, TRUE transparent background. Images 1 and 2 are approved finish references; image 3 is the exact character/weapon reference. Match the soft painterly anime shading and texture exactly, original dark fantasy character design. Preserve face, hair, clothes, all asymmetric accessories and weapon. Single character only, facing LEFT, both feet and the entire weapon visible, generous 5% transparent margins. No text, heraldry, watermark, glow, vignette, floor or background. Character: Brown-haired muscular young man, worn iron shoulder armor, dark green clothes, brown leather straps and fur-trimmed boots, large single-bladed axe. Pose: Braced defensive stance facing LEFT, two hands holding axe haft diagonally across upper body to block. No shield.",
+    "estado": "generado; sustituido por variante corregida de orientación/asimetría",
+    "logos": "No aplicables: conservar ropa aventurera del diseño específico, sin símbolos institucionales; identidad regional consultada.",
+    "source": "docs/arte/canon_personajes/DORIAN__Dorian.md",
+    "selected_file": "game/images/sprites/combate/dorian-defensa-v2.png"
+  },
+  {
+    "id": "dorian_dano",
+    "destination": "game/images/sprites/combate/dorian-dano-v1.png",
+    "references": [
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/sprites/combate/dorian-v1.png"
+    ],
+    "prompt": "Use case: stylized-concept. Asset: single full-body battle pose PNG, vertical 1024x1536, TRUE transparent background. Images 1 and 2 are approved finish references; image 3 is the exact character/weapon reference. Match the soft painterly anime shading and texture exactly, original dark fantasy character design. Preserve face, hair, clothes, all asymmetric accessories and weapon. Single character only, facing LEFT, both feet and the entire weapon visible, generous 5% transparent margins. No text, heraldry, watermark, glow, vignette, floor or background. Character: Brown-haired muscular young man, worn iron shoulder armor, dark green clothes, brown leather straps and fur-trimmed boots, large single-bladed axe. Pose: Recoiling from an unseen hit coming from the LEFT, eyes toward LEFT, pained determined expression, knees bent, weapon kept in hand and lowered. No blood, no wound, no attacker.",
+    "estado": "generado; sustituido por variante corregida de orientación/asimetría",
+    "logos": "No aplicables: conservar ropa aventurera del diseño específico, sin símbolos institucionales; identidad regional consultada.",
+    "source": "docs/arte/canon_personajes/DORIAN__Dorian.md",
+    "selected_file": "game/images/sprites/combate/dorian-dano-v3.png"
+  }
+]

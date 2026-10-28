@@ -1,0 +1,3 @@
+Entrega web indicada por el autor: /home/gerardo/Desktop/Braviestale-web-entrega-20261012. LEEME-PARA-EL-AGENTE.txt leído; diseño aprobado, cuatro capturas pendientes solo cuando indique el autor. version.json aún0.1.5. No modificar ni publicar página por encargo actual de release0.1.6. En su siguiente actualización habrá que coordinar descargas/runtime con nueva versión.
+
+SUPERADO: Gerardo autorizó actualizar página al terminar parches. Publicada copia aprobada en main/docs y release0.1.6; carpetas originales de la otra IA conservadas. Capturas nuevas nativas, no fondos simulados.

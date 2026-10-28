@@ -1,0 +1,72 @@
+[
+  {
+    "grupo": "ladrones_final",
+    "codigo": 0,
+    "resultado": {
+      "ok": true,
+      "pruebas": [
+        "Cabaña cerrada antes de completar Ren",
+        "Entrada automática, descanso, una franja y rehén excluido de party/NPC/reclutamiento",
+        "Elyra: rescate por diálogo, intercambio, huida, partida tras un día y casa sin barco",
+        "Sable: espera nocturna y jefe opcional tras intercambio",
+        "Theron: humo y evacuación por diálogos, sin minijuego",
+        "Wren: runa rota, liberación antes del jefe obligatorio",
+        "Mira: vigilancia nocturna y clave, liberación antes del jefe",
+        "Dorian: retirada y reintento; tres batallas de tres más rey y dos imitadores",
+        "Tres acompañantes: uno retenido y dos fuera; guardar/cargar REAL conserva rehén y elección",
+        "Plazo: ocho franjas siguen abiertas, nueve liberan al rehén y activan piratas",
+        "Asalto libera antes de construir roster de rescates",
+        "Sin misión, piratas igualmente; tres apariciones, sin repetir en un mismo viaje",
+        "Reunión en casa obtenida, una vez, sin resucitar a Ysolda/Gorrak",
+        "RECORRIDO UI REAL: entrada automática, caminos normales, NPC en plaza/biblioteca/cabaña e intercambio",
+        "Guardada posterior al asalto sin visitar cabaña activa piratas y conserva otras misiones",
+        "IA REAL: tres acciones de invisibilidad, stats iguales/PV normales, dos tiradas 50/25/25 y revelación de imitador",
+        "Combate REAL de rey/imitadores, HUD y salida; asistencia para comprobar flujo, no balance",
+        "F10: entrada a prueba completa con selección de plan y restauración de flags, grupo y nivel al terminar"
+      ],
+      "daga_3000_golpes": {
+        "ninguno": 1472,
+        "veneno": 757,
+        "sangrado": 771
+      }
+    },
+    "fixture": "docs/ladrones_jugables_20261012/QA_AISLADA.rpy.txt",
+    "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/ladrones_final"
+  },
+  {
+    "grupo": "ladrones_cierre_final",
+    "codigo": 0,
+    "resultado": {
+      "ok": true,
+      "pruebas": [
+        "Dorian reintenta por la puerta ya rota y mantiene plan/oleadas",
+        "F10 aísla la contratación de Wren y restaura todos los flags/grupo",
+        "Tras liberar al rehén, esperar nueve franjas no omite el jefe obligatorio"
+      ]
+    },
+    "fixture": "docs/ladrones_jugables_20261012/QA_CIERRE_AISLADA.rpy.txt",
+    "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/ladrones_cierre_final"
+  },
+  {
+    "grupo": "plaza_final",
+    "codigo": "timeout",
+    "resultado": {},
+    "fixture": "tools/puente_emocional_20261010/qa_plaza_soldado.rpy",
+    "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/plaza_final"
+  },
+  {
+    "grupo": "ralf",
+    "codigo": 0,
+    "resultado": {
+      "estado": "PASS",
+      "pruebas": [
+        "Ralf sin bendición: muerte, continuidad, Fénix y repetición sin recompensa extra",
+        "Visita tardía no revive ni bendice al fallecido",
+        "Ralf bendecido: vive, collar consumido; visita nivel25 no enseña Holy",
+        "Holy disponible al nivel56 sin alterar la bendición narrativa"
+      ]
+    },
+    "fixture": "tools/revision_agentes_20261012/qa_ralf.rpy",
+    "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/ralf"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "fecha": "2026-10-08",
+  "estado": "Muestra individual para revisión; no sustituir arte actual ni continuar otras generaciones",
+  "id": "goblin_ratero",
+  "categoria": "style-transfer",
+  "descripcion": "Misma figura y pose del goblin ratero, solo contornos de lápiz y unos pocos trazos interiores irregulares, casi sin detalles o sombras.",
+  "simbolos": "Sin emblemas nuevos",
+  "referencias": [
+    "game/images/enemigos/goblin1.png",
+    "game/images/sprites/mira_capas/base.png",
+    "game/images/sprites/prota1.png"
+  ],
+  "referencias_revisadas": true,
+  "transparencia": true,
+  "prompt": "Use case: style-transfer. Asset type: ONE very rough, minimal hand-pencil field sketch of the existing Braviestale Goblin Ratero, on a genuinely transparent background. Image 1 is the exact creature and POSE to copy. Images 2 and 3 are project character references ONLY for recognizable anatomy; DO NOT copy their polished rendering. Redraw the SAME image 1 full-body goblin in the SAME leaning crouched stance: long pointed ears, hooked nose and mischievous toothy expression, head scarf, ragged tunic, stone-tipped spear held in the raised screen-left hand, free screen-right hand, bent legs and bare clawed feet. Only the principal outer contours and a SMALL HANDFUL of interior lines. Make it look like Kael sketched it quickly with a blunt pencil while remembering the encounter: loose uneven pressure, slightly shaky and occasionally doubled lines, a few unfinished contour gaps, very simple face, folds and spear. Preserve recognizable silhouette and pose without inventing anatomy. MOST of the inside must be completely BLANK/TRANSPARENT, with no filled skin, fabric or other surfaces. Omit fine stitching, skin texture, scales, wood grain, individual hair strands, jewelry engraving, realistic muscle rendering and material detail. NO shading gradients, crosshatching, dense pencil texture, color fill, professional engraving, polished anatomical study or grayscale render. Perhaps 2 or 3 faint quick pencil marks for a single crease; otherwise almost no shading. Plain thin dark graphite or warm-gray pencil marks, not white lines, not vector-perfect line art, not cartoon/chibi and not a coloring-book outline. Simplicity and obvious amateur hand-drawing are the main goal. ONE full-body creature centered with generous empty margins, entire spear tip and both feet visible. Actual transparent background between pencil marks and outside silhouette; no white or parchment page baked in, no scenery, ground, halo, checkerboard, title, handwriting, labels, frame or UI.",
+  "originales_conservar": {
+    "game/images/enemigos/goblin1.png": "a9693d5631ef36c19043b35f6de3d8d1715a69413dedb67d62a3e89675f5fa50",
+    "game/images/bestiario/bocetos120/goblin_ratero-boceto-v1.png": "c0a36878542afaf46ce3371918a489278ea7772ae8275bcee5e1f02d383b7da5"
+  },
+  "destino": "docs/arte/enemigos120_20261008/muestras/goblin-ratero-boceto-simple-muestra-v1.png",
+  "modo": "herramienta integrada imagegen",
+  "intento_inicial": {
+    "archivo": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-8970fb5b-baff-49e4-8430-08bde40d4314.png",
+    "revision": "Demasiado tenue; conservar generado, no sustituir archivos actuales."
+  },
+  "prompt_final": "Use case: style-transfer. Make ONE very simple, rough, unfinished pencil drawing of EXACTLY the goblin in image 1, with its SAME pose and silhouette. Images 2 and 3 only supply project anatomy references, NOT rendering detail. This is a quick amateur drawing in a field notebook, made in about two minutes: roughly 50 to 70 loose dark pencil strokes, a few uneven doubled contours, blank interiors and almost no detail. Copy the main outer shapes of pointed ears, long nose, head scarf, raised stone spear in screen-left hand, ragged tunic, bent legs and clawed bare feet. Face is just eyes, nose, mouth and a few teeth. Clothes get only two or three fold lines, not textures. Draw every contour in clearly visible DARK GRAPHITE PENCIL with good opacity and contrast, never faint or ghostlike. COMPLETELY CHANGE the source painting into sparse pencil lines. Remove ALL painted surfaces, skin color, shadows, filled fabric, hair detail, wood grain, stitches, hatching and any cloud or atmosphere. Most of the creature interior is empty and transparent. ZERO crosshatching, shading gradients or professional anatomical rendering. It must look plainly hand-sketched, slightly clumsy, with believable simplified anatomy, not perfect vector lines, not a professional engraving, not a grayscale painting and not chibi. Real transparent PNG: DARK VISIBLE pencil marks are opaque, all empty space between/outside marks is alpha 0. No smoky background, filled silhouette, parchment texture, white page baked in, checkerboard, scenery, ground, text, handwriting, frame, names or UI. Full figure with entire spear and both feet, generous empty margins.",
+  "archivo_generado_final": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-8a16782a-6d91-4867-9c88-3cd484190113.png",
+  "validacion_final": {
+    "resolucion": [
+      1024,
+      1536
+    ],
+    "alpha": [
+      0,
+      239
+    ],
+    "sha256": "d9333a04776ce5e4e9442e891c7a5753cdd5f9f6f36abc351eebed75aeb46494"
+  },
+  "originales_intactos": true
+}

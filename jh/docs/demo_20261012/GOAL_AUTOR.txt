@@ -1,0 +1,2 @@
+Gerardo · 12 octubre 2026: «/goal tener las demos web,apk,linux,win listas para poder subirse y jugarse».
+Terminar ajustes de reanimación/examen/manual/decoración de diálogos, comprobar copia optimizada y entregar cuatro paquetes. No publicar todavía. Goal anterior general permanece pausado; create_goal rechaza nuevo goal por estado anterior inconcluso. Trabajo autorizado continúa y se registra sin afirmar activación del gestor.

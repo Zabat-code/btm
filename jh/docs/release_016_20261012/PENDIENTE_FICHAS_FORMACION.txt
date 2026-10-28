@@ -1,0 +1,3 @@
+Gerardo12octubre: captura/tmp/codex-clipboard-kGYHKF.png muestra grupoKael/Mira desplazado a derecha con fichas a distinta posición. Detalle estético aplazado explícitamente a siguiente versión. Alinear centro horizontal de ficha con centro del sprite para1/2 integrantes sin alterar formación/espejo/turno. No modificar ni recompilar0.1.6 por este punto.
+
+SUPERADO: Gerardo autorizó corregir las demos antes de descargables. Correcciones aplicadas y verificadas en correcciones/ENTREGA.txt y RESULTADO.json; se incluyen en compilación final0.1.6.

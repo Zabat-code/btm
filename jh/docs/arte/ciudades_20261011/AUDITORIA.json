@@ -1,0 +1,768 @@
+{
+  "fuente_mapa": "2026-10-10T05:24:03.760Z",
+  "advertencia": "La transcripción 05:46 fue una revisión parcial; se conserva exportación íntegra 05:24 y cambios posteriores del autor. Solo fondos, sin modificar rutas ni introducir misiones de nodos propuestos. No se localizaron países reales/épocas concretas adicionales: usar canon regional escrito, sin inventar equivalencias.",
+  "nodos": [
+    {
+      "id": "bal_boticaria",
+      "region": "BAL",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_puerto_ballenar"
+    },
+    {
+      "id": "bal_boticaria_copia_1",
+      "region": "BAL",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "bal_boticaria_copia_1_copia_1",
+      "region": "BAL",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "bal_boticaria_copia_1_copia_1_copia_1",
+      "region": "BAL",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "bal_camino",
+      "region": "BAL",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_puerto_ballenar"
+    },
+    {
+      "id": "bal_consejo",
+      "region": "BAL",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_puerto_ballenar"
+    },
+    {
+      "id": "bal_exterior",
+      "region": "BAL",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_puerto_ballenar"
+    },
+    {
+      "id": "bal_herreria",
+      "region": "BAL",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_puerto_ballenar"
+    },
+    {
+      "id": "bal_posada",
+      "region": "BAL",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_puerto_ballenar"
+    },
+    {
+      "id": "bal_registro",
+      "region": "BAL",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_puerto_ballenar"
+    },
+    {
+      "id": "bal_senales",
+      "region": "BAL",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_playa_ballenar"
+    },
+    {
+      "id": "mercado_ballenar",
+      "region": "BAL",
+      "estado": "fondo específico existente conservado",
+      "bg": "bg_mercado_ballenar"
+    },
+    {
+      "id": "muelle_ballenar",
+      "region": "BAL",
+      "estado": "fondo específico existente conservado",
+      "bg": "bg_muelle_ballenar"
+    },
+    {
+      "id": "nuevo_bal_1",
+      "region": "BAL",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "playa_ballenar",
+      "region": "BAL",
+      "estado": "fondo específico existente conservado",
+      "bg": "bg_playa_ballenar"
+    },
+    {
+      "id": "puerto_ballenar",
+      "region": "BAL",
+      "estado": "fondo específico existente conservado",
+      "bg": "bg_puerto_ballenar"
+    },
+    {
+      "id": "taberna_ballenar",
+      "region": "BAL",
+      "estado": "fondo específico existente conservado",
+      "bg": "bg_taberna_ballenar"
+    },
+    {
+      "id": "templo_ballenar",
+      "region": "BAL",
+      "estado": "fondo específico existente conservado",
+      "bg": "bg_templo_ballenar"
+    },
+    {
+      "id": "caleta_rovena",
+      "region": "ROV",
+      "estado": "fondo específico existente conservado",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "nuevo_rov_1",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "rov_boticaria",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "rov_camino",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "rov_casa_wren",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "rov_embarcadero",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "rov_exterior",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "rov_herreria",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "rov_pasarela",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "rov_posada",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "rov_registro",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "rov_reunion",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "rov_salida_trasera",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "rov_taberna",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "rov_tejidos",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "rov_templo_tierra",
+      "region": "ROV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_caleta_rovena"
+    },
+    {
+      "id": "bahia_wyndmere",
+      "region": "WYN",
+      "estado": "fondo específico existente conservado",
+      "bg": "bg_bahia_wyndmere"
+    },
+    {
+      "id": "wyn_base_celdas",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_templo_ballenar"
+    },
+    {
+      "id": "wyn_base_depositos",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_templo_ballenar"
+    },
+    {
+      "id": "wyn_base_entrada",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_templo_ballenar"
+    },
+    {
+      "id": "wyn_base_laboratorio",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_templo_ballenar"
+    },
+    {
+      "id": "wyn_boticaria",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_bahia_wyndmere"
+    },
+    {
+      "id": "wyn_camino",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_bahia_wyndmere"
+    },
+    {
+      "id": "wyn_casa_orin",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_bahia_wyndmere"
+    },
+    {
+      "id": "wyn_exterior",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_bahia_wyndmere"
+    },
+    {
+      "id": "wyn_herreria",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_bahia_wyndmere"
+    },
+    {
+      "id": "wyn_posada",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_bahia_wyndmere"
+    },
+    {
+      "id": "wyn_registro",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_bahia_wyndmere"
+    },
+    {
+      "id": "wyn_rompeolas",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_bahia_wyndmere"
+    },
+    {
+      "id": "wyn_taberna",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_bahia_wyndmere"
+    },
+    {
+      "id": "wyn_templo",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_bahia_wyndmere"
+    },
+    {
+      "id": "wyn_varadero",
+      "region": "WYN",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_bahia_wyndmere"
+    },
+    {
+      "id": "lum_archivo",
+      "region": "LUM",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_lumenia"
+    },
+    {
+      "id": "lum_boticaria",
+      "region": "LUM",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_lumenia"
+    },
+    {
+      "id": "lum_camino",
+      "region": "LUM",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_lumenia"
+    },
+    {
+      "id": "lum_casa_elyra",
+      "region": "LUM",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_lumenia"
+    },
+    {
+      "id": "lum_cementerio",
+      "region": "LUM",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_lumenia"
+    },
+    {
+      "id": "lum_exterior",
+      "region": "LUM",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_lumenia"
+    },
+    {
+      "id": "lum_herreria",
+      "region": "LUM",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_lumenia"
+    },
+    {
+      "id": "lum_jardin",
+      "region": "LUM",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_lumenia"
+    },
+    {
+      "id": "lum_muelle",
+      "region": "LUM",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_lumenia"
+    },
+    {
+      "id": "lum_posada",
+      "region": "LUM",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_lumenia"
+    },
+    {
+      "id": "lum_taberna",
+      "region": "LUM",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_lumenia"
+    },
+    {
+      "id": "lum_templo",
+      "region": "LUM",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_lumenia"
+    },
+    {
+      "id": "lumenia",
+      "region": "LUM",
+      "estado": "fondo específico existente conservado",
+      "bg": "bg_lumenia"
+    },
+    {
+      "id": "slevferia",
+      "region": "SLV",
+      "estado": "fondo específico existente conservado",
+      "bg": "bg_slevferia"
+    },
+    {
+      "id": "slv_alindras",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_slevferia"
+    },
+    {
+      "id": "slv_archivo",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_slevferia"
+    },
+    {
+      "id": "slv_boticaria",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_slevferia"
+    },
+    {
+      "id": "slv_camino",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_slevferia"
+    },
+    {
+      "id": "slv_canal",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_slevferia"
+    },
+    {
+      "id": "slv_exterior",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_slevferia"
+    },
+    {
+      "id": "slv_mesa_comun",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_slevferia"
+    },
+    {
+      "id": "slv_muelle",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_slevferia"
+    },
+    {
+      "id": "slv_muelle_copia_1",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "slv_muelle_copia_2",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "slv_muelle_copia_3",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "slv_muelle_copia_3_copia_1",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "slv_muelle_copia_3_copia_2",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "slv_posada",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_slevferia"
+    },
+    {
+      "id": "slv_recinto_aire",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_slevferia"
+    },
+    {
+      "id": "slv_taller",
+      "region": "SLV",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_slevferia"
+    },
+    {
+      "id": "ext_boticaria",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_calabozo",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_camino",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_cloacas",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_corredor",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_exterior",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_guardia",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_guardia_copia_1",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "ext_guardia_copia_1_copia_1",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "ext_guardia_copia_1_copia_1_copia_1",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "ext_guardia_copia_1_copia_1_copia_1_copia_1",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "ext_herreria",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_laboratorio",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_muelle",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_palacio_patio",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_pasaje",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_pasaje_copia_1",
+      "region": "EXT",
+      "estado": "mismo pasaje de servicio",
+      "reutiliza": "ext_pasaje"
+    },
+    {
+      "id": "ext_pasaje_copia_1_copia_1",
+      "region": "EXT",
+      "estado": "mismo pasaje de servicio",
+      "reutiliza": "ext_pasaje"
+    },
+    {
+      "id": "ext_pasaje_copia_1_copia_2",
+      "region": "EXT",
+      "estado": "mismo pasaje de servicio",
+      "reutiliza": "ext_pasaje"
+    },
+    {
+      "id": "ext_pasaje_copia_1_copia_2_copia_1",
+      "region": "EXT",
+      "estado": "mismo pasaje de servicio",
+      "reutiliza": "ext_pasaje"
+    },
+    {
+      "id": "ext_pasaje_copia_1_copia_2_copia_1_copia_1",
+      "region": "EXT",
+      "estado": "mismo pasaje de servicio",
+      "reutiliza": "ext_pasaje"
+    },
+    {
+      "id": "ext_posada",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_registro",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_salida_cloacas",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_salon_rey",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_taberna",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "ext_templo",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "extenia",
+      "region": "EXT",
+      "estado": "fondo específico existente conservado",
+      "bg": "bg_extenia"
+    },
+    {
+      "id": "nuevo_cont_principal_2",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "nuevo_cont_principal_3",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "nuevo_cont_principal_3_copia_1",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "nuevo_cont_principal_4",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "nuevo_cont_principal_5",
+      "region": "EXT",
+      "estado": "pendiente de fondo propio",
+      "bg": null
+    },
+    {
+      "id": "qaz_boticaria",
+      "region": "QAZ",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_quazelia"
+    },
+    {
+      "id": "qaz_boveda3",
+      "region": "QAZ",
+      "estado": "fondo específico existente conservado",
+      "bg": "bg_quazelia_bunker_entrada"
+    },
+    {
+      "id": "qaz_camino",
+      "region": "QAZ",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_quazelia"
+    },
+    {
+      "id": "qaz_comedor",
+      "region": "QAZ",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_quazelia"
+    },
+    {
+      "id": "qaz_costa",
+      "region": "QAZ",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_playa_ballenar"
+    },
+    {
+      "id": "qaz_exterior",
+      "region": "QAZ",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_quazelia"
+    },
+    {
+      "id": "qaz_hangar",
+      "region": "QAZ",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_quazelia"
+    },
+    {
+      "id": "qaz_memorial",
+      "region": "QAZ",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_quazelia"
+    },
+    {
+      "id": "qaz_muelle",
+      "region": "QAZ",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_quazelia"
+    },
+    {
+      "id": "qaz_oficina",
+      "region": "QAZ",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_quazelia"
+    },
+    {
+      "id": "qaz_plaza",
+      "region": "QAZ",
+      "estado": "fondo específico existente conservado",
+      "bg": "bg_quazelia"
+    },
+    {
+      "id": "qaz_posada",
+      "region": "QAZ",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_quazelia"
+    },
+    {
+      "id": "qaz_puesto",
+      "region": "QAZ",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_quazelia"
+    },
+    {
+      "id": "qaz_taller",
+      "region": "QAZ",
+      "estado": "pendiente de fondo propio",
+      "bg": "bg_quazelia"
+    }
+  ]
+}

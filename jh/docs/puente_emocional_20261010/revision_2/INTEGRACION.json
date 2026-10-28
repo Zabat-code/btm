@@ -1,0 +1,85 @@
+{
+  "fecha": "2026-10-10",
+  "estado": "integrado y comprobado",
+  "aprobacion": "excelente, agrega los dialogos, aplica y damo por hecho ese tramo. y listo. cuando hagas eso , revisaremos la batalla con destigio",
+  "guion": "game/59_secuencia_puente.rpy",
+  "qa": "docs/puente_emocional_20261010/revision_2/qa_integracion",
+  "dialogos": 29,
+  "guardar_cargar_panel": true,
+  "recursos": [
+    {
+      "id": "previa",
+      "atributo": "previa",
+      "numero": "previa",
+      "nombre": "Plan antes del lanzamiento",
+      "destino": "game/images/escenas/puente/puente-previa-v2.png",
+      "revision": "docs/puente_emocional_20261010/revision_2/arte/puente-previa-v2.png",
+      "sha256": "ed977f76cb6233f47a7d8c7443541fdac78d4b06dea9ca7d870e05b57d4d388a"
+    },
+    {
+      "id": "0",
+      "atributo": "hacha",
+      "numero": "0",
+      "nombre": "Hacha rebotando y provocación",
+      "destino": "game/images/escenas/puente/puente-0_hacha-v2.png",
+      "revision": "docs/puente_emocional_20261010/revision_2/arte/puente-0_hacha-v2.png",
+      "sha256": "15c5ffc299de4a4fb84ec64fa6dfc25df8e0a3bc5cb6e4b7f73a24886d15baba"
+    },
+    {
+      "id": "1",
+      "atributo": "arbol",
+      "numero": "1",
+      "nombre": "Embestida de derecha a izquierda",
+      "destino": "game/images/escenas/puente/puente-1_arbol-v3.png",
+      "revision": "docs/puente_emocional_20261010/revision_2/arte/puente-1_arbol-v3.png",
+      "sha256": "7bb034c24bfac20640fc2afb1bb860ed3a6de347aae1ba103732520d7685f3c7"
+    },
+    {
+      "id": "2",
+      "atributo": "persecucion",
+      "numero": "2",
+      "nombre": "Persecución sobre el tablero",
+      "destino": "game/images/escenas/puente/puente-2_persecucion-v2.png",
+      "revision": "docs/puente_emocional_20261010/revision_2/arte/puente-2_persecucion-v2.png",
+      "sha256": "330c916fa8b61808acb231e253bfe5a183a9d839390f98aecfbfff75dc50419c"
+    },
+    {
+      "id": "3",
+      "atributo": "golpe",
+      "numero": "3",
+      "nombre": "Golpe cargado en el puente de dos arcos",
+      "destino": "game/images/escenas/puente/puente-3_golpe-v2.png",
+      "revision": "docs/puente_emocional_20261010/revision_2/arte/puente-3_golpe-v2.png",
+      "sha256": "88c706ae0b289fcc9f3284d183555f23b889be19fd0d14a4c3c026799a832006"
+    },
+    {
+      "id": "4",
+      "atributo": "caida",
+      "numero": "4",
+      "nombre": "Dorian y troll cayendo",
+      "destino": "game/images/escenas/puente/puente-4_caida-v2.png",
+      "revision": "docs/puente_emocional_20261010/revision_2/arte/puente-4_caida-v2.png",
+      "sha256": "b22fc6f77c8ea3a0b6d1ec56ac55d8a6d2cfbee90027bcf121505a6bb40fa7c4"
+    },
+    {
+      "id": "4.5",
+      "atributo": "manos",
+      "numero": "4.5",
+      "nombre": "Mira intenta alcanzarlo y Kael la sostiene",
+      "destino": "game/images/escenas/puente/puente-4_5_manos-v2.png",
+      "revision": "docs/puente_emocional_20261010/revision_2/arte/puente-4_5_manos-v2.png",
+      "sha256": "018bd7ab8b7ebdf880a542f95c14c2ad72a07b63a7075dcb487328387f4f72e3"
+    },
+    {
+      "id": "5",
+      "atributo": "duelo",
+      "numero": "5",
+      "nombre": "Duelo y enemigos entre árboles",
+      "destino": "game/images/escenas/puente/puente-5_duelo-v2.png",
+      "revision": "docs/puente_emocional_20261010/revision_2/arte/puente-5_duelo-v2.png",
+      "sha256": "66ac3d8c8761140e603167752896046970afe5e2b3e198330e052575ddf70e78"
+    }
+  ],
+  "visor": "http://127.0.0.1:8765/mapa-borrador/escenas-puente/secuencia.html?revision=acuarela-2",
+  "respaldo": "docs/puente_emocional_20261010/revision_2/antes_integracion"
+}

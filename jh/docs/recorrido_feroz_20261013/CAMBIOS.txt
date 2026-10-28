@@ -1,0 +1,14 @@
+Balance normal: multiplicadoresHP/ATK/AGI/estado1.0; suavizado adaptativo desactivado.
+Todo enemigo no jefe:AGIx1.4,crítico25% por impacto positivo,dañox1.5.
+Animales del conjunto Destigio y encuentros originales:sabueso,coloso,grifo(incluida avanzada),lince_cristal,cuervo_montanes,HPx2 y crítico50%; reemplaza25%,no suma. Nunca se duplica otra vez al entrar como escolta.
+Troll del rescate y Sable sin cambios propios; reciben eliminación general de Fácil por ser enemigos.
+Rey de los ladrones:HPx3,evasión15%→30%. Sus imitadores copian evasión del rey por mecánica previa; no triplicanHP.
+GorrakII:ATK+33%,AGI+50%,daño mágico recibido50%,sobre segunda forma previa.
+Theron Chispa4PM,poder14,fuego,sin Calor.
+Solo JH; conservar demos publicadas.
+
+CORRECCIÓN AUTOR: escoltas de Destigio con estadísticas originales, sin HPx2 ni crítico50%, tampoco velocidad/crítico generales de encuentros. Sus encuentros propios conservan HPx2/crítico50%. Fácil permanece desactivado globalmente: originales significa estadísticas nativas sin refuerzo específico, no reactivar multiplicadoresFácil. Troll original.
+
+Corrección verificada:17_magia era sobrescrito por data/repertorio_20261011.json en init920; Chispa sin Calor también en esa fuente,4PM,poder conservado. Primer arranque detenido por aserción antes de simular; no usar como resultado.
+
+Atribución necesaria de11impactos deIA antigua en18_enemigos_economia:se pasa actor a recibir_dano para activar crítico en ataques de enemigos de nivel bajo. Ejecución parcial previa DESCARTADA; repetir con motor corregido.

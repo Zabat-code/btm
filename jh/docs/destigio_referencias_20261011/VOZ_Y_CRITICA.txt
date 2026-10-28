@@ -1,0 +1,81 @@
+REVISION DE AUTORIDAD: la aclaración posterior de Gerardo en EVOLUCION_AUTOR.txt es la fuente activa. El texto siguiente conserva el estudio inicial. Su lectura de una filosofía ya formada y su restricción del poder a mera supervivencia inmediata quedan revisadas: el origen carece de mente deliberativa; después aprende ciencia y desea recuperar su poder anterior y ser una criatura sin límites. No trasladar todos los ejemplos a todas las etapas.
+
+DESTIGIO — Primera parte: referencias y voz, 11 octubre 2026
+
+ESTADO Y AUTORIDAD
+Investigación y propuestas de escritura. No se cambian scripts de juego en esta parte. Las frases de ejemplo son originales para Destigio, no citas de Final Fantasy, Persona o Chrono ni nuevos diálogos canónicos ya implementados.
+
+Definición expresa de Gerardo: científico cínico, su propia existencia es la finalidad que justifica sus medios; no busca el dolor por placer y no desea poder como fin. El dolor ajeno le resulta indiferente. Se comparan elementos concretos, respetando esta definición por encima de fichas anteriores que lo llamaban obsesionado con recuperar poder.
+
+CONTINUIDAD DE JH QUE SE CONSERVA
+La wiki y el guion establecen una antigua entidad colectiva que retenía almas y rompía el ciclo. En la actualidad invade cuerpos que se consumen desde dentro. Necesita estudiar la compatibilidad de Ysolda y volver al origen de la gran batalla. El grupo lo obliga a usar más energía de la que su cuerpo soporta, precipitando el cambio de huésped. La fusión Lucifer y el Holy de Ysolda sobre el cuerpo compartido mantienen el desenlace del autor: destrucción definitiva de Destigio y despedida mortal de Ysolda. No se añade una sexta afinidad, núcleo superviviente, cura nueva, meta de conquista o motivación amorosa.
+Fuentes locales: docs/wiki_lore/personajes/DESTIGIO__Destigio.md; game/61_ysolda_destigio.rpy; game/66_campana_historia.rpy; game/69_campana_final.rpy.
+
+MI LECTURA CREATIVA
+El criterio moral de Destigio pone su continuidad por encima de cualquier otra vida. Conviene tratarlo como egoísmo absoluto expresado mediante un método científico. No busca maximizar el bienestar de una población ni curarla. Tampoco es necesario que afirme que los demás son irreales: puede reconocer que sienten y deciden, y aun así no concederles valor suficiente para limitarlo.
+
+Todo está permitido en su escala ética, pero sus procedimientos siguen teniendo límites materiales. Destruir un huésped útil, desperdiciar recursos o añadir daño que arruine una medición sería un error de método. Esa diferencia lo distingue de un villano que improvisa atrocidades por diversión.
+
+El poder puede servir para defender su continuidad o conseguir un cuerpo compatible. Eso no lo convierte en alguien cuyo fin es un trono, una conquista o ser admirado. El progreso técnico le interesa en la medida en que sostiene su existencia.
+
+El dolor puede tener valor como dato sin tener valor moral para él. Puede reducirlo si altera las mediciones, consume un cuerpo que necesita o impide observar. Ese cuidado operativo no equivale a compasión. Para que resulte inteligente, debe poder aceptar evidencia que contradiga una hipótesis. Su fallo central sería negarse a revisar su privilegio para usar a otros, no ser incapaz de leer resultados.
+
+REFERENCIAS CON MEJOR ENCAJE
+Garland de FFIX: la administración fría de almas y recipientes. Tomar el método; sustituir la supervivencia de Terra por la finalidad individual ya definida de Destigio.
+Kuja de FFIX: el rechazo a un mundo que continúa mientras él desaparece. Tomar su reacción a la mortalidad; no su conquista previa, vanidad ni voz teatral.
+Ultima de FFXVI: el recipiente concebido como instrumento y la autonomía humana tratada como una anomalía del plan. Tomar esa clasificación y su autoexcepción; no el culto ni un nuevo mito creador para JH.
+Hojo de FFVII: cuerpos, compatibilidad y resultados como vocabulario de trabajo. Seleccionar el método; dejar fuera su personalidad completa y la crueldad disfrutada.
+Emet-Selch de FFXIV: un razonamiento que degrada el valor de unas vidas para permitir el propio proyecto. No trasladar su amor a una civilización perdida ni su duelo como motivación nueva.
+Xande de FFIII: rechazo de la mortalidad que termina imponiendo consecuencias a todos. Útil para comparar el motor; poco material para una voz clínica propia.
+Izanami de Persona4: convertir observación limitada en autorización para decidir por sujetos. Para Destigio sirve como sesgo, no como misión de felicidad o verdad humana.
+Mother Brain y FATE de Chrono: personas convertidas en materiales o decisiones administradas. Tomar estructura operativa; mantener una voluntad propia que pueda dudar, ajustar y decidir, en vez de una voz de robot.
+
+Fuentes correspondientes, paráfrasis y límites en CATALOGO.txt y catalogo.json. Las afinidades son juicios creativos nuestros.
+
+COMPARACIONES QUE EXIGEN RECORTE
+Kefka no corresponde como base: su destrucción, burla y nihilismo desplazan el motivo que pide el autor.
+Sephiroth no corresponde como base: la ascensión divina y su historia con Jenova son otro proyecto.
+El Emperador de FFII sí persigue dominio. Puede prestar autoridad y cálculo, pero es un ajuste débil de motivación; no hay que presentarlo como un villano que no busca poder.
+Adel aporta detalles de huésped y dependencia corporal; eso no equivale a una voz científica.
+Lavos aporta un vínculo parasitario con la vida y su continuidad, pero carece de conversación comparable. Su carácter sirve para pensar qué considera recurso, no cómo pronuncia una amenaza.
+Maruki cuida el sufrimiento y ofrece una salvación impuesta. Su serenidad discursiva sirve, pero su preocupación por el dolor es un contraste fundamental con Destigio.
+Kandori dirige un proyecto técnico, pero busca divinidad y termina deseando experimentar la muerte; tomar solo la instrumentalización de personas y realidad.
+Nyx no debe convertirse en un sádico humano para hacer la comparación. Una amenaza existencial impersonal tampoco reemplaza las preguntas y decisiones de Destigio.
+Lynx combina transferencia de cuerpo y crueldad; FATE resulta más útil para el componente operativo. No mezclar Chrono Cross con Radical Dreamers.
+
+REGLAS PROPUESTAS DE VOZ
+1. Frases claras y concretas. Describe qué sucede, qué necesita y qué impedirá. Usa términos técnicos cuando aportan precisión; no sustituir toda frase por variables, protocolos o muestras.
+2. No necesita burlarse de cada persona. Su falta de interés por una súplica puede mostrarse al seguir midiendo, cerrar un registro o corregir al ayudante.
+3. No convierte toda visita en un discurso sobre su filosofía. La finalidad se reconoce en sus decisiones y en respuestas breves cuando alguien lo confronta.
+4. Puede disfrutar de un descubrimiento, una medición inesperada o un problema resuelto. Ese entusiasmo se dirige al conocimiento útil, no al grito de una víctima.
+5. Mantiene un humor seco y raro, cuando una respuesta deja al descubierto su escala de prioridades. Evitar chistes para humillar y risas teatrales reiteradas.
+6. Habla con paciencia mientras puede controlar el procedimiento. Al deteriorarse su cuerpo, acorta las frases, repite condiciones y empieza a usar más el yo. La fisura revela la importancia desmedida de su propia muerte.
+7. Diferenciar curiosidad genuina, negociación, orden y urgencia. Una voz siempre monocorde puede hacerse genérica aunque use terminología científica.
+8. Puede reconocer que otra persona tiene un deseo. El conflicto es que se niega a dejar que ese deseo limite lo que él hace. Suponer que el huésped solo es un soporte le hace subestimar lo que Ysolda decide.
+
+EJEMPLOS ORIGINALES; AÚN NO IMPLEMENTADOS
+Observando una reacción: «Eso no debería haber ocurrido. Repite la medición.»
+Atendiendo el daño por utilidad: «El dolor está alterando la respuesta. Reduce la intensidad. Necesito que el cuerpo siga estable.»
+Ante una negativa: «Te he oído. Eso no cambia lo que necesito.»
+Ante una acusación: «Sabía que podía morir. El resultado no me sorprende.»
+Si le ofrecen otra vía: «Si el cuerpo puede sostenerme, lo comprobaré. Si solo esperas que me detenga, estás perdiendo tiempo.»
+Sobre poder como instrumento: «Necesito suficiente para continuar. El resto no resuelve este problema.»
+Al corregir un error: «La hipótesis era incorrecta. Conserva el registro; repetirla no va a volverla cierta.»
+Si preguntan quién se beneficia: «Yo. Nunca te dije que fuera una cura.»
+Con curiosidad auténtica: «Aún responde. Creí que ese vínculo se había perdido.»
+Cuando el cuerpo empieza a romperse: «El límite era menor. Necesito adelantar el cambio.»
+Cuando pierde el margen: «Todavía no. Este cuerpo no puede terminar aquí.»
+Una pregunta que expone su excepción: «¿Por qué tendría que aceptar mi muerte para conservar sus vidas?»
+
+AUDITORIA DEL TEXTO EXISTENTE; PROPUESTAS, NO CAMBIOS
+47_asalto_escenas, alrededor de la presentación: «Destigio se ríe» y «Demuéstrame de qué eres capaz» pueden leerse como provocación de combate. Decidir si esa risa expresa descubrimiento o diversión cruel; el segundo sentido contradice la nueva dirección. Alternativa: observar la reacción, formular una hipótesis y dar una orden breve.
+47_asalto_escenas, captura de Ysolda: «Ahora eres mía» enfatiza dominio. La apropiación corporal ya tiene función en la trama; se podría expresar desde compatibilidad y necesidad, sin presumir que poseerla sea una victoria de prestigio.
+66_campana_historia, laboratorio: conservar que no precipita el cambio y necesita a Ysolda viva. «Un espécimen perfecto merece cuidado» puede afinarse para que el cuidado derive de la estabilidad que necesita, y perfecto no parezca certeza antes de estudiar.
+66_campana_historia, nombres y cuadernos: la ironía es reconocible, pero repetida haría del cinismo una colección de burlas. Alternativa breve: «Sé cómo se llama. Estoy hablando de lo que su cuerpo soporta.»
+61_ysolda_destigio: compatibilidad, consumo del cuerpo y necesidad de saber por qué ya dan una buena base. Conservar que aún investiga; no convertirlo en omnisciente.
+69_campana_final: «No voy a morir dentro de esto» conecta con la finalidad autoral. Mantener que el desgaste obliga a apresurarse: la pérdida de precisión hace visible la fisura de su método.
+69_campana_final, salida como humo: el lamento por guerra y cuerpos puede leerse como inversión fallida en su continuidad. Revisar su voz más adelante sin tocar su destrucción definitiva ni la despedida de Ysolda.
+La ficha vieja usa «recuperar naturaleza/poder». Queda subordinada a la definición del autor: continuidad propia; adquirir fuerza solo como instrumento cuando haga falta.
+
+CONTINUACION POR PARTES
+Este trabajo entrega la comparación y una propuesta de criterios de voz. Una siguiente revisión puede elegir los criterios definitivos y aplicarlos escena por escena a su presentación, trato con ayudantes, laboratorio y deterioro. Todavía no se agrega infancia, causa traumática, redención, romance, especie nueva, giro cosmológico ni otro final.

@@ -1,0 +1,5 @@
+Solo JH. Demos intactas.
+Huida y casa Karmilla: paneles por Don, fuente actual, mochila con icono compartido y flechas gráficas comunes. Componentes boton_mochila/flecha_nodo aceptan acción opcional, conservan retornos originales por defecto. Pantallas narrativas mantienen strings seguir/volver/mochila esperados por sus labels. Botón avanzar casa subido fuera de barra inferior.
+Compañeros activos y reservas con HP0 o flag caidos no pasan npc_visible. Al reanimar reaparecen según horarios/ubicación anteriores. No elimina miembros ni altera escenas obligatorias. Mira casa/cueva con botones especiales también aplica misma condición; mochila mantiene caídos accesibles para reanimar.
+QA nativa: HP0 y flags para activos/reservas; sprite Mira reaparece al recuperar1HP; acciones reales de flechas y mochila retornan strings correctos; huida_sin_regreso oculta flecha de retorno. Capturas revisadas; lint completo exit0.
+La uniformidad total de todas las pantallas aún pendiente. No presentar estas dos pantallas como auditoría completa de UI. Tiempos de entrada y catálogo de enemigos siguen pendientes del encargo anterior.

@@ -1,0 +1,2930 @@
+[
+  {
+    "id": "lumensia_wind",
+    "title": "Lumensia · Jardines del viento",
+    "version": 2,
+    "seconds": 246.31589569160997,
+    "file": "game/audio/ampliacion_20261011/music/v2/lumensia_wind-v2.ogg",
+    "sha256": "34e6c6b637e3f08d8eeb7ba04731804113cfa88ab41147281c00a0cbd0f65e88",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/lumensia_wind-v2.flac",
+    "master_sha256": "c8681d6cbda1f13d95c0e45a8cbc56fc680c6d312e78a0bd271449a2093f6987",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/lumensia_wind-v2.mid",
+    "midi_sha256": "8a4beb991482d69fc4bc7f543633accd509eea58bd4be8935f522b70c6b85c36",
+    "gain_db": 32.3,
+    "loudness": {
+      "input_i": "-19.98",
+      "input_tp": "-7.12",
+      "input_lra": "4.90",
+      "input_thresh": "-30.13",
+      "output_i": "-19.66",
+      "output_tp": "-7.07",
+      "output_lra": "4.80",
+      "output_thresh": "-29.81",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.34"
+    },
+    "frames": 10862531,
+    "loop_master": {
+      "seam_delta": 0.0017435853369534016,
+      "natural_delta_p999": 0.006766543257981539,
+      "rms_before": 0.019742442294955254,
+      "rms_after": 0.025525683537125587,
+      "no_gap_samples": true,
+      "boundary_peak": 0.07540827989578247
+    },
+    "loop_ogg": {
+      "seam_delta": 0.001358281821012497,
+      "natural_delta_p999": 0.006680185906589031,
+      "rms_before": 0.019733851775527,
+      "rms_after": 0.025478839874267578,
+      "no_gap_samples": true,
+      "boundary_peak": 0.0754108875989914
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 37.89473922902494,
+        "rms_dbfs": -22.715678713907455,
+        "peak": 0.3670613765716553
+      },
+      {
+        "name": "B",
+        "start": 37.89473922902494,
+        "end": 75.78947845804989,
+        "rms_dbfs": -24.042047224206637,
+        "peak": 0.35615473985671997
+      },
+      {
+        "name": "C",
+        "start": 75.78947845804989,
+        "end": 113.68421768707483,
+        "rms_dbfs": -26.04845499091123,
+        "peak": 0.2802518606185913
+      },
+      {
+        "name": "Avar",
+        "start": 113.68421768707483,
+        "end": 151.57895691609977,
+        "rms_dbfs": -21.672146823936767,
+        "peak": 0.39786362648010254
+      },
+      {
+        "name": "D",
+        "start": 151.57895691609977,
+        "end": 189.47367346938776,
+        "rms_dbfs": -22.862086858018003,
+        "peak": 0.381172776222229
+      },
+      {
+        "name": "Return",
+        "start": 189.47367346938776,
+        "end": 227.3684126984127,
+        "rms_dbfs": -21.497122688995205,
+        "peak": 0.4405937194824219
+      },
+      {
+        "name": "Link",
+        "start": 227.3684126984127,
+        "end": 246.31578231292517,
+        "rms_dbfs": -22.227980657208448,
+        "peak": 0.3530966341495514
+      }
+    ],
+    "musical_score": {
+      "id": "lumensia_wind",
+      "result": "PASS musical de partitura completa",
+      "bars": 104,
+      "seconds": 246.315888,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 149760
+        },
+        {
+          "track": 1,
+          "notes": 267,
+          "first_tick": 0,
+          "end_tick": 149760
+        },
+        {
+          "track": 2,
+          "notes": 576,
+          "first_tick": 0,
+          "end_tick": 149760
+        },
+        {
+          "track": 3,
+          "notes": 38,
+          "first_tick": 28800,
+          "end_tick": 149760
+        },
+        {
+          "track": 4,
+          "notes": 192,
+          "first_tick": 0,
+          "end_tick": 149760
+        },
+        {
+          "track": 5,
+          "notes": 144,
+          "first_tick": 0,
+          "end_tick": 149760
+        },
+        {
+          "track": 6,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 149760
+        }
+      ],
+      "notes": 1217,
+      "anchors_checked": 234,
+      "harmonic_events_checked": 1146,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 16,
+          "notes": 196,
+          "signature": "a4100139c4f360bbc7e683454cf0e8fd381b07e0aafc34438860bb2cad5afc7c"
+        },
+        {
+          "name": "B",
+          "start_bar": 17,
+          "bars": 16,
+          "notes": 196,
+          "signature": "26cb14f0b391d00409952b1e26c5cb8a1cff3909e77358da88ae46edd8237835"
+        },
+        {
+          "name": "C",
+          "start_bar": 33,
+          "bars": 16,
+          "notes": 112,
+          "signature": "562e8487db22a9d7e4aae27350e9f4b25786136eccd8948a99d2244aa64deb6e"
+        },
+        {
+          "name": "Avar",
+          "start_bar": 49,
+          "bars": 16,
+          "notes": 200,
+          "signature": "a774dfa637a0ec8eb79bef45f830e90eec67b58d0149665f98aa7e1056fd1d0c"
+        },
+        {
+          "name": "D",
+          "start_bar": 65,
+          "bars": 16,
+          "notes": 200,
+          "signature": "3a16ffe5793458dbfe3d5aab6774532f8f827de6a4564afdd3e3084276e6d91f"
+        },
+        {
+          "name": "Return",
+          "start_bar": 81,
+          "bars": 16,
+          "notes": 216,
+          "signature": "084af033315fd6bf0df47cffdc6803a86d7e4df1f7d759399936c84819657aca"
+        },
+        {
+          "name": "Link",
+          "start_bar": 97,
+          "bars": 8,
+          "notes": 97,
+          "signature": "9a30db6f758e31dd4d23463a80acd7cd503f5011f0ef1b7b7039d6cf8e2de61b"
+        }
+      ],
+      "end_chord": [
+        2,
+        7,
+        11
+      ],
+      "start_chord": [
+        0,
+        4,
+        7
+      ],
+      "loop_last_melody": 71,
+      "loop_first_melody": 60
+    },
+    "culture": "Ciudad sagrada del aprendizaje; Templo de Viento.",
+    "status": "corregida para revisión; sin integrar"
+  },
+  {
+    "id": "slevferia_veil",
+    "title": "Slevferia · Entre dos mundos",
+    "version": 2,
+    "seconds": 240.00002267573697,
+    "file": "game/audio/ampliacion_20261011/music/v2/slevferia_veil-v2.ogg",
+    "sha256": "f48a75f6e83d8e93f259b757069e0170e2a8416244781da07469f726e47a8991",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/slevferia_veil-v2.flac",
+    "master_sha256": "3b106efb3ec8239b11c968fba37878c10dabf519ec245ab5143c47cd7b241007",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/slevferia_veil-v2.mid",
+    "midi_sha256": "caa4bc03a43aa2bfe65e9c0f09e0c1f794c3c50668b0399b0768565d8496f513",
+    "gain_db": 34.26,
+    "loudness": {
+      "input_i": "-19.97",
+      "input_tp": "-4.26",
+      "input_lra": "4.80",
+      "input_thresh": "-29.97",
+      "output_i": "-19.84",
+      "output_tp": "-3.93",
+      "output_lra": "4.60",
+      "output_thresh": "-29.84",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.16"
+    },
+    "frames": 10584001,
+    "loop_master": {
+      "seam_delta": 0.00176239013671875,
+      "natural_delta_p999": 0.019409265369176865,
+      "rms_before": 0.040810711681842804,
+      "rms_after": 0.13715249300003052,
+      "no_gap_samples": true,
+      "boundary_peak": 0.30306294560432434
+    },
+    "loop_ogg": {
+      "seam_delta": 0.005672100465744734,
+      "natural_delta_p999": 0.019412368535995483,
+      "rms_before": 0.040890756994485855,
+      "rms_after": 0.13786952197551727,
+      "no_gap_samples": true,
+      "boundary_peak": 0.30565863847732544
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 43.636371882086166,
+        "rms_dbfs": -22.083314939297498,
+        "peak": 0.4759504795074463
+      },
+      {
+        "name": "B",
+        "start": 43.636371882086166,
+        "end": 87.27272108843538,
+        "rms_dbfs": -22.631384079970815,
+        "peak": 0.4895660877227783
+      },
+      {
+        "name": "C",
+        "start": 87.27272108843538,
+        "end": 130.90909297052156,
+        "rms_dbfs": -24.91048887001568,
+        "peak": 0.3520592451095581
+      },
+      {
+        "name": "Avar",
+        "start": 130.90909297052156,
+        "end": 174.54546485260772,
+        "rms_dbfs": -21.131031452873476,
+        "peak": 0.5981377363204956
+      },
+      {
+        "name": "Return",
+        "start": 174.54546485260772,
+        "end": 218.18181405895692,
+        "rms_dbfs": -20.99154678162131,
+        "peak": 0.6125743985176086
+      },
+      {
+        "name": "Link",
+        "start": 218.18181405895692,
+        "end": 240.0,
+        "rms_dbfs": -22.815192358781285,
+        "peak": 0.4622928500175476
+      }
+    ],
+    "musical_score": {
+      "id": "slevferia_veil",
+      "result": "PASS musical de partitura completa",
+      "bars": 88,
+      "seconds": 240.000024,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 126720
+        },
+        {
+          "track": 1,
+          "notes": 245,
+          "first_tick": 0,
+          "end_tick": 126720
+        },
+        {
+          "track": 2,
+          "notes": 480,
+          "first_tick": 0,
+          "end_tick": 126720
+        },
+        {
+          "track": 3,
+          "notes": 38,
+          "first_tick": 28800,
+          "end_tick": 126720
+        },
+        {
+          "track": 4,
+          "notes": 176,
+          "first_tick": 0,
+          "end_tick": 126720
+        },
+        {
+          "track": 5,
+          "notes": 128,
+          "first_tick": 0,
+          "end_tick": 126720
+        },
+        {
+          "track": 6,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 126720
+        }
+      ],
+      "notes": 1067,
+      "anchors_checked": 156,
+      "harmonic_events_checked": 940,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 16,
+          "notes": 204,
+          "signature": "4ba8d3c52b944e1eb39b40ba67e24214433c6472c1389c82d3d4f65fa1b3aa7a"
+        },
+        {
+          "name": "B",
+          "start_bar": 17,
+          "bars": 16,
+          "notes": 204,
+          "signature": "9dff8aeb95c96e77adc1b014a4f4617e23fc3aaedd7e08e032325e272c595bdb"
+        },
+        {
+          "name": "C",
+          "start_bar": 33,
+          "bars": 16,
+          "notes": 128,
+          "signature": "2a106db4dcc5c5528b314cce01deea9bf4ed487d51d48bb9997a6959a511950c"
+        },
+        {
+          "name": "Avar",
+          "start_bar": 49,
+          "bars": 16,
+          "notes": 208,
+          "signature": "88291fc7d696a60883f4b340bde7b1a82ab27dd6e59013ca7246ec7013b9c375"
+        },
+        {
+          "name": "Return",
+          "start_bar": 65,
+          "bars": 16,
+          "notes": 224,
+          "signature": "fee06ba78218cb92e569eb9e01a1553ed7d12dcfb079b201d83ef10e2a00467f"
+        },
+        {
+          "name": "Link",
+          "start_bar": 81,
+          "bars": 8,
+          "notes": 99,
+          "signature": "52026d8331cd8614cd9e0399cf4923123db866a6a7d4adcc995eb490d1e27a50"
+        }
+      ],
+      "end_chord": [
+        3,
+        6,
+        11
+      ],
+      "start_chord": [
+        4,
+        8,
+        11
+      ],
+      "loop_last_melody": 75,
+      "loop_first_melody": 64
+    },
+    "culture": "Hogar élfico canónico. «Ocelfo» se interpreta como transcripción pendiente de confirmación. Referencia solicitada: textura arpegiada del Prelude de FF I; melodías y armonía originales, sin grabación ajena.",
+    "status": "corregida para revisión; sin integrar"
+  },
+  {
+    "id": "extenia_frontier",
+    "title": "Extenia · Orden de bronce",
+    "version": 2,
+    "seconds": 240.0,
+    "file": "game/audio/ampliacion_20261011/music/v2/extenia_frontier-v2.ogg",
+    "sha256": "599929b4643e7418cbef4ed8ea9617e9ecacf46adcc07d949a5a19ccc69468b3",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/extenia_frontier-v2.flac",
+    "master_sha256": "0d7a93964cf54b973da0f7e42aa3775b6c93bf1798b50c461dd581baaeb7f987",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/extenia_frontier-v2.mid",
+    "midi_sha256": "85c472f52c14127e9a24a9ffeb57eca0e3cde3257fbd520515b413eb67617be1",
+    "gain_db": 29.65,
+    "loudness": {
+      "input_i": "-19.99",
+      "input_tp": "-4.74",
+      "input_lra": "7.50",
+      "input_thresh": "-30.00",
+      "output_i": "-19.56",
+      "output_tp": "-3.94",
+      "output_lra": "7.20",
+      "output_thresh": "-29.59",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.44"
+    },
+    "frames": 10584000,
+    "loop_master": {
+      "seam_delta": 0.00053559330990538,
+      "natural_delta_p999": 0.08962208777666092,
+      "rms_before": 0.004016084596514702,
+      "rms_after": 0.10445157438516617,
+      "no_gap_samples": true,
+      "boundary_peak": 0.3993457853794098
+    },
+    "loop_ogg": {
+      "seam_delta": 0.0019102656515315175,
+      "natural_delta_p999": 0.08810259401798248,
+      "rms_before": 0.003994894679635763,
+      "rms_after": 0.1034003272652626,
+      "no_gap_samples": true,
+      "boundary_peak": 0.39501744508743286
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 40.0,
+        "rms_dbfs": -23.44753447977215,
+        "peak": 0.5474376678466797
+      },
+      {
+        "name": "B",
+        "start": 40.0,
+        "end": 80.0,
+        "rms_dbfs": -21.813080137148,
+        "peak": 0.5002778172492981
+      },
+      {
+        "name": "C",
+        "start": 80.0,
+        "end": 120.0,
+        "rms_dbfs": -24.522505829711484,
+        "peak": 0.41294217109680176
+      },
+      {
+        "name": "Avar",
+        "start": 120.0,
+        "end": 160.0,
+        "rms_dbfs": -22.96790827136355,
+        "peak": 0.5786659121513367
+      },
+      {
+        "name": "Solo",
+        "start": 160.0,
+        "end": 200.0,
+        "rms_dbfs": -20.87067422846947,
+        "peak": 0.5797901749610901
+      },
+      {
+        "name": "Link",
+        "start": 200.0,
+        "end": 240.0,
+        "rms_dbfs": -23.653522186291333,
+        "peak": 0.4604256749153137
+      }
+    ],
+    "musical_score": {
+      "id": "extenia_frontier",
+      "result": "PASS musical de partitura completa",
+      "bars": 96,
+      "seconds": 240.0,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 184320
+        },
+        {
+          "track": 1,
+          "notes": 245,
+          "first_tick": 0,
+          "end_tick": 184320
+        },
+        {
+          "track": 2,
+          "notes": 1408,
+          "first_tick": 0,
+          "end_tick": 184320
+        },
+        {
+          "track": 3,
+          "notes": 64,
+          "first_tick": 38400,
+          "end_tick": 184320
+        },
+        {
+          "track": 4,
+          "notes": 384,
+          "first_tick": 0,
+          "end_tick": 184320
+        },
+        {
+          "track": 5,
+          "notes": 128,
+          "first_tick": 0,
+          "end_tick": 184320
+        },
+        {
+          "track": 6,
+          "notes": 672,
+          "first_tick": 0,
+          "end_tick": 184320
+        }
+      ],
+      "notes": 2901,
+      "anchors_checked": 233,
+      "harmonic_events_checked": 2153,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 16,
+          "notes": 508,
+          "signature": "2f490d6e1c7f890e7bd88544a3aac5ded5b2b5dcdf6cb4d0e90fed09f2e2843a"
+        },
+        {
+          "name": "B",
+          "start_bar": 17,
+          "bars": 16,
+          "notes": 508,
+          "signature": "1b594e8535b72624293433ba00865c4ff7c59ead0b1178a88efc5c48fd86ba6a"
+        },
+        {
+          "name": "C",
+          "start_bar": 33,
+          "bars": 16,
+          "notes": 352,
+          "signature": "4d5e3e0213956e758fb4e2e338fcf469426364a6321355cac0eece306ca60ae0"
+        },
+        {
+          "name": "Avar",
+          "start_bar": 49,
+          "bars": 16,
+          "notes": 512,
+          "signature": "78cda32f320e6023ed16c5c5c4083e2d84420241ccfc36c5346e7fd77f6e96e3"
+        },
+        {
+          "name": "Solo",
+          "start_bar": 65,
+          "bars": 16,
+          "notes": 508,
+          "signature": "d1f5b2d2990cb8e82008116901339d9d4cb99504b1ff12cc0e8e371a351de901"
+        },
+        {
+          "name": "Link",
+          "start_bar": 81,
+          "bars": 16,
+          "notes": 513,
+          "signature": "3b26dd1361a1fb74d8ab20ac6865c571436fa783ec11ab5dd8408419fb3622c7"
+        }
+      ],
+      "end_chord": [
+        0,
+        3,
+        5,
+        9
+      ],
+      "start_chord": [
+        2,
+        5,
+        7,
+        10
+      ],
+      "loop_last_melody": 81,
+      "loop_first_melody": 70
+    },
+    "culture": "Extenia confirmada por el autor; jazz clásico contenido, piano/clarinete/contrabajo y pulso rígido. No se atribuye una época concreta no confirmada.",
+    "status": "corregida para revisión; sin integrar"
+  },
+  {
+    "id": "quazelia_circuits",
+    "title": "Quazelia · Circuitos vivos",
+    "version": 2,
+    "seconds": 234.6667800453515,
+    "file": "game/audio/ampliacion_20261011/music/v2/quazelia_circuits-v2.ogg",
+    "sha256": "56f495e33c701cb49d523630da535064014e0c553c9912b140261787a0628c8a",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/quazelia_circuits-v2.flac",
+    "master_sha256": "77cde2a8e7854662da999c647344c38f6287ff25970aa9af153adb6d783005fc",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/quazelia_circuits-v2.mid",
+    "midi_sha256": "a0ff4ab77071b7a0c64ac856d6920f3a4c3d6454578f39dffab8af1cfe1c35c8",
+    "gain_db": 32.66,
+    "loudness": {
+      "input_i": "-19.97",
+      "input_tp": "-4.17",
+      "input_lra": "5.00",
+      "input_thresh": "-29.98",
+      "output_i": "-19.96",
+      "output_tp": "-4.20",
+      "output_lra": "4.70",
+      "output_thresh": "-29.97",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.04"
+    },
+    "frames": 10348805,
+    "loop_master": {
+      "seam_delta": 0.0009172875434160233,
+      "natural_delta_p999": 0.03765344247221947,
+      "rms_before": 0.02347356639802456,
+      "rms_after": 0.06512568891048431,
+      "no_gap_samples": true,
+      "boundary_peak": 0.19627024233341217
+    },
+    "loop_ogg": {
+      "seam_delta": 0.0008650757372379303,
+      "natural_delta_p999": 0.03857465833425522,
+      "rms_before": 0.023265276104211807,
+      "rms_after": 0.06493082642555237,
+      "no_gap_samples": true,
+      "boundary_peak": 0.19880369305610657
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 42.666666666666664,
+        "rms_dbfs": -22.491954387076696,
+        "peak": 0.5564432144165039
+      },
+      {
+        "name": "B",
+        "start": 42.666666666666664,
+        "end": 85.33333333333333,
+        "rms_dbfs": -21.490284624601173,
+        "peak": 0.5338627696037292
+      },
+      {
+        "name": "C",
+        "start": 85.33333333333333,
+        "end": 128.0,
+        "rms_dbfs": -25.124066517689503,
+        "peak": 0.46967586874961853
+      },
+      {
+        "name": "Avar",
+        "start": 128.0,
+        "end": 170.66666666666666,
+        "rms_dbfs": -21.63747616223595,
+        "peak": 0.598742663860321
+      },
+      {
+        "name": "Return",
+        "start": 170.66666666666666,
+        "end": 213.33333333333334,
+        "rms_dbfs": -21.469204080654475,
+        "peak": 0.6144452691078186
+      },
+      {
+        "name": "Link",
+        "start": 213.33333333333334,
+        "end": 234.66666666666666,
+        "rms_dbfs": -23.03951996416334,
+        "peak": 0.5409511923789978
+      }
+    ],
+    "musical_score": {
+      "id": "quazelia_circuits",
+      "result": "PASS musical de partitura completa",
+      "bars": 88,
+      "seconds": 234.666784,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 168960
+        },
+        {
+          "track": 1,
+          "notes": 245,
+          "first_tick": 0,
+          "end_tick": 168960
+        },
+        {
+          "track": 2,
+          "notes": 640,
+          "first_tick": 0,
+          "end_tick": 168960
+        },
+        {
+          "track": 3,
+          "notes": 38,
+          "first_tick": 38400,
+          "end_tick": 168960
+        },
+        {
+          "track": 4,
+          "notes": 176,
+          "first_tick": 0,
+          "end_tick": 168960
+        },
+        {
+          "track": 5,
+          "notes": 128,
+          "first_tick": 0,
+          "end_tick": 168960
+        },
+        {
+          "track": 6,
+          "notes": 144,
+          "first_tick": 0,
+          "end_tick": 168960
+        }
+      ],
+      "notes": 1371,
+      "anchors_checked": 215,
+      "harmonic_events_checked": 1159,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 16,
+          "notes": 268,
+          "signature": "23d69481d8934886ff45864f3a4ca568d683cc4475963bc9840c42c22da759ec"
+        },
+        {
+          "name": "B",
+          "start_bar": 17,
+          "bars": 16,
+          "notes": 268,
+          "signature": "d16ab6d7013cca527df8a20ba3518ea244bb22f71c97d824e7393521733e0358"
+        },
+        {
+          "name": "C",
+          "start_bar": 33,
+          "bars": 16,
+          "notes": 144,
+          "signature": "a0bafcfb517c5c89cdc98659f2717eaa3fd940917f00ce3ff3a8ea27e933ee46"
+        },
+        {
+          "name": "Avar",
+          "start_bar": 49,
+          "bars": 16,
+          "notes": 272,
+          "signature": "b556c5fae6acfad542326aa2811fa94ee449e18ab3f3d94278c57959107d2762"
+        },
+        {
+          "name": "Return",
+          "start_bar": 65,
+          "bars": 16,
+          "notes": 288,
+          "signature": "c99a3e6767b35b88ccedbc7813c4c03cc0b947da0804dd4f7d0d000df4acccaa"
+        },
+        {
+          "name": "Link",
+          "start_bar": 81,
+          "bars": 8,
+          "notes": 131,
+          "signature": "235660a0c6d151f2ecb15a5a7062633437fd5d768ef560e9c797434a83fd3546"
+        }
+      ],
+      "end_chord": [
+        1,
+        4,
+        9
+      ],
+      "start_chord": [
+        2,
+        6,
+        9
+      ],
+      "loop_last_melody": 73,
+      "loop_first_melody": 62
+    },
+    "culture": "Tecnología espiritual del canon, mallets definidos; pads solo sostenidos.",
+    "status": "corregida para revisión; sin integrar"
+  },
+  {
+    "id": "sea_voyage",
+    "title": "Viaje · Horizonte de sal",
+    "version": 2,
+    "seconds": 234.0,
+    "file": "game/audio/ampliacion_20261011/music/v2/sea_voyage-v2.ogg",
+    "sha256": "5731cf6d6b3e08fc5e7f67ae058e8a7d91fa9dca351e74be2c5306c4024047c5",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/sea_voyage-v2.flac",
+    "master_sha256": "2c41eed3d52a2cc57c63f0996cdad285a8714610438295763782cc502bda4ba1",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/sea_voyage-v2.mid",
+    "midi_sha256": "039451d458926feeedfbb4170150b2aa28eb0ec2961645755bb20fa2f929dd7d",
+    "gain_db": 29.009999999999998,
+    "loudness": {
+      "input_i": "-19.98",
+      "input_tp": "-6.22",
+      "input_lra": "3.80",
+      "input_thresh": "-29.98",
+      "output_i": "-19.94",
+      "output_tp": "-6.14",
+      "output_lra": "3.60",
+      "output_thresh": "-29.94",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.06"
+    },
+    "frames": 10319400,
+    "loop_master": {
+      "seam_delta": 0.0034179799258708954,
+      "natural_delta_p999": 0.03732792288064957,
+      "rms_before": 0.05028669908642769,
+      "rms_after": 0.1099921315908432,
+      "no_gap_samples": true,
+      "boundary_peak": 0.28399914503097534
+    },
+    "loop_ogg": {
+      "seam_delta": 0.005442827939987183,
+      "natural_delta_p999": 0.038858141750097275,
+      "rms_before": 0.05048230662941933,
+      "rms_after": 0.1100720763206482,
+      "no_gap_samples": true,
+      "boundary_peak": 0.2839429974555969
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 36.0,
+        "rms_dbfs": -22.64040687623779,
+        "peak": 0.41745853424072266
+      },
+      {
+        "name": "B",
+        "start": 36.0,
+        "end": 72.0,
+        "rms_dbfs": -21.991798165932654,
+        "peak": 0.46440672874450684
+      },
+      {
+        "name": "Avar",
+        "start": 72.0,
+        "end": 108.0,
+        "rms_dbfs": -22.07031170078626,
+        "peak": 0.4575788080692291
+      },
+      {
+        "name": "C",
+        "start": 108.0,
+        "end": 144.0,
+        "rms_dbfs": -24.216348021646816,
+        "peak": 0.3362739086151123
+      },
+      {
+        "name": "Bvar",
+        "start": 144.0,
+        "end": 180.0,
+        "rms_dbfs": -21.44975354072665,
+        "peak": 0.4888566732406616
+      },
+      {
+        "name": "Return",
+        "start": 180.0,
+        "end": 216.0,
+        "rms_dbfs": -22.052266850468026,
+        "peak": 0.4863208532333374
+      },
+      {
+        "name": "Link",
+        "start": 216.0,
+        "end": 234.0,
+        "rms_dbfs": -23.06871369616813,
+        "peak": 0.4240882098674774
+      }
+    ],
+    "musical_score": {
+      "id": "sea_voyage",
+      "result": "PASS musical de partitura completa",
+      "bars": 104,
+      "seconds": 234.00000000000003,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 149760
+        },
+        {
+          "track": 1,
+          "notes": 275,
+          "first_tick": 0,
+          "end_tick": 149760
+        },
+        {
+          "track": 2,
+          "notes": 576,
+          "first_tick": 0,
+          "end_tick": 149760
+        },
+        {
+          "track": 3,
+          "notes": 68,
+          "first_tick": 28800,
+          "end_tick": 149760
+        },
+        {
+          "track": 4,
+          "notes": 208,
+          "first_tick": 0,
+          "end_tick": 149760
+        },
+        {
+          "track": 5,
+          "notes": 144,
+          "first_tick": 0,
+          "end_tick": 149760
+        },
+        {
+          "track": 6,
+          "notes": 176,
+          "first_tick": 0,
+          "end_tick": 149760
+        }
+      ],
+      "notes": 1447,
+      "anchors_checked": 188,
+      "harmonic_events_checked": 1116,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 16,
+          "notes": 236,
+          "signature": "1a332129e67ea67889c51fe9f03115a8db9978b0f7d73d93618c5e833e7bdaad"
+        },
+        {
+          "name": "B",
+          "start_bar": 17,
+          "bars": 16,
+          "notes": 236,
+          "signature": "bcfcefbf600c009b7de0df2f2fb25e76635dd85720f3f1c4a8a930d7dcff2e8c"
+        },
+        {
+          "name": "Avar",
+          "start_bar": 33,
+          "bars": 16,
+          "notes": 240,
+          "signature": "f27b99cf2cd7bdf8478cb95d0b8e1fcb535fb7a6a8d768771813d0872547f9fa"
+        },
+        {
+          "name": "C",
+          "start_bar": 49,
+          "bars": 16,
+          "notes": 128,
+          "signature": "6cfd40df4e27f06386a5247064b3e6548a1fe9a20baad92768349003f5c3ee17"
+        },
+        {
+          "name": "Bvar",
+          "start_bar": 65,
+          "bars": 16,
+          "notes": 236,
+          "signature": "2dc5cdb25ee35ed8b09904f7b90e1f1d23709ba4c0b8998c8161831dde9bb744"
+        },
+        {
+          "name": "Return",
+          "start_bar": 81,
+          "bars": 16,
+          "notes": 256,
+          "signature": "7f002ada3c7f53f23810197b48a9389debcccf375feab6278b79be9f0924aff3"
+        },
+        {
+          "name": "Link",
+          "start_bar": 97,
+          "bars": 8,
+          "notes": 115,
+          "signature": "5c3dbfb6f9e17b97c1c8a844db22881713c918d8fc9bb56bfd0dabf4fe1680e9"
+        }
+      ],
+      "end_chord": [
+        2,
+        6,
+        9
+      ],
+      "start_chord": [
+        2,
+        7,
+        11
+      ],
+      "loop_last_melody": 78,
+      "loop_first_melody": 67
+    },
+    "culture": "Travesía marítima; balanceo 3+3, diálogos y convivencia.",
+    "status": "corregida para revisión; sin integrar"
+  },
+  {
+    "id": "flight_horizon",
+    "title": "Vuelo · Por encima de las nubes",
+    "version": 2,
+    "seconds": 239.9999319727891,
+    "file": "game/audio/ampliacion_20261011/music/v2/flight_horizon-v2.ogg",
+    "sha256": "e9a9a45e40af1be427bb4477e002a21be034ad7565a78eb49988105705866dcd",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/flight_horizon-v2.flac",
+    "master_sha256": "919e7a77d0c044a3f50c46e7d12459a35e74d941c45947e5e496ff399a197fa9",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/flight_horizon-v2.mid",
+    "midi_sha256": "ae7cbc56156664ab927d372f80a4edbaa14b13b04ffb2b2db8a672c852d9ad90",
+    "gain_db": 34.22,
+    "loudness": {
+      "input_i": "-19.98",
+      "input_tp": "-5.54",
+      "input_lra": "4.50",
+      "input_thresh": "-29.98",
+      "output_i": "-19.82",
+      "output_tp": "-5.15",
+      "output_lra": "4.30",
+      "output_thresh": "-29.82",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.18"
+    },
+    "frames": 10583997,
+    "loop_master": {
+      "seam_delta": 0.0018474161624908447,
+      "natural_delta_p999": 0.018616532906889915,
+      "rms_before": 0.06556983292102814,
+      "rms_after": 0.05773897469043732,
+      "no_gap_samples": true,
+      "boundary_peak": 0.148970827460289
+    },
+    "loop_ogg": {
+      "seam_delta": 0.0017450358718633652,
+      "natural_delta_p999": 0.018384722992777824,
+      "rms_before": 0.06530138105154037,
+      "rms_after": 0.05803144723176956,
+      "no_gap_samples": true,
+      "boundary_peak": 0.15218372642993927
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 43.636371882086166,
+        "rms_dbfs": -22.66970148140075,
+        "peak": 0.456108033657074
+      },
+      {
+        "name": "B",
+        "start": 43.636371882086166,
+        "end": 87.27272108843538,
+        "rms_dbfs": -22.23917779464798,
+        "peak": 0.4407708942890167
+      },
+      {
+        "name": "C",
+        "start": 87.27272108843538,
+        "end": 130.90909297052156,
+        "rms_dbfs": -25.064176201487186,
+        "peak": 0.3502625524997711
+      },
+      {
+        "name": "Avar",
+        "start": 130.90909297052156,
+        "end": 174.54546485260772,
+        "rms_dbfs": -21.52462377954815,
+        "peak": 0.527797520160675
+      },
+      {
+        "name": "Return",
+        "start": 174.54546485260772,
+        "end": 218.18181405895692,
+        "rms_dbfs": -21.529412693964623,
+        "peak": 0.5012471675872803
+      },
+      {
+        "name": "Link",
+        "start": 218.18181405895692,
+        "end": 240.0,
+        "rms_dbfs": -23.124720459867333,
+        "peak": 0.4725252687931061
+      }
+    ],
+    "musical_score": {
+      "id": "flight_horizon",
+      "result": "PASS musical de partitura completa",
+      "bars": 88,
+      "seconds": 239.999936,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 168960
+        },
+        {
+          "track": 1,
+          "notes": 245,
+          "first_tick": 0,
+          "end_tick": 168960
+        },
+        {
+          "track": 2,
+          "notes": 640,
+          "first_tick": 0,
+          "end_tick": 168960
+        },
+        {
+          "track": 3,
+          "notes": 38,
+          "first_tick": 38400,
+          "end_tick": 168960
+        },
+        {
+          "track": 4,
+          "notes": 176,
+          "first_tick": 0,
+          "end_tick": 168960
+        },
+        {
+          "track": 5,
+          "notes": 128,
+          "first_tick": 0,
+          "end_tick": 168960
+        },
+        {
+          "track": 6,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 168960
+        }
+      ],
+      "notes": 1227,
+      "anchors_checked": 215,
+      "harmonic_events_checked": 1159,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 16,
+          "notes": 236,
+          "signature": "98f8c47f97e61fe57aee95fdcbb9a511a0f51fbfb10b7baf12a202f776203da9"
+        },
+        {
+          "name": "B",
+          "start_bar": 17,
+          "bars": 16,
+          "notes": 236,
+          "signature": "a6bb2afa4081ce04042317dc47e7ef038e2dbe97fc941f5d85e877f26c23b5f9"
+        },
+        {
+          "name": "C",
+          "start_bar": 33,
+          "bars": 16,
+          "notes": 144,
+          "signature": "7e92dba2294d4d48d967bbcb2cc4641568e2bbad097094c5754b25bf43751446"
+        },
+        {
+          "name": "Avar",
+          "start_bar": 49,
+          "bars": 16,
+          "notes": 240,
+          "signature": "063ff62189f1153da7658161f5cbc5150a4d79fc99f07948568f00ca6d042d3e"
+        },
+        {
+          "name": "Return",
+          "start_bar": 65,
+          "bars": 16,
+          "notes": 256,
+          "signature": "8828a941ef6d67df62690e3e8afcdd59cd823ff7e1c2f16e83a9bcc32a0b5a1a"
+        },
+        {
+          "name": "Link",
+          "start_bar": 81,
+          "bars": 8,
+          "notes": 115,
+          "signature": "3d2e2882036442696aa95b4dad84a3594bbf1e35c7b8c9fd4ada44040b003a6f"
+        }
+      ],
+      "end_chord": [
+        1,
+        4,
+        9
+      ],
+      "start_chord": [
+        2,
+        6,
+        9
+      ],
+      "loop_last_melody": 73,
+      "loop_first_melody": 62
+    },
+    "culture": "Avión de Quazelia; melodía articulada y textura tecnológica suave.",
+    "status": "corregida para revisión; sin integrar"
+  },
+  {
+    "id": "cavern_depths",
+    "title": "Subsuelo · La roca escucha",
+    "version": 2,
+    "seconds": 225.0,
+    "file": "game/audio/ampliacion_20261011/music/v2/cavern_depths-v2.ogg",
+    "sha256": "bd3c2f567efc20ee4bb476284b99bc8f9f74706cda607ccbdb991279f15aba1f",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/cavern_depths-v2.flac",
+    "master_sha256": "e16b8cca0ce5cc38d5a3cbed5b307de2636bfd278d14960373bcb73e358c2981",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/cavern_depths-v2.mid",
+    "midi_sha256": "9b9937f9a5c8ccf1580fe567f14fb8ac71b7e2f3f50963bad6173699377ad9c4",
+    "gain_db": 38.98,
+    "loudness": {
+      "input_i": "-19.99",
+      "input_tp": "-4.62",
+      "input_lra": "4.70",
+      "input_thresh": "-29.99",
+      "output_i": "-20.18",
+      "output_tp": "-4.80",
+      "output_lra": "4.60",
+      "output_thresh": "-30.18",
+      "normalization_type": "dynamic",
+      "target_offset": "0.18"
+    },
+    "frames": 9922500,
+    "loop_master": {
+      "seam_delta": 0.0020820298232138157,
+      "natural_delta_p999": 0.08484325557947159,
+      "rms_before": 0.01711062341928482,
+      "rms_after": 0.1381208896636963,
+      "no_gap_samples": true,
+      "boundary_peak": 0.4113476276397705
+    },
+    "loop_ogg": {
+      "seam_delta": 0.0044126491993665695,
+      "natural_delta_p999": 0.07972729206085205,
+      "rms_before": 0.017052510753273964,
+      "rms_after": 0.13804303109645844,
+      "no_gap_samples": true,
+      "boundary_peak": 0.4180436134338379
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 37.5,
+        "rms_dbfs": -21.71045130312934,
+        "peak": 0.5004680156707764
+      },
+      {
+        "name": "B",
+        "start": 37.5,
+        "end": 75.0,
+        "rms_dbfs": -20.91285598456313,
+        "peak": 0.5170673727989197
+      },
+      {
+        "name": "C",
+        "start": 75.0,
+        "end": 112.5,
+        "rms_dbfs": -22.112473576597438,
+        "peak": 0.4375782012939453
+      },
+      {
+        "name": "Avar",
+        "start": 112.5,
+        "end": 150.0,
+        "rms_dbfs": -21.288126736977322,
+        "peak": 0.5715869665145874
+      },
+      {
+        "name": "Return",
+        "start": 150.0,
+        "end": 187.5,
+        "rms_dbfs": -21.066377658480427,
+        "peak": 0.5873246788978577
+      },
+      {
+        "name": "Link",
+        "start": 187.5,
+        "end": 225.0,
+        "rms_dbfs": -22.747249361777122,
+        "peak": 0.5199337601661682
+      }
+    ],
+    "musical_score": {
+      "id": "cavern_depths",
+      "result": "PASS musical de partitura completa",
+      "bars": 48,
+      "seconds": 225.0,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 115200
+        },
+        {
+          "track": 1,
+          "notes": 132,
+          "first_tick": 0,
+          "end_tick": 115200
+        },
+        {
+          "track": 2,
+          "notes": 88,
+          "first_tick": 0,
+          "end_tick": 115200
+        },
+        {
+          "track": 3,
+          "notes": 19,
+          "first_tick": 28800,
+          "end_tick": 115200
+        },
+        {
+          "track": 4,
+          "notes": 96,
+          "first_tick": 0,
+          "end_tick": 115200
+        },
+        {
+          "track": 5,
+          "notes": 72,
+          "first_tick": 0,
+          "end_tick": 115200
+        },
+        {
+          "track": 6,
+          "notes": 24,
+          "first_tick": 0,
+          "end_tick": 115200
+        }
+      ],
+      "notes": 431,
+      "anchors_checked": 138,
+      "harmonic_events_checked": 394,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 8,
+          "notes": 74,
+          "signature": "48548eb440887a861eb63a704be3b5190ff7987eb2e4ddca495d466029db6270"
+        },
+        {
+          "name": "B",
+          "start_bar": 9,
+          "bars": 8,
+          "notes": 74,
+          "signature": "67c316d006e4dfcdab1cd621b1a3df2d51930e607843392d43cb9434a2d96da7"
+        },
+        {
+          "name": "C",
+          "start_bar": 17,
+          "bars": 8,
+          "notes": 52,
+          "signature": "5fa63cdd21588e7e3bbe051377855d1150a0b70cd2d0c9db59656474c921f741"
+        },
+        {
+          "name": "Avar",
+          "start_bar": 25,
+          "bars": 8,
+          "notes": 76,
+          "signature": "c9e42f56923ee6304232979849d25ca5c0c825d390e814f940d9508f5e85bb2d"
+        },
+        {
+          "name": "Return",
+          "start_bar": 33,
+          "bars": 8,
+          "notes": 84,
+          "signature": "56f44a3d15b665d3301887091c9c929e3277b52990d4b1132d296abd0208b461"
+        },
+        {
+          "name": "Link",
+          "start_bar": 41,
+          "bars": 8,
+          "notes": 71,
+          "signature": "2024146a39ab3a1be3a5c6a226f12fa294ba91c6d6610ce49f634010b7561f7b"
+        }
+      ],
+      "end_chord": [
+        0,
+        4,
+        9
+      ],
+      "start_chord": [
+        2,
+        5,
+        9
+      ],
+      "loop_last_melody": 72,
+      "loop_first_melody": 62
+    },
+    "culture": "Galerías naturales y mineras: 5/4 agrupado 3+2, percusión escasa y bajo firme.",
+    "status": "corregida para revisión; sin integrar"
+  },
+  {
+    "id": "secta_whispers",
+    "title": "Secta · Bajo la puerta",
+    "version": 2,
+    "seconds": 239.99990929705214,
+    "file": "game/audio/ampliacion_20261011/music/v2/secta_whispers-v2.ogg",
+    "sha256": "4894ba2a6e4ee70c8e0a0838ce698a8eb91bc63fbad2d091f99ec6f9dd84cd3e",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/secta_whispers-v2.flac",
+    "master_sha256": "7849971599c5475ea6d02c5db91853046c9d7971fd1ee627c555d87a60d8c2e9",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/secta_whispers-v2.mid",
+    "midi_sha256": "9f61f0b9130dddce750de4667d5f78fc95d43301239e6026c77bb15f354a8de6",
+    "gain_db": 38.17,
+    "loudness": {
+      "input_i": "-20.20",
+      "input_tp": "-3.38",
+      "input_lra": "5.20",
+      "input_thresh": "-30.20",
+      "output_i": "-20.07",
+      "output_tp": "-3.50",
+      "output_lra": "5.00",
+      "output_thresh": "-30.07",
+      "normalization_type": "dynamic",
+      "target_offset": "0.07"
+    },
+    "frames": 10583996,
+    "loop_master": {
+      "seam_delta": 0.0007590912282466888,
+      "natural_delta_p999": 0.047553353011608124,
+      "rms_before": 0.022199124097824097,
+      "rms_after": 0.10054956376552582,
+      "no_gap_samples": true,
+      "boundary_peak": 0.32474493980407715
+    },
+    "loop_ogg": {
+      "seam_delta": 0.0014876406639814377,
+      "natural_delta_p999": 0.047328073531389236,
+      "rms_before": 0.022115420550107956,
+      "rms_after": 0.10054738819599152,
+      "no_gap_samples": true,
+      "boundary_peak": 0.3245013952255249
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 53.333333333333336,
+        "rms_dbfs": -22.069241567997018,
+        "peak": 0.596189558506012
+      },
+      {
+        "name": "B",
+        "start": 53.333333333333336,
+        "end": 106.66666666666667,
+        "rms_dbfs": -21.87573785908998,
+        "peak": 0.5390418767929077
+      },
+      {
+        "name": "C",
+        "start": 106.66666666666667,
+        "end": 160.0,
+        "rms_dbfs": -23.690390074367045,
+        "peak": 0.4348328709602356
+      },
+      {
+        "name": "Return",
+        "start": 160.0,
+        "end": 213.33333333333334,
+        "rms_dbfs": -21.267493895188135,
+        "peak": 0.6765040159225464
+      },
+      {
+        "name": "Link",
+        "start": 213.33333333333334,
+        "end": 240.0,
+        "rms_dbfs": -22.409749561771054,
+        "peak": 0.5402838587760925
+      }
+    ],
+    "musical_score": {
+      "id": "secta_whispers",
+      "result": "PASS musical de partitura completa",
+      "bars": 72,
+      "seconds": 239.999904,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 138240
+        },
+        {
+          "track": 1,
+          "notes": 185,
+          "first_tick": 0,
+          "end_tick": 138240
+        },
+        {
+          "track": 2,
+          "notes": 128,
+          "first_tick": 0,
+          "end_tick": 138240
+        },
+        {
+          "track": 3,
+          "notes": 34,
+          "first_tick": 38400,
+          "end_tick": 138240
+        },
+        {
+          "track": 4,
+          "notes": 144,
+          "first_tick": 0,
+          "end_tick": 138240
+        },
+        {
+          "track": 5,
+          "notes": 112,
+          "first_tick": 0,
+          "end_tick": 138240
+        },
+        {
+          "track": 6,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 138240
+        }
+      ],
+      "notes": 603,
+      "anchors_checked": 167,
+      "harmonic_events_checked": 551,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 16,
+          "notes": 140,
+          "signature": "1adffba70dd98dc49722deb3c1947eca0c84ca25cff41b73a2d17a3fff17fd7c"
+        },
+        {
+          "name": "B",
+          "start_bar": 17,
+          "bars": 16,
+          "notes": 140,
+          "signature": "bcb4f9e45b2ee4a3c6e214c25170e7e02f77a7c6c7ca3161c42c83873b99e6a5"
+        },
+        {
+          "name": "C",
+          "start_bar": 33,
+          "bars": 16,
+          "notes": 96,
+          "signature": "13ee99b031eeed4b8d1b39f44cf1da3d68c47bc36815c4166314f80941cacf65"
+        },
+        {
+          "name": "Return",
+          "start_bar": 49,
+          "bars": 16,
+          "notes": 160,
+          "signature": "43716da4bcfe9cf315de5b1829cc780b0d0205d366bd5a576a9f5fefd603c47c"
+        },
+        {
+          "name": "Link",
+          "start_bar": 65,
+          "bars": 8,
+          "notes": 67,
+          "signature": "991870957f8533320f9378bec1ead9c6357118231004bd6925a9f2bd24097b0f"
+        }
+      ],
+      "end_chord": [
+        2,
+        5,
+        10
+      ],
+      "start_chord": [
+        0,
+        4,
+        9
+      ],
+      "loop_last_melody": 70,
+      "loop_first_melody": 69
+    },
+    "culture": "Infiltración: amenaza contenida, espacio sin perder el pulso.",
+    "status": "corregida para revisión; sin integrar"
+  },
+  {
+    "id": "forgotten_city",
+    "title": "Continente Olvidado · Lo que quedó",
+    "version": 2,
+    "seconds": 223.44832199546485,
+    "file": "game/audio/ampliacion_20261011/music/v2/forgotten_city-v2.ogg",
+    "sha256": "974e153155abac6145807821ddfdbdb8be8747bb88e83ab74bb4db71978aa843",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/forgotten_city-v2.flac",
+    "master_sha256": "fdd8cd6b6528fca5a095fc07b75b488d95309a1ce81eae8ed1c06cc14c926316",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/forgotten_city-v2.mid",
+    "midi_sha256": "bf064e719985e743dfc08dd2dfe96d7381667ba552f25dd5569e9df75248b8c4",
+    "gain_db": 36.88,
+    "loudness": {
+      "input_i": "-19.97",
+      "input_tp": "-5.45",
+      "input_lra": "5.70",
+      "input_thresh": "-30.21",
+      "output_i": "-20.03",
+      "output_tp": "-5.63",
+      "output_lra": "4.80",
+      "output_thresh": "-30.27",
+      "normalization_type": "dynamic",
+      "target_offset": "0.03"
+    },
+    "frames": 9854071,
+    "loop_master": {
+      "seam_delta": 0.0007904134690761566,
+      "natural_delta_p999": 0.0533217154443264,
+      "rms_before": 0.014721225947141647,
+      "rms_after": 0.05769000202417374,
+      "no_gap_samples": true,
+      "boundary_peak": 0.21545054018497467
+    },
+    "loop_ogg": {
+      "seam_delta": 0.0017615687102079391,
+      "natural_delta_p999": 0.053981974720954895,
+      "rms_before": 0.014676431193947792,
+      "rms_after": 0.05770866572856903,
+      "no_gap_samples": true,
+      "boundary_peak": 0.20941171050071716
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 49.65517006802721,
+        "rms_dbfs": -22.18478219182734,
+        "peak": 0.48199471831321716
+      },
+      {
+        "name": "B",
+        "start": 49.65517006802721,
+        "end": 99.31034013605442,
+        "rms_dbfs": -21.175172669948825,
+        "peak": 0.43220260739326477
+      },
+      {
+        "name": "C",
+        "start": 99.31034013605442,
+        "end": 148.96551020408162,
+        "rms_dbfs": -23.78719020620554,
+        "peak": 0.3816351890563965
+      },
+      {
+        "name": "Return",
+        "start": 148.96551020408162,
+        "end": 198.62068027210884,
+        "rms_dbfs": -21.389105447534003,
+        "peak": 0.5306414365768433
+      },
+      {
+        "name": "Link",
+        "start": 198.62068027210884,
+        "end": 223.44827664399094,
+        "rms_dbfs": -22.96240816404717,
+        "peak": 0.38445594906806946
+      }
+    ],
+    "musical_score": {
+      "id": "forgotten_city",
+      "result": "PASS musical de partitura completa",
+      "bars": 72,
+      "seconds": 223.44832800000003,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 103680
+        },
+        {
+          "track": 1,
+          "notes": 163,
+          "first_tick": 0,
+          "end_tick": 103680
+        },
+        {
+          "track": 2,
+          "notes": 128,
+          "first_tick": 0,
+          "end_tick": 103680
+        },
+        {
+          "track": 3,
+          "notes": 30,
+          "first_tick": 28800,
+          "end_tick": 103680
+        },
+        {
+          "track": 4,
+          "notes": 128,
+          "first_tick": 0,
+          "end_tick": 103680
+        },
+        {
+          "track": 5,
+          "notes": 112,
+          "first_tick": 0,
+          "end_tick": 103680
+        },
+        {
+          "track": 6,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 103680
+        }
+      ],
+      "notes": 561,
+      "anchors_checked": 147,
+      "harmonic_events_checked": 515,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 16,
+          "notes": 132,
+          "signature": "d987dd5860238b6310a1319c851f2055b336f7877b1fe163fec5339599d30f3e"
+        },
+        {
+          "name": "B",
+          "start_bar": 17,
+          "bars": 16,
+          "notes": 132,
+          "signature": "6566c6ff8cf1f15e6fee9dac98d1ba485fb9bffaff4a15ef1326fe58c6e4b773"
+        },
+        {
+          "name": "C",
+          "start_bar": 33,
+          "bars": 16,
+          "notes": 80,
+          "signature": "6a11d040b3d834beb16dc06a1e8af798cedf4e7efee50e51285f88e799ff9ac7"
+        },
+        {
+          "name": "Return",
+          "start_bar": 49,
+          "bars": 16,
+          "notes": 152,
+          "signature": "a35ce5a8922fb117f4286c021edec34097e7051fd376697bc4a475da3b2974e6"
+        },
+        {
+          "name": "Link",
+          "start_bar": 65,
+          "bars": 8,
+          "notes": 65,
+          "signature": "a4bb915379599d3e321b47aac3e96243ae683bed86aa853cf15009643d707b76"
+        }
+      ],
+      "end_chord": [
+        2,
+        6,
+        11
+      ],
+      "start_chord": [
+        4,
+        7,
+        11
+      ],
+      "loop_last_melody": 74,
+      "loop_first_melody": 64
+    },
+    "culture": "Ruinas y memoria. Una cita breve transformada del motivo Hogar, sin reutilizar su progresión constante.",
+    "status": "corregida para revisión; sin integrar"
+  },
+  {
+    "id": "battle_dragon",
+    "title": "Jefe · El despertar de la falla",
+    "version": 2,
+    "seconds": 236.5219501133787,
+    "file": "game/audio/ampliacion_20261011/music/v2/battle_dragon-v2.ogg",
+    "sha256": "cb7d23b1be7142939ca2d5bef49977d893f11b257a46120e96ba0f4e340dfe40",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/battle_dragon-v2.flac",
+    "master_sha256": "eef8e2c50112d324d63983236603a17318233c0b5ae47ca147efa29c0d511fd8",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/battle_dragon-v2.mid",
+    "midi_sha256": "476c2d4436eded664365deff7725d22b50360a6137c8c0c6ddfd024e6a102117",
+    "gain_db": 24.479999999999997,
+    "loudness": {
+      "input_i": "-20.04",
+      "input_tp": "-4.63",
+      "input_lra": "2.90",
+      "input_thresh": "-30.04",
+      "output_i": "-19.89",
+      "output_tp": "-4.40",
+      "output_lra": "2.90",
+      "output_thresh": "-29.89",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.11"
+    },
+    "frames": 10430618,
+    "loop_master": {
+      "seam_delta": 0.0010510673746466637,
+      "natural_delta_p999": 0.10718560963869095,
+      "rms_before": 0.028713349252939224,
+      "rms_after": 0.11255568265914917,
+      "no_gap_samples": true,
+      "boundary_peak": 0.3255923092365265
+    },
+    "loop_ogg": {
+      "seam_delta": 0.002968231216073036,
+      "natural_delta_p999": 0.1140742376446724,
+      "rms_before": 0.028907034546136856,
+      "rms_after": 0.11262483894824982,
+      "no_gap_samples": true,
+      "boundary_peak": 0.32542499899864197
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 27.826077097505667,
+        "rms_dbfs": -22.86715197496921,
+        "peak": 0.5239866375923157
+      },
+      {
+        "name": "B",
+        "start": 27.826077097505667,
+        "end": 55.6521768707483,
+        "rms_dbfs": -23.251336494643944,
+        "peak": 0.5374074578285217
+      },
+      {
+        "name": "Avar",
+        "start": 55.6521768707483,
+        "end": 83.47825396825397,
+        "rms_dbfs": -22.270666296334326,
+        "peak": 0.5755716562271118
+      },
+      {
+        "name": "C",
+        "start": 83.47825396825397,
+        "end": 111.3043537414966,
+        "rms_dbfs": -24.830581597590434,
+        "peak": 0.49473774433135986
+      },
+      {
+        "name": "Bvar",
+        "start": 111.3043537414966,
+        "end": 139.13043083900226,
+        "rms_dbfs": -22.364981351871933,
+        "peak": 0.5729561448097229
+      },
+      {
+        "name": "D",
+        "start": 139.13043083900226,
+        "end": 166.9565306122449,
+        "rms_dbfs": -23.117642152832303,
+        "peak": 0.4887859523296356
+      },
+      {
+        "name": "Solo",
+        "start": 166.9565306122449,
+        "end": 194.78260770975058,
+        "rms_dbfs": -22.541830924910315,
+        "peak": 0.4609604477882385
+      },
+      {
+        "name": "Return",
+        "start": 194.78260770975058,
+        "end": 222.60868480725622,
+        "rms_dbfs": -21.988701662408978,
+        "peak": 0.5871008038520813
+      },
+      {
+        "name": "Link",
+        "start": 222.60868480725622,
+        "end": 236.52174603174603,
+        "rms_dbfs": -23.49939504832792,
+        "peak": 0.5014769434928894
+      }
+    ],
+    "musical_score": {
+      "id": "battle_dragon",
+      "result": "PASS musical de partitura completa",
+      "bars": 136,
+      "seconds": 236.521952,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 261120
+        },
+        {
+          "track": 1,
+          "notes": 365,
+          "first_tick": 0,
+          "end_tick": 261120
+        },
+        {
+          "track": 2,
+          "notes": 1360,
+          "first_tick": 0,
+          "end_tick": 261120
+        },
+        {
+          "track": 3,
+          "notes": 102,
+          "first_tick": 38400,
+          "end_tick": 261120
+        },
+        {
+          "track": 4,
+          "notes": 272,
+          "first_tick": 0,
+          "end_tick": 261120
+        },
+        {
+          "track": 5,
+          "notes": 176,
+          "first_tick": 0,
+          "end_tick": 261120
+        },
+        {
+          "track": 6,
+          "notes": 1674,
+          "first_tick": 0,
+          "end_tick": 261120
+        }
+      ],
+      "notes": 3949,
+      "anchors_checked": 351,
+      "harmonic_events_checked": 2159,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 16,
+          "notes": 466,
+          "signature": "5ba322bcc795425c7a49f6016c88f88e481dd1826a3a1fe765ee2f1fa8bc69c6"
+        },
+        {
+          "name": "B",
+          "start_bar": 17,
+          "bars": 16,
+          "notes": 466,
+          "signature": "c1826d054b31bbf0e90b751a09dd992df15c1622bcc44bf2450eacd21b13f3e8"
+        },
+        {
+          "name": "Avar",
+          "start_bar": 33,
+          "bars": 16,
+          "notes": 470,
+          "signature": "71118b5965314c9f62e90adf22f007d8795f677f2f85ff70a10d2d448db2a80b"
+        },
+        {
+          "name": "C",
+          "start_bar": 49,
+          "bars": 16,
+          "notes": 432,
+          "signature": "897f2c953626fdba4d698c19637aac9a215922e7584ef6eddc30ddda6e7c9cd1"
+        },
+        {
+          "name": "Bvar",
+          "start_bar": 65,
+          "bars": 16,
+          "notes": 466,
+          "signature": "1cafd03884368be78659e83a76125f713eae28cc13427b6d2c03654dc0857ce2"
+        },
+        {
+          "name": "D",
+          "start_bar": 81,
+          "bars": 16,
+          "notes": 470,
+          "signature": "5e521f551cc93909e7ca70b5a0d904d03b5003464519a9a7c87781e336e9f3bb"
+        },
+        {
+          "name": "Solo",
+          "start_bar": 97,
+          "bars": 16,
+          "notes": 466,
+          "signature": "ecdbe58d4cf4ce3db6c24536bf63cee5e7b2a4ad90c18a3fe869213b61053756"
+        },
+        {
+          "name": "Return",
+          "start_bar": 113,
+          "bars": 16,
+          "notes": 486,
+          "signature": "95e065448dd2609050e3822f96d4e1ed4321edec23b2537e42d13d70027bdcdc"
+        },
+        {
+          "name": "Link",
+          "start_bar": 129,
+          "bars": 8,
+          "notes": 227,
+          "signature": "e1d26afbb64fb907e7e9a95009ec90916686bf39341396d97a8eadbde90ca22e"
+        }
+      ],
+      "end_chord": [
+        1,
+        4,
+        9
+      ],
+      "start_chord": [
+        2,
+        5,
+        9
+      ],
+      "loop_last_melody": 73,
+      "loop_first_melody": 62
+    },
+    "culture": "Folk rock pesado de jefe, cuerdas pulsadas claras y cuerdas sostenidas; no tema de dragón dormido.",
+    "status": "corregida para revisión; sin integrar"
+  },
+  {
+    "id": "battle_miasma",
+    "title": "Jefe · Cuerpo del Miasma",
+    "version": 2,
+    "seconds": 236.71238095238095,
+    "file": "game/audio/ampliacion_20261011/music/v2/battle_miasma-v2.ogg",
+    "sha256": "e1b9627cbee2c3d8d46e3a34bde95161cbe77f776dbc30d3a063359d837bb113",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/battle_miasma-v2.flac",
+    "master_sha256": "17b3e583ef072fad06b25f58edd583e3c47d762c6b0038be4b529727013dd3d1",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/battle_miasma-v2.mid",
+    "midi_sha256": "ba49b3f336b905a58cac7d97ea706a1ad0ba87a608a84df95791462270b0bbf7",
+    "gain_db": 20.259999999999998,
+    "loudness": {
+      "input_i": "-20.02",
+      "input_tp": "-8.18",
+      "input_lra": "6.60",
+      "input_thresh": "-30.02",
+      "output_i": "-19.91",
+      "output_tp": "-7.92",
+      "output_lra": "6.80",
+      "output_thresh": "-29.91",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.09"
+    },
+    "frames": 10439016,
+    "loop_master": {
+      "seam_delta": 0.0002763476222753525,
+      "natural_delta_p999": 0.05006246268749237,
+      "rms_before": 0.014467625878751278,
+      "rms_after": 0.07229644805192947,
+      "no_gap_samples": true,
+      "boundary_peak": 0.2082437127828598
+    },
+    "loop_ogg": {
+      "seam_delta": 0.002599235624074936,
+      "natural_delta_p999": 0.049166932702064514,
+      "rms_before": 0.014452654868364334,
+      "rms_after": 0.07234573364257812,
+      "no_gap_samples": true,
+      "boundary_peak": 0.2037004828453064
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 26.301360544217687,
+        "rms_dbfs": -24.232159018519383,
+        "peak": 0.35686832666397095
+      },
+      {
+        "name": "B",
+        "start": 26.301360544217687,
+        "end": 52.60274376417234,
+        "rms_dbfs": -26.00537277506822,
+        "peak": 0.3607772886753082
+      },
+      {
+        "name": "Avar",
+        "start": 52.60274376417234,
+        "end": 78.90410430839002,
+        "rms_dbfs": -23.37513596440104,
+        "peak": 0.3726997375488281
+      },
+      {
+        "name": "C",
+        "start": 78.90410430839002,
+        "end": 105.20548752834468,
+        "rms_dbfs": -26.08717150919462,
+        "peak": 0.2957778573036194
+      },
+      {
+        "name": "Bvar",
+        "start": 105.20548752834468,
+        "end": 131.50684807256235,
+        "rms_dbfs": -24.72142928430285,
+        "peak": 0.39009687304496765
+      },
+      {
+        "name": "D",
+        "start": 131.50684807256235,
+        "end": 157.80820861678004,
+        "rms_dbfs": -24.44037014753363,
+        "peak": 0.33971795439720154
+      },
+      {
+        "name": "Solo",
+        "start": 157.80820861678004,
+        "end": 184.1095918367347,
+        "rms_dbfs": -25.444744926180828,
+        "peak": 0.35777610540390015
+      },
+      {
+        "name": "Return",
+        "start": 184.1095918367347,
+        "end": 210.41095238095238,
+        "rms_dbfs": -23.004681086638556,
+        "peak": 0.37131795287132263
+      },
+      {
+        "name": "Link",
+        "start": 210.41095238095238,
+        "end": 236.71233560090704,
+        "rms_dbfs": -24.343229395863975,
+        "peak": 0.3467079997062683
+      }
+    ],
+    "musical_score": {
+      "id": "battle_miasma",
+      "result": "PASS musical de partitura completa",
+      "bars": 144,
+      "seconds": 236.712384,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 276480
+        },
+        {
+          "track": 1,
+          "notes": 395,
+          "first_tick": 0,
+          "end_tick": 276480
+        },
+        {
+          "track": 2,
+          "notes": 1440,
+          "first_tick": 0,
+          "end_tick": 276480
+        },
+        {
+          "track": 3,
+          "notes": 102,
+          "first_tick": 38400,
+          "end_tick": 276480
+        },
+        {
+          "track": 4,
+          "notes": 288,
+          "first_tick": 0,
+          "end_tick": 276480
+        },
+        {
+          "track": 5,
+          "notes": 192,
+          "first_tick": 0,
+          "end_tick": 276480
+        },
+        {
+          "track": 6,
+          "notes": 2202,
+          "first_tick": 0,
+          "end_tick": 276480
+        }
+      ],
+      "notes": 4619,
+      "anchors_checked": 373,
+      "harmonic_events_checked": 2293,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 16,
+          "notes": 514,
+          "signature": "3614b09bc97404c4d01a97cf9b92c474b73215e8438dba08d5d901afa72536f1"
+        },
+        {
+          "name": "B",
+          "start_bar": 17,
+          "bars": 16,
+          "notes": 514,
+          "signature": "67291ab752d3edd97162d594054e561728cc2df9e4965a70c89bf45dbf0ccaf3"
+        },
+        {
+          "name": "Avar",
+          "start_bar": 33,
+          "bars": 16,
+          "notes": 518,
+          "signature": "7e3aa14be3d33cdbde5711f3ba5413206ee5908fdc6f89af8aad9b8f7835d81c"
+        },
+        {
+          "name": "C",
+          "start_bar": 49,
+          "bars": 16,
+          "notes": 480,
+          "signature": "84dc5e19336910f6d224a2a0373c608bbc3287ddd3dc46b2313f06ba457ef22d"
+        },
+        {
+          "name": "Bvar",
+          "start_bar": 65,
+          "bars": 16,
+          "notes": 514,
+          "signature": "7d2e265309dc27a17ce1452e48e077a6b88b60d93105e72764f7f5f2c0ee295b"
+        },
+        {
+          "name": "D",
+          "start_bar": 81,
+          "bars": 16,
+          "notes": 518,
+          "signature": "4b993a8112b5cac625c5745ad2fdd162f8883dd0bff2666e705f2cad89ecb3dc"
+        },
+        {
+          "name": "Solo",
+          "start_bar": 97,
+          "bars": 16,
+          "notes": 514,
+          "signature": "2923d0519f8d37e2afbfd625a382502a7abaacff5f15f2629f93a91686b1c495"
+        },
+        {
+          "name": "Return",
+          "start_bar": 113,
+          "bars": 16,
+          "notes": 534,
+          "signature": "4b7dd931d473a52d56a12a78f8f6ccfd66142ee219f7e903c64a0e74a7908caa"
+        },
+        {
+          "name": "Link",
+          "start_bar": 129,
+          "bars": 16,
+          "notes": 513,
+          "signature": "80dd1bab0e83f4a781e225de9c6f91f11a9a0dad71f6e61bfd93152ff5c47b8a"
+        }
+      ],
+      "end_chord": [
+        2,
+        5,
+        10
+      ],
+      "start_chord": [
+        0,
+        4,
+        9
+      ],
+      "loop_last_melody": 70,
+      "loop_first_melody": 69
+    },
+    "culture": "Amenaza final: distorsión moderada, células 3+3+2 dentro de 4/4, sin derivar a tempo libre.",
+    "status": "corregida para revisión; sin integrar"
+  },
+  {
+    "id": "ballenar_port",
+    "title": "Ballenar · Mercado de las mareas",
+    "version": 2,
+    "seconds": 234.78263038548752,
+    "file": "game/audio/ampliacion_20261011/music/v2/ballenar_port-v2.ogg",
+    "sha256": "3f1da7bf6d8cdfa8d7ce052fe6997f80781ca3f829ef6c276d912471b8e90173",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/ballenar_port-v2.flac",
+    "master_sha256": "520d8371db84ed0d4fc161d5658bfb84177e910af1b4744477faaf7464ca0274",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/ballenar_port-v2.mid",
+    "midi_sha256": "0a4190e75ffe0890b29fd617a5d29a396186f53546926c491b707c12ad373d8f",
+    "gain_db": 30.049999999999997,
+    "loudness": {
+      "input_i": "-19.97",
+      "input_tp": "-3.79",
+      "input_lra": "4.50",
+      "input_thresh": "-30.04",
+      "output_i": "-19.88",
+      "output_tp": "-3.50",
+      "output_lra": "4.30",
+      "output_thresh": "-29.95",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.12"
+    },
+    "frames": 10353914,
+    "loop_master": {
+      "seam_delta": 0.0006391191855072975,
+      "natural_delta_p999": 0.05058469623327255,
+      "rms_before": 0.011590107344090939,
+      "rms_after": 0.1355813592672348,
+      "no_gap_samples": true,
+      "boundary_peak": 0.42257559299468994
+    },
+    "loop_ogg": {
+      "seam_delta": 0.0005109671619720757,
+      "natural_delta_p999": 0.05122886225581169,
+      "rms_before": 0.011589162983000278,
+      "rms_after": 0.13524937629699707,
+      "no_gap_samples": true,
+      "boundary_peak": 0.4182291626930237
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 31.304353741496598,
+        "rms_dbfs": -22.47812985829708,
+        "peak": 0.5346881151199341
+      },
+      {
+        "name": "B",
+        "start": 31.304353741496598,
+        "end": 62.60868480725624,
+        "rms_dbfs": -21.74831127032291,
+        "peak": 0.6006802916526794
+      },
+      {
+        "name": "Avar",
+        "start": 62.60868480725624,
+        "end": 93.91303854875284,
+        "rms_dbfs": -21.919061086007837,
+        "peak": 0.5706973671913147
+      },
+      {
+        "name": "C",
+        "start": 93.91303854875284,
+        "end": 125.21739229024944,
+        "rms_dbfs": -24.39735606616682,
+        "peak": 0.41828590631484985
+      },
+      {
+        "name": "Bvar",
+        "start": 125.21739229024944,
+        "end": 156.52174603174603,
+        "rms_dbfs": -20.931874230418167,
+        "peak": 0.646745502948761
+      },
+      {
+        "name": "D",
+        "start": 156.52174603174603,
+        "end": 187.82607709750567,
+        "rms_dbfs": -22.18262531865871,
+        "peak": 0.563629686832428
+      },
+      {
+        "name": "Return",
+        "start": 187.82607709750567,
+        "end": 219.13043083900226,
+        "rms_dbfs": -21.728584005106953,
+        "peak": 0.5901044011116028
+      },
+      {
+        "name": "Link",
+        "start": 219.13043083900226,
+        "end": 234.78260770975058,
+        "rms_dbfs": -22.980234014325962,
+        "peak": 0.6229797601699829
+      }
+    ],
+    "musical_score": {
+      "id": "ballenar_port",
+      "result": "PASS musical de partitura completa",
+      "bars": 120,
+      "seconds": 234.78263999999996,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 172800
+        },
+        {
+          "track": 1,
+          "notes": 335,
+          "first_tick": 0,
+          "end_tick": 172800
+        },
+        {
+          "track": 2,
+          "notes": 672,
+          "first_tick": 0,
+          "end_tick": 172800
+        },
+        {
+          "track": 3,
+          "notes": 72,
+          "first_tick": 28800,
+          "end_tick": 172800
+        },
+        {
+          "track": 4,
+          "notes": 240,
+          "first_tick": 0,
+          "end_tick": 172800
+        },
+        {
+          "track": 5,
+          "notes": 160,
+          "first_tick": 0,
+          "end_tick": 172800
+        },
+        {
+          "track": 6,
+          "notes": 208,
+          "first_tick": 0,
+          "end_tick": 172800
+        }
+      ],
+      "notes": 1687,
+      "anchors_checked": 224,
+      "harmonic_events_checked": 1296,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 16,
+          "notes": 236,
+          "signature": "f3ec11802fd67f8bbacbe0e46881e4162f90f1864f1b56d8a8be5e9c40d8acbf"
+        },
+        {
+          "name": "B",
+          "start_bar": 17,
+          "bars": 16,
+          "notes": 236,
+          "signature": "eb9a93abbe741ac6f005484d1166cf764dacf1040cbd8323c3630eeb6ebf8a88"
+        },
+        {
+          "name": "Avar",
+          "start_bar": 33,
+          "bars": 16,
+          "notes": 240,
+          "signature": "6cf5557d9898a7ac67af47cb3dd9a03e15f5f44e6e778914940bb74faecb141c"
+        },
+        {
+          "name": "C",
+          "start_bar": 49,
+          "bars": 16,
+          "notes": 128,
+          "signature": "6df348da5cf2380326bf37ed9b2131caa3b70d34983b719ef01a2534c48d5de4"
+        },
+        {
+          "name": "Bvar",
+          "start_bar": 65,
+          "bars": 16,
+          "notes": 236,
+          "signature": "8cbd00fdc56c05ab43c30ae56d488b8414aafb28d9991a5204f1effaf58028d6"
+        },
+        {
+          "name": "D",
+          "start_bar": 81,
+          "bars": 16,
+          "notes": 240,
+          "signature": "afb94903ba80905a9d6d9ad5bc2e580f2acf709e59be54ab929631d0d6737152"
+        },
+        {
+          "name": "Return",
+          "start_bar": 97,
+          "bars": 16,
+          "notes": 256,
+          "signature": "29924267fd60a4fb8a624564424a845484ea1afe99011228c1f5bc0fd0dc4ef8"
+        },
+        {
+          "name": "Link",
+          "start_bar": 113,
+          "bars": 8,
+          "notes": 115,
+          "signature": "567f698110433b9649507717404dfb1da614efa7f51f45d7ce52bfa30fae0773"
+        }
+      ],
+      "end_chord": [
+        2,
+        5,
+        9
+      ],
+      "start_chord": [
+        2,
+        7,
+        11
+      ],
+      "loop_last_melody": 77,
+      "loop_first_melody": 67
+    },
+    "culture": "Fuente: tools/historias_ciudades/nombres_regionales.json BAL: Europa costera, tradición ibérica. Guitarras y movimiento costero; no se inventa un país específico.",
+    "status": "corregida para revisión; sin integrar"
+  },
+  {
+    "id": "rovena_tide",
+    "title": "Rovena · Caleta resguardada",
+    "version": 2,
+    "seconds": 246.85718820861678,
+    "file": "game/audio/ampliacion_20261011/music/v2/rovena_tide-v2.ogg",
+    "sha256": "333f92b4607887e5773886b87efc9791908dea763e4828c9d14ac69161f89ce7",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/rovena_tide-v2.flac",
+    "master_sha256": "10801f9d93d4091d4f2b138c89392ee03886fa51883e88bd868b9381ff20fff3",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/rovena_tide-v2.mid",
+    "midi_sha256": "f35c94bbff259ca6a52a4d594f42ecd51a206c8a7db80ae085a9824161e428c0",
+    "gain_db": 34.23,
+    "loudness": {
+      "input_i": "-21.90",
+      "input_tp": "-3.37",
+      "input_lra": "6.20",
+      "input_thresh": "-32.02",
+      "output_i": "-19.90",
+      "output_tp": "-3.50",
+      "output_lra": "6.20",
+      "output_thresh": "-30.02",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.10"
+    },
+    "frames": 10886402,
+    "loop_master": {
+      "seam_delta": 0.00022300705313682556,
+      "natural_delta_p999": 0.03278713300824165,
+      "rms_before": 0.009642346762120724,
+      "rms_after": 0.11315590143203735,
+      "no_gap_samples": true,
+      "boundary_peak": 0.3228984773159027
+    },
+    "loop_ogg": {
+      "seam_delta": 0.0008658235892653465,
+      "natural_delta_p999": 0.03234279528260231,
+      "rms_before": 0.00967862457036972,
+      "rms_after": 0.11287791281938553,
+      "no_gap_samples": true,
+      "boundary_peak": 0.3124539256095886
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 41.142857142857146,
+        "rms_dbfs": -24.7098090370206,
+        "peak": 0.5557272434234619
+      },
+      {
+        "name": "B",
+        "start": 41.142857142857146,
+        "end": 82.28571428571429,
+        "rms_dbfs": -23.823329492993388,
+        "peak": 0.507921040058136
+      },
+      {
+        "name": "Avar",
+        "start": 82.28571428571429,
+        "end": 123.42857142857143,
+        "rms_dbfs": -23.32838238676107,
+        "peak": 0.6781399846076965
+      },
+      {
+        "name": "C",
+        "start": 123.42857142857143,
+        "end": 164.57142857142858,
+        "rms_dbfs": -28.159404275404857,
+        "peak": 0.3523363173007965
+      },
+      {
+        "name": "Bvar",
+        "start": 164.57142857142858,
+        "end": 205.71428571428572,
+        "rms_dbfs": -22.655288259824935,
+        "peak": 0.5885055661201477
+      },
+      {
+        "name": "Link",
+        "start": 205.71428571428572,
+        "end": 246.85714285714286,
+        "rms_dbfs": -25.048688396548954,
+        "peak": 0.4565911591053009
+      }
+    ],
+    "musical_score": {
+      "id": "rovena_tide",
+      "result": "PASS musical de partitura completa",
+      "bars": 96,
+      "seconds": 246.85718400000002,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 138240
+        },
+        {
+          "track": 1,
+          "notes": 215,
+          "first_tick": 0,
+          "end_tick": 138240
+        },
+        {
+          "track": 2,
+          "notes": 528,
+          "first_tick": 0,
+          "end_tick": 138240
+        },
+        {
+          "track": 3,
+          "notes": 56,
+          "first_tick": 28800,
+          "end_tick": 138240
+        },
+        {
+          "track": 4,
+          "notes": 176,
+          "first_tick": 0,
+          "end_tick": 138240
+        },
+        {
+          "track": 5,
+          "notes": 128,
+          "first_tick": 0,
+          "end_tick": 138240
+        },
+        {
+          "track": 6,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 138240
+        }
+      ],
+      "notes": 1103,
+      "anchors_checked": 206,
+      "harmonic_events_checked": 1038,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 16,
+          "notes": 196,
+          "signature": "277f864f6bbe4642b776d675cddb526617d7be1604c738bf771f46485378b7ad"
+        },
+        {
+          "name": "B",
+          "start_bar": 17,
+          "bars": 16,
+          "notes": 196,
+          "signature": "8014dfa45921efea899fc01b948b7a1eb3342cd57ae02938c749a75239ef570f"
+        },
+        {
+          "name": "Avar",
+          "start_bar": 33,
+          "bars": 16,
+          "notes": 200,
+          "signature": "b1d6b3d55ea7eb9218b8aee0ce0b2c6df7ce092bdb191c2ecce3bf0c8fff0463"
+        },
+        {
+          "name": "C",
+          "start_bar": 49,
+          "bars": 16,
+          "notes": 112,
+          "signature": "f43c1ee3fda4ba7efa765ba3d1582884b0fb42afc84df203e474403cdbb94e70"
+        },
+        {
+          "name": "Bvar",
+          "start_bar": 65,
+          "bars": 16,
+          "notes": 196,
+          "signature": "c06f56e84114d15f8a6ac3ad90a2a831c93333e5795f52a5c8272d2197430a2a"
+        },
+        {
+          "name": "Link",
+          "start_bar": 81,
+          "bars": 16,
+          "notes": 203,
+          "signature": "5996ce43385aa201941f9d9d530612988a3e62f352dbbbdb4e388efb049af4ce"
+        }
+      ],
+      "end_chord": [
+        0,
+        4,
+        9
+      ],
+      "start_chord": [
+        2,
+        5,
+        9
+      ],
+      "loop_last_melody": 72,
+      "loop_first_melody": 62
+    },
+    "culture": "Fuente: perfil de nombres ROV=España. Toque de guitarra española y cadencia descendente en B, conservando costa fría y sobriedad. La fuente musical usa el indicio de nombres, sin inventar una provincia.",
+    "status": "corregida para revisión; sin integrar"
+  },
+  {
+    "id": "wyndmere_bay",
+    "title": "Wyndmere · Rumbos abiertos",
+    "version": 2,
+    "seconds": 231.42845804988661,
+    "file": "game/audio/ampliacion_20261011/music/v2/wyndmere_bay-v2.ogg",
+    "sha256": "f55b9c933088ee9bd7380b2ec8adedeb064376030495cb0f490eb9d484aadee2",
+    "master": "docs/audio_ampliacion_20261011/v2/masters/wyndmere_bay-v2.flac",
+    "master_sha256": "5e48d4e62f5d2ac24fd88db6178d9559928f0962b68d6ae2f72926f4150d8c43",
+    "midi": "docs/audio_ampliacion_20261011/v2/midi/wyndmere_bay-v2.mid",
+    "midi_sha256": "b5eaeb28708e739b255dfdf05642b2d8cb7ff4427be53cf9bd63ae20d9207969",
+    "gain_db": 29.909999999999997,
+    "loudness": {
+      "input_i": "-19.97",
+      "input_tp": "-7.24",
+      "input_lra": "3.70",
+      "input_thresh": "-30.05",
+      "output_i": "-19.79",
+      "output_tp": "-7.05",
+      "output_lra": "3.60",
+      "output_thresh": "-29.87",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.21"
+    },
+    "frames": 10205995,
+    "loop_master": {
+      "seam_delta": 0.0010690437629818916,
+      "natural_delta_p999": 0.011048665270209312,
+      "rms_before": 0.012570863589644432,
+      "rms_after": 0.034302935004234314,
+      "no_gap_samples": true,
+      "boundary_peak": 0.12699954211711884
+    },
+    "loop_ogg": {
+      "seam_delta": 0.0010938672348856926,
+      "natural_delta_p999": 0.010995178483426571,
+      "rms_before": 0.012533983215689659,
+      "rms_after": 0.034362804144620895,
+      "no_gap_samples": true,
+      "boundary_peak": 0.12738388776779175
+    },
+    "sections_audio": [
+      {
+        "name": "A",
+        "start": 0.0,
+        "end": 25.714285714285715,
+        "rms_dbfs": -23.948055190275063,
+        "peak": 0.37494128942489624
+      },
+      {
+        "name": "B",
+        "start": 25.714285714285715,
+        "end": 51.42857142857143,
+        "rms_dbfs": -23.24649284141004,
+        "peak": 0.3565131425857544
+      },
+      {
+        "name": "Avar",
+        "start": 51.42857142857143,
+        "end": 77.14285714285714,
+        "rms_dbfs": -22.304589477169845,
+        "peak": 0.42913496494293213
+      },
+      {
+        "name": "C",
+        "start": 77.14285714285714,
+        "end": 102.85714285714286,
+        "rms_dbfs": -27.05408708967787,
+        "peak": 0.3019295334815979
+      },
+      {
+        "name": "Bvar",
+        "start": 102.85714285714286,
+        "end": 128.57142857142858,
+        "rms_dbfs": -22.022089744771904,
+        "peak": 0.4208548665046692
+      },
+      {
+        "name": "D",
+        "start": 128.57142857142858,
+        "end": 154.28571428571428,
+        "rms_dbfs": -24.04574491507622,
+        "peak": 0.3897692859172821
+      },
+      {
+        "name": "Solo",
+        "start": 154.28571428571428,
+        "end": 180.0,
+        "rms_dbfs": -22.161877814262144,
+        "peak": 0.4185994267463684
+      },
+      {
+        "name": "Return",
+        "start": 180.0,
+        "end": 205.71428571428572,
+        "rms_dbfs": -22.572384120535407,
+        "peak": 0.43405741453170776
+      },
+      {
+        "name": "Link",
+        "start": 205.71428571428572,
+        "end": 231.42857142857142,
+        "rms_dbfs": -23.645473937961434,
+        "peak": 0.38601794838905334
+      }
+    ],
+    "musical_score": {
+      "id": "wyndmere_bay",
+      "result": "PASS musical de partitura completa",
+      "bars": 144,
+      "seconds": 231.428448,
+      "tracks": [
+        {
+          "track": 0,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 207360
+        },
+        {
+          "track": 1,
+          "notes": 345,
+          "first_tick": 0,
+          "end_tick": 207360
+        },
+        {
+          "track": 2,
+          "notes": 816,
+          "first_tick": 0,
+          "end_tick": 207360
+        },
+        {
+          "track": 3,
+          "notes": 90,
+          "first_tick": 28800,
+          "end_tick": 207360
+        },
+        {
+          "track": 4,
+          "notes": 272,
+          "first_tick": 0,
+          "end_tick": 207360
+        },
+        {
+          "track": 5,
+          "notes": 192,
+          "first_tick": 0,
+          "end_tick": 207360
+        },
+        {
+          "track": 6,
+          "notes": 0,
+          "first_tick": null,
+          "end_tick": 207360
+        }
+      ],
+      "notes": 1715,
+      "anchors_checked": 334,
+      "harmonic_events_checked": 1614,
+      "off_grid_notes": 0,
+      "section_counts": [
+        {
+          "name": "A",
+          "start_bar": 1,
+          "bars": 16,
+          "notes": 196,
+          "signature": "4d413fcd454212572512f810c2c38917e4cd85288707aeb5b10baae81f6802a0"
+        },
+        {
+          "name": "B",
+          "start_bar": 17,
+          "bars": 16,
+          "notes": 196,
+          "signature": "659dc7df96a613a4511015c4f55525c4f8fcfaeee7430e361242eb4c2bd394be"
+        },
+        {
+          "name": "Avar",
+          "start_bar": 33,
+          "bars": 16,
+          "notes": 200,
+          "signature": "4daaf96e95a9db351e2ad9fe6eb1a22eca51b6093322e40856fcf319255eda8c"
+        },
+        {
+          "name": "C",
+          "start_bar": 49,
+          "bars": 16,
+          "notes": 112,
+          "signature": "7a1830f3e2cf80481672da1deb43a84b400e6d307c66178be8d4eb5aea8d7b1f"
+        },
+        {
+          "name": "Bvar",
+          "start_bar": 65,
+          "bars": 16,
+          "notes": 196,
+          "signature": "442601320fee9a40573dbf96fd5d7dd8975ab7b2036032096bcd6a48995f950b"
+        },
+        {
+          "name": "D",
+          "start_bar": 81,
+          "bars": 16,
+          "notes": 200,
+          "signature": "38194727ab5f9d583fffffd309c8d6b39536201a0764978ed58d3e71258af7a7"
+        },
+        {
+          "name": "Solo",
+          "start_bar": 97,
+          "bars": 16,
+          "notes": 196,
+          "signature": "e100dc7ac647888403cf185dd9bdeeb721139cafcdcf8026a8da6bb2b89cb9e1"
+        },
+        {
+          "name": "Return",
+          "start_bar": 113,
+          "bars": 16,
+          "notes": 216,
+          "signature": "383c854ac8240f9d9b21115a6e15fa021fe86dec8e8ab4fc92a4758daabd664a"
+        },
+        {
+          "name": "Link",
+          "start_bar": 129,
+          "bars": 16,
+          "notes": 203,
+          "signature": "660bf94e688a20a1ca92a3b8152b89b752a2b856499b7667afe669c8a2e8cced"
+        }
+      ],
+      "end_chord": [
+        4,
+        7,
+        11
+      ],
+      "start_chord": [
+        0,
+        4,
+        9
+      ],
+      "loop_last_melody": 79,
+      "loop_first_melody": 69
+    },
+    "culture": "Fuente: perfil de nombres WYN=Francia. Toque de musette/acordeón y vals 3/4 ágil, sin citar melodías ajenas ni atribuir una ciudad francesa concreta.",
+    "status": "corregida para revisión; sin integrar"
+  }
+]

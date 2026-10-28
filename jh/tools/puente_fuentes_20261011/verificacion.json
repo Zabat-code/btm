@@ -1,0 +1,8 @@
+{
+  "estado": "PASS_LOCAL",
+  "documentos": 6,
+  "consulta_banderas_segundos": 0.0032,
+  "consulta_audio_segundos": 0.0037,
+  "conexion_automatica_chatgpt": false,
+  "extension_usada": false
+}

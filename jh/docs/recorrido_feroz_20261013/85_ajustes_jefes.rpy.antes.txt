@@ -1,0 +1,19 @@
+# Ajustes autorizados por Gerardo: Gorrak II y escoltas de Destigio.
+# Probabilidad por impacto dañino, físico o mágico. Crítico: daño x1.5.
+init 980 python:
+    _jefes_dano_magico_base = dano_magico
+    def dano_magico(actor, objetivo, poder, elemento=None, no_elemental=False):
+        dano, absorbido = _jefes_dano_magico_base(actor, objetivo, poder, elemento, no_elemental)
+        reduccion = getattr(objetivo, "reduccion_magica_jefes", 0.0)
+        if dano > 0 and reduccion:
+            dano = max(1, int(dano * (1.0 - reduccion)))
+        return dano, absorbido
+
+    _jefes_recibir_dano_base = Combatiente.recibir_dano
+    def jefes_recibir_dano(self, dano, atacante=None):
+        probabilidad = getattr(atacante, "prob_critico_jefes", 0.0)
+        if dano > 0 and probabilidad and renpy.random.random() < probabilidad:
+            dano = max(1, int(dano * 1.5))
+            self.impacto_critico = True
+        return _jefes_recibir_dano_base(self, dano, atacante)
+    Combatiente.recibir_dano = jefes_recibir_dano

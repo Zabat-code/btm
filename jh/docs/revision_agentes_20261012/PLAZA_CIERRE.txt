@@ -1,0 +1,6 @@
+COMPROBACIÓN FINAL DE PLAZA · 12 OCTUBRE 2026
+
+PASS: restauración/topología de 18 nodos, guardada/carga, horarios y accesos, día30, cuatro diálogos reales de soldado/guardia/Ruk, salida de conversaciones, render de Plaza y Avenida separados. Copia aislada con fuentes de JH actuales.
+El arnés anterior perdía su controlador al abrir el menú: config.menu_clear_layers limpia screens. Se añadió el clic de Despedirse dentro de choice exclusivamente en la copia de QA. Código del juego sin cambios.
+Esta comprobación cierra la cobertura parcial de Plaza documentada antes en S139. Resultado agregado final: veinte suites de regresión y lint PASS. Los intentos previos y sus fallos se conservan.
+Evidencia: qa/plaza_menu_verificado/resultado.json, capturas, QA_PLAZA_RESULTADOS.json y RESULTADO_FINAL.json.

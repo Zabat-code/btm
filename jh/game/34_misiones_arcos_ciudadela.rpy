@@ -65,6 +65,36 @@ label dialogo_wren:
                 wren "No necesitaba promesas. Necesitaba a alguien que fuera conmigo y volviera."
             "¿Por qué guardas los objetos raros?":
                 wren "Porque sé distinguir un ingrediente de una piedra bonita. Los ingredientes raros del botín van a mi bolsa. Tus documentos, armas de misión y recompensas de encargos siguen siendo tuyos."
+            "¿Cuánto descansas?" if not flags.get("wren_descanso", False):
+                $ flags["wren_descanso"] = True
+                wren "¿Descansar? Eso es lo que hago entre contratos."
+                "Wren guarda sus herramientas. No las ordena bien."
+                wren "No estoy cansada. Estoy... eficientemente agotada."
+                p "¿Eso es una metáfora?"
+                wren "Es una diagnosis. Puedo curar la herida; el agotamiento crónico no tiene cura conocida."
+                "Dice el chiste sin sonrisa. O quizá con media sonrisa."
+                wren "Si te preocupa, hazme un favor: no me des más trabajo del que ya tengo. Esa es la única ayuda que acepto."
+                $ modificar_afinidad("wren", 3)
+            "¿Qué no soportas?" if not flags.get("wren_no_soportas", False):
+                $ flags["wren_no_soportas"] = True
+                wren "¿Qué no soporto? La gente que no se deja curar."
+                wren "Llevo años poniendo vendas en quienes no vuelven al siguiente día porque decidieron que el dolor era más importante que la vida."
+                p "¿Y eso te enoja?"
+                wren "No me enoja. Me cansa."
+                "Se limpia las manos con un paño."
+                wren "Puedo curar la herida. La estupidez no tiene cura. Y la estupidez repetida... tampoco."
+                wren "Si vas a hacer algo estúpido, al menos ten la decencia de decírmelo antes. Para saber dónde poner la venda."
+                $ modificar_afinidad("wren", 3)
+            "¿Por qué te hiciste curandera?" if not flags.get("wren_curandera_motivo", False):
+                $ flags["wren_curandera_motivo"] = True
+                wren "Porque alguien tenía que hacerlo."
+                "No da más detalles. Wren no explica sus cicatrices."
+                wren "Mis padres murieron. Yo sobreviví. Y decidí que la próxima vez, yo pondría la venda."
+                p "¿La próxima vez?"
+                wren "No te preocupes. No estoy pensando en 'la próxima vez'. Estoy pensando en ahora."
+                "Pero mira la bolsa de medicinas cuando dice eso. Y la bolsa está llena."
+                wren "Ralf necesita tratamiento. El grupo necesita curación. Y yo necesito que ambos mejoren. En ese orden."
+                $ modificar_afinidad("wren", 4)
             "Luego hablamos":
                 pass
         return

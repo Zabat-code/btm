@@ -1,0 +1,1359 @@
+{
+  "sable": {
+    "base": "images/sprites/sable_capas/base.png",
+    "rect": [
+      370,
+      100,
+      160,
+      180
+    ],
+    "gestos": {
+      "feliz": {
+        "fuente": "images/sprites/sable_capas/fuentes/feliz.png",
+        "desplazamiento": [
+          1,
+          -1
+        ],
+        "color_rgb": [
+          0.007843,
+          0.003922,
+          0.003922
+        ],
+        "correlacion_nariz": 0.8189,
+        "color_gain": [
+          1.00813,
+          1.005814,
+          1.007246
+        ]
+      },
+      "triste": {
+        "fuente": "images/sprites/sable_capas/fuentes/triste.png",
+        "desplazamiento": [
+          1,
+          0
+        ],
+        "color_rgb": [
+          -0.011765,
+          0.031373,
+          0.043137
+        ],
+        "correlacion_nariz": 0.9207,
+        "color_gain": [
+          0.988048,
+          1.048485,
+          1.085938
+        ]
+      },
+      "enojado": {
+        "fuente": "images/sprites/sable_capas/fuentes/enojado.png",
+        "desplazamiento": [
+          1,
+          0
+        ],
+        "color_rgb": [
+          0.135294,
+          0.098039,
+          0.070588
+        ],
+        "correlacion_nariz": 0.8428,
+        "color_gain": [
+          1.161593,
+          1.168919,
+          1.14876
+        ]
+      },
+      "sorprendido": {
+        "fuente": "images/sprites/sable_capas/fuentes/sorprendido.png",
+        "desplazamiento": [
+          0,
+          -2
+        ],
+        "color_rgb": [
+          0.07451,
+          0.058824,
+          0.031373
+        ],
+        "correlacion_nariz": 0.8585,
+        "color_gain": [
+          1.082969,
+          1.094937,
+          1.061069
+        ]
+      }
+    },
+    "areas": [
+      [
+        422,
+        185,
+        27,
+        19,
+        -20
+      ],
+      [
+        478,
+        162,
+        29,
+        21,
+        -20
+      ],
+      [
+        415,
+        166,
+        22,
+        7,
+        -20
+      ],
+      [
+        471,
+        145,
+        24,
+        8,
+        -20
+      ],
+      [
+        466,
+        221,
+        28,
+        15,
+        -18
+      ]
+    ],
+    "mascara": "images/sprites/sable_capas/mascara.svg",
+    "contorno_piel": [
+      [
+        400,
+        180
+      ],
+      [
+        415,
+        172
+      ],
+      [
+        437,
+        180
+      ],
+      [
+        450,
+        185
+      ],
+      [
+        442,
+        172
+      ],
+      [
+        431,
+        160
+      ],
+      [
+        427,
+        144
+      ],
+      [
+        440,
+        133
+      ],
+      [
+        455,
+        146
+      ],
+      [
+        469,
+        139
+      ],
+      [
+        492,
+        138
+      ],
+      [
+        511,
+        166
+      ],
+      [
+        510,
+        190
+      ],
+      [
+        488,
+        219
+      ],
+      [
+        467,
+        242
+      ],
+      [
+        440,
+        227
+      ],
+      [
+        417,
+        208
+      ],
+      [
+        400,
+        196
+      ]
+    ]
+  },
+  "theron": {
+    "base": "images/sprites/theron_capas/base.png",
+    "rect": [
+      460,
+      95,
+      160,
+      180
+    ],
+    "gestos": {
+      "feliz": {
+        "fuente": "images/sprites/theron_capas/fuentes/feliz.png",
+        "desplazamiento": [
+          3,
+          -12
+        ],
+        "color_rgb": [
+          -0.047059,
+          -0.047059,
+          -0.033333
+        ],
+        "correlacion_nariz": 0.7587,
+        "color_gain": [
+          0.951417,
+          0.943128,
+          0.954787
+        ]
+      },
+      "triste": {
+        "fuente": "images/sprites/theron_capas/fuentes/triste.png",
+        "desplazamiento": [
+          3,
+          -5
+        ],
+        "color_rgb": [
+          -0.035294,
+          -0.019608,
+          -0.005882
+        ],
+        "correlacion_nariz": 0.7881,
+        "color_gain": [
+          0.963115,
+          0.97549,
+          0.991713
+        ]
+      },
+      "enojado": {
+        "fuente": "images/sprites/theron_capas/fuentes/enojado.png",
+        "desplazamiento": [
+          -2,
+          -12
+        ],
+        "color_rgb": [
+          -0.062745,
+          -0.047059,
+          -0.033333
+        ],
+        "correlacion_nariz": 0.7146,
+        "color_gain": [
+          0.936255,
+          0.943128,
+          0.954787
+        ]
+      },
+      "sorprendido": {
+        "fuente": "images/sprites/theron_capas/fuentes/sorprendido.png",
+        "desplazamiento": [
+          0,
+          -2
+        ],
+        "color_rgb": [
+          -0.043137,
+          -0.047059,
+          -0.045098
+        ],
+        "correlacion_nariz": 0.7756,
+        "color_gain": [
+          0.955285,
+          0.943128,
+          0.939791
+        ]
+      }
+    },
+    "areas": [
+      [
+        514,
+        149,
+        27,
+        18,
+        16
+      ],
+      [
+        570,
+        165,
+        25,
+        20,
+        16
+      ],
+      [
+        516,
+        133,
+        24,
+        8,
+        16
+      ],
+      [
+        574,
+        148,
+        22,
+        8,
+        16
+      ],
+      [
+        533,
+        200,
+        28,
+        15,
+        12
+      ]
+    ],
+    "mascara": "images/sprites/theron_capas/mascara.svg",
+    "contorno_piel": [
+      [
+        490,
+        136
+      ],
+      [
+        514,
+        133
+      ],
+      [
+        531,
+        143
+      ],
+      [
+        538,
+        153
+      ],
+      [
+        551,
+        159
+      ],
+      [
+        554,
+        145
+      ],
+      [
+        570,
+        132
+      ],
+      [
+        586,
+        142
+      ],
+      [
+        590,
+        159
+      ],
+      [
+        579,
+        182
+      ],
+      [
+        560,
+        205
+      ],
+      [
+        541,
+        221
+      ],
+      [
+        517,
+        207
+      ],
+      [
+        492,
+        184
+      ],
+      [
+        484,
+        157
+      ]
+    ]
+  },
+  "wren": {
+    "base": "images/sprites/wren_capas/base.png",
+    "rect": [
+      405,
+      95,
+      160,
+      180
+    ],
+    "gestos": {
+      "feliz": {
+        "fuente": "images/sprites/wren_capas/fuentes/feliz.png",
+        "desplazamiento": [
+          -1,
+          0
+        ],
+        "color_rgb": [
+          0.003922,
+          0.0,
+          0.0
+        ],
+        "correlacion_nariz": 0.9013,
+        "color_gain": [
+          1.003984,
+          1.0,
+          1.0
+        ]
+      },
+      "triste": {
+        "fuente": "images/sprites/wren_capas/fuentes/triste.png",
+        "desplazamiento": [
+          5,
+          7
+        ],
+        "color_rgb": [
+          0.035294,
+          0.011765,
+          -0.007843
+        ],
+        "correlacion_nariz": 0.8294,
+        "color_gain": [
+          1.037037,
+          1.015957,
+          0.987578
+        ]
+      },
+      "enojado": {
+        "fuente": "images/sprites/wren_capas/fuentes/enojado.png",
+        "desplazamiento": [
+          0,
+          -2
+        ],
+        "color_rgb": [
+          0.05098,
+          0.035294,
+          0.023529
+        ],
+        "correlacion_nariz": 0.8515,
+        "color_gain": [
+          1.054393,
+          1.049451,
+          1.039216
+        ]
+      },
+      "sorprendido": {
+        "fuente": "images/sprites/wren_capas/fuentes/sorprendido.png",
+        "desplazamiento": [
+          3,
+          -4
+        ],
+        "color_rgb": [
+          -0.001961,
+          -0.011765,
+          -0.027451
+        ],
+        "correlacion_nariz": 0.8994,
+        "color_gain": [
+          0.99802,
+          0.984536,
+          0.957831
+        ]
+      }
+    },
+    "areas": [
+      [
+        450,
+        165,
+        26,
+        21,
+        -23
+      ],
+      [
+        514,
+        137,
+        28,
+        23,
+        -23
+      ],
+      [
+        448,
+        146,
+        23,
+        8,
+        -23
+      ],
+      [
+        509,
+        117,
+        23,
+        8,
+        -23
+      ],
+      [
+        490,
+        197,
+        26,
+        16,
+        -23
+      ]
+    ],
+    "mascara": "images/sprites/wren_capas/mascara.svg",
+    "contorno_piel": [
+      [
+        432,
+        160
+      ],
+      [
+        453,
+        153
+      ],
+      [
+        466,
+        160
+      ],
+      [
+        480,
+        165
+      ],
+      [
+        471,
+        156
+      ],
+      [
+        463,
+        145
+      ],
+      [
+        461,
+        135
+      ],
+      [
+        472,
+        140
+      ],
+      [
+        487,
+        144
+      ],
+      [
+        480,
+        129
+      ],
+      [
+        480,
+        116
+      ],
+      [
+        493,
+        120
+      ],
+      [
+        510,
+        110
+      ],
+      [
+        534,
+        115
+      ],
+      [
+        545,
+        140
+      ],
+      [
+        541,
+        162
+      ],
+      [
+        527,
+        185
+      ],
+      [
+        510,
+        208
+      ],
+      [
+        487,
+        218
+      ],
+      [
+        466,
+        202
+      ],
+      [
+        444,
+        186
+      ],
+      [
+        430,
+        174
+      ]
+    ]
+  },
+  "elyra": {
+    "base": "images/sprites/elyra_capas/base.png",
+    "rect": [
+      475,
+      95,
+      160,
+      180
+    ],
+    "gestos": {
+      "feliz": {
+        "fuente": "images/sprites/elyra_capas/fuentes/feliz.png",
+        "desplazamiento": [
+          0,
+          0
+        ],
+        "color_rgb": [
+          -0.035294,
+          -0.023529,
+          -0.019608
+        ],
+        "correlacion_nariz": 0.885,
+        "color_gain": [
+          0.964427,
+          0.971698,
+          0.974093
+        ]
+      },
+      "triste": {
+        "fuente": "images/sprites/elyra_capas/fuentes/triste.png",
+        "desplazamiento": [
+          1,
+          -9
+        ],
+        "color_rgb": [
+          -0.019608,
+          -0.015686,
+          -0.015686
+        ],
+        "correlacion_nariz": 0.8301,
+        "color_gain": [
+          0.97992,
+          0.980952,
+          0.979167
+        ]
+      },
+      "enojado": {
+        "fuente": "images/sprites/elyra_capas/fuentes/enojado.png",
+        "desplazamiento": [
+          -1,
+          1
+        ],
+        "color_rgb": [
+          -0.035294,
+          -0.031373,
+          -0.031373
+        ],
+        "correlacion_nariz": 0.8492,
+        "color_gain": [
+          0.964427,
+          0.962617,
+          0.959184
+        ]
+      },
+      "sorprendido": {
+        "fuente": "images/sprites/elyra_capas/fuentes/sorprendido.png",
+        "desplazamiento": [
+          1,
+          -15
+        ],
+        "color_rgb": [
+          -0.035294,
+          -0.05098,
+          -0.043137
+        ],
+        "correlacion_nariz": 0.9143,
+        "color_gain": [
+          0.964427,
+          0.940639,
+          0.944724
+        ]
+      }
+    },
+    "areas": [
+      [
+        523,
+        145,
+        28,
+        21,
+        14
+      ],
+      [
+        591,
+        166,
+        27,
+        24,
+        14
+      ],
+      [
+        524,
+        127,
+        23,
+        8,
+        14
+      ],
+      [
+        590,
+        145,
+        22,
+        8,
+        14
+      ],
+      [
+        552,
+        198,
+        27,
+        16,
+        12
+      ]
+    ],
+    "mascara": "images/sprites/elyra_capas/mascara.svg",
+    "contorno_piel": [
+      [
+        503,
+        134
+      ],
+      [
+        532,
+        126
+      ],
+      [
+        544,
+        126
+      ],
+      [
+        559,
+        135
+      ],
+      [
+        572,
+        128
+      ],
+      [
+        580,
+        111
+      ],
+      [
+        587,
+        114
+      ],
+      [
+        590,
+        134
+      ],
+      [
+        609,
+        154
+      ],
+      [
+        621,
+        167
+      ],
+      [
+        609,
+        198
+      ],
+      [
+        590,
+        218
+      ],
+      [
+        551,
+        229
+      ],
+      [
+        520,
+        213
+      ],
+      [
+        500,
+        192
+      ],
+      [
+        495,
+        161
+      ]
+    ]
+  },
+  "bram": {
+    "base": "images/sprites/bram_capas/base.png",
+    "rect": [
+      405,
+      60,
+      160,
+      180
+    ],
+    "gestos": {
+      "feliz": {
+        "fuente": "images/sprites/bram_capas/fuentes/feliz.png",
+        "desplazamiento": [
+          -1,
+          -1
+        ],
+        "color_rgb": [
+          -0.121569,
+          -0.054902,
+          -0.003922
+        ],
+        "correlacion_nariz": 0.9046,
+        "color_gain": [
+          0.868644,
+          0.918605,
+          0.992537
+        ]
+      },
+      "triste": {
+        "fuente": "images/sprites/bram_capas/fuentes/triste.png",
+        "desplazamiento": [
+          -1,
+          2
+        ],
+        "color_rgb": [
+          -0.080392,
+          -0.027451,
+          0.003922
+        ],
+        "correlacion_nariz": 0.907,
+        "color_gain": [
+          0.909091,
+          0.957576,
+          1.007576
+        ]
+      },
+      "enojado": {
+        "fuente": "images/sprites/bram_capas/fuentes/enojado.png",
+        "desplazamiento": [
+          0,
+          0
+        ],
+        "color_rgb": [
+          -0.098039,
+          -0.066667,
+          -0.043137
+        ],
+        "correlacion_nariz": 0.9654,
+        "color_gain": [
+          0.891304,
+          0.902857,
+          0.923611
+        ]
+      },
+      "sorprendido": {
+        "fuente": "images/sprites/bram_capas/fuentes/sorprendido.png",
+        "desplazamiento": [
+          0,
+          -3
+        ],
+        "color_rgb": [
+          -0.090196,
+          -0.039216,
+          -0.003922
+        ],
+        "correlacion_nariz": 0.911,
+        "color_gain": [
+          0.899123,
+          0.940476,
+          0.992537
+        ]
+      }
+    },
+    "areas": [
+      [
+        448,
+        117,
+        24,
+        17,
+        -12
+      ],
+      [
+        498,
+        106,
+        25,
+        18,
+        -12
+      ],
+      [
+        445,
+        99,
+        25,
+        9,
+        -12
+      ],
+      [
+        497,
+        85,
+        26,
+        9,
+        -12
+      ],
+      [
+        476,
+        157,
+        27,
+        18,
+        -4
+      ]
+    ],
+    "mascara": "images/sprites/bram_capas/mascara.svg",
+    "contorno_piel": [
+      [
+        430,
+        108
+      ],
+      [
+        435,
+        91
+      ],
+      [
+        449,
+        93
+      ],
+      [
+        462,
+        94
+      ],
+      [
+        472,
+        91
+      ],
+      [
+        474,
+        81
+      ],
+      [
+        484,
+        78
+      ],
+      [
+        509,
+        86
+      ],
+      [
+        525,
+        93
+      ],
+      [
+        529,
+        112
+      ],
+      [
+        523,
+        143
+      ],
+      [
+        509,
+        163
+      ],
+      [
+        480,
+        190
+      ],
+      [
+        457,
+        174
+      ],
+      [
+        438,
+        152
+      ],
+      [
+        427,
+        129
+      ]
+    ]
+  },
+  "dorian": {
+    "base": "images/sprites/dorian_capas/base.png",
+    "rect": [
+      380,
+      90,
+      160,
+      180
+    ],
+    "gestos": {
+      "feliz": {
+        "fuente": "images/sprites/dorian_capas/fuentes/feliz.png",
+        "desplazamiento": [
+          1,
+          0
+        ],
+        "color_rgb": [
+          -0.098039,
+          -0.058824,
+          -0.027451
+        ],
+        "correlacion_nariz": 0.8664,
+        "color_gain": [
+          0.894068,
+          0.909639,
+          0.944444
+        ]
+      },
+      "triste": {
+        "fuente": "images/sprites/dorian_capas/fuentes/triste.png",
+        "desplazamiento": [
+          1,
+          0
+        ],
+        "color_rgb": [
+          -0.101961,
+          -0.066667,
+          -0.035294
+        ],
+        "correlacion_nariz": 0.9074,
+        "color_gain": [
+          0.890295,
+          0.89881,
+          0.929688
+        ]
+      },
+      "enojado": {
+        "fuente": "images/sprites/dorian_capas/fuentes/enojado.png",
+        "desplazamiento": [
+          1,
+          0
+        ],
+        "color_rgb": [
+          -0.086275,
+          -0.058824,
+          -0.023529
+        ],
+        "correlacion_nariz": 0.9065,
+        "color_gain": [
+          0.905579,
+          0.909639,
+          0.952
+        ]
+      },
+      "sorprendido": {
+        "fuente": "images/sprites/dorian_capas/fuentes/sorprendido.png",
+        "desplazamiento": [
+          1,
+          -1
+        ],
+        "color_rgb": [
+          -0.123529,
+          -0.101961,
+          -0.084314
+        ],
+        "correlacion_nariz": 0.8754,
+        "color_gain": [
+          0.870103,
+          0.853107,
+          0.846975
+        ]
+      }
+    },
+    "areas": [
+      [
+        431,
+        144,
+        25,
+        18,
+        -12
+      ],
+      [
+        481,
+        128,
+        29,
+        20,
+        -12
+      ],
+      [
+        428,
+        130,
+        23,
+        8,
+        -12
+      ],
+      [
+        482,
+        113,
+        28,
+        8,
+        -12
+      ],
+      [
+        463,
+        184,
+        30,
+        15,
+        -8
+      ]
+    ],
+    "mascara": "images/sprites/dorian_capas/mascara.svg",
+    "contorno_piel": [
+      [
+        405,
+        144
+      ],
+      [
+        423,
+        134
+      ],
+      [
+        437,
+        141
+      ],
+      [
+        447,
+        145
+      ],
+      [
+        439,
+        131
+      ],
+      [
+        437,
+        118
+      ],
+      [
+        447,
+        126
+      ],
+      [
+        458,
+        131
+      ],
+      [
+        464,
+        122
+      ],
+      [
+        472,
+        113
+      ],
+      [
+        490,
+        105
+      ],
+      [
+        509,
+        118
+      ],
+      [
+        515,
+        140
+      ],
+      [
+        508,
+        164
+      ],
+      [
+        488,
+        190
+      ],
+      [
+        461,
+        216
+      ],
+      [
+        439,
+        203
+      ],
+      [
+        420,
+        183
+      ],
+      [
+        408,
+        163
+      ]
+    ]
+  },
+  "mira": {
+    "base": "images/sprites/mira_capas/base.png",
+    "rect": [
+      465,
+      135,
+      160,
+      180
+    ],
+    "gestos": {
+      "feliz": {
+        "fuente": "images/sprites/mira_capas/fuentes/feliz.png",
+        "desplazamiento": [
+          3,
+          -45
+        ],
+        "color_rgb": [
+          -0.033333,
+          -0.039216,
+          -0.035294
+        ],
+        "correlacion_nariz": 0.8303,
+        "color_gain": [
+          0.966469,
+          0.954128,
+          0.954774
+        ]
+      },
+      "triste": {
+        "fuente": "images/sprites/mira_capas/fuentes/triste.png",
+        "desplazamiento": [
+          3,
+          -25
+        ],
+        "color_rgb": [
+          -0.031373,
+          -0.039216,
+          -0.035294
+        ],
+        "correlacion_nariz": 0.7497,
+        "color_gain": [
+          0.968379,
+          0.954128,
+          0.954774
+        ]
+      },
+      "enojado": {
+        "fuente": "images/sprites/mira_capas/fuentes/enojado.png",
+        "desplazamiento": [
+          2,
+          -14
+        ],
+        "color_rgb": [
+          -0.035294,
+          -0.05098,
+          -0.05098
+        ],
+        "correlacion_nariz": 0.7818,
+        "color_gain": [
+          0.964567,
+          0.941176,
+          0.935961
+        ]
+      },
+      "sorprendido": {
+        "fuente": "images/sprites/mira_capas/fuentes/sorprendido.png",
+        "desplazamiento": [
+          3,
+          -22
+        ],
+        "color_rgb": [
+          -0.035294,
+          -0.039216,
+          -0.039216
+        ],
+        "correlacion_nariz": 0.77,
+        "color_gain": [
+          0.964567,
+          0.954128,
+          0.95
+        ]
+      }
+    },
+    "areas": [
+      [
+        511,
+        185,
+        28,
+        22,
+        10
+      ],
+      [
+        579,
+        198,
+        28,
+        25,
+        10
+      ],
+      [
+        514,
+        168,
+        23,
+        8,
+        8
+      ],
+      [
+        581,
+        179,
+        22,
+        8,
+        8
+      ],
+      [
+        539,
+        233,
+        26,
+        16,
+        8
+      ]
+    ],
+    "mascara": "images/sprites/mira_capas/mascara.svg",
+    "contorno_piel": [
+      [
+        490,
+        176
+      ],
+      [
+        514,
+        172
+      ],
+      [
+        529,
+        169
+      ],
+      [
+        540,
+        172
+      ],
+      [
+        550,
+        164
+      ],
+      [
+        567,
+        152
+      ],
+      [
+        576,
+        164
+      ],
+      [
+        590,
+        178
+      ],
+      [
+        600,
+        187
+      ],
+      [
+        601,
+        199
+      ],
+      [
+        596,
+        217
+      ],
+      [
+        587,
+        234
+      ],
+      [
+        563,
+        254
+      ],
+      [
+        539,
+        263
+      ],
+      [
+        517,
+        253
+      ],
+      [
+        494,
+        230
+      ],
+      [
+        483,
+        207
+      ],
+      [
+        482,
+        187
+      ]
+    ]
+  }
+}

@@ -1,0 +1,2382 @@
+[
+  {
+    "id": "vico_ballenar",
+    "nombre": "Baltasar",
+    "nodo": "bal_senales",
+    "oficio": "cuidador de señales portuarias. Humano joven, pañuelo amarillo, manos manchadas de pintura",
+    "ciudad": "BAL",
+    "frases": [
+      "Si dos faroles dicen cosas distintas, no elijas el más bonito",
+      "Hoy quiero que los barcos no confundan la entrada."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Describe posiciones y colores, humor rápido cuando se equivoca",
+    "fuente": "personajes/vico_ballenar.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "leda_ballenar",
+    "nombre": "Jacinta",
+    "nodo": "muelle_ballenar",
+    "oficio": "carpintera que organiza reparaciones del muelle. Humana adulta, mangas recogidas, lápiz detrás de oreja y botas gastadas",
+    "ciudad": "BAL",
+    "frases": [
+      "El mar no te firma la prórroga. Nosotros sí podemos",
+      "Hoy quiero dejar de rehacer arreglos urgentes cada semana."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Cuenta medidas antes de opinar; se ríe cuando una solución no necesita martillo",
+    "fuente": "personajes/leda_ballenar.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "amaro_ballenar",
+    "nombre": "Cipriano",
+    "nodo": "bal_boticaria",
+    "oficio": "ayudante de dispensario que quedó a cargo tras secuestros. Humano mayor, delantal limpio remendado y caja de fichas",
+    "ciudad": "BAL",
+    "frases": [
+      "Puedo ordenar la fila. Eso no me convierte en médico",
+      "Hoy quiero mantener atención hasta que vuelvan sanadores."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Cuidadoso al nombrar pacientes; evita prometer lo que desconoce",
+    "fuente": "personajes/amaro_ballenar.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "tessa_ballenar",
+    "nombre": "Violante",
+    "nodo": "mercado_ballenar",
+    "oficio": "tasadora de pescado y representante de pequeños vendedores. Humana adulta, chal azul y tablero de cuentas",
+    "ciudad": "BAL",
+    "frases": [
+      "No necesito que el pez sea grande. Necesito que la balanza no mienta",
+      "Hoy quiero evitar que las pérdidas siempre recaigan en quienes venden menos."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Negocia sin elevar voz; repite el dato exacto que el otro omite",
+    "fuente": "personajes/tessa_ballenar.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "maura_rovena",
+    "nombre": "Elvira",
+    "nodo": "rov_herreria",
+    "oficio": "alfarera que hace recipientes médicos y domésticos. Enana adulta, cabello oscuro, mandil de arcilla y lentes simples",
+    "ciudad": "ROV",
+    "frases": [
+      "Una taza rajada también puede servir. No para guardar esa medicina",
+      "Hoy quiero vender piezas duraderas sin ser vista como fábrica de urgencias."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Habla con ejemplos de peso y grietas, sin tecnicismos mágicos",
+    "fuente": "personajes/maura_rovena.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "gisel_rovena",
+    "nombre": "Guiomar",
+    "nodo": "rov_registro",
+    "oficio": "administradora de turnos de atención. Humana adulta, chal gris, fichas y bolso de llaves",
+    "ciudad": "ROV",
+    "frases": [
+      "Si todos dicen que pueden, nadie descansa. Necesito horarios",
+      "Hoy quiero abrir el puesto de cuidado sin que nadie haga doble turno permanente."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Seca con números, amable al pedir nombres",
+    "fuente": "personajes/gisel_rovena.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "rema_rovena",
+    "nombre": "Marisol",
+    "nodo": "rov_tejidos",
+    "oficio": "vendedora de tejidos que ayudó a preparar reuniones. Humana joven adulta, dedos de tinta y pañuelo violeta",
+    "ciudad": "ROV",
+    "frases": [
+      "Me dijeron que eran mantas. Debí preguntar para quién",
+      "Hoy quiero salir de la colaboración con sectarios sin abandonar a sus vecinos."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Respuestas rápidas; evita mencionar nombres cuando teme perjudicar",
+    "fuente": "personajes/rema_rovena.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "eldan_rovena",
+    "nombre": "Pelayo",
+    "nodo": "rov_embarcadero",
+    "oficio": "piloto de pequeño ferry costero. Semielfo adulto, abrigo impermeable y botines claros",
+    "ciudad": "ROV",
+    "frases": [
+      "La costa no se mueve por ti. Mi horario sí, si lo hablamos",
+      "Hoy quiero mantener una ruta regular para familias y trabajadores."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Tranquilo al navegar, impaciente con planes abstractos",
+    "fuente": "personajes/eldan_rovena.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "nela_wyndmere",
+    "nombre": "Delfina",
+    "nodo": "bahia_wyndmere",
+    "oficio": "cuidadora de escalones de marea y rutas de orilla. Humana adulta, trenza corta, botas altas y marcas de tiza",
+    "ciudad": "WYN",
+    "frases": [
+      "La piedra estaba ahí ayer. El mar no leyó tu mapa",
+      "Hoy quiero que nadie pierda camino al subir agua."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Orientaciones claras, bromas sobre quien confunde prisa con rumbo",
+    "fuente": "personajes/nela_wyndmere.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "dima_wyndmere",
+    "nombre": "Gaspar",
+    "nodo": "wyn_varadero",
+    "oficio": "buzo y trabajador de amarres. Orco adulto con rasgos humanos arcaicos, traje de trabajo y cuerda cuidada",
+    "ciudad": "WYN",
+    "frases": [
+      "La cuerda no necesita valentía. Necesita otro nudo",
+      "Hoy quiero cobrar por oficio y no por estereotipo de fuerza."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Habla poco durante tareas; humor concreto al descansar",
+    "fuente": "personajes/dima_wyndmere.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "bruna_wyndmere",
+    "nombre": "Genoveva",
+    "nodo": "wyn_herreria",
+    "oficio": "reparadora de redes y poleas. Enana adulta, cabello canoso, bolso de ganchos y chaqueta azul",
+    "ciudad": "WYN",
+    "frases": [
+      "Préstala. Si vuelve mal, aprendemos por qué",
+      "Hoy quiero enseñar oficio antes de que todos compren recambios malos."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Gruñe con trabajo, ofrece ayuda sin anunciar ternura",
+    "fuente": "personajes/bruna_wyndmere.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "soren_wyndmere",
+    "nombre": "Octavio",
+    "nodo": "wyn_registro",
+    "oficio": "aprendiz de salazón y registro de embarcaciones. Humano joven adulto, mangas de lana y libreta salpicada",
+    "ciudad": "WYN",
+    "frases": [
+      "No era una isla nueva. Era una mancha en el cristal",
+      "Hoy quiero tener puesto propio por capacidad."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Preguntas honestas, responde demasiado deprisa cuando presume",
+    "fuente": "personajes/soren_wyndmere.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "osa_lumensia",
+    "nombre": "Otilia",
+    "nodo": "lum_archivo",
+    "oficio": "cartógrafa que conserva planos de casas y caminos. Humana adulta, chal verde, regla de madera y zapatos cómodos",
+    "ciudad": "LUM",
+    "frases": [
+      "Un mapa bonito también puede hacerte perder",
+      "Hoy quiero mapas comprensibles para residentes, no solo coleccionistas."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Precisa, pregunta quién usará el mapa antes de dibujarlo",
+    "fuente": "personajes/osa_lumensia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "celin_lumensia",
+    "nombre": "Cosme",
+    "nodo": "lum_taberna",
+    "oficio": "músico de taberna y arreglador de instrumentos. Humano joven adulto, chaqueta clara y caja con cuerdas",
+    "ciudad": "LUM",
+    "frases": [
+      "La canción no termina peor porque termine",
+      "Hoy quiero cobrar por mi trabajo sin tocar siempre la misma canción."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Juega con sonidos, se calla cuando alguien necesita escuchar",
+    "fuente": "personajes/celin_lumensia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "eiran_lumensia",
+    "nombre": "Lorenzo",
+    "nodo": "lum_jardin",
+    "oficio": "hortelano de patio comunitario. Semielfo adulto, sombrero sencillo y semillas clasificadas",
+    "ciudad": "LUM",
+    "frases": [
+      "Si solo lo riego yo, no es de todos",
+      "Hoy quiero que el jardín sobreviva cuando yo no esté."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Calmo, habla de lo que vio crecer; evita moralejas",
+    "fuente": "personajes/eiran_lumensia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "vela_lumensia",
+    "nombre": "Prudencia",
+    "nodo": "lum_posada",
+    "oficio": "encargada de casa de huéspedes. Humana mayor, llavero y bufanda roja",
+    "ciudad": "LUM",
+    "frases": [
+      "Hay cama. Lo que no hay es una segunda cama dentro de la primera",
+      "Hoy quiero mantener habitaciones accesibles y tranquilas."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Hospitalaria, pone límites con humor",
+    "fuente": "personajes/vela_lumensia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "aeren_slevferia",
+    "nombre": "Ulrich",
+    "nodo": "slv_archivo",
+    "oficio": "responsable de recibir solicitudes en el umbral. Elfo adulto, ropa verde/gris y tablillas limpias",
+    "ciudad": "SLV",
+    "frases": [
+      "Si no puedo darte respuesta, puedo decirte quién sí",
+      "Hoy quiero que acuerdos sobrevivan más que una visita."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Educado, lento en prometer, claro al pedir datos",
+    "fuente": "personajes/aeren_slevferia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "varek_slevferia",
+    "nombre": "Magnus",
+    "nodo": "slv_taller",
+    "oficio": "artesano visitante enano autorizado a reparar canales. Enano adulto, barba corta, herramientas envueltas en tela",
+    "ciudad": "SLV",
+    "frases": [
+      "Puedo arreglarla. También puedo esperar a que me digas qué no debo tocar",
+      "Hoy quiero terminar trabajo sin que cada herramienta sea motivo de pelea."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Habla de resultados y se incomoda con ceremonias",
+    "fuente": "personajes/varek_slevferia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "selme_slevferia",
+    "nombre": "Astrid",
+    "nodo": "slv_recinto_aire",
+    "oficio": "copista de textos y reparadora de soportes. Elfa adulta, manos con tinta y capa clara sin emblemas",
+    "ciudad": "SLV",
+    "frases": [
+      "Lo nuevo no se vuelve impuro por tener tornillos. Pero pregunta primero",
+      "Hoy quiero conservar textos sin congelar usos cotidianos."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Corrige una palabra, luego pregunta qué significa para el otro",
+    "fuente": "personajes/selme_slevferia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "lurea_slevferia",
+    "nombre": "Solveig",
+    "nodo": "slv_posada",
+    "oficio": "cuidadora de caminos y hospedería de visitantes. Elfa adulta, zapatos prácticos y bolsa de semillas",
+    "ciudad": "SLV",
+    "frases": [
+      "No te ofrezco eternidad. Te ofrezco una cama seca",
+      "Hoy quiero recibir viajeros sin prometer abrir toda ciudad."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Humor sobrio y preguntas directas sobre necesidades",
+    "fuente": "personajes/lurea_slevferia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "ulda_extenia",
+    "nombre": "Winifreda",
+    "nodo": "ext_herreria",
+    "oficio": "herrera de barrio que repara equipo civil. Orca adulta, facciones humanas arcaicas, trenza negra, mandil y guantes de trabajo",
+    "ciudad": "EXT",
+    "frases": [
+      "No reparo el apellido. Reparo la bisagra",
+      "Hoy quiero que su oficio sea reconocido sin tener que demostrar fuerza cada día."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Breve y franca, explica cuándo una pieza debe reemplazarse",
+    "fuente": "personajes/ulda_extenia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "nima_extenia",
+    "nombre": "Virginia",
+    "nodo": "ext_posada",
+    "oficio": "dueña de posada cerca de distrito militar. Humana adulta, cabello gris corto y llaves pesadas",
+    "ciudad": "EXT",
+    "frases": [
+      "Si buscas pelea, hay calles. Aquí se viene a dormir",
+      "Hoy quiero proteger a huéspedes y trabajadores de redadas injustificadas."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Hospitalaria con condiciones claras; baja voz cuando importa",
+    "fuente": "personajes/nima_extenia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "torven_extenia",
+    "nombre": "Natán",
+    "nodo": "extenia",
+    "oficio": "soldado de guardia de mercado. Orco adulto, uniforme práctico y casco bajo brazo",
+    "ciudad": "EXT",
+    "frases": [
+      "Te pregunté el nombre, no te pedí una confesión",
+      "Hoy quiero salir del turno sin dejar a nadie indefenso."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Respeta órdenes claras, pregunta cuando una orden deja de tener sentido",
+    "fuente": "personajes/torven_extenia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "darel_extenia",
+    "nombre": "Wesley",
+    "nodo": "ext_registro",
+    "oficio": "escribiente del padrón y archivo de oficios. Humano adulto, chaqueta azul, plumas de distinto grosor",
+    "ciudad": "EXT",
+    "frases": [
+      "Que no esté escrito no significa que no haya pasado",
+      "Hoy quiero registros que no borren la vida de la gente."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Formal, pregunta por comprobantes; humor cuando ve lo absurdo",
+    "fuente": "personajes/darel_extenia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "asani_quazelia",
+    "nombre": "Kofi",
+    "nodo": "qaz_camino",
+    "oficio": "responsable de robots de camino. Persona negra adulta, ropa de mantenimiento y guantes aislantes",
+    "ciudad": "QAZ",
+    "frases": [
+      "Protege a la gente. No persigas hojas hasta el mar",
+      "Hoy quiero caminos fiables sin encerrar a quienes los usan."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Habla a robots como compañeros de turno, reconoce límites técnicos",
+    "fuente": "personajes/asani_quazelia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "temba_quazelia",
+    "nombre": "Omari",
+    "nodo": "qaz_boticaria",
+    "oficio": "técnico de boticaria y suministros de campo. Hombre negro adulto, cabello corto y bata de trabajo de bolsillos",
+    "ciudad": "QAZ",
+    "frases": [
+      "Si necesita una pantalla para decir “cuidado”, esa pantalla debe funcionar",
+      "Hoy quiero que ayuda técnica se pueda mantener fuera de ciudad."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Explica dosis con lenguaje sencillo; se burla de aparatos que nadie entiende",
+    "fuente": "personajes/temba_quazelia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "denko_quazelia",
+    "nombre": "Bongani",
+    "nodo": "qaz_posada",
+    "oficio": "anfitrión de casa de huéspedes y cocinero. Hombre negro mayor, mandil oscuro y pañuelo color cobre",
+    "ciudad": "QAZ",
+    "frases": [
+      "No tienes que contarme la guerra para pedir otra sopa",
+      "Hoy quiero que extranjeros descansen sin sentirse retenidos."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Humor paciente; aprende nombres antes de explicar platos",
+    "fuente": "personajes/denko_quazelia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "safira_quazelia",
+    "nombre": "Zanele",
+    "nodo": "qaz_oficina",
+    "oficio": "coordinadora de recepción y solicitudes de ayuda. Mujer negra adulta, uniforme civil sencillo y panel portátil sin logos",
+    "ciudad": "QAZ",
+    "frases": [
+      "Necesito comprobarlo. Eso no significa que no te crea",
+      "Hoy quiero ayudar sin comprometer seguridad por información incompleta."
+    ],
+    "arte": "marcador",
+    "autoridad": "Propuesta V2 adaptada; revisar diálogos en JH",
+    "personalidad": "Preguntas concretas, paciente con traducción, firme sobre recursos",
+    "fuente": "personajes/safira_quazelia.md",
+    "tratamiento_documental": "Protegido: protagonista V2"
+  },
+  {
+    "id": "vec_bal_senae",
+    "nombre": "Néstor",
+    "nodo": "muelle_ballenar",
+    "oficio": "auxiliar de carga",
+    "ciudad": "BAL",
+    "frases": [
+      "Jacinta revisa las tablas. Yo despejo la carga para que pueda llegar a ellas.",
+      "Si encontramos una carta sin entregar, vuelve al registro antes de que parta el barco."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_bal_iria",
+    "nombre": "Esperanza",
+    "nodo": "puerto_ballenar",
+    "oficio": "repartidora",
+    "ciudad": "BAL",
+    "frases": [
+      "Si buscas el consejo, al norte de la plaza está el registro. Sigue al norte desde allí.",
+      "Reconozco las calles por las puertas que me abren. Las ventanas cambian demasiado."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_bal_naldo",
+    "nombre": "Gonzalo",
+    "nodo": "puerto_ballenar",
+    "oficio": "vecino pescador",
+    "ciudad": "BAL",
+    "frases": [
+      "Mi casa no huele a pescado. Huele a pescado de ayer; hay diferencia.",
+      "Antes podía salir solo. Ahora espero al compañero de la otra barca."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_bela",
+    "nombre": "Brígida",
+    "nodo": "bal_registro",
+    "oficio": "registradora",
+    "ciudad": "BAL",
+    "frases": [
+      "Dejo los avisos de búsqueda a la vista. Una noticia confirmada lleva fecha y procedencia.",
+      "Alguien tiene que distinguir lo que sabemos de lo que nos gustaría saber."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_eume",
+    "nombre": "Dolores",
+    "nodo": "bal_registro",
+    "oficio": "mensajera",
+    "ciudad": "BAL",
+    "frases": [
+      "Tengo una carta para el dispensario; una esquina rota tapó el nombre de Cipriano.",
+      "Si el destinatario no está, regreso al registro. No dejo una carta importante bajo una piedra."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_neris",
+    "nombre": "Leonor",
+    "nodo": "bal_boticaria",
+    "oficio": "sanitaria de turno",
+    "ciudad": "BAL",
+    "frases": [
+      "Cipriano recibe y organiza; las recetas las reviso yo. Hoy hacemos el relevo entre menos manos.",
+      "Puedo atender aquí, pero no abandonar el puesto para otro viaje."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_leris",
+    "nombre": "Magdalena",
+    "nodo": "taberna_ballenar",
+    "oficio": "vecina",
+    "ciudad": "BAL",
+    "frases": [
+      "Coral guarda una mesa larga para quien no quiere cenar solo.",
+      "Mi hermana sigue desaparecida. Hoy prefiero compañía a otra teoría."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_nay",
+    "nombre": "Inés",
+    "nodo": "taberna_ballenar",
+    "oficio": "ayudante de cocina",
+    "ciudad": "BAL",
+    "frases": [
+      "Coral pregunta por el hambre antes de preguntar por el viaje. Yo traigo el pan.",
+      "Miro puede contar su historia mientras cortamos; así la sopa no se enfría esperando el final."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_juna",
+    "nombre": "Eulalia",
+    "nodo": "bal_posada",
+    "oficio": "posadera",
+    "ciudad": "BAL",
+    "frases": [
+      "Puedes descansar en la posada. Te diré el precio antes de darte la llave.",
+      "La habitación de arriba oye el muelle. A algunos les ayuda; otros piden tapones."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_bento",
+    "nombre": "Tristán",
+    "nodo": "bal_posada",
+    "oficio": "viajero",
+    "ciudad": "BAL",
+    "frases": [
+      "Venía a vender cuerdas. Me quedé cuando nadie sabía si mi barco volvería a salir.",
+      "Una cama limpia me hizo falta antes que un consejo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_odel",
+    "nombre": "Leopoldo",
+    "nodo": "bal_herreria",
+    "oficio": "herrero naval",
+    "ciudad": "BAL",
+    "frases": [
+      "Una bisagra torcida se nota cuando la puerta empieza a bailar con el barco.",
+      "Armas y equipo se revisan aquí. Los milagros no caben en mi horno."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_bal_lisel",
+    "nombre": "Salomé",
+    "nodo": "bal_herreria",
+    "oficio": "aprendiz",
+    "ciudad": "BAL",
+    "frases": [
+      "Marco cada pieza terminada con una raya. Dos rayas si alguien comprobó mi trabajo.",
+      "Pensé que preguntar me haría parecer lenta. Arreglar lo que hice mal tardó mucho más."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_calen",
+    "nombre": "Benito",
+    "nodo": "templo_ballenar",
+    "oficio": "cuidador del templo",
+    "ciudad": "BAL",
+    "frases": [
+      "Para ayuda ordinaria puedes hablar conmigo. Las puertas interiores conservan sus propios requisitos.",
+      "No prometo que el Agua responda igual a todos. Sí puedo ofrecerte un banco."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_toria",
+    "nombre": "Águeda",
+    "nodo": "templo_ballenar",
+    "oficio": "devota",
+    "ciudad": "BAL",
+    "frases": [
+      "Traje sopa para el relevo del dispensario. No quiero que vuelvan a olvidarse de comer.",
+      "Cuando termine la limpieza de la noche, tendremos un momento de silencio."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_isen",
+    "nombre": "Arturo",
+    "nodo": "bal_camino",
+    "oficio": "guardacostas",
+    "ciudad": "BAL",
+    "frases": [
+      "El sendero sigue hacia la costa abierta al este. Desde la boticaria llegas por el oeste.",
+      "Fuera de los caminos protegidos hay criaturas. Regresa por donde viniste si necesitas prepararte."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_runa",
+    "nombre": "Remedios",
+    "nodo": "bal_camino",
+    "oficio": "recolectora",
+    "ciudad": "BAL",
+    "frases": [
+      "No salto a las piedras oscuras: una ola cambia el agarre antes de que la veas.",
+      "Las huellas pequeñas junto a las redes tampoco son de un niño."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_otil",
+    "nombre": "Fermín",
+    "nodo": "mercado_ballenar",
+    "oficio": "pescadero",
+    "ciudad": "BAL",
+    "frases": [
+      "Violante pesa mi entrega delante de mí. Así los dos sabemos qué discutimos.",
+      "Me sirve más una balanza honrada que una promesa muy elegante."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_bal_selda",
+    "nombre": "Begoña",
+    "nodo": "bal_consejo",
+    "oficio": "ayudante del consejo",
+    "ciudad": "BAL",
+    "frases": [
+      "El jefe recibe solicitudes verificadas. No necesitas terminar los favores del puerto para verlo.",
+      "La lista de desaparecidos llega antes que las respuestas. Intento que no llegue antes que la comida."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_falen",
+    "nombre": "Esteban",
+    "nodo": "bal_consejo",
+    "oficio": "enlace de suministros",
+    "ciudad": "BAL",
+    "frases": [
+      "Puedo organizar un envío cuando el consejo lo apruebe. No hemos dejado de atender Ciudadela.",
+      "No hay un saco capaz de contener todo lo que hace falta; enviamos lo que conseguimos."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_bal_nuban",
+    "nombre": "Joaquín",
+    "nodo": "bal_senales",
+    "oficio": "vigía de relevo",
+    "ciudad": "BAL",
+    "frases": [
+      "El puesto está al este de la playa. Siempre anoto quién encendió cada señal.",
+      "Una segunda mirada vale más que mi orgullo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_enia",
+    "nombre": "Jimena",
+    "nodo": "caleta_rovena",
+    "oficio": "panadera",
+    "ciudad": "ROV",
+    "frases": [
+      "El registro queda al norte; el embarcadero, al sur. Entre ambos está casi toda mi clientela.",
+      "Una fila para pan se parece a una reunión hasta que alguien pregunta por la sopa."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_rov_telio",
+    "nombre": "Hernando",
+    "nodo": "caleta_rovena",
+    "oficio": "carpintero",
+    "ciudad": "ROV",
+    "frases": [
+      "Rovena tiene talleres pequeños. Cada mano que falta se nota en las puertas sin terminar.",
+      "No todos los que van a la reunión creen lo mismo. Escúchalos antes de suponer."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_ada",
+    "nombre": "Úrsula",
+    "nodo": "rov_registro",
+    "oficio": "encargada de relevo",
+    "ciudad": "ROV",
+    "frases": [
+      "Puedo cubrir a Guiomar una tarde. Dejamos las tareas anotadas y preguntamos lo que falte.",
+      "Hacerlo de otra manera no significa dejar de hacerlo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_yara",
+    "nombre": "Consuelo",
+    "nodo": "rov_boticaria",
+    "oficio": "boticaria",
+    "ciudad": "ROV",
+    "frases": [
+      "Reviso los recipientes de Elvira antes de guardar preparados. Una grieta no se vuelve segura al pintarla.",
+      "Los sanadores desaparecieron; las consultas que siguen llegando, no."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_rov_len",
+    "nombre": "Sancho",
+    "nodo": "rov_boticaria",
+    "oficio": "distribuidor",
+    "ciudad": "ROV",
+    "frases": [
+      "Reparto lo que el personal prepara. No cambio una dosis porque el frasco pese poco.",
+      "Guiomar me enseñó a preguntar dos veces por el nombre."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_resta",
+    "nombre": "Teresa",
+    "nodo": "rov_taberna",
+    "oficio": "tabernera",
+    "ciudad": "ROV",
+    "frases": [
+      "Hablar del mar abre el apetito. Discutir de todo lo demás también.",
+      "Si alguien busca compañía, le dejo una silla; si busca silencio, la otra mesa."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_rov_naro",
+    "nombre": "Fadrique",
+    "nodo": "rov_taberna",
+    "oficio": "pescador",
+    "ciudad": "ROV",
+    "frases": [
+      "El ferry de Pelayo no es un barco de aventuras. Es cómo llegamos al otro lado a trabajar.",
+      "Una hora nueva cambia el día entero de quien va andando."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_irsa",
+    "nombre": "Beatriz",
+    "nodo": "rov_embarcadero",
+    "oficio": "pasajera",
+    "ciudad": "ROV",
+    "frases": [
+      "El aviso nuevo estaba solo dentro de la oficina. Yo esperaba aquí.",
+      "No quiero trato especial. Quiero poder enterarme del horario."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_meva",
+    "nombre": "Aldara",
+    "nodo": "rov_posada",
+    "oficio": "posadera",
+    "ciudad": "ROV",
+    "frases": [
+      "La casa de Wren queda al norte de aquí. Pregunta antes de llamar; Ralf necesita descansos.",
+      "Puedes dormir en la posada sin contarme por qué te cuesta."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_haden",
+    "nombre": "Teobaldo",
+    "nodo": "rov_posada",
+    "oficio": "contador de suministros",
+    "ciudad": "ROV",
+    "frases": [
+      "Aldara comparte el relevo de las habitaciones. Yo reviso que cada huésped encuentre las indicaciones.",
+      "No hago que una persona vuelva a explicar su necesidad para llenar otra lista."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_nolen",
+    "nombre": "Vicente",
+    "nodo": "rov_herreria",
+    "oficio": "auxiliar de taller",
+    "ciudad": "ROV",
+    "frases": [
+      "Elvira reserva esta mesa para los recipientes; el fogón de metal queda aparte.",
+      "Si un taller comparte techo, también necesita compartir avisos."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_luria",
+    "nombre": "Pilar",
+    "nodo": "rov_templo_tierra",
+    "oficio": "cuidadora",
+    "ciudad": "ROV",
+    "frases": [
+      "Nos faltó un libro y nos sobran preguntas. El templo de Tierra sigue atendiendo a la gente.",
+      "Los objetos que faltan no convierten a todos los fieles en sospechosos."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_cair",
+    "nombre": "Lope",
+    "nodo": "rov_templo_tierra",
+    "oficio": "vecino",
+    "ciudad": "ROV",
+    "frases": [
+      "Traje los paños limpios; para la copia de textos hay que preguntar en el registro.",
+      "Me siento aquí hasta que baja el ruido de fuera."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_sira",
+    "nombre": "Soledad",
+    "nodo": "rov_camino",
+    "oficio": "guía de costa",
+    "ciudad": "ROV",
+    "frases": [
+      "Al este está la costa de almacenes; la pasarela queda al sur. Conserva una salida.",
+      "Desde aquí se ven las entradas. Lo que pase dentro ya hay que comprobarlo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_belda",
+    "nombre": "Eloísa",
+    "nodo": "rov_camino",
+    "oficio": "arriera",
+    "ciudad": "ROV",
+    "frases": [
+      "Las cajas sanas hacen un ruido distinto al cargarlas. Las muy calladas llevan vidrio.",
+      "Nunca empleo un animal para probar si el camino es seguro."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_vena",
+    "nombre": "Nieves",
+    "nodo": "rov_tejidos",
+    "oficio": "clienta",
+    "ciudad": "ROV",
+    "frases": [
+      "Marisol me arregló esta manga. No le pregunté por qué aquella semana solo tenía tela oscura.",
+      "Prefiero hacerle la pregunta a ella que repetir lo que me contaron."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_orla",
+    "nombre": "Dulce",
+    "nodo": "rov_reunion",
+    "oficio": "organizadora de reunión",
+    "ciudad": "ROV",
+    "frases": [
+      "Entra como se entra siempre: primero escucha, luego pregunta por el traslado.",
+      "Algunos vienen por la fe; otros porque les ofrecieron ayuda. No son la misma cosa."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_fedir",
+    "nombre": "Beltrán",
+    "nodo": "rov_reunion",
+    "oficio": "asistente",
+    "ciudad": "ROV",
+    "frases": [
+      "No conozco a quienes organizan los viajes. Solo me dijeron que anotara los nombres.",
+      "Cuando alguien pregunta por una fecha, me mandan repartir otro folleto."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_taris",
+    "nombre": "Amparo",
+    "nodo": "rov_salida_trasera",
+    "oficio": "almacenera",
+    "ciudad": "ROV",
+    "frases": [
+      "Guiomar y Pelayo tienen llave de este almacén. La puerta debe quedar revisada por quien sale último.",
+      "Si algo entró, primero apartamos a la gente. La discusión puede esperar."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_rov_orbel",
+    "nombre": "Gumersindo",
+    "nodo": "rov_salida_trasera",
+    "oficio": "cargador",
+    "ciudad": "ROV",
+    "frases": [
+      "Puedo despejar la salida sin meterme a pelear con una bestia.",
+      "Un pasillo vacío y una puerta abierta también son parte de un buen plan."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_ilan",
+    "nombre": "Quintín",
+    "nodo": "rov_casa_wren",
+    "oficio": "cuidador de relevo",
+    "ciudad": "ROV",
+    "frases": [
+      "Ayudo con lo cotidiano cuando Wren viaja. Ella decide el tratamiento con personal de atención.",
+      "Ralf suele pedir ver barcos. No todo lo que quiere hacer es ponerse en peligro."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_rov_dava",
+    "nombre": "Lourdes",
+    "nodo": "rov_casa_wren",
+    "oficio": "vecina",
+    "ciudad": "ROV",
+    "frases": [
+      "Dejo la comida en la puerta cuando duermen. Dos golpes suaves bastan.",
+      "Si están paseando, puedo esperar. Nunca he entendido la prisa por interrumpir una buena tarde."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_eda",
+    "nombre": "Estela",
+    "nodo": "bahia_wyndmere",
+    "oficio": "repartidora de puerto",
+    "ciudad": "WYN",
+    "frases": [
+      "Delfina mantiene las marcas de la costa. El varadero está al sur de la plaza.",
+      "Cuando cambia la marea, los recados llevan una vuelta más."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_lera",
+    "nombre": "Blandina",
+    "nodo": "wyn_registro",
+    "oficio": "registradora",
+    "ciudad": "WYN",
+    "frases": [
+      "Octavio anota llegadas. Yo le pregunto qué vio antes de copiar sus conclusiones.",
+      "No he comprado una segunda libreta para los rumores."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_ona",
+    "nombre": "Violeta",
+    "nodo": "wyn_boticaria",
+    "oficio": "boticaria",
+    "ciudad": "WYN",
+    "frases": [
+      "La sal que conserva pescado no sirve para improvisar tratamientos. Cada mesa tiene su oficio.",
+      "Anoto cuánto tardaron en volver, porque no todos cuentan igual el dolor."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_wyn_vesan",
+    "nombre": "Renato",
+    "nodo": "wyn_boticaria",
+    "oficio": "mensajero",
+    "ciudad": "WYN",
+    "frases": [
+      "Genoveva manda los encargos con una cuerda de muestra. Se entiende mejor que su letra.",
+      "Un frasco roto sigue roto aunque llegue a tiempo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_amel",
+    "nombre": "Edmundo",
+    "nodo": "wyn_taberna",
+    "oficio": "tabernero",
+    "ciudad": "WYN",
+    "frases": [
+      "Mis mesas aguantan redes mojadas y conversaciones largas. Ninguna de las dos va sobre el pan.",
+      "Sable puede regresar sin que todos le pidan una historia."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_wyn_saira",
+    "nombre": "Eugenia",
+    "nodo": "wyn_taberna",
+    "oficio": "pescadora",
+    "ciudad": "WYN",
+    "frases": [
+      "Gaspar cuenta nudos cuando los demás contamos monedas. Así nunca nos faltan los importantes.",
+      "Si la costa está cerrada, volver temprano también cuenta como trabajo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_ravel",
+    "nombre": "Ambrosio",
+    "nodo": "wyn_varadero",
+    "oficio": "operario de redes",
+    "ciudad": "WYN",
+    "frases": [
+      "Trabajo con Gaspar. Si estoy junto a la cuerda, puedo avisarle lo que él no ve abajo.",
+      "No me hace invencible saber nadar. A una corriente no le importa."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_velaine",
+    "nombre": "Celeste",
+    "nodo": "wyn_posada",
+    "oficio": "posadera",
+    "ciudad": "WYN",
+    "frases": [
+      "La casa de Orin queda al norte. Aquí puedes descansar antes de ir.",
+      "No confundo a un huésped callado con uno desagradecido."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_orenna",
+    "nombre": "Honorina",
+    "nodo": "wyn_posada",
+    "oficio": "viajera",
+    "ciudad": "WYN",
+    "frases": [
+      "Esperaré a que Genoveva revise el torno. El viaje no se acorta por gritarle.",
+      "Me traje una historia para la noche. Aún no me sé el final."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_avel",
+    "nombre": "Arístides",
+    "nodo": "wyn_herreria",
+    "oficio": "aprendiz de poleas",
+    "ciudad": "WYN",
+    "frases": [
+      "Genoveva me hizo desarmar el nudo que dije que había comprobado. Ahora sé dónde mirar.",
+      "Puedo traer herramientas. No bajaré solo por quedar bien."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_wyn_halen",
+    "nombre": "Anselmo",
+    "nodo": "wyn_templo",
+    "oficio": "maestro sacerdote",
+    "ciudad": "WYN",
+    "frases": [
+      "Bautista está en la taberna. Puede volver sin explicarme todo su cautiverio.",
+      "No le pido ser el de antes. Me gustaría verlo intentar algo acompañado."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Protegido: trío o vínculo de su historia"
+  },
+  {
+    "id": "vec_wyn_nor",
+    "nombre": "Ludovico",
+    "nodo": "wyn_templo",
+    "oficio": "cuidador",
+    "ciudad": "WYN",
+    "frases": [
+      "Hay agua caliente y un banco. La atención del viaje no exige una historia heroica.",
+      "El templo sigue abierto para quien necesita atención o un lugar tranquilo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_lenae",
+    "nombre": "Lucrecia",
+    "nodo": "wyn_templo",
+    "oficio": "vecina",
+    "ciudad": "WYN",
+    "frases": [
+      "Vengo a doblar ropa limpia. Escucharé si quieres hablar mientras trabajo.",
+      "Orin cocina para quienes llegan, no para un número fijo de invitados."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_cira",
+    "nombre": "Antonieta",
+    "nodo": "wyn_camino",
+    "oficio": "guardacostas",
+    "ciudad": "WYN",
+    "frases": [
+      "Al norte está el rompeolas; al este continúa la costa abierta. La base tiene accesos propios.",
+      "Una entrada escondida no convierte cada casa en guarida."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_feroa",
+    "nombre": "Bernardina",
+    "nodo": "wyn_camino",
+    "oficio": "viajera",
+    "ciudad": "WYN",
+    "frases": [
+      "Esperaba una vista del mar. Encontré escalones mojados: la vista costaba un poco más.",
+      "Regresaré por la plaza. Delfina tiene razón sobre las piedras claras."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_tala",
+    "nombre": "Constanza",
+    "nodo": "wyn_rompeolas",
+    "oficio": "guardiana de mareas",
+    "ciudad": "WYN",
+    "frases": [
+      "La corriente deja salir por este lado cuando baja. Si hay peligro, se avisa antes de entrar.",
+      "No uso desaparecidos para dar miedo; uso marcas de agua para explicar cuándo parar."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_wyn_nurel",
+    "nombre": "Florencio",
+    "nodo": "wyn_rompeolas",
+    "oficio": "trabajador costero",
+    "ciudad": "WYN",
+    "frases": [
+      "Una caja pequeña no justifica quedarse al cambiar la marea.",
+      "Si pido auxilio desde el rompeolas, dime primero por dónde vamos a volver."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_mera",
+    "nombre": "Margarita",
+    "nodo": "wyn_casa_orin",
+    "oficio": "vecina de Orin",
+    "ciudad": "WYN",
+    "frases": [
+      "Dejo esta cesta y me voy. Sable no necesita público para volver a casa.",
+      "Orin me la devolverá con comida si no me escapo deprisa."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_wyn_sorel",
+    "nombre": "Ulises",
+    "nodo": "wyn_casa_orin",
+    "oficio": "repartidor",
+    "ciudad": "WYN",
+    "frases": [
+      "Traje el encargo de las redes. Puedo esperar fuera si están comiendo.",
+      "Marek siempre comprobaba el nudo antes de firmar. Lo aprendí viéndolo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_tiria",
+    "nombre": "Allegra",
+    "nodo": "lumenia",
+    "oficio": "vendedora de flores",
+    "ciudad": "LUM",
+    "frases": [
+      "El archivo queda al norte y el muelle al sur. Otilia te dará direcciones actuales, si se las pides.",
+      "No cobro por explicar dónde queda una calle."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_lum_iver",
+    "nombre": "Dante",
+    "nodo": "lumenia",
+    "oficio": "visitante",
+    "ciudad": "LUM",
+    "frases": [
+      "Buscaba una puerta del plano viejo. La persona que vive allí hoy me ofreció otra dirección.",
+      "Un recuerdo bonito puede ocupar mucho papel."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_yuren",
+    "nombre": "Marcelo",
+    "nodo": "lum_archivo",
+    "oficio": "archivero",
+    "ciudad": "LUM",
+    "frases": [
+      "Guardamos copias históricas y planos de uso por separado. Hoy parecía una distinción muy necesaria.",
+      "Si falta un nombre, preguntamos antes de inventarlo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_lum_naire",
+    "nombre": "Luciana",
+    "nodo": "lum_boticaria",
+    "oficio": "boticaria",
+    "ciudad": "LUM",
+    "frases": [
+      "Lorenzo trae plantas identificadas. Las que nadie conoce se quedan fuera de los preparados.",
+      "Compartir un jardín no hace que todas sus hojas sean medicina."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_lum_ceria",
+    "nombre": "Federica",
+    "nodo": "lum_boticaria",
+    "oficio": "aprendiz",
+    "ciudad": "LUM",
+    "frases": [
+      "Pongo las etiquetas antes de apartar los frascos. Si me equivoco, vuelvo a preguntar.",
+      "Mi letra no es hermosa, pero nadie tiene que adivinarla."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_uren",
+    "nombre": "Enzo",
+    "nodo": "lum_taberna",
+    "oficio": "tabernero",
+    "ciudad": "LUM",
+    "frases": [
+      "Cosme empieza por las canciones que le piden. Espero oír un día la que siempre interrumpe.",
+      "La mesa pequeña escucha mejor cuando el salón no le exige nada."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_narel",
+    "nombre": "Fiorella",
+    "nodo": "lum_muelle",
+    "oficio": "barquera",
+    "ciudad": "LUM",
+    "frases": [
+      "La corriente nos da horario, pero los viajeros necesitan que lo escribamos en palabras.",
+      "Otilia dibuja el muelle como era. Yo le digo dónde se ata hoy."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_elenia",
+    "nombre": "Isadora",
+    "nodo": "lum_muelle",
+    "oficio": "repartidora",
+    "ciudad": "LUM",
+    "frases": [
+      "Llevo instrumentos envueltos en mantas. La caja rígida no protege si la cuerda está mal puesta.",
+      "Cosme paga la cuerda y después pregunta por ella tres veces."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_risel",
+    "nombre": "Ágata",
+    "nodo": "lum_posada",
+    "oficio": "huésped",
+    "ciudad": "LUM",
+    "frases": [
+      "Prudencia y yo comprobamos qué habitación habíamos reservado. Una conversación corta habría ahorrado la sorpresa.",
+      "Compartir cuarto requiere que los dos queramos."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_darelien",
+    "nombre": "Domingo",
+    "nodo": "lum_herreria",
+    "oficio": "artesano",
+    "ciudad": "LUM",
+    "frases": [
+      "Hago herrajes para casas e instrumentos. La pieza común de Cosme cuesta menos que su preocupación.",
+      "No necesito saber la canción para arreglar la clavija."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_uria",
+    "nombre": "Leticia",
+    "nodo": "lum_herreria",
+    "oficio": "aprendiz",
+    "ciudad": "LUM",
+    "frases": [
+      "Guardo las piezas viejas que todavía sirven, con una etiqueta que diga para qué.",
+      "Si la campana suena rara, primero revisamos qué se mueve."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_aneth",
+    "nombre": "Fabiola",
+    "nodo": "lum_templo",
+    "oficio": "cuidadora del campanario",
+    "ciudad": "LUM",
+    "frases": [
+      "Si subimos, será por un recorrido comprobado. Reparar la campana no abre por sí solo el recinto espiritual.",
+      "El sonido necesita que algo golpee bien; no otra melodía encima."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_lum_galen",
+    "nombre": "Ernesto",
+    "nodo": "lum_templo",
+    "oficio": "vecino",
+    "ciudad": "LUM",
+    "frases": [
+      "Limpio las escaleras al final del día. Desde tres descansillos se oye dónde empieza el traqueteo.",
+      "El Viento tiene su templo. Yo tengo un cubo; cada cual empieza por lo suyo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_orian",
+    "nombre": "Alfonso",
+    "nodo": "lum_camino",
+    "oficio": "cuidador de senderos",
+    "ciudad": "LUM",
+    "frases": [
+      "Al este están los patios exteriores. Vuelve a la boticaria por el oeste si necesitas prepararte.",
+      "La ruta de Otilia distingue lo que aún existe de lo que merece recordarse."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_feia",
+    "nombre": "Casandra",
+    "nodo": "lum_camino",
+    "oficio": "jardinera",
+    "ciudad": "LUM",
+    "frases": [
+      "Lorenzo me pidió ayudar y después rehízo todo. Espero que esta vez deje una fila en paz.",
+      "Puedo elegir una distancia entre plantas sin que sea un desafío a nadie."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_lerisna",
+    "nombre": "Ofelia",
+    "nodo": "lum_casa_elyra",
+    "oficio": "vecina",
+    "ciudad": "LUM",
+    "frases": [
+      "Dejo el recado fuera; la casa de Elyra no es una posada pública.",
+      "Si ha vuelto, tendrá derecho a decidir cuándo abrir."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_oden",
+    "nombre": "Máximo",
+    "nodo": "lum_casa_elyra",
+    "oficio": "repartidor",
+    "ciudad": "LUM",
+    "frases": [
+      "Traje la correspondencia que había quedado con el archivo. No la abrí.",
+      "Un nombre en un sobre no es permiso para leerlo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_taren",
+    "nombre": "Lázaro",
+    "nodo": "lum_cementerio",
+    "oficio": "cuidador",
+    "ciudad": "LUM",
+    "frases": [
+      "Puedo señalar una tumba; lo que cada persona desea contar frente a ella le pertenece.",
+      "Si van a poner una inscripción, comprueben el nombre con la familia."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_iriael",
+    "nombre": "Teodora",
+    "nodo": "lum_cementerio",
+    "oficio": "visitante",
+    "ciudad": "LUM",
+    "frases": [
+      "Esta copia familiar puede aclarar la inscripción. No quiero que toda mi historia vaya a una placa.",
+      "Recordar a alguien y explicar su vida a extraños son cosas distintas."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_lum_sela",
+    "nombre": "Cándida",
+    "nodo": "lum_jardin",
+    "oficio": "voluntaria",
+    "ciudad": "LUM",
+    "frases": [
+      "Planté esta fila y Lorenzo la movió dos veces. Hoy intentaré preguntarle qué quiere conservar.",
+      "El patio cabe en más de un par de manos."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_arel",
+    "nombre": "Bruno",
+    "nodo": "slevferia",
+    "oficio": "guía del umbral",
+    "ciudad": "SLV",
+    "frases": [
+      "El archivo recibe solicitudes al norte. La hospedería está al oeste, pasando la mesa común.",
+      "La cautela tiene sentido cuando también permite una respuesta."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_narea",
+    "nombre": "Mafalda",
+    "nodo": "slevferia",
+    "oficio": "habitante",
+    "ciudad": "SLV",
+    "frases": [
+      "Magnus espera un permiso. Algunos vecinos quieren verlo trabajar; otros quieren entender primero lo que hará.",
+      "Aquí tampoco estamos todos de acuerdo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_eleni",
+    "nombre": "Helga",
+    "nodo": "slv_archivo",
+    "oficio": "ayudante de archivo",
+    "ciudad": "SLV",
+    "frases": [
+      "Anoto quién puede responder, además de quién recibió el papel. Una solicitud no debería quedarse aquí para siempre.",
+      "Ulrich conoce las reglas. Ojalá recuerde también por qué las tenemos."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_slv_nesel",
+    "nombre": "Dagmar",
+    "nodo": "slv_boticaria",
+    "oficio": "boticaria",
+    "ciudad": "SLV",
+    "frases": [
+      "Podemos recibir una consulta sin prometer curación. Alindras revisa los casos de alteraciones.",
+      "La ayuda no depende de traer el parentesco correcto."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_slv_irel",
+    "nombre": "Hugo",
+    "nodo": "slv_boticaria",
+    "oficio": "auxiliar",
+    "ciudad": "SLV",
+    "frases": [
+      "Solveig prepara camas. Yo reviso si la persona necesita atención antes de mandar equipaje.",
+      "No trataré el cansancio como una falta de voluntad."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_parel",
+    "nombre": "Gustavo",
+    "nodo": "slv_mesa_comun",
+    "oficio": "cocinero",
+    "ciudad": "SLV",
+    "frases": [
+      "La mesa tiene sitio para visitantes si preguntan por las condiciones de la casa.",
+      "El guiso no se enfría más deprisa por una discusión sobre herramientas."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_slv_tinia",
+    "nombre": "Frida",
+    "nodo": "slv_mesa_comun",
+    "oficio": "comensal",
+    "ciudad": "SLV",
+    "frases": [
+      "Escuché a Astrid y Magnus discutir la misma pieza. Creo que uno hablaba del soporte y la otra de la inscripción.",
+      "A veces sirve poner la pieza entre ambos y empezar de nuevo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_caeren",
+    "nombre": "Conrado",
+    "nodo": "slv_muelle",
+    "oficio": "barquero",
+    "ciudad": "SLV",
+    "frases": [
+      "La ruta queda escrita con punto de regreso. Después de tanta lluvia nadie quiere adivinar una orilla.",
+      "No niego un viaje para castigar a un visitante; lo detengo si no podemos volver."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_olea",
+    "nombre": "Hilda",
+    "nodo": "slv_muelle",
+    "oficio": "viajera",
+    "ciudad": "SLV",
+    "frases": [
+      "Me indicaron una puerta cerrada y Solveig me buscó otra entrada seca.",
+      "Una alternativa concreta me ayudó más que una bienvenida larga."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_hara",
+    "nombre": "Edvige",
+    "nodo": "slv_posada",
+    "oficio": "viajera acogida",
+    "ciudad": "SLV",
+    "frases": [
+      "Solo necesito dormir esta noche. Mañana hablaremos del resto.",
+      "Solveig preguntó qué podía sostener y yo pude responder."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_virel",
+    "nombre": "Rodolfo",
+    "nodo": "slv_taller",
+    "oficio": "auxiliar de taller",
+    "ciudad": "SLV",
+    "frases": [
+      "Marco las herramientas prestadas. Astrid presta algunas; Magnus trae las suyas.",
+      "Dos oficios pueden compartir una mesa sin convertirse en uno solo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_calenia",
+    "nombre": "Brunilda",
+    "nodo": "slv_recinto_aire",
+    "oficio": "lectora",
+    "ciudad": "SLV",
+    "frases": [
+      "Confié en esta copia. Si el comentario era de Astrid, me habría servido saberlo.",
+      "No me molesta que siga habiendo dudas; me molesta descubrirlas después de citar la página."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_isera",
+    "nombre": "Gisela",
+    "nodo": "slv_camino",
+    "oficio": "cuidadora de senderos",
+    "ciudad": "SLV",
+    "frases": [
+      "El bosque empieza al este. Solveig puede explicar las condiciones de la ruta protegida.",
+      "No llevar plantas del recinto es una condición del paseo, no un acertijo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_doren",
+    "nombre": "Otón",
+    "nodo": "slv_camino",
+    "oficio": "recolector",
+    "ciudad": "SLV",
+    "frases": [
+      "Hoy solo recojo de las zonas autorizadas. Distingo el borde con esas piedras bajas.",
+      "Si el terreno cambia, prefiero preguntar que fingir que sigue igual."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_laeris",
+    "nombre": "Elsa",
+    "nodo": "slv_alindras",
+    "oficio": "ayudante de atención",
+    "ciudad": "SLV",
+    "frases": [
+      "Puedes pedir una consulta para una alteración. Cuenta lo observado y lo que ya hicieron.",
+      "Alindras decide el tratamiento; yo organizo el turno."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_nurelien",
+    "nombre": "Svend",
+    "nodo": "slv_alindras",
+    "oficio": "paciente",
+    "ciudad": "SLV",
+    "frases": [
+      "Vine con un informe. La espera es más llevadera cuando sé quién volverá a llamarme.",
+      "Elyra puede venir como hija. Los demás podemos venir como pacientes."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_slv_aerel",
+    "nombre": "Wolfgang",
+    "nodo": "slv_canal",
+    "oficio": "cuidador del canal",
+    "ciudad": "SLV",
+    "frases": [
+      "La inscripción y el soporte pueden cuidarse por separado si primero acordamos qué tocar.",
+      "No toda marca antigua explica por qué el agua se atasca hoy."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_slv_fenel",
+    "nombre": "Minerva",
+    "nodo": "slv_canal",
+    "oficio": "vecina",
+    "ciudad": "SLV",
+    "frases": [
+      "El desagüe llega a mi patio. Quiero verlo funcionar sin perder la inscripción que dejaron aquí.",
+      "Puedo avisar desde abajo mientras inspeccionan arriba."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_ext_asha",
+    "nombre": "Gladys",
+    "nodo": "extenia",
+    "oficio": "comerciante",
+    "ciudad": "EXT",
+    "frases": [
+      "Mi permiso corresponde a este puesto. Si otra orden lo contradice, que alguien la lea conmigo.",
+      "Una caja retenida también es la comida que no vendo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_ext_ova",
+    "nombre": "Eunice",
+    "nodo": "ext_registro",
+    "oficio": "auxiliar del padrón",
+    "ciudad": "EXT",
+    "frases": [
+      "Wesley firma las copias y yo guardo el recorrido del expediente.",
+      "Dejar una duda escrita impide que otro la lea como certeza."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_ext_ruma",
+    "nombre": "Enriqueta",
+    "nodo": "ext_boticaria",
+    "oficio": "boticaria",
+    "ciudad": "EXT",
+    "frases": [
+      "Atiendo a vecinos y viajeros. La prisa del distrito militar no cambia las instrucciones de un preparado.",
+      "Un uniforme no hace que una herida sea menos dolorosa."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_ext_sen",
+    "nombre": "Otis",
+    "nodo": "ext_boticaria",
+    "oficio": "paciente",
+    "ciudad": "EXT",
+    "frases": [
+      "Winifreda me arregló la muleta. Nadie le preguntó por su fuerza al comprobar la pieza.",
+      "Quiero volver a caminar antes de volver a trabajar."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_ext_bira",
+    "nombre": "Berenice",
+    "nodo": "ext_taberna",
+    "oficio": "tabernera",
+    "ciudad": "EXT",
+    "frases": [
+      "Héctor suele sentarse al fondo cuando su horario lo permite. Pregunta con calma si lo buscas.",
+      "No todos quieren que una llegada se convierta en anuncio."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_ext_ralena",
+    "nombre": "Cornelia",
+    "nodo": "ext_taberna",
+    "oficio": "vecina",
+    "ciudad": "EXT",
+    "frases": [
+      "La posada de Virginia conserva una luz cuando alguien tarda en volver.",
+      "Ojalá deje de ser necesario que una sola persona espere por todos."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_ext_kor",
+    "nombre": "Warren",
+    "nodo": "ext_muelle",
+    "oficio": "responsable de carga",
+    "ciudad": "EXT",
+    "frases": [
+      "Anoto la salida y quién queda a bordo. Una persecución también necesita un rumbo.",
+      "Si la tripulación vuelve sin barco, les ofrezco agua antes de hacer preguntas."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_ext_eira",
+    "nombre": "Matilde",
+    "nodo": "ext_muelle",
+    "oficio": "repartidora",
+    "ciudad": "EXT",
+    "frases": [
+      "Llevo pedidos civiles. Los del palacio siguen otra lista y otra entrada.",
+      "Wesley puede revisar un recibo sin llevarte al laboratorio."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_ext_sena",
+    "nombre": "Rubí",
+    "nodo": "ext_posada",
+    "oficio": "huésped",
+    "ciudad": "EXT",
+    "frases": [
+      "Necesito trasladarme mañana. Otra persona necesita quedarse; no podemos pedirle lo mismo a Virginia.",
+      "Aceptaría una habitación en otra casa si sabemos por dónde llegar."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_ext_turen",
+    "nombre": "Mateo",
+    "nodo": "ext_herreria",
+    "oficio": "aprendiz de Winifreda",
+    "ciudad": "EXT",
+    "frases": [
+      "Winifreda corrige mis manos antes de que terminen el movimiento. Quiero aprender sin esconder errores.",
+      "Tomé una herramienta sin permiso. Mi vergüenza no la va a devolver sola."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_ext_orven",
+    "nombre": "Haroldo",
+    "nodo": "ext_templo",
+    "oficio": "cuidador",
+    "ciudad": "EXT",
+    "frases": [
+      "Hay atención para caídos en combate. El recinto antiguo sigue otra oportunidad de acceso.",
+      "El trabajo de sanar no distingue a una familia por su apellido."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_ext_anira",
+    "nombre": "Luella",
+    "nodo": "ext_templo",
+    "oficio": "devota",
+    "ciudad": "EXT",
+    "frases": [
+      "Cuando termina el relevo, la nave principal queda vacía un momento.",
+      "No vengo a pedir explicaciones del palacio. Vengo a ayudar con las vendas."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_ext_kera",
+    "nombre": "Dorotea",
+    "nodo": "ext_camino",
+    "oficio": "guardia civil",
+    "ciudad": "EXT",
+    "frases": [
+      "El camino exterior continúa al este. Para el palacio, vuelve a la plaza y sigue al norte.",
+      "Revisar un permiso no requiere gritarle a su dueño."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_ext_rovel",
+    "nombre": "Chester",
+    "nodo": "ext_camino",
+    "oficio": "carretero",
+    "ciudad": "EXT",
+    "frases": [
+      "No pasaré por una calle a oscuras solo porque parezca más corta.",
+      "Puedo llevar equipaje por la ruta segura; las armas las llevan ustedes."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_ext_ilven",
+    "nombre": "Franklin",
+    "nodo": "ext_palacio_patio",
+    "oficio": "ordenanza",
+    "ciudad": "EXT",
+    "frases": [
+      "Este patio tiene control de entrada. Las reclamaciones civiles van al registro.",
+      "Que Natán te haya ayudado no te autoriza a entrar al palacio."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_ext_kalen",
+    "nombre": "Wilson",
+    "nodo": "ext_palacio_patio",
+    "oficio": "carpintero de mantenimiento",
+    "ciudad": "EXT",
+    "frases": [
+      "Para reparar dentro necesito una autorización concreta. Bram o Thrain conocerán ese oficio si trabajan aquí.",
+      "No presto ropa del personal para hacer favores a desconocidos."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_qaz_nessae",
+    "nombre": "Abena",
+    "nodo": "qaz_plaza",
+    "oficio": "guía de recepción",
+    "ciudad": "QAZ",
+    "frases": [
+      "La oficina está al norte; el muelle, al sur. El camino protegido sale por el este.",
+      "Si el traductor no entiende, reformulamos. No repetimos más fuerte."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_badu",
+    "nombre": "Badu",
+    "nodo": "qaz_plaza",
+    "oficio": "vecino",
+    "ciudad": "QAZ",
+    "frases": [
+      "Los robots patrullan rutas marcadas. El bosque continúa más allá de ellas.",
+      "Aquí también nos equivocamos con lo que prometemos a los visitantes."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_suli",
+    "nombre": "Yetunde",
+    "nodo": "qaz_oficina",
+    "oficio": "técnica de transcripciones",
+    "ciudad": "QAZ",
+    "frases": [
+      "Guardamos el contexto junto a la frase. Citar una respuesta sin la pregunta cambia mucho.",
+      "No poseemos una máquina que convierta cada testimonio en verdad."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_qaz_kesi",
+    "nombre": "Ngozi",
+    "nodo": "qaz_boticaria",
+    "oficio": "auxiliar sanitaria",
+    "ciudad": "QAZ",
+    "frases": [
+      "Las pruebas del kit se hacen con material de entrenamiento. A los pacientes no los usamos para probar instrucciones.",
+      "Si no sé repetir una indicación, la vuelvo a preguntar."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_makena",
+    "nombre": "Makena",
+    "nodo": "qaz_comedor",
+    "oficio": "cocinera",
+    "ciudad": "QAZ",
+    "frases": [
+      "Bongani reúne a la gente; yo dejo la comida al alcance, también de quien no quiere hablar.",
+      "Un plato puede esperar cinco minutos sin pedirte una historia."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_qaz_lumo",
+    "nombre": "Chidi",
+    "nodo": "qaz_comedor",
+    "oficio": "viajero acogido",
+    "ciudad": "QAZ",
+    "frases": [
+      "Perdí mi cuaderno en el agua. Aún me cuesta explicar qué había dentro.",
+      "Me sirve sentarme cerca de alguien, aunque no tenga nada preparado para decir."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_beni",
+    "nombre": "Sipho",
+    "nodo": "qaz_muelle",
+    "oficio": "responsable de acogida",
+    "ciudad": "QAZ",
+    "frases": [
+      "Quien llega del mar se registra aquí y después recibe indicaciones de atención.",
+      "Maese Ferro puede contar lo que vivió. No le exijo una versión perfecta al llegar."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_tavi",
+    "nombre": "Folake",
+    "nodo": "qaz_muelle",
+    "oficio": "operaria de grúa",
+    "ciudad": "QAZ",
+    "frases": [
+      "No retiramos restos mientras alguien pueda necesitar auxilio entre ellos.",
+      "Después veremos qué se puede devolver; primero quién ha vuelto."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_qaz_sefu",
+    "nombre": "Sefu",
+    "nodo": "qaz_posada",
+    "oficio": "huésped",
+    "ciudad": "QAZ",
+    "frases": [
+      "Bongani me preguntó el nombre antes de preguntarme de dónde venía.",
+      "Esa noche lo agradecí más que la sopa. Y la sopa era buena."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_zuri",
+    "nombre": "Zuri",
+    "nodo": "qaz_taller",
+    "oficio": "técnica de taller",
+    "ciudad": "QAZ",
+    "frases": [
+      "Probamos una modificación local antes de extenderla. El camino protegido tiene relevo.",
+      "Theron puede preguntar lo que quiera; aprender empieza por eso."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_mosi",
+    "nombre": "Mosi",
+    "nodo": "qaz_taller",
+    "oficio": "reparador",
+    "ciudad": "QAZ",
+    "frases": [
+      "Una pieza que solo nosotros podemos cambiar no sirve igual durante un viaje largo.",
+      "Omari me pidió una versión que pueda entender sin verme al lado."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_amali",
+    "nombre": "Akosua",
+    "nodo": "qaz_memorial",
+    "oficio": "cuidadora del memorial",
+    "ciudad": "QAZ",
+    "frases": [
+      "Puedes dejar un nombre o guardar silencio. No hacemos de cada pérdida una ceremonia obligatoria.",
+      "La atención urgente se organiza aquí cuando alguien del grupo cae."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Ampliación propuesta, conservar base"
+  },
+  {
+    "id": "vec_qaz_kito",
+    "nombre": "Kito",
+    "nodo": "qaz_memorial",
+    "oficio": "vecino",
+    "ciudad": "QAZ",
+    "frases": [
+      "Acompaño a quien no quiere entrar solo. No hace falta que me cuente a quién recuerda.",
+      "Bongani me avisará si necesitan una silla más en la mesa."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_nia",
+    "nombre": "Thandiwe",
+    "nodo": "qaz_camino",
+    "oficio": "operaria de relevo",
+    "ciudad": "QAZ",
+    "frases": [
+      "Kofi prueba la ruta; yo mantengo la vigilancia durante la revisión.",
+      "El límite de protección está señalado. Al otro lado necesitan su propio equipo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_tayo",
+    "nombre": "Akin",
+    "nodo": "qaz_hangar",
+    "oficio": "instructor auxiliar",
+    "ciudad": "QAZ",
+    "frases": [
+      "Las lecciones ocupan siete tardes distintas. Aterrizar también es parte del curso.",
+      "Ree puede repetir una explicación. El calendario no se termina repitiendo la misma tarde."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_nuru",
+    "nombre": "Nuru",
+    "nodo": "qaz_hangar",
+    "oficio": "alumna",
+    "ciudad": "QAZ",
+    "frases": [
+      "Kael no necesita un compañero concreto para aprender. Yo también empecé preguntando por cada mando.",
+      "Prefiero un aterrizaje correcto a un despegue vistoso."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_kena",
+    "nombre": "Amina",
+    "nodo": "qaz_puesto",
+    "oficio": "encargada de acogida",
+    "ciudad": "QAZ",
+    "frases": [
+      "Revisamos nombres para devolver a cada persona con su grupo. Estar retenido no significa estar muerto.",
+      "Puedes buscar a los dispersos en la costa y a los heridos en la boticaria."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_sani",
+    "nombre": "Kwame",
+    "nodo": "qaz_puesto",
+    "oficio": "mensajero",
+    "ciudad": "QAZ",
+    "frases": [
+      "Llevo noticias entre los tres puntos de rescate. Nadie tiene que desaparecer de la lista para hacer sitio.",
+      "Una confirmación corta vale mucho cuando alguien lleva esperando toda la mañana."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_yemi",
+    "nombre": "Yemi",
+    "nodo": "qaz_boveda3",
+    "oficio": "archivista",
+    "ciudad": "QAZ",
+    "frases": [
+      "Esta sala conserva documentos. Podemos explicar su procedencia; no tienes que leerlos todos para pedir ayuda.",
+      "Distingo un registro viejo de una respuesta actual."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "vec_qaz_oba",
+    "nombre": "Kwesi",
+    "nodo": "qaz_boveda3",
+    "oficio": "conservador",
+    "ciudad": "QAZ",
+    "frases": [
+      "Antes de abrir un soporte, reviso cómo se devuelve. Lo frágil también necesita una salida.",
+      "No inventaré una fecha para llenar un hueco del archivo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Reserva: base existente conservada"
+  },
+  {
+    "id": "arven_rovena",
+    "nombre": "Índigo",
+    "nodo": "rov_camino",
+    "oficio": "joven escolta en formación",
+    "ciudad": "ROV",
+    "frases": [
+      "Corro más rápido que cualquiera. Solo tengo que aprender qué hacer cuando me alcanzan.",
+      "Quiero usar estas manos para que algo llegue, no para que desaparezca."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Protegido: trío o vínculo de su historia"
+  },
+  {
+    "id": "ilis_rovena",
+    "nombre": "Azucena",
+    "nodo": "rov_boticaria",
+    "oficio": "aprendiz con don de Agua",
+    "ciudad": "ROV",
+    "frases": [
+      "Estoy practicando sola. No, no hay ningún paciente: solo este cuenco.",
+      "Intento curar y el agua se vuelve hielo. A veces me gusta mirarlo, hasta que recuerdo lo que esperan."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Protegido: trío o vínculo de su historia"
+  },
+  {
+    "id": "fael_wyndmere",
+    "nombre": "Bautista",
+    "nodo": "wyn_taberna",
+    "oficio": "aprendiz de sacerdote",
+    "ciudad": "WYN",
+    "frases": [
+      "Volveré con Anselmo mañana. Es una frase que me sale demasiado bien.",
+      "No quiero contar lo que pasó allí. Todavía no sé cómo."
+    ],
+    "arte": "marcador",
+    "autoridad": "Nuevo enlace para revisión de Gerardo",
+    "tratamiento_documental": "Protegido: trío o vínculo de su historia"
+  }
+]

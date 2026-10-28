@@ -1,0 +1,14 @@
+[
+  {
+    "path": "game/72_equipo_armas.rpy",
+    "sha256": "5c1a6f3abfe8493bd03f0d2d754a2895464f1ab48a569957dfa1d46b03c63bdc"
+  },
+  {
+    "path": "game/31_ciudadela_dialogos.rpy",
+    "sha256": "f1ee656a68bc789ca640807a75f8614acbc0fc66493b11cb82f447759ec2bc97"
+  },
+  {
+    "path": "game/65_campana_nodos.rpy",
+    "sha256": "16da6407b3643ebd4817222ec31e03301b075854dbcd0cd3f7e343ff521c8435"
+  }
+]

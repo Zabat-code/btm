@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "estado": "IMPLEMENTADO_JH",
+  "lint": "Sin errores ni advertencias de guion en copia aislada sin arnés QA",
+  "pruebas": [
+    "Cabaña cerrada antes de completar Ren",
+    "Entrada automática, descanso, una franja y rehén excluido de party/NPC/reclutamiento",
+    "Elyra: rescate por diálogo, intercambio, huida, partida tras un día y casa sin barco",
+    "Sable: espera nocturna y jefe opcional tras intercambio",
+    "Theron: humo y evacuación por diálogos, sin minijuego",
+    "Wren: runa rota, liberación antes del jefe obligatorio",
+    "Mira: vigilancia nocturna y clave, liberación antes del jefe",
+    "Dorian: retirada y reintento; tres batallas de tres más rey y dos imitadores",
+    "Tres acompañantes: uno retenido y dos fuera; guardar/cargar REAL conserva rehén y elección",
+    "Plazo: ocho franjas siguen abiertas, nueve liberan al rehén y activan piratas",
+    "Asalto libera antes de construir roster de rescates",
+    "Sin misión, piratas igualmente; tres apariciones, sin repetir en un mismo viaje",
+    "Reunión en casa obtenida, una vez, sin resucitar a Ysolda/Gorrak",
+    "RECORRIDO UI REAL: entrada automática, caminos normales, NPC en plaza/biblioteca/cabaña e intercambio",
+    "Guardada posterior al asalto sin visitar cabaña activa piratas y conserva otras misiones",
+    "IA REAL: tres acciones de invisibilidad, stats iguales/PV normales, dos tiradas 50/25/25 y revelación de imitador",
+    "Combate REAL de rey/imitadores, HUD y salida; asistencia para comprobar flujo, no balance",
+    "F10: entrada a prueba completa con selección de plan y restauración de flags, grupo y nivel al terminar",
+    "Dorian reintenta por la puerta ya rota y mantiene plan/oleadas",
+    "F10 aísla la contratación de Wren y restaura todos los flags/grupo",
+    "Tras liberar al rehén, esperar nueve franjas no omite el jefe obligatorio"
+  ],
+  "daga_3000_golpes": {
+    "ninguno": 1513,
+    "veneno": 731,
+    "sangrado": 756
+  },
+  "limites": [
+    "Combates de los recorridos narrativos abreviados solo en copia de QA.",
+    "IA del rey y combate real de HUD ejecutados; asistencia en ese combate para verificar flujo.",
+    "Balance de campaña y de Dorian pendiente de playtest manual.",
+    "Arte existente reutilizado; no diseños nuevos de personajes o guarida.",
+    "Caso sin dos compañeros disponibles avisa antes de activar, conforme a resolución de integración documentada."
+  ],
+  "prueba_manual": "F10 → Rey de los ladrones → Probar misión completa (partida temporal); restaura datos al terminar",
+  "demos": "No reconstruidas",
+  "partida_del_autor": "No operada",
+  "evidencia": [
+    "QA_RESULTADO.json",
+    "QA_CIERRE.json",
+    "QA_JEFE.png",
+    "QA_PLAZA.png",
+    "LINT_FINAL.txt"
+  ],
+  "fuente": "Dirección del autor y revisiones 2–7; decisiones de integración expuestas en ENTREGA.txt"
+}

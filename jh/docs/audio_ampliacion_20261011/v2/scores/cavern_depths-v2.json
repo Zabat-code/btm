@@ -1,0 +1,7301 @@
+{
+  "id": "cavern_depths",
+  "title": "Subsuelo · La roca escucha",
+  "bpm_quarter": 64,
+  "meter": [
+    5,
+    4
+  ],
+  "bars": 48,
+  "seconds": 225.0,
+  "midi": "docs/audio_ampliacion_20261011/v2/midi/cavern_depths-v2.mid",
+  "midi_sha256": "9b9937f9a5c8ccf1580fe567f14fb8ac71b7e2f3f50963bad6173699377ad9c4",
+  "sections": [
+    {
+      "name": "A",
+      "start_bar": 0,
+      "bars": 8
+    },
+    {
+      "name": "B",
+      "start_bar": 8,
+      "bars": 8
+    },
+    {
+      "name": "C",
+      "start_bar": 16,
+      "bars": 8
+    },
+    {
+      "name": "Avar",
+      "start_bar": 24,
+      "bars": 8
+    },
+    {
+      "name": "Return",
+      "start_bar": 32,
+      "bars": 8
+    },
+    {
+      "name": "Link",
+      "start_bar": 40,
+      "bars": 8
+    }
+  ],
+  "harmony": [
+    {
+      "bar": 0,
+      "section": "A",
+      "local_bar": 0,
+      "section_bars": 8,
+      "symbol": 0,
+      "root": 2,
+      "notes": [
+        50,
+        53,
+        57
+      ],
+      "pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 1,
+      "section": "A",
+      "local_bar": 1,
+      "section_bars": 8,
+      "symbol": 3,
+      "root": 7,
+      "notes": [
+        55,
+        58,
+        62
+      ],
+      "pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 2,
+      "section": "A",
+      "local_bar": 2,
+      "section_bars": 8,
+      "symbol": 1,
+      "root": 4,
+      "notes": [
+        52,
+        55,
+        58
+      ],
+      "pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 3,
+      "section": "A",
+      "local_bar": 3,
+      "section_bars": 8,
+      "symbol": 0,
+      "root": 2,
+      "notes": [
+        50,
+        53,
+        57
+      ],
+      "pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 4,
+      "section": "A",
+      "local_bar": 4,
+      "section_bars": 8,
+      "symbol": 5,
+      "root": 10,
+      "notes": [
+        58,
+        62,
+        65
+      ],
+      "pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "bar": 5,
+      "section": "A",
+      "local_bar": 5,
+      "section_bars": 8,
+      "symbol": 2,
+      "root": 5,
+      "notes": [
+        53,
+        57,
+        60
+      ],
+      "pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 6,
+      "section": "A",
+      "local_bar": 6,
+      "section_bars": 8,
+      "symbol": 4,
+      "root": 9,
+      "notes": [
+        57,
+        60,
+        64
+      ],
+      "pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "bar": 7,
+      "section": "A",
+      "local_bar": 7,
+      "section_bars": 8,
+      "symbol": 0,
+      "root": 2,
+      "notes": [
+        50,
+        53,
+        57
+      ],
+      "pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 8,
+      "section": "B",
+      "local_bar": 0,
+      "section_bars": 8,
+      "symbol": 5,
+      "root": 10,
+      "notes": [
+        58,
+        62,
+        65
+      ],
+      "pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "bar": 9,
+      "section": "B",
+      "local_bar": 1,
+      "section_bars": 8,
+      "symbol": 1,
+      "root": 4,
+      "notes": [
+        52,
+        55,
+        58
+      ],
+      "pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 10,
+      "section": "B",
+      "local_bar": 2,
+      "section_bars": 8,
+      "symbol": 3,
+      "root": 7,
+      "notes": [
+        55,
+        58,
+        62
+      ],
+      "pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 11,
+      "section": "B",
+      "local_bar": 3,
+      "section_bars": 8,
+      "symbol": 6,
+      "root": 0,
+      "notes": [
+        60,
+        64,
+        67
+      ],
+      "pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "bar": 12,
+      "section": "B",
+      "local_bar": 4,
+      "section_bars": 8,
+      "symbol": 2,
+      "root": 5,
+      "notes": [
+        53,
+        57,
+        60
+      ],
+      "pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 13,
+      "section": "B",
+      "local_bar": 5,
+      "section_bars": 8,
+      "symbol": 0,
+      "root": 2,
+      "notes": [
+        50,
+        53,
+        57
+      ],
+      "pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 14,
+      "section": "B",
+      "local_bar": 6,
+      "section_bars": 8,
+      "symbol": 3,
+      "root": 7,
+      "notes": [
+        55,
+        58,
+        62
+      ],
+      "pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 15,
+      "section": "B",
+      "local_bar": 7,
+      "section_bars": 8,
+      "symbol": 4,
+      "root": 9,
+      "notes": [
+        57,
+        60,
+        64
+      ],
+      "pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "bar": 16,
+      "section": "C",
+      "local_bar": 0,
+      "section_bars": 8,
+      "symbol": 1,
+      "root": 4,
+      "notes": [
+        52,
+        55,
+        58
+      ],
+      "pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 17,
+      "section": "C",
+      "local_bar": 1,
+      "section_bars": 8,
+      "symbol": 5,
+      "root": 10,
+      "notes": [
+        58,
+        62,
+        65
+      ],
+      "pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "bar": 18,
+      "section": "C",
+      "local_bar": 2,
+      "section_bars": 8,
+      "symbol": 0,
+      "root": 2,
+      "notes": [
+        50,
+        53,
+        57
+      ],
+      "pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 19,
+      "section": "C",
+      "local_bar": 3,
+      "section_bars": 8,
+      "symbol": 3,
+      "root": 7,
+      "notes": [
+        55,
+        58,
+        62
+      ],
+      "pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 20,
+      "section": "C",
+      "local_bar": 4,
+      "section_bars": 8,
+      "symbol": 2,
+      "root": 5,
+      "notes": [
+        53,
+        57,
+        60
+      ],
+      "pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 21,
+      "section": "C",
+      "local_bar": 5,
+      "section_bars": 8,
+      "symbol": 6,
+      "root": 0,
+      "notes": [
+        60,
+        64,
+        67
+      ],
+      "pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "bar": 22,
+      "section": "C",
+      "local_bar": 6,
+      "section_bars": 8,
+      "symbol": 4,
+      "root": 9,
+      "notes": [
+        57,
+        60,
+        64
+      ],
+      "pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "bar": 23,
+      "section": "C",
+      "local_bar": 7,
+      "section_bars": 8,
+      "symbol": 0,
+      "root": 2,
+      "notes": [
+        50,
+        53,
+        57
+      ],
+      "pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 24,
+      "section": "Avar",
+      "local_bar": 0,
+      "section_bars": 8,
+      "symbol": 0,
+      "root": 2,
+      "notes": [
+        50,
+        53,
+        57
+      ],
+      "pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 25,
+      "section": "Avar",
+      "local_bar": 1,
+      "section_bars": 8,
+      "symbol": 3,
+      "root": 7,
+      "notes": [
+        55,
+        58,
+        62
+      ],
+      "pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 26,
+      "section": "Avar",
+      "local_bar": 2,
+      "section_bars": 8,
+      "symbol": 1,
+      "root": 4,
+      "notes": [
+        52,
+        55,
+        58
+      ],
+      "pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 27,
+      "section": "Avar",
+      "local_bar": 3,
+      "section_bars": 8,
+      "symbol": 0,
+      "root": 2,
+      "notes": [
+        50,
+        53,
+        57
+      ],
+      "pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 28,
+      "section": "Avar",
+      "local_bar": 4,
+      "section_bars": 8,
+      "symbol": 5,
+      "root": 10,
+      "notes": [
+        58,
+        62,
+        65
+      ],
+      "pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "bar": 29,
+      "section": "Avar",
+      "local_bar": 5,
+      "section_bars": 8,
+      "symbol": 2,
+      "root": 5,
+      "notes": [
+        53,
+        57,
+        60
+      ],
+      "pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 30,
+      "section": "Avar",
+      "local_bar": 6,
+      "section_bars": 8,
+      "symbol": 4,
+      "root": 9,
+      "notes": [
+        57,
+        60,
+        64
+      ],
+      "pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "bar": 31,
+      "section": "Avar",
+      "local_bar": 7,
+      "section_bars": 8,
+      "symbol": 0,
+      "root": 2,
+      "notes": [
+        50,
+        53,
+        57
+      ],
+      "pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 32,
+      "section": "Return",
+      "local_bar": 0,
+      "section_bars": 8,
+      "symbol": 0,
+      "root": 2,
+      "notes": [
+        50,
+        53,
+        57
+      ],
+      "pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 33,
+      "section": "Return",
+      "local_bar": 1,
+      "section_bars": 8,
+      "symbol": 1,
+      "root": 4,
+      "notes": [
+        52,
+        55,
+        58
+      ],
+      "pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 34,
+      "section": "Return",
+      "local_bar": 2,
+      "section_bars": 8,
+      "symbol": 5,
+      "root": 10,
+      "notes": [
+        58,
+        62,
+        65
+      ],
+      "pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "bar": 35,
+      "section": "Return",
+      "local_bar": 3,
+      "section_bars": 8,
+      "symbol": 3,
+      "root": 7,
+      "notes": [
+        55,
+        58,
+        62
+      ],
+      "pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 36,
+      "section": "Return",
+      "local_bar": 4,
+      "section_bars": 8,
+      "symbol": 2,
+      "root": 5,
+      "notes": [
+        53,
+        57,
+        60
+      ],
+      "pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 37,
+      "section": "Return",
+      "local_bar": 5,
+      "section_bars": 8,
+      "symbol": 6,
+      "root": 0,
+      "notes": [
+        60,
+        64,
+        67
+      ],
+      "pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "bar": 38,
+      "section": "Return",
+      "local_bar": 6,
+      "section_bars": 8,
+      "symbol": 4,
+      "root": 9,
+      "notes": [
+        57,
+        60,
+        64
+      ],
+      "pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "bar": 39,
+      "section": "Return",
+      "local_bar": 7,
+      "section_bars": 8,
+      "symbol": 0,
+      "root": 2,
+      "notes": [
+        50,
+        53,
+        57
+      ],
+      "pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 40,
+      "section": "Link",
+      "local_bar": 0,
+      "section_bars": 8,
+      "symbol": 3,
+      "root": 7,
+      "notes": [
+        55,
+        58,
+        62
+      ],
+      "pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 41,
+      "section": "Link",
+      "local_bar": 1,
+      "section_bars": 8,
+      "symbol": 1,
+      "root": 4,
+      "notes": [
+        52,
+        55,
+        58
+      ],
+      "pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 42,
+      "section": "Link",
+      "local_bar": 2,
+      "section_bars": 8,
+      "symbol": 5,
+      "root": 10,
+      "notes": [
+        58,
+        62,
+        65
+      ],
+      "pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "bar": 43,
+      "section": "Link",
+      "local_bar": 3,
+      "section_bars": 8,
+      "symbol": 2,
+      "root": 5,
+      "notes": [
+        53,
+        57,
+        60
+      ],
+      "pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "bar": 44,
+      "section": "Link",
+      "local_bar": 4,
+      "section_bars": 8,
+      "symbol": 1,
+      "root": 4,
+      "notes": [
+        52,
+        55,
+        58
+      ],
+      "pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "bar": 45,
+      "section": "Link",
+      "local_bar": 5,
+      "section_bars": 8,
+      "symbol": 4,
+      "root": 9,
+      "notes": [
+        57,
+        60,
+        64
+      ],
+      "pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "bar": 46,
+      "section": "Link",
+      "local_bar": 6,
+      "section_bars": 8,
+      "symbol": 4,
+      "root": 9,
+      "notes": [
+        57,
+        60,
+        64
+      ],
+      "pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "bar": 47,
+      "section": "Link",
+      "local_bar": 7,
+      "section_bars": 8,
+      "symbol": 4,
+      "root": 9,
+      "notes": [
+        57,
+        60,
+        64
+      ],
+      "pcs": [
+        0,
+        4,
+        9
+      ]
+    }
+  ],
+  "events": [
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 0,
+      "off_tick": 462,
+      "nominal_off_tick": 480,
+      "velocity": 60,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 480,
+      "off_tick": 942,
+      "nominal_off_tick": 960,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 960,
+      "off_tick": 1182,
+      "nominal_off_tick": 1200,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 69,
+      "on_tick": 1440,
+      "off_tick": 1902,
+      "nominal_off_tick": 1920,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 1920,
+      "off_tick": 2142,
+      "nominal_off_tick": 2160,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 67,
+      "on_tick": 2400,
+      "off_tick": 3342,
+      "nominal_off_tick": 3360,
+      "velocity": 60,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 70,
+      "on_tick": 3360,
+      "off_tick": 3582,
+      "nominal_off_tick": 3600,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 67,
+      "on_tick": 3840,
+      "off_tick": 4542,
+      "nominal_off_tick": 4560,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 4800,
+      "off_tick": 5262,
+      "nominal_off_tick": 5280,
+      "velocity": 58,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 60,
+      "on_tick": 5520,
+      "off_tick": 5742,
+      "nominal_off_tick": 5760,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 5760,
+      "off_tick": 5982,
+      "nominal_off_tick": 6000,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 6240,
+      "off_tick": 6702,
+      "nominal_off_tick": 6720,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 6720,
+      "off_tick": 6942,
+      "nominal_off_tick": 6960,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 7200,
+      "off_tick": 8622,
+      "nominal_off_tick": 8640,
+      "velocity": 58,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 8640,
+      "off_tick": 9342,
+      "nominal_off_tick": 9360,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 9600,
+      "off_tick": 10062,
+      "nominal_off_tick": 10080,
+      "velocity": 58,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 10080,
+      "off_tick": 10542,
+      "nominal_off_tick": 10560,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 10560,
+      "off_tick": 10782,
+      "nominal_off_tick": 10800,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 70,
+      "on_tick": 11040,
+      "off_tick": 11502,
+      "nominal_off_tick": 11520,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 11520,
+      "off_tick": 11742,
+      "nominal_off_tick": 11760,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 12000,
+      "off_tick": 12942,
+      "nominal_off_tick": 12960,
+      "velocity": 58,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 69,
+      "on_tick": 12960,
+      "off_tick": 13182,
+      "nominal_off_tick": 13200,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 13440,
+      "off_tick": 14142,
+      "nominal_off_tick": 14160,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 14400,
+      "off_tick": 14862,
+      "nominal_off_tick": 14880,
+      "velocity": 60,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 60,
+      "on_tick": 15120,
+      "off_tick": 15342,
+      "nominal_off_tick": 15360,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 15360,
+      "off_tick": 15582,
+      "nominal_off_tick": 15600,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 15840,
+      "off_tick": 16302,
+      "nominal_off_tick": 16320,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 16320,
+      "off_tick": 16542,
+      "nominal_off_tick": 16560,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 16800,
+      "off_tick": 18222,
+      "nominal_off_tick": 18240,
+      "velocity": 58,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 18240,
+      "off_tick": 18942,
+      "nominal_off_tick": 18960,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 70,
+      "on_tick": 19200,
+      "off_tick": 19662,
+      "nominal_off_tick": 19680,
+      "velocity": 58,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 19680,
+      "off_tick": 20142,
+      "nominal_off_tick": 20160,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 20160,
+      "off_tick": 20382,
+      "nominal_off_tick": 20400,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 20640,
+      "off_tick": 21102,
+      "nominal_off_tick": 21120,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 21120,
+      "off_tick": 21342,
+      "nominal_off_tick": 21360,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 58,
+      "on_tick": 21600,
+      "off_tick": 22542,
+      "nominal_off_tick": 22560,
+      "velocity": 59,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 22560,
+      "off_tick": 22782,
+      "nominal_off_tick": 22800,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 23040,
+      "off_tick": 23742,
+      "nominal_off_tick": 23760,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 24000,
+      "off_tick": 24462,
+      "nominal_off_tick": 24480,
+      "velocity": 60,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 24720,
+      "off_tick": 24942,
+      "nominal_off_tick": 24960,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 24960,
+      "off_tick": 25182,
+      "nominal_off_tick": 25200,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 67,
+      "on_tick": 25440,
+      "off_tick": 25902,
+      "nominal_off_tick": 25920,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 70,
+      "on_tick": 25920,
+      "off_tick": 26142,
+      "nominal_off_tick": 26160,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 26400,
+      "off_tick": 27822,
+      "nominal_off_tick": 27840,
+      "velocity": 58,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 67,
+      "on_tick": 27840,
+      "off_tick": 28542,
+      "nominal_off_tick": 28560,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 58,
+      "on_tick": 38400,
+      "off_tick": 40302,
+      "nominal_off_tick": 40320,
+      "velocity": 60,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 58,
+      "on_tick": 42000,
+      "off_tick": 42222,
+      "nominal_off_tick": 42240,
+      "velocity": 60,
+      "role": "melody",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 43200,
+      "off_tick": 45102,
+      "nominal_off_tick": 45120,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 46800,
+      "off_tick": 47022,
+      "nominal_off_tick": 47040,
+      "velocity": 57,
+      "role": "melody",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 60,
+      "on_tick": 48000,
+      "off_tick": 49902,
+      "nominal_off_tick": 49920,
+      "velocity": 58,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 58,
+      "on_tick": 51600,
+      "off_tick": 51822,
+      "nominal_off_tick": 51840,
+      "velocity": 57,
+      "role": "melody",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 69,
+      "on_tick": 52800,
+      "off_tick": 54702,
+      "nominal_off_tick": 54720,
+      "velocity": 57,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 56400,
+      "off_tick": 56622,
+      "nominal_off_tick": 56640,
+      "velocity": 58,
+      "role": "melody",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 57600,
+      "off_tick": 58542,
+      "nominal_off_tick": 58560,
+      "velocity": 59,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 58560,
+      "off_tick": 58782,
+      "nominal_off_tick": 58800,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 69,
+      "on_tick": 59040,
+      "off_tick": 59742,
+      "nominal_off_tick": 59760,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 67,
+      "on_tick": 60000,
+      "off_tick": 60462,
+      "nominal_off_tick": 60480,
+      "velocity": 59,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 69,
+      "on_tick": 60720,
+      "off_tick": 60942,
+      "nominal_off_tick": 60960,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 67,
+      "on_tick": 60960,
+      "off_tick": 61182,
+      "nominal_off_tick": 61200,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 61440,
+      "off_tick": 61902,
+      "nominal_off_tick": 61920,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 61920,
+      "off_tick": 62142,
+      "nominal_off_tick": 62160,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 62400,
+      "off_tick": 63822,
+      "nominal_off_tick": 63840,
+      "velocity": 57,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 58,
+      "on_tick": 63840,
+      "off_tick": 64542,
+      "nominal_off_tick": 64560,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 64800,
+      "off_tick": 65262,
+      "nominal_off_tick": 65280,
+      "velocity": 57,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 65280,
+      "off_tick": 65742,
+      "nominal_off_tick": 65760,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 65760,
+      "off_tick": 65982,
+      "nominal_off_tick": 66000,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 66240,
+      "off_tick": 66702,
+      "nominal_off_tick": 66720,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 66720,
+      "off_tick": 66942,
+      "nominal_off_tick": 66960,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 67200,
+      "off_tick": 68142,
+      "nominal_off_tick": 68160,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 68160,
+      "off_tick": 68382,
+      "nominal_off_tick": 68400,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 70,
+      "on_tick": 68640,
+      "off_tick": 69342,
+      "nominal_off_tick": 69360,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 69,
+      "on_tick": 69600,
+      "off_tick": 70062,
+      "nominal_off_tick": 70080,
+      "velocity": 60,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 69,
+      "on_tick": 70320,
+      "off_tick": 70542,
+      "nominal_off_tick": 70560,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 69,
+      "on_tick": 70560,
+      "off_tick": 70782,
+      "nominal_off_tick": 70800,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 60,
+      "on_tick": 71040,
+      "off_tick": 71502,
+      "nominal_off_tick": 71520,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 71520,
+      "off_tick": 71742,
+      "nominal_off_tick": 71760,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 72000,
+      "off_tick": 73422,
+      "nominal_off_tick": 73440,
+      "velocity": 58,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 60,
+      "on_tick": 73440,
+      "off_tick": 74142,
+      "nominal_off_tick": 74160,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 74400,
+      "off_tick": 74862,
+      "nominal_off_tick": 74880,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 74880,
+      "off_tick": 75342,
+      "nominal_off_tick": 75360,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 75360,
+      "off_tick": 75582,
+      "nominal_off_tick": 75600,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 75840,
+      "off_tick": 76302,
+      "nominal_off_tick": 76320,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 76320,
+      "off_tick": 76542,
+      "nominal_off_tick": 76560,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 76800,
+      "off_tick": 77262,
+      "nominal_off_tick": 77280,
+      "velocity": 59,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 77280,
+      "off_tick": 77742,
+      "nominal_off_tick": 77760,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 77760,
+      "off_tick": 77982,
+      "nominal_off_tick": 78000,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 69,
+      "on_tick": 78240,
+      "off_tick": 78702,
+      "nominal_off_tick": 78720,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 78720,
+      "off_tick": 78942,
+      "nominal_off_tick": 78960,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 67,
+      "on_tick": 79200,
+      "off_tick": 80142,
+      "nominal_off_tick": 80160,
+      "velocity": 60,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 70,
+      "on_tick": 80160,
+      "off_tick": 80382,
+      "nominal_off_tick": 80400,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 80640,
+      "off_tick": 81342,
+      "nominal_off_tick": 81360,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 81600,
+      "off_tick": 82062,
+      "nominal_off_tick": 82080,
+      "velocity": 59,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 60,
+      "on_tick": 82320,
+      "off_tick": 82542,
+      "nominal_off_tick": 82560,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 82560,
+      "off_tick": 82782,
+      "nominal_off_tick": 82800,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 83040,
+      "off_tick": 83502,
+      "nominal_off_tick": 83520,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 83520,
+      "off_tick": 83742,
+      "nominal_off_tick": 83760,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 84000,
+      "off_tick": 85422,
+      "nominal_off_tick": 85440,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 85440,
+      "off_tick": 86142,
+      "nominal_off_tick": 86160,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 60,
+      "on_tick": 86400,
+      "off_tick": 86862,
+      "nominal_off_tick": 86880,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 86880,
+      "off_tick": 87342,
+      "nominal_off_tick": 87360,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 87360,
+      "off_tick": 87582,
+      "nominal_off_tick": 87600,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 69,
+      "on_tick": 87840,
+      "off_tick": 88302,
+      "nominal_off_tick": 88320,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 88320,
+      "off_tick": 88542,
+      "nominal_off_tick": 88560,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 67,
+      "on_tick": 88800,
+      "off_tick": 89742,
+      "nominal_off_tick": 89760,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 67,
+      "on_tick": 89760,
+      "off_tick": 89982,
+      "nominal_off_tick": 90000,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 90240,
+      "off_tick": 90942,
+      "nominal_off_tick": 90960,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 91200,
+      "off_tick": 91662,
+      "nominal_off_tick": 91680,
+      "velocity": 60,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 60,
+      "on_tick": 91920,
+      "off_tick": 92142,
+      "nominal_off_tick": 92160,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 92160,
+      "off_tick": 92382,
+      "nominal_off_tick": 92400,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 92640,
+      "off_tick": 93102,
+      "nominal_off_tick": 93120,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 93120,
+      "off_tick": 93342,
+      "nominal_off_tick": 93360,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 93600,
+      "off_tick": 95022,
+      "nominal_off_tick": 95040,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 95040,
+      "off_tick": 95742,
+      "nominal_off_tick": 95760,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 96000,
+      "off_tick": 96462,
+      "nominal_off_tick": 96480,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 96480,
+      "off_tick": 96942,
+      "nominal_off_tick": 96960,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 67,
+      "on_tick": 96960,
+      "off_tick": 97182,
+      "nominal_off_tick": 97200,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 70,
+      "on_tick": 97440,
+      "off_tick": 97902,
+      "nominal_off_tick": 97920,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 67,
+      "on_tick": 97920,
+      "off_tick": 98142,
+      "nominal_off_tick": 98160,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 67,
+      "on_tick": 98400,
+      "off_tick": 99342,
+      "nominal_off_tick": 99360,
+      "velocity": 58,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 70,
+      "on_tick": 99360,
+      "off_tick": 99582,
+      "nominal_off_tick": 99600,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 99840,
+      "off_tick": 100542,
+      "nominal_off_tick": 100560,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 100800,
+      "off_tick": 101262,
+      "nominal_off_tick": 101280,
+      "velocity": 58,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 60,
+      "on_tick": 101520,
+      "off_tick": 101742,
+      "nominal_off_tick": 101760,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 101760,
+      "off_tick": 101982,
+      "nominal_off_tick": 102000,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 102240,
+      "off_tick": 102702,
+      "nominal_off_tick": 102720,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 62,
+      "on_tick": 102720,
+      "off_tick": 102942,
+      "nominal_off_tick": 102960,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 65,
+      "on_tick": 103200,
+      "off_tick": 104622,
+      "nominal_off_tick": 104640,
+      "velocity": 59,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 60,
+      "on_tick": 104640,
+      "off_tick": 105342,
+      "nominal_off_tick": 105360,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 105600,
+      "off_tick": 107742,
+      "nominal_off_tick": 107760,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 69,
+      "on_tick": 108000,
+      "off_tick": 110142,
+      "nominal_off_tick": 110160,
+      "velocity": 59,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 64,
+      "on_tick": 110400,
+      "off_tick": 112542,
+      "nominal_off_tick": 112560,
+      "velocity": 57,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 0,
+      "note": 72,
+      "on_tick": 112800,
+      "off_tick": 114942,
+      "nominal_off_tick": 114960,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 50,
+      "on_tick": 0,
+      "off_tick": 222,
+      "nominal_off_tick": 240,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 1440,
+      "off_tick": 1662,
+      "nominal_off_tick": 1680,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 55,
+      "on_tick": 2400,
+      "off_tick": 2622,
+      "nominal_off_tick": 2640,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 58,
+      "on_tick": 3840,
+      "off_tick": 4062,
+      "nominal_off_tick": 4080,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 55,
+      "on_tick": 4800,
+      "off_tick": 5022,
+      "nominal_off_tick": 5040,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 58,
+      "on_tick": 6240,
+      "off_tick": 6462,
+      "nominal_off_tick": 6480,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 50,
+      "on_tick": 7200,
+      "off_tick": 7422,
+      "nominal_off_tick": 7440,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 8640,
+      "off_tick": 8862,
+      "nominal_off_tick": 8880,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 58,
+      "on_tick": 9600,
+      "off_tick": 9822,
+      "nominal_off_tick": 9840,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 62,
+      "on_tick": 11040,
+      "off_tick": 11262,
+      "nominal_off_tick": 11280,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 12000,
+      "off_tick": 12222,
+      "nominal_off_tick": 12240,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 57,
+      "on_tick": 13440,
+      "off_tick": 13662,
+      "nominal_off_tick": 13680,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 60,
+      "on_tick": 14400,
+      "off_tick": 14622,
+      "nominal_off_tick": 14640,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 64,
+      "on_tick": 15840,
+      "off_tick": 16062,
+      "nominal_off_tick": 16080,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 50,
+      "on_tick": 16800,
+      "off_tick": 17022,
+      "nominal_off_tick": 17040,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 18240,
+      "off_tick": 18462,
+      "nominal_off_tick": 18480,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 58,
+      "on_tick": 19200,
+      "off_tick": 19422,
+      "nominal_off_tick": 19440,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 62,
+      "on_tick": 20640,
+      "off_tick": 20862,
+      "nominal_off_tick": 20880,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 52,
+      "on_tick": 21600,
+      "off_tick": 21822,
+      "nominal_off_tick": 21840,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 55,
+      "on_tick": 23040,
+      "off_tick": 23262,
+      "nominal_off_tick": 23280,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 58,
+      "on_tick": 24000,
+      "off_tick": 24222,
+      "nominal_off_tick": 24240,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 62,
+      "on_tick": 25440,
+      "off_tick": 25662,
+      "nominal_off_tick": 25680,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 60,
+      "on_tick": 26400,
+      "off_tick": 26622,
+      "nominal_off_tick": 26640,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 64,
+      "on_tick": 27840,
+      "off_tick": 28062,
+      "nominal_off_tick": 28080,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 28800,
+      "off_tick": 29022,
+      "nominal_off_tick": 29040,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 57,
+      "on_tick": 30240,
+      "off_tick": 30462,
+      "nominal_off_tick": 30480,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 50,
+      "on_tick": 31200,
+      "off_tick": 31422,
+      "nominal_off_tick": 31440,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 32640,
+      "off_tick": 32862,
+      "nominal_off_tick": 32880,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 58,
+      "on_tick": 33600,
+      "off_tick": 33822,
+      "nominal_off_tick": 33840,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 62,
+      "on_tick": 35040,
+      "off_tick": 35262,
+      "nominal_off_tick": 35280,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 57,
+      "on_tick": 36000,
+      "off_tick": 36222,
+      "nominal_off_tick": 36240,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 60,
+      "on_tick": 37440,
+      "off_tick": 37662,
+      "nominal_off_tick": 37680,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 52,
+      "on_tick": 38400,
+      "off_tick": 38622,
+      "nominal_off_tick": 38640,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 58,
+      "on_tick": 40800,
+      "off_tick": 41022,
+      "nominal_off_tick": 41040,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 43200,
+      "off_tick": 43422,
+      "nominal_off_tick": 43440,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 55,
+      "on_tick": 45600,
+      "off_tick": 45822,
+      "nominal_off_tick": 45840,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 48000,
+      "off_tick": 48222,
+      "nominal_off_tick": 48240,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 60,
+      "on_tick": 50400,
+      "off_tick": 50622,
+      "nominal_off_tick": 50640,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 60,
+      "on_tick": 52800,
+      "off_tick": 53022,
+      "nominal_off_tick": 53040,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 50,
+      "on_tick": 55200,
+      "off_tick": 55422,
+      "nominal_off_tick": 55440,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 50,
+      "on_tick": 57600,
+      "off_tick": 57822,
+      "nominal_off_tick": 57840,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 59040,
+      "off_tick": 59262,
+      "nominal_off_tick": 59280,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 55,
+      "on_tick": 60000,
+      "off_tick": 60222,
+      "nominal_off_tick": 60240,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 58,
+      "on_tick": 61440,
+      "off_tick": 61662,
+      "nominal_off_tick": 61680,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 55,
+      "on_tick": 62400,
+      "off_tick": 62622,
+      "nominal_off_tick": 62640,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 58,
+      "on_tick": 63840,
+      "off_tick": 64062,
+      "nominal_off_tick": 64080,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 50,
+      "on_tick": 64800,
+      "off_tick": 65022,
+      "nominal_off_tick": 65040,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 66240,
+      "off_tick": 66462,
+      "nominal_off_tick": 66480,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 58,
+      "on_tick": 67200,
+      "off_tick": 67422,
+      "nominal_off_tick": 67440,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 62,
+      "on_tick": 68640,
+      "off_tick": 68862,
+      "nominal_off_tick": 68880,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 69600,
+      "off_tick": 69822,
+      "nominal_off_tick": 69840,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 57,
+      "on_tick": 71040,
+      "off_tick": 71262,
+      "nominal_off_tick": 71280,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 60,
+      "on_tick": 72000,
+      "off_tick": 72222,
+      "nominal_off_tick": 72240,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 64,
+      "on_tick": 73440,
+      "off_tick": 73662,
+      "nominal_off_tick": 73680,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 50,
+      "on_tick": 74400,
+      "off_tick": 74622,
+      "nominal_off_tick": 74640,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 75840,
+      "off_tick": 76062,
+      "nominal_off_tick": 76080,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 50,
+      "on_tick": 76800,
+      "off_tick": 77022,
+      "nominal_off_tick": 77040,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 78240,
+      "off_tick": 78462,
+      "nominal_off_tick": 78480,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 52,
+      "on_tick": 79200,
+      "off_tick": 79422,
+      "nominal_off_tick": 79440,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 55,
+      "on_tick": 80640,
+      "off_tick": 80862,
+      "nominal_off_tick": 80880,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 62,
+      "on_tick": 81600,
+      "off_tick": 81822,
+      "nominal_off_tick": 81840,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 65,
+      "on_tick": 83040,
+      "off_tick": 83262,
+      "nominal_off_tick": 83280,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 55,
+      "on_tick": 84000,
+      "off_tick": 84222,
+      "nominal_off_tick": 84240,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 58,
+      "on_tick": 85440,
+      "off_tick": 85662,
+      "nominal_off_tick": 85680,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 86400,
+      "off_tick": 86622,
+      "nominal_off_tick": 86640,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 57,
+      "on_tick": 87840,
+      "off_tick": 88062,
+      "nominal_off_tick": 88080,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 60,
+      "on_tick": 88800,
+      "off_tick": 89022,
+      "nominal_off_tick": 89040,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 64,
+      "on_tick": 90240,
+      "off_tick": 90462,
+      "nominal_off_tick": 90480,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 60,
+      "on_tick": 91200,
+      "off_tick": 91422,
+      "nominal_off_tick": 91440,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 64,
+      "on_tick": 92640,
+      "off_tick": 92862,
+      "nominal_off_tick": 92880,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 50,
+      "on_tick": 93600,
+      "off_tick": 93822,
+      "nominal_off_tick": 93840,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 95040,
+      "off_tick": 95262,
+      "nominal_off_tick": 95280,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 55,
+      "on_tick": 96000,
+      "off_tick": 96222,
+      "nominal_off_tick": 96240,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 58,
+      "on_tick": 97440,
+      "off_tick": 97662,
+      "nominal_off_tick": 97680,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 52,
+      "on_tick": 98400,
+      "off_tick": 98622,
+      "nominal_off_tick": 98640,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 55,
+      "on_tick": 99840,
+      "off_tick": 100062,
+      "nominal_off_tick": 100080,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 62,
+      "on_tick": 100800,
+      "off_tick": 101022,
+      "nominal_off_tick": 101040,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 65,
+      "on_tick": 102240,
+      "off_tick": 102462,
+      "nominal_off_tick": 102480,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 53,
+      "on_tick": 103200,
+      "off_tick": 103422,
+      "nominal_off_tick": 103440,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 57,
+      "on_tick": 104640,
+      "off_tick": 104862,
+      "nominal_off_tick": 104880,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 52,
+      "on_tick": 105600,
+      "off_tick": 105822,
+      "nominal_off_tick": 105840,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 55,
+      "on_tick": 107040,
+      "off_tick": 107262,
+      "nominal_off_tick": 107280,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 57,
+      "on_tick": 108000,
+      "off_tick": 108222,
+      "nominal_off_tick": 108240,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 60,
+      "on_tick": 109440,
+      "off_tick": 109662,
+      "nominal_off_tick": 109680,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 60,
+      "on_tick": 110400,
+      "off_tick": 110622,
+      "nominal_off_tick": 110640,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 64,
+      "on_tick": 111840,
+      "off_tick": 112062,
+      "nominal_off_tick": 112080,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 57,
+      "on_tick": 112800,
+      "off_tick": 113022,
+      "nominal_off_tick": 113040,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 1,
+      "note": 60,
+      "on_tick": 114240,
+      "off_tick": 114462,
+      "nominal_off_tick": 114480,
+      "velocity": 41,
+      "role": "pulse",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 69,
+      "on_tick": 28800,
+      "off_tick": 29262,
+      "nominal_off_tick": 29280,
+      "velocity": 56,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 69,
+      "on_tick": 29280,
+      "off_tick": 29742,
+      "nominal_off_tick": 29760,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 60,
+      "on_tick": 29760,
+      "off_tick": 29982,
+      "nominal_off_tick": 30000,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 65,
+      "on_tick": 30240,
+      "off_tick": 30702,
+      "nominal_off_tick": 30720,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 60,
+      "on_tick": 30720,
+      "off_tick": 30942,
+      "nominal_off_tick": 30960,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 62,
+      "on_tick": 31200,
+      "off_tick": 32142,
+      "nominal_off_tick": 32160,
+      "velocity": 58,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 65,
+      "on_tick": 32160,
+      "off_tick": 32382,
+      "nominal_off_tick": 32400,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 62,
+      "on_tick": 32640,
+      "off_tick": 33342,
+      "nominal_off_tick": 33360,
+      "velocity": 55,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 62,
+      "on_tick": 33600,
+      "off_tick": 34062,
+      "nominal_off_tick": 34080,
+      "velocity": 60,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 64,
+      "on_tick": 34320,
+      "off_tick": 34542,
+      "nominal_off_tick": 34560,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 62,
+      "on_tick": 34560,
+      "off_tick": 34782,
+      "nominal_off_tick": 34800,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 67,
+      "on_tick": 35040,
+      "off_tick": 35502,
+      "nominal_off_tick": 35520,
+      "velocity": 54,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 70,
+      "on_tick": 35520,
+      "off_tick": 35742,
+      "nominal_off_tick": 35760,
+      "velocity": 53,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 64,
+      "on_tick": 36000,
+      "off_tick": 37422,
+      "nominal_off_tick": 37440,
+      "velocity": 60,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 69,
+      "on_tick": 37440,
+      "off_tick": 38142,
+      "nominal_off_tick": 38160,
+      "velocity": 52,
+      "role": "melody",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 70,
+      "on_tick": 62160,
+      "off_tick": 62382,
+      "nominal_off_tick": 62400,
+      "velocity": 44,
+      "role": "reply",
+      "anchor": true,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 60,
+      "on_tick": 71760,
+      "off_tick": 71982,
+      "nominal_off_tick": 72000,
+      "velocity": 44,
+      "role": "reply",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 70,
+      "on_tick": 81360,
+      "off_tick": 81582,
+      "nominal_off_tick": 81600,
+      "velocity": 44,
+      "role": "reply",
+      "anchor": true,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 2,
+      "note": 60,
+      "on_tick": 90960,
+      "off_tick": 91182,
+      "nominal_off_tick": 91200,
+      "velocity": 44,
+      "role": "reply",
+      "anchor": true,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 38,
+      "on_tick": 0,
+      "off_tick": 1422,
+      "nominal_off_tick": 1440,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 1440,
+      "off_tick": 2382,
+      "nominal_off_tick": 2400,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 43,
+      "on_tick": 2400,
+      "off_tick": 3822,
+      "nominal_off_tick": 3840,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 50,
+      "on_tick": 3840,
+      "off_tick": 4782,
+      "nominal_off_tick": 4800,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 40,
+      "on_tick": 4800,
+      "off_tick": 6222,
+      "nominal_off_tick": 6240,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 46,
+      "on_tick": 6240,
+      "off_tick": 7182,
+      "nominal_off_tick": 7200,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 38,
+      "on_tick": 7200,
+      "off_tick": 8622,
+      "nominal_off_tick": 8640,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 8640,
+      "off_tick": 9582,
+      "nominal_off_tick": 9600,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 46,
+      "on_tick": 9600,
+      "off_tick": 11022,
+      "nominal_off_tick": 11040,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 50,
+      "on_tick": 11040,
+      "off_tick": 11982,
+      "nominal_off_tick": 12000,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 41,
+      "on_tick": 12000,
+      "off_tick": 13422,
+      "nominal_off_tick": 13440,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 48,
+      "on_tick": 13440,
+      "off_tick": 14382,
+      "nominal_off_tick": 14400,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 14400,
+      "off_tick": 15822,
+      "nominal_off_tick": 15840,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 52,
+      "on_tick": 15840,
+      "off_tick": 16782,
+      "nominal_off_tick": 16800,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 38,
+      "on_tick": 16800,
+      "off_tick": 18222,
+      "nominal_off_tick": 18240,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 18240,
+      "off_tick": 19182,
+      "nominal_off_tick": 19200,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 46,
+      "on_tick": 19200,
+      "off_tick": 20622,
+      "nominal_off_tick": 20640,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 50,
+      "on_tick": 20640,
+      "off_tick": 21582,
+      "nominal_off_tick": 21600,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 40,
+      "on_tick": 21600,
+      "off_tick": 23022,
+      "nominal_off_tick": 23040,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 46,
+      "on_tick": 23040,
+      "off_tick": 23982,
+      "nominal_off_tick": 24000,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 43,
+      "on_tick": 24000,
+      "off_tick": 25422,
+      "nominal_off_tick": 25440,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 50,
+      "on_tick": 25440,
+      "off_tick": 26382,
+      "nominal_off_tick": 26400,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 36,
+      "on_tick": 26400,
+      "off_tick": 27822,
+      "nominal_off_tick": 27840,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 43,
+      "on_tick": 27840,
+      "off_tick": 28782,
+      "nominal_off_tick": 28800,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 41,
+      "on_tick": 28800,
+      "off_tick": 30222,
+      "nominal_off_tick": 30240,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 48,
+      "on_tick": 30240,
+      "off_tick": 31182,
+      "nominal_off_tick": 31200,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 38,
+      "on_tick": 31200,
+      "off_tick": 32622,
+      "nominal_off_tick": 32640,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 32640,
+      "off_tick": 33582,
+      "nominal_off_tick": 33600,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 43,
+      "on_tick": 33600,
+      "off_tick": 35022,
+      "nominal_off_tick": 35040,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 50,
+      "on_tick": 35040,
+      "off_tick": 35982,
+      "nominal_off_tick": 36000,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 36000,
+      "off_tick": 37422,
+      "nominal_off_tick": 37440,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 52,
+      "on_tick": 37440,
+      "off_tick": 38382,
+      "nominal_off_tick": 38400,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 40,
+      "on_tick": 38400,
+      "off_tick": 39822,
+      "nominal_off_tick": 39840,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 46,
+      "on_tick": 39840,
+      "off_tick": 40782,
+      "nominal_off_tick": 40800,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 46,
+      "on_tick": 40800,
+      "off_tick": 42222,
+      "nominal_off_tick": 42240,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 50,
+      "on_tick": 42240,
+      "off_tick": 43182,
+      "nominal_off_tick": 43200,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 38,
+      "on_tick": 43200,
+      "off_tick": 44622,
+      "nominal_off_tick": 44640,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 44640,
+      "off_tick": 45582,
+      "nominal_off_tick": 45600,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 43,
+      "on_tick": 45600,
+      "off_tick": 47022,
+      "nominal_off_tick": 47040,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 50,
+      "on_tick": 47040,
+      "off_tick": 47982,
+      "nominal_off_tick": 48000,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 41,
+      "on_tick": 48000,
+      "off_tick": 49422,
+      "nominal_off_tick": 49440,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 48,
+      "on_tick": 49440,
+      "off_tick": 50382,
+      "nominal_off_tick": 50400,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 36,
+      "on_tick": 50400,
+      "off_tick": 51822,
+      "nominal_off_tick": 51840,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 43,
+      "on_tick": 51840,
+      "off_tick": 52782,
+      "nominal_off_tick": 52800,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 52800,
+      "off_tick": 54222,
+      "nominal_off_tick": 54240,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 52,
+      "on_tick": 54240,
+      "off_tick": 55182,
+      "nominal_off_tick": 55200,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 38,
+      "on_tick": 55200,
+      "off_tick": 56622,
+      "nominal_off_tick": 56640,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 56640,
+      "off_tick": 57582,
+      "nominal_off_tick": 57600,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 38,
+      "on_tick": 57600,
+      "off_tick": 59022,
+      "nominal_off_tick": 59040,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 59040,
+      "off_tick": 59982,
+      "nominal_off_tick": 60000,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 43,
+      "on_tick": 60000,
+      "off_tick": 61422,
+      "nominal_off_tick": 61440,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 50,
+      "on_tick": 61440,
+      "off_tick": 62382,
+      "nominal_off_tick": 62400,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 40,
+      "on_tick": 62400,
+      "off_tick": 63822,
+      "nominal_off_tick": 63840,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 46,
+      "on_tick": 63840,
+      "off_tick": 64782,
+      "nominal_off_tick": 64800,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 38,
+      "on_tick": 64800,
+      "off_tick": 66222,
+      "nominal_off_tick": 66240,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 66240,
+      "off_tick": 67182,
+      "nominal_off_tick": 67200,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 46,
+      "on_tick": 67200,
+      "off_tick": 68622,
+      "nominal_off_tick": 68640,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 50,
+      "on_tick": 68640,
+      "off_tick": 69582,
+      "nominal_off_tick": 69600,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 41,
+      "on_tick": 69600,
+      "off_tick": 71022,
+      "nominal_off_tick": 71040,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 48,
+      "on_tick": 71040,
+      "off_tick": 71982,
+      "nominal_off_tick": 72000,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 72000,
+      "off_tick": 73422,
+      "nominal_off_tick": 73440,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 52,
+      "on_tick": 73440,
+      "off_tick": 74382,
+      "nominal_off_tick": 74400,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 38,
+      "on_tick": 74400,
+      "off_tick": 75822,
+      "nominal_off_tick": 75840,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 75840,
+      "off_tick": 76782,
+      "nominal_off_tick": 76800,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 38,
+      "on_tick": 76800,
+      "off_tick": 78222,
+      "nominal_off_tick": 78240,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 78240,
+      "off_tick": 79182,
+      "nominal_off_tick": 79200,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 40,
+      "on_tick": 79200,
+      "off_tick": 80622,
+      "nominal_off_tick": 80640,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 46,
+      "on_tick": 80640,
+      "off_tick": 81582,
+      "nominal_off_tick": 81600,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 46,
+      "on_tick": 81600,
+      "off_tick": 83022,
+      "nominal_off_tick": 83040,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 50,
+      "on_tick": 83040,
+      "off_tick": 83982,
+      "nominal_off_tick": 84000,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 43,
+      "on_tick": 84000,
+      "off_tick": 85422,
+      "nominal_off_tick": 85440,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 50,
+      "on_tick": 85440,
+      "off_tick": 86382,
+      "nominal_off_tick": 86400,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 41,
+      "on_tick": 86400,
+      "off_tick": 87822,
+      "nominal_off_tick": 87840,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 48,
+      "on_tick": 87840,
+      "off_tick": 88782,
+      "nominal_off_tick": 88800,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 36,
+      "on_tick": 88800,
+      "off_tick": 90222,
+      "nominal_off_tick": 90240,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 43,
+      "on_tick": 90240,
+      "off_tick": 91182,
+      "nominal_off_tick": 91200,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 91200,
+      "off_tick": 92622,
+      "nominal_off_tick": 92640,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 52,
+      "on_tick": 92640,
+      "off_tick": 93582,
+      "nominal_off_tick": 93600,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 38,
+      "on_tick": 93600,
+      "off_tick": 95022,
+      "nominal_off_tick": 95040,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 95040,
+      "off_tick": 95982,
+      "nominal_off_tick": 96000,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 43,
+      "on_tick": 96000,
+      "off_tick": 97422,
+      "nominal_off_tick": 97440,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 50,
+      "on_tick": 97440,
+      "off_tick": 98382,
+      "nominal_off_tick": 98400,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 40,
+      "on_tick": 98400,
+      "off_tick": 99822,
+      "nominal_off_tick": 99840,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 46,
+      "on_tick": 99840,
+      "off_tick": 100782,
+      "nominal_off_tick": 100800,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 46,
+      "on_tick": 100800,
+      "off_tick": 102222,
+      "nominal_off_tick": 102240,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 50,
+      "on_tick": 102240,
+      "off_tick": 103182,
+      "nominal_off_tick": 103200,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 41,
+      "on_tick": 103200,
+      "off_tick": 104622,
+      "nominal_off_tick": 104640,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 48,
+      "on_tick": 104640,
+      "off_tick": 105582,
+      "nominal_off_tick": 105600,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 40,
+      "on_tick": 105600,
+      "off_tick": 107022,
+      "nominal_off_tick": 107040,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 46,
+      "on_tick": 107040,
+      "off_tick": 107982,
+      "nominal_off_tick": 108000,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 108000,
+      "off_tick": 109422,
+      "nominal_off_tick": 109440,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 52,
+      "on_tick": 109440,
+      "off_tick": 110382,
+      "nominal_off_tick": 110400,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 110400,
+      "off_tick": 111822,
+      "nominal_off_tick": 111840,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 52,
+      "on_tick": 111840,
+      "off_tick": 112782,
+      "nominal_off_tick": 112800,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 45,
+      "on_tick": 112800,
+      "off_tick": 114222,
+      "nominal_off_tick": 114240,
+      "velocity": 46,
+      "role": "bass_3",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 3,
+      "note": 52,
+      "on_tick": 114240,
+      "off_tick": 115182,
+      "nominal_off_tick": 115200,
+      "velocity": 40,
+      "role": "bass_2",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 38,
+      "on_tick": 0,
+      "off_tick": 2280,
+      "nominal_off_tick": 2400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 41,
+      "on_tick": 0,
+      "off_tick": 2280,
+      "nominal_off_tick": 2400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 43,
+      "on_tick": 4800,
+      "off_tick": 7080,
+      "nominal_off_tick": 7200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 46,
+      "on_tick": 4800,
+      "off_tick": 7080,
+      "nominal_off_tick": 7200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 46,
+      "on_tick": 9600,
+      "off_tick": 11880,
+      "nominal_off_tick": 12000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 50,
+      "on_tick": 9600,
+      "off_tick": 11880,
+      "nominal_off_tick": 12000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 48,
+      "on_tick": 14400,
+      "off_tick": 16680,
+      "nominal_off_tick": 16800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 52,
+      "on_tick": 14400,
+      "off_tick": 16680,
+      "nominal_off_tick": 16800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 46,
+      "on_tick": 19200,
+      "off_tick": 21480,
+      "nominal_off_tick": 21600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 50,
+      "on_tick": 19200,
+      "off_tick": 21480,
+      "nominal_off_tick": 21600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 46,
+      "on_tick": 24000,
+      "off_tick": 26280,
+      "nominal_off_tick": 26400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 50,
+      "on_tick": 24000,
+      "off_tick": 26280,
+      "nominal_off_tick": 26400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 41,
+      "on_tick": 28800,
+      "off_tick": 31080,
+      "nominal_off_tick": 31200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 45,
+      "on_tick": 28800,
+      "off_tick": 31080,
+      "nominal_off_tick": 31200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 46,
+      "on_tick": 33600,
+      "off_tick": 35880,
+      "nominal_off_tick": 36000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 50,
+      "on_tick": 33600,
+      "off_tick": 35880,
+      "nominal_off_tick": 36000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 40,
+      "on_tick": 38400,
+      "off_tick": 40680,
+      "nominal_off_tick": 40800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 43,
+      "on_tick": 38400,
+      "off_tick": 40680,
+      "nominal_off_tick": 40800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 46,
+      "on_tick": 40800,
+      "off_tick": 43080,
+      "nominal_off_tick": 43200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 50,
+      "on_tick": 40800,
+      "off_tick": 43080,
+      "nominal_off_tick": 43200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 41,
+      "on_tick": 43200,
+      "off_tick": 45480,
+      "nominal_off_tick": 45600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 45,
+      "on_tick": 43200,
+      "off_tick": 45480,
+      "nominal_off_tick": 45600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 43,
+      "on_tick": 45600,
+      "off_tick": 47880,
+      "nominal_off_tick": 48000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 46,
+      "on_tick": 45600,
+      "off_tick": 47880,
+      "nominal_off_tick": 48000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 41,
+      "on_tick": 48000,
+      "off_tick": 50280,
+      "nominal_off_tick": 50400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 45,
+      "on_tick": 48000,
+      "off_tick": 50280,
+      "nominal_off_tick": 50400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 48,
+      "on_tick": 50400,
+      "off_tick": 52680,
+      "nominal_off_tick": 52800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 52,
+      "on_tick": 50400,
+      "off_tick": 52680,
+      "nominal_off_tick": 52800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 48,
+      "on_tick": 52800,
+      "off_tick": 55080,
+      "nominal_off_tick": 55200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 52,
+      "on_tick": 52800,
+      "off_tick": 55080,
+      "nominal_off_tick": 55200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 38,
+      "on_tick": 55200,
+      "off_tick": 57480,
+      "nominal_off_tick": 57600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 41,
+      "on_tick": 55200,
+      "off_tick": 57480,
+      "nominal_off_tick": 57600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 38,
+      "on_tick": 57600,
+      "off_tick": 59880,
+      "nominal_off_tick": 60000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 41,
+      "on_tick": 57600,
+      "off_tick": 59880,
+      "nominal_off_tick": 60000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 43,
+      "on_tick": 62400,
+      "off_tick": 64680,
+      "nominal_off_tick": 64800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 46,
+      "on_tick": 62400,
+      "off_tick": 64680,
+      "nominal_off_tick": 64800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 46,
+      "on_tick": 67200,
+      "off_tick": 69480,
+      "nominal_off_tick": 69600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 50,
+      "on_tick": 67200,
+      "off_tick": 69480,
+      "nominal_off_tick": 69600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 48,
+      "on_tick": 72000,
+      "off_tick": 74280,
+      "nominal_off_tick": 74400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 52,
+      "on_tick": 72000,
+      "off_tick": 74280,
+      "nominal_off_tick": 74400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 38,
+      "on_tick": 76800,
+      "off_tick": 79080,
+      "nominal_off_tick": 79200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 41,
+      "on_tick": 76800,
+      "off_tick": 79080,
+      "nominal_off_tick": 79200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 40,
+      "on_tick": 79200,
+      "off_tick": 81480,
+      "nominal_off_tick": 81600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 43,
+      "on_tick": 79200,
+      "off_tick": 81480,
+      "nominal_off_tick": 81600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 50,
+      "on_tick": 81600,
+      "off_tick": 83880,
+      "nominal_off_tick": 84000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 53,
+      "on_tick": 81600,
+      "off_tick": 83880,
+      "nominal_off_tick": 84000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 43,
+      "on_tick": 84000,
+      "off_tick": 86280,
+      "nominal_off_tick": 86400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 46,
+      "on_tick": 84000,
+      "off_tick": 86280,
+      "nominal_off_tick": 86400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 41,
+      "on_tick": 86400,
+      "off_tick": 88680,
+      "nominal_off_tick": 88800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 45,
+      "on_tick": 86400,
+      "off_tick": 88680,
+      "nominal_off_tick": 88800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 48,
+      "on_tick": 88800,
+      "off_tick": 91080,
+      "nominal_off_tick": 91200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 52,
+      "on_tick": 88800,
+      "off_tick": 91080,
+      "nominal_off_tick": 91200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 48,
+      "on_tick": 91200,
+      "off_tick": 93480,
+      "nominal_off_tick": 93600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 52,
+      "on_tick": 91200,
+      "off_tick": 93480,
+      "nominal_off_tick": 93600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 38,
+      "on_tick": 93600,
+      "off_tick": 95880,
+      "nominal_off_tick": 96000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 41,
+      "on_tick": 93600,
+      "off_tick": 95880,
+      "nominal_off_tick": 96000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 43,
+      "on_tick": 96000,
+      "off_tick": 98280,
+      "nominal_off_tick": 98400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 46,
+      "on_tick": 96000,
+      "off_tick": 98280,
+      "nominal_off_tick": 98400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 40,
+      "on_tick": 98400,
+      "off_tick": 100680,
+      "nominal_off_tick": 100800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 43,
+      "on_tick": 98400,
+      "off_tick": 100680,
+      "nominal_off_tick": 100800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 50,
+      "on_tick": 100800,
+      "off_tick": 103080,
+      "nominal_off_tick": 103200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 53,
+      "on_tick": 100800,
+      "off_tick": 103080,
+      "nominal_off_tick": 103200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 41,
+      "on_tick": 103200,
+      "off_tick": 105480,
+      "nominal_off_tick": 105600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 45,
+      "on_tick": 103200,
+      "off_tick": 105480,
+      "nominal_off_tick": 105600,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 40,
+      "on_tick": 105600,
+      "off_tick": 107880,
+      "nominal_off_tick": 108000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 43,
+      "on_tick": 105600,
+      "off_tick": 107880,
+      "nominal_off_tick": 108000,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 45,
+      "on_tick": 108000,
+      "off_tick": 110280,
+      "nominal_off_tick": 110400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 48,
+      "on_tick": 108000,
+      "off_tick": 110280,
+      "nominal_off_tick": 110400,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 48,
+      "on_tick": 110400,
+      "off_tick": 112680,
+      "nominal_off_tick": 112800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 52,
+      "on_tick": 110400,
+      "off_tick": 112680,
+      "nominal_off_tick": 112800,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 45,
+      "on_tick": 112800,
+      "off_tick": 115080,
+      "nominal_off_tick": 115200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 4,
+      "note": 48,
+      "on_tick": 112800,
+      "off_tick": 115080,
+      "nominal_off_tick": 115200,
+      "velocity": 31,
+      "role": "sustain",
+      "anchor": false,
+      "harmony_pcs": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 0,
+      "off_tick": 120,
+      "nominal_off_tick": 120,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 1440,
+      "off_tick": 1560,
+      "nominal_off_tick": 1560,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 9600,
+      "off_tick": 9720,
+      "nominal_off_tick": 9720,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 11040,
+      "off_tick": 11160,
+      "nominal_off_tick": 11160,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 19200,
+      "off_tick": 19320,
+      "nominal_off_tick": 19320,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 20640,
+      "off_tick": 20760,
+      "nominal_off_tick": 20760,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 28800,
+      "off_tick": 28920,
+      "nominal_off_tick": 28920,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 30240,
+      "off_tick": 30360,
+      "nominal_off_tick": 30360,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 38400,
+      "off_tick": 38520,
+      "nominal_off_tick": 38520,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 39840,
+      "off_tick": 39960,
+      "nominal_off_tick": 39960,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 48000,
+      "off_tick": 48120,
+      "nominal_off_tick": 48120,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 49440,
+      "off_tick": 49560,
+      "nominal_off_tick": 49560,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 57600,
+      "off_tick": 57720,
+      "nominal_off_tick": 57720,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 59040,
+      "off_tick": 59160,
+      "nominal_off_tick": 59160,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 67200,
+      "off_tick": 67320,
+      "nominal_off_tick": 67320,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 68640,
+      "off_tick": 68760,
+      "nominal_off_tick": 68760,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 76800,
+      "off_tick": 76920,
+      "nominal_off_tick": 76920,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 78240,
+      "off_tick": 78360,
+      "nominal_off_tick": 78360,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 86400,
+      "off_tick": 86520,
+      "nominal_off_tick": 86520,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 87840,
+      "off_tick": 87960,
+      "nominal_off_tick": 87960,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 96000,
+      "off_tick": 96120,
+      "nominal_off_tick": 96120,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 97440,
+      "off_tick": 97560,
+      "nominal_off_tick": 97560,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 105600,
+      "off_tick": 105720,
+      "nominal_off_tick": 105720,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    },
+    {
+      "channel": 9,
+      "note": 45,
+      "on_tick": 107040,
+      "off_tick": 107160,
+      "nominal_off_tick": 107160,
+      "velocity": 23,
+      "role": "group_3_2",
+      "anchor": false,
+      "harmony_pcs": []
+    }
+  ],
+  "programs": [
+    15,
+    24,
+    8,
+    43,
+    42
+  ],
+  "culture": "Galerías naturales y mineras: 5/4 agrupado 3+2, percusión escasa y bajo firme.",
+  "loop_end_chord": [
+    0,
+    4,
+    9
+  ],
+  "loop_start_chord": [
+    2,
+    5,
+    9
+  ],
+  "loop_last_melody": 72
+}

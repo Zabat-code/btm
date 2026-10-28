@@ -1,0 +1,240 @@
+[
+  {
+    "id": "ballenar_port",
+    "bpm": 92,
+    "compas": [
+      6,
+      8
+    ],
+    "compases": 32,
+    "segundos": 62.608704,
+    "programas": [
+      24,
+      40,
+      21,
+      32
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/ballenar_port-v1.mid"
+  },
+  {
+    "id": "rovena_tide",
+    "bpm": 70,
+    "compas": [
+      3,
+      4
+    ],
+    "compases": 32,
+    "segundos": 82.285728,
+    "programas": [
+      74,
+      24,
+      42,
+      32
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/rovena_tide-v1.mid"
+  },
+  {
+    "id": "wyndmere_bay",
+    "bpm": 112,
+    "compas": [
+      6,
+      8
+    ],
+    "compases": 32,
+    "segundos": 51.428544,
+    "programas": [
+      40,
+      25,
+      73,
+      32
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/wyndmere_bay-v1.mid"
+  },
+  {
+    "id": "lumensia_wind",
+    "bpm": 76,
+    "compas": [
+      3,
+      4
+    ],
+    "compases": 32,
+    "segundos": 75.789504,
+    "programas": [
+      73,
+      46,
+      48,
+      42
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/lumensia_wind-v1.mid"
+  },
+  {
+    "id": "slevferia_veil",
+    "bpm": 66,
+    "compas": [
+      6,
+      8
+    ],
+    "compases": 32,
+    "segundos": 87.272736,
+    "programas": [
+      46,
+      8,
+      89,
+      42
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/slevferia_veil-v1.mid"
+  },
+  {
+    "id": "extenia_frontier",
+    "bpm": 96,
+    "compas": [
+      4,
+      4
+    ],
+    "compases": 32,
+    "segundos": 80.0,
+    "programas": [
+      25,
+      60,
+      70,
+      32
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/extenia_frontier-v1.mid"
+  },
+  {
+    "id": "quazelia_circuits",
+    "bpm": 90,
+    "compas": [
+      4,
+      4
+    ],
+    "compases": 32,
+    "segundos": 85.333376,
+    "programas": [
+      11,
+      10,
+      89,
+      33
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/quazelia_circuits-v1.mid"
+  },
+  {
+    "id": "sea_voyage",
+    "bpm": 80,
+    "compas": [
+      6,
+      8
+    ],
+    "compases": 32,
+    "segundos": 72.0,
+    "programas": [
+      24,
+      73,
+      48,
+      42
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/sea_voyage-v1.mid"
+  },
+  {
+    "id": "flight_horizon",
+    "bpm": 88,
+    "compas": [
+      4,
+      4
+    ],
+    "compases": 32,
+    "segundos": 87.272704,
+    "programas": [
+      10,
+      46,
+      89,
+      42
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/flight_horizon-v1.mid"
+  },
+  {
+    "id": "cavern_depths",
+    "bpm": 64,
+    "compas": [
+      5,
+      4
+    ],
+    "compases": 32,
+    "segundos": 150.0,
+    "programas": [
+      42,
+      15,
+      8,
+      43
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/cavern_depths-v1.mid"
+  },
+  {
+    "id": "secta_whispers",
+    "bpm": 72,
+    "compas": [
+      4,
+      4
+    ],
+    "compases": 32,
+    "segundos": 106.666624,
+    "programas": [
+      42,
+      24,
+      92,
+      43
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/secta_whispers-v1.mid"
+  },
+  {
+    "id": "forgotten_city",
+    "bpm": 58,
+    "compas": [
+      3,
+      4
+    ],
+    "compases": 32,
+    "segundos": 99.310368,
+    "programas": [
+      0,
+      42,
+      46,
+      48
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/forgotten_city-v1.mid"
+  },
+  {
+    "id": "battle_dragon",
+    "bpm": 138,
+    "compas": [
+      4,
+      4
+    ],
+    "compases": 48,
+    "segundos": 83.478336,
+    "programas": [
+      48,
+      60,
+      40,
+      33
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/battle_dragon-v1.mid"
+  },
+  {
+    "id": "battle_miasma",
+    "bpm": 146,
+    "compas": [
+      4,
+      4
+    ],
+    "compases": 48,
+    "segundos": 78.904128,
+    "programas": [
+      40,
+      30,
+      92,
+      33
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/battle_miasma-v1.mid"
+  }
+]

@@ -1,0 +1,22 @@
+BRAVIESTALE DEMO 0.1.5 · ENTREGA FINAL · 12 OCTUBRE 2026
+
+Objetivo del autor: demos Windows, Linux, APK y web listas para subir y jugar. Terminado. No se ha publicado ningún paquete.
+
+Acceso: Desktop/Braviestale/02_Demo_actual/Para-subir.
+Windows ZIP: 410.8 MB.
+Linux x86_64 TAR.BZ2: 404.2 MB.
+APK Android firmado: 435.8 MB; misma firma que la demo anterior, org.braviestale.demo, 0.1.5, API21–target36 declarado, ARM64/ARMv7/x86_64.
+Web ZIP con index.html en raíz: 399.9 MB; alojamiento estático HTTP/HTTPS, carga progresiva.
+Fuente optimizada sin SDK/claves/partidas: ZIP379.9 MB en carpeta superior.
+
+Corte confirmado: hospital posterior al asalto de Ciudadela. Integra cambios aprobados recientes, interfaces por Don en combate/diálogo y reanimación con estimulante/máquina/Wren; examen/manual/comercios/auxilio actualizados. La copia es independiente de JH; fuente/código de dependencias posteriores conservado cuando necesario, con continuación inaccesible.
+
+622 recursos verificados en cuatro distribuciones. 380.4 MB de recursos: WebP sin pérdida en177 imágenes, imágenes restantes a tamaño de presentación con SSIMmínimo0.980,81audios idénticos a originales. Atlas conservan resolución/coordenadas; escenas puente a resolución original. Guías, arte de revisión, herramientas y material fuera del recorrido excluidos cuando sus dependencias lo permiten. Código propio, manifiestos y comprobantes SHA256 conservados.
+
+Validación: lint; interfaz7variantes/botones/submenús/guardar-cargar; objetos dentro/fuera, CTB/requisitos/capacidad/migración; hospitalLuz/Fuego, día30 y corte al cargar; arranque con ejecutable/motorLinux distribuido; contenidoWindows-RPA en motorLinux; firma/manifestAPK; Chromium real ejecuta WebAssembly/WebGL, nueva partida/Forja/guardar/cargar, sin erroresJS/HTTP. IntegridadZIP/TAR/RPA y SHA256 de entregas finalizados. Los tests asistidos de batallas verifican flujo, no balance.
+
+Límites: no había Windows/Wine ni teléfono conectado para ejecutar .exe/APK en esos dispositivos. No se certifica toda la campaña, todos los guardados ni el balance. Informes/capturas en docs/demo_20261012/qa y RESULTADO_FINAL.json.
+
+Organización: trasladadas cinco carpetas conocidas al disco amplio con verificaciónSHA y enlaces compatibles del escritorio. JH y wiki se conservan. Claves de firma privadas fuera de las entregas. Demos previas y originales conservados. Retiradas1.6GB de copias temporales propias de pruebas, verificadas contra archivos conservados. Disco del sistema con unos15GB libres al cierre.
+
+El gestor de goals rechazó crear el objetivo nuevo porque conserva uno general anterior inconcluso y pausado. No se marcó ese objetivo general cumplido ni se reanudó artificialmente. El encargo concreto del autor sí está terminado y documentado aquí.

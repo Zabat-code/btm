@@ -1,0 +1,2098 @@
+{
+  "bal_boticaria:dia": {
+    "id": "bal_boticaria",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/bal_boticaria-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-10cf302d-80c5-4128-95d7-c2a5c7b49eba.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "9a9ba6c551ebe03f3372801fc62aa2551b02f25ac08bdd834e804da9a662d600",
+    "herramienta": "image_gen integrada"
+  },
+  "bal_boticaria_copia_1:dia": {
+    "id": "bal_boticaria_copia_1",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/bal_boticaria_copia_1-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-c2c33f52-6649-4c54-92cd-b95e3b4e3c57.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "495016e91d5bcefc168b3f8520c4bfdfdb142b873f91ac1464deab50cc6ed5ad",
+    "herramienta": "image_gen integrada"
+  },
+  "bal_boticaria_copia_1_copia_1:dia": {
+    "id": "bal_boticaria_copia_1_copia_1",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/bal_boticaria_copia_1_copia_1-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-43e85909-10c2-4a3e-97cb-10b87ac57825.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "58d1479112d2ebd8d6942e8c61131884b1d44b0931b1cae902ef7557e5e3d59f",
+    "herramienta": "image_gen integrada"
+  },
+  "bal_boticaria_copia_1_copia_1_copia_1:dia": {
+    "id": "bal_boticaria_copia_1_copia_1_copia_1",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/bal_boticaria_copia_1_copia_1_copia_1-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-cf2108a6-efae-466e-a0a9-539e7f1b5435.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "d223a77156d5426e528036d3e40e9f718c262f9303db3f3b343ec9394867d19d",
+    "herramienta": "image_gen integrada"
+  },
+  "bal_camino:dia": {
+    "id": "bal_camino",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/bal_camino-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-85d4a462-5c92-4a14-9c80-fe77cb3de95d.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "75d98b48026b0b5a033c0092a57be4f53268ad4deea1d8993556835f8b008904",
+    "herramienta": "image_gen integrada"
+  },
+  "bal_consejo:dia": {
+    "id": "bal_consejo",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/bal_consejo-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3bd14f28-d15a-4861-8dff-8fe9fc62d7a9.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "0eb33cd7c0d101cbd8247c190b0f858099c0931a6fd739f77da875d0900c0007",
+    "herramienta": "image_gen integrada"
+  },
+  "bal_exterior:dia": {
+    "id": "bal_exterior",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/bal_exterior-dia-v2.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-1d856bcc-2c95-4749-877a-3a4a0a00d3bd.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "75a4689c10af438e9caca677ddf9bf4ea92333b4d7f2ed54a8fd76f96b29d880",
+    "herramienta": "image_gen integrada",
+    "prompt": "Redesign the attached watercolor-anime background as BAL_EXTERIOR, a NATURAL WILD COAST outside Puerto Ballenar, not another harbor quay. Match its soft broad visible watercolor technique and bright coastal daylight. Wide eye-level view of a natural sandy-earth battle clearing with coastal shrubs and low rocks at the sides, gently winding footpath towards a very SMALL distant glimpse of Ballenar far behind on the upper left, open sea and natural cliffs beyond. The lower central 40 percent must be clear natural walking ground. Remove all foreground warehouses, paved quay, ropes, crates, mooring posts, huge ships, lighthouse and urban harbor architecture. No characters, creatures, signs, flags, logos, symbols, UI, text or borders. Single 16:9 complete background, simplified medium-low detail brushwork, no gritty texture.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/bal_exterior-dia-v1.png"
+    ],
+    "historial": [
+      {
+        "id": "bal_exterior",
+        "variante": "dia",
+        "archivo": "game/images/bg/ciudades_20261011/bal_exterior-dia-v1.png",
+        "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-aadd3f7f-3a14-43f0-85e2-fddfadf91dc6.png",
+        "tamano": [
+          1672,
+          941
+        ],
+        "sha256": "14a5807afbf6d894ad2249717fb94d4c0389032e4c5f3532e5e939bf3db70317",
+        "herramienta": "image_gen integrada"
+      }
+    ]
+  },
+  "bal_herreria:dia": {
+    "id": "bal_herreria",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/bal_herreria-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-5509946e-a963-4d3a-bdbf-175f2b42192b.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "3c0ee09440c3e69d5558d2723dec320ccd5999d01908075d5544fe3074a61f93",
+    "herramienta": "image_gen integrada"
+  },
+  "bal_posada:dia": {
+    "id": "bal_posada",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/bal_posada-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-4f4adbea-8b2a-4bc5-b6bb-5158d8028b59.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "d6a491dca3d23c19793a9f652755b2a41053bdd5d1ff4431b3ac86ba327d239c",
+    "herramienta": "image_gen integrada"
+  },
+  "bal_registro:dia": {
+    "id": "bal_registro",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/bal_registro-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-8bf3bc83-8461-408f-8483-cb07b008dbff.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "d9a8aef06563388c74279f1a1919dd06b1da3cb4cfe81a7131f03262ff9ba4c3",
+    "herramienta": "image_gen integrada"
+  },
+  "bal_senales:dia": {
+    "id": "bal_senales",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/bal_senales-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-a7a2673d-d705-457d-8e38-33a93b17fb94.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "7083995c1e7392a2eed39279305bede6ed29693215fce3676e39dd9b2ff142f7",
+    "herramienta": "image_gen integrada"
+  },
+  "nuevo_bal_1:dia": {
+    "id": "nuevo_bal_1",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/nuevo_bal_1-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-8d788ab5-1842-47ef-bae3-223b6d7c5b40.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "d020d31a8f6630e6eb64859f471831b81767ea33d335e9a719a80ab1e6319194",
+    "herramienta": "image_gen integrada"
+  },
+  "nuevo_rov_1:dia": {
+    "id": "nuevo_rov_1",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/nuevo_rov_1-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-c5c251bf-d071-40d7-a657-5ebd96c586f0.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "f29e862653ed7bfb1920046f536d3c01b4bdd528920d3998bfedef277a59ebb6",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_boticaria:dia": {
+    "id": "rov_boticaria",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_boticaria-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-77953220-b51b-4738-b479-5fa53cad9ce4.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "3710667248a97c83390d9b971df33357209d0ed2f6711b362d01252c8fe48b49",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_camino:dia": {
+    "id": "rov_camino",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_camino-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-eee0df74-402b-4166-be5c-b0affc3244bf.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "3d6cf9d9dc78edf14c393c0e77b7031fb6f4baa16b303be186ee0dbed6a9e00b",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_casa_wren:dia": {
+    "id": "rov_casa_wren",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_casa_wren-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-396dedb0-3ba2-4b11-98c5-76d4de1cf701.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "f43b7bda00fa36084ffddc600457d9f436744dff85b81b7db4dc8629d41b69d1",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_embarcadero:dia": {
+    "id": "rov_embarcadero",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_embarcadero-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-e3d059ed-f953-4f83-8062-75bedeb344db.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "cb03fdf587f2f33fd23c47eaf9a71cd81ffcd952270826a5ad1f14b906a7a823",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_exterior:dia": {
+    "id": "rov_exterior",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_exterior-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-e9f3832b-a303-421b-b741-8e8f023bd4da.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "7ca077759833c65936d3302f7d76b3b53a78f530866f4aba9c038803184a9b63",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_herreria:dia": {
+    "id": "rov_herreria",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_herreria-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-fa49563d-fb8a-4a73-80e5-bcb6fe0b702c.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "c47a624cd1b8cfdc0c9866aadc7b3f8d26f43ee9c2cafc8b7cb1a933019717b1",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_pasarela:dia": {
+    "id": "rov_pasarela",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_pasarela-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ae6078a8-51fc-48af-9637-500bf64354c9.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "53b4104e477ab73fc1daa9e58db92db7e487fe96d3fa8eb888a71c8a05131f3a",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_posada:dia": {
+    "id": "rov_posada",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_posada-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-8bcebc9d-9479-45f8-9756-91515bde11ca.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "45e28ba57fa6b397c9d9c300c72581e7635111484558d10e34b5983e85e22cfc",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_registro:dia": {
+    "id": "rov_registro",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_registro-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-8f7d490b-dedd-44ae-b16d-83341b61c20c.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "2e4dbb91db3a01ecc0685f55bf79cfd3b45c1a484f7d61b85623d344302e9dde",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_reunion:dia": {
+    "id": "rov_reunion",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_reunion-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-65e4bf2e-be00-49a9-8f54-0b7d9097907b.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "260234f7961ce68dbb4bf27de99e19be6654ecc4e93edfd7515c8bf6cd8637d9",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_salida_trasera:dia": {
+    "id": "rov_salida_trasera",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_salida_trasera-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-19f8f28d-0ec8-47c3-a66f-0e2410d25dd2.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "825ba3fed8edc8c17386c494b651d54b3ad24b58ebcd005703cf0d4679f5931f",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_taberna:dia": {
+    "id": "rov_taberna",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_taberna-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-9bd4046a-f8ac-4e91-8977-2ead7741e23c.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "0abe78a1a927692198cf5e57c6fbfda8848637aac061378d132ac2f167ee2500",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_tejidos:dia": {
+    "id": "rov_tejidos",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_tejidos-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-0169bfc9-51a0-4587-a1ad-4ef263dbfab5.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "8c3788c2a20c9f70425e98208a6d7bc1b595c2d2a1fc00aa1c87ce18aaabf8b2",
+    "herramienta": "image_gen integrada"
+  },
+  "rov_templo_tierra:dia": {
+    "id": "rov_templo_tierra",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/rov_templo_tierra-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-06a31a5e-61d0-4bc1-9c61-6f3137c86d4b.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "62d4b5f8f788b101d6971154b29e61306dbb489473364bb2ed66e2c67e1d4f67",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_base_celdas:dia": {
+    "id": "wyn_base_celdas",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_base_celdas-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-229f82b5-cdd0-4b6c-ac13-910954a1491b.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "1ac1ccf7a4d5977f6df7bb0585aecb98a728dde3f0e7678701bb6cd885dc87af",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_base_depositos:dia": {
+    "id": "wyn_base_depositos",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_base_depositos-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-86c5df45-7135-4598-bbf9-e4d2e6f967f6.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "02603c67878b5bdd6319a03a042b63d48197c395d6ffa5ca5190123761703aaa",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_base_entrada:dia": {
+    "id": "wyn_base_entrada",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_base_entrada-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-33da6cdb-e61e-4be1-8823-86b19c2fc766.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "f9563e78bf9618a46d94f98a033ee5aebd8082976969fa7d903a4e5996c7316d",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_base_laboratorio:dia": {
+    "id": "wyn_base_laboratorio",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_base_laboratorio-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-381ee856-1b88-4c25-9de2-485c4031576c.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "e6351d9844f242d030fa96ef76f30e136e7c72bacb976bb63bc2b0b8231a46f7",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_boticaria:dia": {
+    "id": "wyn_boticaria",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_boticaria-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b0ebdfc9-cb48-4dcf-91eb-8843768c11ca.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "b3d0fc362ec193227b4ead3712ae8b8ec8300ca6e2b3612d0cba78416ee70b94",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_camino:dia": {
+    "id": "wyn_camino",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_camino-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-d2edef13-47b8-483d-9bde-49f29ffe805d.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "2a577aaceec7f563f60abdd18a1eeaaf2cfe460aa148c33257383d821877c670",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_casa_orin:dia": {
+    "id": "wyn_casa_orin",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_casa_orin-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-31095e6c-0503-46e8-8c3c-c48d81870e56.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "7fbea86f0501b3ae525ca7ae3f195b2e38bf48055c4ca06e4cbd80860a7857dd",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_exterior:dia": {
+    "id": "wyn_exterior",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_exterior-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-0f226da3-3d79-49e3-89a3-b8af7c3be8df.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "b1df3432fd1bc3d6ddc03f359315825c83ede489990eedaa4e67092c417f4d41",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_herreria:dia": {
+    "id": "wyn_herreria",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_herreria-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-eacbfc02-e9c4-4b36-a442-d3fd0390857d.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "b69b15738962d2ef2a10b14c1adf9192fb523913defec785f8e30230fa5be636",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_posada:dia": {
+    "id": "wyn_posada",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_posada-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-76f68b25-c36d-4557-a956-16c2a4f0eabe.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "dabfacfa31123f1ec77706a1f5c678bdb0dee9d88b01225ccf36f4e195bde443",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_registro:dia": {
+    "id": "wyn_registro",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_registro-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-e491850f-bde1-4565-9b15-9f2f4431e5d6.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "a4f205f2ade742b764154b199cca2c8cf8789064146507d73327529548a90685",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_rompeolas:dia": {
+    "id": "wyn_rompeolas",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_rompeolas-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-312380a9-25f1-437e-a0fa-23f86c61ea10.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "18401791a999dba2e2998aa13d46148095c9aec2981d7b58041b8e12608fe29e",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_taberna:dia": {
+    "id": "wyn_taberna",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_taberna-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-5f99617f-1181-4d37-9f5a-409203efdf20.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "7e5711132adbf78764a3d9a77e19ab43b1da7eb47534685f6648c714f9d29495",
+    "herramienta": "image_gen integrada"
+  },
+  "wyn_templo:dia": {
+    "id": "wyn_templo",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_templo-dia-v2.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-2e2350a7-752f-425e-b2b1-2fe857d2b4a5.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "f24e24eaa49b0eef7dc5ea05603dfcb48ff2ceb184a031a904dd6c4313a1680b",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached Wyndmere local fantasy temple background. Remove the gold cross-like upright ornament from the altar and the fleur-shaped motif on the front hanging textile. Replace the altar ornament with a simple LOW circular bronze votive bowl, no upright poles or branching shape, and leave that dark teal altar cloth entirely plain with no emblem. Preserve the roof, architecture, seating, warm lamps, candle arrangement, clear central floor, camera and soft broad watercolor-anime rendering. This scene has no approved real religion symbolism: no crosses, crucifixes, fleur-de-lis, readable writing or invented national emblems anywhere. Existing distant sunburst artwork can remain simple fantasy decoration. Single 16:9 background, no characters, UI or borders.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/wyn_templo-dia-v1.png"
+    ],
+    "historial": [
+      {
+        "id": "wyn_templo",
+        "variante": "dia",
+        "archivo": "game/images/bg/ciudades_20261011/wyn_templo-dia-v1.png",
+        "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-078f1821-a076-4c22-b79d-7d72efc00732.png",
+        "tamano": [
+          1672,
+          941
+        ],
+        "sha256": "570546a5d17ac233b6c81e2793ee306b0b5ebce9d58181e4858f1a0f21432657",
+        "herramienta": "image_gen integrada"
+      }
+    ]
+  },
+  "wyn_varadero:dia": {
+    "id": "wyn_varadero",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_varadero-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-668f2175-5236-41cf-9a48-b5c4cf62f737.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "73d72d1bd8c4a5591d1f642881a710ffa5c671352d5c71ab1e02a3c78cf0e49f",
+    "herramienta": "image_gen integrada"
+  },
+  "lum_archivo:dia": {
+    "id": "lum_archivo",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/lum_archivo-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-a9cdad71-8c77-4f40-8925-a223dc60d3e1.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "0df92aaeecdfce0d6e30ad6fbac27fe5f29bb2bd20db7f1b8ac6794cb5231470",
+    "herramienta": "image_gen integrada"
+  },
+  "lum_boticaria:dia": {
+    "id": "lum_boticaria",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/lum_boticaria-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-f885118a-f51d-4664-933c-843ac05cae0e.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "5ad4710c593b7ab714f5300d47f7ea492baed08a100876f09f90002f7adb5a75",
+    "herramienta": "image_gen integrada"
+  },
+  "lum_camino:dia": {
+    "id": "lum_camino",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/lum_camino-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-f2696fae-208e-480a-8499-da746833215f.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "d406c6c78c6c41d9f0275cfd82cdaf622658fadcaa17565c469515af14297eff",
+    "herramienta": "image_gen integrada"
+  },
+  "lum_casa_elyra:dia": {
+    "id": "lum_casa_elyra",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/lum_casa_elyra-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-4b636929-3133-443c-984e-1a5f5a892f82.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "76e9e94a1dc36c68235ee4c9dabdad8b663d09c97a56bd1b3093536a874b931e",
+    "herramienta": "image_gen integrada"
+  },
+  "lum_cementerio:dia": {
+    "id": "lum_cementerio",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/lum_cementerio-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-244c97dc-173c-4606-847d-1ff8e6dee2a8.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "ccf8efd76f1409e72f061fdeda93e7ea1ac65a5660fccefbfb13b16ea9ae69c1",
+    "herramienta": "image_gen integrada"
+  },
+  "lum_exterior:dia": {
+    "id": "lum_exterior",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/lum_exterior-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3136136e-1e7c-4d0e-9398-79f916441d05.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "bcda6082672db07b33f42746ad7879c3eed7db948d048c2bd9397ee96f87fb02",
+    "herramienta": "image_gen integrada"
+  },
+  "lum_herreria:dia": {
+    "id": "lum_herreria",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/lum_herreria-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-16b62788-f419-4f6e-9f18-5b17835bbfb9.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "819b0eb96cb68058327a239b1ba69a9b0742eea07fba5685bb935c67f710eea4",
+    "herramienta": "image_gen integrada"
+  },
+  "lum_jardin:dia": {
+    "id": "lum_jardin",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/lum_jardin-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-2071a21a-9642-4fc5-948a-88dd6866d2de.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "8a0a9cf5e7c4fc6c786624fc5b142b47751d5cf130b9ba27779fbf74c53e5cc7",
+    "herramienta": "image_gen integrada"
+  },
+  "lum_muelle:dia": {
+    "id": "lum_muelle",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/lum_muelle-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-fe229d63-bf95-4448-89c9-61c6015887fe.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "c8b2ed1898c8e01fb3bca85bfe69feffd6291b6f51d92246d820b35d0f1ab75e",
+    "herramienta": "image_gen integrada"
+  },
+  "lum_posada:dia": {
+    "id": "lum_posada",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/lum_posada-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-df9605a4-4acd-4683-878b-62834fb2ad52.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "c2aed56b813bfac12780a786623afffaffe3cafc6bc464f54ff2ef9ec1ea0730",
+    "herramienta": "image_gen integrada"
+  },
+  "lum_taberna:dia": {
+    "id": "lum_taberna",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/lum_taberna-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-1ca03823-96db-4c98-9a6c-fc207d1c4ee0.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "5a8305817a42dc0de01b825b4694d0c5d0917fa2423d5827c3e468174a0c4eb0",
+    "herramienta": "image_gen integrada"
+  },
+  "lum_templo:dia": {
+    "id": "lum_templo",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/lum_templo-dia-v2.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-04671838-92a6-4aab-b236-5754ac68bd3d.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "9db5240b313eab92c253eac2f71461b67943d79ce85280e774136eec2c60a9d0",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached Lumensia temple background into its correct element: TEMPLE OF WIND, not Light. Preserve the ivory stone, warm-gray blue palette, elegant architecture, camera, side benches, clear central floor and broad soft watercolor-anime painting. Replace the enormous gold star/sunburst behind the altar with a sculptural set of three airy curved blades orbiting an empty center, suggesting wind currents, matte ivory and pale blue rather than luminous solar gold. Replace the smaller star motifs on wall panels and floor with subtle flowing curved wind lines. Add gently flowing pale translucent ribbons suspended near the rear altar, conveying air motion, NOT flag-shaped textiles or national banners. Keep all windows opaque blue glass or covered: enclosed interior no visible outdoor sky. Warm steady side lamp light, no divine sun globe, crosses, crucifixes, fleur symbols, text, flags, people, UI or borders. Wind identity unmistakable without adding lore-specific inscriptions. Wide 16:9.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/lum_templo-dia-v1.png"
+    ],
+    "historial": [
+      {
+        "id": "lum_templo",
+        "variante": "dia",
+        "archivo": "game/images/bg/ciudades_20261011/lum_templo-dia-v1.png",
+        "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-59daf822-edf7-4ae8-9e07-854cef4ffb8b.png",
+        "tamano": [
+          1672,
+          941
+        ],
+        "sha256": "736524a0ca5fc8bff86aaae617dfb6350629fc1cff5aaece4cb76047014d2b0d",
+        "herramienta": "image_gen integrada"
+      }
+    ]
+  },
+  "slv_alindras:dia": {
+    "id": "slv_alindras",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_alindras-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-db339541-4c5d-4a32-a216-1a943e13e198.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "4f15dbb8db5cdb7c1abb49efa8b2961ed1139b048a76041e1da1554592fd7d8b",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_archivo:dia": {
+    "id": "slv_archivo",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_archivo-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-d639d062-eb3e-47d4-8107-acb8b304536a.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "22a75b9a2a4f5a649e7d89ffb65e0722db78913908151dc658dd61a9411bd9be",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_boticaria:dia": {
+    "id": "slv_boticaria",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_boticaria-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-4666795a-58f9-49b4-814d-e1b5c0ce2379.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "1c6738240aa47a1fef9a555926435eeb20aa763645d918d5215dc7a31062fff8",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_camino:dia": {
+    "id": "slv_camino",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_camino-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-de3d02a3-bbd1-4a01-a6d2-1a052fd23bad.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "1bd8e9e70174053f6cf4d0fca1618bc61e553d72aa64d4d2509ba2dc7dab0c4a",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_canal:dia": {
+    "id": "slv_canal",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_canal-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-9e587a95-0dbc-404a-bdaf-06645515bc90.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "8df1eab444f03f5fad74c72f89951689823a34d5c2c03dfdfc3c4df039000fc4",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_exterior:dia": {
+    "id": "slv_exterior",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_exterior-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-1a090465-a43a-4e06-8183-a1245d010ac3.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "3c8a0df2cccb0906f4a739c6f6ff0fecec737c1f69a37d8852c2d7412c16d42f",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_mesa_comun:dia": {
+    "id": "slv_mesa_comun",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_mesa_comun-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-353fc8ff-bfdf-4875-8cc5-7183c12c3d52.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "389ad8ea1f2eacbbd07b6929cf17f7afac7dc00559ac51687abbed5e1ee55f07",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_muelle:dia": {
+    "id": "slv_muelle",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_muelle-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b691ba81-8d74-4271-a811-233b6327beb0.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "489188d4eeb00f4a3d57d28fd671710c76c5ba012895ac0da802a45e24f65bc4",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_muelle_copia_1:dia": {
+    "id": "slv_muelle_copia_1",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_muelle_copia_1-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-279bbc24-7a77-4f89-bed5-e49400ece7a0.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "ce9d3cf2f651fe4f82fa10309244e19b3d654c047bbe32a3cb31d52fa483ab3c",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_muelle_copia_2:dia": {
+    "id": "slv_muelle_copia_2",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_muelle_copia_2-dia-v2.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-392489d6-6408-41b5-806f-46417947bdc2.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "658c8a7bc0b74a89688ddcd9501d9b29267e1faefb4e710e866b2c65c0e1bd06",
+    "herramienta": "image_gen integrada",
+    "prompt": "Redesign the attached Slevferia temple as its correct element: TEMPLE OF SHADOW, not Water. Keep the organic timber and stone architectural language, peaceful contemplative feeling, broad watercolor-anime brushwork, camera, side seating and completely clear central lower walking floor. Remove EVERY waterfall, water basin and pool, turquoise watery glow and bright water-like hanging crystals. Use dry matte charcoal and warm-gray stone, subdued dark plum and muted violet opaque glass, sparse living climbing foliage, low warm amber side lanterns that keep the scene readable. At the rear altar place a matte dark stone oval with a simple empty circular opening framed by restrained violet edges, an abstract shadow focus; no sunburst, holy symbols or new national emblem. No creepy gore, skulls, demon faces, skeletons, excessive fog, blue water, flags, coats of arms, text, characters, UI or borders. A dignified enclosed fantasy shrine with no outdoor sky, soft steady lighting, distinct shadow identity, single 16:9 complete background.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/slv_muelle_copia_2-dia-v1.png"
+    ],
+    "historial": [
+      {
+        "id": "slv_muelle_copia_2",
+        "variante": "dia",
+        "archivo": "game/images/bg/ciudades_20261011/slv_muelle_copia_2-dia-v1.png",
+        "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-de328da9-ddc7-4073-aed0-e813a749ba38.png",
+        "tamano": [
+          1672,
+          941
+        ],
+        "sha256": "eb6601e52c294755bb53824fa67b3550482fe9bda22fd5cddf8c76b1292c9b7e",
+        "herramienta": "image_gen integrada"
+      }
+    ]
+  },
+  "slv_muelle_copia_3:dia": {
+    "id": "slv_muelle_copia_3",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_muelle_copia_3-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-9dcd1881-a96a-452e-aee5-02f182502190.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "0546cf6d7e6b6c89c0faa892bb1306af76a1bc123c4ae881e54c01946ef2c268",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_muelle_copia_3_copia_1:dia": {
+    "id": "slv_muelle_copia_3_copia_1",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_muelle_copia_3_copia_1-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3198379b-68df-49ba-886a-f3e951f6f9a0.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "57f99c4bdfbc6876d0e44f37240f8f8061eac6a901a04510eb75a8086e64206b",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_muelle_copia_3_copia_2:dia": {
+    "id": "slv_muelle_copia_3_copia_2",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_muelle_copia_3_copia_2-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ff9e4088-b2d7-49a1-bdf7-8937e4a60abf.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "eebc4fbade2d43e528bc4aec76e10cf98cb7302c349fff67188dd70e13df0908",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_posada:dia": {
+    "id": "slv_posada",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_posada-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-92f1b356-527c-4414-bbb0-fffb32c9c920.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "766c4fca5739378de3090483a30e7b39c5e96acd77bef0474d646e0c75606f44",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_recinto_aire:dia": {
+    "id": "slv_recinto_aire",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_recinto_aire-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-d16097c6-93b1-4acd-b1d4-8025ea59f562.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "17a8cf013dfd6b2562789a6b94922345c7d1ae99e3724bb0cab16f321676b042",
+    "herramienta": "image_gen integrada"
+  },
+  "slv_taller:dia": {
+    "id": "slv_taller",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/slv_taller-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3e5872ed-8dc6-4389-bd64-5b04dcd22603.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "7ea723374ec4e786004fd0bbfb746c35986e6ad769444ca3aff47773c1d433b6",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_boticaria:dia": {
+    "id": "ext_boticaria",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_boticaria-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ebcc6cfa-ccd5-4d7e-8ac2-06d982c5d98d.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "5acb2cb5d66201490bb7d40c755ee4cc2fb59ae2cbac6ba2d82d66d59c84be0c",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_calabozo:dia": {
+    "id": "ext_calabozo",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_calabozo-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-f8c15dfb-f085-4392-9823-d5e568af0285.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "06e0dde9d479758d6c61af725c8a1c26e36f2deaec3b5b4362229da1e07ac201",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_camino:dia": {
+    "id": "ext_camino",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_camino-dia-v2.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-0ade76ec-778a-4845-afd4-212533bc5cf8.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "c10e71fd72d2a71e1fa8dd928182be1eeea5f0ea9d3c584416173ee81faa6dcd",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit image 1, the Extenia approach road. Keep the camera, wide open foreground road, mountains, sparse natural greenery and broad soft watercolor-anime painting. Replace its fairy-tale cathedral, blue dome and pointed castle spires, arched viaducts and cascading city gardens with the squared disciplined gray stone settlement from image 2: low dark slate roofs, rectangular fortified blocks, iron-framed windows and sober iron gantries with functional bronze fittings. Extenia is a northern militarist proto-industrial city, NOT Ciudadela. This road is at the city edge: central path visibly leads back to the settlement, distant mountain countryside beyond. Remove excessive flower beds and ornate fantasy fountains. No flags, banners, national symbols, people, creatures, UI, letters or borders. Single wide 16:9 background, clear lower 40 percent for sprites. Preserve medium-low detail broad watercolor technique and natural daytime.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_camino-dia-v1.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ],
+    "historial": [
+      {
+        "id": "ext_camino",
+        "variante": "dia",
+        "archivo": "game/images/bg/ciudades_20261011/ext_camino-dia-v1.png",
+        "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-e2abeeaf-59b6-4a63-bb70-6f2cc128565e.png",
+        "tamano": [
+          1672,
+          941
+        ],
+        "sha256": "039b4327b881dc4c0f63ba293e33b182904f4b9e191fc203f0d11c7fb43067a4",
+        "herramienta": "image_gen integrada"
+      }
+    ]
+  },
+  "ext_cloacas:dia": {
+    "id": "ext_cloacas",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_cloacas-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-5bbba00e-2e5f-4389-93bc-355bf632e30a.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "87505f8a0b1c4a5cf13f72be58c01f8f564f7ded2f5eedc117362b8d8ddb2e8e",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_corredor:dia": {
+    "id": "ext_corredor",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_corredor-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-e6f152d0-b116-4865-b0ba-18e0335a7aae.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "7796d93daa877ede20ebbdc9bfb912e5e1df4037e958ff7978b26701e6476178",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_exterior:dia": {
+    "id": "ext_exterior",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_exterior-dia-v2.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-90256d88-98d6-48b7-b55b-bcae2302611e.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "29642bb6f59ccd5aadf17e9e2b3ef46ce3c2397e3c172f83e039820a1f3272b4",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit image 1, Extenia wild exterior. Preserve its natural dirt path, coastal woodland, low rocks, mountains, empty natural battle clearing and broad watercolor-anime rendering. Replace the ornate fairytale city, blue pointed roofs and giant arched viaduct in the upper distance with a MUCH SMALLER distant sober northern city matching image 2 squared gray-stone fortified volumes, low dark slate roofs, functional iron gantries. Absolutely NO big buildings, quay, tiled plazas or city architecture in the foreground; this is wilderness OUTSIDE Extenia. The return path should wind towards that SMALL distant town behind. No flags, banners, coats of arms, people, enemies, UI, lettering or borders. Natural clear daytime, maintain soft broad watercolor strokes, medium-low detail and same wide 16:9 composition.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_exterior-dia-v1.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ],
+    "historial": [
+      {
+        "id": "ext_exterior",
+        "variante": "dia",
+        "archivo": "game/images/bg/ciudades_20261011/ext_exterior-dia-v1.png",
+        "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-39a4f6f1-d8ed-4798-91f9-03739a2244b6.png",
+        "tamano": [
+          1672,
+          941
+        ],
+        "sha256": "57381200c9e9b48ab4fa275300100c8327fd75f34946e12cd4420df7e18ad07f",
+        "herramienta": "image_gen integrada"
+      }
+    ]
+  },
+  "ext_guardia:dia": {
+    "id": "ext_guardia",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_guardia-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-2ed8f7f2-bf10-49a4-a811-934e4cc0de67.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "37d5e1a83a2af36ff79f15bb588de3b22aaab2f25df43fe39a0d4b3d9a90e7da",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_guardia_copia_1:dia": {
+    "id": "ext_guardia_copia_1",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_guardia_copia_1-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-933e6cc1-d6e7-43c1-a4c1-3ddab2f83649.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "6ca05eea759508a6bd87ece3564637bff7de4f8cd479dc5b804bedc0984eac92",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_guardia_copia_1_copia_1:dia": {
+    "id": "ext_guardia_copia_1_copia_1",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_guardia_copia_1_copia_1-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-7c0bc637-34c5-40ce-a7d8-34417b11a088.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "0f056708ee66c8d94409b2273b4f5a7f9b5a68b1292c4d807eb2a58222dfd504",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_guardia_copia_1_copia_1_copia_1:dia": {
+    "id": "ext_guardia_copia_1_copia_1_copia_1",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_guardia_copia_1_copia_1_copia_1-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-1726bef1-6010-4e9e-a762-ed6cbb4208c1.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "67bc405f3ca3864daa66eff47f98234e6c2783cdac0e5686119a63b2695c1bc8",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_guardia_copia_1_copia_1_copia_1_copia_1:dia": {
+    "id": "ext_guardia_copia_1_copia_1_copia_1_copia_1",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_guardia_copia_1_copia_1_copia_1_copia_1-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-f960963a-5c9a-4f0a-acba-7aa18721dc07.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "f363b963cf079fde9b617672e9dd9f7d3dd89a50b41f704d2d78e822da70f2f4",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_herreria:dia": {
+    "id": "ext_herreria",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_herreria-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-eb3eba47-75b5-4d66-82fb-7f96692e72a8.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "0f6f1db3a03c694e47b2d2a64fe2cf0e21f9f6802e2358c753054b57f5ce6bd6",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_laboratorio:dia": {
+    "id": "ext_laboratorio",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_laboratorio-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-87df0d99-34b0-4870-970b-775ddb2279ee.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "4f687b61eaca59a12136cae5a759eb85ffb6a4f9ba7653695a51ab45590ce6f7",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_muelle:dia": {
+    "id": "ext_muelle",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-105dd376-9c84-431a-990a-63d152ebb0a9.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "663daf55d5d25de6ccf4a1fec73deb9da155c0e2822b9c947f681d975bf55443",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached Extenia dock background. Preserve its watercolor anime brushwork, the wide camera, empty paved foreground, sea, mooring posts, cargo crates and wooden sailing ships. Replace ALL the cathedral towers, pointed blue roofs, tall arched aqueduct and ornate fairytale city in the upper half. Extenia must look like a disciplined northern militarist proto-industrial city, not Ciudadela: squared gray stone warehouses and fortifications, flat or LOW dark slate roofs, iron-framed windows, sober iron cargo cranes, distant angular royal fortified block with no blue spires. More functional built volumes, less palace ornament. Main shore warehouses close to water, no giant viaducts or elaborate waterfalls, natural distant mountain horizon. Clear daytime, gray stone with restrained cream and warm bronze. No flags, banners, coats of arms, people, lettering or invented emblems. Keep single 16:9 full background and clear lower 40 percent. Soft broad watercolor painted shapes, no realism or noisy textures.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v1.png"
+    ],
+    "historial": [
+      {
+        "id": "ext_muelle",
+        "variante": "dia",
+        "archivo": "game/images/bg/ciudades_20261011/ext_muelle-dia-v1.png",
+        "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b1a6953c-8072-40f0-a276-30bd6765bc00.png",
+        "tamano": [
+          1672,
+          941
+        ],
+        "sha256": "94912778847c933d120fc0a0648f837e8cd6b55a41d677f4ddbf864faa245d0e",
+        "herramienta": "image_gen integrada"
+      }
+    ]
+  },
+  "ext_palacio_patio:dia": {
+    "id": "ext_palacio_patio",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_palacio_patio-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-9df84002-e8de-4c34-8d30-941aefe8c60c.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "5f18d42934b857c03a6ff8201bc115be38cf774040439b18f7000d4ebd7d6fd4",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_pasaje:dia": {
+    "id": "ext_pasaje",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_pasaje-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-2d44e2c5-917a-4744-9c6e-49c496311131.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "5fa16c6a277f8615c5d5d7cae0cc5d0fc9b4aa8169fdf42841dc0ffe13b1239d",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Extenia. Scene: A narrow service passage in the royal palace, plain doors and a small maintenance shelf, sober walls and low bronze lamps. A believable route apart from the formal corridor. Regional direction: A disciplined northern militarist city, relatively more modern than the medieval starting towns. Ordered squared stone buildings, iron-framed glazing, sober metal fittings, broad planned streets and proto-industrial magical engineering. Gray stone, dark iron, restrained cream and warm bronze. Not a futuristic electronic metropolis; royal court and weapons workshops remain recognizable. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT REGIONAL SEPARATION: Extenia is NOT Ciudadela. Avoid fairy-tale gothic spires, blue conical roofs, ornate aqueducts, hilltop cathedrals and flower-filled fantasy capitals. Instead use squared disciplined gray-stone blocks, low dark slate roofs, angular fortified palace massing, purposeful iron gantries and sober bronze fittings. The attached plaza is a brushwork reference only; none of its landmarks should appear. Image 2 is the Extenia region reference: use its squared fortified massing and restrained slate/iron palette, adapted to THIS scene, not its harbor.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ]
+  },
+  "ext_posada:dia": {
+    "id": "ext_posada",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_posada-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ac928a1d-7450-4f59-8f09-4847831bb63b.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "518d721c50d93e467e992bd5d7cb9d57beeefac761a2275b75b226dd5e472b4b",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Extenia. Scene: A modest guest-house common room, beds glimpsed through an inner doorway, a small reception table, tidy blankets and simple furniture at the edges. Clear floor, no residents painted in. Regional direction: A disciplined northern militarist city, relatively more modern than the medieval starting towns. Ordered squared stone buildings, iron-framed glazing, sober metal fittings, broad planned streets and proto-industrial magical engineering. Gray stone, dark iron, restrained cream and warm bronze. Not a futuristic electronic metropolis; royal court and weapons workshops remain recognizable. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT REGIONAL SEPARATION: Extenia is NOT Ciudadela. Avoid fairy-tale gothic spires, blue conical roofs, ornate aqueducts, hilltop cathedrals and flower-filled fantasy capitals. Instead use squared disciplined gray-stone blocks, low dark slate roofs, angular fortified palace massing, purposeful iron gantries and sober bronze fittings. The attached plaza is a brushwork reference only; none of its landmarks should appear. Image 2 is the Extenia region reference: use its squared fortified massing and restrained slate/iron palette, adapted to THIS scene, not its harbor.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ]
+  },
+  "ext_registro:dia": {
+    "id": "ext_registro",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_registro-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-7ffdbdc9-61b5-42e8-b2ee-11973cfa88fe.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "ee93e820a7ebf7b830a56f3700924e515b81e7446a3f792aa42b741899777cb6",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Extenia. Scene: A local reception and registration hall, a wooden clerk counter to one side, shelves of bound ledgers, small folded maps and a waiting bench. Clear walking space; no readable writing. Regional direction: A disciplined northern militarist city, relatively more modern than the medieval starting towns. Ordered squared stone buildings, iron-framed glazing, sober metal fittings, broad planned streets and proto-industrial magical engineering. Gray stone, dark iron, restrained cream and warm bronze. Not a futuristic electronic metropolis; royal court and weapons workshops remain recognizable. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT REGIONAL SEPARATION: Extenia is NOT Ciudadela. Avoid fairy-tale gothic spires, blue conical roofs, ornate aqueducts, hilltop cathedrals and flower-filled fantasy capitals. Instead use squared disciplined gray-stone blocks, low dark slate roofs, angular fortified palace massing, purposeful iron gantries and sober bronze fittings. The attached plaza is a brushwork reference only; none of its landmarks should appear. Image 2 is the Extenia region reference: use its squared fortified massing and restrained slate/iron palette, adapted to THIS scene, not its harbor.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ]
+  },
+  "ext_salida_cloacas:dia": {
+    "id": "ext_salida_cloacas",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_salida_cloacas-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-96606406-bf41-48be-8df2-28420d882794.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "394af96fe5327b2da10d4eaa0e39e9070973f01a7f6ae55292c31e622f7fa286",
+    "herramienta": "image_gen integrada"
+  },
+  "ext_salon_rey:dia": {
+    "id": "ext_salon_rey",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_salon_rey-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b588f476-d94d-421f-be93-c06edb678df0.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "26477685c801b3b51fce7ef9b8a2426fb1cb6e4f6a4e6cb3bb384eca9438347a",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Extenia. Scene: A sober militarist royal audience hall, geometric stone piers, a simple raised throne at the rear, narrow rugs and formal bronze lighting. No king or guards, no invented coats of arms. Regional direction: A disciplined northern militarist city, relatively more modern than the medieval starting towns. Ordered squared stone buildings, iron-framed glazing, sober metal fittings, broad planned streets and proto-industrial magical engineering. Gray stone, dark iron, restrained cream and warm bronze. Not a futuristic electronic metropolis; royal court and weapons workshops remain recognizable. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT REGIONAL SEPARATION: Extenia is NOT Ciudadela. Avoid fairy-tale gothic spires, blue conical roofs, ornate aqueducts, hilltop cathedrals and flower-filled fantasy capitals. Instead use squared disciplined gray-stone blocks, low dark slate roofs, angular fortified palace massing, purposeful iron gantries and sober bronze fittings. The attached plaza is a brushwork reference only; none of its landmarks should appear. Image 2 is the Extenia region reference: use its squared fortified massing and restrained slate/iron palette, adapted to THIS scene, not its harbor.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ]
+  },
+  "ext_taberna:dia": {
+    "id": "ext_taberna",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_taberna-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-8a475227-7fe5-4aac-90de-7e8631d0174c.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "77c39f128f9a34adefc58c5e4e2cff74e05a7f7730ddb53f891ae09145280ec3",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Extenia. Scene: A lived-in local tavern, worn tables at the edges, a curved serving counter, mugs, hanging lanterns, a warm hearth and clean central floor. Empty of people, no readable signs. Regional direction: A disciplined northern militarist city, relatively more modern than the medieval starting towns. Ordered squared stone buildings, iron-framed glazing, sober metal fittings, broad planned streets and proto-industrial magical engineering. Gray stone, dark iron, restrained cream and warm bronze. Not a futuristic electronic metropolis; royal court and weapons workshops remain recognizable. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT REGIONAL SEPARATION: Extenia is NOT Ciudadela. Avoid fairy-tale gothic spires, blue conical roofs, ornate aqueducts, hilltop cathedrals and flower-filled fantasy capitals. Instead use squared disciplined gray-stone blocks, low dark slate roofs, angular fortified palace massing, purposeful iron gantries and sober bronze fittings. The attached plaza is a brushwork reference only; none of its landmarks should appear. Image 2 is the Extenia region reference: use its squared fortified massing and restrained slate/iron palette, adapted to THIS scene, not its harbor.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ]
+  },
+  "ext_templo:dia": {
+    "id": "ext_templo",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/ext_templo-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ada38328-b736-47f4-871d-01aa3308c5f9.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "9d24267f113cb2dddd81d636934f0507a6e42f3cff9f6b0123c5443b43bb87d8",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Extenia. Scene: A quiet local place of worship, regional arches and a modest altar at the rear, seating to the sides and clear central floor. No real-world religion logos, no national flags. Regional direction: A disciplined northern militarist city, relatively more modern than the medieval starting towns. Ordered squared stone buildings, iron-framed glazing, sober metal fittings, broad planned streets and proto-industrial magical engineering. Gray stone, dark iron, restrained cream and warm bronze. Not a futuristic electronic metropolis; royal court and weapons workshops remain recognizable. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT REGIONAL SEPARATION: Extenia is NOT Ciudadela. Avoid fairy-tale gothic spires, blue conical roofs, ornate aqueducts, hilltop cathedrals and flower-filled fantasy capitals. Instead use squared disciplined gray-stone blocks, low dark slate roofs, angular fortified palace massing, purposeful iron gantries and sober bronze fittings. The attached plaza is a brushwork reference only; none of its landmarks should appear. Image 2 is the Extenia region reference: use its squared fortified massing and restrained slate/iron palette, adapted to THIS scene, not its harbor. This is specifically a fantasy Temple of LIGHT: a gentle radiant golden sphere suspended above the modest rear altar, subtle circular light rays and warm illuminated stone. Absolutely no crosses, crucifixes, fleur-de-lis, water pools or ice motifs. Keep the sober functional Extenia architecture; do not turn it into a gigantic cathedral.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ]
+  },
+  "nuevo_cont_principal_2:dia": {
+    "id": "nuevo_cont_principal_2",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_2-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-eccb3ae7-ab8c-4e1b-9776-5276cb277611.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "1971250a38e01410e301bafb22142c962621cab70e81c4c314ebf75b2089fe47",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Extenia. Scene: The outer gate of the royal castle, disciplined iron-and-stone checkpoint within the militarist northern city, broad walkway and side guard niches. No painted guards or flags. Regional direction: A disciplined northern militarist city, relatively more modern than the medieval starting towns. Ordered squared stone buildings, iron-framed glazing, sober metal fittings, broad planned streets and proto-industrial magical engineering. Gray stone, dark iron, restrained cream and warm bronze. Not a futuristic electronic metropolis; royal court and weapons workshops remain recognizable. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: clear natural daytime appropriate to this regional climate. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT REGIONAL SEPARATION: Extenia is NOT Ciudadela. Avoid fairy-tale gothic spires, blue conical roofs, ornate aqueducts, hilltop cathedrals and flower-filled fantasy capitals. Instead use squared disciplined gray-stone blocks, low dark slate roofs, angular fortified palace massing, purposeful iron gantries and sober bronze fittings. The attached plaza is a brushwork reference only; none of its landmarks should appear. Image 2 is the Extenia region reference: use its squared fortified massing and restrained slate/iron palette, adapted to THIS scene, not its harbor.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ]
+  },
+  "nuevo_cont_principal_3:dia": {
+    "id": "nuevo_cont_principal_3",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_3-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-db582f19-4eef-4e13-9b0d-695fc6134116.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "684340f07fa93cef6313577ceeee66d0d90bbf22172b4ec9158bf4ab11e0fdbc",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Extenia. Scene: An orderly military training courtyard inside the northern city, squared stone barracks, empty drill area, practice racks to the side. No army painted in, no national flags. Regional direction: A disciplined northern militarist city, relatively more modern than the medieval starting towns. Ordered squared stone buildings, iron-framed glazing, sober metal fittings, broad planned streets and proto-industrial magical engineering. Gray stone, dark iron, restrained cream and warm bronze. Not a futuristic electronic metropolis; royal court and weapons workshops remain recognizable. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: clear natural daytime appropriate to this regional climate. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT REGIONAL SEPARATION: Extenia is NOT Ciudadela. Avoid fairy-tale gothic spires, blue conical roofs, ornate aqueducts, hilltop cathedrals and flower-filled fantasy capitals. Instead use squared disciplined gray-stone blocks, low dark slate roofs, angular fortified palace massing, purposeful iron gantries and sober bronze fittings. The attached plaza is a brushwork reference only; none of its landmarks should appear. Image 2 is the Extenia region reference: use its squared fortified massing and restrained slate/iron palette, adapted to THIS scene, not its harbor.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ]
+  },
+  "nuevo_cont_principal_3_copia_1:dia": {
+    "id": "nuevo_cont_principal_3_copia_1",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_3_copia_1-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ac5e2532-474f-42df-b679-9bd840f6e172.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "edc2e27f6a40bb10c51f999896f3a671d824c1fce25c2e1b2e8013820f27c48d",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Extenia. Scene: A military base common room, a simple equipment counter, benches, tidy gear lockers and squared windows with opaque shutters. Empty, no soldiers or national flags. Regional direction: A disciplined northern militarist city, relatively more modern than the medieval starting towns. Ordered squared stone buildings, iron-framed glazing, sober metal fittings, broad planned streets and proto-industrial magical engineering. Gray stone, dark iron, restrained cream and warm bronze. Not a futuristic electronic metropolis; royal court and weapons workshops remain recognizable. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT REGIONAL SEPARATION: Extenia is NOT Ciudadela. Avoid fairy-tale gothic spires, blue conical roofs, ornate aqueducts, hilltop cathedrals and flower-filled fantasy capitals. Instead use squared disciplined gray-stone blocks, low dark slate roofs, angular fortified palace massing, purposeful iron gantries and sober bronze fittings. The attached plaza is a brushwork reference only; none of its landmarks should appear. Image 2 is the Extenia region reference: use its squared fortified massing and restrained slate/iron palette, adapted to THIS scene, not its harbor.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ]
+  },
+  "nuevo_cont_principal_4:dia": {
+    "id": "nuevo_cont_principal_4",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_4-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-27c259fe-e526-4048-9bd0-cc8616fc5804.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "c6e4add62894690b8e7599863d95ed577e445eedb77b2fb4cd1b95035de82c16",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Extenia. Scene: A small premodern city theater, empty wooden stage behind a simple proscenium, restrained curtains, bench seating to the sides and a clear foreground. No cinema screen or modern lights. Regional direction: A disciplined northern militarist city, relatively more modern than the medieval starting towns. Ordered squared stone buildings, iron-framed glazing, sober metal fittings, broad planned streets and proto-industrial magical engineering. Gray stone, dark iron, restrained cream and warm bronze. Not a futuristic electronic metropolis; royal court and weapons workshops remain recognizable. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT REGIONAL SEPARATION: Extenia is NOT Ciudadela. Avoid fairy-tale gothic spires, blue conical roofs, ornate aqueducts, hilltop cathedrals and flower-filled fantasy capitals. Instead use squared disciplined gray-stone blocks, low dark slate roofs, angular fortified palace massing, purposeful iron gantries and sober bronze fittings. The attached plaza is a brushwork reference only; none of its landmarks should appear. Image 2 is the Extenia region reference: use its squared fortified massing and restrained slate/iron palette, adapted to THIS scene, not its harbor.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ]
+  },
+  "nuevo_cont_principal_5:dia": {
+    "id": "nuevo_cont_principal_5",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_5-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-5ad6d960-1c4c-4245-bc30-31213c26d513.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "b0b4b07d518f1d4d9f00baf8619ded8b954d3d3d9c7db96767a2e8296acd2e63",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Extenia. Scene: A practical city clothing boutique, neatly hung coats and folded cloth, a side fitting mirror and sewing desk, no mannequin figures or readable labels. No modern shopping mall. Regional direction: A disciplined northern militarist city, relatively more modern than the medieval starting towns. Ordered squared stone buildings, iron-framed glazing, sober metal fittings, broad planned streets and proto-industrial magical engineering. Gray stone, dark iron, restrained cream and warm bronze. Not a futuristic electronic metropolis; royal court and weapons workshops remain recognizable. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT REGIONAL SEPARATION: Extenia is NOT Ciudadela. Avoid fairy-tale gothic spires, blue conical roofs, ornate aqueducts, hilltop cathedrals and flower-filled fantasy capitals. Instead use squared disciplined gray-stone blocks, low dark slate roofs, angular fortified palace massing, purposeful iron gantries and sober bronze fittings. The attached plaza is a brushwork reference only; none of its landmarks should appear. Image 2 is the Extenia region reference: use its squared fortified massing and restrained slate/iron palette, adapted to THIS scene, not its harbor.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ]
+  },
+  "qaz_boticaria:dia": {
+    "id": "qaz_boticaria",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_boticaria-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b59c79bd-d90e-4d55-94c2-813b951ef39d.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "37b3e048fa53e769c08ae4de1ddecfbd71b458dfdf6e8ae538be501ea8511282",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Quazelia. Scene: A small apothecary with orderly bottles, linen bandages, herb bundles and a consultation counter set to one side. Include a discreet treatment cot, no modern medical logos. Regional direction: An isolated small technological continent using spiritual circuits. Futuristic modular white and warm-gray architecture, clean copper-bronze joints, a few restrained luminous turquoise lines, glass and gardens. Hand-painted fantasy technology, humane and inhabited; not photoreal cyberpunk, not medieval heraldry. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT: Quazelia is technologically advanced, distinctly NOT a medieval stone city. Use softly painted modular smooth white surfaces, rounded clean doorways, integrated turquoise spiritual circuit channels and copper fittings. No gothic arches, stacked stone blocks, medieval lanterns, candles, iron armor, castle towers, heraldry, computer UI lettering or excessive neon. Apply the attached reference's watercolor rendering technique ONLY, redesign all structures for Quazelia.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png"
+    ]
+  },
+  "qaz_camino:dia": {
+    "id": "qaz_camino",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_camino-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-81028de6-8cf4-45c4-b1b0-82f355b5f5c4.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "64944581f7e0b48ea1400f2a5bd7922ed0a2b284a5395bb72546f32a9c64e47c",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Quazelia. Scene: A walkable path leaving the city edge, regional houses visible behind and the local landscape ahead, two clear route openings, low fences and a few plants at the edges. Clear foreground. Regional direction: An isolated small technological continent using spiritual circuits. Futuristic modular white and warm-gray architecture, clean copper-bronze joints, a few restrained luminous turquoise lines, glass and gardens. Hand-painted fantasy technology, humane and inhabited; not photoreal cyberpunk, not medieval heraldry. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: clear natural daytime appropriate to this regional climate. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT: Quazelia is technologically advanced, distinctly NOT a medieval stone city. Use softly painted modular smooth white surfaces, rounded clean doorways, integrated turquoise spiritual circuit channels and copper fittings. No gothic arches, stacked stone blocks, medieval lanterns, candles, iron armor, castle towers, heraldry, computer UI lettering or excessive neon. Apply image 1 watercolor rendering technique ONLY. Image 2 establishes Quazelia materials, palette and spiritual circuit design; adapt them to THIS scene without copying its apothecary props.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_boticaria-dia-v1.png"
+    ]
+  },
+  "qaz_comedor:dia": {
+    "id": "qaz_comedor",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_comedor-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ae918af2-9359-4099-a616-f82212166e7f.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "b1324dc4414de49f0051f64e8db8152bd7fca1aefb05ead7f43ef01352e1d136",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Quazelia. Scene: A communal dining room, practical shared tables at the sides, a serving counter and trays, bright gentle artificial light. Empty of people, clear central walking floor. Regional direction: An isolated small technological continent using spiritual circuits. Futuristic modular white and warm-gray architecture, clean copper-bronze joints, a few restrained luminous turquoise lines, glass and gardens. Hand-painted fantasy technology, humane and inhabited; not photoreal cyberpunk, not medieval heraldry. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT: Quazelia is technologically advanced, distinctly NOT a medieval stone city. Use softly painted modular smooth white surfaces, rounded clean doorways, integrated turquoise spiritual circuit channels and copper fittings. No gothic arches, stacked stone blocks, medieval lanterns, candles, iron armor, castle towers, heraldry, computer UI lettering or excessive neon. Apply image 1 watercolor rendering technique ONLY. Image 2 establishes Quazelia materials, palette and spiritual circuit design; adapt them to THIS scene without copying its apothecary props.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_boticaria-dia-v1.png"
+    ]
+  },
+  "qaz_costa:dia": {
+    "id": "qaz_costa",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_costa-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-697a9831-dbab-429e-93ed-bda93b5445d7.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "629fc05e426c5bb26c42dffcf4362c46b3e665576c2cf218ca653863ece3cb66",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Quazelia. Scene: An isolated technological coast where a shipwreck washed ashore: pale sand, a few scattered timber fragments, restrained modular structures in the distance and clear foreground. No dead bodies or people. Regional direction: An isolated small technological continent using spiritual circuits. Futuristic modular white and warm-gray architecture, clean copper-bronze joints, a few restrained luminous turquoise lines, glass and gardens. Hand-painted fantasy technology, humane and inhabited; not photoreal cyberpunk, not medieval heraldry. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: clear natural daytime appropriate to this regional climate. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT: Quazelia is technologically advanced, distinctly NOT a medieval stone city. Use softly painted modular smooth white surfaces, rounded clean doorways, integrated turquoise spiritual circuit channels and copper fittings. No gothic arches, stacked stone blocks, medieval lanterns, candles, iron armor, castle towers, heraldry, computer UI lettering or excessive neon. Apply image 1 watercolor rendering technique ONLY. Image 2 establishes Quazelia materials, palette and spiritual circuit design; adapt them to THIS scene without copying its apothecary props.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_boticaria-dia-v1.png"
+    ]
+  },
+  "qaz_exterior:dia": {
+    "id": "qaz_exterior",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_exterior-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-8208497f-c98a-4f06-a6fe-4034864a53dc.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "42f02e41adac01adc81e15fa989fce5118eab9d166218d9a3a18cd255e62c8eb",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Quazelia. Scene: A wild outer boundary outside the town, a visible return path and local coast or woodland landscape beyond. Clear foreground terrain for battles, no enemies or people painted in. Regional direction: An isolated small technological continent using spiritual circuits. Futuristic modular white and warm-gray architecture, clean copper-bronze joints, a few restrained luminous turquoise lines, glass and gardens. Hand-painted fantasy technology, humane and inhabited; not photoreal cyberpunk, not medieval heraldry. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: clear natural daytime appropriate to this regional climate. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT: wild terrain outside town, town only far behind; NO urban quay or big foreground buildings. IMPORTANT: Quazelia is technologically advanced, distinctly NOT a medieval stone city. Use softly painted modular smooth white surfaces, rounded clean doorways, integrated turquoise spiritual circuit channels and copper fittings. No gothic arches, stacked stone blocks, medieval lanterns, candles, iron armor, castle towers, heraldry, computer UI lettering or excessive neon. Apply image 1 watercolor rendering technique ONLY. Image 2 establishes Quazelia materials, palette and spiritual circuit design; adapt them to THIS scene without copying its apothecary props. THIS node is specifically a NATURAL WILD COASTAL FOREST outside the settlement: leafy woodland, sandy-earth path, low coastal rocks and a glimpse of the sea beyond the trees. No urban plaza, no tiled floor, no foreground buildings or indoor pharmacy. The technological architecture is permitted only as a very tiny distant glimpse of the settlement far behind. Priority: natural battle clearing, leafy shade and broad watercolor brushwork.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_boticaria-dia-v1.png"
+    ]
+  },
+  "qaz_hangar:dia": {
+    "id": "qaz_hangar",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_hangar-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-4f3d79b4-5251-4360-9cd5-c40c4aef327e.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "b89f12726704e2c6ef05f4d24101af3bc1b570ccf89c6227928aec004673e142",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Quazelia. Scene: A flight-school hangar of spiritual-circuit technology, one small original fantasy aircraft parked far at the side, maintenance tables and a broad clear floor. No real-world military jet, no readable interface text. Regional direction: An isolated small technological continent using spiritual circuits. Futuristic modular white and warm-gray architecture, clean copper-bronze joints, a few restrained luminous turquoise lines, glass and gardens. Hand-painted fantasy technology, humane and inhabited; not photoreal cyberpunk, not medieval heraldry. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT: Quazelia is technologically advanced, distinctly NOT a medieval stone city. Use softly painted modular smooth white surfaces, rounded clean doorways, integrated turquoise spiritual circuit channels and copper fittings. No gothic arches, stacked stone blocks, medieval lanterns, candles, iron armor, castle towers, heraldry, computer UI lettering or excessive neon. Apply image 1 watercolor rendering technique ONLY. Image 2 establishes Quazelia materials, palette and spiritual circuit design; adapt them to THIS scene without copying its apothecary props.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_boticaria-dia-v1.png"
+    ]
+  },
+  "qaz_memorial:dia": {
+    "id": "qaz_memorial",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_memorial-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-251bff9b-4719-4221-8582-856ed92773e8.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "a3a2bbbbad1a138d124720261d7a1c428e1427afa7e515aaa1219b1db625136d",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Quazelia. Scene: A technological memorial hall with modest abstract stone-and-metal remembrance forms, restrained luminous lines, seating at the sides and a quiet reflection niche. No readable names or invented royal insignia. Regional direction: An isolated small technological continent using spiritual circuits. Futuristic modular white and warm-gray architecture, clean copper-bronze joints, a few restrained luminous turquoise lines, glass and gardens. Hand-painted fantasy technology, humane and inhabited; not photoreal cyberpunk, not medieval heraldry. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT: Quazelia is technologically advanced, distinctly NOT a medieval stone city. Use softly painted modular smooth white surfaces, rounded clean doorways, integrated turquoise spiritual circuit channels and copper fittings. No gothic arches, stacked stone blocks, medieval lanterns, candles, iron armor, castle towers, heraldry, computer UI lettering or excessive neon. Apply image 1 watercolor rendering technique ONLY. Image 2 establishes Quazelia materials, palette and spiritual circuit design; adapt them to THIS scene without copying its apothecary props.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_boticaria-dia-v1.png"
+    ]
+  },
+  "qaz_muelle:dia": {
+    "id": "qaz_muelle",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_muelle-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ad9d1b1e-3d36-421c-97ab-033d13c8e0d9.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "b2271f9055d0078000696491f3cfaf3b382b129b24af9aa7c4fd645fba6ca3ac",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Quazelia. Scene: A working waterfront dock: quay and mooring posts, coils of rope and a few crates at the edges, the sea and ships beyond. Open foreground promenade for character sprites, no people. Regional direction: An isolated small technological continent using spiritual circuits. Futuristic modular white and warm-gray architecture, clean copper-bronze joints, a few restrained luminous turquoise lines, glass and gardens. Hand-painted fantasy technology, humane and inhabited; not photoreal cyberpunk, not medieval heraldry. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: clear natural daytime appropriate to this regional climate. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT: Quazelia is technologically advanced, distinctly NOT a medieval stone city. Use softly painted modular smooth white surfaces, rounded clean doorways, integrated turquoise spiritual circuit channels and copper fittings. No gothic arches, stacked stone blocks, medieval lanterns, candles, iron armor, castle towers, heraldry, computer UI lettering or excessive neon. Apply image 1 watercolor rendering technique ONLY. Image 2 establishes Quazelia materials, palette and spiritual circuit design; adapt them to THIS scene without copying its apothecary props.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_boticaria-dia-v1.png"
+    ]
+  },
+  "qaz_oficina:dia": {
+    "id": "qaz_oficina",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_oficina-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-c82fc5c2-e088-4711-b1d5-53060c319ad3.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "4bdb64893cd983f5153fbf3b1f3f8065566f6783342f2abb9740715484747120",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Quazelia. Scene: A civic reception office, a low consultation desk, modular archive drawers and two seats; records and a clean public waiting area. No readable screen text. Regional direction: An isolated small technological continent using spiritual circuits. Futuristic modular white and warm-gray architecture, clean copper-bronze joints, a few restrained luminous turquoise lines, glass and gardens. Hand-painted fantasy technology, humane and inhabited; not photoreal cyberpunk, not medieval heraldry. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT: Quazelia is technologically advanced, distinctly NOT a medieval stone city. Use softly painted modular smooth white surfaces, rounded clean doorways, integrated turquoise spiritual circuit channels and copper fittings. No gothic arches, stacked stone blocks, medieval lanterns, candles, iron armor, castle towers, heraldry, computer UI lettering or excessive neon. Apply image 1 watercolor rendering technique ONLY. Image 2 establishes Quazelia materials, palette and spiritual circuit design; adapt them to THIS scene without copying its apothecary props.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_boticaria-dia-v1.png"
+    ]
+  },
+  "qaz_posada:dia": {
+    "id": "qaz_posada",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_posada-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-8448065b-aa03-48c2-8068-7fd97f89dc3a.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "8a1d0af3c79a14da446751d7b6b0f790d20718e0bb006e2e58ef33d110db6d0a",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Quazelia. Scene: A modest guest-house common room, beds glimpsed through an inner doorway, a small reception table, tidy blankets and simple furniture at the edges. Clear floor, no residents painted in. Regional direction: An isolated small technological continent using spiritual circuits. Futuristic modular white and warm-gray architecture, clean copper-bronze joints, a few restrained luminous turquoise lines, glass and gardens. Hand-painted fantasy technology, humane and inhabited; not photoreal cyberpunk, not medieval heraldry. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT: Quazelia is technologically advanced, distinctly NOT a medieval stone city. Use softly painted modular smooth white surfaces, rounded clean doorways, integrated turquoise spiritual circuit channels and copper fittings. No gothic arches, stacked stone blocks, medieval lanterns, candles, iron armor, castle towers, heraldry, computer UI lettering or excessive neon. Apply image 1 watercolor rendering technique ONLY. Image 2 establishes Quazelia materials, palette and spiritual circuit design; adapt them to THIS scene without copying its apothecary props.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_boticaria-dia-v1.png"
+    ]
+  },
+  "qaz_puesto:dia": {
+    "id": "qaz_puesto",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_puesto-dia-v2.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-fb18a034-76d3-4ab0-8fee-4191cb950358.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "3c52cc85a745a221034ab674abd53c51aa265e3f7d2fa17d792f01749e94b4e9",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached Quazelia reception shelter background ONLY to remove EVERY white medical cross symbol from the little cases and the wall cupboard. Leave those cases and cupboard fronts plain warm gray/turquoise without any replacement emblem or writing. This is a humane public reception and basic aid station, no real-world medical logos. Preserve ALL architecture, copper fittings, subtle spiritual turquoise circuits, furniture, plants, lighting, camera, clear floor and soft watercolor-anime technique. No other changes; no people, UI, new symbols or text. Wide 16:9.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_puesto-dia-v1.png"
+    ],
+    "historial": [
+      {
+        "id": "qaz_puesto",
+        "variante": "dia",
+        "archivo": "game/images/bg/ciudades_20261011/qaz_puesto-dia-v1.png",
+        "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-bb888186-8e77-4892-bedc-8404d0198423.png",
+        "tamano": [
+          1672,
+          941
+        ],
+        "sha256": "a01e789f8e3048fad3924175febbe566c8b43722d41da92b0931fe5fac7edc0f",
+        "herramienta": "image_gen integrada",
+        "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Quazelia. Scene: A humane technological reception and assistance post, a neat desk, modular seats, a first-aid niche and soft cyan spiritual-circuit accents. No surveillance propaganda or readable signage. Regional direction: An isolated small technological continent using spiritual circuits. Futuristic modular white and warm-gray architecture, clean copper-bronze joints, a few restrained luminous turquoise lines, glass and gardens. Hand-painted fantasy technology, humane and inhabited; not photoreal cyberpunk, not medieval heraldry. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT: Quazelia is technologically advanced, distinctly NOT a medieval stone city. Use softly painted modular smooth white surfaces, rounded clean doorways, integrated turquoise spiritual circuit channels and copper fittings. No gothic arches, stacked stone blocks, medieval lanterns, candles, iron armor, castle towers, heraldry, computer UI lettering or excessive neon. Apply image 1 watercolor rendering technique ONLY. Image 2 establishes Quazelia materials, palette and spiritual circuit design; adapt them to THIS scene without copying its apothecary props.",
+        "referencias": [
+          "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+          "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_boticaria-dia-v1.png"
+        ]
+      }
+    ]
+  },
+  "qaz_taller:dia": {
+    "id": "qaz_taller",
+    "variante": "dia",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_taller-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b0f20f6d-54a9-4f63-a8f9-c51a81cb89dd.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "f3cfcb14c65420db593463e2bcf17f49f156e69fed0066e59d55a6b6a0dc5eed",
+    "herramienta": "image_gen integrada",
+    "prompt": "Use case: illustration-story. Asset: an original 16:9 RenPy visual novel exploration background, 1536x864 or similar wide landscape. Region: Quazelia. Scene: A local craft and repair workshop, workbenches at the sides, neatly sorted tools and components, a clear central floor. The tools and architecture match the region, no workers painted in. Regional direction: An isolated small technological continent using spiritual circuits. Futuristic modular white and warm-gray architecture, clean copper-bronze joints, a few restrained luminous turquoise lines, glass and gardens. Hand-painted fantasy technology, humane and inhabited; not photoreal cyberpunk, not medieval heraldry. Style: match ONLY the broad watercolor/anime painting technique of image 1, soft visible broad brushwork, medium-low detail, simplified clean shapes, warm readable narrative illustration. No photographic textures, micrograin, stippling, gritty noise, digital 3D or sharp vector flatness. Do not copy Ciudadela buildings, blue-gold flags or fleur symbols from the style master. There is no approved national emblem for this region: paint no invented flags, logos or coats of arms. Lighting: a consistently lit enclosed interior, warm lamps or soft spiritual illumination, no visible outdoor sky; shutters/opaque curtains if any windows. Composition: eye-level wide shot, plausible architecture and perspective; keep the central/lower 40 percent mostly clear walking ground for full-body sprites and dialogue UI. Place props at sides and architectural focal details in the upper background. No people, creatures, UI, text, watermark, lettering, grids, contact sheets or borders. Single complete scene, not a collage. Strictly no banners, no hanging flag-shaped textiles, no coats of arms. IMPORTANT: Quazelia is technologically advanced, distinctly NOT a medieval stone city. Use softly painted modular smooth white surfaces, rounded clean doorways, integrated turquoise spiritual circuit channels and copper fittings. No gothic arches, stacked stone blocks, medieval lanterns, candles, iron armor, castle towers, heraldry, computer UI lettering or excessive neon. Apply image 1 watercolor rendering technique ONLY. Image 2 establishes Quazelia materials, palette and spiritual circuit design; adapt them to THIS scene without copying its apothecary props.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_boticaria-dia-v1.png"
+    ]
+  },
+  "bal_camino:noche": {
+    "id": "bal_camino",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/bal_camino-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ea6afe43-0133-470d-8e1d-134951f0d406.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "b979e016e2652c370f97c0b97aefe3b65bd6ce430eee0d219e65225015af0314",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Camino exterior. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/bal_camino-dia-v1.png"
+    ]
+  },
+  "bal_exterior:noche": {
+    "id": "bal_exterior",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/bal_exterior-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-303d0d24-e2d5-4960-8bbe-4b5efb1c06ae.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "853da5c4b5a817cf1156e3db311e64ccbaffdfe48095a36a80dc15cf0435834e",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Costa abierta. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/bal_exterior-dia-v2.png"
+    ]
+  },
+  "bal_senales:noche": {
+    "id": "bal_senales",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/bal_senales-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b2fb2739-9c4b-43e2-8228-3430b3fac435.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "f5b3d958ca15489eeb6e136c77402945415a033c41e18a93e6c1bfbe75cb7712",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Puesto de señales. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/bal_senales-dia-v1.png"
+    ]
+  },
+  "nuevo_rov_1:noche": {
+    "id": "nuevo_rov_1",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/nuevo_rov_1-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ee8f929c-0170-430c-a7bc-7efb56781edc.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "2ab23ea9833400b66addfd6346357f1d67d75889c54f08b4001ac76731be7ff4",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Cementerio. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/nuevo_rov_1-dia-v1.png"
+    ]
+  },
+  "rov_camino:noche": {
+    "id": "rov_camino",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/rov_camino-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-deb3b0c4-0c22-4ab6-ba72-47a970a6314b.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "eeb1fe52a4707aaf8ff1992fda50119fb2ec3058b2a1fb7f0bd741123d3c66f2",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Camino exterior. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/rov_camino-dia-v1.png"
+    ]
+  },
+  "rov_embarcadero:noche": {
+    "id": "rov_embarcadero",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/rov_embarcadero-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-fbce26bc-28d5-4c92-b7f7-f9dc46867979.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "200aeab185a44819c66032fafec7e7f8c8a49a5fd2637761bff8edc538c56a79",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Embarcadero. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/rov_embarcadero-dia-v1.png"
+    ]
+  },
+  "rov_exterior:noche": {
+    "id": "rov_exterior",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/rov_exterior-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-13c9c0b1-5bbf-4c35-9343-ca154e7e7d26.png",
+    "tamano": [
+      1671,
+      941
+    ],
+    "sha256": "3d5b0a693d913968bbb689ce540bdf4211625eb30253973ca52f744812324573",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Costa de almacenes. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/rov_exterior-dia-v1.png"
+    ]
+  },
+  "rov_pasarela:noche": {
+    "id": "rov_pasarela",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/rov_pasarela-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-684b5862-285f-4407-9d1c-19acaaaa6edb.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "b9a20da289a79d86d8d212e76ca94868cc36627a36cc6226b712c14513f8773e",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Pasarela de almacenes. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/rov_pasarela-dia-v1.png"
+    ]
+  },
+  "rov_salida_trasera:noche": {
+    "id": "rov_salida_trasera",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/rov_salida_trasera-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-0a7ce40b-2fee-4a0e-b99f-48372e643d1a.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "fd8f6f8e20f168b4167dbe6fccfe62a70ae34e2589570cc27331f27c38861de1",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Calle trasera. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/rov_salida_trasera-dia-v1.png"
+    ]
+  },
+  "wyn_camino:noche": {
+    "id": "wyn_camino",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_camino-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-20ac195c-4954-4c66-8c59-60fa44884b5d.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "53180fcdbe8e084952977399b67d6ff71786faf9ca76c007e8217ba06113f66c",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Camino exterior. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/wyn_camino-dia-v1.png"
+    ]
+  },
+  "wyn_exterior:noche": {
+    "id": "wyn_exterior",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_exterior-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-21c704d2-a740-4cac-95e5-ffa1e992b77b.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "3c0ef054d8a5fdd3b92f90b05add6bf0a71740aa8b08734bb4499e832f29b6de",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Costa abierta. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/wyn_exterior-dia-v1.png"
+    ]
+  },
+  "wyn_rompeolas:noche": {
+    "id": "wyn_rompeolas",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_rompeolas-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-a09b7bdf-f824-4b4c-9b1a-ac244d734e7c.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "ed878bedb696f4fc572b3ec61f4d985e81b87a78d3638e6d0a26459b2c67c20f",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Rompeolas. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/wyn_rompeolas-dia-v1.png"
+    ]
+  },
+  "wyn_varadero:noche": {
+    "id": "wyn_varadero",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/wyn_varadero-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-aef41f94-cc3e-4d61-9988-8a6ec1014167.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "dfb3fb5927c9687a6806339b354c163ed5f5249e11f821efdcfa8a0b008587c9",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Varadero. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/wyn_varadero-dia-v1.png"
+    ]
+  },
+  "lum_camino:noche": {
+    "id": "lum_camino",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/lum_camino-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-148bf2a8-82cd-4e8b-9ec9-b069e41dedd3.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "e803f7a962d7e822846113a4b1246dee13d4ba2159cd27c19c6a8705c2a19d6d",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Camino exterior. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/lum_camino-dia-v1.png"
+    ]
+  },
+  "lum_cementerio:noche": {
+    "id": "lum_cementerio",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/lum_cementerio-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3a8bb1b2-9692-4ee6-9757-b03914e65a30.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "00b5c44812b8544507dfa11a126f4ee7e042854503328735ca64eed008b52081",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Cementerio de Lumensia. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/lum_cementerio-dia-v1.png"
+    ]
+  },
+  "lum_exterior:noche": {
+    "id": "lum_exterior",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/lum_exterior-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-4c8b6d71-fb5d-4dad-92e5-f33d5dd3a586.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "e512761e79f9f848554335d5f563bb020389897447667bf91c3ac3dafbf77a77",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Sendero de los patios. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/lum_exterior-dia-v1.png"
+    ]
+  },
+  "lum_jardin:noche": {
+    "id": "lum_jardin",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/lum_jardin-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-bb0b6460-cbf8-498b-b39d-cbdce455ac0c.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "7008edf7d19bbebf5c36c1254bb352c52c20afa7c889af8e9a0ebcc85004e8b3",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Jardín de los patios. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/lum_jardin-dia-v1.png"
+    ]
+  },
+  "lum_muelle:noche": {
+    "id": "lum_muelle",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/lum_muelle-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-22756f1f-c95a-4037-9cf6-fa7666e6e2d0.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "82373e5762a3d01ac0b6aa8c809fad9aab3271617fb26d378c0d5d3ae7a5e48f",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Muelle. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/lum_muelle-dia-v1.png"
+    ]
+  },
+  "slv_camino:noche": {
+    "id": "slv_camino",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/slv_camino-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-9f24c1c8-aee5-404c-959d-36e36cdf4ce4.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "92ed7be855c3deb6ed81966dd1660ca375fe13119e985698fdb6c8a53d1bf453",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Camino exterior. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene. Preserve any existing white-turquoise spiritual tree glow, sacred inlays and subtle mystical illumination; do not replace their spiritual light with ordinary lantern light or add new structures.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/slv_camino-dia-v1.png"
+    ]
+  },
+  "slv_canal:noche": {
+    "id": "slv_canal",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/slv_canal-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-696eac51-395f-4599-8fe1-738c63319693.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "c445743d8172bca3435c533d6a029122440b0b3b930d871e68b0beba722e9099",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Canal de los artesanos. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene. Preserve any existing white-turquoise spiritual tree glow, sacred inlays and subtle mystical illumination; do not replace their spiritual light with ordinary lantern light or add new structures.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/slv_canal-dia-v1.png"
+    ]
+  },
+  "slv_exterior:noche": {
+    "id": "slv_exterior",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/slv_exterior-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-935f6a05-f309-43fa-88f8-a375206020db.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "5879ea143308be4a9793d2705599df31abda4c5ef23e92b87d57784e11a2f50e",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Bosque de la frontera. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene. Preserve any existing white-turquoise spiritual tree glow, sacred inlays and subtle mystical illumination; do not replace their spiritual light with ordinary lantern light or add new structures.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/slv_exterior-dia-v1.png"
+    ]
+  },
+  "slv_muelle:noche": {
+    "id": "slv_muelle",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/slv_muelle-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ee63cb5b-bf43-4738-a4ce-6ca2668ae5d0.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "acae94f0267f4013eb5cf59bf293b446a8f62a2e1514c63d2ee059d461595321",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Muelle. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene. Preserve any existing white-turquoise spiritual tree glow, sacred inlays and subtle mystical illumination; do not replace their spiritual light with ordinary lantern light or add new structures.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/slv_muelle-dia-v1.png"
+    ]
+  },
+  "ext_camino:noche": {
+    "id": "ext_camino",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/ext_camino-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b0874395-ed49-4882-83c1-64c2e5f89db5.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "0d1302283df561950b47bc94fb38ffa221daea6f04857a8b71b5c5de608f65c4",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Camino exterior. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_camino-dia-v2.png"
+    ]
+  },
+  "ext_exterior:noche": {
+    "id": "ext_exterior",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/ext_exterior-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-fc2ad44e-15a4-4bb7-ba9f-c196dcfe5ece.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "3d83bc2a3f7d1a10683c0556dd2d4b114eec5bead131852b637bf996d2879cf6",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Costa abierta. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_exterior-dia-v2.png"
+    ]
+  },
+  "ext_muelle:noche": {
+    "id": "ext_muelle",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/ext_muelle-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-d40f0ae4-ffc1-47d1-94b4-d6cf5f658487.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "46f90a7db59a549f46b6f90ad280f3aa8c513c643fa9bd57f161b8b60b2d8ce9",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Muelle. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_muelle-dia-v2.png"
+    ]
+  },
+  "ext_palacio_patio:noche": {
+    "id": "ext_palacio_patio",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/ext_palacio_patio-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-029215c2-259d-466c-abdf-19000ac4b24f.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "23b9b54b8a33da90465fca07c252a8477a8b289af95fccbff6af5ee1a891627c",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Patio del palacio. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_palacio_patio-dia-v1.png"
+    ]
+  },
+  "ext_salida_cloacas:noche": {
+    "id": "ext_salida_cloacas",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/ext_salida_cloacas-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-2d3d26b4-5ba7-455d-906a-4606bf4e24ea.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "cf24afc7168498b02895ea1fe8fb9cd14678bfea1d385b8ca575a1fe33fb0179",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Salida al embarcadero. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/ext_salida_cloacas-dia-v1.png"
+    ]
+  },
+  "nuevo_cont_principal_2:noche": {
+    "id": "nuevo_cont_principal_2",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_2-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-05dc7f5c-02c5-45cf-b252-56ad7a7556d9.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "3835147dfd3a0dde52edc80c435263771aacdbfa2639b92905751503803ef09e",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: puerta del Castillo.. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/nuevo_cont_principal_2-dia-v1.png"
+    ]
+  },
+  "nuevo_cont_principal_3:noche": {
+    "id": "nuevo_cont_principal_3",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/nuevo_cont_principal_3-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ae8c68a3-bb70-4b0f-9808-e27b94bd2b78.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "9c7e79c54923e80a01b0926de7c94be47424c8d0f38dc2c31625430671aaba7a",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Base militar. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/nuevo_cont_principal_3-dia-v1.png"
+    ]
+  },
+  "qaz_camino:noche": {
+    "id": "qaz_camino",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_camino-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-20843e6f-54f0-46a5-aaad-f8ee3bd44a70.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "723aac67204ffc3e4136bb9c2e6f8585160c0e9b65c280d64f6ab2b73b029a5a",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Camino protegido. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene. Preserve the futuristic architecture and the existing subtle turquoise spiritual circuits; their light remains visible at night, restrained rather than a neon city.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_camino-dia-v1.png"
+    ]
+  },
+  "qaz_costa:noche": {
+    "id": "qaz_costa",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_costa-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-1660fb12-b0d1-4b0a-9860-fb31bc47142f.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "19ab64d9fcee9448ceb6a6c087283e35a947781c8b6c26811619ec4a3610cbf2",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Costa del naufragio. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene. Preserve the futuristic architecture and the existing subtle turquoise spiritual circuits; their light remains visible at night, restrained rather than a neon city.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_costa-dia-v1.png"
+    ]
+  },
+  "qaz_exterior:noche": {
+    "id": "qaz_exterior",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_exterior-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-c3478602-1af6-4e9b-919e-9a7f7689d618.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "821f60f911e32cf94e79dd1e6f667cab9eea086270e97c21296b06f0f76480ee",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Bosque costero. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene. Preserve the futuristic architecture and the existing subtle turquoise spiritual circuits; their light remains visible at night, restrained rather than a neon city.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_exterior-dia-v1.png"
+    ]
+  },
+  "qaz_muelle:noche": {
+    "id": "qaz_muelle",
+    "variante": "noche",
+    "archivo": "game/images/bg/ciudades_20261011/qaz_muelle-noche-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-8e8c5862-caec-452d-8ef9-eee70b576700.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "d0ce2f5baaea6622d40ab087ac588c3a5f21c8ad76f6cdae4d21ed9d938e8ebc",
+    "herramienta": "image_gen integrada",
+    "prompt": "Edit the attached DAY background into a NIGHT variant of exactly the same place: Muelle. Preserve the camera, framing, horizon, every building shape, pathway, rock, tree, prop and object position, and the clear foreground. Keep every existing flag and its exact emblem, colors and position; do not add, remove or invent any flags, coats of arms or symbols. Change ONLY time-of-day lighting: deep charcoal-indigo night sky, sparse subtle stars, gentle believable moonlight, restrained warm amber light from lamps or occupied windows that already exist. Retain readable painted shadows and enough soft illumination on the central lower walking ground for sprites, while clearly looking like night rather than blue-filter daytime. If there is water, change its reflections to moonlight and existing local lights. Natural wilderness must remain wilderness: no added lamps, buildings, paving or fixtures. Preserve EXACTLY the broad soft watercolor-anime brushwork and simplified detail of the reference. No photographic realism, gritty texture, grain, added people, creatures, UI, lettering, borders or collage. Single complete wide 16:9 scene. Preserve the futuristic architecture and the existing subtle turquoise spiritual circuits; their light remains visible at night, restrained rather than a neon city.",
+    "referencias": [
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_muelle-dia-v1.png"
+    ]
+  }
+}

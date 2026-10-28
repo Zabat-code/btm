@@ -1,0 +1,18 @@
+Parches de playtest autorizados · 12 octubre 2026
+
+Aplicados en JH y sincronizados con la copia optimizada de demo0.1.6:
+- Boticaria inicial: cantidades por fila, menos/más/máximo, total de oro antes de comprar; conserva precios, carisma y límite10. Venta y despedida conservadas.
+- Selector de recuperación: nombres, PV actuales/máximos/faltantes y PM antes de actuar. Los guardas existentes evitan gastar una poción o cura en alguien sano.
+- Avisos de bloqueo: desaparecen cuando las salidas condicionadas están disponibles. Vencer al Dragón de la Falla abre5–6 y oculta el derrumbe en ambos lados.
+- Esperar: reloj54px dentro de marco64px al lado del panel lugar/día, separado de opciones inferiores. Conserva disponibilidad y coste de tiempo.
+- Plan Mira/Wren: vigilante no aparece en exploración durante plan/rescate/jefe.
+- Casa: sala existente y dormitorio subterráneo conectado, seis camas, lámparas constantes. Entrada al dormitorio requiere propiedad de base; descanso allí dispara una conversación nueva por noche con compañeros conscientes y disponibles. Tres momentos Mira/Dorian/Wren y cierre tranquilo, sin repetir ni hablar por muertos/cautivos.
+- Ladrón/rey: arte anime propio, maestro Kael/Mira, rey original inspirado en elegancia de Dutch; no archivero reciclado. Alias de ladrón conservado para guardadas y bestiario. Originales anteriores conservados.
+- Kael: seis familias(corte/punzante/mazas/impacto/proyectil/manolimpia), treinta poses básicas base/ataque/defensa/magia/daño y tres recuperaciones adicionales. Atlas originales nuevos conservados sin edición destructiva; recortes en ejecución y zoom común por familia. Animación física usa pose de ataque y regreso para todas sus armas.
+- Magia: escalas ligadas al sprite normal con calibración visual por personaje, no alto360 fijo; apoyo540 común. Poses amplias quedan dentro de pantalla sin reducir el cuerpo.
+- Criaturas: magia natural sin halo del Don, efectos de impacto conservados. Humanidad del lanzador usa identidad(db_id/alias), no job genérico: un lince con job ladrón no se vuelve humano. IA especializada norte/cueva conserva magias y tácticas. Lobos/jabalíes naturales desde nivel7 añaden hechizo sencillo cada tercera acción,2PM, sin sustituir jefes/tutorial; al agotarse PM vuelven a su IA normal. Balance final pendiente de playtest, no se fuerza magia a todas las especies ni se cambian sus stats físicos.
+
+QA nativo aislado en disco amplio, un worker nice19:
+Compra10, límite, no gasto en cura innecesaria, objetivo con30PV faltantes visible; bandera dragón/paso/aviso; vigilante planes; tres noches únicas; treinta poses y comparación de seis compañeros antes/durante magia; clasificación animal/arpía/humano y gasto real de magia natural pasan. Capturas internas, RESULTADO.json y qa_parches.rpy conservados. Lint pasa con advertencias heredadas de manipuladores im.Crop, sin error de sintaxis.
+
+Estado de distribución: cuatro paquetes publicados en release0.1.6;633recursos y23scripts verificados. Página actualizada tras autorización posterior del autor,17enlaces HTTP verificados. Prueba funcional del navegador público completada: inicio, guardar/cargar, controles y móvil pasan. Windows nativo y Android físico no certificados; no afirmar recorrido completo ni balance definitivo.

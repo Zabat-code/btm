@@ -1,0 +1,212 @@
+{
+  "combate_mira_dano": {
+    "file": "images/sprites/combate/revision-20261017/mira-dano-v4.png",
+    "bbox": [
+      85,
+      259,
+      939,
+      1462
+    ],
+    "body": 1200
+  },
+  "combate_mira_defensa": {
+    "file": "images/sprites/combate/revision-20261017/mira-defensa-v3.png",
+    "bbox": [
+      73,
+      83,
+      950,
+      1462
+    ],
+    "body": 1200
+  },
+  "combate_elyra_defensa": {
+    "file": "images/sprites/combate/revision-20261017/elyra-defensa-v3.png",
+    "bbox": [
+      119,
+      143,
+      904,
+      1461
+    ],
+    "body": 1200
+  },
+  "combate_elyra_dano": {
+    "file": "images/sprites/combate/revision-20261017/elyra-dano-v4.png",
+    "bbox": [
+      67,
+      258,
+      956,
+      1462
+    ],
+    "body": 1200
+  },
+  "combate_theron_ataque": {
+    "file": "images/sprites/combate/revision-20261017/theron-ataque-martillo-v3.png",
+    "bbox": [
+      95,
+      258,
+      928,
+      1462
+    ],
+    "body": 1200
+  },
+  "kael_arma_impacto_defensa": {
+    "file": "images/sprites/combate/revision-20261017/kael-impacto-defensa-v3.png",
+    "bbox": [
+      122,
+      253,
+      902,
+      1462
+    ],
+    "body": 1200
+  },
+  "combate_sable_impacto_defensa": {
+    "file": "images/sprites/combate/revision-20261017/sable-impacto-defensa-v4.png",
+    "bbox": [
+      66,
+      233,
+      957,
+      1461
+    ],
+    "body": 1200
+  },
+  "combate_sable_mazas_defensa": {
+    "file": "images/sprites/combate/revision-20261017/sable-mazas-defensa-v3.png",
+    "bbox": [
+      62,
+      238,
+      962,
+      1461
+    ],
+    "body": 1200
+  },
+  "combate_sable_punzante_defensa": {
+    "file": "images/sprites/combate/revision-20261017/sable-punzante-defensa-v3.png",
+    "bbox": [
+      66,
+      97,
+      957,
+      1462
+    ],
+    "body": 1200
+  },
+  "combate_sable_proyectil_defensa": {
+    "file": "images/sprites/combate/revision-20261017/sable-proyectil-defensa-v3.png",
+    "bbox": [
+      122,
+      145,
+      901,
+      1463
+    ],
+    "body": 1200
+  },
+  "combate_sable_manolimpia_defensa": {
+    "file": "images/sprites/combate/revision-20261017/sable-manolimpia-defensa-v3.png",
+    "bbox": [
+      87,
+      256,
+      936,
+      1462
+    ],
+    "body": 1200
+  },
+  "combate_dorian_defensa": {
+    "file": "images/sprites/combate/revision-20261017/dorian-defensa-revisada-v3.png",
+    "bbox": [
+      85,
+      260,
+      938,
+      1461
+    ],
+    "body": 1200
+  },
+  "combate_sable_defensa": {
+    "file": "images/sprites/combate/revision-20261017/sable-defensa-revisada-v3.png",
+    "bbox": [
+      89,
+      172,
+      935,
+      1461
+    ],
+    "body": 1200
+  },
+  "combate_wren_defensa": {
+    "file": "images/sprites/combate/revision-20261017/wren-defensa-revisada-v3.png",
+    "bbox": [
+      119,
+      259,
+      904,
+      1461
+    ],
+    "body": 1200
+  },
+  "combate_theron_defensa": {
+    "file": "images/sprites/combate/revision-20261017/theron-defensa-revisada-v3.png",
+    "bbox": [
+      96,
+      260,
+      927,
+      1461
+    ],
+    "body": 1200
+  },
+  "kael_arma_corte_defensa": {
+    "file": "images/sprites/combate/revision-20261017/kael-corte-defensa-revisada-v3.png",
+    "bbox": [
+      90,
+      40,
+      934,
+      1475
+    ],
+    "body": 1120
+  },
+  "combate_prota_defensa": {
+    "file": "images/sprites/combate/revision-20261017/kael-corte-defensa-revisada-v3.png",
+    "bbox": [
+      90,
+      40,
+      934,
+      1475
+    ],
+    "body": 1120
+  },
+  "kael_arma_mazas_defensa": {
+    "file": "images/sprites/combate/revision-20261017/kael-mazas-defensa-revisada-v3.png",
+    "bbox": [
+      125,
+      254,
+      898,
+      1460
+    ],
+    "body": 1200
+  },
+  "kael_arma_manolimpia_defensa": {
+    "file": "images/sprites/combate/revision-20261017/kael-manolimpia-defensa-revisada-v3.png",
+    "bbox": [
+      126,
+      260,
+      897,
+      1454
+    ],
+    "body": 1200
+  },
+  "kael_arma_punzante_defensa": {
+    "file": "images/sprites/combate/revision-20261017/kael-punzante-defensa-revisada-v3.png",
+    "bbox": [
+      147,
+      111,
+      876,
+      1455
+    ],
+    "body": 1120
+  },
+  "kael_arma_proyectil_defensa": {
+    "file": "images/sprites/combate/revision-20261017/kael-proyectil-defensa-revisada-v3.png",
+    "bbox": [
+      134,
+      222,
+      889,
+      1393
+    ],
+    "body": 1200
+  }
+}

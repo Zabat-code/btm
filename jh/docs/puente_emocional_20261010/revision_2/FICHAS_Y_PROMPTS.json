@@ -1,0 +1,265 @@
+{
+  "fecha": "2026-10-10",
+  "alcance": "Ocho imágenes de revisión. Solo arte; no guion, textos, audio, demos ni integración. Suprime escena 1.5 del nuevo orden propuesto.",
+  "orden": [
+    "previa",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "4.5",
+    "5"
+  ],
+  "direccion_visual": "Acuarela/anime según maestro aprobado de fondos; Bosque Gris como localización. Personajes conservan maestros Kael/Mira.",
+  "fuentes": [
+    "docs/arte/REGLA_DORADA_IMAGENES.md",
+    "docs/arte/BRAVIESTALE_BIBLIA_BG_v1.md",
+    "docs/arte/canon_personajes/KAEL__Protagonista.md",
+    "docs/arte/canon_personajes/MIRA__Mira.md",
+    "docs/arte/canon_personajes/DORIAN__Dorian.md"
+  ],
+  "recursos": [
+    {
+      "id": "previa",
+      "nombre": "Plan antes del lanzamiento",
+      "categoria": "ilustracion / edición",
+      "region": "Bosque Gris · Aldenbrock",
+      "destino_revision": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-previa-v2.png",
+      "integracion": "APROBADA por Gerardo el 2026-10-10; activa en JH",
+      "target": "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-previa-v1.png",
+      "logos": "Ausentes por instrucción del autor; sin banderas, estandartes ni emblemas.",
+      "dimensiones_solicitadas": [
+        1672,
+        941
+      ],
+      "transparencia": false,
+      "referencias_adjuntas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-previa-v1.png",
+        "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_bosque_gris.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/prota1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/mira_capas/base.png"
+      ],
+      "referencias_especificas_revisadas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/combate/dorian-base-izquierda-v1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/enemigos/troll1.png"
+      ],
+      "estado_previo": "Maestros y target revisados visualmente; descripción y prompt preparados.",
+      "modo": "built-in image_gen edit",
+      "prompt": "Edit the FIRST reference image into ONE standalone full-screen narrative illustration for the Ren'Py game Braviestale. Opaque landscape 16:9, approximately 1672x941. No collage, no panels, no text, no speech balloons, no captions, no UI, no border.\n\nREFERENCE ROLES:\n1 = the previous scene, an EDIT TARGET for character identities, costumes and specified action only. Its over-detailed background and incorrect bridge continuity MUST be corrected.\n2 = APPROVED BACKGROUND PAINTING STYLE MASTER (sunlit city plaza): match its broad organic watercolor/anime brush shapes, clean readable masses, translucent painted washes, soft irregular painted edges and harmonious hand-painted color. Copy ONLY its painting language, never its city architecture, sunshine, heraldry or blue-gold regional palette.\n3 = BOSQUE GRIS, the LOCATION AND PALETTE reference: recognizable tall gray gnarled trees, mossy rocks, winding path, muted sage/olive leaves and cool pale woodland mist. Render these forms using reference 2's broad watercolor brushwork.\n4 = canonical KAEL sprite, exact identity, clothing and character finish.\n5 = canonical MIRA sprite, exact identity, clothing and character finish.\n\nBACKGROUND STYLE IS THE MOST IMPORTANT CORRECTION: visibly paint an anime watercolor background like reference 2, with broad simplified strokes and clear silhouettes. NO photorealism, NO matte painting, NO finely etched bark or every pebble, NO excessive stone microtexture, NO gritty digital grain or noisy brown filter. Retain Bosque Gris's gray/sage forest mood with legible color and gentle blue-gray shadows. Character faces can remain more clearly drawn than the background, matching references 4/5, harmonized with the watercolor lighting. Replace alpine mountain ranges and dramatic waterfalls from the old scene with Bosque Gris woodland and low mist, not a new location. Cloudy daylight throughout, no rain yet. No flags, banners, emblems or logos.\n\nCHARACTER LOCK:\nKael: young 18-19, short tousled dark brown hair, white rolled-sleeve shirt, olive hooded cloak, brown leather straps and belts, gray-brown trousers and boots, no facial hair.\nMira: young 18, long dark navy hair, white flower on her RIGHT temple (viewer left in front view), white blouse, blue-white long dress with restrained gold edging and brown boots, no cloak.\nDorian: young 19, muscular, tousled chestnut brown hair, green open-neck tunic, paired steel shoulder plates, leather forearm guards, fur-trimmed waist panels and boots, waist bedroll, same face/design as reference 1, no beard or cloak.\nTroll: enormous gray mossy rock-skinned giant, long dark tangled hair/beard, tusks, ragged brown loincloth, same anatomy and face as reference 1; original wooden-shaft stone-headed club held with bindings, no metal warhammer.\n\nPreserve canonical designs and anatomy, no extra people or duplicate bodies. Dorian is lost, his death must never be depicted or confirmed. Essential faces and story action should remain readable above a future bottom dialogue box (about lower 25%); do not actually draw a box.\n\nSHOT-SPECIFIC INSTRUCTIONS:\nREBUILD THE STAGING. The three friends stand together on the LEFT side of the forest path just before the bridge. Kael left, Mira middle, Dorian closest to center, talking to them with one open hand and holding his canonical axe low in the other. Dorian has a determined idea; friends listen anxiously. Their heads and upper bodies prominent, roughly the left half. The troll stands on the RIGHT, IN FRONT OF THEM at the START of the bridge, facing LEFT toward them, blocking their path. It is NOT behind their backs among the trees. Show ONLY the short first section of low stone parapets and bridge entrance behind the troll, disappearing off the RIGHT edge. DO NOT show the rest of the span or arches here. Bosque Gris trees and mist fill the background.\n\nTHE AXE in Dorian's hand must retain the exact single-bladed broad crescent steel head already in reference 1: dark metal face, bright curved outer edge, angular riveted collar/bracket, straight brown leather-wrapped handle, pointed metal pommel. Not double-headed, not a scythe, not bent. This is the only held axe in the whole scene. Compose an intimate readable planning moment, same three young faces, remove the old background's long fully visible bridge and alpine landscape.",
+      "destino_activo": "game/images/escenas/puente/puente-previa-v2.png"
+    },
+    {
+      "id": "0",
+      "nombre": "Hacha rebotando y provocación",
+      "categoria": "ilustracion / edición",
+      "region": "Bosque Gris · Aldenbrock",
+      "destino_revision": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-0_hacha-v2.png",
+      "integracion": "APROBADA por Gerardo el 2026-10-10; activa en JH",
+      "target": "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-0_hacha-v1.png",
+      "logos": "Ausentes por instrucción del autor; sin banderas, estandartes ni emblemas.",
+      "dimensiones_solicitadas": [
+        1672,
+        941
+      ],
+      "transparencia": false,
+      "referencias_adjuntas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-0_hacha-v1.png",
+        "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_bosque_gris.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/prota1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/mira_capas/base.png"
+      ],
+      "referencias_especificas_revisadas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/combate/dorian-base-izquierda-v1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/enemigos/troll1.png"
+      ],
+      "estado_previo": "Maestros y target revisados visualmente; descripción y prompt preparados.",
+      "modo": "built-in image_gen edit",
+      "prompt": "Edit the FIRST reference image into ONE standalone full-screen narrative illustration for the Ren'Py game Braviestale. Opaque landscape 16:9, approximately 1672x941. No collage, no panels, no text, no speech balloons, no captions, no UI, no border.\n\nREFERENCE ROLES:\n1 = the previous scene, an EDIT TARGET for character identities, costumes and specified action only. Its over-detailed background and incorrect bridge continuity MUST be corrected.\n2 = APPROVED BACKGROUND PAINTING STYLE MASTER (sunlit city plaza): match its broad organic watercolor/anime brush shapes, clean readable masses, translucent painted washes, soft irregular painted edges and harmonious hand-painted color. Copy ONLY its painting language, never its city architecture, sunshine, heraldry or blue-gold regional palette.\n3 = BOSQUE GRIS, the LOCATION AND PALETTE reference: recognizable tall gray gnarled trees, mossy rocks, winding path, muted sage/olive leaves and cool pale woodland mist. Render these forms using reference 2's broad watercolor brushwork.\n4 = canonical KAEL sprite, exact identity, clothing and character finish.\n5 = canonical MIRA sprite, exact identity, clothing and character finish.\n\nBACKGROUND STYLE IS THE MOST IMPORTANT CORRECTION: visibly paint an anime watercolor background like reference 2, with broad simplified strokes and clear silhouettes. NO photorealism, NO matte painting, NO finely etched bark or every pebble, NO excessive stone microtexture, NO gritty digital grain or noisy brown filter. Retain Bosque Gris's gray/sage forest mood with legible color and gentle blue-gray shadows. Character faces can remain more clearly drawn than the background, matching references 4/5, harmonized with the watercolor lighting. Replace alpine mountain ranges and dramatic waterfalls from the old scene with Bosque Gris woodland and low mist, not a new location. Cloudy daylight throughout, no rain yet. No flags, banners, emblems or logos.\n\nCHARACTER LOCK:\nKael: young 18-19, short tousled dark brown hair, white rolled-sleeve shirt, olive hooded cloak, brown leather straps and belts, gray-brown trousers and boots, no facial hair.\nMira: young 18, long dark navy hair, white flower on her RIGHT temple (viewer left in front view), white blouse, blue-white long dress with restrained gold edging and brown boots, no cloak.\nDorian: young 19, muscular, tousled chestnut brown hair, green open-neck tunic, paired steel shoulder plates, leather forearm guards, fur-trimmed waist panels and boots, waist bedroll, same face/design as reference 1, no beard or cloak.\nTroll: enormous gray mossy rock-skinned giant, long dark tangled hair/beard, tusks, ragged brown loincloth, same anatomy and face as reference 1; original wooden-shaft stone-headed club held with bindings, no metal warhammer.\n\nPreserve canonical designs and anatomy, no extra people or duplicate bodies. Dorian is lost, his death must never be depicted or confirmed. Essential faces and story action should remain readable above a future bottom dialogue box (about lower 25%); do not actually draw a box.\n\nSHOT-SPECIFIC INSTRUCTIONS:\nREBUILD CAMERA AND ACTION. Camera from BEHIND THE FRIENDS on the Bosque Gris path, looking toward the bridge entrance at the RIGHT. Dorian is in the LEFT foreground, back/three-quarter view, having JUST thrown his axe toward the troll; throwing arm extended, BOTH HANDS NOW EMPTY. His head turns enough to show a taunting, defiant grin aimed at the troll, deliberately provoking it. Kael and Mira can be partially visible at left behind Dorian, alert and facing the same threat; do not show them already fleeing. The gigantic troll faces LEFT toward Dorian at the bridge ENTRANCE on the RIGHT half. Show ONLY the beginning of the stone parapet behind the troll, rest off-frame. No long span, no arches.\n\nFreeze the instant the axe has struck the troll's stony FOREHEAD and is BOUNCING AWAY: the single canonical axe visibly separated from the forehead by a SMALL CLEAR AIR GAP, a tiny pale impact chip/spark and short subtle painted arc suggest its rebound toward the lower-left. The blade is NOT embedded or attached to the troll. Only ONE axe, not two motion-duplicate axes. Preserve exact crescent steel blade, angular riveted mounting bracket, straight leather-wrapped brown handle and pointed pommel from target. No blood or gore, no deformation. Troll recoils angrily with its original stone club. The woodland watercolor environment dominates, not an alpine canyon.",
+      "destino_activo": "game/images/escenas/puente/puente-0_hacha-v2.png"
+    },
+    {
+      "id": "1",
+      "nombre": "Embestida de derecha a izquierda",
+      "categoria": "ilustracion / edición",
+      "region": "Bosque Gris · Aldenbrock",
+      "destino_revision": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-1_arbol-v3.png",
+      "integracion": "APROBADA por Gerardo el 2026-10-10; activa en JH",
+      "target": "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-1_arbol-v2.png",
+      "logos": "Ausentes por instrucción del autor; sin banderas, estandartes ni emblemas.",
+      "dimensiones_solicitadas": [
+        1672,
+        941
+      ],
+      "transparencia": false,
+      "referencias_adjuntas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-1_arbol-v2.png",
+        "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_bosque_gris.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/prota1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/mira_capas/base.png"
+      ],
+      "referencias_especificas_revisadas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/combate/dorian-base-izquierda-v1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/enemigos/troll1.png"
+      ],
+      "estado_previo": "Maestros y target revisados visualmente; descripción y prompt preparados.",
+      "modo": "built-in image_gen edit",
+      "prompt": "Edit the FIRST reference image into ONE standalone full-screen narrative illustration for the Ren'Py game Braviestale. Opaque landscape 16:9, approximately 1672x941. No collage, no panels, no text, no speech balloons, no captions, no UI, no border.\n\nREFERENCE ROLES:\n1 = the previous scene, an EDIT TARGET for character identities, costumes and specified action only. Its over-detailed background and incorrect bridge continuity MUST be corrected.\n2 = APPROVED BACKGROUND PAINTING STYLE MASTER (sunlit city plaza): match its broad organic watercolor/anime brush shapes, clean readable masses, translucent painted washes, soft irregular painted edges and harmonious hand-painted color. Copy ONLY its painting language, never its city architecture, sunshine, heraldry or blue-gold regional palette.\n3 = BOSQUE GRIS, the LOCATION AND PALETTE reference: recognizable tall gray gnarled trees, mossy rocks, winding path, muted sage/olive leaves and cool pale woodland mist. Render these forms using reference 2's broad watercolor brushwork.\n4 = canonical KAEL sprite, exact identity, clothing and character finish.\n5 = canonical MIRA sprite, exact identity, clothing and character finish.\n\nBACKGROUND STYLE IS THE MOST IMPORTANT CORRECTION: visibly paint an anime watercolor background like reference 2, with broad simplified strokes and clear silhouettes. NO photorealism, NO matte painting, NO finely etched bark or every pebble, NO excessive stone microtexture, NO gritty digital grain or noisy brown filter. Retain Bosque Gris's gray/sage forest mood with legible color and gentle blue-gray shadows. Character faces can remain more clearly drawn than the background, matching references 4/5, harmonized with the watercolor lighting. Replace alpine mountain ranges and dramatic waterfalls from the old scene with Bosque Gris woodland and low mist, not a new location. Cloudy daylight throughout, no rain yet. No flags, banners, emblems or logos.\n\nCHARACTER LOCK:\nKael: young 18-19, short tousled dark brown hair, white rolled-sleeve shirt, olive hooded cloak, brown leather straps and belts, gray-brown trousers and boots, no facial hair.\nMira: young 18, long dark navy hair, white flower on her RIGHT temple (viewer left in front view), white blouse, blue-white long dress with restrained gold edging and brown boots, no cloak.\nDorian: young 19, muscular, tousled chestnut brown hair, green open-neck tunic, paired steel shoulder plates, leather forearm guards, fur-trimmed waist panels and boots, waist bedroll, same face/design as reference 1, no beard or cloak.\nTroll: enormous gray mossy rock-skinned giant, long dark tangled hair/beard, tusks, ragged brown loincloth, same anatomy and face as reference 1; original wooden-shaft stone-headed club held with bindings, no metal warhammer.\n\nPreserve canonical designs and anatomy, no extra people or duplicate bodies. Dorian is lost, his death must never be depicted or confirmed. Essential faces and story action should remain readable above a future bottom dialogue box (about lower 25%); do not actually draw a box.\n\nSHOT-SPECIFIC INSTRUCTIONS:\nREVERSE THE OLD IMPACT DIRECTION AND REMOVE THE AXE COMPLETELY. On the Bosque Gris woodland path the troll has charged from screen RIGHT toward screen LEFT. A massive gray tree trunk is at the LEFT edge, and the troll's forehead/left-facing upper body has JUST struck it. Its heavy torso and trailing hair extend toward the RIGHT behind the collision. Bark chips and a few broad leaf strokes fly LEFT and downward; clear right-to-left momentum. Same enormous mossy gray troll with tusks and original stone club, NO axe in its head, hands, ground or anywhere in frame.\n\nDorian, UNARMED with both hands visibly empty, has sidestepped into the RIGHT foreground, turning left toward the stunned troll. He is cautious and tense, not triumphant. Preserve his canonical face, green tunic, steel shoulder armor and fur-trimmed panels. Kael and Mira are out of frame for this beat. The troll is stunned rather than dead. Keep space around Dorian and fallen debris so the next dialogue can describe him approaching to check and the troll recovering, without depicting a separate pickup scene. Tall Bosque Gris trees and pale mist only, no visible long bridge or alpine backdrop.",
+      "destino_activo": "game/images/escenas/puente/puente-1_arbol-v3.png"
+    },
+    {
+      "id": "2",
+      "nombre": "Persecución sobre el tablero",
+      "categoria": "ilustracion / edición",
+      "region": "Bosque Gris · Aldenbrock",
+      "destino_revision": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-2_persecucion-v2.png",
+      "integracion": "APROBADA por Gerardo el 2026-10-10; activa en JH",
+      "target": "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-2_persecucion-v1.png",
+      "logos": "Ausentes por instrucción del autor; sin banderas, estandartes ni emblemas.",
+      "dimensiones_solicitadas": [
+        1672,
+        941
+      ],
+      "transparencia": false,
+      "referencias_adjuntas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-2_persecucion-v1.png",
+        "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_bosque_gris.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/prota1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/mira_capas/base.png"
+      ],
+      "referencias_especificas_revisadas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/combate/dorian-base-izquierda-v1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/enemigos/troll1.png"
+      ],
+      "estado_previo": "Maestros y target revisados visualmente; descripción y prompt preparados.",
+      "modo": "built-in image_gen edit",
+      "prompt": "Edit the FIRST reference image into ONE standalone full-screen narrative illustration for the Ren'Py game Braviestale. Opaque landscape 16:9, approximately 1672x941. No collage, no panels, no text, no speech balloons, no captions, no UI, no border.\n\nREFERENCE ROLES:\n1 = the previous scene, an EDIT TARGET for character identities, costumes and specified action only. Its over-detailed background and incorrect bridge continuity MUST be corrected.\n2 = APPROVED BACKGROUND PAINTING STYLE MASTER (sunlit city plaza): match its broad organic watercolor/anime brush shapes, clean readable masses, translucent painted washes, soft irregular painted edges and harmonious hand-painted color. Copy ONLY its painting language, never its city architecture, sunshine, heraldry or blue-gold regional palette.\n3 = BOSQUE GRIS, the LOCATION AND PALETTE reference: recognizable tall gray gnarled trees, mossy rocks, winding path, muted sage/olive leaves and cool pale woodland mist. Render these forms using reference 2's broad watercolor brushwork.\n4 = canonical KAEL sprite, exact identity, clothing and character finish.\n5 = canonical MIRA sprite, exact identity, clothing and character finish.\n\nBACKGROUND STYLE IS THE MOST IMPORTANT CORRECTION: visibly paint an anime watercolor background like reference 2, with broad simplified strokes and clear silhouettes. NO photorealism, NO matte painting, NO finely etched bark or every pebble, NO excessive stone microtexture, NO gritty digital grain or noisy brown filter. Retain Bosque Gris's gray/sage forest mood with legible color and gentle blue-gray shadows. Character faces can remain more clearly drawn than the background, matching references 4/5, harmonized with the watercolor lighting. Replace alpine mountain ranges and dramatic waterfalls from the old scene with Bosque Gris woodland and low mist, not a new location. Cloudy daylight throughout, no rain yet. No flags, banners, emblems or logos.\n\nCHARACTER LOCK:\nKael: young 18-19, short tousled dark brown hair, white rolled-sleeve shirt, olive hooded cloak, brown leather straps and belts, gray-brown trousers and boots, no facial hair.\nMira: young 18, long dark navy hair, white flower on her RIGHT temple (viewer left in front view), white blouse, blue-white long dress with restrained gold edging and brown boots, no cloak.\nDorian: young 19, muscular, tousled chestnut brown hair, green open-neck tunic, paired steel shoulder plates, leather forearm guards, fur-trimmed waist panels and boots, waist bedroll, same face/design as reference 1, no beard or cloak.\nTroll: enormous gray mossy rock-skinned giant, long dark tangled hair/beard, tusks, ragged brown loincloth, same anatomy and face as reference 1; original wooden-shaft stone-headed club held with bindings, no metal warhammer.\n\nPreserve canonical designs and anatomy, no extra people or duplicate bodies. Dorian is lost, his death must never be depicted or confirmed. Essential faces and story action should remain readable above a future bottom dialogue box (about lower 25%); do not actually draw a box.\n\nSHOT-SPECIFIC INSTRUCTIONS:\nCRITICAL GROUND CORRECTION: all three friends are already RUNNING ON THE LEVEL STONE BRIDGE DECK, not on dirt, not down a slope, not beside a bridge that is visible behind them. Place the visible paved stone deck directly beneath their boots, confined BETWEEN two parallel low mossy stone parapets. Show a medium oblique side view, bridge continuing horizontally LEFT to RIGHT, not tilting downward. The same modest medieval stone bridge has exactly TWO supporting arches, though a close crop can conceal parts of them.\n\nEveryone runs LEFT to RIGHT. Kael leads on the RIGHT; Mira follows in the CENTER; Dorian is third on the LEFT, UNARMED, with BOTH HANDS EMPTY. Remove his axe from the previous target entirely; no weapon strapped to his belt. Preserve recognizable faces/costumes/running energy. The troll follows behind them at the LEFT bridge entrance carrying only its original stone club. Friends' feet must visibly land on the bridge deck between the parapets, never on a rocky dirt embankment. Background is Bosque Gris woodland and fog down the gorge, simplified watercolor, not mountains/waterfalls. Keep the bridge intact at this stage.",
+      "destino_activo": "game/images/escenas/puente/puente-2_persecucion-v2.png"
+    },
+    {
+      "id": "3",
+      "nombre": "Golpe cargado en el puente de dos arcos",
+      "categoria": "ilustracion / edición",
+      "region": "Bosque Gris · Aldenbrock",
+      "destino_revision": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-3_golpe-v2.png",
+      "integracion": "APROBADA por Gerardo el 2026-10-10; activa en JH",
+      "target": "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-3_golpe-v1.png",
+      "logos": "Ausentes por instrucción del autor; sin banderas, estandartes ni emblemas.",
+      "dimensiones_solicitadas": [
+        1672,
+        941
+      ],
+      "transparencia": false,
+      "referencias_adjuntas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-3_golpe-v1.png",
+        "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_bosque_gris.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/prota1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/mira_capas/base.png"
+      ],
+      "referencias_especificas_revisadas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/combate/dorian-base-izquierda-v1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/enemigos/troll1.png"
+      ],
+      "estado_previo": "Maestros y target revisados visualmente; descripción y prompt preparados.",
+      "modo": "built-in image_gen edit",
+      "prompt": "Edit the FIRST reference image into ONE standalone full-screen narrative illustration for the Ren'Py game Braviestale. Opaque landscape 16:9, approximately 1672x941. No collage, no panels, no text, no speech balloons, no captions, no UI, no border.\n\nREFERENCE ROLES:\n1 = the previous scene, an EDIT TARGET for character identities, costumes and specified action only. Its over-detailed background and incorrect bridge continuity MUST be corrected.\n2 = APPROVED BACKGROUND PAINTING STYLE MASTER (sunlit city plaza): match its broad organic watercolor/anime brush shapes, clean readable masses, translucent painted washes, soft irregular painted edges and harmonious hand-painted color. Copy ONLY its painting language, never its city architecture, sunshine, heraldry or blue-gold regional palette.\n3 = BOSQUE GRIS, the LOCATION AND PALETTE reference: recognizable tall gray gnarled trees, mossy rocks, winding path, muted sage/olive leaves and cool pale woodland mist. Render these forms using reference 2's broad watercolor brushwork.\n4 = canonical KAEL sprite, exact identity, clothing and character finish.\n5 = canonical MIRA sprite, exact identity, clothing and character finish.\n\nBACKGROUND STYLE IS THE MOST IMPORTANT CORRECTION: visibly paint an anime watercolor background like reference 2, with broad simplified strokes and clear silhouettes. NO photorealism, NO matte painting, NO finely etched bark or every pebble, NO excessive stone microtexture, NO gritty digital grain or noisy brown filter. Retain Bosque Gris's gray/sage forest mood with legible color and gentle blue-gray shadows. Character faces can remain more clearly drawn than the background, matching references 4/5, harmonized with the watercolor lighting. Replace alpine mountain ranges and dramatic waterfalls from the old scene with Bosque Gris woodland and low mist, not a new location. Cloudy daylight throughout, no rain yet. No flags, banners, emblems or logos.\n\nCHARACTER LOCK:\nKael: young 18-19, short tousled dark brown hair, white rolled-sleeve shirt, olive hooded cloak, brown leather straps and belts, gray-brown trousers and boots, no facial hair.\nMira: young 18, long dark navy hair, white flower on her RIGHT temple (viewer left in front view), white blouse, blue-white long dress with restrained gold edging and brown boots, no cloak.\nDorian: young 19, muscular, tousled chestnut brown hair, green open-neck tunic, paired steel shoulder plates, leather forearm guards, fur-trimmed waist panels and boots, waist bedroll, same face/design as reference 1, no beard or cloak.\nTroll: enormous gray mossy rock-skinned giant, long dark tangled hair/beard, tusks, ragged brown loincloth, same anatomy and face as reference 1; original wooden-shaft stone-headed club held with bindings, no metal warhammer.\n\nPreserve canonical designs and anatomy, no extra people or duplicate bodies. Dorian is lost, his death must never be depicted or confirmed. Essential faces and story action should remain readable above a future bottom dialogue box (about lower 25%); do not actually draw a box.\n\nSHOT-SPECIFIC INSTRUCTIONS:\nPRESERVE THE TARGET'S EXACT BRIDGE SIDE-VIEW COMPOSITION, SPAN LENGTH AND TWO SUPPORTING ARCHES. Do not lengthen the bridge or add a third arch. Preserve the positions: troll at the LEFT bridge entrance with its original stone club raised overhead for a powerful downward blow; Dorian running LEFT TO RIGHT before the midpoint; Mira farther right; Kael farthest right near the exit. Preserve the characters' recognizable identities and approximate running poses. Deck is still intact and horizontal; no collapse yet.\n\nREMOVE DORIAN'S AXE COMPLETELY. Both hands EMPTY in a natural running pose, no axe on his body or bridge. No new weapon. Apart from that necessary continuity change, keep the same bridge geography and staging. Replace the distant alpine mountains, waterfalls and hyper-textured vegetation with the Bosque Gris's tall gray trees, olive foliage and light blue-gray mist, painted in the clean broad watercolor language of master 2. Stone arches must read as large simplified painted shapes instead of individually gritty pebbles. Faces/action remain sharp enough to read against the background.",
+      "destino_activo": "game/images/escenas/puente/puente-3_golpe-v2.png"
+    },
+    {
+      "id": "4",
+      "nombre": "Dorian y troll cayendo",
+      "categoria": "ilustracion / edición",
+      "region": "Bosque Gris · Aldenbrock",
+      "destino_revision": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-4_caida-v2.png",
+      "integracion": "APROBADA por Gerardo el 2026-10-10; activa en JH",
+      "target": "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-4_caida-v1.png",
+      "logos": "Ausentes por instrucción del autor; sin banderas, estandartes ni emblemas.",
+      "dimensiones_solicitadas": [
+        1672,
+        941
+      ],
+      "transparencia": false,
+      "referencias_adjuntas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-4_caida-v1.png",
+        "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_bosque_gris.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/prota1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/mira_capas/base.png"
+      ],
+      "referencias_especificas_revisadas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/combate/dorian-base-izquierda-v1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/enemigos/troll1.png"
+      ],
+      "estado_previo": "Maestros y target revisados visualmente; descripción y prompt preparados.",
+      "modo": "built-in image_gen edit",
+      "prompt": "Edit the FIRST reference image into ONE standalone full-screen narrative illustration for the Ren'Py game Braviestale. Opaque landscape 16:9, approximately 1672x941. No collage, no panels, no text, no speech balloons, no captions, no UI, no border.\n\nREFERENCE ROLES:\n1 = the previous scene, an EDIT TARGET for character identities, costumes and specified action only. Its over-detailed background and incorrect bridge continuity MUST be corrected.\n2 = APPROVED BACKGROUND PAINTING STYLE MASTER (sunlit city plaza): match its broad organic watercolor/anime brush shapes, clean readable masses, translucent painted washes, soft irregular painted edges and harmonious hand-painted color. Copy ONLY its painting language, never its city architecture, sunshine, heraldry or blue-gold regional palette.\n3 = BOSQUE GRIS, the LOCATION AND PALETTE reference: recognizable tall gray gnarled trees, mossy rocks, winding path, muted sage/olive leaves and cool pale woodland mist. Render these forms using reference 2's broad watercolor brushwork.\n4 = canonical KAEL sprite, exact identity, clothing and character finish.\n5 = canonical MIRA sprite, exact identity, clothing and character finish.\n\nBACKGROUND STYLE IS THE MOST IMPORTANT CORRECTION: visibly paint an anime watercolor background like reference 2, with broad simplified strokes and clear silhouettes. NO photorealism, NO matte painting, NO finely etched bark or every pebble, NO excessive stone microtexture, NO gritty digital grain or noisy brown filter. Retain Bosque Gris's gray/sage forest mood with legible color and gentle blue-gray shadows. Character faces can remain more clearly drawn than the background, matching references 4/5, harmonized with the watercolor lighting. Replace alpine mountain ranges and dramatic waterfalls from the old scene with Bosque Gris woodland and low mist, not a new location. Cloudy daylight throughout, no rain yet. No flags, banners, emblems or logos.\n\nCHARACTER LOCK:\nKael: young 18-19, short tousled dark brown hair, white rolled-sleeve shirt, olive hooded cloak, brown leather straps and belts, gray-brown trousers and boots, no facial hair.\nMira: young 18, long dark navy hair, white flower on her RIGHT temple (viewer left in front view), white blouse, blue-white long dress with restrained gold edging and brown boots, no cloak.\nDorian: young 19, muscular, tousled chestnut brown hair, green open-neck tunic, paired steel shoulder plates, leather forearm guards, fur-trimmed waist panels and boots, waist bedroll, same face/design as reference 1, no beard or cloak.\nTroll: enormous gray mossy rock-skinned giant, long dark tangled hair/beard, tusks, ragged brown loincloth, same anatomy and face as reference 1; original wooden-shaft stone-headed club held with bindings, no metal warhammer.\n\nPreserve canonical designs and anatomy, no extra people or duplicate bodies. Dorian is lost, his death must never be depicted or confirmed. Essential faces and story action should remain readable above a future bottom dialogue box (about lower 25%); do not actually draw a box.\n\nSHOT-SPECIFIC INSTRUCTIONS:\nPRESERVE THIS APPROVED TARGET COMPOSITION VERY CLOSELY. The same two-arch bridge has JUST broken across its middle. The central deck is MISSING, leaving a LARGE OPEN AIR GAP. Left end is a short disconnected broken remnant with part of its arch; right end is a short disconnected edge with part of the other arch. Both Dorian (center-right) and the troll (large lower-left) FALL together into this one central gap amid chunks of stone. Kael and Mira remain safe on the upper RIGHT broken edge, reacting in horror. Keep exact falling poses, relative scale, expressions, camera and placement. Do not add extra bridge spans, extra arches, another bridge or a continuous deck.\n\nThe sole object continuity correction in the figures: REMOVE DORIAN'S AXE from his raised hand entirely; that hand is now open and empty, his other hand reaching, otherwise keep his body/face/clothes. Troll retains only its original stone club. No death, no gore, no body at the bottom. Keep their fate unresolved in pale mist.\n\nRepaint ONLY the scenery/material finish into the broad watercolor BG language of master 2, with Bosque Gris gray woodland and mist behind the gorge instead of fine alpine detail. Simplify the stone surfaces but preserve every important BREAK EDGE and the wide empty gap for the following shot. Do not reconstruct any missing bridge behind the figures.",
+      "destino_activo": "game/images/escenas/puente/puente-4_caida-v2.png"
+    },
+    {
+      "id": "4.5",
+      "nombre": "Mira intenta alcanzarlo y Kael la sostiene",
+      "categoria": "ilustracion / edición",
+      "region": "Bosque Gris · Aldenbrock",
+      "destino_revision": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-4_5_manos-v2.png",
+      "integracion": "APROBADA por Gerardo el 2026-10-10; activa en JH",
+      "target": "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-4_5_manos-v1.png",
+      "logos": "Ausentes por instrucción del autor; sin banderas, estandartes ni emblemas.",
+      "dimensiones_solicitadas": [
+        1672,
+        941
+      ],
+      "transparencia": false,
+      "referencias_adjuntas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-4_5_manos-v1.png",
+        "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_bosque_gris.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/prota1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/mira_capas/base.png"
+      ],
+      "referencias_especificas_revisadas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/combate/dorian-base-izquierda-v1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/enemigos/troll1.png"
+      ],
+      "estado_previo": "Maestros y target revisados visualmente; descripción y prompt preparados.",
+      "modo": "built-in image_gen edit",
+      "prompt": "Edit the FIRST reference image into ONE standalone full-screen narrative illustration for the Ren'Py game Braviestale. Opaque landscape 16:9, approximately 1672x941. No collage, no panels, no text, no speech balloons, no captions, no UI, no border.\n\nREFERENCE ROLES:\n1 = the previous scene, an EDIT TARGET for character identities, costumes and specified action only. Its over-detailed background and incorrect bridge continuity MUST be corrected.\n2 = APPROVED BACKGROUND PAINTING STYLE MASTER (sunlit city plaza): match its broad organic watercolor/anime brush shapes, clean readable masses, translucent painted washes, soft irregular painted edges and harmonious hand-painted color. Copy ONLY its painting language, never its city architecture, sunshine, heraldry or blue-gold regional palette.\n3 = BOSQUE GRIS, the LOCATION AND PALETTE reference: recognizable tall gray gnarled trees, mossy rocks, winding path, muted sage/olive leaves and cool pale woodland mist. Render these forms using reference 2's broad watercolor brushwork.\n4 = canonical KAEL sprite, exact identity, clothing and character finish.\n5 = canonical MIRA sprite, exact identity, clothing and character finish.\n\nBACKGROUND STYLE IS THE MOST IMPORTANT CORRECTION: visibly paint an anime watercolor background like reference 2, with broad simplified strokes and clear silhouettes. NO photorealism, NO matte painting, NO finely etched bark or every pebble, NO excessive stone microtexture, NO gritty digital grain or noisy brown filter. Retain Bosque Gris's gray/sage forest mood with legible color and gentle blue-gray shadows. Character faces can remain more clearly drawn than the background, matching references 4/5, harmonized with the watercolor lighting. Replace alpine mountain ranges and dramatic waterfalls from the old scene with Bosque Gris woodland and low mist, not a new location. Cloudy daylight throughout, no rain yet. No flags, banners, emblems or logos.\n\nCHARACTER LOCK:\nKael: young 18-19, short tousled dark brown hair, white rolled-sleeve shirt, olive hooded cloak, brown leather straps and belts, gray-brown trousers and boots, no facial hair.\nMira: young 18, long dark navy hair, white flower on her RIGHT temple (viewer left in front view), white blouse, blue-white long dress with restrained gold edging and brown boots, no cloak.\nDorian: young 19, muscular, tousled chestnut brown hair, green open-neck tunic, paired steel shoulder plates, leather forearm guards, fur-trimmed waist panels and boots, waist bedroll, same face/design as reference 1, no beard or cloak.\nTroll: enormous gray mossy rock-skinned giant, long dark tangled hair/beard, tusks, ragged brown loincloth, same anatomy and face as reference 1; original wooden-shaft stone-headed club held with bindings, no metal warhammer.\n\nPreserve canonical designs and anatomy, no extra people or duplicate bodies. Dorian is lost, his death must never be depicted or confirmed. Essential faces and story action should remain readable above a future bottom dialogue box (about lower 25%); do not actually draw a box.\n\nSHOT-SPECIFIC INSTRUCTIONS:\nPRESERVE FOREGROUND ACTION AND EMOTION: Mira leans from the RIGHT broken bridge edge, crying and desperately stretching one hand down-left toward falling Dorian. Kael behind her holds her firmly by the upper arm/torso to prevent her falling after him. Keep exact main faces, costumes, leaning poses, hand reach, relative sizes and right-side composition from reference 1. Dorian is BELOW LEFT, reaching up, both hands EMPTY: remove his axe entirely. The troll falls farther down-left behind him, no added axe.\n\nESSENTIAL BACKGROUND REPAIR: the long INTACT BRIDGE across the left/middle of reference 1 MUST BE ERASED. This is AFTER the collapse; almost all the span between the friends' right edge and the far left bank has FALLEN. Replace that intact deck/arches with a LARGE OPEN AIR GAP full of pale forest-gorge mist and a few falling stone blocks. The opposite bank can show only a small distant disconnected BROKEN STUB at the far LEFT, no complete intact arch, no usable crossing. The right foreground platform beneath Kael/Mira is a SHORT REMNANT with a fresh jagged break immediately below Mira's reaching arm. There is NO continuous bridge behind them, no third arch, no rebuilt span, no long intact bridge. The gap must dominate the left two-thirds.\n\nPaint that open misty gorge, forest and broken stone in master 2's broad watercolor BG style using Bosque Gris trees/colors. Keep the emotional foreground readable and untouched as much as possible.",
+      "destino_activo": "game/images/escenas/puente/puente-4_5_manos-v2.png"
+    },
+    {
+      "id": "5",
+      "nombre": "Duelo y enemigos entre árboles",
+      "categoria": "ilustracion / edición",
+      "region": "Bosque Gris · Aldenbrock",
+      "destino_revision": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-5_duelo-v2.png",
+      "integracion": "APROBADA por Gerardo el 2026-10-10; activa en JH",
+      "target": "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-5_duelo-v1.png",
+      "logos": "Ausentes por instrucción del autor; sin banderas, estandartes ni emblemas.",
+      "dimensiones_solicitadas": [
+        1672,
+        941
+      ],
+      "transparencia": false,
+      "referencias_adjuntas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/escenas/puente/puente-5_duelo-v1.png",
+        "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_bosque_gris.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/prota1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/mira_capas/base.png"
+      ],
+      "referencias_especificas_revisadas": [
+        "/home/gerardo/Desktop/btm/jh/game/images/sprites/combate/dorian-base-izquierda-v1.png",
+        "/home/gerardo/Desktop/btm/jh/game/images/enemigos/troll1.png"
+      ],
+      "estado_previo": "Maestros y target revisados visualmente; descripción y prompt preparados.",
+      "modo": "built-in image_gen edit",
+      "prompt": "Edit the FIRST reference image into ONE standalone full-screen narrative illustration for the Ren'Py game Braviestale. Opaque landscape 16:9, approximately 1672x941. No collage, no panels, no text, no speech balloons, no captions, no UI, no border.\n\nREFERENCE ROLES:\n1 = the previous scene, an EDIT TARGET for character identities, costumes and specified action only. Its over-detailed background and incorrect bridge continuity MUST be corrected.\n2 = APPROVED BACKGROUND PAINTING STYLE MASTER (sunlit city plaza): match its broad organic watercolor/anime brush shapes, clean readable masses, translucent painted washes, soft irregular painted edges and harmonious hand-painted color. Copy ONLY its painting language, never its city architecture, sunshine, heraldry or blue-gold regional palette.\n3 = BOSQUE GRIS, the LOCATION AND PALETTE reference: recognizable tall gray gnarled trees, mossy rocks, winding path, muted sage/olive leaves and cool pale woodland mist. Render these forms using reference 2's broad watercolor brushwork.\n4 = canonical KAEL sprite, exact identity, clothing and character finish.\n5 = canonical MIRA sprite, exact identity, clothing and character finish.\n\nBACKGROUND STYLE IS THE MOST IMPORTANT CORRECTION: visibly paint an anime watercolor background like reference 2, with broad simplified strokes and clear silhouettes. NO photorealism, NO matte painting, NO finely etched bark or every pebble, NO excessive stone microtexture, NO gritty digital grain or noisy brown filter. Retain Bosque Gris's gray/sage forest mood with legible color and gentle blue-gray shadows. Character faces can remain more clearly drawn than the background, matching references 4/5, harmonized with the watercolor lighting. Replace alpine mountain ranges and dramatic waterfalls from the old scene with Bosque Gris woodland and low mist, not a new location. Cloudy daylight throughout, no rain yet. No flags, banners, emblems or logos.\n\nCHARACTER LOCK:\nKael: young 18-19, short tousled dark brown hair, white rolled-sleeve shirt, olive hooded cloak, brown leather straps and belts, gray-brown trousers and boots, no facial hair.\nMira: young 18, long dark navy hair, white flower on her RIGHT temple (viewer left in front view), white blouse, blue-white long dress with restrained gold edging and brown boots, no cloak.\nDorian: young 19, muscular, tousled chestnut brown hair, green open-neck tunic, paired steel shoulder plates, leather forearm guards, fur-trimmed waist panels and boots, waist bedroll, same face/design as reference 1, no beard or cloak.\nTroll: enormous gray mossy rock-skinned giant, long dark tangled hair/beard, tusks, ragged brown loincloth, same anatomy and face as reference 1; original wooden-shaft stone-headed club held with bindings, no metal warhammer.\n\nPreserve canonical designs and anatomy, no extra people or duplicate bodies. Dorian is lost, his death must never be depicted or confirmed. Essential faces and story action should remain readable above a future bottom dialogue box (about lower 25%); do not actually draw a box.\n\nSHOT-SPECIFIC INSTRUCTIONS:\nPRESERVE THE EMOTIONAL FOREGROUND FROM TARGET: Mira is on the RIGHT foreground, crying with hands near her mouth, Kael beside/behind her supporting her shoulder, tense and looking toward the forest. Keep their exact identities, expressions and costumes, white flower, same intimate framing. No new romance gesture. Dorian and troll are no longer visible; their fate remains unknown.\n\nREPLACE THE INTACT BRIDGE at the left/bottom entirely. After the collapse, show only a SMALL NEARBY JAGGED FRAGMENT of the right bridge end at the bottom-left corner beside the bank, maximum about 15% of frame width. No whole arch, no continuous deck, no large intact bridge and no three-arch structure. Beyond that small broken lip: pale mist and a wide emptiness with no crossing.\n\nBOSQUE GRIS should occupy most of the background: tall gray branching trunks, rocks/roots and olive leaves, broad soft watercolor masses matching master 2. Preserve ominous small shadowy enemy silhouettes and a few pairs of eyes BETWEEN TREES in the left/middle distance, partially hidden by mist; hints of approaching enemies, not a foreground battle. Faces and figures remain the focal point; silhouettes understated, no invented elaborate monster designs. No mountain panorama or waterfalls. The image should sustain several normal dialogue lines without adding comic panels or text.",
+      "destino_activo": "game/images/escenas/puente/puente-5_duelo-v2.png"
+    }
+  ],
+  "estado_actual": "Arte aprobado e integrado con diálogos; alcance de generación original conservado arriba."
+}

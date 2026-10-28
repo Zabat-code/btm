@@ -1,0 +1,60 @@
+CALIBRACIÓN DE DIFICULTAD A IGUAL NIVEL
+Niveles8/12/16, seis Dones, cinco semillas, 0/10/30 consumibles.
+Grupo de referencia: Kael+Mira+Wren. Coliseo: Kael+Mira+Gorrak temporal de nivel 14.
+Escenario de laboratorio: reclutas y requisitos asumidos; no afirma que se puedan conseguir todos al nivel 8.
+Equipo, puntos y afinidades declarados en el arnés. Táctica heurística, no estrategia óptima.
+Colores/grados expresan éxito; revisar desgaste y variantes de Don aparte.
+
+NIVEL 8
+Duelo recluta Sable: BLOQUEO |0=0%,10=0%,30=0% |n=30 por mochila
+Troll rescate Dorian: E5 Muy difícil |0=0%,10=0%,30=93% |n=30 por mochila
+Gorrak 1: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Gorrak 2: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate taberna_marta: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate barrio_refugiados: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate muralla: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate muelle_ciudadela: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate coliseo: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Destigio: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+
+NIVEL 12
+Duelo recluta Sable: BLOQUEO |0=0%,10=0%,30=0% |n=30 por mochila
+Troll rescate Dorian: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Gorrak 1: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Gorrak 2: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate taberna_marta: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate barrio_refugiados: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate muralla: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate muelle_ciudadela: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate coliseo: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Destigio: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+
+NIVEL 16
+Duelo recluta Sable: E1 Muy fácil |0=97%,10=97%,30=100% |n=30 por mochila
+Troll rescate Dorian: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Gorrak 1: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Gorrak 2: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate taberna_marta: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate barrio_refugiados: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate muralla: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate muelle_ciudadela: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Rescate coliseo: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+Destigio: E1 Muy fácil |0=100%,10=100%,30=100% |n=30 por mochila
+
+PAREJAS CONTRA DESTIGIO, NIVEL12
+Orden por éxito con0 objetos; desempate acciones. No mezclar con rescates previos.
+mira+elyra: E1 Muy fácil |0=100%,10=100%,30=100% |13.4 acciones promedio |0 peleas con caídos/90
+mira+wren: E1 Muy fácil |0=100%,10=100%,30=100% |13.4 acciones promedio |0 peleas con caídos/90
+mira+theron: E1 Muy fácil |0=100%,10=100%,30=100% |14.1 acciones promedio |0 peleas con caídos/90
+theron+wren: E1 Muy fácil |0=100%,10=100%,30=100% |15.0 acciones promedio |0 peleas con caídos/90
+theron+elyra: E1 Muy fácil |0=100%,10=100%,30=100% |15.8 acciones promedio |0 peleas con caídos/90
+theron+sable: E1 Muy fácil |0=100%,10=100%,30=100% |15.9 acciones promedio |0 peleas con caídos/90
+mira+sable: E1 Muy fácil |0=100%,10=100%,30=100% |16.4 acciones promedio |0 peleas con caídos/90
+dorian+theron: E1 Muy fácil |0=100%,10=100%,30=100% |17.1 acciones promedio |0 peleas con caídos/90
+elyra+sable: E1 Muy fácil |0=100%,10=100%,30=100% |18.2 acciones promedio |0 peleas con caídos/90
+mira+dorian: E1 Muy fácil |0=100%,10=100%,30=100% |19.2 acciones promedio |0 peleas con caídos/90
+dorian+elyra: E1 Muy fácil |0=100%,10=100%,30=100% |19.5 acciones promedio |0 peleas con caídos/90
+wren+elyra: E1 Muy fácil |0=100%,10=100%,30=100% |20.4 acciones promedio |0 peleas con caídos/90
+dorian+wren: E1 Muy fácil |0=100%,10=100%,30=100% |34.3 acciones promedio |0 peleas con caídos/90
+wren+sable: E1 Muy fácil |0=100%,10=100%,30=100% |34.7 acciones promedio |0 peleas con caídos/90
+dorian+sable: E1 Muy fácil |0=100%,10=100%,30=100% |38.8 acciones promedio |0 peleas con caídos/90

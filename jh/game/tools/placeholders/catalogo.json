@@ -1,0 +1,4857 @@
+{
+  "mapas": [
+    {
+      "id": "ALD_INICIO",
+      "nombre": "Aldenbrock · inicio",
+      "grupo": "Inicio y Ciudadela",
+      "posiciones": {
+        "camino_ciudadela": [
+          4,
+          0
+        ],
+        "puente_troll": [
+          4,
+          1
+        ],
+        "bosque_gris": [
+          4,
+          2
+        ],
+        "casa_mira": [
+          2,
+          3
+        ],
+        "escuela": [
+          3,
+          3
+        ],
+        "claro_entrenamiento": [
+          4,
+          3
+        ],
+        "casa_dorian": [
+          5,
+          3
+        ],
+        "huerto": [
+          6,
+          3
+        ],
+        "boticaria": [
+          2,
+          4
+        ],
+        "templo": [
+          3,
+          4
+        ],
+        "plaza": [
+          4,
+          4
+        ],
+        "forja": [
+          5,
+          4
+        ],
+        "habitacion_kael": [
+          6,
+          4
+        ]
+      }
+    },
+    {
+      "id": "ciudad",
+      "nombre": "Ciudadela",
+      "grupo": "Inicio y Ciudadela",
+      "posiciones": {
+        "monasterio_eruditos": [
+          1,
+          0
+        ],
+        "herreria_thrain": [
+          3,
+          0
+        ],
+        "puerta_montanas": [
+          2,
+          0
+        ],
+        "biblioteca": [
+          1,
+          1
+        ],
+        "muralla": [
+          2,
+          1
+        ],
+        "distrito_artesanal": [
+          3,
+          1
+        ],
+        "botica_old_nessa": [
+          4,
+          1
+        ],
+        "templo_refugio": [
+          0,
+          2
+        ],
+        "gremio": [
+          1,
+          2
+        ],
+        "ciudadela_plaza": [
+          2,
+          2
+        ],
+        "entrada_coliseo": [
+          3,
+          2
+        ],
+        "coliseo": [
+          4,
+          2
+        ],
+        "orfanato_ciudadela": [
+          0,
+          4
+        ],
+        "barrio_refugiados": [
+          1,
+          4
+        ],
+        "avenida_principal": [
+          2,
+          4
+        ],
+        "taberna_marta": [
+          3,
+          4
+        ],
+        "puertas_ciudadela": [
+          2,
+          5
+        ],
+        "muelle_ciudadela": [
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "CID_TODO",
+      "nombre": "Ciudadela · todas las rutas",
+      "grupo": "Inicio y Ciudadela",
+      "posiciones": {
+        "monasterio_eruditos": [
+          1,
+          0
+        ],
+        "herreria_thrain": [
+          3,
+          0
+        ],
+        "puerta_montanas": [
+          2,
+          0
+        ],
+        "biblioteca": [
+          1,
+          1
+        ],
+        "muralla": [
+          2,
+          1
+        ],
+        "distrito_artesanal": [
+          3,
+          1
+        ],
+        "botica_old_nessa": [
+          4,
+          1
+        ],
+        "templo_refugio": [
+          0,
+          2
+        ],
+        "gremio": [
+          1,
+          2
+        ],
+        "ciudadela_plaza": [
+          2,
+          2
+        ],
+        "entrada_coliseo": [
+          3,
+          2
+        ],
+        "coliseo": [
+          4,
+          2
+        ],
+        "orfanato_ciudadela": [
+          0,
+          4
+        ],
+        "barrio_refugiados": [
+          1,
+          4
+        ],
+        "avenida_principal": [
+          2,
+          4
+        ],
+        "taberna_marta": [
+          3,
+          4
+        ],
+        "puertas_ciudadela": [
+          2,
+          5
+        ],
+        "muelle_ciudadela": [
+          4,
+          4
+        ],
+        "cresta_norte": [
+          3,
+          -5
+        ],
+        "desfiladero_norte": [
+          3,
+          -4
+        ],
+        "fondo_cantera": [
+          1,
+          -3
+        ],
+        "collado_caravana": [
+          2,
+          -3
+        ],
+        "campamento_escolta": [
+          3,
+          -3
+        ],
+        "cantera_norte": [
+          1,
+          -2
+        ],
+        "paso_montanoso": [
+          2,
+          -2
+        ],
+        "camino_norte_escolta": [
+          3,
+          -2
+        ],
+        "sendero_rocas_ciudadela": [
+          1,
+          -1
+        ],
+        "sendero_montana": [
+          2,
+          -1
+        ],
+        "mirador_montana": [
+          3,
+          -1
+        ],
+        "cueva_rocas_norte": [
+          0,
+          -1
+        ],
+        "mina_entrada": [
+          0,
+          -3
+        ],
+        "mina_tunel_1": [
+          -1,
+          -3
+        ],
+        "mina_tunel_2": [
+          -2,
+          -3
+        ],
+        "mina_refugio": [
+          -3,
+          -3
+        ],
+        "camino_exterior_ciudadela": [
+          2,
+          6
+        ],
+        "bosque_sendero_oeste": [
+          1,
+          6
+        ],
+        "bosque_adela": [
+          0,
+          6
+        ],
+        "cueva_dorian_ciudadela": [
+          -1,
+          6
+        ],
+        "costa_claro": [
+          3,
+          6
+        ],
+        "costa_barranco": [
+          4,
+          6
+        ],
+        "costa_cabana": [
+          4,
+          7
+        ],
+        "cueva_refugio": [
+          2,
+          7
+        ],
+        "casa_karmilla_interior": [
+          1,
+          7
+        ],
+        "llegada_puente_ciudadela": [
+          -1,
+          8
+        ],
+        "sendero_karmilla": [
+          0,
+          8
+        ],
+        "casa_karmilla_exterior": [
+          1,
+          8
+        ],
+        "cruce_cueva_huida": [
+          2,
+          8
+        ],
+        "subsuelo_tramo_1": [
+          -1,
+          5
+        ],
+        "subsuelo_tramo_2": [
+          -1,
+          4
+        ],
+        "subsuelo_tramo_3": [
+          -1,
+          3
+        ],
+        "subsuelo_tramo_4": [
+          -1,
+          2
+        ],
+        "subsuelo_tramo_5": [
+          -1,
+          1
+        ],
+        "subsuelo_tramo_6": [
+          -1,
+          0
+        ],
+        "subsuelo_tramo_7": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "norte",
+      "nombre": "Montañas y mina",
+      "grupo": "Inicio y Ciudadela",
+      "posiciones": {
+        "cresta_norte": [
+          6,
+          0
+        ],
+        "desfiladero_norte": [
+          6,
+          1
+        ],
+        "fondo_cantera": [
+          4,
+          2
+        ],
+        "collado_caravana": [
+          5,
+          2
+        ],
+        "campamento_escolta": [
+          6,
+          2
+        ],
+        "cantera_norte": [
+          4,
+          3
+        ],
+        "paso_montanoso": [
+          5,
+          3
+        ],
+        "camino_norte_escolta": [
+          6,
+          3
+        ],
+        "sendero_rocas_ciudadela": [
+          4,
+          4
+        ],
+        "sendero_montana": [
+          5,
+          4
+        ],
+        "mirador_montana": [
+          6,
+          4
+        ],
+        "puerta_montanas": [
+          5,
+          5
+        ],
+        "muralla": [
+          5,
+          6
+        ],
+        "cueva_rocas_norte": [
+          3,
+          4
+        ],
+        "mina_entrada": [
+          3,
+          2
+        ],
+        "mina_tunel_1": [
+          2,
+          2
+        ],
+        "mina_tunel_2": [
+          1,
+          2
+        ],
+        "mina_refugio": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "sur",
+      "nombre": "Bosque, costa y huida",
+      "grupo": "Inicio y Ciudadela",
+      "posiciones": {
+        "puertas_ciudadela": [
+          5,
+          0
+        ],
+        "camino_exterior_ciudadela": [
+          5,
+          1
+        ],
+        "bosque_sendero_oeste": [
+          4,
+          1
+        ],
+        "bosque_adela": [
+          3,
+          1
+        ],
+        "cueva_dorian_ciudadela": [
+          2,
+          1
+        ],
+        "costa_claro": [
+          6,
+          1
+        ],
+        "costa_barranco": [
+          7,
+          1
+        ],
+        "costa_cabana": [
+          7,
+          2
+        ],
+        "cueva_refugio": [
+          5,
+          2
+        ],
+        "casa_karmilla_interior": [
+          4,
+          2
+        ],
+        "llegada_puente_ciudadela": [
+          2,
+          3
+        ],
+        "sendero_karmilla": [
+          3,
+          3
+        ],
+        "casa_karmilla_exterior": [
+          4,
+          3
+        ],
+        "cruce_cueva_huida": [
+          5,
+          3
+        ]
+      }
+    },
+    {
+      "id": "subsuelo",
+      "nombre": "Subsuelo · siete galerías",
+      "grupo": "Inicio y Ciudadela",
+      "posiciones": {
+        "cueva_rocas_norte": [
+          1,
+          0
+        ],
+        "cueva_dorian_ciudadela": [
+          0,
+          7
+        ],
+        "subsuelo_tramo_1": [
+          0,
+          6
+        ],
+        "subsuelo_tramo_2": [
+          0,
+          5
+        ],
+        "subsuelo_tramo_3": [
+          0,
+          4
+        ],
+        "subsuelo_tramo_4": [
+          0,
+          3
+        ],
+        "subsuelo_tramo_5": [
+          0,
+          2
+        ],
+        "subsuelo_tramo_6": [
+          0,
+          1
+        ],
+        "subsuelo_tramo_7": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "BAL",
+      "nombre": "Puerto Ballenar",
+      "grupo": "Continuación",
+      "posiciones": {
+        "puerto_ballenar": [
+          3,
+          3
+        ],
+        "bal_registro": [
+          3,
+          2
+        ],
+        "bal_boticaria": [
+          4,
+          3
+        ],
+        "taberna_ballenar": [
+          2,
+          3
+        ],
+        "muelle_ballenar": [
+          3,
+          4
+        ],
+        "bal_posada": [
+          1,
+          3
+        ],
+        "bal_herreria": [
+          4,
+          2
+        ],
+        "templo_ballenar": [
+          2,
+          2
+        ],
+        "bal_camino": [
+          5,
+          3
+        ],
+        "bal_exterior": [
+          6,
+          3
+        ],
+        "mercado_ballenar": [
+          4,
+          4
+        ],
+        "bal_consejo": [
+          3,
+          1
+        ],
+        "playa_ballenar": [
+          5,
+          4
+        ],
+        "bal_senales": [
+          6,
+          4
+        ]
+      }
+    },
+    {
+      "id": "ROV",
+      "nombre": "Caleta Rovena",
+      "grupo": "Continuación",
+      "posiciones": {
+        "caleta_rovena": [
+          3,
+          3
+        ],
+        "rov_registro": [
+          3,
+          2
+        ],
+        "rov_boticaria": [
+          4,
+          3
+        ],
+        "rov_taberna": [
+          2,
+          3
+        ],
+        "rov_embarcadero": [
+          3,
+          4
+        ],
+        "rov_posada": [
+          1,
+          3
+        ],
+        "rov_herreria": [
+          4,
+          2
+        ],
+        "rov_templo_tierra": [
+          2,
+          2
+        ],
+        "rov_camino": [
+          5,
+          3
+        ],
+        "rov_exterior": [
+          6,
+          3
+        ],
+        "rov_tejidos": [
+          4,
+          1
+        ],
+        "rov_reunion": [
+          3,
+          1
+        ],
+        "rov_salida_trasera": [
+          2,
+          1
+        ],
+        "rov_casa_wren": [
+          1,
+          2
+        ],
+        "rov_pasarela": [
+          5,
+          4
+        ]
+      }
+    },
+    {
+      "id": "WYN",
+      "nombre": "Bahía Wyndmere",
+      "grupo": "Continuación",
+      "posiciones": {
+        "bahia_wyndmere": [
+          3,
+          3
+        ],
+        "wyn_registro": [
+          3,
+          2
+        ],
+        "wyn_boticaria": [
+          4,
+          3
+        ],
+        "wyn_taberna": [
+          2,
+          3
+        ],
+        "wyn_varadero": [
+          3,
+          4
+        ],
+        "wyn_posada": [
+          1,
+          3
+        ],
+        "wyn_herreria": [
+          4,
+          2
+        ],
+        "wyn_templo": [
+          2,
+          2
+        ],
+        "wyn_camino": [
+          5,
+          3
+        ],
+        "wyn_exterior": [
+          6,
+          3
+        ],
+        "wyn_casa_orin": [
+          1,
+          2
+        ],
+        "wyn_rompeolas": [
+          5,
+          2
+        ]
+      }
+    },
+    {
+      "id": "LUM",
+      "nombre": "Lumensia",
+      "grupo": "Continuación",
+      "posiciones": {
+        "lumenia": [
+          3,
+          3
+        ],
+        "lum_archivo": [
+          3,
+          2
+        ],
+        "lum_boticaria": [
+          4,
+          3
+        ],
+        "lum_taberna": [
+          2,
+          3
+        ],
+        "lum_muelle": [
+          3,
+          4
+        ],
+        "lum_posada": [
+          1,
+          3
+        ],
+        "lum_herreria": [
+          4,
+          2
+        ],
+        "lum_templo": [
+          2,
+          2
+        ],
+        "lum_camino": [
+          5,
+          3
+        ],
+        "lum_exterior": [
+          6,
+          3
+        ],
+        "lum_casa_elyra": [
+          1,
+          2
+        ],
+        "lum_cementerio": [
+          3,
+          1
+        ],
+        "lum_jardin": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "SLV",
+      "nombre": "Slevferia",
+      "grupo": "Continuación",
+      "posiciones": {
+        "slevferia": [
+          3,
+          3
+        ],
+        "slv_archivo": [
+          3,
+          2
+        ],
+        "slv_boticaria": [
+          4,
+          3
+        ],
+        "slv_mesa_comun": [
+          2,
+          3
+        ],
+        "slv_muelle": [
+          3,
+          4
+        ],
+        "slv_posada": [
+          1,
+          3
+        ],
+        "slv_taller": [
+          4,
+          2
+        ],
+        "slv_recinto_aire": [
+          2,
+          2
+        ],
+        "slv_camino": [
+          5,
+          3
+        ],
+        "slv_exterior": [
+          6,
+          3
+        ],
+        "slv_alindras": [
+          4,
+          1
+        ],
+        "slv_canal": [
+          5,
+          2
+        ]
+      }
+    },
+    {
+      "id": "EXT",
+      "nombre": "Extenia",
+      "grupo": "Continuación",
+      "posiciones": {
+        "extenia": [
+          3,
+          3
+        ],
+        "ext_registro": [
+          3,
+          2
+        ],
+        "ext_boticaria": [
+          4,
+          3
+        ],
+        "ext_taberna": [
+          2,
+          3
+        ],
+        "ext_muelle": [
+          3,
+          4
+        ],
+        "ext_posada": [
+          1,
+          3
+        ],
+        "ext_herreria": [
+          4,
+          2
+        ],
+        "ext_templo": [
+          2,
+          2
+        ],
+        "ext_camino": [
+          5,
+          3
+        ],
+        "ext_exterior": [
+          6,
+          3
+        ],
+        "ext_palacio_patio": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "id": "QAZ",
+      "nombre": "Quazelia",
+      "grupo": "Continuación",
+      "posiciones": {
+        "qaz_plaza": [
+          3,
+          3
+        ],
+        "qaz_oficina": [
+          3,
+          2
+        ],
+        "qaz_boticaria": [
+          4,
+          3
+        ],
+        "qaz_comedor": [
+          2,
+          3
+        ],
+        "qaz_muelle": [
+          3,
+          4
+        ],
+        "qaz_posada": [
+          1,
+          3
+        ],
+        "qaz_taller": [
+          4,
+          2
+        ],
+        "qaz_memorial": [
+          2,
+          2
+        ],
+        "qaz_camino": [
+          5,
+          3
+        ],
+        "qaz_exterior": [
+          6,
+          3
+        ],
+        "qaz_hangar": [
+          3,
+          1
+        ],
+        "qaz_costa": [
+          5,
+          4
+        ],
+        "qaz_puesto": [
+          5,
+          2
+        ],
+        "qaz_boveda3": [
+          6,
+          2
+        ]
+      }
+    },
+    {
+      "id": "BASE",
+      "nombre": "Base de la secta",
+      "grupo": "Continuación",
+      "posiciones": {
+        "wyn_base_entrada": [
+          3,
+          4
+        ],
+        "wyn_base_depositos": [
+          3,
+          3
+        ],
+        "wyn_base_celdas": [
+          3,
+          2
+        ],
+        "wyn_base_laboratorio": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "id": "PALACIO",
+      "nombre": "Palacio de Extenia",
+      "grupo": "Continuación",
+      "posiciones": {
+        "ext_guardia": [
+          3,
+          5
+        ],
+        "ext_corredor": [
+          3,
+          4
+        ],
+        "ext_laboratorio": [
+          2,
+          4
+        ],
+        "ext_salon_rey": [
+          3,
+          3
+        ],
+        "ext_calabozo": [
+          4,
+          5
+        ],
+        "ext_pasaje": [
+          4,
+          4
+        ],
+        "ext_cloacas": [
+          2,
+          3
+        ],
+        "ext_salida_cloacas": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "ALD_REGRESO",
+      "nombre": "Aldenbrock · regreso",
+      "grupo": "Continuación",
+      "posiciones": {
+        "entrada_aldenbrock": [
+          4,
+          1
+        ],
+        "ald_bosque_regreso": [
+          4,
+          2
+        ],
+        "ald_claro_regreso": [
+          4,
+          3
+        ],
+        "plaza_aldenbrock": [
+          4,
+          4
+        ],
+        "calle_oeste_aldenbrock": [
+          3,
+          5
+        ],
+        "forja_aldenbrock": [
+          5,
+          4
+        ],
+        "ald_habitacion_kael": [
+          6,
+          4
+        ],
+        "casa_mira_regreso": [
+          2,
+          3
+        ],
+        "casa_dorian_regreso": [
+          5,
+          3
+        ],
+        "ald_huerto_regreso": [
+          6,
+          3
+        ],
+        "escuela_aldenbrock": [
+          3,
+          3
+        ],
+        "boticaria_aldenbrock": [
+          2,
+          4
+        ],
+        "sotano_bram": [
+          5,
+          5
+        ],
+        "ald_iglesia": [
+          3,
+          4
+        ],
+        "ald_camino_caballeros": [
+          7,
+          4
+        ],
+        "ald_tumba_diara": [
+          7,
+          5
+        ]
+      }
+    },
+    {
+      "id": "BARCO",
+      "nombre": "Barco · tres espacios",
+      "grupo": "Continuación",
+      "posiciones": {
+        "barco_proa": [
+          2,
+          1
+        ],
+        "barco_camarotes": [
+          2,
+          2
+        ],
+        "barco_cubierta": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "id": "FINAL",
+      "nombre": "Continente Olvidado",
+      "grupo": "Continuación",
+      "posiciones": {
+        "fin_llegada": [
+          1,
+          2
+        ],
+        "fin_ruinas": [
+          2,
+          2
+        ],
+        "fin_grieta": [
+          3,
+          2
+        ],
+        "fin_laboratorio": [
+          4,
+          2
+        ],
+        "fin_contenedor": [
+          5,
+          2
+        ]
+      }
+    }
+  ],
+  "nodos": {
+    "camino_ciudadela": {
+      "id": "camino_ciudadela",
+      "nombre": "Camino a la Ciudadela",
+      "conexiones": {
+        "sur": "puente_troll"
+      },
+      "npcs": [],
+      "nota": "Aldenbrock antes del ataque.",
+      "salvaje": false,
+      "etapa": "Inicio",
+      "lugares": [
+        "ALD_INICIO"
+      ],
+      "bg": "bg_camino_ciudadela"
+    },
+    "puente_troll": {
+      "id": "puente_troll",
+      "nombre": "Puente del Troll",
+      "conexiones": {
+        "norte": "camino_ciudadela",
+        "sur": "bosque_gris"
+      },
+      "npcs": [],
+      "nota": "Aldenbrock antes del ataque.",
+      "salvaje": true,
+      "etapa": "Inicio",
+      "lugares": [
+        "ALD_INICIO"
+      ],
+      "bg": "bg_puente_troll"
+    },
+    "bosque_gris": {
+      "id": "bosque_gris",
+      "nombre": "Bosque Gris",
+      "conexiones": {
+        "sur": "claro_entrenamiento"
+      },
+      "npcs": [],
+      "nota": "Aldenbrock antes del ataque.",
+      "salvaje": true,
+      "etapa": "Inicio",
+      "lugares": [
+        "ALD_INICIO"
+      ],
+      "bg": "bg_bosque_gris"
+    },
+    "casa_mira": {
+      "id": "casa_mira",
+      "nombre": "Casa de Mira",
+      "conexiones": {
+        "este": "escuela"
+      },
+      "npcs": [
+        "mira"
+      ],
+      "nota": "Aldenbrock antes del ataque.",
+      "salvaje": false,
+      "etapa": "Inicio",
+      "lugares": [
+        "ALD_INICIO"
+      ],
+      "bg": "bg_casa_mira"
+    },
+    "escuela": {
+      "id": "escuela",
+      "nombre": "Escuela",
+      "conexiones": {
+        "sur": "templo",
+        "este": "claro_entrenamiento",
+        "oeste": "casa_mira"
+      },
+      "npcs": [
+        "aldric",
+        "lia",
+        "perrin"
+      ],
+      "nota": "Aldenbrock antes del ataque.",
+      "salvaje": false,
+      "etapa": "Inicio",
+      "lugares": [
+        "ALD_INICIO"
+      ],
+      "bg": "bg_escuela_interior"
+    },
+    "claro_entrenamiento": {
+      "id": "claro_entrenamiento",
+      "nombre": "Claro de Entrenamiento",
+      "conexiones": {
+        "norte": "bosque_gris",
+        "sur": "plaza",
+        "este": "casa_dorian",
+        "oeste": "escuela"
+      },
+      "npcs": [
+        "soldado"
+      ],
+      "nota": "Aldenbrock antes del ataque.",
+      "salvaje": false,
+      "etapa": "Inicio",
+      "lugares": [
+        "ALD_INICIO"
+      ],
+      "bg": "bg_claro_entrenamiento"
+    },
+    "casa_dorian": {
+      "id": "casa_dorian",
+      "nombre": "Casa de Dorian",
+      "conexiones": {
+        "este": "huerto",
+        "oeste": "claro_entrenamiento"
+      },
+      "npcs": [
+        "dorian",
+        "hector",
+        "nadia",
+        "tomas"
+      ],
+      "nota": "Aldenbrock antes del ataque.",
+      "salvaje": false,
+      "etapa": "Inicio",
+      "lugares": [
+        "ALD_INICIO"
+      ],
+      "bg": "bg_casa_dorian"
+    },
+    "huerto": {
+      "id": "huerto",
+      "nombre": "Huerto",
+      "conexiones": {
+        "oeste": "casa_dorian"
+      },
+      "npcs": [
+        "granjero"
+      ],
+      "nota": "Aldenbrock antes del ataque.",
+      "salvaje": false,
+      "etapa": "Inicio",
+      "lugares": [
+        "ALD_INICIO"
+      ],
+      "bg": "bg_huerto_plantacion"
+    },
+    "boticaria": {
+      "id": "boticaria",
+      "nombre": "Boticaria",
+      "conexiones": {
+        "este": "templo"
+      },
+      "npcs": [
+        "mira",
+        "miranda"
+      ],
+      "nota": "Aldenbrock antes del ataque.",
+      "salvaje": false,
+      "etapa": "Inicio",
+      "lugares": [
+        "ALD_INICIO"
+      ],
+      "bg": "bg_boticaria_interior"
+    },
+    "templo": {
+      "id": "templo",
+      "nombre": "Templo",
+      "conexiones": {
+        "norte": "escuela",
+        "este": "plaza",
+        "oeste": "boticaria"
+      },
+      "npcs": [
+        "ysolda"
+      ],
+      "nota": "Aldenbrock antes del ataque.",
+      "salvaje": false,
+      "etapa": "Inicio",
+      "lugares": [
+        "ALD_INICIO"
+      ],
+      "bg": "bg_templo"
+    },
+    "plaza": {
+      "id": "plaza",
+      "nombre": "Plaza de Aldenbrock",
+      "conexiones": {
+        "norte": "claro_entrenamiento",
+        "este": "forja",
+        "oeste": "templo"
+      },
+      "npcs": [
+        "elric",
+        "forastero",
+        "greta",
+        "ysolda"
+      ],
+      "nota": "Aldenbrock antes del ataque.",
+      "salvaje": false,
+      "etapa": "Inicio",
+      "lugares": [
+        "ALD_INICIO"
+      ],
+      "bg": "bg_plaza_aldenbrock"
+    },
+    "forja": {
+      "id": "forja",
+      "nombre": "Forja de Bram",
+      "conexiones": {
+        "este": "habitacion_kael",
+        "oeste": "plaza"
+      },
+      "npcs": [
+        "bram"
+      ],
+      "nota": "Aldenbrock antes del ataque.",
+      "salvaje": false,
+      "etapa": "Inicio",
+      "lugares": [
+        "ALD_INICIO"
+      ],
+      "bg": "bg_forja_interior"
+    },
+    "habitacion_kael": {
+      "id": "habitacion_kael",
+      "nombre": "Habitación de Kael",
+      "conexiones": {
+        "oeste": "forja"
+      },
+      "npcs": [],
+      "nota": "Aldenbrock antes del ataque.",
+      "salvaje": false,
+      "etapa": "Inicio",
+      "lugares": [
+        "ALD_INICIO"
+      ],
+      "bg": "bg_habitacion_kael"
+    },
+    "monasterio_eruditos": {
+      "id": "monasterio_eruditos",
+      "nombre": "Monasterio de Eruditos",
+      "conexiones": {
+        "sur": "biblioteca"
+      },
+      "npcs": [
+        "copista_monasterio",
+        "novicia_monasterio",
+        "occam",
+        "theron"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_monasterio"
+    },
+    "herreria_thrain": {
+      "id": "herreria_thrain",
+      "nombre": "Herrería de Thrain",
+      "conexiones": {
+        "sur": "distrito_artesanal"
+      },
+      "npcs": [
+        "ayudante_thrain",
+        "bram",
+        "thrain"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_herreria_thrain"
+    },
+    "puerta_montanas": {
+      "id": "puerta_montanas",
+      "nombre": "Puerta de las montañas",
+      "conexiones": {
+        "sur": "muralla",
+        "norte": "sendero_montana"
+      },
+      "npcs": [],
+      "nota": "Se sale desde la muralla. La ladera baja se puede recorrer después de llegar a Ciudadela.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_muralla_ciudadela"
+    },
+    "biblioteca": {
+      "id": "biblioteca",
+      "nombre": "Biblioteca",
+      "conexiones": {
+        "sur": "gremio",
+        "este": "muralla",
+        "norte": "monasterio_eruditos"
+      },
+      "npcs": [
+        "archivero_biblioteca",
+        "lectora_biblioteca",
+        "lyanwe",
+        "theron"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_biblioteca"
+    },
+    "muralla": {
+      "id": "muralla",
+      "nombre": "Muralla de la Ciudadela",
+      "conexiones": {
+        "sur": "ciudadela_plaza",
+        "norte": "puerta_montanas",
+        "oeste": "biblioteca",
+        "este": "distrito_artesanal"
+      },
+      "npcs": [
+        "elyra",
+        "guardia_muralla",
+        "soldado",
+        "vigia_muralla"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_muralla_ciudadela"
+    },
+    "distrito_artesanal": {
+      "id": "distrito_artesanal",
+      "nombre": "Distrito Artesanal",
+      "conexiones": {
+        "sur": "entrada_coliseo",
+        "norte": "herreria_thrain",
+        "este": "botica_old_nessa",
+        "oeste": "muralla"
+      },
+      "npcs": [
+        "aprendiz_distrito",
+        "artesano_enano",
+        "mercader_escolta"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_avenida_comercial"
+    },
+    "botica_old_nessa": {
+      "id": "botica_old_nessa",
+      "nombre": "Botica de Nessa",
+      "conexiones": {
+        "oeste": "distrito_artesanal"
+      },
+      "npcs": [
+        "cliente_nessa_frascos",
+        "cliente_nessa_vendas",
+        "old_nessa"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_botica"
+    },
+    "templo_refugio": {
+      "id": "templo_refugio",
+      "nombre": "Templo Refugio",
+      "conexiones": {
+        "este": "gremio",
+        "sur": "orfanato_ciudadela"
+      },
+      "npcs": [
+        "aprendiz_sacerdote",
+        "devoto_templo",
+        "elyra",
+        "mira",
+        "sacerdote_ciudadela"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_templo_refugio"
+    },
+    "gremio": {
+      "id": "gremio",
+      "nombre": "Gremio de Aventureros",
+      "conexiones": {
+        "este": "ciudadela_plaza",
+        "oeste": "templo_refugio",
+        "norte": "biblioteca",
+        "sur": "barrio_refugiados"
+      },
+      "npcs": [
+        "cartografo_gremio",
+        "irene",
+        "wren"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_gremio_aventureros"
+    },
+    "ciudadela_plaza": {
+      "id": "ciudadela_plaza",
+      "nombre": "Plaza Central",
+      "conexiones": {
+        "norte": "muralla",
+        "sur": "avenida_principal",
+        "oeste": "gremio",
+        "este": "entrada_coliseo"
+      },
+      "npcs": [
+        "vendedora_plaza"
+      ],
+      "nota": "Norte: muralla y montañas. Sur: avenida y puerta principal al bosque. Oeste: gremio, templo, biblioteca y orfanato. Este: Coliseo, artesanos y botica.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_ciudadela_plaza"
+    },
+    "entrada_coliseo": {
+      "id": "entrada_coliseo",
+      "nombre": "Entrada del Coliseo",
+      "conexiones": {
+        "oeste": "ciudadela_plaza",
+        "este": "coliseo",
+        "norte": "distrito_artesanal",
+        "sur": "taberna_marta"
+      },
+      "npcs": [],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_coliseo_exterior"
+    },
+    "coliseo": {
+      "id": "coliseo",
+      "nombre": "Coliseo",
+      "conexiones": {
+        "oeste": "entrada_coliseo"
+      },
+      "npcs": [
+        "aficionada_coliseo",
+        "cuidador_coliseo",
+        "gorrak",
+        "sable",
+        "soldado"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_coliseo"
+    },
+    "orfanato_ciudadela": {
+      "id": "orfanato_ciudadela",
+      "nombre": "Orfanato",
+      "conexiones": {
+        "norte": "templo_refugio",
+        "este": "barrio_refugiados"
+      },
+      "npcs": [
+        "aprendiz_sacerdote",
+        "milo_orfanato",
+        "nico_orfanato"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_orfanato"
+    },
+    "barrio_refugiados": {
+      "id": "barrio_refugiados",
+      "nombre": "Barrio de Refugiados",
+      "conexiones": {
+        "este": "avenida_principal",
+        "oeste": "orfanato_ciudadela",
+        "norte": "gremio"
+      },
+      "npcs": [
+        "bram",
+        "dorian",
+        "mira",
+        "refugiada_costurera",
+        "ysolda"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_barrio_refugiados"
+    },
+    "avenida_principal": {
+      "id": "avenida_principal",
+      "nombre": "Avenida Principal",
+      "conexiones": {
+        "norte": "ciudadela_plaza",
+        "sur": "puertas_ciudadela",
+        "oeste": "barrio_refugiados",
+        "este": "taberna_marta"
+      },
+      "npcs": [
+        "bardo_desmemoriado",
+        "musico_avenida",
+        "vecina_elfa",
+        "viuda_marina"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_avenida_principal"
+    },
+    "taberna_marta": {
+      "id": "taberna_marta",
+      "nombre": "Posada de Marta",
+      "conexiones": {
+        "oeste": "avenida_principal",
+        "este": "muelle_ciudadela",
+        "norte": "entrada_coliseo"
+      },
+      "npcs": [
+        "marta",
+        "sable",
+        "tobbin"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_taberna"
+    },
+    "puertas_ciudadela": {
+      "id": "puertas_ciudadela",
+      "nombre": "Puerta Principal",
+      "conexiones": {
+        "norte": "avenida_principal",
+        "sur": "camino_exterior_ciudadela"
+      },
+      "npcs": [
+        "elyra",
+        "guardia_puerta",
+        "guardia_puerta_sur",
+        "pregonero_puerta"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO",
+        "sur"
+      ],
+      "bg": "bg_puerta_norte"
+    },
+    "muelle_ciudadela": {
+      "id": "muelle_ciudadela",
+      "nombre": "Muelle de la Ciudadela",
+      "conexiones": {
+        "oeste": "taberna_marta"
+      },
+      "npcs": [
+        "barquero_muelle",
+        "cargador_orco",
+        "marido_bardo",
+        "moza_muelle"
+      ],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "ciudad",
+        "CID_TODO"
+      ],
+      "bg": "bg_muelle_ballenar"
+    },
+    "cresta_norte": {
+      "id": "cresta_norte",
+      "nombre": "Cresta montañosa",
+      "conexiones": {
+        "sur": "desfiladero_norte"
+      },
+      "npcs": [],
+      "nota": "Segundo tramo al norte de la caravana. Cresta abierta de roca montañosa.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": true,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_norte_cresta"
+    },
+    "desfiladero_norte": {
+      "id": "desfiladero_norte",
+      "nombre": "Desfiladero del norte",
+      "conexiones": {
+        "sur": "campamento_escolta",
+        "norte": "cresta_norte"
+      },
+      "npcs": [],
+      "nota": "Primer tramo al norte de la caravana. Roca dominante y sendero ascendente.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": true,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_norte_desfiladero"
+    },
+    "fondo_cantera": {
+      "id": "fondo_cantera",
+      "nombre": "Fondo de la cantera",
+      "conexiones": {
+        "sur": "cantera_norte",
+        "este": "collado_caravana",
+        "oeste": "mina_entrada"
+      },
+      "npcs": [],
+      "nota": "Contrato especial existente trasladado a la montaña. Mantiene sus requisitos y recompensa: 100 monedas y mineral de miasma. Solo se accede al aceptar el contrato.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_montana_cantera"
+    },
+    "collado_caravana": {
+      "id": "collado_caravana",
+      "nombre": "Collado de la caravana",
+      "conexiones": {
+        "oeste": "fondo_cantera",
+        "este": "campamento_escolta",
+        "sur": "paso_montanoso"
+      },
+      "npcs": [],
+      "nota": "Conecta el paso, el fondo de la cantera y la caravana. La entrada a cantera y caravana conserva sus permisos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": true,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_norte_ladera_alta"
+    },
+    "campamento_escolta": {
+      "id": "campamento_escolta",
+      "nombre": "Campamento de la caravana",
+      "conexiones": {
+        "sur": "camino_norte_escolta",
+        "oeste": "collado_caravana",
+        "norte": "desfiladero_norte"
+      },
+      "npcs": [],
+      "nota": "Conserva la historia de Ren. Desde el paso gira al este y luego al norte. La ruta de caravana solo se abre con su encargo.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_norte_campamento"
+    },
+    "cantera_norte": {
+      "id": "cantera_norte",
+      "nombre": "Cantera del norte",
+      "conexiones": {
+        "sur": "sendero_rocas_ciudadela",
+        "este": "paso_montanoso",
+        "norte": "fondo_cantera"
+      },
+      "npcs": [],
+      "nota": "Disponible tras cobrar la patrulla. Recupera las herramientas de dos goblins. Paga: 35 monedas. El ramal enlaza paso y sendero de las rocas.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": true,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_norte_senderos"
+    },
+    "paso_montanoso": {
+      "id": "paso_montanoso",
+      "nombre": "Paso montañoso",
+      "conexiones": {
+        "sur": "sendero_montana",
+        "oeste": "cantera_norte",
+        "este": "camino_norte_escolta",
+        "norte": "collado_caravana"
+      },
+      "npcs": [],
+      "nota": "Disponible tras cobrar el encargo inicial de goblins. Dos lobos bloquean el paso. Paga: 25 monedas y una poción. Resolverlo abre la cantera.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": true,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_norte_senderos"
+    },
+    "camino_norte_escolta": {
+      "id": "camino_norte_escolta",
+      "nombre": "Camino del norte",
+      "conexiones": {
+        "oeste": "paso_montanoso",
+        "norte": "campamento_escolta"
+      },
+      "npcs": [],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_norte_senderos"
+    },
+    "sendero_rocas_ciudadela": {
+      "id": "sendero_rocas_ciudadela",
+      "nombre": "Sendero de las rocas",
+      "conexiones": {
+        "este": "sendero_montana",
+        "oeste": "cueva_rocas_norte",
+        "norte": "cantera_norte"
+      },
+      "npcs": [],
+      "nota": "Lobos y goblins entre las rocas. Adela está ahora en el ramal oeste del bosque. La cantera comunica también con el paso, formando un circuito fijo.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": true,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_norte_bosque_rocas"
+    },
+    "sendero_montana": {
+      "id": "sendero_montana",
+      "nombre": "Cruce de la ladera",
+      "conexiones": {
+        "sur": "puerta_montanas",
+        "norte": "paso_montanoso",
+        "oeste": "sendero_rocas_ciudadela",
+        "este": "mirador_montana"
+      },
+      "npcs": [],
+      "nota": "Oeste: rocas y cueva. Este: mirador. Norte: paso y cantera. Los recorridos siempre conservan estas conexiones.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": true,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_norte_bosque_rocas"
+    },
+    "mirador_montana": {
+      "id": "mirador_montana",
+      "nombre": "Mirador de las flores",
+      "conexiones": {
+        "oeste": "sendero_montana"
+      },
+      "npcs": [],
+      "nota": "Acepta la petición de Rebeca para abrir el mirador. Recoge flores y vuelve al muelle.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_norte_bosque_rocas"
+    },
+    "cueva_rocas_norte": {
+      "id": "cueva_rocas_norte",
+      "nombre": "Cueva de las Rocas",
+      "conexiones": {
+        "este": "sendero_rocas_ciudadela",
+        "norte": "mina_entrada",
+        "oeste": "subsuelo_tramo_7"
+      },
+      "npcs": [],
+      "nota": "Cueva de las Rocas: cámara ocre habilitada por mineros. Conecta con el sendero rocoso, la mina y la galería minera exterior.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "norte",
+        "subsuelo"
+      ],
+      "bg": "bg_cueva_rocas_minera"
+    },
+    "mina_entrada": {
+      "id": "mina_entrada",
+      "nombre": "Entrada de la mina",
+      "conexiones": {
+        "este": "fondo_cantera",
+        "oeste": "mina_tunel_1",
+        "sur": "cueva_rocas_norte"
+      },
+      "npcs": [],
+      "nota": "Desde el fondo de la cantera se entra al oeste a la mina. La cueva de las rocas queda al sur.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_mina_entrada"
+    },
+    "mina_tunel_1": {
+      "id": "mina_tunel_1",
+      "nombre": "Túnel de la mina I",
+      "conexiones": {
+        "este": "mina_entrada",
+        "oeste": "mina_tunel_2"
+      },
+      "npcs": [],
+      "nota": "Primer túnel al oeste de la entrada. Galería minera sin combates nuevos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_mina_tunel_1"
+    },
+    "mina_tunel_2": {
+      "id": "mina_tunel_2",
+      "nombre": "Túnel de la mina II",
+      "conexiones": {
+        "este": "mina_tunel_1",
+        "oeste": "mina_refugio"
+      },
+      "npcs": [],
+      "nota": "Segundo túnel al oeste. Continúa al refugio de mineros.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_mina_tunel_2"
+    },
+    "mina_refugio": {
+      "id": "mina_refugio",
+      "nombre": "Refugio de mineros",
+      "conexiones": {
+        "este": "mina_tunel_2"
+      },
+      "npcs": [],
+      "nota": "Habitación reciclada del sótano, adaptada a descanso y herramientas de minería.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "norte"
+      ],
+      "bg": "bg_mina_refugio"
+    },
+    "camino_exterior_ciudadela": {
+      "id": "camino_exterior_ciudadela",
+      "nombre": "Camino Exterior",
+      "conexiones": {
+        "norte": "puertas_ciudadela",
+        "sur": "cueva_refugio",
+        "oeste": "bosque_sendero_oeste",
+        "este": "costa_claro"
+      },
+      "npcs": [],
+      "nota": "Norte: puerta de Ciudadela. Sur: cueva del refugio. Oeste: Adela y Cueva del Eco. Este: claro costero y barranco.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "sur"
+      ],
+      "bg": "bg_camino_ciudadela"
+    },
+    "bosque_sendero_oeste": {
+      "id": "bosque_sendero_oeste",
+      "nombre": "Sendero del oeste",
+      "conexiones": {
+        "este": "camino_exterior_ciudadela",
+        "oeste": "bosque_adela"
+      },
+      "npcs": [],
+      "nota": "Primer tramo al oeste del camino exterior. Sigue hasta las rocas de Adela y la Cueva del Eco.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "sur"
+      ],
+      "bg": "bg_bosque_gris"
+    },
+    "bosque_adela": {
+      "id": "bosque_adela",
+      "nombre": "Rocas de Adela",
+      "conexiones": {
+        "este": "bosque_sendero_oeste",
+        "oeste": "cueva_dorian_ciudadela"
+      },
+      "npcs": [
+        "vecina_cueva"
+      ],
+      "nota": "Segundo tramo del ramal oeste. Adela mantiene su conversación y autorización; la cueva es el tercer nodo.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "sur"
+      ],
+      "bg": "bg_bosque_gris"
+    },
+    "cueva_dorian_ciudadela": {
+      "id": "cueva_dorian_ciudadela",
+      "nombre": "Cueva del Eco",
+      "conexiones": {
+        "este": "bosque_adela",
+        "norte": "subsuelo_tramo_1"
+      },
+      "npcs": [],
+      "nota": "Cueva al final del ramal oeste del bosque. Conserva la misión de Dorian y el troll. El paso subterráneo se abre después de rescatar a Dorian.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "sur",
+        "subsuelo"
+      ],
+      "bg": "bg_combate_cueva"
+    },
+    "costa_claro": {
+      "id": "costa_claro",
+      "nombre": "Claro costero",
+      "conexiones": {
+        "oeste": "camino_exterior_ciudadela",
+        "este": "costa_barranco"
+      },
+      "npcs": [],
+      "nota": "Primer nodo al este: menos bosque y terreno más plano. No se añaden nuevas misiones ni combates.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "sur"
+      ],
+      "bg": "bg_costa_claro"
+    },
+    "costa_barranco": {
+      "id": "costa_barranco",
+      "nombre": "Mirador del barranco",
+      "conexiones": {
+        "oeste": "costa_claro",
+        "sur": "costa_cabana"
+      },
+      "npcs": [],
+      "nota": "Segundo nodo al este, con barranco, bosque y cielo abierto. Bestias voladoras pendientes; la cabaña queda al sur.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "sur"
+      ],
+      "bg": "bg_costa_barranco"
+    },
+    "costa_cabana": {
+      "id": "costa_cabana",
+      "nombre": "Cabaña del barranco",
+      "conexiones": {
+        "norte": "costa_barranco"
+      },
+      "npcs": [],
+      "nota": "Cabaña bajo el barranco. El pasadizo secreto, el gremio de ladrones, sus dos misiones y la base de operaciones quedan pendientes.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "sur"
+      ],
+      "bg": "bg_costa_cabana"
+    },
+    "cueva_refugio": {
+      "id": "cueva_refugio",
+      "nombre": "Cueva del refugio",
+      "conexiones": {
+        "sur": "cruce_cueva_huida",
+        "norte": "camino_exterior_ciudadela"
+      },
+      "npcs": [],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "sur"
+      ],
+      "bg": "bg_combate_cueva"
+    },
+    "casa_karmilla_interior": {
+      "id": "casa_karmilla_interior",
+      "nombre": "Casa de Karmilla · Cerrada",
+      "conexiones": {
+        "sur": "casa_karmilla_exterior"
+      },
+      "npcs": [],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "sur"
+      ],
+      "bg": "bg_casa_karmilla_interior"
+    },
+    "llegada_puente_ciudadela": {
+      "id": "llegada_puente_ciudadela",
+      "nombre": "Llegada al Puente",
+      "conexiones": {
+        "este": "sendero_karmilla",
+        "oeste": "puente_troll"
+      },
+      "npcs": [],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "sur"
+      ],
+      "bg": "bg_puente_troll"
+    },
+    "sendero_karmilla": {
+      "id": "sendero_karmilla",
+      "nombre": "Sendero del Bosque",
+      "conexiones": {
+        "oeste": "llegada_puente_ciudadela",
+        "este": "casa_karmilla_exterior"
+      },
+      "npcs": [],
+      "nota": "Se conservan el sendero de Karmilla, los libros de Ysolda, la mantícora y el acceso al puente derrumbado.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "sur"
+      ],
+      "bg": "bg_bosque_gris"
+    },
+    "casa_karmilla_exterior": {
+      "id": "casa_karmilla_exterior",
+      "nombre": "Casa de Karmilla · Exterior",
+      "conexiones": {
+        "oeste": "sendero_karmilla",
+        "este": "cruce_cueva_huida",
+        "norte": "casa_karmilla_interior"
+      },
+      "npcs": [],
+      "nota": "Lugar existente; conserva personajes, servicios y eventos.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "sur"
+      ],
+      "bg": "bg_casa_karmilla_exterior"
+    },
+    "cruce_cueva_huida": {
+      "id": "cruce_cueva_huida",
+      "nombre": "Desvío de la cueva",
+      "conexiones": {
+        "oeste": "casa_karmilla_exterior",
+        "norte": "cueva_refugio"
+      },
+      "npcs": [],
+      "nota": "Desde el exterior de Karmilla, el camino llega al desvío y sube al norte a la cueva del refugio. Camino Exterior está al norte de esa cueva. Conserva el permiso de los libros de Ysolda.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": true,
+      "lugares": [
+        "CID_TODO",
+        "sur"
+      ],
+      "bg": "bg_bosque_gris"
+    },
+    "subsuelo_tramo_1": {
+      "id": "subsuelo_tramo_1",
+      "nombre": "Galería subterránea 1",
+      "conexiones": {
+        "sur": "cueva_dorian_ciudadela",
+        "norte": "subsuelo_tramo_2"
+      },
+      "npcs": [],
+      "nota": "Uno de siete tramos entre la Cueva del Eco y la cueva de las rocas. Tramos 1–5 de roca natural, que pasa gradualmente de gris azulado a ocre. La intervención humana aparece en 6–7. Combates y botín pendientes.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "subsuelo"
+      ],
+      "bg": "bg_subsuelo_roca_mixta"
+    },
+    "subsuelo_tramo_2": {
+      "id": "subsuelo_tramo_2",
+      "nombre": "Galería subterránea 2",
+      "conexiones": {
+        "sur": "subsuelo_tramo_1",
+        "norte": "subsuelo_tramo_3"
+      },
+      "npcs": [],
+      "nota": "Uno de siete tramos entre la Cueva del Eco y la cueva de las rocas. Tramos 1–5 de roca natural, que pasa gradualmente de gris azulado a ocre. La intervención humana aparece en 6–7. Combates y botín pendientes.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "subsuelo"
+      ],
+      "bg": "bg_subsuelo_roca_mixta"
+    },
+    "subsuelo_tramo_3": {
+      "id": "subsuelo_tramo_3",
+      "nombre": "Galería subterránea 3",
+      "conexiones": {
+        "sur": "subsuelo_tramo_2",
+        "norte": "subsuelo_tramo_4"
+      },
+      "npcs": [],
+      "nota": "Uno de siete tramos entre la Cueva del Eco y la cueva de las rocas. Tramos 1–5 de roca natural, que pasa gradualmente de gris azulado a ocre. La intervención humana aparece en 6–7. Combates y botín pendientes.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "subsuelo"
+      ],
+      "bg": "bg_subsuelo_roca_ocre"
+    },
+    "subsuelo_tramo_4": {
+      "id": "subsuelo_tramo_4",
+      "nombre": "Galería subterránea 4",
+      "conexiones": {
+        "sur": "subsuelo_tramo_3",
+        "norte": "subsuelo_tramo_5"
+      },
+      "npcs": [],
+      "nota": "Uno de siete tramos entre la Cueva del Eco y la cueva de las rocas. Tramos 1–5 de roca natural, que pasa gradualmente de gris azulado a ocre. La intervención humana aparece en 6–7. Combates y botín pendientes.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "subsuelo"
+      ],
+      "bg": "bg_subsuelo_roca_ocre"
+    },
+    "subsuelo_tramo_5": {
+      "id": "subsuelo_tramo_5",
+      "nombre": "Cámara profunda",
+      "conexiones": {
+        "sur": "subsuelo_tramo_4",
+        "norte": "subsuelo_tramo_6"
+      },
+      "npcs": [],
+      "nota": "Cámara natural profunda de roca ocre. El dragón, su combate y el arma especial quedan pendientes. Un derrumbe cierra el paso norte a la zona minera.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "subsuelo"
+      ],
+      "bg": "bg_subsuelo_roca_ocre"
+    },
+    "subsuelo_tramo_6": {
+      "id": "subsuelo_tramo_6",
+      "nombre": "Galería minera interior",
+      "conexiones": {
+        "sur": "subsuelo_tramo_5",
+        "norte": "subsuelo_tramo_7"
+      },
+      "npcs": [
+        "minero_galeria"
+      ],
+      "nota": "Galería minera interior. Un minero escucha rugidos tras las paredes y cree que la mina está embrujada. Su comentario de alivio queda preparado para cuando se abra el paso. El paso sur está bloqueado.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "subsuelo"
+      ],
+      "bg": "bg_mina_tunel_2"
+    },
+    "subsuelo_tramo_7": {
+      "id": "subsuelo_tramo_7",
+      "nombre": "Galería minera exterior",
+      "conexiones": {
+        "sur": "subsuelo_tramo_6",
+        "este": "cueva_rocas_norte"
+      },
+      "npcs": [],
+      "nota": "Zona trabajada por mineros: suelo nivelado, vigas y lámparas. Comunica con la Cueva de las Rocas.",
+      "etapa": "Inicio y Ciudadela",
+      "salvaje": false,
+      "lugares": [
+        "CID_TODO",
+        "subsuelo"
+      ],
+      "bg": "bg_mina_tunel_1"
+    },
+    "puerto_ballenar": {
+      "id": "puerto_ballenar",
+      "nombre": "Plaza · Puerto Ballenar",
+      "conexiones": {
+        "norte": "bal_registro",
+        "sur": "muelle_ballenar",
+        "oeste": "taberna_ballenar",
+        "este": "bal_boticaria"
+      },
+      "npcs": [
+        "vec_bal_iria",
+        "vec_bal_naldo"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_puerto_ballenar"
+    },
+    "bal_registro": {
+      "id": "bal_registro",
+      "nombre": "Registro y encargos",
+      "conexiones": {
+        "sur": "puerto_ballenar",
+        "oeste": "templo_ballenar",
+        "este": "bal_herreria",
+        "norte": "bal_consejo"
+      },
+      "npcs": [
+        "vec_bal_bela",
+        "vec_bal_eume"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_puerto_ballenar"
+    },
+    "bal_boticaria": {
+      "id": "bal_boticaria",
+      "nombre": "Boticaria",
+      "conexiones": {
+        "oeste": "puerto_ballenar",
+        "norte": "bal_herreria",
+        "este": "bal_camino",
+        "sur": "mercado_ballenar"
+      },
+      "npcs": [
+        "amaro_ballenar",
+        "vec_bal_neris"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_puerto_ballenar"
+    },
+    "taberna_ballenar": {
+      "id": "taberna_ballenar",
+      "nombre": "Taberna",
+      "conexiones": {
+        "este": "puerto_ballenar",
+        "norte": "templo_ballenar",
+        "oeste": "bal_posada"
+      },
+      "npcs": [
+        "coral",
+        "miro",
+        "vec_bal_leris",
+        "vec_bal_nay"
+      ],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_taberna_ballenar"
+    },
+    "muelle_ballenar": {
+      "id": "muelle_ballenar",
+      "nombre": "Muelle",
+      "conexiones": {
+        "norte": "puerto_ballenar",
+        "este": "mercado_ballenar"
+      },
+      "npcs": [
+        "leda_ballenar",
+        "maese_ferro",
+        "vec_bal_senae"
+      ],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_muelle_ballenar"
+    },
+    "bal_posada": {
+      "id": "bal_posada",
+      "nombre": "Posada",
+      "conexiones": {
+        "este": "taberna_ballenar"
+      },
+      "npcs": [
+        "vec_bal_bento",
+        "vec_bal_juna"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_puerto_ballenar"
+    },
+    "bal_herreria": {
+      "id": "bal_herreria",
+      "nombre": "Herrería",
+      "conexiones": {
+        "oeste": "bal_registro",
+        "sur": "bal_boticaria"
+      },
+      "npcs": [
+        "vec_bal_lisel",
+        "vec_bal_odel"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_puerto_ballenar"
+    },
+    "templo_ballenar": {
+      "id": "templo_ballenar",
+      "nombre": "Templo de Agua",
+      "conexiones": {
+        "este": "bal_registro",
+        "sur": "taberna_ballenar"
+      },
+      "npcs": [
+        "vec_bal_calen",
+        "vec_bal_toria"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_templo_ballenar"
+    },
+    "bal_camino": {
+      "id": "bal_camino",
+      "nombre": "Camino exterior",
+      "conexiones": {
+        "oeste": "bal_boticaria",
+        "este": "bal_exterior",
+        "sur": "playa_ballenar"
+      },
+      "npcs": [
+        "vec_bal_isen",
+        "vec_bal_runa"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_puerto_ballenar"
+    },
+    "bal_exterior": {
+      "id": "bal_exterior",
+      "nombre": "Costa abierta",
+      "conexiones": {
+        "oeste": "bal_camino"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": true,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_puerto_ballenar"
+    },
+    "caleta_rovena": {
+      "id": "caleta_rovena",
+      "nombre": "Plaza · Caleta Rovena",
+      "conexiones": {
+        "norte": "rov_registro",
+        "sur": "rov_embarcadero",
+        "oeste": "rov_taberna",
+        "este": "rov_boticaria"
+      },
+      "npcs": [
+        "vec_rov_enia",
+        "vec_rov_telio"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "rov_registro": {
+      "id": "rov_registro",
+      "nombre": "Registro y encargos",
+      "conexiones": {
+        "sur": "caleta_rovena",
+        "oeste": "rov_templo_tierra",
+        "este": "rov_herreria",
+        "norte": "rov_reunion"
+      },
+      "npcs": [
+        "gisel_rovena",
+        "vec_rov_ada"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "rov_boticaria": {
+      "id": "rov_boticaria",
+      "nombre": "Boticaria",
+      "conexiones": {
+        "oeste": "caleta_rovena",
+        "norte": "rov_herreria",
+        "este": "rov_camino"
+      },
+      "npcs": [
+        "ilis_rovena",
+        "vec_rov_len",
+        "vec_rov_yara"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "rov_taberna": {
+      "id": "rov_taberna",
+      "nombre": "Taberna",
+      "conexiones": {
+        "este": "caleta_rovena",
+        "norte": "rov_templo_tierra",
+        "oeste": "rov_posada"
+      },
+      "npcs": [
+        "vec_rov_naro",
+        "vec_rov_resta"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "rov_embarcadero": {
+      "id": "rov_embarcadero",
+      "nombre": "Embarcadero",
+      "conexiones": {
+        "norte": "caleta_rovena"
+      },
+      "npcs": [
+        "eldan_rovena",
+        "vec_rov_irsa"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "rov_posada": {
+      "id": "rov_posada",
+      "nombre": "Posada",
+      "conexiones": {
+        "este": "rov_taberna",
+        "norte": "rov_casa_wren"
+      },
+      "npcs": [
+        "vec_rov_haden",
+        "vec_rov_meva"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "rov_herreria": {
+      "id": "rov_herreria",
+      "nombre": "Herrería",
+      "conexiones": {
+        "oeste": "rov_registro",
+        "sur": "rov_boticaria",
+        "norte": "rov_tejidos"
+      },
+      "npcs": [
+        "maura_rovena",
+        "vec_rov_nolen"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "rov_templo_tierra": {
+      "id": "rov_templo_tierra",
+      "nombre": "Templo de Tierra",
+      "conexiones": {
+        "este": "rov_registro",
+        "sur": "rov_taberna",
+        "norte": "rov_salida_trasera",
+        "oeste": "rov_casa_wren"
+      },
+      "npcs": [
+        "vec_rov_cair",
+        "vec_rov_luria"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "rov_camino": {
+      "id": "rov_camino",
+      "nombre": "Camino exterior",
+      "conexiones": {
+        "oeste": "rov_boticaria",
+        "este": "rov_exterior",
+        "sur": "rov_pasarela"
+      },
+      "npcs": [
+        "arven_rovena",
+        "vec_rov_belda",
+        "vec_rov_sira"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "rov_exterior": {
+      "id": "rov_exterior",
+      "nombre": "Costa de almacenes",
+      "conexiones": {
+        "oeste": "rov_camino"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": true,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "bahia_wyndmere": {
+      "id": "bahia_wyndmere",
+      "nombre": "Plaza · Bahía Wyndmere",
+      "conexiones": {
+        "norte": "wyn_registro",
+        "sur": "wyn_varadero",
+        "oeste": "wyn_taberna",
+        "este": "wyn_boticaria"
+      },
+      "npcs": [
+        "nela_wyndmere",
+        "vec_wyn_eda"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "WYN"
+      ],
+      "bg": "bg_bahia_wyndmere"
+    },
+    "wyn_registro": {
+      "id": "wyn_registro",
+      "nombre": "Registro y encargos",
+      "conexiones": {
+        "sur": "bahia_wyndmere",
+        "oeste": "wyn_templo",
+        "este": "wyn_herreria"
+      },
+      "npcs": [
+        "soren_wyndmere",
+        "vec_wyn_lera"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "WYN"
+      ],
+      "bg": "bg_bahia_wyndmere"
+    },
+    "wyn_boticaria": {
+      "id": "wyn_boticaria",
+      "nombre": "Boticaria",
+      "conexiones": {
+        "oeste": "bahia_wyndmere",
+        "norte": "wyn_herreria",
+        "este": "wyn_camino"
+      },
+      "npcs": [
+        "vec_wyn_ona",
+        "vec_wyn_vesan"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "WYN"
+      ],
+      "bg": "bg_bahia_wyndmere"
+    },
+    "wyn_taberna": {
+      "id": "wyn_taberna",
+      "nombre": "Taberna",
+      "conexiones": {
+        "este": "bahia_wyndmere",
+        "norte": "wyn_templo",
+        "oeste": "wyn_posada"
+      },
+      "npcs": [
+        "fael_wyndmere",
+        "vec_wyn_amel",
+        "vec_wyn_saira"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "WYN"
+      ],
+      "bg": "bg_bahia_wyndmere"
+    },
+    "wyn_varadero": {
+      "id": "wyn_varadero",
+      "nombre": "Varadero",
+      "conexiones": {
+        "norte": "bahia_wyndmere"
+      },
+      "npcs": [
+        "dima_wyndmere",
+        "vec_wyn_ravel"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "WYN"
+      ],
+      "bg": "bg_bahia_wyndmere"
+    },
+    "wyn_posada": {
+      "id": "wyn_posada",
+      "nombre": "Posada",
+      "conexiones": {
+        "este": "wyn_taberna",
+        "norte": "wyn_casa_orin"
+      },
+      "npcs": [
+        "vec_wyn_orenna",
+        "vec_wyn_velaine"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "WYN"
+      ],
+      "bg": "bg_bahia_wyndmere"
+    },
+    "wyn_herreria": {
+      "id": "wyn_herreria",
+      "nombre": "Herrería",
+      "conexiones": {
+        "oeste": "wyn_registro",
+        "sur": "wyn_boticaria"
+      },
+      "npcs": [
+        "bruna_wyndmere",
+        "vec_wyn_avel"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "WYN"
+      ],
+      "bg": "bg_bahia_wyndmere"
+    },
+    "wyn_templo": {
+      "id": "wyn_templo",
+      "nombre": "Templo local",
+      "conexiones": {
+        "este": "wyn_registro",
+        "sur": "wyn_taberna",
+        "oeste": "wyn_casa_orin"
+      },
+      "npcs": [
+        "vec_wyn_halen",
+        "vec_wyn_lenae",
+        "vec_wyn_nor"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "WYN"
+      ],
+      "bg": "bg_bahia_wyndmere"
+    },
+    "wyn_camino": {
+      "id": "wyn_camino",
+      "nombre": "Camino exterior",
+      "conexiones": {
+        "oeste": "wyn_boticaria",
+        "este": "wyn_exterior",
+        "norte": "wyn_rompeolas"
+      },
+      "npcs": [
+        "vec_wyn_cira",
+        "vec_wyn_feroa"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "WYN"
+      ],
+      "bg": "bg_bahia_wyndmere"
+    },
+    "wyn_exterior": {
+      "id": "wyn_exterior",
+      "nombre": "Costa abierta",
+      "conexiones": {
+        "oeste": "wyn_camino"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": true,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "WYN"
+      ],
+      "bg": "bg_bahia_wyndmere"
+    },
+    "lumenia": {
+      "id": "lumenia",
+      "nombre": "Plaza · Lumensia",
+      "conexiones": {
+        "norte": "lum_archivo",
+        "sur": "lum_muelle",
+        "oeste": "lum_taberna",
+        "este": "lum_boticaria"
+      },
+      "npcs": [
+        "vec_lum_iver",
+        "vec_lum_tiria"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "LUM"
+      ],
+      "bg": "bg_lumenia"
+    },
+    "lum_archivo": {
+      "id": "lum_archivo",
+      "nombre": "Archivo y encargos",
+      "conexiones": {
+        "sur": "lumenia",
+        "oeste": "lum_templo",
+        "este": "lum_herreria",
+        "norte": "lum_cementerio"
+      },
+      "npcs": [
+        "osa_lumensia",
+        "vec_lum_yuren"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "LUM"
+      ],
+      "bg": "bg_lumenia"
+    },
+    "lum_boticaria": {
+      "id": "lum_boticaria",
+      "nombre": "Boticaria",
+      "conexiones": {
+        "oeste": "lumenia",
+        "norte": "lum_herreria",
+        "este": "lum_camino"
+      },
+      "npcs": [
+        "vec_lum_ceria",
+        "vec_lum_naire"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "LUM"
+      ],
+      "bg": "bg_lumenia"
+    },
+    "lum_taberna": {
+      "id": "lum_taberna",
+      "nombre": "Taberna",
+      "conexiones": {
+        "este": "lumenia",
+        "norte": "lum_templo",
+        "oeste": "lum_posada"
+      },
+      "npcs": [
+        "celin_lumensia",
+        "vec_lum_uren"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "LUM"
+      ],
+      "bg": "bg_lumenia"
+    },
+    "lum_muelle": {
+      "id": "lum_muelle",
+      "nombre": "Muelle",
+      "conexiones": {
+        "norte": "lumenia"
+      },
+      "npcs": [
+        "vec_lum_elenia",
+        "vec_lum_narel"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "LUM"
+      ],
+      "bg": "bg_lumenia"
+    },
+    "lum_posada": {
+      "id": "lum_posada",
+      "nombre": "Casa de huéspedes",
+      "conexiones": {
+        "este": "lum_taberna",
+        "norte": "lum_casa_elyra"
+      },
+      "npcs": [
+        "vec_lum_risel",
+        "vela_lumensia"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "LUM"
+      ],
+      "bg": "bg_lumenia"
+    },
+    "lum_herreria": {
+      "id": "lum_herreria",
+      "nombre": "Herrería",
+      "conexiones": {
+        "oeste": "lum_archivo",
+        "sur": "lum_boticaria"
+      },
+      "npcs": [
+        "vec_lum_darelien",
+        "vec_lum_uria"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "LUM"
+      ],
+      "bg": "bg_lumenia"
+    },
+    "lum_templo": {
+      "id": "lum_templo",
+      "nombre": "Templo de Viento",
+      "conexiones": {
+        "este": "lum_archivo",
+        "sur": "lum_taberna",
+        "oeste": "lum_casa_elyra",
+        "norte": "lum_jardin"
+      },
+      "npcs": [
+        "vec_lum_aneth",
+        "vec_lum_galen"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "LUM"
+      ],
+      "bg": "bg_lumenia"
+    },
+    "lum_camino": {
+      "id": "lum_camino",
+      "nombre": "Camino exterior",
+      "conexiones": {
+        "oeste": "lum_boticaria",
+        "este": "lum_exterior"
+      },
+      "npcs": [
+        "vec_lum_feia",
+        "vec_lum_orian"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "LUM"
+      ],
+      "bg": "bg_lumenia"
+    },
+    "lum_exterior": {
+      "id": "lum_exterior",
+      "nombre": "Sendero de los patios",
+      "conexiones": {
+        "oeste": "lum_camino"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": true,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "LUM"
+      ],
+      "bg": "bg_lumenia"
+    },
+    "slevferia": {
+      "id": "slevferia",
+      "nombre": "Plaza · Slevferia",
+      "conexiones": {
+        "norte": "slv_archivo",
+        "sur": "slv_muelle",
+        "oeste": "slv_mesa_comun",
+        "este": "slv_boticaria"
+      },
+      "npcs": [
+        "vec_slv_arel",
+        "vec_slv_narea"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "SLV"
+      ],
+      "bg": "bg_slevferia"
+    },
+    "slv_archivo": {
+      "id": "slv_archivo",
+      "nombre": "Archivo y encargos",
+      "conexiones": {
+        "sur": "slevferia",
+        "oeste": "slv_recinto_aire",
+        "este": "slv_taller"
+      },
+      "npcs": [
+        "aeren_slevferia",
+        "vec_slv_eleni"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "SLV"
+      ],
+      "bg": "bg_slevferia"
+    },
+    "slv_boticaria": {
+      "id": "slv_boticaria",
+      "nombre": "Boticaria",
+      "conexiones": {
+        "oeste": "slevferia",
+        "norte": "slv_taller",
+        "este": "slv_camino"
+      },
+      "npcs": [
+        "vec_slv_irel",
+        "vec_slv_nesel"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "SLV"
+      ],
+      "bg": "bg_slevferia"
+    },
+    "slv_mesa_comun": {
+      "id": "slv_mesa_comun",
+      "nombre": "Mesa común",
+      "conexiones": {
+        "este": "slevferia",
+        "norte": "slv_recinto_aire",
+        "oeste": "slv_posada"
+      },
+      "npcs": [
+        "vec_slv_parel",
+        "vec_slv_tinia"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "SLV"
+      ],
+      "bg": "bg_slevferia"
+    },
+    "slv_muelle": {
+      "id": "slv_muelle",
+      "nombre": "Muelle",
+      "conexiones": {
+        "norte": "slevferia"
+      },
+      "npcs": [
+        "vec_slv_caeren",
+        "vec_slv_olea"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "SLV"
+      ],
+      "bg": "bg_slevferia"
+    },
+    "slv_posada": {
+      "id": "slv_posada",
+      "nombre": "Hospedería",
+      "conexiones": {
+        "este": "slv_mesa_comun"
+      },
+      "npcs": [
+        "lurea_slevferia",
+        "vec_slv_hara"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "SLV"
+      ],
+      "bg": "bg_slevferia"
+    },
+    "slv_taller": {
+      "id": "slv_taller",
+      "nombre": "Taller y herrería",
+      "conexiones": {
+        "oeste": "slv_archivo",
+        "sur": "slv_boticaria",
+        "norte": "slv_alindras",
+        "este": "slv_canal"
+      },
+      "npcs": [
+        "varek_slevferia",
+        "vec_slv_virel"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "SLV"
+      ],
+      "bg": "bg_slevferia"
+    },
+    "slv_recinto_aire": {
+      "id": "slv_recinto_aire",
+      "nombre": "Recinto de Aire",
+      "conexiones": {
+        "este": "slv_archivo",
+        "sur": "slv_mesa_comun"
+      },
+      "npcs": [
+        "selme_slevferia",
+        "vec_slv_calenia"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "SLV"
+      ],
+      "bg": "bg_slevferia"
+    },
+    "slv_camino": {
+      "id": "slv_camino",
+      "nombre": "Camino exterior",
+      "conexiones": {
+        "oeste": "slv_boticaria",
+        "este": "slv_exterior",
+        "norte": "slv_canal"
+      },
+      "npcs": [
+        "vec_slv_doren",
+        "vec_slv_isera"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "SLV"
+      ],
+      "bg": "bg_slevferia"
+    },
+    "slv_exterior": {
+      "id": "slv_exterior",
+      "nombre": "Bosque de la frontera",
+      "conexiones": {
+        "oeste": "slv_camino"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": true,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "SLV"
+      ],
+      "bg": "bg_slevferia"
+    },
+    "extenia": {
+      "id": "extenia",
+      "nombre": "Plaza · Extenia",
+      "conexiones": {
+        "norte": "ext_registro",
+        "sur": "ext_muelle",
+        "oeste": "ext_taberna",
+        "este": "ext_boticaria"
+      },
+      "npcs": [
+        "torven_extenia",
+        "vec_ext_asha"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "EXT"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_registro": {
+      "id": "ext_registro",
+      "nombre": "Registro y encargos",
+      "conexiones": {
+        "sur": "extenia",
+        "oeste": "ext_templo",
+        "este": "ext_herreria",
+        "norte": "ext_palacio_patio"
+      },
+      "npcs": [
+        "darel_extenia",
+        "vec_ext_ova"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "EXT"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_boticaria": {
+      "id": "ext_boticaria",
+      "nombre": "Boticaria",
+      "conexiones": {
+        "oeste": "extenia",
+        "norte": "ext_herreria",
+        "este": "ext_camino"
+      },
+      "npcs": [
+        "vec_ext_ruma",
+        "vec_ext_sen"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "EXT"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_taberna": {
+      "id": "ext_taberna",
+      "nombre": "Taberna",
+      "conexiones": {
+        "este": "extenia",
+        "norte": "ext_templo",
+        "oeste": "ext_posada"
+      },
+      "npcs": [
+        "hector",
+        "vec_ext_bira",
+        "vec_ext_ralena"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "EXT"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_muelle": {
+      "id": "ext_muelle",
+      "nombre": "Muelle",
+      "conexiones": {
+        "norte": "extenia"
+      },
+      "npcs": [
+        "vec_ext_eira",
+        "vec_ext_kor"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "EXT"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_posada": {
+      "id": "ext_posada",
+      "nombre": "Posada",
+      "conexiones": {
+        "este": "ext_taberna"
+      },
+      "npcs": [
+        "nima_extenia",
+        "vec_ext_sena"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "EXT"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_herreria": {
+      "id": "ext_herreria",
+      "nombre": "Herrería",
+      "conexiones": {
+        "oeste": "ext_registro",
+        "sur": "ext_boticaria"
+      },
+      "npcs": [
+        "ulda_extenia",
+        "vec_ext_turen"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "EXT"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_templo": {
+      "id": "ext_templo",
+      "nombre": "Templo de Luz",
+      "conexiones": {
+        "este": "ext_registro",
+        "sur": "ext_taberna"
+      },
+      "npcs": [
+        "vec_ext_anira",
+        "vec_ext_orven"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "EXT"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_camino": {
+      "id": "ext_camino",
+      "nombre": "Camino exterior",
+      "conexiones": {
+        "oeste": "ext_boticaria",
+        "este": "ext_exterior"
+      },
+      "npcs": [
+        "vec_ext_kera",
+        "vec_ext_rovel"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "EXT"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_exterior": {
+      "id": "ext_exterior",
+      "nombre": "Costa abierta",
+      "conexiones": {
+        "oeste": "ext_camino"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": true,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "EXT"
+      ],
+      "bg": "bg_extenia"
+    },
+    "qaz_plaza": {
+      "id": "qaz_plaza",
+      "nombre": "Plaza · Quazelia",
+      "conexiones": {
+        "norte": "qaz_oficina",
+        "sur": "qaz_muelle",
+        "oeste": "qaz_comedor",
+        "este": "qaz_boticaria"
+      },
+      "npcs": [
+        "vec_qaz_badu",
+        "vec_qaz_nessae"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_quazelia"
+    },
+    "qaz_oficina": {
+      "id": "qaz_oficina",
+      "nombre": "Oficina de recepción",
+      "conexiones": {
+        "sur": "qaz_plaza",
+        "oeste": "qaz_memorial",
+        "este": "qaz_taller",
+        "norte": "qaz_hangar"
+      },
+      "npcs": [
+        "safira_quazelia",
+        "vec_qaz_suli"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_quazelia"
+    },
+    "qaz_boticaria": {
+      "id": "qaz_boticaria",
+      "nombre": "Boticaria técnica",
+      "conexiones": {
+        "oeste": "qaz_plaza",
+        "norte": "qaz_taller",
+        "este": "qaz_camino"
+      },
+      "npcs": [
+        "temba_quazelia",
+        "vec_qaz_kesi"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_quazelia"
+    },
+    "qaz_comedor": {
+      "id": "qaz_comedor",
+      "nombre": "Comedor",
+      "conexiones": {
+        "este": "qaz_plaza",
+        "norte": "qaz_memorial",
+        "oeste": "qaz_posada"
+      },
+      "npcs": [
+        "vec_qaz_lumo",
+        "vec_qaz_makena"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_quazelia"
+    },
+    "qaz_muelle": {
+      "id": "qaz_muelle",
+      "nombre": "Muelle",
+      "conexiones": {
+        "norte": "qaz_plaza"
+      },
+      "npcs": [
+        "maese_ferro",
+        "vec_qaz_beni",
+        "vec_qaz_tavi"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_quazelia"
+    },
+    "qaz_posada": {
+      "id": "qaz_posada",
+      "nombre": "Casa de huéspedes",
+      "conexiones": {
+        "este": "qaz_comedor"
+      },
+      "npcs": [
+        "denko_quazelia",
+        "vec_qaz_sefu"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_quazelia"
+    },
+    "qaz_taller": {
+      "id": "qaz_taller",
+      "nombre": "Taller de circuitos",
+      "conexiones": {
+        "oeste": "qaz_oficina",
+        "sur": "qaz_boticaria",
+        "este": "qaz_puesto"
+      },
+      "npcs": [
+        "vec_qaz_mosi",
+        "vec_qaz_zuri"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_quazelia"
+    },
+    "qaz_memorial": {
+      "id": "qaz_memorial",
+      "nombre": "Memorial",
+      "conexiones": {
+        "este": "qaz_oficina",
+        "sur": "qaz_comedor"
+      },
+      "npcs": [
+        "vec_qaz_amali",
+        "vec_qaz_kito"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_quazelia"
+    },
+    "qaz_camino": {
+      "id": "qaz_camino",
+      "nombre": "Camino protegido",
+      "conexiones": {
+        "oeste": "qaz_boticaria",
+        "este": "qaz_exterior",
+        "sur": "qaz_costa",
+        "norte": "qaz_puesto"
+      },
+      "npcs": [
+        "asani_quazelia",
+        "vec_qaz_nia"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_quazelia"
+    },
+    "qaz_exterior": {
+      "id": "qaz_exterior",
+      "nombre": "Bosque costero",
+      "conexiones": {
+        "oeste": "qaz_camino"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": true,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_quazelia"
+    },
+    "mercado_ballenar": {
+      "id": "mercado_ballenar",
+      "nombre": "Mercado de Ballenar",
+      "conexiones": {
+        "norte": "bal_boticaria",
+        "oeste": "muelle_ballenar",
+        "este": "playa_ballenar"
+      },
+      "npcs": [
+        "aldous",
+        "predicadora",
+        "tessa_ballenar",
+        "vec_bal_otil"
+      ],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_mercado_ballenar"
+    },
+    "bal_consejo": {
+      "id": "bal_consejo",
+      "nombre": "Casa del consejo",
+      "conexiones": {
+        "sur": "bal_registro"
+      },
+      "npcs": [
+        "vec_bal_falen",
+        "vec_bal_selda"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_puerto_ballenar"
+    },
+    "playa_ballenar": {
+      "id": "playa_ballenar",
+      "nombre": "Playa de Ballenar",
+      "conexiones": {
+        "oeste": "mercado_ballenar",
+        "norte": "bal_camino",
+        "este": "bal_senales"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": true,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_playa_ballenar"
+    },
+    "bal_senales": {
+      "id": "bal_senales",
+      "nombre": "Puesto de señales",
+      "conexiones": {
+        "oeste": "playa_ballenar"
+      },
+      "npcs": [
+        "vec_bal_nuban",
+        "vico_ballenar"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "BAL"
+      ],
+      "bg": "bg_playa_ballenar"
+    },
+    "rov_tejidos": {
+      "id": "rov_tejidos",
+      "nombre": "Tienda de tejidos",
+      "conexiones": {
+        "oeste": "rov_reunion",
+        "sur": "rov_herreria"
+      },
+      "npcs": [
+        "rema_rovena",
+        "vec_rov_vena"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "rov_reunion": {
+      "id": "rov_reunion",
+      "nombre": "Salón de la reunión",
+      "conexiones": {
+        "sur": "rov_registro",
+        "este": "rov_tejidos",
+        "oeste": "rov_salida_trasera"
+      },
+      "npcs": [
+        "vec_rov_fedir",
+        "vec_rov_orla"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": "secta_disfraz",
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "rov_salida_trasera": {
+      "id": "rov_salida_trasera",
+      "nombre": "Calle trasera",
+      "conexiones": {
+        "este": "rov_reunion",
+        "sur": "rov_templo_tierra"
+      },
+      "npcs": [
+        "vec_rov_orbel",
+        "vec_rov_taris"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "rov_casa_wren": {
+      "id": "rov_casa_wren",
+      "nombre": "Casa de Wren y Ralf",
+      "conexiones": {
+        "sur": "rov_posada",
+        "este": "rov_templo_tierra"
+      },
+      "npcs": [
+        "ralf",
+        "vec_rov_dava",
+        "vec_rov_ilan"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "rov_pasarela": {
+      "id": "rov_pasarela",
+      "nombre": "Pasarela de almacenes",
+      "conexiones": {
+        "norte": "rov_camino"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": true,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ROV"
+      ],
+      "bg": "bg_caleta_rovena"
+    },
+    "wyn_casa_orin": {
+      "id": "wyn_casa_orin",
+      "nombre": "Casa de Orin y Marek",
+      "conexiones": {
+        "sur": "wyn_posada",
+        "este": "wyn_templo"
+      },
+      "npcs": [
+        "marek",
+        "orin",
+        "vec_wyn_mera",
+        "vec_wyn_sorel"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "WYN"
+      ],
+      "bg": "bg_bahia_wyndmere"
+    },
+    "wyn_rompeolas": {
+      "id": "wyn_rompeolas",
+      "nombre": "Rompeolas",
+      "conexiones": {
+        "sur": "wyn_camino",
+        "norte": "wyn_base_entrada"
+      },
+      "npcs": [
+        "vec_wyn_nurel",
+        "vec_wyn_tala"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "WYN"
+      ],
+      "bg": "bg_bahia_wyndmere"
+    },
+    "wyn_base_entrada": {
+      "id": "wyn_base_entrada",
+      "nombre": "Entrada de la base",
+      "conexiones": {
+        "norte": "wyn_base_depositos",
+        "sur": "wyn_rompeolas"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": "mapa_base_secta",
+      "etapa": "Continuación",
+      "lugares": [
+        "BASE"
+      ],
+      "bg": "bg_templo_ballenar"
+    },
+    "wyn_base_depositos": {
+      "id": "wyn_base_depositos",
+      "nombre": "Depósitos de la secta",
+      "conexiones": {
+        "sur": "wyn_base_entrada",
+        "norte": "wyn_base_celdas"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": "mapa_base_secta",
+      "etapa": "Continuación",
+      "lugares": [
+        "BASE"
+      ],
+      "bg": "bg_templo_ballenar"
+    },
+    "wyn_base_celdas": {
+      "id": "wyn_base_celdas",
+      "nombre": "Celdas de la base",
+      "conexiones": {
+        "sur": "wyn_base_depositos",
+        "norte": "wyn_base_laboratorio"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": "mapa_base_secta",
+      "etapa": "Continuación",
+      "lugares": [
+        "BASE"
+      ],
+      "bg": "bg_templo_ballenar"
+    },
+    "wyn_base_laboratorio": {
+      "id": "wyn_base_laboratorio",
+      "nombre": "Cámara de Morwena",
+      "conexiones": {
+        "sur": "wyn_base_celdas"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": "mapa_base_secta",
+      "etapa": "Continuación",
+      "lugares": [
+        "BASE"
+      ],
+      "bg": "bg_templo_ballenar"
+    },
+    "lum_casa_elyra": {
+      "id": "lum_casa_elyra",
+      "nombre": "Casa de Elyra",
+      "conexiones": {
+        "sur": "lum_posada",
+        "este": "lum_templo"
+      },
+      "npcs": [
+        "vec_lum_lerisna",
+        "vec_lum_oden"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "LUM"
+      ],
+      "bg": "bg_lumenia"
+    },
+    "lum_cementerio": {
+      "id": "lum_cementerio",
+      "nombre": "Cementerio de Lumensia",
+      "conexiones": {
+        "sur": "lum_archivo",
+        "oeste": "lum_jardin"
+      },
+      "npcs": [
+        "vec_lum_iriael",
+        "vec_lum_taren"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "LUM"
+      ],
+      "bg": "bg_lumenia"
+    },
+    "lum_jardin": {
+      "id": "lum_jardin",
+      "nombre": "Jardín de los patios",
+      "conexiones": {
+        "este": "lum_cementerio",
+        "sur": "lum_templo"
+      },
+      "npcs": [
+        "eiran_lumensia",
+        "vec_lum_sela"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "LUM"
+      ],
+      "bg": "bg_lumenia"
+    },
+    "slv_alindras": {
+      "id": "slv_alindras",
+      "nombre": "Sala de Alindras",
+      "conexiones": {
+        "sur": "slv_taller"
+      },
+      "npcs": [
+        "alindras",
+        "vec_slv_laeris",
+        "vec_slv_nurelien"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "SLV"
+      ],
+      "bg": "bg_slevferia"
+    },
+    "slv_canal": {
+      "id": "slv_canal",
+      "nombre": "Canal de los artesanos",
+      "conexiones": {
+        "oeste": "slv_taller",
+        "sur": "slv_camino"
+      },
+      "npcs": [
+        "vec_slv_aerel",
+        "vec_slv_fenel"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "SLV"
+      ],
+      "bg": "bg_slevferia"
+    },
+    "ext_palacio_patio": {
+      "id": "ext_palacio_patio",
+      "nombre": "Patio del palacio",
+      "conexiones": {
+        "sur": "ext_registro",
+        "norte": "ext_guardia"
+      },
+      "npcs": [
+        "vec_ext_ilven",
+        "vec_ext_kalen"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "EXT"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_guardia": {
+      "id": "ext_guardia",
+      "nombre": "Puesto de guardia",
+      "conexiones": {
+        "sur": "ext_palacio_patio",
+        "norte": "ext_corredor",
+        "este": "ext_calabozo"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": "palacio_acceso",
+      "etapa": "Continuación",
+      "lugares": [
+        "PALACIO"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_corredor": {
+      "id": "ext_corredor",
+      "nombre": "Corredor del palacio",
+      "conexiones": {
+        "sur": "ext_guardia",
+        "oeste": "ext_laboratorio",
+        "norte": "ext_salon_rey",
+        "este": "ext_pasaje"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": "palacio_guardia_resuelta",
+      "etapa": "Continuación",
+      "lugares": [
+        "PALACIO"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_laboratorio": {
+      "id": "ext_laboratorio",
+      "nombre": "Laboratorio de Destigio",
+      "conexiones": {
+        "este": "ext_corredor"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": "palacio_guardia_resuelta",
+      "etapa": "Continuación",
+      "lugares": [
+        "PALACIO"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_salon_rey": {
+      "id": "ext_salon_rey",
+      "nombre": "Salón del rey",
+      "conexiones": {
+        "sur": "ext_corredor",
+        "oeste": "ext_cloacas"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": "destigio_registros",
+      "etapa": "Continuación",
+      "lugares": [
+        "PALACIO"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_calabozo": {
+      "id": "ext_calabozo",
+      "nombre": "Calabozo",
+      "conexiones": {
+        "oeste": "ext_guardia",
+        "norte": "ext_pasaje"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": "palacio_acceso",
+      "etapa": "Continuación",
+      "lugares": [
+        "PALACIO"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_pasaje": {
+      "id": "ext_pasaje",
+      "nombre": "Pasaje de servicio",
+      "conexiones": {
+        "sur": "ext_calabozo",
+        "oeste": "ext_corredor"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": "palacio_guardia_resuelta",
+      "etapa": "Continuación",
+      "lugares": [
+        "PALACIO"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_cloacas": {
+      "id": "ext_cloacas",
+      "nombre": "Cloacas",
+      "conexiones": {
+        "este": "ext_salon_rey",
+        "oeste": "ext_salida_cloacas"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": "rey_derrotado",
+      "etapa": "Continuación",
+      "lugares": [
+        "PALACIO"
+      ],
+      "bg": "bg_extenia"
+    },
+    "ext_salida_cloacas": {
+      "id": "ext_salida_cloacas",
+      "nombre": "Salida al embarcadero",
+      "conexiones": {
+        "este": "ext_cloacas"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": "rey_derrotado",
+      "etapa": "Continuación",
+      "lugares": [
+        "PALACIO"
+      ],
+      "bg": "bg_extenia"
+    },
+    "qaz_hangar": {
+      "id": "qaz_hangar",
+      "nombre": "Hangar y escuela de vuelo",
+      "conexiones": {
+        "sur": "qaz_oficina"
+      },
+      "npcs": [
+        "ree",
+        "vec_qaz_nuru",
+        "vec_qaz_tayo"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_quazelia"
+    },
+    "qaz_costa": {
+      "id": "qaz_costa",
+      "nombre": "Costa del naufragio",
+      "conexiones": {
+        "norte": "qaz_camino"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": true,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_playa_ballenar"
+    },
+    "qaz_puesto": {
+      "id": "qaz_puesto",
+      "nombre": "Puesto de acogida",
+      "conexiones": {
+        "sur": "qaz_camino",
+        "oeste": "qaz_taller",
+        "este": "qaz_boveda3"
+      },
+      "npcs": [
+        "vec_qaz_kena",
+        "vec_qaz_sani"
+      ],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_quazelia"
+    },
+    "qaz_boveda3": {
+      "id": "qaz_boveda3",
+      "nombre": "Bóveda 3",
+      "conexiones": {
+        "oeste": "qaz_puesto"
+      },
+      "npcs": [
+        "vec_qaz_oba",
+        "vec_qaz_yemi"
+      ],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "QAZ"
+      ],
+      "bg": "bg_quazelia_bunker_entrada"
+    },
+    "entrada_aldenbrock": {
+      "id": "entrada_aldenbrock",
+      "nombre": "Puente reparado · Aldenbrock",
+      "conexiones": {
+        "sur": "ald_bosque_regreso"
+      },
+      "npcs": [],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_puente_troll"
+    },
+    "ald_bosque_regreso": {
+      "id": "ald_bosque_regreso",
+      "nombre": "Bosque gris · Regreso",
+      "conexiones": {
+        "norte": "entrada_aldenbrock",
+        "sur": "ald_claro_regreso"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_bosque_gris"
+    },
+    "ald_claro_regreso": {
+      "id": "ald_claro_regreso",
+      "nombre": "Claro de entrenamiento abandonado",
+      "conexiones": {
+        "norte": "ald_bosque_regreso",
+        "sur": "plaza_aldenbrock",
+        "oeste": "escuela_aldenbrock",
+        "este": "casa_dorian_regreso"
+      },
+      "npcs": [],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_claro_entrenamiento"
+    },
+    "plaza_aldenbrock": {
+      "id": "plaza_aldenbrock",
+      "nombre": "Plaza de Aldenbrock",
+      "conexiones": {
+        "norte": "ald_claro_regreso",
+        "oeste": "ald_iglesia",
+        "este": "forja_aldenbrock"
+      },
+      "npcs": [
+        "greta"
+      ],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_plaza_aldenbrock"
+    },
+    "calle_oeste_aldenbrock": {
+      "id": "calle_oeste_aldenbrock",
+      "nombre": "Patio tras el templo",
+      "conexiones": {
+        "norte": "ald_iglesia"
+      },
+      "npcs": [],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_plaza_aldenbrock"
+    },
+    "forja_aldenbrock": {
+      "id": "forja_aldenbrock",
+      "nombre": "Forja de Bram",
+      "conexiones": {
+        "oeste": "plaza_aldenbrock",
+        "este": "ald_habitacion_kael",
+        "sur": "sotano_bram"
+      },
+      "npcs": [],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_forja_interior"
+    },
+    "ald_habitacion_kael": {
+      "id": "ald_habitacion_kael",
+      "nombre": "Habitación de Kael",
+      "conexiones": {
+        "oeste": "forja_aldenbrock",
+        "este": "ald_camino_caballeros"
+      },
+      "npcs": [],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_habitacion_kael"
+    },
+    "casa_mira_regreso": {
+      "id": "casa_mira_regreso",
+      "nombre": "Casa de Mira y Miranda",
+      "conexiones": {
+        "este": "escuela_aldenbrock"
+      },
+      "npcs": [
+        "miranda"
+      ],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_casa_mira"
+    },
+    "casa_dorian_regreso": {
+      "id": "casa_dorian_regreso",
+      "nombre": "Casa de Dorian",
+      "conexiones": {
+        "oeste": "ald_claro_regreso",
+        "este": "ald_huerto_regreso"
+      },
+      "npcs": [
+        "nadia",
+        "tomas"
+      ],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_casa_dorian"
+    },
+    "ald_huerto_regreso": {
+      "id": "ald_huerto_regreso",
+      "nombre": "Huerto entre malezas",
+      "conexiones": {
+        "oeste": "casa_dorian_regreso"
+      },
+      "npcs": [],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_huerto_plantacion"
+    },
+    "escuela_aldenbrock": {
+      "id": "escuela_aldenbrock",
+      "nombre": "Escuela abandonada",
+      "conexiones": {
+        "este": "ald_claro_regreso",
+        "oeste": "casa_mira_regreso",
+        "sur": "ald_iglesia"
+      },
+      "npcs": [],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_escuela_interior"
+    },
+    "boticaria_aldenbrock": {
+      "id": "boticaria_aldenbrock",
+      "nombre": "Boticaria de Miranda",
+      "conexiones": {
+        "este": "ald_iglesia"
+      },
+      "npcs": [],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_boticaria_interior"
+    },
+    "sotano_bram": {
+      "id": "sotano_bram",
+      "nombre": "Sótano de Bram",
+      "conexiones": {
+        "norte": "forja_aldenbrock"
+      },
+      "npcs": [],
+      "nota": "",
+      "salvaje": false,
+      "requiere": "bram_sotano_completado",
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_sotano_bram"
+    },
+    "ald_iglesia": {
+      "id": "ald_iglesia",
+      "nombre": "Iglesia de Aldenbrock",
+      "conexiones": {
+        "norte": "escuela_aldenbrock",
+        "este": "plaza_aldenbrock",
+        "oeste": "boticaria_aldenbrock",
+        "sur": "calle_oeste_aldenbrock"
+      },
+      "npcs": [
+        "elric"
+      ],
+      "nota": "",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_templo"
+    },
+    "ald_camino_caballeros": {
+      "id": "ald_camino_caballeros",
+      "nombre": "Sendero de los caballeros",
+      "conexiones": {
+        "oeste": "ald_habitacion_kael",
+        "sur": "ald_tumba_diara"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_bosque_gris"
+    },
+    "ald_tumba_diara": {
+      "id": "ald_tumba_diara",
+      "nombre": "Tumba de Diara",
+      "conexiones": {
+        "norte": "ald_camino_caballeros"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "ALD_REGRESO"
+      ],
+      "bg": "bg_bosque_gris"
+    },
+    "barco_proa": {
+      "id": "barco_proa",
+      "nombre": "Proa",
+      "conexiones": {
+        "sur": "barco_camarotes",
+        "este": "barco_cubierta"
+      },
+      "npcs": [],
+      "nota": "",
+      "salvaje": false,
+      "requiere": "barco_operativo",
+      "etapa": "Continuación",
+      "lugares": [
+        "BARCO"
+      ],
+      "bg": "bg_barco_proa"
+    },
+    "barco_camarotes": {
+      "id": "barco_camarotes",
+      "nombre": "Camarotes",
+      "conexiones": {
+        "norte": "barco_proa"
+      },
+      "npcs": [],
+      "nota": "",
+      "salvaje": false,
+      "requiere": "barco_operativo",
+      "etapa": "Continuación",
+      "lugares": [
+        "BARCO"
+      ],
+      "bg": "bg_barco_camarotes"
+    },
+    "barco_cubierta": {
+      "id": "barco_cubierta",
+      "nombre": "Cubierta",
+      "conexiones": {
+        "oeste": "barco_proa"
+      },
+      "npcs": [],
+      "nota": "",
+      "salvaje": false,
+      "requiere": "barco_operativo",
+      "etapa": "Continuación",
+      "lugares": [
+        "BARCO"
+      ],
+      "bg": "bg_barco_combate"
+    },
+    "fin_llegada": {
+      "id": "fin_llegada",
+      "nombre": "Claro de la expedición",
+      "conexiones": {
+        "este": "fin_ruinas"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "FINAL"
+      ],
+      "bg": "bg_continente_olvidado"
+    },
+    "fin_ruinas": {
+      "id": "fin_ruinas",
+      "nombre": "Borde arrasado",
+      "conexiones": {
+        "oeste": "fin_llegada",
+        "este": "fin_grieta"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": true,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "FINAL"
+      ],
+      "bg": "bg_continente_olvidado"
+    },
+    "fin_grieta": {
+      "id": "fin_grieta",
+      "nombre": "Cauce seco",
+      "conexiones": {
+        "oeste": "fin_ruinas",
+        "este": "fin_laboratorio"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": true,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "FINAL"
+      ],
+      "bg": "bg_continente_olvidado"
+    },
+    "fin_laboratorio": {
+      "id": "fin_laboratorio",
+      "nombre": "Entrada al laboratorio",
+      "conexiones": {
+        "oeste": "fin_grieta",
+        "este": "fin_contenedor"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "FINAL"
+      ],
+      "bg": "bg_continente_olvidado"
+    },
+    "fin_contenedor": {
+      "id": "fin_contenedor",
+      "nombre": "Sala del contenedor",
+      "conexiones": {
+        "oeste": "fin_laboratorio"
+      },
+      "npcs": [],
+      "nota": "El fondo está compartido con otros lugares; la continuación aún necesita arte propio.",
+      "salvaje": false,
+      "requiere": null,
+      "etapa": "Continuación",
+      "lugares": [
+        "FINAL"
+      ],
+      "bg": "bg_continente_olvidado"
+    }
+  }
+}

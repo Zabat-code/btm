@@ -1,0 +1,17 @@
+# Aislados con nivel controlado: no afirman que todos esos reclutas se obtengan a ese nivel.
+init 1001 python:
+    import os as cq_cal_os
+    if cq_cal_os.environ.get('CQ_CALIBRATION')=='1':config.label_overrides['start']='cq_cal_inicio'
+    def cq_cal_base(base,level,don,seed):
+        cq_reset(base,don,seed);store.nivel=level
+        for lv in range(5,level+1):
+            attr=STAT_ATTRS[('fue','vit','def','sab')[lv%4]]
+            setattr(store,attr,getattr(store,attr)+1)
+        for pid in CQ_ROSTER:agregar_companero(pid)
+        store.flags.update(dorian_recuperado=True,dorian_perdido=False,theron_desbloqueado=True,wren_reclutada=True,sable_reclutada=True,elyra_reclutada=True,gorrak_victorias=2)
+        store.afinidad.update(mira=5,dorian=5,theron=5,wren=0,elyra=5,sable=15)
+        store.arc_stage['theron']=3;store.arc_stage['sable']=1
+        if puede_aprender_combo_freemium('sable'):store.tecnicas_desbloqueadas.append('kael_sable_escuela')
+        store.tonico_nessa_estado='completada';store.tonico_nessa_ents=20
+        cq_team(CQ_ROSTER);store.caidos.clear();restaurar_grupo()
+        return cq_snapshot()

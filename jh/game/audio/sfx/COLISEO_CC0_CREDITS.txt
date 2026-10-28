@@ -1,0 +1,10 @@
+Coliseum audience effects — CC0-1.0
+Author: HowardV, Freesound (17 February 2015).
+Sources inspected in the user's personal Brave browser on 27 October 2026:
+- small crowd cheering: https://freesound.org/people/HowardV/sounds/264377/
+- crowd booing: https://freesound.org/people/HowardV/sounds/264378/
+Both author pages explicitly identify the recording as Creative Commons 0.
+Inputs: the publicly accessible OGG previews published by Freesound, not the original WAV files. No login, cookies or credentials were downloaded.
+Edits: select a 3.6-second excerpt starting at 1 second, reduce gain to 70%, fade in 0.12 seconds and fade out the final 0.7 seconds, encode OGG Vorbis quality 4.
+License: https://creativecommons.org/publicdomain/zero/1.0/
+No endorsement by the author is implied.

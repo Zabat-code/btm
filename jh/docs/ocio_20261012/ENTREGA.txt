@@ -1,0 +1,38 @@
+OCIO · APUESTAS Y TEATRO · 12 OCTUBRE 2026
+
+Aplicado únicamente a JH. No se reconstruyeron demos ni se sustituyeron archivos de imagen o audio.
+
+ACCESO
+Casa de apuestas de Puerto Ballenar: acción Jugar en el Mercado o tema Quiero jugar al hablar con el dueño. Sus temas de Ysolda y despedida se conservan.
+Teatro de Extenia: al norte de la herrería, coordenada libre (4,1) del mapa de campaña. Conserva el identificador del borrador nuevo_cont_principal_4. Flecha norte/ sur y acción Entrar. No se desplazan los otros servicios.
+
+CUATRO JUEGOS
+Importe elegido mediante texto o botones 1/5/20/100/todo; cualquier entero de 1 al oro disponible. Probabilidades y cobro total visibles. La apuesta se cobra al iniciar una mano; cancelar antes no cuesta nada. Retirarse de una mano comprometida la pierde. Una mano pendiente se conserva al guardar/cargar y no se redibuja ni se cobra dos veces.
+1. Cara/cruz: 50%, cobro x2.
+2. Dos dados: Bajo 2–6 o Alto 8–12, 15/36, cobro x2; Siete 6/36, cobro x5. Siete pierde las elecciones Bajo/Alto.
+3. Cubiletes: tres vasos, bola uniforme; Percepción puede descartar un vaso realmente vacío, nunca revela el ganador. Sin pista 1/3; con pista 1/2; cobro x2. Probabilidad de pista 10%+2% por Percepción, máximo 90%.
+4. Mayor/menor: primera carta 2..8, siguiente 1..9 excluyendo la primera. Probabilidades y pago exacto según riesgo antes de elegir; retorno teórico 90% antes de redondear. El cobro incluye la apuesta, no es beneficio adicional.
+Contador de partidas y saldo neto del casino. No hay premios de objetos ni experiencia.
+
+CUATRO ACTIVIDADES DEL TEATRO
+Música: selección de 46 piezas sin aliases duplicados, incluidas las 14 V3 y los temas anteriores; repetir opcional. Terminar devuelve la música regional; guardar/cargar mantiene la selección.
+Payaso: ocho chistes originales de fantasía, introducción y cierre; vuelve al programa.
+Audición: Kael solo, armas de utilería, contra dragón de cartón, fantasma de sábana y vampiro de utilería. Ensayo independiente de nivel/equipo/dificultad reales: 100 PV ficticios, sin magia/combos/objetos; Atacar, Defender o Parar. Dragón anuncia un golpe fuerte, fantasma tropieza con su sábana, vampiro golpea. Si el próximo impacto dejaría 20 PV o menos, el director cancela antes de aplicarlo. También se puede retirar. Se restauran recursos, estados, caídos y bestiario, sin oro/objetos/XP/afinidad ni consumo de turnos de combos reales. Victoria añade una anotación única de audición aprobada; cancelación permite reintentar.
+Mira: poema original y respuesta de Kael, disponible si Mira está viva, disponible y en el grupo activo. Diario una vez; se puede volver a escuchar.
+Todas las actividades regresan al programa; Salir devuelve a la herrería. El reparto se limpia al volver al menú.
+
+ARTE PROVISIONAL
+Se utiliza el BG existente del teatro y sprites existentes con filtros de escena para los tres actores. El director y el payaso tienen voz escrita, sin sprites propios nuevos. Las armas son falsas en las reglas y el guion; el dibujo reutilizado de Kael conserva su espada visual anterior. No presentar estos recursos como disfraces definitivos de cartón/sábana/vampiro. El arte específico puede ajustarse después del playtest.
+
+VERIFICACIÓN
+Reglas puras: importes inválidos, 36 resultados de dados, 112 elecciones/resultados de cartas, 10.000 rondas de cubiletes, idempotencia. Resultado en qa/reglas.json.
+Ren’Py 8.5.3 en copia aislada de prioridad baja: cargo/cobro único, cancelar, menús completos, dueño→juegos→temas→despedida; herrería→programa→música→salir; apuestas, música y audición guardar/cargar; ocho chistes y poema completos; audición ganada, cancelada, defensa y retirada; sin cambios en recursos/inventario/oro/nivel/XP/afinidad/grupo/bestiario/combates ganados; daño normal de un combate ajeno conserva su comportamiento. Resultado en qa/RESULTADOS.json, ejecución terminada código 0. Lint sin errores, qa/lint.txt.
+Se inspeccionaron capturas de apuesta, cartas, sala musical y audición. Se conserva evidencia de dos fallos anteriores de prueba: ajuste de balance del ensayo y argumento faltante del fixture, ambos resueltos; no son fallos pendientes de esta entrega.
+No equivale a un playtest completo de toda la campaña ni a pruebas en Android.
+
+ARCHIVOS
+Nuevo game/77_ocio_teatro_casino.rpy y game/python-packages/ocio_juegos.py.
+Dos conexiones mínimas en game/09_combate.rpy: menú exclusivo y cierre exclusivo del ensayo. Un tema añadido al dueño en game/69_arcos_voces_autor.rpy. Comparación con respaldo confirma que no se tocaron otras partes de esos scripts.
+Respaldo de los dos scripts anteriores en antes/game, hashes en RESPALDO.json.
+Herramientas y fixture sólo en tools/ocio_20261012; la copia QA no se añade al juego.
+Reiniciar JH y cargar la partida para ver los cambios. No se interrumpió el juego abierto del usuario.

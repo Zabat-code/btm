@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Braviestale · Fondos y personajes provisionales</title><link rel="stylesheet" href="visor.css">
+</head><body>
+<header><p class="eyebrow">Braviestale · JH · desarrollo por capas</p><h1>Primero la historia, después el arte</h1>
+<p>Marcadores con nombre para revisar lugares y reparto. El recorrido conserva los nodos actuales. Los horarios, muertes y decisiones se prueban en JH.</p>
+<nav aria-label="Visores de Braviestale"><a href="../">Mapas y fondos</a><a href="../enemigos/">Enemigos</a><a href="../npc/">Personajes y NPC</a><a href="../combate/">Kael y Sable</a><a href="./" aria-current="page">Provisionales</a></nav>
+</header>
+<main>
+<aside><h2>Recorrer lugares</h2><label>Mapa<select id="mapa"></select></label><label>Buscar lugar<input id="buscar" type="search" placeholder="Forja, cueva, laboratorio…"></label>
+<div id="nodos" aria-label="Nodos del mapa"></div></aside>
+<section class="scene-panel"><p class="eyebrow" id="region"></p><h2 id="titulo"></h2>
+<div class="scene" id="escena"><img id="fondo" alt=""><div id="reparto"></div></div>
+<p id="nota"></p><p id="condicion"></p><nav id="accesos" aria-label="Accesos del lugar"></nav>
+<h3>Personajes declarados en este lugar</h3><p id="nombres"></p>
+<label class="add-person">Probar otro personaje en la escena<select id="personaje"><option value="">Elige un personaje…</option></select></label>
+<div class="actions"><button id="limpiar" type="button">Restablecer reparto</button><button id="morwena" type="button">Ver a Morwena</button></div>
+<p class="hint">Para probar la partida: F10 → Fondos y personajes provisionales → Activar en la partida. Las fichas de nombres, colores y notas están en <code>game/tools/placeholders/fichas.json</code>.</p>
+</section>
+</main><footer id="resumen"></footer>
+<script src="datos.js"></script><script src="visor.js"></script></body></html>

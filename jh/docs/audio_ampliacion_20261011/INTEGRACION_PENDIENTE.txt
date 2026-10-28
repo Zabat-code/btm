@@ -1,0 +1,48 @@
+Audio ampliado · ruta de integración propuesta, 11 octubre 2026.
+
+Estas canciones y efectos no se registran ni activan en esta entrega. El
+reproductor permite escuchar y ajustar el carácter. Única corrección activa:
+audio_magic ahora traduce los seis elementos españoles a las claves de SFX
+inglesas que ya existían. Respaldo y prueba aislada en esta carpeta.
+
+MÚSICA
+Ballenar -> ballenar_port; Rovena -> rovena_tide; Wyndmere -> wyndmere_bay.
+Lumensia -> lumensia_wind; Slevferia -> slevferia_veil.
+Extenia -> extenia_frontier; Quazelia -> quazelia_circuits.
+Barco -> sea_voyage; avión -> flight_horizon.
+Galerías -> cavern_depths; infiltración secta -> secta_whispers.
+Continente Olvidado -> forgotten_city.
+Dragón de la Falla, ID dragon_falla -> battle_dragon solo al iniciar combate.
+Destigio final/Lucifer, perfiles destigio_final/lucifer_campana -> battle_miasma.
+No activar la música final en el asalto de Ciudadela ni anunciar un jefe dormido.
+
+Mantener prioridades: puente/silencio de guion -> batalla -> escena específica
+-> tema del interlocutor -> nodo. Conversaciones cotidianas con música muy baja
+o solo ambiente; no reemplazar temas personales ni poner marcha en todos los
+interiores. Barco/avión pueden usar solo ambiente durante descanso.
+Karmilla conserva exclusivamente lluvia suave y gotera cada 90 segundos, sin
+trueno ni música nueva. No modificar esta decisión al asignar cavern_air.
+
+EFECTOS
+Separar arco, mano limpia, impacto pétreo, hielo, rayo y curación acuática.
+Identificar hielo/rayo por habilidad real; el Don de Agua no implica hielo en
+todas sus magias ni toda Luz ofensiva debe sonar como electricidad.
+Buff/debuff: sonido una vez al entrar, no en cada tick ni al actualizar la UI.
+Combos: preparación y resolución en el conjunto, sin repetir por cada aliado.
+Reanimador: carga y descarga solo al usar una batería con aparato disponible;
+estimulante: sonido de jeringa. No sonar ni gastar tiempo al cancelar/rechazar.
+Criaturas: alternar/espaciar rugidos/avisos; bajar mezcla bajo diálogos.
+Puente: quiebre y caída puntuales conservando el silencio posterior.
+
+MEZCLA Y LÍMITES
+Música OGG Vorbis estéreo 44,1 kHz, -20 LUFS aproximadamente, techo -3 dBTP.
+Ambientes OGG estéreo 44,1 kHz, -30 LUFS. SFX WAV PCM16, pico -9 dBFS.
+No redistribuir el banco SF2: solo OGG renderizados y sus créditos.
+Métricas y MIDI verificados; timbre, repetición perceptual y mezcla de voces
+pendientes de escucha del autor y prueba RenPy en contexto. Los SFX son
+prototipos sintetizados, no grabaciones realistas certificadas.
+
+CONCURRENCIA
+Otros agentes modifican el juego. No restaurar ni sobrescribir sus cambios.
+El selector audio_magic fue el único bloque de código existente editado aquí.
+No se tocó 09_combate.rpy, el guion de viajes, mapas, personajes ni demos.

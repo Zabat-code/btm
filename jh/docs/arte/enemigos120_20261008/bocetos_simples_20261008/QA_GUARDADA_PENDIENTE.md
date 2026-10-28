@@ -1,0 +1,1 @@
+La prueba aislada validó los 32 PNG, nueve aliases, entradas ocultas, regiones posteriores sin cambiar y 49 enemigos activos. La comprobación de carga de la guardada anterior no terminó; se cerró la copia aislada al cambiar de tarea. Guardada conservada por SHA-256. Fixture de mapas restaurado. No afirmar que esta carga antigua ya pasó.

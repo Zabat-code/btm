@@ -1,0 +1,42 @@
+[
+  {
+    "archivo": "game/60_bosque_costa_mina.rpy",
+    "sha256": "ff67b45dba027138f42f6916ebc4bef0271fe01cac685ecde0b4ab58e36c3af4",
+    "bytes": 6557
+  },
+  {
+    "archivo": "game/images/bg/bg_costa_barranco-v1.png",
+    "sha256": "7ad266d24ad89d803fa4fc56205006d29464cd12d043924333c579f44555428c",
+    "bytes": 3024002
+  },
+  {
+    "archivo": "game/images/bg/bg_costa_cabana-v1.png",
+    "sha256": "d8c2c87b99a18509f607161f5e33c895293dafb20597d7cca33dfe4b234b242a",
+    "bytes": 3173098
+  },
+  {
+    "archivo": "game/images/bg/bg_costa_claro-v1.png",
+    "sha256": "56837eabf8c117430597c12700774ef773fa417948324f7027b3a23fe1d20738",
+    "bytes": 2878234
+  },
+  {
+    "archivo": "game/images/bg/bg_mina_entrada-v1.png",
+    "sha256": "0270d85e426f9ba08ab87888cf83bd176a8d095205baf5921bfdd2c7811d828c",
+    "bytes": 2869416
+  },
+  {
+    "archivo": "game/images/bg/bg_mina_refugio-v1.png",
+    "sha256": "e6105893caf7bc2bf9211d9077229e62d30331760f1b5775f3801102e7883638",
+    "bytes": 2837699
+  },
+  {
+    "archivo": "game/images/bg/bg_mina_tunel_1-v1.png",
+    "sha256": "abb187eeb20d076b2c9a1d3f087333a21ba4372c4b911d45eaa9a7b8536108c2",
+    "bytes": 2445915
+  },
+  {
+    "archivo": "game/images/bg/bg_mina_tunel_2-v1.png",
+    "sha256": "b0cdb281bba4b959908da8b29e664ac1663bae00a125d19dbc73d6809435e941",
+    "bytes": 2426493
+  }
+]

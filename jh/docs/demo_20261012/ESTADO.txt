@@ -1,0 +1,7 @@
+DEMO0.1.5 LISTA · Windows/Linux/APK/Web.
+
+Carpeta Para-subir: cuatro paquetes, instrucciones y SHA256.
+Fuente optimizada sin claves: ZIP en carpeta superior.
+Resultados y límites: RESULTADO_VERIFICACION.json.
+Corte: hospital después del asalto de Ciudadela.
+Originales conservados; no se ha publicado nada.

@@ -1,0 +1,13 @@
+INTERFAZ DE COMBATE POR DON · 12 OCTUBRE 2026
+
+Autorización: Gerardo pide «integralos» tras confirmar que las siete propuestas estaban separadas del combate activo.
+Integradas en JH: sin Don, Sombra, Fuego, Luz, Agua, Tierra y Aire. Derivadas de player_don en cada interacción, sin nuevo estado persistente ni conversión de guardadas. Se usa el dibujo vectorial del prototipo: marcos, filigranas, minerales, paletas, iconos de acciones y fuente DejaVu Serif con licencia.
+
+HUD real: cola CTB actual, fichas solo desde segundo encuentro, personajes y enemigos reales, recursos actuales, actor activo, mensajes/avisos. Menús reales de acción, magia, objetos, combos, doble encantamiento, objetivos enemigos/aliados y audición. Controles rápidos conservan acciones originales, guardado deshabilitado durante combate. Ritmo de animación situado en cabecera para no tapar mensajes. Seis fichas conocidas se distribuyen en dos filas; controles inferiores separados del menú rápido.
+No se cambian daño, magia, MP, turnos, formaciones de sprites, precios, IA, estado de muertos ni animaciones. El código jugable fuera de pantallas coincide con el respaldo inmediatamente anterior.
+
+Verificación nativa aislada: lint sin incidencias, siete temas, acciones reales de los seis botones, captura de submenús/mensajes largos/aliado caído, primer encuentro sin ficha, seis enemigos, iconos y su ocultación, guardar/cargar conserva Fuego, una batalla real con victoria asistida exclusivamente en fixture. No certifica balance ni ejecución en dispositivos Windows/Android/web. Evidencia: qa/RESULTADO.json y capturas. Originales del prototipo y respaldo antes/ conservados.
+
+Implementación: game/80_interfaz_combate_dones.rpy y pantallas de 09,15,28,59_combos_freemium,73_rituales,77_ocio y screens. Copia optimizada de demo recibe esos mismos cambios de presentación y la fuente. Paquetes nuevos aún en preparación: no se afirma que las demos distribuidas anteriores estén actualizadas.
+
+Consulta posterior del autor: examen/manual todavía no reflejan su propuesta del estimulante y máquina propia/Wren. Código actual batería revive con25% sin requisito de máquina; estimulante no implementado. Detectado y documentado como pendiente; esta entrega de interfaz no implementa esa mecánica.

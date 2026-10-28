@@ -1,0 +1,16 @@
+Corrección de tiendas · 13 octubre 2026
+
+JH actualizado; versiones públicas todavía NO actualizadas.
+Causa exacta del fallo web: Return(None) de Despedirse/Escape devuelve True en Ren’Py (renpy/common/00action_control.rpy, Return.__call__). tienda_miranda indexaba ese booleano como tupla. Ambas salidas ahora Return(False); el despachador acepta salidas booleanas antiguas y valida item/precio/cantidad antes de indexar o cobrar. Comprar_cantidad rechaza booleanos como cantidades.
+
+Controles −/cantidad/+/Máximo/Comprar con anchos fijos, incluido contenedor real de cantidad para evitar que el texto 10 agrande su columna. Comparación de capturas a 1/10 confirma coordenadas idénticas de los cuatro botones, POSICIONES_CONTROLES.json. Selector común de otras tiendas también fija su cantidad.
+
+Forja y boticaria aldea: panel inferior en la zona del diálogo, sin oscurecer/tapar rostros. Catálogos de armas/recetas en filas compactas con desplazamiento y Volver fijo. Comprar armas/Forjar una pieza son temas de Bram; temas de Bram/Miranda se presentan abajo dentro de conversación estándar. Salida del catálogo regresa a los temas. No cambios de precios/recetas/arte ni borrado de originales.
+
+Prueba nativa aislada: retorno booleano reproducido, rechazo de cantidades/precios inválidos sin cobrar, compra10/180 monedas, salida segura del label y render de ambos catálogos con sprites. Prueba del máximo usa acción SetDict sobre la pantalla real y capturas 1/10. No prueba de clic físico/navegador público del parche ni recorrido completo. Lint final sin errores. Respaldo de cuatro fuentes antes de cambios conservado junto al arnés.
+
+Pendiente para la publicación autorizada: el disco UUID1C02208A02206ACA no aparece en lsblk; la copia demo-v016 y worktree web son enlaces al disco ausente. No sustituir ese disco por USBG ni crear una falsa carpeta en su punto de montaje. Al reconectarlo, sincronizar estas cuatro fuentes conservando transformación PNG→WebP y filtro F10 de screens.rpy, recalcular manifiestos, recompilar/verificar cuatro plataformas y actualizar release/web. Publicado0.1.6 sigue con fallo hasta ese paso.
+
+Capturas de revisión: Desktop/Braviestale-Tiendas-revision-20261013.
+
+Actualización13octubre: el disco volvió a estar conectado. Regresión de menús restaurada; Bram/Miranda ahora temas en cuadrícula sin scroll, accesos antiguos del nodo forja eliminados. Copia nueva demo-v017 preparada; originales016 conservados. Aún sin paquetes017 publicados. Docs combate_recortes_20261013 y web_descarga_20261013.

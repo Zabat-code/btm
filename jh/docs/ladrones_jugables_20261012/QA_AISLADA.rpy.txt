@@ -1,0 +1,297 @@
+default qa_ld_preferencias = []
+default qa_ld_resultados = []
+default qa_ld_batallas = []
+default qa_ld_real = False
+default qa_ld_batalla_resultado = True
+default qa_ld_pulsos = 0
+default qa_ld_nodos = []
+default qa_ld_capturas = []
+init 999 python:
+    config.label_overrides["start"]="qa_ld_start"
+    config.label_overrides["_main_menu"]="qa_ld_start"
+    config.label_overrides["iniciar_batalla"]="qa_ld_batalla"
+    def qa_ld_error(error):
+        import os
+        from pathlib import Path
+        Path(config.basedir,"QA_ERROR.txt").write_text(str(error))
+        os._exit(1)
+    config.exception_handler=qa_ld_error
+    def qa_ld_tick():
+        from pathlib import Path
+        if renpy.get_screen("nodo_screen"):
+            if store.current_node=="ciudadela_plaza" and store.ladrones_historia["fase"]=="trato" and "plaza" not in store.qa_ld_capturas:
+                renpy.screenshot(str(Path(config.basedir,"qa-plaza-plan.png")))
+                store.qa_ld_capturas.append("plaza")
+            return renpy.end_interaction(store.qa_ld_nodos.pop(0) if store.qa_ld_nodos else ("salir",None))
+        if renpy.get_screen("campana_lista_opciones"):
+            opciones=renpy.get_screen("campana_lista_opciones").scope["opciones"]
+            elegido=next((i for preferido in store.qa_ld_preferencias for i in opciones if i[0]==preferido),opciones[0] if opciones else None)
+            return renpy.end_interaction(elegido[0] if elegido else None)
+        if renpy.get_screen("choice"):
+            items=renpy.get_screen("choice").scope["items"]
+            elegido=next((i for pref in store.qa_ld_preferencias for i in items if renpy.substitute(i.caption)==pref),items[0])
+            return renpy.run(elegido.action)
+        if renpy.get_screen("battle_menu"):
+            if store.qa_ld_real and "jefe" not in store.qa_ld_capturas:
+                renpy.screenshot(str(Path(config.basedir,"qa-jefe-real.png")))
+                store.qa_ld_capturas.append("jefe")
+            store.qa_ld_pulsos+=1
+            if store.qa_ld_pulsos>10:
+                for e in store.combate_actual.enemies:e.hp=1
+            return renpy.end_interaction("atacar")
+        if renpy.get_screen("battle_target"):
+            return renpy.end_interaction(next(e for e in store.combate_actual.enemies if e.vivo))
+        if renpy.get_screen("say") or renpy.get_screen("battle_hud") or renpy.get_screen("don_recibido"):
+            return renpy.end_interaction(True)
+    def qa_ld_reset(plan="elyra",tres=False):
+        store.ladrones_historia={"version":1,"fase":"cerrada","rehen":None,"salieron":[],"plan":None,"limite":None,"entrada":False,"base":False,"oleadas":0,"piratas":False,"encuentros_mar":0,"ultimo_viaje":-1,"ultimo_nodo":None,"aviso":None,"premios":[],"grupo_antes":[]}
+        store.caidos.clear();store.continuidad_personajes.clear()
+        for _pid in ("mira","dorian","elyra","theron","wren","sable"):
+            store.flags[_pid+"_reclutado"]=False
+            store.flags[_pid+"_reclutada"]=False
+        store.flags["dorian_en_formacion"]=False
+        store.flags["dorian_recuperado"]=True;store.flags["dorian_perdido"]=False
+        store.flags["dorian_formacion_ausente"]=False
+        store.flags["asalto_ciudadela_iniciado"]=False;store.flags["demo_destigio_resuelto"]=False
+        store.flags["companeros_capturados"]=[]
+        store.dia=10;store.dia_ciudadela=10;store.bloque="mañana";store.campana_etapa="previa"
+        store.fugitivo_estado="rescatado";store.current_node="costa_cabana"
+        store.asalto={};store.party_activa[:]=[plan,"mira" if plan!="mira" else "sable"]
+        store.party_reserva[:]=["wren"] if tres and plan!="wren" else ["sable"] if tres else []
+        for pid in store.party_activa+store.party_reserva:
+            store.flags[pid+"_reclutado"]=True
+            campana_recuperar(pid)
+        store.diario_misiones_secundarias.pop("ladrones_rehen",None)
+        store.diario_misiones_secundarias.pop("ladrones_secretos",None)
+        store.qa_ld_preferencias=["mira" if plan!="mira" else "sable",plan,"Enfrentar al rey · Jefe difícil"]
+        store.qa_ld_batallas=[];store.qa_ld_batalla_resultado=True
+
+screen qa_ld_auto():
+    zorder 500
+    timer .035 repeat True action Function(qa_ld_tick)
+    timer 180 action Quit(confirm=False)
+
+label qa_ld_batalla(lista_enemigos,bg="bg_combate_bosque",nonlethal=False,derrota_narrativa=None):
+    $ qa_ld_batallas.append([getattr(e,"ai_profile",None) for e in lista_enemigos])
+    if qa_ld_real:
+        call qa_ld_combate_real(lista_enemigos,bg,nonlethal,derrota_narrativa)
+        return _return
+    return qa_ld_batalla_resultado
+
+label qa_ld_start:
+    show screen qa_ld_auto
+    $ qa_ld_reset()
+    $ fugitivo_estado="sin_aceptar"
+    call ladrones_eventos
+    $ assert ladrones_historia["fase"]=="cerrada" and not ladrones_historia["rehen"]
+    $ qa_ld_resultados.append("Cabaña cerrada antes de completar Ren")
+    $ fugitivo_estado="rescatado"
+    $ ladrones_historia["ultimo_nodo"]=None
+    call ladrones_eventos
+    $ assert ladrones_historia["fase"]=="trato" and ld_rehen("mira")
+    $ assert not activar_companero("mira") and not agregar_companero("mira") and not npc_visible("mira") and not campana_disponible("mira")
+    python:
+        from pathlib import Path
+        import json
+        Path(config.basedir,"estado_rehen.json").write_text(json.dumps({"state":ladrones_historia,"active":list(party_activa),"reserve":list(party_reserva)},ensure_ascii=False))
+    $ assert "mira" not in party_activa+party_reserva
+    $ assert ld_reloj()==ladrones_historia["limite"]-9
+    $ qa_ld_resultados.append("Entrada automática, descanso, una franja y rehén excluido de party/NPC/reclutamiento")
+    $ current_node="ciudadela_plaza"
+    $ qa_ld_preferencias=["elyra","Seguir este plan"]
+    call ladrones_plan
+    $ current_node="biblioteca"
+    $ qa_ld_preferencias=["Llevar adelante el plan de rescate"]
+    call ladrones_monasterio
+    $ assert ladrones_historia["fase"]=="rescatado"
+    $ qa_ld_preferencias=["Salir con el grupo"]
+    call ladrones_intercambio
+    $ assert ladrones_historia["fase"]=="fuga" and not ladrones_historia["rehen"] and "mira" in party_activa+party_reserva
+    $ _qa_ld_oro=oro
+    call ladrones_intercambio
+    $ assert oro==_qa_ld_oro
+    python:
+        for i in range(3):ld_avanzar()
+    call ladrones_eventos
+    $ assert ladrones_historia["fase"]=="partieron" and ladrones_historia["piratas"]
+    call ladrones_revisar_casa
+    $ assert ladrones_historia["base"] and not flags.get("barco_operativo")
+    $ qa_ld_resultados.append("Elyra: rescate por diálogo, intercambio, huida, partida tras un día y casa sin barco")
+    $ qa_ld_reset("sable")
+    call ladrones_captura
+    $ current_node="ciudadela_plaza"
+    $ qa_ld_preferencias=["sable","Seguir este plan"]
+    call ladrones_plan
+    $ qa_ld_preferencias=["Llevar adelante el plan de rescate"]
+    call ladrones_monasterio
+    $ assert ladrones_historia["fase"]=="rescatado" and bloque=="mañana"
+    $ qa_ld_preferencias=["Enfrentar al rey · Jefe difícil"]
+    call ladrones_intercambio
+    $ assert ladrones_historia["base"] and len(qa_ld_batallas)==1
+    $ qa_ld_resultados.append("Sable: espera nocturna y jefe opcional tras intercambio")
+    $ qa_ld_reset("theron")
+    call ladrones_captura
+    $ current_node="ciudadela_plaza"
+    $ qa_ld_preferencias=["theron","Seguir este plan"]
+    call ladrones_plan
+    call ladrones_monasterio
+    $ assert ladrones_historia["fase"]=="rescatado"
+    $ qa_ld_resultados.append("Theron: humo y evacuación por diálogos, sin minijuego")
+    $ qa_ld_reset("wren")
+    call ladrones_captura
+    $ current_node="ciudadela_plaza"
+    $ qa_ld_preferencias=["wren","Seguir este plan"]
+    call ladrones_plan
+    call ladrones_directo
+    $ assert ladrones_historia["base"] and ladrones_historia["entrada"] and not ladrones_historia["rehen"] and len(qa_ld_batallas)==1
+    $ qa_ld_resultados.append("Wren: runa rota, liberación antes del jefe obligatorio")
+    $ qa_ld_reset("mira")
+    call ladrones_captura
+    $ current_node="ciudadela_plaza"
+    $ qa_ld_preferencias=["mira","Seguir este plan"]
+    call ladrones_plan
+    call ladrones_directo
+    $ assert ladrones_historia["base"] and ladrones_historia["entrada"] and len(qa_ld_batallas)==1
+    $ qa_ld_resultados.append("Mira: vigilancia nocturna y clave, liberación antes del jefe")
+    $ qa_ld_reset("dorian")
+    call ladrones_captura
+    $ current_node="ciudadela_plaza"
+    $ qa_ld_preferencias=["dorian","Seguir este plan"]
+    call ladrones_plan
+    $ qa_ld_batalla_resultado=False
+    call ladrones_directo
+    $ assert ladrones_historia["oleadas"]==0 and ld_pendiente()
+    $ qa_ld_batalla_resultado=True
+    $ qa_ld_batallas=[]
+    call ladrones_directo
+    $ assert ladrones_historia["oleadas"]==3 and len(qa_ld_batallas)==4 and all(len(a)==3 for a in qa_ld_batallas)
+    $ qa_ld_resultados.append("Dorian: retirada y reintento; tres batallas de tres más rey y dos imitadores")
+    $ qa_ld_reset("elyra",True)
+    $ qa_ld_preferencias=["wren"]
+    call ladrones_captura
+    $ assert len(ladrones_historia["salieron"])==2 and ladrones_historia["rehen"]=="wren"
+    $ current_node="ciudadela_plaza"
+    $ qa_ld_preferencias=["mira","Seguir este plan"]
+    call ladrones_plan
+    $ assert ladrones_historia["plan"]=="mira"
+    $ renpy.save("qa-ladrones")
+    $ renpy.pause(.05)
+    python:
+        from pathlib import Path
+        marker=Path(config.basedir,"qa-carga.txt")
+        if not marker.exists():
+            marker.write_text("cargar")
+            ladrones_historia["rehen"]=None
+            ladrones_historia["plan"]="sable"
+            renpy.load("qa-ladrones")
+    $ assert ladrones_historia["rehen"]=="wren" and ladrones_historia["plan"]=="mira" and not npc_visible("wren")
+    $ qa_ld_resultados.append("Tres acompañantes: uno retenido y dos fuera; guardar/cargar REAL conserva rehén y elección")
+    python:
+        for i in range(8):ld_avanzar()
+    call ladrones_eventos
+    $ assert ld_pendiente()
+    $ ld_avanzar()
+    call ladrones_eventos
+    $ assert ladrones_historia["fase"]=="partieron" and not ladrones_historia["rehen"]
+    $ qa_ld_resultados.append("Plazo: ocho franjas siguen abiertas, nueve liberan al rehén y activan piratas")
+    $ qa_ld_reset()
+    call ladrones_captura
+    $ dia_ciudadela=30
+    call ladrones_asalto
+    $ assert not ladrones_historia["rehen"] and "mira" in party_activa+party_reserva and ladrones_historia["piratas"]
+    $ qa_ld_resultados.append("Asalto libera antes de construir roster de rescates")
+    $ qa_ld_reset()
+    $ fugitivo_estado="sin_aceptar"
+    call ladrones_asalto
+    $ assert ladrones_historia["piratas"] and not ladrones_historia["base"]
+    $ barco_estado.update(estado="operativo",viajes=1)
+    $ qa_ld_preferencias=["Repeler el abordaje"]
+    call ladrones_piratas
+    $ assert ladrones_historia["encuentros_mar"]==1
+    call ladrones_piratas
+    $ assert ladrones_historia["encuentros_mar"]==1
+    $ barco_estado["viajes"]=2
+    call ladrones_piratas
+    $ barco_estado["viajes"]=3
+    call ladrones_piratas
+    $ assert ladrones_historia["encuentros_mar"]==3 and not ladrones_historia["piratas"]
+    $ qa_ld_resultados.append("Sin misión, piratas igualmente; tres apariciones, sin repetir en un mismo viaje")
+    $ ladrones_historia["base"]=True
+    $ flags["reunion_base_ladrones"]=False
+    call ladrones_reunion_epilogo
+    $ assert flags["reunion_base_ladrones"]
+    $ _qa_ld_diario=len(DIARIO_EVENTOS)
+    call ladrones_reunion_epilogo
+    $ assert len(DIARIO_EVENTOS)==_qa_ld_diario
+    $ qa_ld_resultados.append("Reunión en casa obtenida, una vez, sin resucitar a Ysolda/Gorrak")
+    $ qa_ld_reset("elyra")
+    $ current_node="costa_barranco"
+    $ qa_ld_preferencias=["mira","elyra","Seguir este plan","Llevar adelante el plan de rescate","Salir con el grupo"]
+    $ qa_ld_nodos=[("move","costa_cabana"),("move","costa_barranco"),("move","costa_claro"),("move","camino_exterior_ciudadela"),("move","puertas_ciudadela"),("move","avenida_principal"),("move","ciudadela_plaza"),("npc","ld_companero"),("move","muralla"),("move","biblioteca"),("npc","ld_sabio"),("move","muralla"),("move","ciudadela_plaza"),("move","avenida_principal"),("move","puertas_ciudadela"),("move","camino_exterior_ciudadela"),("move","costa_claro"),("move","costa_barranco"),("move","costa_cabana"),("npc","ld_vigia"),("salir",None)]
+    call ciudadela_loop
+    $ assert ladrones_historia["fase"]=="fuga" and not qa_ld_nodos and not ladrones_historia["rehen"]
+    $ qa_ld_resultados.append("RECORRIDO UI REAL: entrada automática, caminos normales, NPC en plaza/biblioteca/cabaña e intercambio")
+    $ qa_ld_reset("elyra")
+    $ flags["asalto_ciudadela_iniciado"]=True
+    $ fugitivo_estado="sin_aceptar"
+    call ladrones_eventos
+    $ assert ladrones_historia["fase"]=="partieron" and ladrones_historia["piratas"]
+    $ qa_ld_resultados.append("Guardada posterior al asalto sin visitar cabaña activa piratas y conserva otras misiones")
+    $ ladrones_historia.update(fase="jefe",nivel=12)
+    python:
+        # Mecánica real del buff y de la daga, sin abreviar sus funciones.
+        enemigos=ld_formacion_rey();rey=enemigos[0]
+        normal=ld_guarda_normal(ladrones_historia["nivel"])
+        assert all(perfil_enemigo_combate(i,type("QAVisual",(),{"enemies":enemigos})())[1:]==(190,340) for i in range(3))
+        for clon in enemigos[1:]:
+            assert clon.hp_max==normal.hp_max and clon.hp_max!=rey.hp_max
+            assert all(getattr(clon,k)==getattr(rey,k) for k in ("atk","df","agi","mag","mdef","nivel","mp","evasion_bonus"))
+        party_activa[:]=[]
+        b=preparar_batalla(enemigos,"bg_sotano_bram")
+        h=b.heroes[0];h.hp=10000000;h.hp_max=10000000
+        b.turno=rey
+        tick_estados(rey);ejecutar_ia_enemigo(rey);consumir_turno(rey,"atacar")
+        assert rey.estados["invisible"]==3 and rey.evasion_bonus==.15
+        for restante in (2,1,0):
+            tick_estados(rey);ejecutar_ia_enemigo(rey);consumir_turno(rey,"atacar")
+            assert rey.estados.get("invisible",0)==restante
+        conteo={"ninguno":0,"veneno":0,"sangrado":0}
+        for i in range(3000):
+            h.estados={};rey.ai_turn=1;ejecutar_ia_enemigo(rey)
+            estados=set(h.estados)&{"veneno","sangrado"}
+            assert len(estados)<=1
+            conteo[next(iter(estados)) if estados else "ninguno"]+=1
+        assert 1300<conteo["ninguno"]<1700 and 550<conteo["veneno"]<950 and 550<conteo["sangrado"]<950,conteo
+        clon=enemigos[1];clon.recibir_dano(clon.hp+1,h)
+        assert not clon.vivo and clon.img=="ladron_muelle1" and clon.ld_revelar and reaccion_activa(clon)
+        combate_actual=None
+        qa_ld_resultados.append("IA REAL: tres acciones de invisibilidad, stats iguales/PV normales, dos tiradas 50/25/25 y revelación de imitador")
+    $ nivel=20
+    $ fuerza=30
+    $ vitalidad=25
+    $ agilidad=20
+    $ party_activa[:]=[]
+    $ party_reserva[:]=[]
+    $ caidos.clear()
+    $ restaurar_grupo()
+    $ qa_ld_real=True
+    $ qa_ld_pulsos=0
+    $ gameshark_god_mode=True
+    $ ladrones_historia["nivel"]=12
+    call qa_ld_combate_real(ld_formacion_rey(),"bg_sotano_bram",True,"ladrones")
+    $ assert _return and combate_actual is None
+    $ qa_ld_resultados.append("Combate REAL de rey/imitadores, HUD y salida; asistencia para comprobar flujo, no balance")
+    $ _qa_ld_flags_antes=dict(flags)
+    $ _qa_ld_party_antes=(list(party_activa),list(party_reserva))
+    $ _qa_ld_nivel_antes=nivel
+    $ qa_ld_preferencias=["wren"]
+    $ qa_ld_nodos=[]
+    $ dev_abrir_prueba("ld_prueba_inicio")
+    $ renpy.hide_screen("dev_herramientas")
+    $ assert dict(flags)==_qa_ld_flags_antes and (list(party_activa),list(party_reserva))==_qa_ld_party_antes and nivel==_qa_ld_nivel_antes and not ld_prueba_activa
+    $ qa_ld_resultados.append("F10: entrada a prueba completa con selección de plan y restauración de flags, grupo y nivel al terminar")
+    python:
+        import json
+        from pathlib import Path
+        Path(config.basedir,"QA_RESULTADO.json").write_text(json.dumps({"ok":True,"pruebas":list(qa_ld_resultados),"daga_3000_golpes":conteo},ensure_ascii=False,indent=2))
+    $ renpy.quit()

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "arven_rovena",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-edb581d3-89e8-4736-a0ff-15dc35122d98.png",
+    "archivo": "game/images/sprites/arven_rovena-v1.png",
+    "sha256": "7add193b6b6ac1d1a0c26e53f93d04dd4c18d9771067213de6eab0142f49d656",
+    "size": [
+      1024,
+      1536
+    ],
+    "alpha": [
+      0,
+      254
+    ],
+    "alpha_0_percent": 71.48,
+    "bbox": [
+      0,
+      0,
+      1006,
+      1536
+    ],
+    "herramienta": "image_gen integrado",
+    "acabado": "Revisado contra Mira y Kael; guiños sutiles, joven adulto, cuerpo íntegro.",
+    "prompt_archivo": "FICHAS_Y_PROMPTS.json"
+  },
+  {
+    "id": "ilis_rovena",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-54a1e6ae-a8bf-4ce1-a63a-70d883921270.png",
+    "archivo": "game/images/sprites/ilis_rovena-v1.png",
+    "sha256": "06e88008d5f8318db8dfde657fe19e9c64f5582a812c001251c1765b1c2f0ce6",
+    "size": [
+      1024,
+      1536
+    ],
+    "alpha": [
+      0,
+      254
+    ],
+    "alpha_0_percent": 63.41,
+    "bbox": [
+      17,
+      15,
+      988,
+      1525
+    ],
+    "herramienta": "image_gen integrado",
+    "acabado": "Revisado contra Mira y Kael; guiños sutiles, joven adulto, cuerpo íntegro.",
+    "prompt_archivo": "FICHAS_Y_PROMPTS.json"
+  },
+  {
+    "id": "fael_wyndmere",
+    "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-aaadfbcf-2fe2-4168-af4b-135d676bf3b5.png",
+    "archivo": "game/images/sprites/fael_wyndmere-v1.png",
+    "sha256": "9f00c5a5378f54c606f500acc8ea1af975db9bbcad5202300d3f5a10d17c0704",
+    "size": [
+      1024,
+      1536
+    ],
+    "alpha": [
+      0,
+      254
+    ],
+    "alpha_0_percent": 67.74,
+    "bbox": [
+      0,
+      0,
+      936,
+      1536
+    ],
+    "herramienta": "image_gen integrado",
+    "acabado": "Revisado contra Mira y Kael; guiños sutiles, joven adulto, cuerpo íntegro.",
+    "prompt_archivo": "FICHAS_Y_PROMPTS.json"
+  }
+]

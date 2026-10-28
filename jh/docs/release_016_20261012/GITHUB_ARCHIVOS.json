@@ -1,0 +1,62 @@
+{
+  "estado": "PASS",
+  "id_release": 411047390,
+  "borrador": false,
+  "archivos": [
+    {
+      "archivo": "Braviestale-demo-20261012-v016-android.apk",
+      "bytes": 438845095,
+      "sha256": "87d84eeb2dc67f0c91f92c3d59dfee4f39c92d36ff322dc610fa616b05d4a57f",
+      "estado": "PASS"
+    },
+    {
+      "archivo": "Braviestale-demo-20261012-v016-android.apk.sha256",
+      "bytes": 109,
+      "sha256": "fc086ed07c537b350c369edbeaee65676b843d7d2349dc4b2d82cd9b94505bbf",
+      "estado": "PASS"
+    },
+    {
+      "archivo": "Braviestale-demo-20261012-v016-linux64.tar.bz2",
+      "bytes": 407274050,
+      "sha256": "1e181ec9cfe5b1c507fdb1c97b8110d1ce482bb6c53733652b78e81d31be9a7d",
+      "estado": "PASS"
+    },
+    {
+      "archivo": "Braviestale-demo-20261012-v016-linux64.tar.bz2.sha256",
+      "bytes": 113,
+      "sha256": "bdfc8bf5002b539adda9591777744f7116ded7bfd9a692183ea61faaaf71d550",
+      "estado": "PASS"
+    },
+    {
+      "archivo": "Braviestale-demo-20261012-v016-web.zip",
+      "bytes": 402941775,
+      "sha256": "58372efc5889fa9282aa3fc3e2deb1f6bbbf286cdea5aec4f76743cf36178784",
+      "estado": "PASS"
+    },
+    {
+      "archivo": "Braviestale-demo-20261012-v016-web.zip.sha256",
+      "bytes": 105,
+      "sha256": "d0d0394c5a649e43490a348749c2fa42ffff8e4d6b000e1ce40dd8f55ee4b242",
+      "estado": "PASS"
+    },
+    {
+      "archivo": "Braviestale-demo-20261012-v016-win.zip",
+      "bytes": 413868252,
+      "sha256": "a516fa8dc1d46e819a78239f3d90aebbb1f7a1cc7a53c44e3ac1c6260b997c5e",
+      "estado": "PASS"
+    },
+    {
+      "archivo": "Braviestale-demo-20261012-v016-win.zip.sha256",
+      "bytes": 105,
+      "sha256": "d09444176976c811d70a0598f8d231f16afaf482ed4c8fb73f583e52296e7432",
+      "estado": "PASS"
+    },
+    {
+      "archivo": "LEEME.txt",
+      "bytes": 2736,
+      "sha256": "295c5247d9a8aa96a1caae36842df35ad8ffbbc94ea68293f501bd482a6835dd",
+      "estado": "PASS"
+    }
+  ],
+  "url": "https://github.com/Zabat-code/Braviestale-demo/releases/tag/v0.1.6"
+}

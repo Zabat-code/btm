@@ -1,0 +1,196 @@
+# Arte final de 120 identidades: sprites y dibujos de campo propios.
+# Los valores de los encuentros actuales permanecen en sus fuentes originales.
+init 790 python:
+    import json as _arte_enemigos_json
+    with renpy.file('data/arte_enemigos120.json') as _arte_enemigos_archivo:
+        _arte_enemigos_datos = _arte_enemigos_json.load(_arte_enemigos_archivo)
+    ARTE_ENEMIGOS_120 = {r['id']: r for r in _arte_enemigos_datos['recursos']}
+    assert len(ARTE_ENEMIGOS_120) == 120
+    ALIASES_ARTE_ENEMIGOS = {
+        'goblin': 'goblin_ratero', 'lobo': 'lobo_ceniza', 'troll': 'troll_bosque',
+        'asalto_sabueso': 'sabueso_brasas', 'asalto_serpiente': 'serpiente_mareal',
+        'asalto_coloso': 'coloso_raiz', 'asalto_grifo': 'grifo_tormenta',
+        'asalto_grifo_avanzada': 'grifo_tormenta', 'asalto_dragon': 'dragon_ceniza',
+    }
+    _construir_bestiario_sin_catalogo = construir_bestiario
+    def construir_bestiario():
+        _construir_bestiario_sin_catalogo()
+        # Sus números siguen en ENEMIGOS_DB. El diario tiene una ficha por criatura.
+        for alias in ALIASES_ARTE_ENEMIGOS:
+            if alias.startswith('asalto_'):
+                BESTIARIO_DB.pop(alias, None)
+        return BESTIARIO_DB
+    for _eid, _arte in ARTE_ENEMIGOS_120.items():
+        renpy.image(_arte['alias_sprite'], _arte['sprite'])
+        _BESTIARIO_EXACTO[_clave_nombre(_arte['nombre'])] = _eid
+        if _arte['origen'] == 'enemigo de historia existente':
+            BESTIARIO_EXTRA[_eid] = _arte['nombre']
+            if _arte['jefe']:
+                BESTIARIO_JEFES.add(_eid)
+        BESTIARIO_FLAVOR[_eid] = _arte['nota_kael']
+        NOTAS_KAEL.setdefault(_eid, _arte['nota_kael'])
+    _BESTIARIO_EXACTO['grifo de avanzada'] = 'grifo_tormenta'
+    for _elemento in ('fuego', 'agua', 'tierra', 'aire', 'luz'):
+        _BESTIARIO_EXACTO['deidad suprema de ' + _elemento] = 'deidad_' + _elemento
+    construir_bestiario()
+    def ids_registro_arte(eid):
+        destino = ALIASES_ARTE_ENEMIGOS.get(eid, eid)
+        return [destino] + [alias for alias, canonico in ALIASES_ARTE_ENEMIGOS.items() if canonico == destino]
+
+    def derrotas_catalogo_bestiario(eid):
+        ids = ids_registro_arte(eid)
+        return max(store.bestiario_derrotados.get(ids[0], 0), sum(store.bestiario_derrotados.get(alias, 0) for alias in ids[1:]))
+
+    def avistado_catalogo_bestiario(eid):
+        return any(store.bestiario_descubiertos.get(bid, False) for bid in ids_registro_arte(eid))
+
+    _entrada_bestiario_sin_catalogo = entrada_bestiario_visible
+    def entrada_bestiario_visible(eid):
+        return any(_entrada_bestiario_sin_catalogo(bid) for bid in ids_registro_arte(eid))
+
+    _citas_de_criatura_sin_catalogo = citas_de_criatura
+    def citas_de_criatura(eid):
+        if ALIASES_ARTE_ENEMIGOS.get(eid, eid) not in ARTE_ENEMIGOS_120:
+            return _citas_de_criatura_sin_catalogo(eid)
+        citas = {}
+        for bid in ids_registro_arte(eid):
+            for pid, cita in store.citas_bestiario.get(bid, {}).items():
+                citas.setdefault(pid, cita)
+        return list(citas.values())
+
+    _nombre_zona_sin_catalogo = nombre_zona_bestiario
+    def nombre_zona_bestiario(eid):
+        arte = ARTE_ENEMIGOS_120.get(ALIASES_ARTE_ENEMIGOS.get(eid, eid))
+        zonas = {'ciudadela':'Ciudadela', 'bosque_gris':'Bosque Gris', 'bosque_costero':'Bosque costero', 'subsuelo':'Subsuelo', 'norte_ciudadela':'Montañas del norte', 'mar_abierto':'Mar abierto', 'coliseo':'Coliseo', 'gremio':'Gremio', 'veltes':'Veltes', 'templos':'Templos'}
+        return (ZONA_BESTIARIO.get(arte['region']) or zonas.get(arte['region']) or arte['region'].replace('_',' ').capitalize()) if arte else _nombre_zona_sin_catalogo(eid)
+
+    def actualizar_catalogo_bestiario_tras_cargar():
+        # Conserva entradas desconocidas antiguas y todos los contadores guardados.
+        anteriores = {eid: d for eid, d in BESTIARIO_DB.items() if eid not in ARTE_ENEMIGOS_120 and eid not in ALIASES_ARTE_ENEMIGOS}
+        construir_bestiario()
+        BESTIARIO_DB.update(anteriores)
+        # Copia el conocimiento anterior a la identidad canónica sin borrar
+        # contadores internos, citaciones o flags de partidas antiguas.
+        destinos = set(ALIASES_ARTE_ENEMIGOS.values())
+        for eid in destinos:
+            ids = ids_registro_arte(eid)
+            for registro in (store.bestiario_encuentros, store.bestiario_derrotados):
+                total = max(registro.get(eid, 0), sum(registro.get(alias, 0) for alias in ids[1:]))
+                if total:
+                    registro[eid] = total
+            for registro in (store.bestiario_descubiertos, store.bestiario_analizados, store.bestiario_theron):
+                if any(registro.get(bid, False) for bid in ids):
+                    registro[eid] = True
+    config.after_load_callbacks.append(actualizar_catalogo_bestiario_tras_cargar)
+    _bestiario_id_sin_catalogo = bestiario_id
+    def bestiario_id(nombre):
+        if _clave_nombre(nombre).startswith('sombra de '):
+            return 'sombra_prota'
+        return _bestiario_id_sin_catalogo(nombre)
+
+    def id_arte_enemigo(combatiente):
+        if not getattr(combatiente, 'es_enemigo', False):
+            return None
+        nombre = bestiario_id(getattr(combatiente, 'nombre', ''))
+        for eid in (nombre, getattr(combatiente, 'db_id', None), getattr(combatiente, 'pid', None)):
+            eid = ALIASES_ARTE_ENEMIGOS.get(eid, eid)
+            if eid in ARTE_ENEMIGOS_120:
+                return eid
+        return None
+
+    def sprite_rival_combate(combatiente):
+        eid = id_arte_enemigo(combatiente)
+        return ARTE_ENEMIGOS_120[eid]['alias_sprite'] if eid else combatiente.img
+
+    _orientar_rival_sin_catalogo = orientar_rival_combate
+    def orientar_rival_combate(combatiente):
+        eid = id_arte_enemigo(combatiente)
+        if eid:
+            return Transform(xzoom=-1 if ARTE_ENEMIGOS_120[eid]['orientacion'] == 'izquierda' else 1)
+        return _orientar_rival_sin_catalogo(combatiente)
+
+    _imagen_bestiario_sin_catalogo = imagen_bestiario
+    def imagen_bestiario(eid):
+        arte = ARTE_ENEMIGOS_120.get(ALIASES_ARTE_ENEMIGOS.get(eid, eid))
+        return arte['alias_sprite'] if arte else _imagen_bestiario_sin_catalogo(eid)
+
+    def boceto_bestiario(eid):
+        if not entrada_bestiario_visible(eid):
+            return None
+        arte = ARTE_ENEMIGOS_120.get(ALIASES_ARTE_ENEMIGOS.get(eid, eid))
+        return arte['boceto'] if arte and renpy.loadable(arte['boceto']) else None
+
+    _registrar_encuentros_sin_catalogo = registrar_encuentros_batalla
+    def registrar_encuentros_batalla(enemigos):
+        # Conserva el registro antiguo utilizado por botín y citas por especie.
+        _registrar_encuentros_sin_catalogo(enemigos)
+        adicionales = set()
+        for enemigo in enemigos:
+            eid = id_arte_enemigo(enemigo)
+            antiguo = getattr(enemigo, 'db_id', None) or bestiario_id(enemigo.nombre)
+            if eid and eid != antiguo:
+                adicionales.add(eid)
+        # Una variante de historia con DB compartida también tiene dibujo propio.
+        for eid in adicionales:
+            store.bestiario_encuentros[eid] = store.bestiario_encuentros.get(eid, 0) + 1
+
+    def dev_lista_catalogo_enemigos(filtro):
+        clave = _clave_nombre(filtro)
+        return [eid for eid, r in ARTE_ENEMIGOS_120.items() if clave in _clave_nombre(r['nombre'] + ' ' + r['region'] + ' ' + eid)]
+
+screen dev_catalogo_enemigos(seleccion_inicial='goblin_ratero'):
+    modal True
+    zorder 240
+    default filtro = ''
+    default seleccionado = seleccion_inicial
+    if config.developer:
+        key 'K_F10' action [Hide('dev_catalogo_enemigos'), Show('dev_herramientas')]
+        key 'game_menu' action [Hide('dev_catalogo_enemigos'), Show('dev_herramientas')]
+        add Solid('#17191e')
+        frame:
+            xpos 12 ypos 12 xsize 310 ysize 696
+            padding (16, 16)
+            background Solid('#242731')
+            vbox:
+                spacing 10
+                text '120 ENEMIGOS' size 24 color '#f4dfad'
+                text 'Buscar nombre, región o ID' size 16
+                input value ScreenVariableInputValue('filtro') length 80 size 18 xsize 278
+                viewport:
+                    ysize 525 xsize 278
+                    scrollbars 'vertical'
+                    mousewheel True
+                    draggable True
+                    vbox:
+                        spacing 4
+                        for _eid in dev_lista_catalogo_enemigos(filtro):
+                            textbutton ARTE_ENEMIGOS_120[_eid]['nombre'] text_size 16 xsize 260 action SetScreenVariable('seleccionado', _eid)
+                textbutton 'Volver a F10' text_size 17 action [Hide('dev_catalogo_enemigos'), Show('dev_herramientas')]
+        $ _arte = ARTE_ENEMIGOS_120[seleccionado]
+        frame:
+            xpos 334 ypos 12 xsize 934 ysize 696
+            padding (20, 16)
+            background Solid('#242731')
+            vbox:
+                spacing 10
+                text _arte['nombre'] size 28 color '#f4dfad'
+                text (_arte['region'].replace('_', ' ').capitalize() + ' · ' + _arte['origen']) size 17
+                hbox:
+                    spacing 16
+                    vbox:
+                        spacing 8
+                        text 'Sprite de combate' size 19
+                        fixed:
+                            xsize 436 ysize 400
+                            add Solid('#37343a')
+                            add Transform(_arte['sprite'], fit='contain', xysize=(416,380)) xalign .5 yalign .5
+                    vbox:
+                        spacing 8
+                        text 'Boceto de Kael' size 19
+                        fixed:
+                            xsize 436 ysize 400
+                            add Solid('#eadcc0')
+                            add Transform(_arte['boceto'], fit='contain', xysize=(416,380)) xalign .5 yalign .5
+                text _arte['nota_kael'] size 20 xmaximum 890
+                if _arte['origen'] == 'diseño original nuevo':
+                    text 'Diseño preparado para la continuación. No está en encuentros aleatorios.' size 16 color '#c8bc9f'

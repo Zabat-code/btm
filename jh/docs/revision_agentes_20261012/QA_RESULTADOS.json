@@ -1,0 +1,904 @@
+[
+  {
+    "grupo": "magia",
+    "codigo": 0,
+    "resultado": {
+      "estado": "PASS",
+      "pruebas": [
+        {
+          "prueba": "Partida nueva: start_callbacks establece versión1 sin asignación manual en harness",
+          "estado": "PASS",
+          "datos": null
+        },
+        {
+          "prueba": "Repertorio y ejecución propios de fuego",
+          "estado": "PASS",
+          "datos": {
+            "espiritu": {
+              "ids": [
+                "espiritu_fuego_pulso"
+              ],
+              "textos": [
+                "Espíritu de Fuego: Kael recibe 487 PV.",
+                "Espíritu de Fuego: Espíritu de Fuego: fuerza.",
+                "Espíritu de Fuego: Kael recibe 355 PV.",
+                "Espíritu de Fuego: Kael recibe 508 PV.",
+                "Espíritu de Fuego: Espíritu de Fuego: fuerza.",
+                "Espíritu de Fuego: Kael recibe 384 PV.",
+                "Espíritu de Fuego: Kael recibe 480 PV.",
+                "Espíritu de Fuego: Espíritu de Fuego: fuerza."
+              ],
+              "pm_usados": 36
+            },
+            "prueba": {
+              "ids": [
+                "prueba_fuego_pulso"
+              ],
+              "textos": [
+                "Dios antiguo de Fuego · prueba contenida: Kael recibe 373 PV.",
+                "Dios antiguo de Fuego · prueba contenida: Dios antiguo de Fuego · prueba contenida: fuerza.",
+                "Dios antiguo de Fuego · prueba contenida: Kael recibe 225 PV.",
+                "Dios antiguo de Fuego · prueba contenida: Kael recibe 382 PV.",
+                "Dios antiguo de Fuego · prueba contenida: Dios antiguo de Fuego · prueba contenida: fuerza.",
+                "Dios antiguo de Fuego · prueba contenida: Kael recibe 202 PV.",
+                "Dios antiguo de Fuego · prueba contenida: Kael recibe 378 PV.",
+                "Dios antiguo de Fuego · prueba contenida: Dios antiguo de Fuego · prueba contenida: fuerza."
+              ],
+              "pm_usados": 36
+            },
+            "verdadero": {
+              "ids": [
+                "verdadero_fuego_area",
+                "verdadero_fuego_golpe",
+                "verdadero_fuego_p_llama",
+                "verdadero_fuego_p_bola",
+                "verdadero_fuego_p_lanzallamas",
+                "verdadero_fuego_p_infierno",
+                "verdadero_fuego_p_llama_area",
+                "verdadero_fuego_p_infierno_area",
+                "verdadero_fuego_p_fuerza",
+                "verdadero_fuego_p_espada_ardiente",
+                "verdadero_fuego_p_foco"
+              ],
+              "textos": [
+                "Dios antiguo de Fuego · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                "Dios antiguo de Fuego · verdadero: Kael recibe 2152 PV. / Wren recibe 2219 PV. / Mira recibe 2164 PV.",
+                "Dios antiguo de Fuego · verdadero: Dios antiguo de Fuego · verdadero: fuerza.",
+                "Dios antiguo de Fuego · verdadero: Wren recibe 1211 PV.",
+                "Dios antiguo de Fuego · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                "Dios antiguo de Fuego · verdadero: Kael recibe 2281 PV. / Wren recibe 2086 PV. / Mira recibe 2329 PV.",
+                "Dios antiguo de Fuego · verdadero: Dios antiguo de Fuego · verdadero: fuerza.",
+                "Dios antiguo de Fuego · verdadero: Wren recibe 755 PV."
+              ],
+              "pm_usados": 98
+            }
+          }
+        },
+        {
+          "prueba": "Repertorio y ejecución propios de agua",
+          "estado": "PASS",
+          "datos": {
+            "espiritu": {
+              "ids": [
+                "espiritu_agua_pulso"
+              ],
+              "textos": [
+                "Espíritu de Agua: Kael recibe 442 PV.",
+                "Espíritu de Agua: Espíritu de Agua: regeneracion.",
+                "Espíritu de Agua: Kael recibe 265 PV.",
+                "Espíritu de Agua: Kael recibe 482 PV.",
+                "Espíritu de Agua: Espíritu de Agua: regeneracion.",
+                "Espíritu de Agua: Kael recibe 246 PV.",
+                "Espíritu de Agua: Kael recibe 464 PV.",
+                "Espíritu de Agua: Espíritu de Agua: regeneracion."
+              ],
+              "pm_usados": 36
+            },
+            "prueba": {
+              "ids": [
+                "prueba_agua_pulso"
+              ],
+              "textos": [
+                "Dios antiguo de Agua · prueba contenida: Kael recibe 360 PV.",
+                "Dios antiguo de Agua · prueba contenida: Dios antiguo de Agua · prueba contenida: regeneracion.",
+                "Dios antiguo de Agua · prueba contenida: Kael recibe 135 PV.",
+                "Dios antiguo de Agua · prueba contenida: Kael recibe 368 PV.",
+                "Dios antiguo de Agua · prueba contenida: Dios antiguo de Agua · prueba contenida: regeneracion.",
+                "Dios antiguo de Agua · prueba contenida: Kael recibe 144 PV.",
+                "Dios antiguo de Agua · prueba contenida: Kael recibe 393 PV.",
+                "Dios antiguo de Agua · prueba contenida: Dios antiguo de Agua · prueba contenida: regeneracion."
+              ],
+              "pm_usados": 36
+            },
+            "verdadero": {
+              "ids": [
+                "verdadero_agua_area",
+                "verdadero_agua_golpe",
+                "verdadero_agua_p_agua",
+                "verdadero_agua_p_hielo",
+                "verdadero_agua_p_marea",
+                "verdadero_agua_p_cero",
+                "verdadero_agua_p_agua_area",
+                "verdadero_agua_p_cero_area",
+                "verdadero_agua_p_empozar",
+                "verdadero_agua_p_escudo_agua",
+                "verdadero_agua_p_deshielo"
+              ],
+              "textos": [
+                "Dios antiguo de Agua · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                "Dios antiguo de Agua · verdadero: Kael recibe 2219 PV. / Wren recibe 2070 PV. / Mira recibe 2233 PV.",
+                "Dios antiguo de Agua · verdadero: Dios antiguo de Agua · verdadero: regeneracion.",
+                "Dios antiguo de Agua · verdadero: Mira recibe 1399 PV.",
+                "Dios antiguo de Agua · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                "Dios antiguo de Agua · verdadero: Kael recibe 2293 PV. / Wren recibe 2028 PV. / Mira recibe 2122 PV.",
+                "Dios antiguo de Agua · verdadero: Dios antiguo de Agua · verdadero: regeneracion.",
+                "Dios antiguo de Agua · verdadero: Mira recibe 789 PV."
+              ],
+              "pm_usados": 98
+            }
+          }
+        },
+        {
+          "prueba": "Repertorio y ejecución propios de tierra",
+          "estado": "PASS",
+          "datos": {
+            "espiritu": {
+              "ids": [
+                "espiritu_tierra_pulso"
+              ],
+              "textos": [
+                "Espíritu de Tierra: Kael recibe 479 PV.",
+                "Espíritu de Tierra: Espíritu de Tierra: escudo.",
+                "Espíritu de Tierra: Kael recibe 255 PV.",
+                "Espíritu de Tierra: Kael recibe 472 PV.",
+                "Espíritu de Tierra: Espíritu de Tierra: escudo.",
+                "Espíritu de Tierra: Kael recibe 241 PV.",
+                "Espíritu de Tierra: Kael recibe 469 PV.",
+                "Espíritu de Tierra: Espíritu de Tierra: escudo."
+              ],
+              "pm_usados": 36
+            },
+            "prueba": {
+              "ids": [
+                "prueba_tierra_pulso"
+              ],
+              "textos": [
+                "Dios antiguo de Tierra · prueba contenida: Kael recibe 376 PV.",
+                "Dios antiguo de Tierra · prueba contenida: Dios antiguo de Tierra · prueba contenida: escudo.",
+                "Dios antiguo de Tierra · prueba contenida: Kael recibe 154 PV.",
+                "Dios antiguo de Tierra · prueba contenida: Kael recibe 360 PV.",
+                "Dios antiguo de Tierra · prueba contenida: Dios antiguo de Tierra · prueba contenida: escudo.",
+                "Dios antiguo de Tierra · prueba contenida: Kael recibe 144 PV.",
+                "Dios antiguo de Tierra · prueba contenida: Kael recibe 357 PV.",
+                "Dios antiguo de Tierra · prueba contenida: Dios antiguo de Tierra · prueba contenida: escudo."
+              ],
+              "pm_usados": 36
+            },
+            "verdadero": {
+              "ids": [
+                "verdadero_tierra_area",
+                "verdadero_tierra_golpe",
+                "verdadero_tierra_p_roca",
+                "verdadero_tierra_p_piedra",
+                "verdadero_tierra_p_temblor",
+                "verdadero_tierra_p_avalancha",
+                "verdadero_tierra_p_roca_area",
+                "verdadero_tierra_p_avalancha_area",
+                "verdadero_tierra_p_coraza",
+                "verdadero_tierra_p_arena",
+                "verdadero_tierra_p_quebrar"
+              ],
+              "textos": [
+                "Dios antiguo de Tierra · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                "Dios antiguo de Tierra · verdadero: Kael recibe 2175 PV. / Wren recibe 2187 PV. / Mira recibe 2272 PV.",
+                "Dios antiguo de Tierra · verdadero: Dios antiguo de Tierra · verdadero: escudo.",
+                "Dios antiguo de Tierra · verdadero: Mira recibe 1420 PV.",
+                "Dios antiguo de Tierra · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                "Dios antiguo de Tierra · verdadero: Kael recibe 2355 PV. / Wren recibe 2000 PV. / Mira recibe 2168 PV.",
+                "Dios antiguo de Tierra · verdadero: Dios antiguo de Tierra · verdadero: escudo.",
+                "Dios antiguo de Tierra · verdadero: Mira recibe 778 PV."
+              ],
+              "pm_usados": 98
+            }
+          }
+        },
+        {
+          "prueba": "Repertorio y ejecución propios de aire",
+          "estado": "PASS",
+          "datos": {
+            "espiritu": {
+              "ids": [
+                "espiritu_aire_pulso"
+              ],
+              "textos": [
+                "Espíritu de Aire: Kael recibe 446 PV.",
+                "Espíritu de Aire: Espíritu de Aire: prisa.",
+                "Espíritu de Aire: Kael recibe 252 PV.",
+                "Espíritu de Aire: Kael recibe 471 PV.",
+                "Espíritu de Aire: Espíritu de Aire: prisa.",
+                "Espíritu de Aire: Kael recibe 261 PV.",
+                "Espíritu de Aire: Kael recibe 448 PV.",
+                "Espíritu de Aire: Espíritu de Aire: prisa."
+              ],
+              "pm_usados": 36
+            },
+            "prueba": {
+              "ids": [
+                "prueba_aire_pulso"
+              ],
+              "textos": [
+                "Dios antiguo de Aire · prueba contenida: Kael recibe 393 PV.",
+                "Dios antiguo de Aire · prueba contenida: Dios antiguo de Aire · prueba contenida: prisa.",
+                "Dios antiguo de Aire · prueba contenida: Kael recibe 154 PV.",
+                "Dios antiguo de Aire · prueba contenida: Kael recibe 386 PV.",
+                "Dios antiguo de Aire · prueba contenida: Dios antiguo de Aire · prueba contenida: prisa.",
+                "Dios antiguo de Aire · prueba contenida: Kael recibe 142 PV.",
+                "Dios antiguo de Aire · prueba contenida: Kael recibe 392 PV.",
+                "Dios antiguo de Aire · prueba contenida: Dios antiguo de Aire · prueba contenida: prisa."
+              ],
+              "pm_usados": 36
+            },
+            "verdadero": {
+              "ids": [
+                "verdadero_aire_area",
+                "verdadero_aire_golpe",
+                "verdadero_aire_p_rafaga",
+                "verdadero_aire_p_cuchilla",
+                "verdadero_aire_p_tornado",
+                "verdadero_aire_p_huracan",
+                "verdadero_aire_p_rafaga_area",
+                "verdadero_aire_p_huracan_area",
+                "verdadero_aire_p_prisa",
+                "verdadero_aire_p_torpeza",
+                "verdadero_aire_p_vuelo"
+              ],
+              "textos": [
+                "Dios antiguo de Aire · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                "Dios antiguo de Aire · verdadero: Kael recibe 2116 PV. / Wren recibe 2208 PV. / Mira recibe 2214 PV.",
+                "Dios antiguo de Aire · verdadero: Dios antiguo de Aire · verdadero: prisa.",
+                "Dios antiguo de Aire · verdadero: Mira recibe 1362 PV.",
+                "Dios antiguo de Aire · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                "Dios antiguo de Aire · verdadero: Kael recibe 2141 PV. / Wren recibe 2063 PV. / Mira recibe 2208 PV.",
+                "Dios antiguo de Aire · verdadero: Dios antiguo de Aire · verdadero: prisa.",
+                "Dios antiguo de Aire · verdadero: Mira recibe 767 PV."
+              ],
+              "pm_usados": 98
+            }
+          }
+        },
+        {
+          "prueba": "Repertorio y ejecución propios de luz",
+          "estado": "PASS",
+          "datos": {
+            "espiritu": {
+              "ids": [
+                "espiritu_luz_pulso"
+              ],
+              "textos": [
+                "Espíritu de Luz: Kael recibe 448 PV.",
+                "Espíritu de Luz: Espíritu de Luz: santuario.",
+                "Espíritu de Luz: Kael recibe 267 PV.",
+                "Espíritu de Luz: Kael recibe 480 PV.",
+                "Espíritu de Luz: Espíritu de Luz: santuario.",
+                "Espíritu de Luz: Kael recibe 244 PV.",
+                "Espíritu de Luz: Kael recibe 441 PV.",
+                "Espíritu de Luz: Espíritu de Luz: santuario."
+              ],
+              "pm_usados": 36
+            },
+            "prueba": {
+              "ids": [
+                "prueba_luz_pulso"
+              ],
+              "textos": [
+                "Dios antiguo de Luz · prueba contenida: Kael recibe 396 PV.",
+                "Dios antiguo de Luz · prueba contenida: Dios antiguo de Luz · prueba contenida: santuario.",
+                "Dios antiguo de Luz · prueba contenida: Kael recibe 146 PV.",
+                "Dios antiguo de Luz · prueba contenida: Kael recibe 360 PV.",
+                "Dios antiguo de Luz · prueba contenida: Dios antiguo de Luz · prueba contenida: santuario.",
+                "Dios antiguo de Luz · prueba contenida: Kael recibe 137 PV.",
+                "Dios antiguo de Luz · prueba contenida: Kael recibe 392 PV.",
+                "Dios antiguo de Luz · prueba contenida: Dios antiguo de Luz · prueba contenida: santuario."
+              ],
+              "pm_usados": 36
+            },
+            "verdadero": {
+              "ids": [
+                "verdadero_luz_area",
+                "verdadero_luz_holy",
+                "verdadero_luz_p_destello",
+                "verdadero_luz_p_rayo",
+                "verdadero_luz_p_juzgar",
+                "verdadero_luz_p_holy",
+                "verdadero_luz_p_destello_area",
+                "verdadero_luz_p_holy_area",
+                "verdadero_luz_p_cura",
+                "verdadero_luz_p_purificar",
+                "verdadero_luz_p_proteccion",
+                "verdadero_luz_p_claridad",
+                "verdadero_luz_p_resucitar",
+                "verdadero_luz_p_tiempo"
+              ],
+              "textos": [
+                "Dios antiguo de Luz · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                "Dios antiguo de Luz · verdadero: Kael recibe 2203 PV. / Wren recibe 2221 PV. / Mira recibe 2212 PV.",
+                "Dios antiguo de Luz · verdadero: Dios antiguo de Luz · verdadero: santuario.",
+                "Dios antiguo de Luz · verdadero: Wren recibe 2836 PV.",
+                "Dios antiguo de Luz · verdadero concentra su poder completo. Disipar o Silencio cancelan la descarga.",
+                "Dios antiguo de Luz · verdadero: Kael recibe 2240 PV. / Wren recibe 2109 PV. / Mira recibe 2157 PV.",
+                "Dios antiguo de Luz · verdadero: Dios antiguo de Luz · verdadero: santuario.",
+                "Dios antiguo de Luz · verdadero: Wren recibe 735 PV."
+              ],
+              "pm_usados": 118
+            }
+          }
+        },
+        {
+          "prueba": "Dios verdadero: Silencio cancela descarga preparada y conserva PM",
+          "estado": "PASS",
+          "datos": null
+        },
+        {
+          "prueba": "Sombra solo DonSombra en región FINAL; cinco Dones excluidos; victoria bloquea repetición",
+          "estado": "PASS",
+          "datos": [
+            {
+              "Don": "fuego",
+              "nodo": "fin_llegada",
+              "acceso": false
+            },
+            {
+              "Don": "fuego",
+              "nodo": "fin_laboratorio",
+              "acceso": false
+            },
+            {
+              "Don": "agua",
+              "nodo": "fin_llegada",
+              "acceso": false
+            },
+            {
+              "Don": "agua",
+              "nodo": "fin_laboratorio",
+              "acceso": false
+            },
+            {
+              "Don": "tierra",
+              "nodo": "fin_llegada",
+              "acceso": false
+            },
+            {
+              "Don": "tierra",
+              "nodo": "fin_laboratorio",
+              "acceso": false
+            },
+            {
+              "Don": "aire",
+              "nodo": "fin_llegada",
+              "acceso": false
+            },
+            {
+              "Don": "aire",
+              "nodo": "fin_laboratorio",
+              "acceso": false
+            },
+            {
+              "Don": "luz",
+              "nodo": "fin_llegada",
+              "acceso": false
+            },
+            {
+              "Don": "luz",
+              "nodo": "fin_laboratorio",
+              "acceso": false
+            },
+            {
+              "Don": "sombra",
+              "nodo": "fin_llegada",
+              "acceso": true
+            },
+            {
+              "Don": "sombra",
+              "nodo": "fin_laboratorio",
+              "acceso": true
+            }
+          ]
+        },
+        {
+          "prueba": "Quince guardianes construidos con modo propio; verdadero supera atributos de prueba",
+          "estado": "PASS",
+          "datos": [
+            {
+              "elemento": "fuego",
+              "modo": "espiritu",
+              "nivel": 45,
+              "hp": 1105,
+              "mp": 80,
+              "atk": 42,
+              "df": 45,
+              "mag": 56,
+              "mdef": 43,
+              "agi": 35
+            },
+            {
+              "elemento": "fuego",
+              "modo": "prueba",
+              "nivel": 45,
+              "hp": 2210,
+              "mp": 180,
+              "atk": 49,
+              "df": 54,
+              "mag": 76,
+              "mdef": 62,
+              "agi": 52
+            },
+            {
+              "elemento": "fuego",
+              "modo": "verdadero",
+              "nivel": 45,
+              "hp": 4420,
+              "mp": 260,
+              "atk": 69,
+              "df": 78,
+              "mag": 105,
+              "mdef": 88,
+              "agi": 64
+            },
+            {
+              "elemento": "agua",
+              "modo": "espiritu",
+              "nivel": 45,
+              "hp": 1105,
+              "mp": 80,
+              "atk": 42,
+              "df": 45,
+              "mag": 56,
+              "mdef": 43,
+              "agi": 35
+            },
+            {
+              "elemento": "agua",
+              "modo": "prueba",
+              "nivel": 45,
+              "hp": 2210,
+              "mp": 180,
+              "atk": 49,
+              "df": 54,
+              "mag": 76,
+              "mdef": 62,
+              "agi": 52
+            },
+            {
+              "elemento": "agua",
+              "modo": "verdadero",
+              "nivel": 45,
+              "hp": 4420,
+              "mp": 260,
+              "atk": 69,
+              "df": 78,
+              "mag": 105,
+              "mdef": 88,
+              "agi": 64
+            },
+            {
+              "elemento": "tierra",
+              "modo": "espiritu",
+              "nivel": 45,
+              "hp": 1105,
+              "mp": 80,
+              "atk": 42,
+              "df": 45,
+              "mag": 56,
+              "mdef": 43,
+              "agi": 35
+            },
+            {
+              "elemento": "tierra",
+              "modo": "prueba",
+              "nivel": 45,
+              "hp": 2210,
+              "mp": 180,
+              "atk": 49,
+              "df": 54,
+              "mag": 76,
+              "mdef": 62,
+              "agi": 52
+            },
+            {
+              "elemento": "tierra",
+              "modo": "verdadero",
+              "nivel": 45,
+              "hp": 4420,
+              "mp": 260,
+              "atk": 69,
+              "df": 78,
+              "mag": 105,
+              "mdef": 88,
+              "agi": 64
+            },
+            {
+              "elemento": "aire",
+              "modo": "espiritu",
+              "nivel": 45,
+              "hp": 1105,
+              "mp": 80,
+              "atk": 42,
+              "df": 45,
+              "mag": 56,
+              "mdef": 43,
+              "agi": 35
+            },
+            {
+              "elemento": "aire",
+              "modo": "prueba",
+              "nivel": 45,
+              "hp": 2210,
+              "mp": 180,
+              "atk": 49,
+              "df": 54,
+              "mag": 76,
+              "mdef": 62,
+              "agi": 52
+            },
+            {
+              "elemento": "aire",
+              "modo": "verdadero",
+              "nivel": 45,
+              "hp": 4420,
+              "mp": 260,
+              "atk": 69,
+              "df": 78,
+              "mag": 105,
+              "mdef": 88,
+              "agi": 64
+            },
+            {
+              "elemento": "luz",
+              "modo": "espiritu",
+              "nivel": 45,
+              "hp": 1105,
+              "mp": 80,
+              "atk": 42,
+              "df": 45,
+              "mag": 56,
+              "mdef": 43,
+              "agi": 35
+            },
+            {
+              "elemento": "luz",
+              "modo": "prueba",
+              "nivel": 45,
+              "hp": 2210,
+              "mp": 180,
+              "atk": 49,
+              "df": 54,
+              "mag": 76,
+              "mdef": 62,
+              "agi": 52
+            },
+            {
+              "elemento": "luz",
+              "modo": "verdadero",
+              "nivel": 45,
+              "hp": 4420,
+              "mp": 260,
+              "atk": 69,
+              "df": 78,
+              "mag": 105,
+              "mdef": 88,
+              "agi": 64
+            }
+          ]
+        },
+        {
+          "prueba": "Proteger: mitad daño; no duplicación con Defensa; .50→.30 antes y después de daño; otras tasas intactas",
+          "estado": "PASS",
+          "datos": null
+        },
+        {
+          "prueba": "Disipar: limpia seis estados de ambos signos; respeta objetivos/coste/rechazo",
+          "estado": "PASS",
+          "datos": null
+        },
+        {
+          "prueba": "Sombra: recompensa de su prueba habilita especial e invocación propia",
+          "estado": "PASS",
+          "datos": null
+        },
+        {
+          "prueba": "Cinco Dones: prueba propia, espíritus restantes, magia exclusiva, invocación e idempotencia; postgame prevalece",
+          "estado": "PASS",
+          "datos": [
+            {
+              "Don": "fuego",
+              "magia": "Magia especial · Fuego",
+              "id": "especial_kael_fuego",
+              "mp": 30,
+              "recompensa_unica": true
+            },
+            {
+              "Don": "agua",
+              "magia": "Magia especial · Agua",
+              "id": "especial_kael_agua",
+              "mp": 30,
+              "recompensa_unica": true
+            },
+            {
+              "Don": "tierra",
+              "magia": "Magia especial · Tierra",
+              "id": "especial_kael_tierra",
+              "mp": 30,
+              "recompensa_unica": true
+            },
+            {
+              "Don": "aire",
+              "magia": "Magia especial · Aire",
+              "id": "especial_kael_aire",
+              "mp": 30,
+              "recompensa_unica": true
+            },
+            {
+              "Don": "luz",
+              "magia": "Holy",
+              "id": "especial_kael_luz",
+              "mp": 30,
+              "recompensa_unica": true
+            }
+          ]
+        },
+        {
+          "prueba": "Wren: invocación antes de Holy; Holy nivel56 sin visita, cifra provisional",
+          "estado": "PASS",
+          "datos": null
+        },
+        {
+          "prueba": "Cuatro debuffs: atributo 2/3, tres acciones, sin mutación permanente",
+          "estado": "PASS",
+          "datos": [
+            {
+              "estado": "debilidad",
+              "atributo": "atk",
+              "base": 90,
+              "efectivo": 60
+            },
+            {
+              "estado": "vulnerable",
+              "atributo": "df",
+              "base": 90,
+              "efectivo": 60
+            },
+            {
+              "estado": "maldicion",
+              "atributo": "mag",
+              "base": 90,
+              "efectivo": 60
+            },
+            {
+              "estado": "calor",
+              "atributo": "mdef",
+              "base": 90,
+              "efectivo": 60
+            }
+          ]
+        },
+        {
+          "prueba": "Objetivos cruzados y cura a caído rechazados sin gasto",
+          "estado": "PASS",
+          "datos": null
+        },
+        {
+          "prueba": "Seis positivos: tres acciones afectadas; regeneración cura",
+          "estado": "PASS",
+          "datos": null
+        },
+        {
+          "prueba": "Wren: dos rivales, cura a tres aliados vivos, 24 PM únicos",
+          "estado": "PASS",
+          "datos": null
+        },
+        {
+          "prueba": "Wren: objetivos de formaciones 1/2/4 limitados correctamente",
+          "estado": "PASS",
+          "datos": null
+        },
+        {
+          "prueba": "Wren: rechazo de silencio/PM/objetivos no regala curación",
+          "estado": "PASS",
+          "datos": null
+        },
+        {
+          "prueba": "144 pares: Holy triplica en96 casos representativos; superior en48 de MDEF extrema, límite explícito",
+          "estado": "PASS",
+          "datos": [
+            {
+              "nivel": 56,
+              "mdef": 10,
+              "invocacion_promedio": 40.416666666666664,
+              "Holy_promedio": 1091.3333333333333
+            },
+            {
+              "nivel": 56,
+              "mdef": 80,
+              "invocacion_promedio": 1.0,
+              "Holy_promedio": 560.0833333333334
+            },
+            {
+              "nivel": 56,
+              "mdef": 180,
+              "invocacion_promedio": 1.0,
+              "Holy_promedio": 2.0
+            },
+            {
+              "nivel": 62,
+              "mdef": 10,
+              "invocacion_promedio": 46.083333333333336,
+              "Holy_promedio": 1203.25
+            },
+            {
+              "nivel": 62,
+              "mdef": 80,
+              "invocacion_promedio": 1.0,
+              "Holy_promedio": 629.8333333333334
+            },
+            {
+              "nivel": 62,
+              "mdef": 180,
+              "invocacion_promedio": 1.0,
+              "Holy_promedio": 2.0
+            },
+            {
+              "nivel": 70,
+              "mdef": 10,
+              "invocacion_promedio": 52.75,
+              "Holy_promedio": 1351.6666666666667
+            },
+            {
+              "nivel": 70,
+              "mdef": 80,
+              "invocacion_promedio": 1.0,
+              "Holy_promedio": 716.6666666666666
+            },
+            {
+              "nivel": 70,
+              "mdef": 180,
+              "invocacion_promedio": 1.0,
+              "Holy_promedio": 2.0
+            },
+            {
+              "nivel": 80,
+              "mdef": 10,
+              "invocacion_promedio": 61.166666666666664,
+              "Holy_promedio": 1538.6666666666667
+            },
+            {
+              "nivel": 80,
+              "mdef": 80,
+              "invocacion_promedio": 1.0,
+              "Holy_promedio": 828.6666666666666
+            },
+            {
+              "nivel": 80,
+              "mdef": 180,
+              "invocacion_promedio": 1.0,
+              "Holy_promedio": 2.0
+            }
+          ]
+        },
+        {
+          "prueba": "Wren: cantidad exacta de cura con/sin Bendición y límite de PV",
+          "estado": "PASS",
+          "datos": null
+        },
+        {
+          "prueba": "Wren: absorción/anulación no impiden cura; no revive ni limpia",
+          "estado": "PASS",
+          "datos": null
+        },
+        {
+          "prueba": "Guardar/cargar nativo: Holy heredada conservada, especialKael migrada, Wren35→24, recursos/estados intactos y capas limpias",
+          "estado": "PASS",
+          "datos": null
+        }
+      ]
+    },
+    "fixture": "docs/magia_acuerdos_20261012/qa/qa_magia.rpy.txt",
+    "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/magia"
+  },
+  {
+    "grupo": "combos",
+    "codigo": 0,
+    "resultado": {
+      "estado": "PASS",
+      "pruebas": [
+        "Juicio de Vida: efectos, costes y turnos desde cada participante",
+        "Tríada de Acero: efectos, costes y turnos desde cada participante",
+        "Tríada Arcana: efectos, costes y turnos desde cada participante",
+        "Cacería Perfecta: efectos, costes y turnos desde cada participante",
+        "Pacto de Amparo: efectos, costes y turnos desde cada participante",
+        "Acero Fraternal: efectos, costes y turnos desde cada participante",
+        "24 rechazos: PM, caídos, turno pendiente e incapacitación, sin costes parciales",
+        "Silencio bloquea triple de casteo, no daño físico puro",
+        "Cacería respeta inmunidades",
+        "Fusión mágica funciona con seis Dones de Kael",
+        "Fusión conserva anulación por componente",
+        "Absorción sana al rival y el resultado informa recuperación neta",
+        "Cinco dobles de Kael anteriores siguen ejecutándose",
+        "Unión de Aldenbrock conservada",
+        "Afinidad75 para aprender; aprendizaje permanente",
+        "Doble Dorian exige rescate",
+        "Cancelación de objetivo no cobra ni consume turnos",
+        "Render nativo de preparación, unión e impacto de los combos disponibles",
+        "Guardado/carga nativo conserva estados, PM, PV y turnos; limpia animación temporal"
+      ]
+    },
+    "fixture": "docs/combos_estrategicos_20261012/qa.rpy.txt",
+    "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/combos"
+  },
+  {
+    "grupo": "iconos",
+    "codigo": 0,
+    "resultado": {
+      "estado": "PASS",
+      "iconos": 39,
+      "cobertura": [
+        "Todos los estados registrados",
+        "Seis simultáneos por actor",
+        "Aliados y enemigos",
+        "Retirada inmediata y estados vacíos",
+        "Caídos sin iconos",
+        "Ocultación en ritual, ataque y reacción",
+        "Capturas nativas del HUD"
+      ],
+      "nota": "Cambio visual: no modifica efectos ni duraciones."
+    },
+    "fixture": "docs/iconos_estados_20261012/qa.rpy.txt",
+    "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/iconos"
+  },
+  {
+    "grupo": "armas",
+    "codigo": 0,
+    "resultado": {
+      "botin": "victoria real contra goblin: primera pieza garantizada en inventario; no se repite; probabilidades nuevas y botín previo conservados",
+      "acceso": "16 piezas distribuídas en tiendas; stock regional; compra válida, rechazo de pieza ajena; receta elegida y materiales exactos; límite de 10 sin perder recursos",
+      "equipo": {
+        "elyra_atq_antes": 15,
+        "elyra_atq_despues": 18,
+        "dano_antes": 20,
+        "dano_despues": 24,
+        "copias": "una pieza por persona; activa y reserva; vendible sólo sobrante"
+      },
+      "ensayo": "sin bono de arma real en audición ficticia",
+      "guardar": "equipo de activa/reserva, copias y poder conservados al cargar"
+    },
+    "fixture": "tools/armas_accesibles_20261012/qa_armas.rpy",
+    "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/armas"
+  },
+  {
+    "grupo": "ocio",
+    "codigo": 0,
+    "resultado": {
+      "apuestas": "4 juegos; importe libre; invalidos rechazados; cargo y cobro únicos",
+      "accesos": "Mercado Ballenar y Teatro norte herrería Extenia",
+      "guardar_apuesta": "mano y cargo conservados tras cargar, sin redibujar ni doble cobro",
+      "musica": "46 archivos disponibles; antiguo y V3 reproducidos; repetir y guardar/cargar; retorno a Extenia",
+      "funciones": "8 chistes y poesía completa ejecutados; Mira requiere presencia viva en el grupo",
+      "audicion": "victoria y cancelación en combate real; arma falsa, PV ensayo; daño letal evitado y defensa correcta; guardado/carga y retirada; sin cambios en recursos/recompensas/bestiario/XP; combate normal intacto"
+    },
+    "fixture": "tools/ocio_20261012/qa_ocio.rpy",
+    "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/ocio"
+  },
+  {
+    "grupo": "tandas",
+    "codigo": 137,
+    "resultado": {},
+    "fixture": "tools/tandas_20261012/qa_tandas.rpy",
+    "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/tandas"
+  },
+  {
+    "grupo": "ladrones",
+    "codigo": 1,
+    "resultado": {},
+    "fixture": "docs/ladrones_jugables_20261012/QA_AISLADA.rpy.txt",
+    "salida": "/home/gerardo/Desktop/btm/jh/docs/revision_agentes_20261012/qa/ladrones"
+  }
+]

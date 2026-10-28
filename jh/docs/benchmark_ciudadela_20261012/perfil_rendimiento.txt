@@ -1,0 +1,33 @@
+         254802 function calls (252430 primitive calls) in 0.510 seconds
+
+   Ordered by: cumulative time
+   List reduced from 434 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      2/1    0.002    0.001    0.492    0.492 game/99_qa_benchmark.rpy:395(cq_assault)
+        8    0.003    0.000    0.378    0.047 game/99_qa_benchmark.rpy:165(cq_battle)
+      249    0.001    0.000    0.196    0.001 game/99_qa_benchmark.rpy:24(maximos_personaje)
+      203    0.003    0.000    0.195    0.001 game/23_recursos_manual.rpy:5(maximos_personaje)
+      226    0.004    0.000    0.178    0.001 game/23_recursos_manual.rpy:14(asegurar_recursos)
+      995    0.010    0.000    0.155    0.000 game/72_equipo_armas.rpy:27(equipo_objeto)
+      600    0.005    0.000    0.155    0.000 game/73_rituales_elementales.rpy:72(stat_prota)
+        8    0.000    0.000    0.150    0.019 game/99_qa_benchmark.rpy:146(cq_between)
+      600    0.004    0.000    0.147    0.000 game/72_equipo_armas.rpy:78(stat_prota)
+     1189    0.003    0.000    0.137    0.000 /home/gerardo/renpy-8.5.3-sdk/renpy/revertable.py:246(revertable_sorted)
+       52    0.001    0.000    0.134    0.003 game/23_recursos_manual.rpy:9(<lambda>)
+       65    0.006    0.000    0.132    0.002 game/99_qa_benchmark.rpy:73(cq_action)
+     1190    0.005    0.000    0.130    0.000 {built-in method builtins.sorted}
+     2745    0.005    0.000    0.124    0.000 game/72_equipo_armas.rpy:30(<genexpr>)
+     1788    0.021    0.000    0.119    0.000 game/72_equipo_armas.rpy:24(equipo_roster)
+        8    0.000    0.000    0.105    0.013 game/79_armas_accesibles.rpy:63(preparar_batalla)
+        8    0.000    0.000    0.097    0.012 game/77_ocio_teatro_casino.rpy:154(preparar_batalla)
+        8    0.000    0.000    0.097    0.012 game/73_rituales_elementales.rpy:91(preparar_batalla)
+        8    0.000    0.000    0.097    0.012 game/68_campana_arcos.rpy:62(preparar_batalla)
+        8    0.000    0.000    0.096    0.012 game/98_dev_pruebas.rpy:11(preparar_batalla)
+        8    0.000    0.000    0.096    0.012 game/46_asalto_ciudadela.rpy:222(preparar_batalla)
+        8    0.002    0.000    0.096    0.012 game/09_combate.rpy:145(preparar_batalla)
+        8    0.000    0.000    0.086    0.011 game/99_qa_benchmark.rpy:154(<lambda>)
+      166    0.001    0.000    0.062    0.000 game/73_rituales_elementales.rpy:75(stats_companero)
+       48    0.003    0.000    0.061    0.001 game/13_bestiario.rpy:285(bestiario_id)
+
+

@@ -1,0 +1,198 @@
+{
+  "id": "cavern_depths",
+  "title": "Subsuelo · La roca escucha",
+  "version": 3,
+  "seconds": 225.0,
+  "file": "game/audio/ampliacion_20261011/music/v3/cavern_depths-v3.ogg",
+  "sha256": "1cb4c664088a5416db794a620dd2620f346b4ecfb2b88f55fabee598197ec5e0",
+  "master": "docs/audio_ampliacion_20261011/v3/masters/cavern_depths-v3.flac",
+  "master_sha256": "4600fb04e1f4c6a60204e628a4038c9ac6239c3763df4c807adf5105079ccbac",
+  "midi": "docs/audio_ampliacion_20261011/v3/midi/cavern_depths-v3.mid",
+  "midi_sha256": "9fc3d26073815f3ce08fcf47b50b4793c3030a1b91b5486a7d21be14cde69a4f",
+  "gain_db": 38.98,
+  "loudness": {
+    "input_i": "-19.99",
+    "input_tp": "-4.62",
+    "input_lra": "4.80",
+    "input_thresh": "-29.99",
+    "output_i": "-20.18",
+    "output_tp": "-4.80",
+    "output_lra": "4.60",
+    "output_thresh": "-30.18",
+    "normalization_type": "dynamic",
+    "target_offset": "0.18"
+  },
+  "frames": 9922500,
+  "loop_master": {
+    "seam_delta": 0.002082051709294319,
+    "natural_delta_p999": 0.08484324812889099,
+    "rms_before": 0.017110640183091164,
+    "rms_after": 0.1381208896636963,
+    "no_gap_samples": true,
+    "boundary_peak": 0.41134724020957947
+  },
+  "loop_ogg": {
+    "seam_delta": 0.0044126491993665695,
+    "natural_delta_p999": 0.07972729206085205,
+    "rms_before": 0.017052510753273964,
+    "rms_after": 0.13804303109645844,
+    "no_gap_samples": true,
+    "boundary_peak": 0.4180436134338379
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 37.5,
+      "rms_dbfs": -21.71045130312934,
+      "peak": 0.5004680156707764
+    },
+    {
+      "name": "B",
+      "start": 37.5,
+      "end": 75.0,
+      "rms_dbfs": -20.91285598456313,
+      "peak": 0.5170673727989197
+    },
+    {
+      "name": "C",
+      "start": 75.0,
+      "end": 112.5,
+      "rms_dbfs": -22.112473576597438,
+      "peak": 0.4375782012939453
+    },
+    {
+      "name": "Avar",
+      "start": 112.5,
+      "end": 150.0,
+      "rms_dbfs": -21.288126736977322,
+      "peak": 0.5715869665145874
+    },
+    {
+      "name": "Return",
+      "start": 150.0,
+      "end": 187.5,
+      "rms_dbfs": -21.066377658480427,
+      "peak": 0.5873246788978577
+    },
+    {
+      "name": "Link",
+      "start": 187.5,
+      "end": 225.0,
+      "rms_dbfs": -22.748877933677427,
+      "peak": 0.5199337601661682
+    }
+  ],
+  "musical_score": {
+    "id": "cavern_depths",
+    "result": "PASS musical de partitura completa",
+    "bars": 48,
+    "seconds": 225.0,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 115200
+      },
+      {
+        "track": 1,
+        "notes": 132,
+        "first_tick": 0,
+        "end_tick": 115200
+      },
+      {
+        "track": 2,
+        "notes": 88,
+        "first_tick": 0,
+        "end_tick": 115200
+      },
+      {
+        "track": 3,
+        "notes": 19,
+        "first_tick": 28800,
+        "end_tick": 115200
+      },
+      {
+        "track": 4,
+        "notes": 96,
+        "first_tick": 0,
+        "end_tick": 115200
+      },
+      {
+        "track": 5,
+        "notes": 72,
+        "first_tick": 0,
+        "end_tick": 115200
+      },
+      {
+        "track": 6,
+        "notes": 24,
+        "first_tick": 0,
+        "end_tick": 115200
+      }
+    ],
+    "notes": 431,
+    "anchors_checked": 138,
+    "harmonic_events_checked": 394,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 8,
+        "notes": 74,
+        "signature": "48548eb440887a861eb63a704be3b5190ff7987eb2e4ddca495d466029db6270"
+      },
+      {
+        "name": "B",
+        "start_bar": 9,
+        "bars": 8,
+        "notes": 74,
+        "signature": "67c316d006e4dfcdab1cd621b1a3df2d51930e607843392d43cb9434a2d96da7"
+      },
+      {
+        "name": "C",
+        "start_bar": 17,
+        "bars": 8,
+        "notes": 52,
+        "signature": "5fa63cdd21588e7e3bbe051377855d1150a0b70cd2d0c9db59656474c921f741"
+      },
+      {
+        "name": "Avar",
+        "start_bar": 25,
+        "bars": 8,
+        "notes": 76,
+        "signature": "c9e42f56923ee6304232979849d25ca5c0c825d390e814f940d9508f5e85bb2d"
+      },
+      {
+        "name": "Return",
+        "start_bar": 33,
+        "bars": 8,
+        "notes": 84,
+        "signature": "56f44a3d15b665d3301887091c9c929e3277b52990d4b1132d296abd0208b461"
+      },
+      {
+        "name": "Link",
+        "start_bar": 41,
+        "bars": 8,
+        "notes": 71,
+        "signature": "7ddfd4179e0adb74fa827d84af159770427611a66196e9d4e43a83e10e2cfb4d"
+      }
+    ],
+    "end_chord": [
+      0,
+      4,
+      9
+    ],
+    "start_chord": [
+      2,
+      5,
+      9
+    ],
+    "loop_last_melody": 60,
+    "loop_first_melody": 62
+  },
+  "culture": "Galerías naturales y mineras: 5/4 agrupado 3+2, percusión escasa y bajo firme.",
+  "status": "corregida para revisión; sin integrar"
+}

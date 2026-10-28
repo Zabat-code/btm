@@ -1,0 +1,5 @@
+PROPUESTA DEL REY DE LOS LADRONES · SOLO DOCUMENTACIÓN
+
+Empieza por RESUMEN_Y_DECISIONES.txt. PROPUESTA.txt desarrolla personajes, motivaciones, acceso, dos misiones, variantes de gobierno y base de operaciones. FUENTES.txt distingue fuentes originales consultadas, evidencia local y límites de la investigación. VERIFICACION.json e INTEGRIDAD_ANTES.json registran la comprobación de que el juego conserva su contenido.
+
+No se implementó esta historia. No se modificaron AGENTS.md, wiki existente, mapa, arte, Ren, Destigio, otros arcos ni demos. Todo el contenido nuevo está en esta carpeta y requiere decisión del autor.

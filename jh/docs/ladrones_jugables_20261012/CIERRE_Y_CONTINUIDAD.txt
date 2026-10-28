@@ -1,0 +1,28 @@
+CIERRE SOLICITADO POR GERARDO · 12 octubre 2026
+
+El autor pidió documentar y terminar por ahora. Trabajo detenido tras este registro; esperar una nueva indicación antes de ampliar, ajustar balance, producir arte o modificar otras escenas.
+
+ENTREGA ACTUAL
+Historia jugable del gremio de ladrones, cabaña y piratas en JH. Script principal: game/77_gremio_ladrones.rpy. Captura automática tras misión de Ren cerrada, un rehén, tres días, seis planes por NPC/diálogos, jefe y ruta de Dorian, liberación al iniciar asalto, apariciones piratas, casa/refugio y reunión del epílogo. Barco oculto no utilizable por el grupo. Voz del rey inspirada de forma estructural en Dutch, con diálogos originales.
+
+DOCUMENTACIÓN Y RESPALDOS
+ENTREGA.txt: guía de campaña y F10, decisiones, recompensas, compatibilidad y límites.
+VERIFICACION.json: 21 comprobaciones aprobadas y alcance de pruebas.
+QA_RESULTADO.json / QA_CIERRE.json: resultados del motor y recorridos.
+LINT_FINAL.txt: revisión de guion sin incidencias.
+QA_JEFE.png / QA_PLAZA.png: revisión visual.
+antes/ y RESPALDO.json: originales conservados.
+ARCHIVOS_ACTUALES.json: hashes registrados al entregar.
+Las propuestas/revisiones anteriores se conservan en docs/propuesta_rey_ladrones_20261011 como historia de decisiones; su LEEME remite a esta implementación.
+Canon político del autor: docs/politica_autor_20261011/SISTEMAS_POLITICOS.txt.
+
+CÓMO RETOMAR LA PRUEBA
+Volver a abrir JH para cargar scripts actuales. F10 → Rey de los ladrones → Probar misión completa (partida temporal). Elegir acompañante, bajar del barranco a la cabaña y elegir otro como rehén si se quiere conservar ese plan. Terminar con F10/botón inferior: restauración de datos de la partida original.
+Para campaña normal: terminar Ren, reunir al menos dos compañeros disponibles y seguir Puerta Principal → Camino Exterior → Claro costero → Mirador del barranco → Cabaña. Diario guía los siguientes NPC.
+
+PENDIENTES PARA REVISIÓN DEL AUTOR, SIN TRABAJO AUTORIZADO EN CURSO
+— Playtest de dificultad y recursos, especialmente tres oleadas de Dorian antes del rey.
+— Balance provisional de niveles, pagas/XP y encuentros piratas.
+— Decidir si quiere arte propio: se reutilizan sprites y fondos existentes.
+— Revisar detalles de integración documentados: comitiva de dos activos y hasta un tercero en reserva; aviso cuando faltan compañeros; vencimiento sin asalto libera y deja partir; tres apariciones piratas con continuación finita.
+No reconstruir demos ni modificar el editor de mapas por este cierre. No operar ni cerrar el juego/partida del autor. No continuar otros arcos o producción por cuenta propia.

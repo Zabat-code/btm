@@ -1,0 +1,1750 @@
+{
+  "estado": {
+    "rutas": 90,
+    "rutas_completas": 0,
+    "asaltos": 0,
+    "laboratorio": 11745,
+    "completo": true
+  },
+  "bloqueos_ruta": {
+    "sable": 90
+  },
+  "niveles_ruta": {
+    "16": 39,
+    "15": 12,
+    "18": 3,
+    "17": 33,
+    "14": 3
+  },
+  "jefes_laboratorio": {
+    "Dragón de la Falla": {
+      "mochilas": {
+        "0": {
+          "total": 1305,
+          "victorias": 1305,
+          "porcentaje": 100.0,
+          "cortes_2000": 0,
+          "caidos_final": 0,
+          "acciones_mediana": 15
+        },
+        "10": {
+          "total": 1305,
+          "victorias": 1305,
+          "porcentaje": 100.0,
+          "cortes_2000": 0,
+          "caidos_final": 0,
+          "acciones_mediana": 16
+        },
+        "30": {
+          "total": 1305,
+          "victorias": 1305,
+          "porcentaje": 100.0,
+          "cortes_2000": 0,
+          "caidos_final": 0,
+          "acciones_mediana": 16
+        }
+      },
+      "parejas": {
+        "Dorian + Elyra": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 23
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 23
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 23
+          }
+        },
+        "Dorian + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 13
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 13
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 13
+          }
+        },
+        "Dorian + Theron": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 16
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 16
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 16
+          }
+        },
+        "Dorian + Wren": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 25
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 26
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 26
+          }
+        },
+        "Elyra + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 14
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 14
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 14
+          }
+        },
+        "Mira + Dorian": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 22
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 22
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 22
+          }
+        },
+        "Mira + Elyra": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 17
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 17
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 17
+          }
+        },
+        "Mira + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 9
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 9
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 9
+          }
+        },
+        "Mira + Theron": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 13
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 13
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 13
+          }
+        },
+        "Mira + Wren": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 16
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 16
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 16
+          }
+        },
+        "Theron + Elyra": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 15
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 15
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 15
+          }
+        },
+        "Theron + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 8
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 8
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 8
+          }
+        },
+        "Theron + Wren": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 15
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 15
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 15
+          }
+        },
+        "Wren + Elyra": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 27
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 27
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 27
+          }
+        },
+        "Wren + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 13
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 13
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 13
+          }
+        }
+      },
+      "recorridos_previos": {
+        "centrado_misiones": {
+          "0": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 29
+          },
+          "10": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 29
+          },
+          "30": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 29
+          }
+        },
+        "exploracion_frecuente": {
+          "0": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 9
+          },
+          "10": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 9
+          },
+          "30": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 9
+          }
+        },
+        "exploracion_moderada": {
+          "0": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 15
+          },
+          "10": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 15
+          },
+          "30": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 15
+          }
+        }
+      }
+    },
+    "Rey de los ladrones": {
+      "mochilas": {
+        "0": {
+          "total": 1305,
+          "victorias": 1305,
+          "porcentaje": 100.0,
+          "cortes_2000": 0,
+          "caidos_final": 0,
+          "acciones_mediana": 27
+        },
+        "10": {
+          "total": 1305,
+          "victorias": 1305,
+          "porcentaje": 100.0,
+          "cortes_2000": 0,
+          "caidos_final": 0,
+          "acciones_mediana": 28
+        },
+        "30": {
+          "total": 1305,
+          "victorias": 1305,
+          "porcentaje": 100.0,
+          "cortes_2000": 0,
+          "caidos_final": 0,
+          "acciones_mediana": 28
+        }
+      },
+      "parejas": {
+        "Dorian + Elyra": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 29
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 31
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 32
+          }
+        },
+        "Dorian + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 31
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 36
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 38
+          }
+        },
+        "Dorian + Theron": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 20
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 21
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 24
+          }
+        },
+        "Dorian + Wren": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 44
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 52
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 54
+          }
+        },
+        "Elyra + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 23
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 24
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 26
+          }
+        },
+        "Mira + Dorian": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 70
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 65
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 59
+          }
+        },
+        "Mira + Elyra": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 26
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 26
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 25
+          }
+        },
+        "Mira + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 28
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 29
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 27
+          }
+        },
+        "Mira + Theron": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 20
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 20
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 21
+          }
+        },
+        "Mira + Wren": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 31
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 32
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 32
+          }
+        },
+        "Theron + Elyra": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 17
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 18
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 19
+          }
+        },
+        "Theron + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 19
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 20
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 21
+          }
+        },
+        "Theron + Wren": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 23
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 24
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 24
+          }
+        },
+        "Wren + Elyra": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 33
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 34
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 35
+          }
+        },
+        "Wren + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 38
+          },
+          "10": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 39
+          },
+          "30": {
+            "total": 87,
+            "victorias": 87,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 41
+          }
+        }
+      },
+      "recorridos_previos": {
+        "centrado_misiones": {
+          "0": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 29
+          },
+          "10": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 30
+          },
+          "30": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 31
+          }
+        },
+        "exploracion_frecuente": {
+          "0": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 26
+          },
+          "10": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 27
+          },
+          "30": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 28
+          }
+        },
+        "exploracion_moderada": {
+          "0": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 24
+          },
+          "10": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 25
+          },
+          "30": {
+            "total": 435,
+            "victorias": 435,
+            "porcentaje": 100.0,
+            "cortes_2000": 0,
+            "caidos_final": 0,
+            "acciones_mediana": 26
+          }
+        }
+      }
+    },
+    "Destigio": {
+      "mochilas": {
+        "0": {
+          "total": 1305,
+          "victorias": 329,
+          "porcentaje": 25.2,
+          "cortes_2000": 0,
+          "caidos_final": 997,
+          "acciones_mediana": 99
+        },
+        "10": {
+          "total": 1305,
+          "victorias": 455,
+          "porcentaje": 34.9,
+          "cortes_2000": 0,
+          "caidos_final": 870,
+          "acciones_mediana": 122
+        },
+        "30": {
+          "total": 1305,
+          "victorias": 617,
+          "porcentaje": 47.3,
+          "cortes_2000": 0,
+          "caidos_final": 697,
+          "acciones_mediana": 143
+        }
+      },
+      "parejas": {
+        "Dorian + Elyra": {
+          "0": {
+            "total": 87,
+            "victorias": 2,
+            "porcentaje": 2.3,
+            "cortes_2000": 0,
+            "caidos_final": 85,
+            "acciones_mediana": 108
+          },
+          "10": {
+            "total": 87,
+            "victorias": 13,
+            "porcentaje": 14.9,
+            "cortes_2000": 0,
+            "caidos_final": 77,
+            "acciones_mediana": 135
+          },
+          "30": {
+            "total": 87,
+            "victorias": 32,
+            "porcentaje": 36.8,
+            "cortes_2000": 0,
+            "caidos_final": 55,
+            "acciones_mediana": 154
+          }
+        },
+        "Dorian + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 2,
+            "porcentaje": 2.3,
+            "cortes_2000": 0,
+            "caidos_final": 87,
+            "acciones_mediana": 94
+          },
+          "10": {
+            "total": 87,
+            "victorias": 3,
+            "porcentaje": 3.4,
+            "cortes_2000": 0,
+            "caidos_final": 86,
+            "acciones_mediana": 125
+          },
+          "30": {
+            "total": 87,
+            "victorias": 13,
+            "porcentaje": 14.9,
+            "cortes_2000": 0,
+            "caidos_final": 75,
+            "acciones_mediana": 157
+          }
+        },
+        "Dorian + Theron": {
+          "0": {
+            "total": 87,
+            "victorias": 39,
+            "porcentaje": 44.8,
+            "cortes_2000": 0,
+            "caidos_final": 49,
+            "acciones_mediana": 79
+          },
+          "10": {
+            "total": 87,
+            "victorias": 46,
+            "porcentaje": 52.9,
+            "cortes_2000": 0,
+            "caidos_final": 45,
+            "acciones_mediana": 100
+          },
+          "30": {
+            "total": 87,
+            "victorias": 59,
+            "porcentaje": 67.8,
+            "cortes_2000": 0,
+            "caidos_final": 29,
+            "acciones_mediana": 118
+          }
+        },
+        "Dorian + Wren": {
+          "0": {
+            "total": 87,
+            "victorias": 18,
+            "porcentaje": 20.7,
+            "cortes_2000": 0,
+            "caidos_final": 69,
+            "acciones_mediana": 162
+          },
+          "10": {
+            "total": 87,
+            "victorias": 24,
+            "porcentaje": 27.6,
+            "cortes_2000": 0,
+            "caidos_final": 63,
+            "acciones_mediana": 202
+          },
+          "30": {
+            "total": 87,
+            "victorias": 31,
+            "porcentaje": 35.6,
+            "cortes_2000": 0,
+            "caidos_final": 56,
+            "acciones_mediana": 263
+          }
+        },
+        "Elyra + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 0,
+            "porcentaje": 0.0,
+            "cortes_2000": 0,
+            "caidos_final": 87,
+            "acciones_mediana": 80
+          },
+          "10": {
+            "total": 87,
+            "victorias": 8,
+            "porcentaje": 9.2,
+            "cortes_2000": 0,
+            "caidos_final": 82,
+            "acciones_mediana": 112
+          },
+          "30": {
+            "total": 87,
+            "victorias": 23,
+            "porcentaje": 26.4,
+            "cortes_2000": 0,
+            "caidos_final": 66,
+            "acciones_mediana": 137
+          }
+        },
+        "Mira + Dorian": {
+          "0": {
+            "total": 87,
+            "victorias": 9,
+            "porcentaje": 10.3,
+            "cortes_2000": 0,
+            "caidos_final": 81,
+            "acciones_mediana": 158
+          },
+          "10": {
+            "total": 87,
+            "victorias": 13,
+            "porcentaje": 14.9,
+            "cortes_2000": 0,
+            "caidos_final": 76,
+            "acciones_mediana": 185
+          },
+          "30": {
+            "total": 87,
+            "victorias": 23,
+            "porcentaje": 26.4,
+            "cortes_2000": 0,
+            "caidos_final": 66,
+            "acciones_mediana": 266
+          }
+        },
+        "Mira + Elyra": {
+          "0": {
+            "total": 87,
+            "victorias": 20,
+            "porcentaje": 23.0,
+            "cortes_2000": 0,
+            "caidos_final": 67,
+            "acciones_mediana": 102
+          },
+          "10": {
+            "total": 87,
+            "victorias": 36,
+            "porcentaje": 41.4,
+            "cortes_2000": 0,
+            "caidos_final": 51,
+            "acciones_mediana": 108
+          },
+          "30": {
+            "total": 87,
+            "victorias": 55,
+            "porcentaje": 63.2,
+            "cortes_2000": 0,
+            "caidos_final": 32,
+            "acciones_mediana": 123
+          }
+        },
+        "Mira + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 0,
+            "porcentaje": 0.0,
+            "cortes_2000": 0,
+            "caidos_final": 87,
+            "acciones_mediana": 102
+          },
+          "10": {
+            "total": 87,
+            "victorias": 19,
+            "porcentaje": 21.8,
+            "cortes_2000": 0,
+            "caidos_final": 68,
+            "acciones_mediana": 130
+          },
+          "30": {
+            "total": 87,
+            "victorias": 26,
+            "porcentaje": 29.9,
+            "cortes_2000": 0,
+            "caidos_final": 61,
+            "acciones_mediana": 168
+          }
+        },
+        "Mira + Theron": {
+          "0": {
+            "total": 87,
+            "victorias": 59,
+            "porcentaje": 67.8,
+            "cortes_2000": 0,
+            "caidos_final": 32,
+            "acciones_mediana": 50
+          },
+          "10": {
+            "total": 87,
+            "victorias": 65,
+            "porcentaje": 74.7,
+            "cortes_2000": 0,
+            "caidos_final": 24,
+            "acciones_mediana": 70
+          },
+          "30": {
+            "total": 87,
+            "victorias": 67,
+            "porcentaje": 77.0,
+            "cortes_2000": 0,
+            "caidos_final": 20,
+            "acciones_mediana": 76
+          }
+        },
+        "Mira + Wren": {
+          "0": {
+            "total": 87,
+            "victorias": 28,
+            "porcentaje": 32.2,
+            "cortes_2000": 0,
+            "caidos_final": 59,
+            "acciones_mediana": 145
+          },
+          "10": {
+            "total": 87,
+            "victorias": 33,
+            "porcentaje": 37.9,
+            "cortes_2000": 0,
+            "caidos_final": 54,
+            "acciones_mediana": 175
+          },
+          "30": {
+            "total": 87,
+            "victorias": 48,
+            "porcentaje": 55.2,
+            "cortes_2000": 0,
+            "caidos_final": 39,
+            "acciones_mediana": 186
+          }
+        },
+        "Theron + Elyra": {
+          "0": {
+            "total": 87,
+            "victorias": 50,
+            "porcentaje": 57.5,
+            "cortes_2000": 0,
+            "caidos_final": 39,
+            "acciones_mediana": 66
+          },
+          "10": {
+            "total": 87,
+            "victorias": 65,
+            "porcentaje": 74.7,
+            "cortes_2000": 0,
+            "caidos_final": 24,
+            "acciones_mediana": 77
+          },
+          "30": {
+            "total": 87,
+            "victorias": 66,
+            "porcentaje": 75.9,
+            "cortes_2000": 0,
+            "caidos_final": 22,
+            "acciones_mediana": 85
+          }
+        },
+        "Theron + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 23,
+            "porcentaje": 26.4,
+            "cortes_2000": 0,
+            "caidos_final": 68,
+            "acciones_mediana": 67
+          },
+          "10": {
+            "total": 87,
+            "victorias": 24,
+            "porcentaje": 27.6,
+            "cortes_2000": 0,
+            "caidos_final": 65,
+            "acciones_mediana": 89
+          },
+          "30": {
+            "total": 87,
+            "victorias": 33,
+            "porcentaje": 37.9,
+            "cortes_2000": 0,
+            "caidos_final": 55,
+            "acciones_mediana": 107
+          }
+        },
+        "Theron + Wren": {
+          "0": {
+            "total": 87,
+            "victorias": 50,
+            "porcentaje": 57.5,
+            "cortes_2000": 0,
+            "caidos_final": 39,
+            "acciones_mediana": 76
+          },
+          "10": {
+            "total": 87,
+            "victorias": 53,
+            "porcentaje": 60.9,
+            "cortes_2000": 0,
+            "caidos_final": 34,
+            "acciones_mediana": 108
+          },
+          "30": {
+            "total": 87,
+            "victorias": 71,
+            "porcentaje": 81.6,
+            "cortes_2000": 0,
+            "caidos_final": 17,
+            "acciones_mediana": 115
+          }
+        },
+        "Wren + Elyra": {
+          "0": {
+            "total": 87,
+            "victorias": 15,
+            "porcentaje": 17.2,
+            "cortes_2000": 0,
+            "caidos_final": 75,
+            "acciones_mediana": 156
+          },
+          "10": {
+            "total": 87,
+            "victorias": 26,
+            "porcentaje": 29.9,
+            "cortes_2000": 0,
+            "caidos_final": 61,
+            "acciones_mediana": 165
+          },
+          "30": {
+            "total": 87,
+            "victorias": 36,
+            "porcentaje": 41.4,
+            "cortes_2000": 0,
+            "caidos_final": 51,
+            "acciones_mediana": 197
+          }
+        },
+        "Wren + Sable": {
+          "0": {
+            "total": 87,
+            "victorias": 14,
+            "porcentaje": 16.1,
+            "cortes_2000": 0,
+            "caidos_final": 73,
+            "acciones_mediana": 133
+          },
+          "10": {
+            "total": 87,
+            "victorias": 27,
+            "porcentaje": 31.0,
+            "cortes_2000": 0,
+            "caidos_final": 60,
+            "acciones_mediana": 165
+          },
+          "30": {
+            "total": 87,
+            "victorias": 34,
+            "porcentaje": 39.1,
+            "cortes_2000": 0,
+            "caidos_final": 53,
+            "acciones_mediana": 198
+          }
+        }
+      },
+      "recorridos_previos": {
+        "centrado_misiones": {
+          "0": {
+            "total": 435,
+            "victorias": 10,
+            "porcentaje": 2.3,
+            "cortes_2000": 0,
+            "caidos_final": 427,
+            "acciones_mediana": 109
+          },
+          "10": {
+            "total": 435,
+            "victorias": 26,
+            "porcentaje": 6.0,
+            "cortes_2000": 0,
+            "caidos_final": 410,
+            "acciones_mediana": 127
+          },
+          "30": {
+            "total": 435,
+            "victorias": 67,
+            "porcentaje": 15.4,
+            "cortes_2000": 0,
+            "caidos_final": 369,
+            "acciones_mediana": 150
+          }
+        },
+        "exploracion_frecuente": {
+          "0": {
+            "total": 435,
+            "victorias": 231,
+            "porcentaje": 53.1,
+            "cortes_2000": 0,
+            "caidos_final": 216,
+            "acciones_mediana": 91
+          },
+          "10": {
+            "total": 435,
+            "victorias": 319,
+            "porcentaje": 73.3,
+            "cortes_2000": 0,
+            "caidos_final": 128,
+            "acciones_mediana": 111
+          },
+          "30": {
+            "total": 435,
+            "victorias": 390,
+            "porcentaje": 89.7,
+            "cortes_2000": 0,
+            "caidos_final": 52,
+            "acciones_mediana": 121
+          }
+        },
+        "exploracion_moderada": {
+          "0": {
+            "total": 435,
+            "victorias": 88,
+            "porcentaje": 20.2,
+            "cortes_2000": 0,
+            "caidos_final": 354,
+            "acciones_mediana": 96
+          },
+          "10": {
+            "total": 435,
+            "victorias": 110,
+            "porcentaje": 25.3,
+            "cortes_2000": 0,
+            "caidos_final": 332,
+            "acciones_mediana": 122
+          },
+          "30": {
+            "total": 435,
+            "victorias": 160,
+            "porcentaje": 36.8,
+            "cortes_2000": 0,
+            "caidos_final": 276,
+            "acciones_mediana": 150
+          }
+        }
+      }
+    }
+  },
+  "combates_recorrido": {
+    "Cacería de goblins / contrato Wren": {
+      "total": 276,
+      "victorias": 276,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 9.0
+    },
+    "contrato Wren sendero_karmilla": {
+      "total": 363,
+      "victorias": 363,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 15
+    },
+    "contrato Wren cruce_cueva_huida": {
+      "total": 357,
+      "victorias": 357,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 15
+    },
+    "Regreso al refugio cruce_cueva_huida": {
+      "total": 141,
+      "victorias": 141,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 19
+    },
+    "Silvan manada 1": {
+      "total": 90,
+      "victorias": 90,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 13.5
+    },
+    "Silvan manada 2": {
+      "total": 90,
+      "victorias": 90,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 13.0
+    },
+    "Silvan alfa": {
+      "total": 90,
+      "victorias": 90,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 12.0
+    },
+    "Registro robado": {
+      "total": 90,
+      "victorias": 90,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 4.0
+    },
+    "Viaje códice cruce_cueva_huida": {
+      "total": 48,
+      "victorias": 48,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 6.0
+    },
+    "Viaje Guardián del códice cruce_cueva_huida": {
+      "total": 54,
+      "victorias": 54,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 9.0
+    },
+    "Guardián del códice": {
+      "total": 90,
+      "victorias": 90,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 7.0
+    },
+    "Misión veinte ents previa a jefes sendero_karmilla": {
+      "total": 1044,
+      "victorias": 1044,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 8.0
+    },
+    "Misión veinte ents previa a jefes cruce_cueva_huida": {
+      "total": 951,
+      "victorias": 951,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 7
+    },
+    "Troll rescate Dorian": {
+      "total": 201,
+      "victorias": 90,
+      "porcentaje": 44.8,
+      "cortes_2000": 0,
+      "caidos_final": 126,
+      "acciones_mediana": 160
+    },
+    "entrenamiento cruce_cueva_huida": {
+      "total": 966,
+      "victorias": 966,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 4.0
+    },
+    "entrenamiento sendero_karmilla": {
+      "total": 1089,
+      "victorias": 1089,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 4
+    },
+    "Gorrak 1": {
+      "total": 90,
+      "victorias": 90,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 28.0
+    },
+    "Gorrak 2": {
+      "total": 108,
+      "victorias": 90,
+      "porcentaje": 83.3,
+      "cortes_2000": 0,
+      "caidos_final": 24,
+      "acciones_mediana": 132.5
+    },
+    "Duelo recluta Sable": {
+      "total": 582,
+      "victorias": 0,
+      "porcentaje": 0.0,
+      "cortes_2000": 0,
+      "caidos_final": 582,
+      "acciones_mediana": 40.0
+    },
+    "Viaje Cacería de goblins / contrato Wren cruce_cueva_huida": {
+      "total": 54,
+      "victorias": 54,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 14.0
+    },
+    "Viaje Cacería de goblins / contrato Wren sendero_karmilla": {
+      "total": 30,
+      "victorias": 30,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 13.5
+    },
+    "Viaje Registro robado sendero_karmilla": {
+      "total": 33,
+      "victorias": 33,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 20
+    },
+    "Viaje códice sendero_karmilla": {
+      "total": 30,
+      "victorias": 30,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 10.0
+    },
+    "Regreso al refugio sendero_karmilla": {
+      "total": 18,
+      "victorias": 18,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 17.0
+    },
+    "Viaje Guardián del códice sendero_karmilla": {
+      "total": 24,
+      "victorias": 24,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 7.0
+    },
+    "Viaje Registro robado cruce_cueva_huida": {
+      "total": 15,
+      "victorias": 15,
+      "porcentaje": 100.0,
+      "cortes_2000": 0,
+      "caidos_final": 0,
+      "acciones_mediana": 15
+    }
+  },
+  "derrotas_por_enemigos": {},
+  "bajas_por_enemigos": {},
+  "ordinarios": {
+    "total": 5763,
+    "victorias": 5763,
+    "porcentaje": 100.0,
+    "cortes_2000": 0,
+    "caidos_final": 0,
+    "acciones_mediana": 7
+  },
+  "aleatorios": {
+    "total": 3162,
+    "victorias": 3162,
+    "porcentaje": 100.0,
+    "cortes_2000": 0,
+    "caidos_final": 0,
+    "acciones_mediana": 11.0
+  },
+  "derrotas_aleatorias_por_enemigos": {}
+}

@@ -1,0 +1,1 @@
+PASS: instrucciones, condiciones, menús, flags, recursos y resultados de 58_revision_aldea conservados; solo cambia diálogo/mensaje.

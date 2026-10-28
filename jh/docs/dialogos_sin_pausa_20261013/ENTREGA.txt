@@ -1,0 +1,1 @@
+Retiradas renpy.pause(.12) y renpy.pause(.50) de iniciar_conversacion_nodo: 0.62 segundos de espera explícita eliminados. Movimiento ATL conservado y diálogo sin espera impuesta. La carga/cálculo inicial de perfiles permanece; no prometer eliminación de toda demora. Solo JH, demos intactas. Lint exit0.

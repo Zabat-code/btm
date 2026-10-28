@@ -1,0 +1,720 @@
+{
+  "goblin_ratero": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/goblin_ratero-boceto-simple-v1.png",
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "lobo_ceniza": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/lobo_ceniza-boceto-simple-v1.png",
+    "qa_visual": true,
+    "validacion": {
+      "resolucion": [
+        1373,
+        1145
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox_alpha": [
+        0,
+        0,
+        1340,
+        1145
+      ],
+      "bytes": 2585853,
+      "sha256": "cf92b508aa56ca5a908ffbb677a5888355b0642c40a56d59f8b8f370c203ce73"
+    },
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "jabalí_acorazado": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/jabali_acorazado-boceto-simple-v1.png",
+    "qa_visual": true,
+    "validacion": {
+      "resolucion": [
+        1374,
+        1145
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox_alpha": [
+        0,
+        9,
+        1344,
+        1145
+      ],
+      "bytes": 2474667,
+      "sha256": "e541a90f6fca7a1c190aec505f89b1f5e1bcd262b922491f010147fbfdf7519b"
+    },
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "goblin_merodeador": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/goblin_merodeador-boceto-simple-v1.png",
+    "qa_visual": true,
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        244
+      ],
+      "bbox_alpha": [
+        0,
+        11,
+        1024,
+        1536
+      ],
+      "bytes": 2646992,
+      "sha256": "337fb34c22dc920b65aa1b8e430197bdf1ed2628c236fa106771773c19e04c08"
+    },
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "ent_joven": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/ent_joven-boceto-simple-v1.png",
+    "qa_visual": true,
+    "validacion": {
+      "resolucion": [
+        1122,
+        1402
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox_alpha": [
+        0,
+        11,
+        1104,
+        1402
+      ],
+      "bytes": 2509847,
+      "sha256": "433c02e29e831b36e4e209412f460cb535f85cfcbe843f7e70d99a711f0e4aac"
+    },
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "troll_bosque": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/troll_bosque-boceto-simple-v1.png",
+    "qa_visual": true,
+    "validacion": {
+      "resolucion": [
+        1086,
+        1448
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox_alpha": [
+        0,
+        0,
+        1086,
+        1448
+      ],
+      "bytes": 3080423,
+      "sha256": "a11f00d79a38e1a7532e7d706f0e1fac83a470d7ffb429f9ca6b0b0059307f09"
+    },
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "alraune_medicinal": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/alraune_medicinal-boceto-simple-v1.png",
+    "qa_visual": true,
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "bbox_alpha": [
+        0,
+        0,
+        1024,
+        1536
+      ],
+      "bytes": 3154917,
+      "sha256": "b9384221a8d4fec1a36287bdfebfe22ca7b59d5f51a59594853ffc9b434b768f"
+    },
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "guardian_codice": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/guardian_codice-boceto-simple-v1.png",
+    "qa_visual": true,
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        0,
+        29,
+        1004,
+        1536
+      ],
+      "bytes": 2625922,
+      "sha256": "c2fd4fc811adeebcb9142b45535938cea614214caa8853e01b734c2558a158e5"
+    },
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "arena_novato": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/arena_novato-boceto-simple-v1.png",
+    "qa_visual": true,
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        0,
+        3,
+        1023,
+        1520
+      ],
+      "bytes": 2202482,
+      "sha256": "5da3db39247485d731a7d3ac4e417c94f6b12d024b6b12884d6309dd5a92e2be"
+    },
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "arena_veterano": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/arena_veterano-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        0,
+        0,
+        1023,
+        1536
+      ],
+      "bytes": 2444002,
+      "sha256": "cfe83c163009d2d6d6918349f56f2558642a604fc0840f545358cfe3f7df3a4e"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "arena_dupla": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/arena_dupla-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        19,
+        19,
+        1013,
+        1508
+      ],
+      "bytes": 2519125,
+      "sha256": "cf3519ce699fb3eda015337b36a4856ce300ebc23f614561b5388181a2df33bb"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "manticora_alfa": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/manticora_alfa-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        240
+      ],
+      "bbox_alpha": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "bytes": 2113737,
+      "sha256": "9705ec665eda332a8a784d712ce10b074c6cdcb70a51408bf24de54153d7d204"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "ciclope_acorazado": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/ciclope_acorazado-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1122,
+        1402
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox_alpha": [
+        0,
+        31,
+        1109,
+        1402
+      ],
+      "bytes": 2715495,
+      "sha256": "4d3761b5f5a005494ee9c03c5ea4014092723f8ea9a1ea636e35c0c24ece5b0a"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "sable": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/sable-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        0,
+        18,
+        1024,
+        1536
+      ],
+      "bytes": 2371723,
+      "sha256": "9b61d7b91aa2b0645e35fc554c616a8c8d800281f0500bc173b804ba80aadbba"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "gorrak": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/gorrak-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        240
+      ],
+      "bbox_alpha": [
+        0,
+        0,
+        1024,
+        1536
+      ],
+      "bytes": 1986991,
+      "sha256": "4da4ac953509ed1f3d440f695660724897f9471d90782e6dfcb1f905642284c2"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "cuervo_del_bosque": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/cuervo_del_bosque-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        242
+      ],
+      "bbox_alpha": [
+        21,
+        0,
+        1522,
+        1024
+      ],
+      "bytes": 1594684,
+      "sha256": "674735372143eb507baec74d4af0471dcb3ef1d15a8d7d3a4bcb87d29fd4c22e"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "karmilla": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/karmilla-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        0,
+        0,
+        1023,
+        1536
+      ],
+      "bytes": 2426377,
+      "sha256": "3bd6d17c7ab24ee25199f71df51255e04f6a175deec836e4e757561893017eb9"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "karmilla_arpia": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/karmilla_arpia-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        0,
+        23,
+        1024,
+        1536
+      ],
+      "bytes": 3221421,
+      "sha256": "7df72fe0962f8a0f22b1dd82d2701b7555dda97cd0312b1d1e4bb6344741b140"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "destigio": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/destigio-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        252
+      ],
+      "bbox_alpha": [
+        0,
+        0,
+        1024,
+        1536
+      ],
+      "bytes": 2513836,
+      "sha256": "8f0c878b3dcc2dc2861a7163ee7754eac351546c4a75b9531597415df440ed27"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "echidna": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/echidna-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        0,
+        13,
+        1024,
+        1536
+      ],
+      "bytes": 2499766,
+      "sha256": "5985866b21a49ea84f92fad274522cee46471d16b6ab375c71a23e3eb7511e4a"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "lobo_lider_huerto": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/lobo_lider_huerto-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1304,
+        1206
+      ],
+      "alpha": [
+        0,
+        253
+      ],
+      "bbox_alpha": [
+        0,
+        0,
+        1304,
+        1206
+      ],
+      "bytes": 2202843,
+      "sha256": "2401b36d6059b44adb40a22c4669bef71f2d8b0a3387654ec35c00f9fd5320bb"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "cuervo_karmilla": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/cuervo_karmilla-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        240
+      ],
+      "bbox_alpha": [
+        19,
+        0,
+        1518,
+        1024
+      ],
+      "bytes": 1624151,
+      "sha256": "3e2050ccb385f8223c0f38082c55102c10c594df1f436fa9c00ca6d2b0069978"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "sabueso_brasas": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/sabueso_brasas-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        245
+      ],
+      "bbox_alpha": [
+        0,
+        0,
+        1524,
+        1024
+      ],
+      "bytes": 2251557,
+      "sha256": "a27ffe73b7bafe5540569c9e45cf4246206e6ff8ab24e9fac526cb0923f90479"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "serpiente_mareal": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/serpiente_mareal-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        0,
+        5,
+        1533,
+        1024
+      ],
+      "bytes": 2668049,
+      "sha256": "d7d0c142749aa0fdf481aa26425ca1b81c0ff8a307dbf7ea625ffe2db3d144fc"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "coloso_raiz": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/coloso_raiz-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        0,
+        10,
+        1024,
+        1536
+      ],
+      "bytes": 3103583,
+      "sha256": "cb830d102a79b3514d2449ce52090ba280f4cea1be2818101a675690fd9c5c6e"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "grifo_tormenta": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/grifo_tormenta-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        0,
+        0,
+        1528,
+        1024
+      ],
+      "bytes": 2849881,
+      "sha256": "512e9dfeba94ef39d797cd5320b3dfa1dcf9993b23c17d7c18c8c926d56ad8b2"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "dragon_ceniza": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/dragon_ceniza-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        0,
+        3,
+        1536,
+        1024
+      ],
+      "bytes": 2746079,
+      "sha256": "3ad24ccc53a41da4078c75ea1c409a4c44add4c7ff96524be19aa35cc28260b2"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "caballero_zombi": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/caballero_zombi-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        230
+      ],
+      "bbox_alpha": [
+        0,
+        14,
+        1024,
+        1536
+      ],
+      "bytes": 1673985,
+      "sha256": "07a5883a7539d28f059d5ced386c8bd1205565aea2bfe0481225524f06232149"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "berto": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/berto-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        212
+      ],
+      "bbox_alpha": [
+        59,
+        19,
+        978,
+        1536
+      ],
+      "bytes": 1441904,
+      "sha256": "060d3abbe51366d86534188b7d1bf9ace6486672df2cf97c2f4d7522fc57d3c8"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "forastero": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/forastero-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        0,
+        11,
+        1024,
+        1536
+      ],
+      "bytes": 2411541,
+      "sha256": "d5a33f84e5c643044e092c52d236b705382593e67aa75f4fb4e742bdf2f6f36e"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "troll_rocas": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/troll_rocas-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1086,
+        1448
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox_alpha": [
+        0,
+        33,
+        1086,
+        1448
+      ],
+      "bytes": 3102278,
+      "sha256": "f389af165780b259f7b50879e1d88b88be98efb8bb0a55d58244fdcbea82c89c"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  },
+  "sirena_matriarca": {
+    "original": "/home/gerardo/Desktop/btm/jh/game/images/bestiario/bocetos_simples/sirena_matriarca-boceto-simple-v1.png",
+    "validacion": {
+      "resolucion": [
+        1024,
+        1536
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "bbox_alpha": [
+        33,
+        11,
+        1024,
+        1522
+      ],
+      "bytes": 2648854,
+      "sha256": "5c85746e436ac5e4468320f235c8d62c0407a8ea10847483e2bca999f4e4b120"
+    },
+    "qa_visual": true,
+    "revision_visual": "PNG visto sobre fondo claro en el visor: figura completa, identidad y trazo de lápiz simples."
+  }
+}

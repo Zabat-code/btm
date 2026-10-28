@@ -1,0 +1,18 @@
+{
+  "developer": false,
+  "batallas": [
+    [
+      "Gorrak"
+    ],
+    [
+      "Gorrak"
+    ],
+    [
+      "Sable"
+    ]
+  ],
+  "gorrak_victorias": 2,
+  "sable_reclutada": true,
+  "f10_ausente": true,
+  "destigio_dia30": true
+}

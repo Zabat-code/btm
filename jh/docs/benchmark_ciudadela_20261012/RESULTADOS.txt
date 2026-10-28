@@ -1,0 +1,53 @@
+BENCHMARK CIUDADELA · RESULTADOS Y ORDEN DE DIFICULTAD
+Escenario: llegada nivel 4, armas de Ciudadela ya adquiridas, reclutar seis compañeros y preparar tónicos antes del día 30.
+Simulación de reglas nativas; cinco semillas exploratorias por Don y ruta. No sustituye prueba humana del reloj.
+
+Ruta centrado_misiones: 29/30 completan todos los requisitos con la política del bot; niveles {14: 16, 15: 10, 16: 1, 13: 2}; bloqueos {'sable': 1}.
+Ruta exploracion_moderada: 29/30 completan todos los requisitos con la política del bot; niveles {18: 13, 16: 3, 17: 7, 19: 6}; bloqueos {'sable': 1}.
+Ruta exploracion_frecuente: 29/30 completan todos los requisitos con la política del bot; niveles {24: 10, 18: 1, 21: 2, 23: 7, 25: 5, 19: 1, 22: 3}; bloqueos {'sable': 1}.
+
+ASALTO COMPLETO: RECURSOS CONSERVADOS
+0 objetos: asalto 100.0% (1305/1305); Destigio aislado 100.0%; mochilas no financiables 0/1305.
+10 objetos: asalto 100.0% (1305/1305); Destigio aislado 100.0%; mochilas no financiables 510/1305.
+30 objetos: asalto 100.0% (1305/1305); Destigio aislado 100.0%; mochilas no financiables 1305/1305.
+
+VARIANTES POR DON
+fuego: 0 objetos 100.0%, 10 objetos 100.0%, 30 objetos 100.0%
+agua: 0 objetos 100.0%, 10 objetos 100.0%, 30 objetos 100.0%
+tierra: 0 objetos 100.0%, 10 objetos 100.0%, 30 objetos 100.0%
+aire: 0 objetos 100.0%, 10 objetos 100.0%, 30 objetos 100.0%
+luz: 0 objetos 100.0%, 10 objetos 100.0%, 30 objetos 100.0%
+sombra: 0 objetos 100.0%, 10 objetos 100.0%, 30 objetos 100.0%
+
+PAREJAS: DESTIGIO AISLADO CON MISMO NIVEL/EQUIPO POR CHECKPOINT
+Orden: tasa de victoria con0/10/30; desempate por caídos y acciones. No atribuir fracasos de rescate a una pareja que todavía no estaba disponible.
+mira + elyra: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 11.0 acciones promedio.
+mira + theron: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 11.6 acciones promedio.
+mira + wren: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 12.4 acciones promedio.
+theron + elyra: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 12.5 acciones promedio.
+wren + elyra: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 13.0 acciones promedio.
+elyra + sable: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 13.0 acciones promedio.
+dorian + elyra: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 13.3 acciones promedio.
+theron + wren: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 13.5 acciones promedio.
+mira + sable: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 14.9 acciones promedio.
+dorian + theron: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 15.0 acciones promedio.
+theron + sable: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 15.6 acciones promedio.
+mira + dorian: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 16.4 acciones promedio.
+dorian + wren: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 19.5 acciones promedio.
+wren + sable: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 25.0 acciones promedio.
+dorian + sable: E1 Muy fácil | 0=100.0%,10=100.0%,30=100.0% | 25.8 acciones promedio.
+
+PRERREQUISITOS Y JEFES EN LA PREPARACIÓN
+Cada intento conserva su nivel, día y mochila real. Tasas descriptivas: los reintentos de una misma ruta no son muestras independientes.
+Guardián del códice: 100.0% (90/90) | nivel mediano 8.0 (8–9) | 0 intentos con caídos.
+Troll rescate Dorian: 100.0% (90/90) | nivel mediano 13.0 (10–15) | 3 intentos con caídos.
+Gorrak 1: 100.0% (90/90) | nivel mediano 13.0 (10–15) | 0 intentos con caídos.
+Gorrak 2: 100.0% (90/90) | nivel mediano 13.0 (11–15) | 0 intentos con caídos.
+Duelo recluta Sable: 36.7% (87/237) | nivel mediano 14 (11–16) | 177 intentos con caídos.
+
+LECTURA PARA AJUSTAR
+Conservar comunes si permiten progreso con pocos costes. Revisar primero los jefes/prerrequisitos que bloquean reclutas, obligan a entrenar o consumen el plazo. Comparar con la facilidad posterior de Destigio antes de subir su daño.
+Los niveles surgieron de EXP real de la ruta; completar veinte ents antes de jefes y entrenar tras fallos son políticas del bot, no requisitos narrativos.
+Las compras de armas iniciales se suponen realizadas (376 monedas nominales);150oro iniciales reservados para Wren. El dinero informado excluye esas armas iniciales; no certifica economía total. Los paquetes de asalto son escenarios condicionados: marcar no financiables sin presentarlos como compras realizadas.
+El bot se retira después de ocho intentos de jefe o al alcanzar día 30. Un error de ruta no demuestra imposibilidad absoluta de reclutar; revisar también día de retirada.
+No se ha modificado balance. Escalas y variables en ESCALAS_Y_VARIABLES.txt; auditoría y límites en AUDITORIA_DEL_ARNES.txt.

@@ -1,0 +1,15 @@
+{
+  "mecanicas_previas_identicas": true,
+  "scripts": {
+    "09_combate.rpy": "0a84fd16101a216e4ea0a1407bc4e7e4389192fd32c91f20de2c7a3a01b6a45e",
+    "15_tecnicas_combinadas.rpy": "d4a1bd6b6af79eed543697b51c00377ab31c87e5229069ff414ad76f7477ed01",
+    "28_revision_jugabilidad.rpy": "e3af557f4af7f8ce25dc2292abe174e89f9a2c21c5723f7254115d15f41d2842",
+    "59_combos_freemium.rpy": "53513b66455d7397ed8973d5a8d88f13dec22192b7a60d77ceb170a1746aa629",
+    "73_rituales_elementales.rpy": "a72154a260912eae9d5628d54155e68a136ca623b9848f093364c8ab43c1b03d",
+    "77_ocio_teatro_casino.rpy": "ecbf3a1c224ae5dd2ebc89ba13e45e87a56ab1f804e93717e612ee9690bc25c2",
+    "screens.rpy": "a662e6daa177453798852ec1b9ab0b4e231ea504ed01e21ff636173590bf8a5a",
+    "80_interfaz_combate_dones.rpy": "290c930fd5a253fa664836b3f539301215d64c84f03f0586560be4e5d9304a29"
+  },
+  "copiado_demo": true,
+  "fuente_y_licencia": true
+}

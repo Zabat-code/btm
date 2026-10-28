@@ -1,0 +1,94 @@
+{
+  "04_nodos_base.rpy": {
+    "fuente": "ea45464528a8b56a9f0fa65ac1dcbf28f9674d3ba7483067aee08c9b618fba67",
+    "demo": "d1958bcc1d2e4fa8cea2d1b49cb33e7738c98a36e875fa89e37a670ad5bb5295"
+  },
+  "09_combate.rpy": {
+    "fuente": "38301e04c333496b105cb0400303b52b0b0a9e1d52cb662e4dc55797c1b9c530",
+    "demo": "38301e04c333496b105cb0400303b52b0b0a9e1d52cb662e4dc55797c1b9c530"
+  },
+  "11_mochila.rpy": {
+    "fuente": "e23ead34e6a8d0c1dada7bb27490e32d13277d5930c87e23032203dc919fdcab",
+    "demo": "026f4f48a42db5a2ff81b4f0a49bcff475a4d1f234b22798d575d3d32f22c46f"
+  },
+  "13_diario_campo.rpy": {
+    "fuente": "ea20219bedf17dad94296fd061c833c7b49e5ab1e60c8fcec7bc263f0c2c0ea0",
+    "demo": "ea20219bedf17dad94296fd061c833c7b49e5ab1e60c8fcec7bc263f0c2c0ea0"
+  },
+  "17_magia.rpy": {
+    "fuente": "5f95fe9d399e626075ee4e01d160a07a5953a97126c2788c0ba6c6215e19807a",
+    "demo": "5f95fe9d399e626075ee4e01d160a07a5953a97126c2788c0ba6c6215e19807a"
+  },
+  "23_recursos_manual.rpy": {
+    "fuente": "66a5c5d678e949d11d69ece14ebe1f96f4c8948d6d337f73d92ec7f3956485ed",
+    "demo": "66a5c5d678e949d11d69ece14ebe1f96f4c8948d6d337f73d92ec7f3956485ed"
+  },
+  "59_combos_freemium.rpy": {
+    "fuente": "9935bc6a73675e70e87edd07fe9c5597807d03f298a98f3dc26e7b9cbcb9ded5",
+    "demo": "9935bc6a73675e70e87edd07fe9c5597807d03f298a98f3dc26e7b9cbcb9ded5"
+  },
+  "59_revision_playtest.rpy": {
+    "fuente": "22c7e3e0b6b33e9f669dc64964780fd5b2a136d1147c7341694cbe138469807f",
+    "demo": "8426bc33dba1a420a76110b7020184729e09bf773e3a427f5dc4e337fc61044b"
+  },
+  "65_campana_nodos.rpy": {
+    "fuente": "9b1aebe2c80c30c53abef045f274cb64f149c60db0a5f5f1ec71f15411c4a22a",
+    "demo": "9b1aebe2c80c30c53abef045f274cb64f149c60db0a5f5f1ec71f15411c4a22a"
+  },
+  "70_repertorio_combate.rpy": {
+    "fuente": "aa16e134a42be9e1560ba0396e04e229f25c8987bdf322bbda0c1640acf7479d",
+    "demo": "aa16e134a42be9e1560ba0396e04e229f25c8987bdf322bbda0c1640acf7479d"
+  },
+  "72_equipo_armas.rpy": {
+    "fuente": "d0d24ab221d054eaa885c7cba04b2436454f1528f7b33538152e823ab3bbe368",
+    "demo": "d0d24ab221d054eaa885c7cba04b2436454f1528f7b33538152e823ab3bbe368"
+  },
+  "79_armas_accesibles.rpy": {
+    "fuente": "4255106e1634176b37e35fa4237e9f12565baf9822b6a5c3f3c9cf55713c902c",
+    "demo": "4255106e1634176b37e35fa4237e9f12565baf9822b6a5c3f3c9cf55713c902c"
+  },
+  "80_interfaz_combate_dones.rpy": {
+    "fuente": "eb9aa9d9e81df82672dd5e5c114ef9c02e89ac7ce9b9a523f705c410580362a2",
+    "demo": "eb9aa9d9e81df82672dd5e5c114ef9c02e89ac7ce9b9a523f705c410580362a2"
+  },
+  "82_mapa_continental.rpy": {
+    "fuente": "2711411c8845829322a996c8897ced962c24f88c4fd18eb9a2dde8897b8a4a64",
+    "demo": "2711411c8845829322a996c8897ced962c24f88c4fd18eb9a2dde8897b8a4a64"
+  },
+  "83_mochila_materiales.rpy": {
+    "fuente": "e4b354a4763037b269073061d1be79c2b094f53eeca5130e260a098eab14e7f0",
+    "demo": "e4b354a4763037b269073061d1be79c2b094f53eeca5130e260a098eab14e7f0"
+  },
+  "screens.rpy": {
+    "fuente": "f01e84212e2d219a931f2b35e076d4b34165da6febb7eea98a3c158480f89d9f",
+    "demo": "9e6b6c0bd604b911ea12e2e6376473556cb0aae18170b101a40edbde1bf14246"
+  },
+  "73_rituales_elementales.rpy": {
+    "fuente": "10d42000ee6e954ddd963773ed70ef91275d74993cca3cdbda1842a8129c8d8a",
+    "demo": "64481847cfa0ace1db7b20799f4d2c276a5ee097b9fe25c23c42497d1e52bbf7"
+  },
+  "26_templos_elementales.rpy": {
+    "fuente": "a569158b91e0e2ac87d938e7efcab9e4bdc9161ab94ff367d7bd1a034c281a0f",
+    "demo": "a569158b91e0e2ac87d938e7efcab9e4bdc9161ab94ff367d7bd1a034c281a0f"
+  },
+  "21_aldenbrock_dialogos.rpy": {
+    "fuente": "d74b2a076db3f9e322ad7322309a006299fc21050f24c2a841467a335d2371c2",
+    "demo": "d74b2a076db3f9e322ad7322309a006299fc21050f24c2a841467a335d2371c2"
+  },
+  "59_ciudadela_norte.rpy": {
+    "fuente": "4a3a687b02ee59a037afea708ce0fe1331eb39a364ba31be4f9165c5f5cfc1bc",
+    "demo": "496fe6e7dfa0a65b2335d4aed5d99291e6e96d007568c004285063c99d754a6f"
+  },
+  "77_gremio_ladrones.rpy": {
+    "fuente": "4e4d795149ce79a7fd3b3a971494ace3ea687a067386148babb60d3739af4b4b",
+    "demo": "faebd729a2a7a6f510832424584a42ee7b502109d8f941fa2d89ece690d1a968"
+  },
+  "84_poses_armas_escala.rpy": {
+    "fuente": "7aa4c2937918b81a0b4f4d0e229744cb26e43d4a51fada472e18d797ea6edabf",
+    "demo": "04bc2e1a162040b948de5ddd7baf47fdb3a6239b5fa9a77078cdd30744bfe662"
+  },
+  "85_magia_criaturas.rpy": {
+    "fuente": "f7724c256a0d99d4dc5cae09861975c472318b9d78e715ce96f4770b7bd19039",
+    "demo": "f7724c256a0d99d4dc5cae09861975c472318b9d78e715ce96f4770b7bd19039"
+  }
+}

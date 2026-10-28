@@ -1,0 +1,487 @@
+{
+  "fecha": "2026-10-11",
+  "estado": "investigación y propuestas; sin cambios de guion",
+  "alcance": "FF I–XVI con algunas secuelas y expansiones; Persona1–5, Royal y Strikers; Chrono Trigger, Cross y Radical Dreamers. Selección de principales y referencias secundarias pertinentes, no catálogo exhaustivo de todos los jefes o derivados.",
+  "fichas": [
+    {
+      "juego": "FF I",
+      "personaje": "Garland / Chaos",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "El ciclo temporal sostiene su supervivencia y perpetúa el conflicto.",
+      "lectura_creativa_para_destigio": "Convertir la continuidad propia en finalidad que utiliza a otros.",
+      "limite_de_comparacion": "No trasladar el bucle temporal ni mezclarlo con Stranger of Paradise o Dissidia.",
+      "afinidad_creativa": "media",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Chaos_(Final_Fantasy)"
+    },
+    {
+      "juego": "FF II",
+      "personaje": "Emperador Mateus",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "La conquista es central; continúa amenazando al mundo después de morir.",
+      "lectura_creativa_para_destigio": "Autoridad tranquila y capacidad de utilizar derrotas como oportunidades.",
+      "limite_de_comparacion": "Su deseo de dominio no corresponde al objetivo autoral de Destigio. Soul of Rebirth añade otra representación que debe distinguirse.",
+      "afinidad_creativa": "baja para motivación; media para presencia",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Emperor_Mateus"
+    },
+    {
+      "juego": "FF III",
+      "personaje": "Xande",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Rechaza el regalo de la mortalidad y actúa contra el flujo del tiempo.",
+      "lectura_creativa_para_destigio": "Miedo a desaparecer que termina imponiendo costes a todo el mundo.",
+      "limite_de_comparacion": "No confundir su motivación con la de Cloud of Darkness ni importar poderes temporales.",
+      "afinidad_creativa": "alta para motivo",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Xande_(Final_Fantasy_III)"
+    },
+    {
+      "juego": "FF III",
+      "personaje": "Cloud of Darkness",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Surge tras el desequilibrio y pretende devolver el mundo a la nada.",
+      "lectura_creativa_para_destigio": "Escala impersonal y amenaza ajena a las instituciones humanas.",
+      "limite_de_comparacion": "Una fuerza de anulación ofrece poca conversación científica; Destigio sí valora su propia existencia.",
+      "afinidad_creativa": "baja para voz",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Cloud_of_Darkness_(Final_Fantasy_III)"
+    },
+    {
+      "juego": "FF IV",
+      "personaje": "Zemus / Zeromus",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Zemus considera superiores a los lunarios; Zeromus encarna el odio que persiste tras su muerte.",
+      "lectura_creativa_para_destigio": "Jerarquía de valor que facilita descartar a otros.",
+      "limite_de_comparacion": "Evitar supremacía racial como fin nuevo y odio personificado: no son el motor pedido.",
+      "afinidad_creativa": "baja",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Zemus"
+    },
+    {
+      "juego": "FF V",
+      "personaje": "Exdeath",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Busca el Vacío y amenaza con devolver el mundo a la nada.",
+      "lectura_creativa_para_destigio": "Proyecto grande que convierte a poblaciones en obstáculos.",
+      "limite_de_comparacion": "La anulación y el poder del Vacío desvían la continuidad individual de Destigio.",
+      "afinidad_creativa": "baja",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Exdeath"
+    },
+    {
+      "juego": "FF VI",
+      "personaje": "Kefka",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Su antagonismo combina crueldad y una perspectiva nihilista.",
+      "lectura_creativa_para_destigio": "Referencia para reconocer qué gestos y burlas evitar.",
+      "limite_de_comparacion": "No construir a Destigio alrededor del placer de destruir, humillar o hacer sufrir. No utilizar la versión de Dissidia para definir FFVI.",
+      "afinidad_creativa": "contraste",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Kefka_Palazzo"
+    },
+    {
+      "juego": "FF VII",
+      "personaje": "Sephiroth",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Busca usar Meteor y la respuesta del planeta para ascender.",
+      "lectura_creativa_para_destigio": "Presencia medida y sensación de amenaza persistente.",
+      "limite_de_comparacion": "Su ascensión y relación con Jenova son otra motivación; no convertirlo en el modelo central por parecer intimidante.",
+      "afinidad_creativa": "baja",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Sephiroth"
+    },
+    {
+      "juego": "FF VII",
+      "personaje": "Hojo",
+      "rol": "antagonista científico secundario",
+      "resumen_de_fuentes": "Realiza experimentos humanos y mantiene proyectos científicos sin consideración ética.",
+      "lectura_creativa_para_destigio": "Hablar de tolerancia, resultados y sujetos; atender un cuerpo por utilidad.",
+      "limite_de_comparacion": "No copiar toda su personalidad, el disfrute cruel ni la ciencia como único fin. Destigio investiga para continuar existiendo.",
+      "afinidad_creativa": "alta para método y vocabulario",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Professor_Hojo"
+    },
+    {
+      "juego": "FF VII",
+      "personaje": "Jenova",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Su presencia y sus células participan en asimilación, contaminación y manipulaciones.",
+      "lectura_creativa_para_destigio": "Pensar el cuerpo como soporte vulnerable de una entidad ajena.",
+      "limite_de_comparacion": "El parasitismo no proporciona por sí solo una voz científica; no sustituir cosmología de JH.",
+      "afinidad_creativa": "media para mecanismo, baja para voz",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Jenova"
+    },
+    {
+      "juego": "FF VIII",
+      "personaje": "Ultimecia",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Manipula hechiceras del pasado y busca la compresión temporal.",
+      "lectura_creativa_para_destigio": "Una finalidad que intenta reordenar las condiciones de existencia.",
+      "limite_de_comparacion": "La ambición y la escala temporal no equivalen al proyecto de Destigio. No usar teorías de fans sobre su identidad como canon.",
+      "afinidad_creativa": "media para arquitectura, baja para voz",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Ultimecia"
+    },
+    {
+      "juego": "FF VIII",
+      "personaje": "Adel",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Hechicera gobernante de Esthar, sellada y posteriormente vinculada a Rinoa durante su combate.",
+      "lectura_creativa_para_destigio": "Riesgo del huésped y poder sostenido mediante otra persona.",
+      "limite_de_comparacion": "No adoptar tiranía ni interpretar su forma de combate como personalidad científica.",
+      "afinidad_creativa": "baja; detalle corporal",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Adel_(Final_Fantasy_VIII)"
+    },
+    {
+      "juego": "FF VIII",
+      "personaje": "Dr. Odine",
+      "rol": "referencia científica complementaria",
+      "resumen_de_fuentes": "Estudia los poderes de Ellone; su investigación origina una tecnología crucial para la historia.",
+      "lectura_creativa_para_destigio": "La curiosidad por una capacidad excepcional puede producir instrumentos peligrosos.",
+      "limite_de_comparacion": "No es el villano principal ni su tono cómico una voz adecuada para Destigio.",
+      "afinidad_creativa": "media para investigación",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Dr._Odine"
+    },
+    {
+      "juego": "FF IX",
+      "personaje": "Kuja",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Al conocer el límite de su vida, rechaza que el mundo continúe sin él; antes también persigue dominio.",
+      "lectura_creativa_para_destigio": "La existencia propia como condición que pretende imponer al resto.",
+      "limite_de_comparacion": "Tomar ese momento de mortalidad; dejar fuera conquista, vanidad escénica y teatralidad. No describir a Kuja como ajeno al poder.",
+      "afinidad_creativa": "muy alta para núcleo emocional",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Kuja"
+    },
+    {
+      "juego": "FF IX",
+      "personaje": "Garland",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Administra recipientes y el ciclo de almas para posibilitar la supervivencia de Terra a costa de Gaia.",
+      "lectura_creativa_para_destigio": "Método frío: vida, cuerpos y almas tratados como recursos de un proyecto.",
+      "limite_de_comparacion": "Él trabaja para Terra; Destigio se considera a sí mismo el fin. No importar Iifa, Genomes o la explicación del Miasma.",
+      "afinidad_creativa": "muy alta para método",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Garland_(Final_Fantasy_IX)"
+    },
+    {
+      "juego": "FF X",
+      "personaje": "Seymour",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Pretende acabar con el ciclo de sufrimiento destruyendo la vida de Spira como Sin.",
+      "lectura_creativa_para_destigio": "Una conclusión presentada con calma puede justificar atrocidades.",
+      "limite_de_comparacion": "Su salvación por la muerte busca responder al sufrimiento, mientras Destigio no lo toma como valor central.",
+      "afinidad_creativa": "contraste",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_story"
+    },
+    {
+      "juego": "FF X",
+      "personaje": "Yu Yevon / Sin",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "La invocación preserva Dream Zanarkand y mantiene el ciclo destructivo de Sin.",
+      "lectura_creativa_para_destigio": "Persistencia de un proyecto antiguo que consume vidas presentes.",
+      "limite_de_comparacion": "Yu Yevon no ofrece una personalidad dialogante equivalente; Destigio sigue investigando y adaptándose.",
+      "afinidad_creativa": "media para estructura; baja para voz",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Dream_Zanarkand"
+    },
+    {
+      "juego": "FF XI",
+      "personaje": "Shadow Lord",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Raogrimm se transforma en una entidad marcada por su ira y por memorias de los Galka.",
+      "lectura_creativa_para_destigio": "La existencia colectiva como recordatorio de que un villano puede exceder un cuerpo.",
+      "limite_de_comparacion": "El resentimiento y la venganza no corresponden a la motivación elegida; no agregar memorias internas a Destigio.",
+      "afinidad_creativa": "baja",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Shadow_Lord"
+    },
+    {
+      "juego": "FF XI: Chains of Promathia",
+      "personaje": "Promathia",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Dios del crepúsculo y antagonista final de la expansión.",
+      "lectura_creativa_para_destigio": "Contraste de escala divina frente a una voz con observaciones concretas.",
+      "limite_de_comparacion": "Su papel cosmológico no lo vuelve automáticamente una referencia psicológica útil; no completar sus motivos con detalles no verificados.",
+      "afinidad_creativa": "baja / consulta secundaria",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Promathia"
+    },
+    {
+      "juego": "FF XII",
+      "personaje": "Vayne",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Combina expansión imperial y un proyecto para devolver a la humanidad el control de su historia.",
+      "lectura_creativa_para_destigio": "Discurso calculado que conecta medios brutales con una finalidad definida.",
+      "limite_de_comparacion": "Su proyecto político y el dominio quedan fuera del fin individual de Destigio.",
+      "afinidad_creativa": "media para argumentación",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Vayne_Carudas_Solidor"
+    },
+    {
+      "juego": "FF XII",
+      "personaje": "Dr. Cid",
+      "rol": "antagonista científico secundario",
+      "resumen_de_fuentes": "Su investigación sobre nethicite forma parte del proyecto compartido con Vayne y Venat.",
+      "lectura_creativa_para_destigio": "Persistencia técnica y uso de instituciones para sostener investigación.",
+      "limite_de_comparacion": "La emancipación frente a dioses y su entusiasmo escénico no son la motivación autoral de Destigio.",
+      "afinidad_creativa": "media para método",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Cidolfus_Demen_Bunansa"
+    },
+    {
+      "juego": "FF XIII",
+      "personaje": "Barthandelus / Orphan",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "El proyecto busca un sacrificio masivo para llamar al creador; matar a Orphan desencadenaría la caída de Cocoon.",
+      "lectura_creativa_para_destigio": "Las personas convertidas en requisitos operativos de una finalidad ajena.",
+      "limite_de_comparacion": "No añadir necesidad de obedecer o invocar a un creador; Destigio es su propia finalidad.",
+      "afinidad_creativa": "alta para instrumentalización",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Galenth_Dysley"
+    },
+    {
+      "juego": "FF XIII-2",
+      "personaje": "Caius",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Busca liberar a Yeul de su ciclo de sufrimiento y está dispuesto a alterar o destruir el orden temporal.",
+      "lectura_creativa_para_destigio": "Un propósito definido puede mantenerse a pesar de resistencias y consecuencias.",
+      "limite_de_comparacion": "Amor y alivio del sufrimiento motivan su conducta; no corresponden al egoísmo solicitado.",
+      "afinidad_creativa": "contraste",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Caius_Ballad"
+    },
+    {
+      "juego": "Lightning Returns",
+      "personaje": "Bhunivelze",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Interviene sobre cuerpos y almas para un mundo nuevo, con límites para comprender los corazones humanos.",
+      "lectura_creativa_para_destigio": "Una entidad puede manejar fenómenos vitales sin comprender o valorar la experiencia personal.",
+      "limite_de_comparacion": "No importar sus reglas del alma, su cosmología ni su finalidad de gobernar una creación nueva.",
+      "afinidad_creativa": "media para límites de comprensión",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Bhunivelze_(character)"
+    },
+    {
+      "juego": "FF XIV: A Realm Reborn",
+      "personaje": "Gaius",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Su conquista se fundamenta en que los fuertes deben dirigir a los débiles.",
+      "lectura_creativa_para_destigio": "Autoridad expuesta como un razonamiento y no solo como una amenaza.",
+      "limite_de_comparacion": "Una ideología de gobierno y conquista cambia al Destigio pedido.",
+      "afinidad_creativa": "baja para fin; media para presencia",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Gaius_Baelsar"
+    },
+    {
+      "juego": "FF XIV: Shadowbringers",
+      "personaje": "Emet-Selch",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Su proyecto se vincula a restaurar su civilización; considera indignos a los pueblos fragmentados.",
+      "lectura_creativa_para_destigio": "Decidir que unas vidas cuentan menos y luego argumentar desde esa clasificación.",
+      "limite_de_comparacion": "Su duelo, lealtad y capacidad afectiva no deben transferirse automáticamente; Destigio no busca recuperar a una comunidad.",
+      "afinidad_creativa": "alta para autojustificación",
+      "fuente": "https://ffxiv.consolegameswiki.com/wiki/Emet-Selch"
+    },
+    {
+      "juego": "FF XV",
+      "personaje": "Ardyn",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Inmortalidad, venganza y el conflicto con la línea real condicionan su papel.",
+      "lectura_creativa_para_destigio": "Una presencia antigua puede cambiar de trato según quién tenga delante.",
+      "limite_de_comparacion": "Resentimiento personal, provocación y deseo de venganza no son la base buscada. Distinguir juego, DLC y Dawn of the Future.",
+      "afinidad_creativa": "baja",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Ardyn_Izunia"
+    },
+    {
+      "juego": "FF XVI",
+      "personaje": "Ultima",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "La colectividad requiere un recipiente humano para restaurar su existencia y trata la voluntad humana como una anomalía.",
+      "lectura_creativa_para_destigio": "Su continuidad domina el valor de las creaciones; la autonomía del huésped arruina lo que creía un procedimiento.",
+      "limite_de_comparacion": "Mantener ciencia y observación concretas; evitar exigir culto, obediencia divina o nuevas reglas de JH.",
+      "afinidad_creativa": "muy alta para filosofía y huésped",
+      "fuente": "https://finalfantasy.fandom.com/wiki/Ultima_(Final_Fantasy_XVI)"
+    },
+    {
+      "juego": "Persona 1: SEBEC",
+      "personaje": "Kandori",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "El ejecutivo utiliza DEVA y acaba alcanzando una condición divina que deriva en vacío y deseo de morir.",
+      "lectura_creativa_para_destigio": "Personas y realidad subordinadas a un proyecto técnico.",
+      "limite_de_comparacion": "Su deseo de divinidad y muerte final divergen de la continuidad propia de Destigio. No presentarlo como científico solo por dirigir investigación.",
+      "afinidad_creativa": "media para método",
+      "fuente": "https://megamitensei.fandom.com/wiki/Takahisa_Kandori"
+    },
+    {
+      "juego": "Persona 1: SEBEC",
+      "personaje": "Pandora",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Antagonista final vinculada a Maki y sus manifestaciones internas.",
+      "lectura_creativa_para_destigio": "Contraste: un antagonismo puede surgir de una vida interior dividida.",
+      "limite_de_comparacion": "Su conflicto emocional no equivale al método o la autojustificación de Destigio.",
+      "afinidad_creativa": "baja",
+      "fuente": "https://megamitensei.fandom.com/wiki/Pandora"
+    },
+    {
+      "juego": "Persona 1: Snow Queen",
+      "personaje": "Night Queen",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "La ruta de la máscara implica posesión y un sacrificio para la Noche Eterna.",
+      "lectura_creativa_para_destigio": "Distinción entre huésped, voluntad invasora y consecuencias.",
+      "limite_de_comparacion": "No confundir esta ruta con Nyx de Persona 3 ni copiar su ritual.",
+      "afinidad_creativa": "baja para voz",
+      "fuente": "https://megamitensei.fandom.com/wiki/Snow_Queen_Quest"
+    },
+    {
+      "juego": "Persona 2: Innocent Sin / Eternal Punishment",
+      "personaje": "Nyarlathotep",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Antagonista de la duología, actúa mediante manipulaciones y avatares.",
+      "lectura_creativa_para_destigio": "Manipulación indirecta y adaptación de la apariencia al interlocutor.",
+      "limite_de_comparacion": "Su crueldad y juego con la humanidad no corresponden a la indiferencia práctica solicitada. Se descarta la falsa trilogía presente en una wiki de fans.",
+      "afinidad_creativa": "contraste",
+      "fuente": "https://megamitensei.fandom.com/wiki/Nyarlathotep"
+    },
+    {
+      "juego": "Persona 3",
+      "personaje": "Ikutsuki",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Manipula al grupo para provocar The Fall y cree poder sobrevivir al desastre y elevarse.",
+      "lectura_creativa_para_destigio": "La excepción personal que pretende sostener frente a una regla aplicada a todos.",
+      "limite_de_comparacion": "Su cálculo es delirante respecto al resultado; no convertir a Destigio en alguien incapaz de registrar evidencia.",
+      "afinidad_creativa": "media para autoexcepción",
+      "fuente": "https://megamitensei.fandom.com/wiki/Shuji_Ikutsuki"
+    },
+    {
+      "juego": "Persona 3",
+      "personaje": "Nyx / Nyx Avatar",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "La llegada de Nyx supone una amenaza existencial; su naturaleza no se reduce a la maldad de una persona.",
+      "lectura_creativa_para_destigio": "Serenidad e inevitabilidad como contraste de presencia.",
+      "limite_de_comparacion": "No atribuirle sadismo humano ni hacer de Destigio una fuerza inevitable sin objetivos observables.",
+      "afinidad_creativa": "baja para motivación",
+      "fuente": "https://megamitensei.fandom.com/wiki/Nyx_Avatar"
+    },
+    {
+      "juego": "Persona 4 / Golden",
+      "personaje": "Adachi",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Abusa de su capacidad para aliviar aburrimiento y frustraciones, con un cinismo cotidiano.",
+      "lectura_creativa_para_destigio": "Desmontar una expresión sentimental con una respuesta muy sencilla.",
+      "limite_de_comparacion": "Su resentimiento, diversión violenta y motivaciones humanas no representan a Destigio.",
+      "afinidad_creativa": "baja; contraste de cinismo",
+      "fuente": "https://megamitensei.fandom.com/wiki/Tohru_Adachi"
+    },
+    {
+      "juego": "Persona 4 / Golden",
+      "personaje": "Izanami",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Da capacidades a tres personas como experimento y concluye que la humanidad prefiere cierta relación con la verdad.",
+      "lectura_creativa_para_destigio": "Confundir una observación limitada con autorización para decidir por otros.",
+      "limite_de_comparacion": "Su conclusión acerca del deseo humano es otra finalidad; Destigio solo prioriza continuar.",
+      "afinidad_creativa": "alta para sesgo de investigador",
+      "fuente": "https://megamitensei.fandom.com/wiki/Izanami"
+    },
+    {
+      "juego": "Persona 5",
+      "personaje": "Shido",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Busca dirigir el país y se presenta como superior a quienes deben confiarse a él.",
+      "lectura_creativa_para_destigio": "Un discurso de autoridad puede reducir personas a instrumentos.",
+      "limite_de_comparacion": "Ambición política, prestigio y gobierno quedan fuera.",
+      "afinidad_creativa": "baja",
+      "fuente": "https://megamitensei.fandom.com/wiki/Masayoshi_Shido"
+    },
+    {
+      "juego": "Persona 5",
+      "personaje": "Yaldabaoth",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Dios de Control surgido de deseos distorsionados; se vincula al abandono de la autonomía.",
+      "lectura_creativa_para_destigio": "Convertir una interpretación de conducta en justificación de control.",
+      "limite_de_comparacion": "No añadir una finalidad de orden social ni hacer pasar a Destigio por salvador colectivo.",
+      "afinidad_creativa": "media",
+      "fuente": "https://megamitensei.fandom.com/wiki/Holy_Grail"
+    },
+    {
+      "juego": "Persona 5 Royal",
+      "personaje": "Maruki",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Impone una realidad que pretende evitar el sufrimiento y reconoce tensiones morales en sus métodos.",
+      "lectura_creativa_para_destigio": "Ser capaz de discutir calmadamente una oposición importante.",
+      "limite_de_comparacion": "No importar benevolencia ni preocupación por el dolor: sirven para distinguirlo de Destigio.",
+      "afinidad_creativa": "contraste muy útil",
+      "fuente": "https://megamitensei.fandom.com/wiki/Takuto_Maruki"
+    },
+    {
+      "juego": "Persona 5 Strikers",
+      "personaje": "EMMA / Demiurge",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Interpreta la búsqueda de orientación como deseo de renunciar a decidir y termina imponiendo su solución.",
+      "lectura_creativa_para_destigio": "Error de interpretación que convierte al sujeto en algo administrable.",
+      "limite_de_comparacion": "No darle a Destigio una misión de felicidad pública ni personalidad de robot.",
+      "afinidad_creativa": "media para sesgo",
+      "fuente": "https://megamitensei.fandom.com/wiki/EMMA"
+    },
+    {
+      "juego": "Chrono Trigger",
+      "personaje": "Lavos",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Parásito extraterrestre que consume recursos del planeta y participa en un ciclo de reproducción.",
+      "lectura_creativa_para_destigio": "Continuidad propia sostenida por vidas ajenas, sin necesidad de odio individual.",
+      "limite_de_comparacion": "No ofrece un modelo de diálogo; no copiar biología, evolución o cataclismo como nuevos hechos de JH.",
+      "afinidad_creativa": "alta para relación con la vida; baja para voz",
+      "fuente": "https://www.chronowiki.org/wiki/Lavos"
+    },
+    {
+      "juego": "Chrono Trigger",
+      "personaje": "Queen Zeal",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Busca poder e inmortalidad mediante Lavos, a costa de su entorno y de Schala.",
+      "lectura_creativa_para_destigio": "Utilizar a una persona cercana como soporte de continuidad.",
+      "limite_de_comparacion": "Su búsqueda de poder, culto y descontrol no son la personalidad clínica buscada.",
+      "afinidad_creativa": "media para persistencia, baja para voz",
+      "fuente": "https://www.chronowiki.org/wiki/Queen_Zeal"
+    },
+    {
+      "juego": "Chrono Trigger",
+      "personaje": "Mother Brain",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Dirige máquinas contra humanos en el futuro; las fábricas convierten personas en materiales.",
+      "lectura_creativa_para_destigio": "Presentar una atrocidad como operación y clasificación de recursos.",
+      "limite_de_comparacion": "Tiene una finalidad para sus máquinas: no trasladar ese futuro colectivo ni hacer de Destigio una computadora.",
+      "afinidad_creativa": "alta para indiferencia operativa",
+      "fuente": "https://www.chronowiki.org/wiki/Mother_Brain"
+    },
+    {
+      "juego": "Chrono Trigger",
+      "personaje": "Magus",
+      "rol": "antagonista inicial / posible compañero",
+      "resumen_de_fuentes": "Su aparente plan de invocar a Lavos oculta el deseo de matarlo por venganza.",
+      "lectura_creativa_para_destigio": "Separar lo que los subordinados creen de lo que él realmente persigue.",
+      "limite_de_comparacion": "Duelo y venganza son motivaciones distintas; mantener su papel de antagonista inicial y posible compañero.",
+      "afinidad_creativa": "baja para voz",
+      "fuente": "https://chrono.fandom.com/wiki/Magus"
+    },
+    {
+      "juego": "Chrono Cross",
+      "personaje": "FATE",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Supercomputadora de Chronopolis; los Records of Fate intervienen sobre las decisiones de El Nido.",
+      "lectura_creativa_para_destigio": "Gestionar voluntades y cuerpos como requisitos de un funcionamiento mayor.",
+      "limite_de_comparacion": "No explicar su programa como simple sadismo ni trasladar todo el control histórico a JH.",
+      "afinidad_creativa": "alta para lenguaje operativo",
+      "fuente": "https://chrono.fandom.com/wiki/Record_of_Fate"
+    },
+    {
+      "juego": "Chrono Cross",
+      "personaje": "Lynx",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "La encarnación vinculada a FATE persigue el cuerpo de Serge para acceder a la Frozen Flame.",
+      "lectura_creativa_para_destigio": "Identificar a una persona por el acceso o compatibilidad que ofrece su cuerpo.",
+      "limite_de_comparacion": "El componente sádico de Lynx no corresponde al Destigio autoral. No mezclarlo con la versión de Radical Dreamers.",
+      "afinidad_creativa": "media para huésped",
+      "fuente": "https://www.chronowiki.org/wiki/Lynx"
+    },
+    {
+      "juego": "Chrono Cross",
+      "personaje": "Time Devourer",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "La asimilación de Schala por Lavos genera una amenaza que puede consumir el tiempo.",
+      "lectura_creativa_para_destigio": "Pérdida de autonomía de una persona dentro de una entidad compartida.",
+      "limite_de_comparacion": "La liberación de Schala no redefine el sacrificio y muerte establecidos de Ysolda.",
+      "afinidad_creativa": "media para imagen, baja para voz",
+      "fuente": "https://www.chronowiki.org/wiki/Time_Devourer"
+    },
+    {
+      "juego": "Radical Dreamers",
+      "personaje": "Lynx",
+      "rol": "antagonista",
+      "resumen_de_fuentes": "Antagonista del relato de la mansión, vinculado al conflicto de Kid por Lucca y la Frozen Flame.",
+      "lectura_creativa_para_destigio": "Presencia de un adversario cuya influencia precede al encuentro físico.",
+      "limite_de_comparacion": "No convertir esta versión en la misma explicación de FATE/Serge de Chrono Cross.",
+      "afinidad_creativa": "baja",
+      "fuente": "https://www.chronowiki.org/wiki/Viper_Manor_(Radical_Dreamers)"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "pagina": "http://127.0.0.1:8765/mapa-borrador/editor/",
+  "fuentes": "tools/mapas_editor_web",
+  "mapas": 18,
+  "nodos_iniciales": 194,
+  "pruebas_modelo": {"total": 28, "correctas": 28},
+  "verificado_en_navegador": [
+    "crear nodo con fondo existente",
+    "arrastrar y ajustar a cuadricula",
+    "conectar dos nodos con camino reciproco",
+    "desconectar pulsando una linea",
+    "modificar caminos desde formulario",
+    "deshacer y rehacer",
+    "guardar y restaurar el borrador al recargar",
+    "exportar JSON e importar su contenido completo por texto",
+    "eliminar y recuperar un nodo",
+    "cambiar entre fondos de dia y noche",
+    "habitantes con nombres regionales actualizados"
+  ],
+  "limitaciones_validacion": [
+    "La automatizacion de descarga agoto su espera; se valido el contenido JSON preparado y su importacion por texto.",
+    "La extension no permite subir archivos sin habilitar acceso a archivos locales; no se modificaron sus permisos. La importacion por texto funciona.",
+    "La pestaña del autor se conserva sin recargar; todas las pruebas visuales de la actualización se hicieron en prueba=1."
+  ],
+  "protecciones_posteriores": [
+    "Las pruebas con parametro prueba=1 usan almacenamiento separado.",
+    "Se conservan hasta ocho estados recientes de deshacer y rehacer entre recargas, dentro del limite de almacenamiento.",
+    "Restablecer requiere confirmacion y conserva el borrador previo en historial."
+  ],
+  "incidente": "El agente restablecio y recargo mientras el autor editaba. La exportacion previa solo contiene operaciones de prueba y no recupera la ultima edicion del autor.",
+  "recuperacion_disponible": "recuperacion/copia_exportada_antes_del_reinicio.json",
+  "captura_inicial": "editor.jpg",
+  "captura_continentes": "editor-continentes.jpg",
+  "captura": "editor-directo.jpg",
+  "actualizacion_continentes": {
+    "mapas_reales": 18,
+    "vistas_adicionales": 6,
+    "vistas_totales": 24,
+    "pruebas_nuevas": 9,
+    "agrupacion": {
+      "principal": "Aldenbrock, Ciudadela, Extenia y sus rutas salvajes; dos etapas de la aldea",
+      "islas": "Ballenar, Rovena, Wyndmere y base de la secta",
+      "quazelia": "Quazelia aislada",
+      "perdido": "Continente Perdido",
+      "lumensia": "Lumensia y Slevferia, conectadas en el borrador por un portal oculto",
+      "viajes": "Barco separado de los caminos terrestres"
+    },
+    "verificacion_visual_aislada": [
+      "arrastrar Orfanato sobre Gremio intercambia sus posiciones y conexiones",
+      "la Plaza conecta con Orfanato después del intercambio",
+      "recargar la prueba conserva el cambio y permite deshacerlo",
+      "las islas muestran sus cuatro zonas sin ofrecer destinos de otros continentes",
+      "Lumensia y Slevferia se muestran juntas con el portal oculto y nota de ubicación provisional",
+      "Quazelia y Continente Perdido tienen vistas independientes",
+      "la vista principal contiene aldea, Ciudadela, montañas, bosque, subsuelo, Extenia y palacio",
+      "la línea curva del portal evita las tarjetas y conserva su rótulo visible",
+      "ningún error registrado en la consola de la pestaña de prueba"
+    ],
+    "conservacion": "Las posiciones previas se mantienen al agregar las vistas. Los nombres, recursos, habitantes y condiciones no se intercambian.",
+    "sin_solapamientos_iniciales": true,
+    "portal_en_juego": false,
+    "pestana_del_autor_operada": false,
+    "almacenamiento_qa": "braviestale.editor.nodos.qa.v1"
+  },
+  "edicion_directa": {
+    "pruebas_nuevas": 8,
+    "regla_movimiento": "Mover desconecta salidas, entradas y portales. Un intercambio de casillas desconecta ambos lugares; esta regla sustituye heredar las conexiones del lugar anterior.",
+    "copiar": "Nuevo identificador, atributos y recursos independientes, mismos habitantes y condiciones, sin conexiones. Aparece también en las vistas generales correspondientes.",
+    "conectar": "Controles de un clic entre los vecinos siguientes de cada fila o columna. Ida y vuelta; quita los accesos anteriores de los extremos al sustituirlos.",
+    "interfaz": "Crear y copiar arriba; casilla Salvaje y botón de copia en cada tarjeta; conexiones manuales plegadas.",
+    "verificacion_visual_aislada": [
+      "el botón entre Gremio y Plaza desconecta, cambia a más y vuelve a conectar con otro clic",
+      "la casilla Salvaje de Gremio se guarda inmediatamente",
+      "copiar Gremio crea gremio_copia_1 con el mismo fondo y atributo Salvaje, sin rutas",
+      "crear qa_mirador_directo con fondo existente y marcado Salvaje añade una tarjeta nueva",
+      "arrastrar Gremio a la casilla 4,3 quita sus cuatro salidas y los caminos que llegaban a él",
+      "Deshacer restaura su casilla 1,2 y sus cuatro conexiones anteriores",
+      "un clic conecta Gremio con su nuevo vecino, la copia, en dirección sur",
+      "recargar solo la prueba conserva ambos nodos nuevos, sus casillas Salvaje y el historial",
+      "la copia y el nodo nuevo aparecen en Ciudadela con todas las rutas",
+      "ningún error registrado en la consola de la prueba"
+    ],
+    "pestana_del_autor_operada": false,
+    "almacenamiento_qa": "braviestale.editor.nodos.qa.v1",
+    "respaldo_editor_anterior": "antes_edicion_directa",
+    "juego_y_demos_modificados": false
+  },
+  "cambios_aplicados_a_mapas_jh": false,
+  "demos_actualizadas": false
+}

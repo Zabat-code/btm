@@ -1,0 +1,46 @@
+FUENTES Y ESTADO DE LA INVESTIGACIÓN · 11 octubre 2026
+
+MÉTODO
+Lectura del código y documentación de JH. Brave real detectado mediante cua.getState: navegador 1, Brave Browser, perfil Personal. La consulta del inventario devolvió «Unable to load browser request-header policy»; el intento de crear una pestaña de búsqueda en ese navegador devolvió el mismo error. No se logró consultar páginas en Brave ni se declara haberlo hecho. Se usó la herramienta web disponible como alternativa, buscando y abriendo fuentes originales. No se alteraron pestañas existentes, ajustes del navegador ni permisos de red.
+
+REFERENCIAS EXTERNAS
+1. Ali Baba, or the Forty Thieves, edición J. Wrigley, texto en Project Gutenberg.
+https://www.gutenberg.org/cache/epub/37679/pg37679-images.html
+Pasajes pertinentes: descubrimiento y acceso a la cueva, codicia de Cassim, observación y actuación de Morgiana. Esta edición es una versión concreta abreviada; no se usa como autoridad única sobre todas las variantes, procedencia histórica o autoría del cuento. No demuestra una revolución contra un gobierno.
+Aplicación propuesta: secreto de acceso, tensión sobre riqueza y atención de alguien con menos autoridad aparente. Transformación original, no adaptación literal.
+
+2. Rockstar Games, ficha oficial de Red Dead Redemption 2.
+https://store.rockstargames.com/game/buy-red-dead-redemption-2
+Pasajes pertinentes: Game Details y Live In A Gang Of Outlaws Fighting To Survive. Convivencia, banda carismática, divisiones internas y tensión entre ideales y lealtad. No se usaron precios/requisitos técnicos para esta propuesta.
+
+3. Presentación de Rockstar en PlayStation Blog, 7 septiembre 2018.
+https://blog.playstation.com/2018/09/07/red-dead-redemption-2-meet-the-van-der-linde-gang/
+Pasaje pertinente: introducción de la banda unida bajo el liderazgo carismático e idealista de Dutch. No prueba que sus objetivos sean conquistar una Ciudadela; ese objetivo es del usuario.
+
+4. Rockstar Games, Launch Trailer, 18 octubre 2018, localizado en búsqueda.
+https://www.rockstargames.com/newswire/article/1748koo9o13491/Red-Dead-Redemption-2-Launch-Trailer
+La búsqueda devuelve la sinopsis oficial; la apertura no devolvió cuerpo legible. La misma sinopsis se verificó en la ficha de la tienda (fuente 2). No se afirma lectura del vídeo ni se copiaron escenas.
+
+No se utilizaron como autoridad narrativa los resultados de foros, wikis de aficionados ni opiniones sobre Dutch. Las propuestas sobre ambición, parentesco social, reparto y gobierno son interpretación creativa propia, identificada como tal.
+
+FUENTES LOCALES Y LÍMITES
+— game/60_bosque_costa_mina.rpy:1 y :24–36; declaraciones de costa_claro, costa_barranco y costa_cabana. Cabaña sin NPC, conexión norte y fondo. El comentario inicial mantiene ladrones/base pendientes.
+— game/60_bosque_costa_mina.rpy:42 y :53: Camino Exterior y nombres visibles.
+— docs/norte_ciudadela_20261007/ENTREGA.md:51–64: costa, cabaña y pendientes de gremio secreto, pasadizo, dos misiones y base. No aporta líderes ni hechos políticos.
+— docs/wiki_lore/misiones/costa_y_extenia.md:15: advierte que la nota no basta para declarar una organización ya aprobada.
+— game/30_ciudadela_nodos.rpy:33: gremio de aventureros con Irene/Wren; no confundir con banda secreta.
+— game/59_ciudadela_autor.rpy:23–62: rutas urbanas vigentes y conexión Puerta Principal–Camino Exterior.
+— docs/wiki_lore/regiones/ciudadela.md: Ciudadela como refugio, trabajo e instituciones; ficha con límites de autoridad.
+— game/36_ciudadela_vidas_y_misiones.rpy: residentes y oficios. Proveen contexto social, no prueban el agravio propuesto ni una administración enteramente corrupta.
+— game/37_coliseo_fugitivo.rpy:69–218: Ren, Bastián, acusación, escolta y magistrado. Subtrama distinta: no se extraen miembros de banda, autoridad política de la ciudad ni nuevas continuaciones de aquí.
+— game/46_asalto_ciudadela.rpy y game/47_asalto_escenas.rpy: asalto, rescates y consecuencias existentes que una futura integración deberá conservar.
+— game/64_campana_estado.rpy y game/69_campana_compat.rpy: campaña y sustitución de flujos antiguos. Calendario de nueva historia pendiente; no se reactiva un label antiguo por esta propuesta.
+— game/69_convivencia_companeros.rpy y docs/convivencia_20261011/ENTREGA.txt: formato existente de momentos opcionales y disponibilidad. Sirve para pensar escenas de base; no se modifica.
+— AGENTS.md: alcance, canon reciente, demos conservadas y reglas de continuidad. Sin modificaciones a este archivo en el encargo.
+
+AUTORIDAD
+La idea explícita del usuario dirige esta propuesta. La investigación previa halló solo localización y lista de elementos pendientes. Las nuevas motivaciones, personas, agravios, instituciones, misiones, variables, recompensas y finales no entran en canon ni juego por documentarlas. La aprobación de una idea después tampoco autoriza automáticamente todos los detalles del documento.
+
+ACTUALIZACIÓN DE AUTORIDAD POSTERIOR
+Mensajes del autor sobre los sistemas políticos y corrección: isla de Wren → asamblea por casas con mayoría; isla de Sable → patriarcado con asamblea. Nombre geográfico contrastado con las fichas de Wren/Sable y los arcos 52/55: Caleta Rovena y Bahía Wyndmere respectivamente. Documento de dirección confirmada: ../politica_autor_20261011/SISTEMAS_POLITICOS.txt.
+Ciudadela dirigida por sabios del monasterio y rey continental en Extenia ya no son puntos sin respuesta. Competencias, integrantes y procedimiento siguen abiertos. La falta de definición consignada anteriormente describe el estado previo, conservado en antes_aclaracion_politica/.

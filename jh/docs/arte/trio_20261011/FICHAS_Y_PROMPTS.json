@@ -1,0 +1,71 @@
+[
+  {
+    "id": "arven_rovena",
+    "nombre": "Índigo",
+    "categoria": "personaje",
+    "region": "Caleta Rovena · opción C",
+    "destino": "game/images/sprites/arven_rovena-v1.png",
+    "maestros": [
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "logos_revisados": [
+      "docs/arte/identidad_regional_20261011/referencias/caleta_rovena_opciones_ABC.png"
+    ],
+    "logos_en_sprite": "Ninguno: ropa civil o de aprendiz, sin uniforme estatal; no inventar emblema religioso.",
+    "fuente": "Gerardo 11 octubre 2026: parecidos sutiles a Flynn Rider, Elsa y Heiter; roles e historia game/68_trio_y_subsuelo.rpy",
+    "resolucion_solicitada": [
+      1024,
+      1536
+    ],
+    "transparencia": true,
+    "prompt": "Use case: stylized-concept. Asset type: one full-body transparent PNG sprite for the RenPy game Braviestale. Supporting input images 1 and 2 are the approved Mira and Kael sprites: match their 2D anime line work, softly painted cloth, restrained brush texture, natural anatomy and shading closely. Do not copy either face or their costume. Single original young adult medieval fantasy character, head to boots entirely visible, standing readable relaxed three-quarter pose facing slightly right; vertical 1024x1536 composition with about 8 percent safe margins, natural adult proportions. Real transparent background, clean alpha edge. No scenery, no floor, no shadow plate, no lettering, no frame, no crest, no national emblem. Eye level view, neutral daylight lighting. The inspirations are subtle homage, not an exact recreation, not recognizable cosplay, no 3D Disney rendering. Original young adult male rogue and apprentice escort, about 22 years old. Subtle Flynn Rider/Tangled inspiration through a charming half-smile, expressive arched brows, brown medium hair loosely swept back and light chin stubble, but a distinct angular anime face with hazel eyes. Warm beige linen shirt with sleeves rolled to forearms, short sleeveless dark sea-green leather doublet with asymmetric fastening and visible repairs, charcoal fitted traveling trousers, brown boots, practical belt, modest worn satchel and one sheathed dagger. Lean agile build, one hand loosely resting on belt, the other relaxed. Slightly self-confident, kindhearted, mischievous. No crown, no frying pan, no exact Flynn vest panels or costume.",
+    "estado_previo": "Maestros y logos revisados; ficha completa antes de producir."
+  },
+  {
+    "id": "ilis_rovena",
+    "nombre": "Azucena",
+    "categoria": "personaje",
+    "region": "Caleta Rovena · opción C",
+    "destino": "game/images/sprites/ilis_rovena-v1.png",
+    "maestros": [
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "logos_revisados": [
+      "docs/arte/identidad_regional_20261011/referencias/caleta_rovena_opciones_ABC.png"
+    ],
+    "logos_en_sprite": "Ninguno: ropa civil o de aprendiz, sin uniforme estatal; no inventar emblema religioso.",
+    "fuente": "Gerardo 11 octubre 2026: parecidos sutiles a Flynn Rider, Elsa y Heiter; roles e historia game/68_trio_y_subsuelo.rpy",
+    "resolucion_solicitada": [
+      1024,
+      1536
+    ],
+    "transparencia": true,
+    "prompt": "Use case: stylized-concept. Asset type: one full-body transparent PNG sprite for the RenPy game Braviestale. Supporting input images 1 and 2 are the approved Mira and Kael sprites: match their 2D anime line work, softly painted cloth, restrained brush texture, natural anatomy and shading closely. Do not copy either face or their costume. Single original young adult medieval fantasy character, head to boots entirely visible, standing readable relaxed three-quarter pose facing slightly right; vertical 1024x1536 composition with about 8 percent safe margins, natural adult proportions. Real transparent background, clean alpha edge. No scenery, no floor, no shadow plate, no lettering, no frame, no crest, no national emblem. Eye level view, neutral daylight lighting. The inspirations are subtle homage, not an exact recreation, not recognizable cosplay, no 3D Disney rendering. Original young adult female water-and-ice apprentice mage, about 20 years old. Subtle Elsa/Frozen inspiration: cool blue eyes and pale blond hair loosely braided over the shoulder, shy calm face; different anime facial proportions, fuller brow and a few free short strands. A modest practical layered slate-blue and cream travel dress reaching mid-calf, fitted high-neck linen blouse, short sage-green shoulder cape, narrow brown belt with small reagent pouch, leather boots; restrained pale icy-blue ribbon accents, matte fabric. One hand held near chest in a small quiet ice-shaping gesture with a very small translucent ice crystal, the other rests loosely at her side. No queen crown, no glitter gown, no long sparkling train, no exact Elsa costume or exposed shoulders. She is an uncertain apprentice, not a royal sorceress.",
+    "estado_previo": "Maestros y logos revisados; ficha completa antes de producir."
+  },
+  {
+    "id": "fael_wyndmere",
+    "nombre": "Bautista",
+    "categoria": "personaje",
+    "region": "Bahía Wyndmere · opción B",
+    "destino": "game/images/sprites/fael_wyndmere-v1.png",
+    "maestros": [
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png"
+    ],
+    "logos_revisados": [
+      "docs/arte/identidad_regional_20261011/referencias/bahia_wyndmere_opciones_ABC.png"
+    ],
+    "logos_en_sprite": "Ninguno: ropa civil o de aprendiz, sin uniforme estatal; no inventar emblema religioso.",
+    "fuente": "Gerardo 11 octubre 2026: parecidos sutiles a Flynn Rider, Elsa y Heiter; roles e historia game/68_trio_y_subsuelo.rpy",
+    "resolucion_solicitada": [
+      1024,
+      1536
+    ],
+    "transparencia": true,
+    "prompt": "Use case: stylized-concept. Asset type: one full-body transparent PNG sprite for the RenPy game Braviestale. Supporting input images 1 and 2 are the approved Mira and Kael sprites: match their 2D anime line work, softly painted cloth, restrained brush texture, natural anatomy and shading closely. Do not copy either face or their costume. Single original young adult medieval fantasy character, head to boots entirely visible, standing readable relaxed three-quarter pose facing slightly right; vertical 1024x1536 composition with about 8 percent safe margins, natural adult proportions. Real transparent background, clean alpha edge. No scenery, no floor, no shadow plate, no lettering, no frame, no crest, no national emblem. Eye level view, neutral daylight lighting. The inspirations are subtle homage, not an exact recreation, not recognizable cosplay, no 3D Disney rendering. Original young adult male apprentice priest, about 24 years old, not an elderly man. Subtle young-Heiter-from-Frieren inspiration: oval thin metal spectacles, dark shoulder-length hair loosely tied behind with two face-framing strands, narrow intelligent anime face and a gentle tired half-smile, brown eyes. Practical charcoal-black ankle-length novice robe over warm-cream shirt, plain muted old-gold stole with discreet simple seam decoration, brown belt with bandage pouch, sturdy brown boots. One hand holds a small plain closed prayerbook against his waist, the other hangs loosely relaxed. Modest apprentice clothes, worn cuffs, approachable slightly weary bearing. No exact Heiter haircut, no identical white priest robes, no copied religious symbol, no bottle, no institutional crest.",
+    "estado_previo": "Maestros y logos revisados; ficha completa antes de producir."
+  }
+]

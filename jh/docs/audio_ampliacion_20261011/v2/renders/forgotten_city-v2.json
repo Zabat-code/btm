@@ -1,0 +1,184 @@
+{
+  "id": "forgotten_city",
+  "title": "Continente Olvidado · Lo que quedó",
+  "version": 2,
+  "seconds": 223.44832199546485,
+  "file": "game/audio/ampliacion_20261011/music/v2/forgotten_city-v2.ogg",
+  "sha256": "974e153155abac6145807821ddfdbdb8be8747bb88e83ab74bb4db71978aa843",
+  "master": "docs/audio_ampliacion_20261011/v2/masters/forgotten_city-v2.flac",
+  "master_sha256": "fdd8cd6b6528fca5a095fc07b75b488d95309a1ce81eae8ed1c06cc14c926316",
+  "midi": "docs/audio_ampliacion_20261011/v2/midi/forgotten_city-v2.mid",
+  "midi_sha256": "bf064e719985e743dfc08dd2dfe96d7381667ba552f25dd5569e9df75248b8c4",
+  "gain_db": 36.88,
+  "loudness": {
+    "input_i": "-19.97",
+    "input_tp": "-5.45",
+    "input_lra": "5.70",
+    "input_thresh": "-30.21",
+    "output_i": "-20.03",
+    "output_tp": "-5.63",
+    "output_lra": "4.80",
+    "output_thresh": "-30.27",
+    "normalization_type": "dynamic",
+    "target_offset": "0.03"
+  },
+  "frames": 9854071,
+  "loop_master": {
+    "seam_delta": 0.0007904134690761566,
+    "natural_delta_p999": 0.0533217154443264,
+    "rms_before": 0.014721225947141647,
+    "rms_after": 0.05769000202417374,
+    "no_gap_samples": true,
+    "boundary_peak": 0.21545054018497467
+  },
+  "loop_ogg": {
+    "seam_delta": 0.0017615687102079391,
+    "natural_delta_p999": 0.053981974720954895,
+    "rms_before": 0.014676431193947792,
+    "rms_after": 0.05770866572856903,
+    "no_gap_samples": true,
+    "boundary_peak": 0.20941171050071716
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 49.65517006802721,
+      "rms_dbfs": -22.18478219182734,
+      "peak": 0.48199471831321716
+    },
+    {
+      "name": "B",
+      "start": 49.65517006802721,
+      "end": 99.31034013605442,
+      "rms_dbfs": -21.175172669948825,
+      "peak": 0.43220260739326477
+    },
+    {
+      "name": "C",
+      "start": 99.31034013605442,
+      "end": 148.96551020408162,
+      "rms_dbfs": -23.78719020620554,
+      "peak": 0.3816351890563965
+    },
+    {
+      "name": "Return",
+      "start": 148.96551020408162,
+      "end": 198.62068027210884,
+      "rms_dbfs": -21.389105447534003,
+      "peak": 0.5306414365768433
+    },
+    {
+      "name": "Link",
+      "start": 198.62068027210884,
+      "end": 223.44827664399094,
+      "rms_dbfs": -22.96240816404717,
+      "peak": 0.38445594906806946
+    }
+  ],
+  "musical_score": {
+    "id": "forgotten_city",
+    "result": "PASS musical de partitura completa",
+    "bars": 72,
+    "seconds": 223.44832800000003,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 103680
+      },
+      {
+        "track": 1,
+        "notes": 163,
+        "first_tick": 0,
+        "end_tick": 103680
+      },
+      {
+        "track": 2,
+        "notes": 128,
+        "first_tick": 0,
+        "end_tick": 103680
+      },
+      {
+        "track": 3,
+        "notes": 30,
+        "first_tick": 28800,
+        "end_tick": 103680
+      },
+      {
+        "track": 4,
+        "notes": 128,
+        "first_tick": 0,
+        "end_tick": 103680
+      },
+      {
+        "track": 5,
+        "notes": 112,
+        "first_tick": 0,
+        "end_tick": 103680
+      },
+      {
+        "track": 6,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 103680
+      }
+    ],
+    "notes": 561,
+    "anchors_checked": 147,
+    "harmonic_events_checked": 515,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 16,
+        "notes": 132,
+        "signature": "d987dd5860238b6310a1319c851f2055b336f7877b1fe163fec5339599d30f3e"
+      },
+      {
+        "name": "B",
+        "start_bar": 17,
+        "bars": 16,
+        "notes": 132,
+        "signature": "6566c6ff8cf1f15e6fee9dac98d1ba485fb9bffaff4a15ef1326fe58c6e4b773"
+      },
+      {
+        "name": "C",
+        "start_bar": 33,
+        "bars": 16,
+        "notes": 80,
+        "signature": "6a11d040b3d834beb16dc06a1e8af798cedf4e7efee50e51285f88e799ff9ac7"
+      },
+      {
+        "name": "Return",
+        "start_bar": 49,
+        "bars": 16,
+        "notes": 152,
+        "signature": "a35ce5a8922fb117f4286c021edec34097e7051fd376697bc4a475da3b2974e6"
+      },
+      {
+        "name": "Link",
+        "start_bar": 65,
+        "bars": 8,
+        "notes": 65,
+        "signature": "a4bb915379599d3e321b47aac3e96243ae683bed86aa853cf15009643d707b76"
+      }
+    ],
+    "end_chord": [
+      2,
+      6,
+      11
+    ],
+    "start_chord": [
+      4,
+      7,
+      11
+    ],
+    "loop_last_melody": 74,
+    "loop_first_melody": 64
+  },
+  "culture": "Ruinas y memoria. Una cita breve transformada del motivo Hogar, sin reutilizar su progresión constante.",
+  "status": "corregida para revisión; sin integrar"
+}

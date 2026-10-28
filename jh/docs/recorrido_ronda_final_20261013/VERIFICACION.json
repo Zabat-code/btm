@@ -1,0 +1,110 @@
+{
+  "conteos_y_claves": true,
+  "validacion_apoyos": {
+    "pass": true,
+    "wren_sangrado_por1000": {
+      "corte": 99,
+      "impacto": 99,
+      "mazas": 99,
+      "punzante": 99,
+      "proyectil": 99,
+      "manolimpia": 99
+    },
+    "mira_prob_base": 0.2,
+    "mira_prob_nueva": 0.30000000000000004,
+    "sable_duelo": {
+      "hp": 850,
+      "atk": 31,
+      "agi": 27,
+      "critico": 0.4
+    },
+    "troll_dorian_df_antes_despues": [
+      24,
+      19
+    ],
+    "dragon_atk_antes_despues": [
+      35,
+      30
+    ],
+    "cuervo_atk_crit_antes_despues": {
+      "antes": [
+        6,
+        0.25
+      ],
+      "despues": [
+        4,
+        0.04999999999999999
+      ]
+    },
+    "destigio_df_mdef_antes_despues": [
+      [
+        14,
+        1
+      ],
+      [
+        8,
+        0
+      ]
+    ],
+    "destigio_final_df_mdef": [
+      12,
+      16
+    ],
+    "karmilla_atk_antes_despues": [
+      30,
+      28
+    ],
+    "escoltas": [
+      [
+        "Sabueso de brasas",
+        637,
+        16,
+        6,
+        7,
+        0.0
+      ],
+      [
+        "Coloso de raíz",
+        733,
+        16,
+        6,
+        7,
+        0.0
+      ],
+      [
+        "Grifo de tormenta",
+        733,
+        16,
+        6,
+        7,
+        0.0
+      ],
+      [
+        "Buitre del Risco",
+        87,
+        17,
+        3,
+        7,
+        0.0
+      ],
+      [
+        "Lince de Cristal",
+        198,
+        14,
+        3,
+        8,
+        0.0
+      ],
+      [
+        "Cuervo Montañés",
+        104,
+        12,
+        3,
+        7,
+        0.0
+      ]
+    ]
+  },
+  "cortes_acciones": 0,
+  "fuentes_modificadas_durante_prueba": []
+}

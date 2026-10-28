@@ -1,0 +1,10 @@
+{
+  "estado": "PASS",
+  "game_zip_sha256": "70693f7aa97839a393a86719b71409f074cf08d6d6fc9b2bcd78529e19d65e14",
+  "partes_sha256": {
+    "game.zip.part000": "b03f1e7aae9144dd68b11c97eda4c89ce9a0d93cbdca263b7d8d7a5fd1979f76",
+    "game.zip.part001": "5e41e88476996e33dcaf9cdf2319b0f359e8545f04d045cfc46089242f9eceff",
+    "game.zip.part002": "4c9474671a44f962d895a221c7f09c81f0de1e141c13a198e562ab019cec488d",
+    "game.zip.part003": "4def114d6670e27d1c86127e3a005959a4968f2c66a75f56c53bc28565ab01e8"
+  }
+}

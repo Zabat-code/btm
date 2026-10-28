@@ -1,0 +1,165 @@
+default cq_cargado=False
+default cq_antes=[]
+init 999 python:
+    import traceback as cq_tb
+    import json as cq_json
+    from pathlib import Path as cq_Path
+    CQ_DIR=cq_Path('/home/gerardo/Desktop/btm/jh/docs/combos_estrategicos_20261012')
+    config.label_overrides['start']='cq_start'
+    config.label_overrides['_main_menu']='cq_menu'
+    config.label_overrides['after_load']='cq_loaded'
+    config.save_directory='jh-combos-aislado-20261012'
+    CQ_RESULTS=[]
+    class CQFrame(ComboVisual):
+        def render(self,width,height,st,at):
+            return super(CQFrame,self).render(width,height,self.duracion*.78,at)
+    class CQMid(ComboVisual):
+        def render(self,width,height,st,at):
+            return super(CQMid,self).render(width,height,self.duracion*.52,at)
+    def cq_setup(party=('mira','wren'),don='fuego'):
+        store.nivel=65;store.arma_elegida='corte';store.player_name='Kael';store.player_don=don;store.party_activa=list(party)
+        store.flags={'dorian_recuperado':True};store.recursos_party={};store.caidos={};store.estados_party={};store.armas_equipo={};store.armas_objetos_equipo={}
+        store.tecnicas_desbloqueadas=[c['id'] for c in COMBOS_INICIALES];store.afinidad={p:90 for p in ('mira','wren','sable','elyra','theron','dorian')}
+        store.combate_actual=None;store.current_node='templo';store.gameshark_one_hit=False;store.gameshark_god_mode=False
+        store.inventario={'runa_fuego':2,'pocion':2,'antidoto':2};persistent.ritmo_rituales='instantanea'
+        enemigos=[crear_enemigo('Prueba '+str(i),100000,100,15,20,10,'tierra','impacto',False,'ritual_espiritu_tierra') for i in range(2)]
+        b=preparar_batalla(enemigos);b.auto=True;b.combo_ejecutado=True;b.turno=b.heroes[0]
+        for h in b.heroes+b.enemies:h.pose_arte=None;h.reaccion_inicio=-100
+        for h in b.heroes:h.mp=h.mp_max=300;h.hp=max(1,h.hp_max//3)
+        return b
+    def cq_record(nombre):CQ_RESULTS.append(nombre)
+    def cq_checks():
+        renpy.not_infinite_loop(120)
+        for c in COMBO_ESTRATEGICOS.values():
+            for iniciador in c['miembros']:
+                b=cq_setup(tuple(p for p in c['miembros'] if p!='prota'))
+                a=next(h for h in b.heroes if h.pid==iniciador);b.turno=a
+                before={h.pid:(h.mp,h.hp) for h in b.heroes};hp=b.enemies[0].hp
+                assert any(x['id']==c['id'] for x in combos_disponibles(a))
+                txt=ejecutar_combo(c,a)
+                assert b.combo_ejecutado,txt
+                for h in b.heroes:
+                    assert h.mp==before[h.pid][0]-c['costos'][h.pid],(c,h.pid,txt)
+                    assert getattr(h,'turnos_combo_pendientes',0)==(0 if h is a else 1)
+                if c['id']=='triple_amparo':
+                    assert b.enemies[0].hp==hp
+                    assert all(set(h.estados)=={'escudo','fuerza','precision'} for h in b.heroes)
+                else:assert b.enemies[0].hp<hp,txt
+                if c['id']=='triple_luz':assert all(h.hp>before[h.pid][1] for h in b.heroes)
+                if c['id']=='triple_caza':assert set(b.enemies[0].estados)=={'debilidad','vulnerable'}
+                if len(c['miembros'])==3:
+                    consumir_turno(a,'skill')
+                    for h in b.heroes:
+                        if h is not a:
+                            assert consumir_turno_combo_pendiente(h)
+                            assert not consumir_turno_combo_pendiente(h)
+                assert not store.combo_actores_activos
+            cq_record(c['nombre']+': efectos, costes y turnos desde cada participante')
+        for c in COMBO_ESTRATEGICOS.values():
+            for fallo in ('mp','caido','pendiente','aturdido'):
+                b=cq_setup(tuple(p for p in c['miembros'] if p!='prota'));a=b.heroes[0];h=b.heroes[1]
+                if fallo=='mp':h.mp=0
+                if fallo=='caido':h.vivo=False;h.hp=0
+                if fallo=='pendiente':h.turnos_combo_pendientes=1
+                if fallo=='aturdido':h.estados={'aturdido':1}
+                before=[x.mp for x in b.heroes];hp=b.enemies[0].hp
+                ejecutar_combo(c,a)
+                assert not b.combo_ejecutado and before==[x.mp for x in b.heroes] and hp==b.enemies[0].hp
+        cq_record('24 rechazos: PM, caídos, turno pendiente e incapacitación, sin costes parciales')
+        b=cq_setup(('dorian','sable'));c=COMBO_ESTRATEGICOS['triple_acero']
+        for h in b.heroes:h.estados={'silencio':3}
+        assert combo_participantes(c,b.heroes[0])
+        b=cq_setup();b.heroes[1].estados={'silencio':3}
+        assert combo_participantes(COMBO_ESTRATEGICOS['triple_luz'],b.heroes[0]) is None
+        cq_record('Silencio bloquea triple de casteo, no daño físico puro')
+        b=cq_setup(('elyra','sable'));b.enemies[0].inmunidades_estados=('vulnerable','debilidad')
+        ejecutar_combo(COMBO_ESTRATEGICOS['triple_caza'],b.heroes[0]);assert not b.enemies[0].estados
+        cq_record('Cacería respeta inmunidades')
+        for don in ('fuego','agua','tierra','aire','luz','sombra'):
+            b=cq_setup(('mira','theron'),don);ejecutar_combo(COMBO_ESTRATEGICOS['triple_arcana'],b.heroes[0]);assert b.enemies[0].hp<100000
+        cq_record('Fusión mágica funciona con seis Dones de Kael')
+        b=cq_setup(('mira','theron'));b.enemies[0].afinidades_elementales={e:'nulo' for e in ('fuego','agua')};hp=b.enemies[0].hp
+        ejecutar_combo(COMBO_ESTRATEGICOS['triple_arcana'],b.heroes[0]);assert b.enemies[0].hp==hp
+        cq_record('Fusión conserva anulación por componente')
+        b=cq_setup(('mira','theron'));e=b.enemies[0];e.hp=e.hp_max//2;e.afinidades_elementales={'fuego':'nulo','agua':'absorbe'};hp=e.hp
+        txt=ejecutar_combo(COMBO_ESTRATEGICOS['triple_arcana'],b.heroes[0]);assert e.hp>hp and 'recupera' in txt
+        cq_record('Absorción sana al rival y el resultado informa recuperación neta')
+        for cid,pid in [('kael_mira_auxilios','mira'),('kael_sable_escuela','sable'),('kael_theron_comparacion','theron'),('kael_elyra_objetos','elyra'),('kael_wren_prisa','wren')]:
+            b=cq_setup((pid,'dorian'));c=next(x for x in COMBOS_INICIALES if x['id']==cid);ejecutar_combo(c,b.heroes[0]);assert b.combo_ejecutado
+            assert b.heroes[1].turnos_combo_pendientes==1
+        cq_record('Cinco dobles de Kael anteriores siguen ejecutándose')
+        b=cq_setup(('mira','dorian'));c=next(x for x in COMBOS_INICIALES if x['id']=='kael_mira_dorian');hp=b.enemies[0].hp
+        ejecutar_combo(c,b.heroes[0]);assert b.enemies[0].hp<hp
+        assert b.heroes[1].turnos_combo_pendientes==1 and b.heroes[2].turnos_combo_pendientes==1
+        cq_record('Unión de Aldenbrock conservada')
+        b=cq_setup();store.afinidad={'mira':74,'wren':75};assert not combo_participantes(COMBO_ESTRATEGICOS['triple_luz'],b.heroes[0])
+        store.tecnicas_desbloqueadas.append('triple_luz');assert combo_participantes(COMBO_ESTRATEGICOS['triple_luz'],b.heroes[0])
+        cq_record('Afinidad75 para aprender; aprendizaje permanente')
+        b=cq_setup(('dorian','sable'));store.flags['dorian_recuperado']=False
+        assert not combo_participantes(COMBO_DORIAN,b.heroes[0])
+        cq_record('Doble Dorian exige rescate')
+        b=cq_setup(('mira','wren'));c=COMBO_ESTRATEGICOS['triple_luz'];previo=elegir_objetivo_combate
+        store.elegir_objetivo_combate=lambda *args:None
+        try:
+            before=[h.mp for h in b.heroes];ejecutar_combo(c,b.heroes[0]);assert not b.combo_ejecutado and before==[h.mp for h in b.heroes]
+        finally:store.elegir_objetivo_combate=previo
+        cq_record('Cancelación de objetivo no cobra ni consume turnos')
+        for c in COMBOS_INICIALES+DUAL_TECHS+TRIPLE_TECHS:
+            party=[pid for pid in c['miembros'] if pid!='prota']
+            if len(party)<2:party.append('mira' if 'mira' not in party else 'dorian')
+            b=cq_setup(tuple(party[:2]));participantes={h.pid:h for h in b.heroes}
+            if not all(pid in participantes for pid in c['miembros']):
+                continue
+            visual=ComboVisual(c,participantes,b.enemies,2.8)
+            for fase in (.2,.52,.78):
+                assert renpy.render(visual,1280,720,2.8*fase,0).get_size()==(1280,720)
+        cq_record('Render nativo de preparación, unión e impacto de los combos disponibles')
+        b=cq_setup(('elyra','wren'));c=COMBO_ESTRATEGICOS['triple_amparo'];ejecutar_combo(c,b.heroes[0])
+        store.cq_antes=[(h.pid,h.mp,h.hp,dict(h.estados),getattr(h,'turnos_combo_pendientes',0)) for h in b.heroes]
+        store.cq_cargado=True
+        return b
+screen cq_wait():
+    timer .2 action Return()
+label cq_menu:
+    return
+label cq_start:
+    python:
+        try:b=cq_checks()
+        except Exception:
+            (CQ_DIR/'RESULTADO.json').write_text(cq_json.dumps({'estado':'FAIL','traceback':cq_tb.format_exc(),'pruebas':CQ_RESULTS},ensure_ascii=False,indent=2));renpy.quit()
+    $ b=cq_setup(('mira','theron'),'tierra')
+    $ c=COMBO_ESTRATEGICOS['triple_arcana']
+    show screen battle_hud
+    show screen ritual_ritmo
+    $ combo_actores_activos=list(b.heroes)
+    show screen combo_secuencia(CQMid(c,{h.pid:h for h in b.heroes},[b.enemies[0]],2.8))
+    $ renpy.pause(1.,hard=True)
+    $ renpy.screenshot(str(CQ_DIR/'MAGMA.png'))
+    show screen combo_secuencia(CQFrame(c,{h.pid:h for h in b.heroes},[b.enemies[0]],2.8))
+    $ renpy.pause(2.15,hard=True)
+    $ renpy.screenshot(str(CQ_DIR/'FUSION.png'))
+    $ combo_limpiar_animacion()
+    $ b=cq_setup(('mira','wren'))
+    $ c=COMBO_ESTRATEGICOS['triple_luz']
+    $ combo_actores_activos=list(b.heroes)
+    show screen combo_secuencia(CQFrame(dict(c,objetivo_visual=b.enemies[0]),{h.pid:h for h in b.heroes},b.heroes,2.8))
+    $ renpy.pause(2.15,hard=True)
+    $ renpy.screenshot(str(CQ_DIR/'CURACION.png'))
+    $ combo_limpiar_animacion()
+    $ b=cq_setup(('elyra','wren'))
+    $ ejecutar_combo(COMBO_ESTRATEGICOS['triple_amparo'],b.heroes[0])
+    $ cq_antes=[(h.pid,h.mp,h.hp,dict(h.estados),getattr(h,'turnos_combo_pendientes',0)) for h in b.heroes]
+    $ combo_actores_activos=list(b.heroes)
+    $ combate_actual=b
+    call screen cq_wait
+    $ renpy.save('combos-estrategicos')
+    $ renpy.load('combos-estrategicos')
+label cq_loaded:
+    python:
+        try:
+            assert not store.combo_actores_activos and not renpy.get_screen('combo_secuencia')
+            assert store.cq_antes==[(h.pid,h.mp,h.hp,dict(h.estados),getattr(h,'turnos_combo_pendientes',0)) for h in store.combate_actual.heroes]
+            cq_record('Guardado/carga nativo conserva estados, PM, PV y turnos; limpia animación temporal')
+            (CQ_DIR/'RESULTADO.json').write_text(cq_json.dumps({'estado':'PASS','pruebas':CQ_RESULTS},ensure_ascii=False,indent=2))
+        except Exception:(CQ_DIR/'RESULTADO.json').write_text(cq_json.dumps({'estado':'FAIL','traceback':cq_tb.format_exc(),'pruebas':CQ_RESULTS},ensure_ascii=False,indent=2))
+    $ renpy.quit()

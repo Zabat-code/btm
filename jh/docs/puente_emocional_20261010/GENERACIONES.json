@@ -1,0 +1,32 @@
+{
+  "fecha": "2026-10-10",
+  "alcance": "Prototipos visuales; solo audio aplicado al juego JH",
+  "maestros": [
+    "game/images/sprites/prota1.png",
+    "game/images/sprites/mira_capas/base.png",
+    "game/images/sprites/dorian_capas/base.png",
+    "game/images/bg/bg_puente_troll.png",
+    "game/images/enemigos/troll1.png"
+  ],
+  "assets": [
+    {
+      "archivo": "arte/comic-v1.png",
+      "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-e7a5737f-b6a5-4fe3-8f55-6a82d84df567.png",
+      "prompt": "Create a landscape 16:9 comic page, four clear panels with elegant narrow pale gutters; no lettering. Use the supplied references exactly for recognizable character identities and costumes. Kael is the dark-haired young man in olive cloak and cream shirt/leather straps; Mira is the young woman with long navy hair, white flower, blue/cream dress and belts; Dorian is the muscular young brown-haired man in leather armour and metal shoulders, NOT elderly or bearded. The troll is the reference rocky mossy giant with dark dreadlocks and stone club. Setting is the provided watercolor stone arch bridge and misty forest ravine, keep the stone architecture/geography, remove every banner or emblem. Maintain detailed painterly anime figures matching the masters with watercolor environment. Reading left to right, top to bottom: panel 1 Dorian lures the troll away using his axe near the trees while Kael and Mira run across the bridge; panel 2 the deck fractures under Dorian halfway across, Dorian falls reaching upwards into dense ravine mist, dynamic but no gore; panel 3 close-up Mira reaching out desperately with wet eyes and Kael pulling her back from the crumbling edge; panel 4 larger, emotionally weighted waist-up image of Mira crying and gripping Kael's arm, Kael gently holding her, both shaken on the far bank, damaged bridge behind. Faces must remain consistent between panels. Dorian is lost in mist, not confirmed dead; no body or funeral imagery. Their bond and grief should feel restrained and believable, not exaggerated or romantic posing. Bridge is still the canon stone bridge, a wooden deck layer may splinter as in script. Overcast late afternoon; no rain yet. No speech bubbles, captions, text, logos, heraldry, banners, UI or watermarks.",
+      "revisado": true
+    },
+    {
+      "archivo": "arte/escena-v1.png",
+      "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-5d86edf9-d9dc-4d02-ba26-0c7a3cfbe73a.png",
+      "prompt": "Edit/composite the supplied stone bridge background into a cinematic landscape 16:9 emotional illustration. Preserve its exact watercolor stone arch bridge architecture, forest ravine, mist, waterfall, viewpoint and palette; remove existing banners entirely, add only modest fractured deck/rail damage where the fall happened. The mist conceals Dorian; do not show Dorian, a corpse or gore. In the foreground add Kael and Mira, both framed from around the navel upwards with large legible faces, preserving the two supplied character masters exactly: Kael dark messy hair, grey-blue eyes, olive cloak, cream shirt and brown leather straps; Mira long navy hair, white flower at her temple, blue/cream dress with brown belts. Preserve painterly anime facial detail and brush texture, consistent with the sprites, while keeping the background watercolor. Mira at left is crying, visible tear trails, wet red-rimmed eyes and slightly trembling parted lips; she looks back toward the broken bridge and clings to Kael's forearm. Kael at right is visibly shaken and concerned, looks toward Mira, gently supports her upper arm/shoulder without romantic posing. Real anatomy, original apparent age, no wardrobe or hairstyle redesign. Cloudy late afternoon, quiet muted light, no heavy storm or rain. Keep the bottom 15 percent compositionally quiet so a dialogue box could overlay. No text, bubbles, UI, logos, heraldry, flags, extra people or foreground troll. This is a preview of grief after Dorian disappears, not a confirmed death scene.",
+      "revisado": true
+    },
+    {
+      "archivo": "arte/escena-v2.png",
+      "original": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-cb0fd094-cc06-4346-b924-62c02697dd04.png",
+      "prompt": "Using the first supplied image as the exact target, create a second subtle expression state of this same emotional scene. Preserve the identical framing, character positions, waist-up scale, stone bridge background, trees, mist, lighting, palette, clothing, hair, white flower, identities and painterly texture. Refer again to the original Kael and Mira sprite masters supplied as images 2 and 3 to keep their faces faithful. Change only these very small gestures: Mira turns her eyes a little toward Kael and slightly lifts her chin; she is still crying, tears remain, her mouth remains trembling and there is no smile or sudden recovery. Keep her hand holding his forearm. Kael lowers his gaze toward Mira and parts his lips slightly to speak softly, still shocked and sorrowful. No new pose, camera move, different anatomy, redesign, text, speech bubbles, UI, logos, heraldry, flags, new people, Dorian, corpse or gore. This must read as the next held frame a moment later, not a newly composed scene.",
+      "copiaDe": "arte/escena-v1.png",
+      "revisado": true
+    }
+  ]
+}

@@ -19,7 +19,9 @@
       ],
       "arma": "impacto",
       "sprite": "goblin1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 8,
+      "oro_max": 15
     },
     "lobo_ceniza": {
       "nombre": "Lobo de Ceniza",
@@ -53,7 +55,9 @@
       ],
       "arma": "impacto",
       "sprite": "lobo_salvaje1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 32,
+      "oro_max": 60
     },
     "jabalí_acorazado": {
       "nombre": "Jabalí Acorazado",
@@ -87,7 +91,9 @@
       ],
       "arma": "impacto",
       "sprite": "jabali_acorazado1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 40,
+      "oro_max": 75
     },
     "goblin_merodeador": {
       "nombre": "Goblin Merodeador",
@@ -114,7 +120,9 @@
       ],
       "arma": "impacto",
       "sprite": "goblin1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 32,
+      "oro_max": 60
     },
     "ent_joven": {
       "nombre": "Ent Joven",
@@ -145,7 +153,9 @@
       ],
       "arma": "impacto",
       "sprite": "ent_joven1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 48,
+      "oro_max": 90
     },
     "troll_bosque": {
       "nombre": "Troll del Bosque",
@@ -176,7 +186,9 @@
       ],
       "arma": "impacto",
       "sprite": "troll1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 64,
+      "oro_max": 120
     },
     "triton_costero": {
       "nombre": "Tritón Costero",
@@ -208,7 +220,9 @@
       ],
       "arma": "impacto",
       "sprite": "triton_costero1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 128,
+      "oro_max": 240
     },
     "cangrejo_colosal": {
       "nombre": "Cangrejo Colosal",
@@ -240,7 +254,9 @@
       ],
       "arma": "impacto",
       "sprite": "cangrejo_colosal1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 136,
+      "oro_max": 255
     },
     "harpia_salina": {
       "nombre": "Harpía Salina",
@@ -270,7 +286,9 @@
       ],
       "arma": "impacto",
       "sprite": "harpia_salina1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 144,
+      "oro_max": 270
     },
     "sirena_errante": {
       "nombre": "Sirena Errante",
@@ -300,7 +318,9 @@
       ],
       "arma": "impacto",
       "sprite": "sirena_errante1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 152,
+      "oro_max": 285
     },
     "bandido_costero": {
       "nombre": "Bandido Costero",
@@ -327,7 +347,9 @@
       ],
       "arma": "impacto",
       "sprite": "bandido_costero1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 176,
+      "oro_max": 330
     },
     "ladron_muelle": {
       "nombre": "Ladrón del Muelle",
@@ -354,7 +376,9 @@
       ],
       "arma": "impacto",
       "sprite": "ladron_muelle1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 176,
+      "oro_max": 330
     },
     "sectario_sombra": {
       "nombre": "Sectario de Sombra",
@@ -384,7 +408,9 @@
       ],
       "arma": "impacto",
       "sprite": "sectario_sombra1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 192,
+      "oro_max": 360
     },
     "arpia_negra": {
       "nombre": "Arpía Negra",
@@ -414,7 +440,9 @@
       ],
       "arma": "impacto",
       "sprite": "arpia_negra1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 200,
+      "oro_max": 375
     },
     "orco_pescador": {
       "nombre": "Orco Pescador",
@@ -443,7 +471,9 @@
       ],
       "arma": "impacto",
       "sprite": "orco_pescador1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 216,
+      "oro_max": 405
     },
     "manticora_costera": {
       "nombre": "Mantícora Costera",
@@ -473,7 +503,9 @@
       ],
       "arma": "impacto",
       "sprite": "manticora_costera1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 232,
+      "oro_max": 435
     },
     "tiburon_arena_menor": {
       "nombre": "Tiburón de Arena Menor",
@@ -503,7 +535,9 @@
       ],
       "arma": "impacto",
       "sprite": "tiburon_arena_menor1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 240,
+      "oro_max": 450
     },
     "alraune_joven": {
       "nombre": "Alraune Joven",
@@ -534,7 +568,9 @@
       ],
       "arma": "impacto",
       "sprite": "alraune1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 264,
+      "oro_max": 495
     },
     "centauro_bosque": {
       "nombre": "Centauro del Bosque",
@@ -564,7 +600,9 @@
       ],
       "arma": "impacto",
       "sprite": "centauro_bosque1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 272,
+      "oro_max": 510
     },
     "satiro_errante": {
       "nombre": "Sátiro Errante",
@@ -593,7 +631,9 @@
       ],
       "arma": "impacto",
       "sprite": "satiro_errante1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 280,
+      "oro_max": 525
     },
     "espiritu_raiz": {
       "nombre": "Espíritu de Raíz",
@@ -624,7 +664,9 @@
       ],
       "arma": "impacto",
       "sprite": "espiritu_raiz1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 296,
+      "oro_max": 555
     },
     "soldado_extenia": {
       "nombre": "Soldado de Extenia",
@@ -651,7 +693,9 @@
       ],
       "arma": "impacto",
       "sprite": "soldado_extenia1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 320,
+      "oro_max": 600
     },
     "caballero_extenia": {
       "nombre": "Caballero de Extenia",
@@ -680,7 +724,9 @@
       ],
       "arma": "impacto",
       "sprite": "caballero_extenia1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 336,
+      "oro_max": 630
     },
     "mago_corte": {
       "nombre": "Mago de la Corte",
@@ -709,7 +755,9 @@
       ],
       "arma": "impacto",
       "sprite": "mago_corte1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 344,
+      "oro_max": 645
     },
     "dragontino_militar": {
       "nombre": "Dragontino Militar",
@@ -739,7 +787,9 @@
       ],
       "arma": "impacto",
       "sprite": "dragontino_militar1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 352,
+      "oro_max": 660
     },
     "quimera_miasma": {
       "nombre": "Quimera de Miasma",
@@ -769,7 +819,9 @@
       ],
       "arma": "impacto",
       "sprite": "quimera_miasma1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 416,
+      "oro_max": 780
     },
     "basilisco_ceniza": {
       "nombre": "Basilisco de Ceniza",
@@ -799,7 +851,9 @@
       ],
       "arma": "impacto",
       "sprite": "basilisco_ceniza1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 424,
+      "oro_max": 795
     },
     "ciclope_mutado": {
       "nombre": "Cíclope Mutado",
@@ -829,7 +883,9 @@
       ],
       "arma": "impacto",
       "sprite": "ciclope_mutado1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 440,
+      "oro_max": 825
     },
     "sombra_humana": {
       "nombre": "Sombra Humana",
@@ -859,7 +915,9 @@
       ],
       "arma": "impacto",
       "sprite": "sombra_humana1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 448,
+      "oro_max": 840
     },
     "dron_quazelia": {
       "nombre": "Dron de Quazelia",
@@ -890,7 +948,9 @@
       ],
       "arma": "impacto",
       "sprite": "dron_quazelia1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 464,
+      "oro_max": 870
     },
     "automata_guardia": {
       "nombre": "Autómata Guardia",
@@ -921,7 +981,9 @@
       ],
       "arma": "impacto",
       "sprite": "automata_guardia1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 472,
+      "oro_max": 885
     },
     "torreta_veltes": {
       "nombre": "Torreta Veltes",
@@ -951,7 +1013,9 @@
       ],
       "arma": "impacto",
       "sprite": "torreta_veltes1",
-      "jefe": false
+      "jefe": false,
+      "oro_min": 480,
+      "oro_max": 900
     },
     "alraune_medicinal": {
       "nombre": "Alraune Medicinal",
@@ -977,8 +1041,8 @@
           "excluye_flag": "wren_medicina_preparada"
         }
       ],
-      "oro_min": 0,
-      "oro_max": 0,
+      "oro_min": 48,
+      "oro_max": 90,
       "encuentro_aleatorio": false
     },
     "guardian_codice": {
@@ -992,8 +1056,8 @@
       "jefe": false,
       "afin": {},
       "drops": [],
-      "oro_min": 0,
-      "oro_max": 0,
+      "oro_min": 56,
+      "oro_max": 105,
       "encuentro_aleatorio": false
     },
     "arena_novato": {
@@ -1003,12 +1067,12 @@
       "elemento": "tierra",
       "nivel": 3,
       "arma": "corte",
-      "sprite": "soldado1",
+      "sprite": "arena_aspirante_arte27",
       "jefe": false,
       "afin": {},
       "drops": [],
-      "oro_min": 0,
-      "oro_max": 0,
+      "oro_min": 24,
+      "oro_max": 45,
       "encuentro_aleatorio": false
     },
     "arena_dupla": {
@@ -1018,12 +1082,12 @@
       "elemento": "tierra",
       "nivel": 5,
       "arma": "corte",
-      "sprite": "soldado1",
+      "sprite": "arena_guardian_arte27",
       "jefe": false,
       "afin": {},
       "drops": [],
-      "oro_min": 0,
-      "oro_max": 0,
+      "oro_min": 40,
+      "oro_max": 75,
       "encuentro_aleatorio": false
     },
     "arena_veterano": {
@@ -1033,12 +1097,12 @@
       "elemento": "tierra",
       "nivel": 7,
       "arma": "corte",
-      "sprite": "soldado1",
+      "sprite": "arena_veterano_arte27",
       "jefe": false,
       "afin": {},
       "drops": [],
-      "oro_min": 0,
-      "oro_max": 0,
+      "oro_min": 56,
+      "oro_max": 105,
       "encuentro_aleatorio": false
     },
     "manticora_alfa": {
@@ -1067,8 +1131,8 @@
         "sombra": "resiste"
       },
       "encuentro_aleatorio": false,
-      "oro_min": 1,
-      "oro_max": 1
+      "oro_min": 8,
+      "oro_max": 15
     },
     "ciclope_acorazado": {
       "nombre": "Cíclope Acorazado",
@@ -1096,8 +1160,8 @@
         "sombra": "resiste"
       },
       "encuentro_aleatorio": false,
-      "oro_min": 1,
-      "oro_max": 1
+      "oro_min": 8,
+      "oro_max": 15
     },
     "sirena_matriarca": {
       "nombre": "Sirena Matriarca",
@@ -1107,7 +1171,7 @@
       "arma": "impacto",
       "nivel": 1,
       "hp": 2100,
-      "mp": 180,
+      "mp": 16,
       "atk": 38,
       "df": 36,
       "agi": 54,
@@ -1125,8 +1189,8 @@
         "sombra": "resiste"
       },
       "encuentro_aleatorio": false,
-      "oro_min": 1,
-      "oro_max": 1
+      "oro_min": 8,
+      "oro_max": 15
     },
     "sable": {
       "nombre": "Sable",
@@ -1154,8 +1218,8 @@
         "sombra": "normal"
       },
       "encuentro_aleatorio": false,
-      "oro_min": 1,
-      "oro_max": 1
+      "oro_min": 8,
+      "oro_max": 15
     },
     "gorrak": {
       "nombre": "Gorrak",
@@ -1183,8 +1247,8 @@
         "sombra": "resiste"
       },
       "encuentro_aleatorio": false,
-      "oro_min": 100,
-      "oro_max": 100,
+      "oro_min": 8,
+      "oro_max": 15,
       "exp": 300
     },
     "cuervo_del_bosque": {
@@ -1201,8 +1265,8 @@
       "mag": 2,
       "mdef": 3,
       "exp": 6,
-      "oro_min": 0,
-      "oro_max": 0,
+      "oro_min": 16,
+      "oro_max": 30,
       "afin": {
         "aire": "resiste"
       },
@@ -1221,8 +1285,10 @@
       "afin": {},
       "drops": [],
       "arma": "corte",
-      "sprite": "soldado1",
-      "jefe": false
+      "sprite": "arena_guerrero_arte27",
+      "jefe": false,
+      "oro_min": 48,
+      "oro_max": 90
     }
   },
   "items": {

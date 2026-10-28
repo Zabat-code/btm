@@ -1,0 +1,212 @@
+{
+  "id": "sea_voyage",
+  "title": "Viaje · Horizonte de sal",
+  "version": 2,
+  "seconds": 234.0,
+  "file": "game/audio/ampliacion_20261011/music/v2/sea_voyage-v2.ogg",
+  "sha256": "5731cf6d6b3e08fc5e7f67ae058e8a7d91fa9dca351e74be2c5306c4024047c5",
+  "master": "docs/audio_ampliacion_20261011/v2/masters/sea_voyage-v2.flac",
+  "master_sha256": "2c41eed3d52a2cc57c63f0996cdad285a8714610438295763782cc502bda4ba1",
+  "midi": "docs/audio_ampliacion_20261011/v2/midi/sea_voyage-v2.mid",
+  "midi_sha256": "039451d458926feeedfbb4170150b2aa28eb0ec2961645755bb20fa2f929dd7d",
+  "gain_db": 29.009999999999998,
+  "loudness": {
+    "input_i": "-19.98",
+    "input_tp": "-6.22",
+    "input_lra": "3.80",
+    "input_thresh": "-29.98",
+    "output_i": "-19.94",
+    "output_tp": "-6.14",
+    "output_lra": "3.60",
+    "output_thresh": "-29.94",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.06"
+  },
+  "frames": 10319400,
+  "loop_master": {
+    "seam_delta": 0.0034179799258708954,
+    "natural_delta_p999": 0.03732792288064957,
+    "rms_before": 0.05028669908642769,
+    "rms_after": 0.1099921315908432,
+    "no_gap_samples": true,
+    "boundary_peak": 0.28399914503097534
+  },
+  "loop_ogg": {
+    "seam_delta": 0.005442827939987183,
+    "natural_delta_p999": 0.038858141750097275,
+    "rms_before": 0.05048230662941933,
+    "rms_after": 0.1100720763206482,
+    "no_gap_samples": true,
+    "boundary_peak": 0.2839429974555969
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 36.0,
+      "rms_dbfs": -22.64040687623779,
+      "peak": 0.41745853424072266
+    },
+    {
+      "name": "B",
+      "start": 36.0,
+      "end": 72.0,
+      "rms_dbfs": -21.991798165932654,
+      "peak": 0.46440672874450684
+    },
+    {
+      "name": "Avar",
+      "start": 72.0,
+      "end": 108.0,
+      "rms_dbfs": -22.07031170078626,
+      "peak": 0.4575788080692291
+    },
+    {
+      "name": "C",
+      "start": 108.0,
+      "end": 144.0,
+      "rms_dbfs": -24.216348021646816,
+      "peak": 0.3362739086151123
+    },
+    {
+      "name": "Bvar",
+      "start": 144.0,
+      "end": 180.0,
+      "rms_dbfs": -21.44975354072665,
+      "peak": 0.4888566732406616
+    },
+    {
+      "name": "Return",
+      "start": 180.0,
+      "end": 216.0,
+      "rms_dbfs": -22.052266850468026,
+      "peak": 0.4863208532333374
+    },
+    {
+      "name": "Link",
+      "start": 216.0,
+      "end": 234.0,
+      "rms_dbfs": -23.06871369616813,
+      "peak": 0.4240882098674774
+    }
+  ],
+  "musical_score": {
+    "id": "sea_voyage",
+    "result": "PASS musical de partitura completa",
+    "bars": 104,
+    "seconds": 234.00000000000003,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 149760
+      },
+      {
+        "track": 1,
+        "notes": 275,
+        "first_tick": 0,
+        "end_tick": 149760
+      },
+      {
+        "track": 2,
+        "notes": 576,
+        "first_tick": 0,
+        "end_tick": 149760
+      },
+      {
+        "track": 3,
+        "notes": 68,
+        "first_tick": 28800,
+        "end_tick": 149760
+      },
+      {
+        "track": 4,
+        "notes": 208,
+        "first_tick": 0,
+        "end_tick": 149760
+      },
+      {
+        "track": 5,
+        "notes": 144,
+        "first_tick": 0,
+        "end_tick": 149760
+      },
+      {
+        "track": 6,
+        "notes": 176,
+        "first_tick": 0,
+        "end_tick": 149760
+      }
+    ],
+    "notes": 1447,
+    "anchors_checked": 188,
+    "harmonic_events_checked": 1116,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 16,
+        "notes": 236,
+        "signature": "1a332129e67ea67889c51fe9f03115a8db9978b0f7d73d93618c5e833e7bdaad"
+      },
+      {
+        "name": "B",
+        "start_bar": 17,
+        "bars": 16,
+        "notes": 236,
+        "signature": "bcfcefbf600c009b7de0df2f2fb25e76635dd85720f3f1c4a8a930d7dcff2e8c"
+      },
+      {
+        "name": "Avar",
+        "start_bar": 33,
+        "bars": 16,
+        "notes": 240,
+        "signature": "f27b99cf2cd7bdf8478cb95d0b8e1fcb535fb7a6a8d768771813d0872547f9fa"
+      },
+      {
+        "name": "C",
+        "start_bar": 49,
+        "bars": 16,
+        "notes": 128,
+        "signature": "6cfd40df4e27f06386a5247064b3e6548a1fe9a20baad92768349003f5c3ee17"
+      },
+      {
+        "name": "Bvar",
+        "start_bar": 65,
+        "bars": 16,
+        "notes": 236,
+        "signature": "2dc5cdb25ee35ed8b09904f7b90e1f1d23709ba4c0b8998c8161831dde9bb744"
+      },
+      {
+        "name": "Return",
+        "start_bar": 81,
+        "bars": 16,
+        "notes": 256,
+        "signature": "7f002ada3c7f53f23810197b48a9389debcccf375feab6278b79be9f0924aff3"
+      },
+      {
+        "name": "Link",
+        "start_bar": 97,
+        "bars": 8,
+        "notes": 115,
+        "signature": "5c3dbfb6f9e17b97c1c8a844db22881713c918d8fc9bb56bfd0dabf4fe1680e9"
+      }
+    ],
+    "end_chord": [
+      2,
+      6,
+      9
+    ],
+    "start_chord": [
+      2,
+      7,
+      11
+    ],
+    "loop_last_melody": 78,
+    "loop_first_melody": 67
+  },
+  "culture": "Travesía marítima; balanceo 3+3, diálogos y convivencia.",
+  "status": "corregida para revisión; sin integrar"
+}

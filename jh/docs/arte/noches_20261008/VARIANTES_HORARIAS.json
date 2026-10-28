@@ -1,0 +1,334 @@
+{
+  "bg_casa_karmilla_exterior": {
+    "dia": "images/bg/bg_casa_karmilla_exterior-acuarela-v1.png",
+    "noche": "images/bg/bg_casa_karmilla_exterior-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_casa_karmilla_interior": {
+    "dia": "images/bg/bg_casa_karmilla_interior-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_casa_karmilla_interior-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_ciudadela_plaza": {
+    "dia": "images/bg/bg_ciudadela_plaza-sin-banderas-dia-v1.png",
+    "noche": "images/bg/bg_ciudadela_plaza-sin-banderas-noche-v1.png",
+    "existente": true
+  },
+  "bg_botica": {
+    "dia": "images/bg/bg_botica-sin-banderas-dia-v1.png",
+    "noche": "images/bg/bg_botica-sin-banderas-noche-v1.png",
+    "existente": true
+  },
+  "bg_gremio_aventureros": {
+    "dia": "images/bg/bg_gremio_aventureros-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_gremio_aventureros-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_camino_ciudadela": {
+    "dia": "images/bg/bg_camino_ciudadela-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_camino_ciudadela-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_muelle_ballenar": {
+    "dia": "images/bg/bg_muelle_ballenar-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_muelle_ballenar-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_taberna": {
+    "dia": "images/bg/bg_taberna-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_taberna-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_herreria_thrain": {
+    "dia": "images/bg/bg_herreria_thrain-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_herreria_thrain-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_templo_refugio": {
+    "dia": "images/bg/bg_templo_refugio-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_templo_refugio-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_biblioteca": {
+    "dia": "images/bg/bg_biblioteca-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_biblioteca-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_monasterio": {
+    "dia": "images/bg/bg_monasterio-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_monasterio-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_coliseo": {
+    "dia": "images/bg/bg_coliseo-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_coliseo-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_puerta_norte": {
+    "dia": "images/bg/bg_puerta_norte-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_puerta_norte-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_muralla_ciudadela": {
+    "dia": "images/bg/bg_muralla_ciudadela-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_muralla_ciudadela-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_barrio_refugiados": {
+    "dia": "images/bg/bg_barrio_refugiados-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_barrio_refugiados-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_avenida_principal": {
+    "dia": "images/bg/bg_avenida_principal-acuarela-dia-v1.png",
+    "noche": "images/bg/bg_avenida_principal-acuarela-noche-v1.png",
+    "existente": true
+  },
+  "bg_barco_proa": {
+    "dia": "images/bg/bg_barco_proa-v1.png",
+    "noche": "images/bg/bg_barco_proa-noche-v1.png",
+    "existente": false
+  },
+  "bg_barco_camarotes": {
+    "dia": "images/bg/bg_barco_camarotes-v1.png",
+    "noche": "images/bg/bg_barco_camarotes-noche-v1.png",
+    "existente": false
+  },
+  "bg_barco_combate": {
+    "dia": "images/bg/bg_barco_combate-v1.png",
+    "noche": "images/bg/bg_barco_combate-noche-v1.png",
+    "existente": false
+  },
+  "bg_puente_troll": {
+    "dia": "images/bg/bg_puente_troll.png",
+    "noche": "images/bg/bg_puente_troll-noche-v1.png",
+    "existente": false
+  },
+  "bg_bosque_gris": {
+    "dia": "images/bg/bg_bosque_gris.png",
+    "noche": "images/bg/bg_bosque_gris-noche-v1.png",
+    "existente": false
+  },
+  "bg_casa_mira": {
+    "dia": "images/bg/bg_casa_mira.png",
+    "noche": "images/bg/bg_casa_mira-noche-v1.png",
+    "existente": false
+  },
+  "bg_escuela_interior": {
+    "dia": "images/bg/bg_escuela_interior.png",
+    "noche": "images/bg/bg_escuela_interior-noche-v1.png",
+    "existente": false
+  },
+  "bg_claro_entrenamiento": {
+    "dia": "images/bg/bg_claro_entrenamiento.png",
+    "noche": "images/bg/bg_claro_entrenamiento-noche-v1.png",
+    "existente": false
+  },
+  "bg_casa_dorian": {
+    "dia": "images/bg/bg_casa_dorian.png",
+    "noche": "images/bg/bg_casa_dorian-noche-v1.png",
+    "existente": false
+  },
+  "bg_huerto_plantacion": {
+    "dia": "images/bg/bg_huerto_plantacion.png",
+    "noche": "images/bg/bg_huerto_plantacion-noche-v1.png",
+    "existente": false
+  },
+  "bg_boticaria_interior": {
+    "dia": "images/bg/bg_boticaria_revision.png",
+    "noche": "images/bg/bg_boticaria_interior-noche-v1.png",
+    "existente": false
+  },
+  "bg_templo": {
+    "dia": "images/bg/bg_templo.png",
+    "noche": "images/bg/bg_templo-noche-v1.png",
+    "existente": false
+  },
+  "bg_plaza_aldenbrock": {
+    "dia": "images/bg/bg_plaza_aldenbrock.png",
+    "noche": "images/bg/bg_plaza_aldenbrock-noche-v1.png",
+    "existente": false
+  },
+  "bg_forja_interior": {
+    "dia": "images/bg/bg_forja_interior.png",
+    "noche": "images/bg/bg_forja_interior-noche-v1.png",
+    "existente": false
+  },
+  "bg_habitacion_kael": {
+    "dia": "images/bg/bg_habitacion_kael.png",
+    "noche": "images/bg/bg_habitacion_kael-noche-v1.png",
+    "existente": false
+  },
+  "bg_avenida_comercial": {
+    "dia": "images/bg/bg_avenida_comercial-v2.png",
+    "noche": "images/bg/bg_avenida_comercial-noche-v1.png",
+    "existente": false
+  },
+  "bg_puerto_ballenar": {
+    "dia": "images/bg/bg_puerto_ballenar.png",
+    "noche": "images/bg/bg_puerto_ballenar-noche-v1.png",
+    "existente": false
+  },
+  "bg_taberna_ballenar": {
+    "dia": "images/bg/bg_taberna_ballenar.png",
+    "noche": "images/bg/bg_taberna_ballenar-noche-v1.png",
+    "existente": false
+  },
+  "bg_mercado_ballenar": {
+    "dia": "images/bg/bg_mercado_ballenar.png",
+    "noche": "images/bg/bg_mercado_ballenar-noche-v1.png",
+    "existente": false
+  },
+  "bg_playa_ballenar": {
+    "dia": "images/bg/bg_playa_ballenar.png",
+    "noche": "images/bg/bg_playa_ballenar-noche-v1.png",
+    "existente": false
+  },
+  "bg_cuartel_ballenar": {
+    "dia": "images/bg/bg_cuartel_ballenar.png",
+    "noche": "images/bg/bg_cuartel_ballenar-noche-v1.png",
+    "existente": false
+  },
+  "bg_templo_ballenar": {
+    "dia": "images/bg/bg_templo_ballenar.png",
+    "noche": "images/bg/bg_templo_ballenar-noche-v1.png",
+    "existente": false
+  },
+  "bg_sotano_bram": {
+    "dia": "images/bg/bg_sotano_bram.png",
+    "noche": "images/bg/bg_sotano_bram-noche-v1.png",
+    "existente": false
+  },
+  "bg_caleta_rovena": {
+    "dia": "images/bg/bg_caleta_rovena.png",
+    "noche": "images/bg/bg_caleta_rovena-noche-v1.png",
+    "existente": false
+  },
+  "bg_bahia_wyndmere": {
+    "dia": "images/bg/bg_bahia_wyndmere.png",
+    "noche": "images/bg/bg_bahia_wyndmere-noche-v1.png",
+    "existente": false
+  },
+  "bg_lumenia": {
+    "dia": "images/bg/bg_lumenia.png",
+    "noche": "images/bg/bg_lumenia-noche-v1.png",
+    "existente": false
+  },
+  "bg_slevferia": {
+    "dia": "images/bg/bg_slevferia.png",
+    "noche": "images/bg/bg_slevferia-noche-v1.png",
+    "existente": false
+  },
+  "bg_extenia": {
+    "dia": "images/bg/bg_extenia.png",
+    "noche": "images/bg/bg_extenia-noche-v1.png",
+    "existente": false
+  },
+  "bg_combate_cueva": {
+    "dia": "images/bg/bg_combate_cueva.png",
+    "noche": "images/bg/bg_combate_cueva.png",
+    "existente": false,
+    "constante": true
+  },
+  "bg_norte_bosque_rocas": {
+    "dia": "images/bg/bg_norte_bosque_rocas-v1.png",
+    "noche": "images/bg/bg_norte_bosque_rocas-noche-v1.png",
+    "existente": false
+  },
+  "bg_orfanato": {
+    "dia": "images/bg/bg_orfanato-ciudadela-v1.png",
+    "noche": "images/bg/bg_orfanato-noche-v1.png",
+    "existente": false
+  },
+  "bg_coliseo_exterior": {
+    "dia": "images/bg/bg_coliseo_exterior-v2.png",
+    "noche": "images/bg/bg_coliseo_exterior-noche-v1.png",
+    "existente": false
+  },
+  "bg_norte_senderos": {
+    "dia": "images/bg/bg_norte_senderos-v1.png",
+    "noche": "images/bg/bg_norte_senderos-noche-v1.png",
+    "existente": false
+  },
+  "bg_norte_campamento": {
+    "dia": "images/bg/bg_norte_campamento-v1.png",
+    "noche": "images/bg/bg_norte_campamento-noche-v1.png",
+    "existente": false
+  },
+  "bg_montana_cantera": {
+    "dia": "images/bg/bg_montana_cantera-v1.png",
+    "noche": "images/bg/bg_montana_cantera-noche-v1.png",
+    "existente": false
+  },
+  "bg_norte_ladera_alta": {
+    "dia": "images/bg/bg_norte_ladera_alta-v1.png",
+    "noche": "images/bg/bg_norte_ladera_alta-noche-v1.png",
+    "existente": false
+  },
+  "bg_norte_desfiladero": {
+    "dia": "images/bg/bg_norte_desfiladero-v1.png",
+    "noche": "images/bg/bg_norte_desfiladero-noche-v1.png",
+    "existente": false
+  },
+  "bg_norte_cresta": {
+    "dia": "images/bg/bg_norte_cresta-v1.png",
+    "noche": "images/bg/bg_norte_cresta-noche-v1.png",
+    "existente": false
+  },
+  "bg_cueva_rocas_minera": {
+    "dia": "images/bg/bg_cueva_rocas_minera-v1.png",
+    "noche": "images/bg/bg_cueva_rocas_minera-v1.png",
+    "existente": false,
+    "constante": true
+  },
+  "bg_costa_claro": {
+    "dia": "images/bg/bg_costa_claro-v1.png",
+    "noche": "images/bg/bg_costa_claro-noche-v1.png",
+    "existente": false
+  },
+  "bg_costa_barranco": {
+    "dia": "images/bg/bg_costa_barranco-v1.png",
+    "noche": "images/bg/bg_costa_barranco-noche-v1.png",
+    "existente": false
+  },
+  "bg_costa_cabana": {
+    "dia": "images/bg/bg_costa_cabana-v1.png",
+    "noche": "images/bg/bg_costa_cabana-noche-v1.png",
+    "existente": false
+  },
+  "bg_mina_entrada": {
+    "dia": "images/bg/bg_mina_entrada-v1.png",
+    "noche": "images/bg/bg_mina_entrada-noche-v1.png",
+    "existente": false
+  },
+  "bg_mina_tunel_1": {
+    "dia": "images/bg/bg_mina_tunel_1-v1.png",
+    "noche": "images/bg/bg_mina_tunel_1-v1.png",
+    "existente": false,
+    "constante": true
+  },
+  "bg_mina_tunel_2": {
+    "dia": "images/bg/bg_mina_tunel_2-v1.png",
+    "noche": "images/bg/bg_mina_tunel_2-v1.png",
+    "existente": false,
+    "constante": true
+  },
+  "bg_mina_refugio": {
+    "dia": "images/bg/bg_mina_refugio-v1.png",
+    "noche": "images/bg/bg_mina_refugio-v1.png",
+    "existente": false,
+    "constante": true
+  },
+  "bg_subsuelo_roca_mixta": {
+    "dia": "images/bg/bg_subsuelo_roca_mixta-v1.png",
+    "noche": "images/bg/bg_subsuelo_roca_mixta-v1.png",
+    "existente": false,
+    "constante": true
+  },
+  "bg_subsuelo_roca_ocre": {
+    "dia": "images/bg/bg_subsuelo_roca_ocre-v1.png",
+    "noche": "images/bg/bg_subsuelo_roca_ocre-v1.png",
+    "existente": false,
+    "constante": true
+  }
+}

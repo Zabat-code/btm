@@ -1,0 +1,97 @@
+{
+  "estado": "solo revisión, sin integrar",
+  "herramienta": "built-in image_gen",
+  "imagenes": [
+    {
+      "id": "previa",
+      "archivo": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-previa-v2.png",
+      "dimensiones": [
+        1672,
+        941
+      ],
+      "opaca": true,
+      "bytes": 3365224,
+      "sha256": "ed977f76cb6233f47a7d8c7443541fdac78d4b06dea9ca7d870e05b57d4d388a"
+    },
+    {
+      "id": "0",
+      "archivo": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-0_hacha-v2.png",
+      "dimensiones": [
+        1672,
+        941
+      ],
+      "opaca": true,
+      "bytes": 3235351,
+      "sha256": "15c5ffc299de4a4fb84ec64fa6dfc25df8e0a3bc5cb6e4b7f73a24886d15baba"
+    },
+    {
+      "id": "1",
+      "archivo": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-1_arbol-v3.png",
+      "dimensiones": [
+        1672,
+        941
+      ],
+      "opaca": true,
+      "bytes": 3203555,
+      "sha256": "7bb034c24bfac20640fc2afb1bb860ed3a6de347aae1ba103732520d7685f3c7"
+    },
+    {
+      "id": "2",
+      "archivo": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-2_persecucion-v2.png",
+      "dimensiones": [
+        1672,
+        941
+      ],
+      "opaca": true,
+      "bytes": 3326971,
+      "sha256": "330c916fa8b61808acb231e253bfe5a183a9d839390f98aecfbfff75dc50419c"
+    },
+    {
+      "id": "3",
+      "archivo": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-3_golpe-v2.png",
+      "dimensiones": [
+        1672,
+        941
+      ],
+      "opaca": true,
+      "bytes": 3252501,
+      "sha256": "88c706ae0b289fcc9f3284d183555f23b889be19fd0d14a4c3c026799a832006"
+    },
+    {
+      "id": "4",
+      "archivo": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-4_caida-v2.png",
+      "dimensiones": [
+        1672,
+        941
+      ],
+      "opaca": true,
+      "bytes": 3188454,
+      "sha256": "b22fc6f77c8ea3a0b6d1ec56ac55d8a6d2cfbee90027bcf121505a6bb40fa7c4"
+    },
+    {
+      "id": "4.5",
+      "archivo": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-4_5_manos-v2.png",
+      "dimensiones": [
+        1672,
+        941
+      ],
+      "opaca": true,
+      "bytes": 2956318,
+      "sha256": "018bd7ab8b7ebdf880a542f95c14c2ad72a07b63a7075dcb487328387f4f72e3"
+    },
+    {
+      "id": "5",
+      "archivo": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/arte/puente-5_duelo-v2.png",
+      "dimensiones": [
+        1672,
+        941
+      ],
+      "opaca": true,
+      "bytes": 2928870,
+      "sha256": "66ac3d8c8761140e603167752896046970afe5e2b3e198330e052575ddf70e78"
+    }
+  ],
+  "zip": "/home/gerardo/Desktop/btm/jh/docs/puente_emocional_20261010/revision_2/puente-acuarela-revision-2.zip",
+  "revision_visual": true,
+  "textos_agregados": false
+}

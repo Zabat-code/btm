@@ -1,0 +1,74 @@
+BRAVIESTALE · ORDEN DE VARIABLES Y ESCALAS DE DIFICULTAD
+Alcance: llegada a Ciudadela nivel 4 → día 30 → superar a Destigio.
+No aplicar cambios de balance sin revisar resultados y decisión del autor.
+
+1. SEPARAR CUATRO PREGUNTAS
+A. ¿Qué nivel y recursos obtiene una ruta realista antes del día 30?
+B. A igual nivel/equipo/mochila, ¿qué parejas funcionan mejor contra cada jefe?
+C. ¿Qué cambia al llegar desgastado tras las peleas y rescates anteriores?
+D. ¿Alcanza el tiempo del asalto para una persona? Diez minutos reales requieren playtest humano; la simulación acelerada no acredita ese punto.
+
+2. VARIABLES FIJAS PARA COMPARAR PREPARACIÓN
+Mismo checkpoint, nivel, EXP, distribución de puntos, Don, arma, afinidad, habilidades aprendidas y dificultad del motor. Mismos encuentros previstos y mismo orden de rescates. Misma política táctica. Solo cambia la mochila 0/10/30. Semillas emparejadas; eventos de incursión independientes de los sorteos del combate. Daño y efectos conservan su azar real.
+El estado inicial de ataque puede ser completamente recuperado, pero las recuperaciones entre rescates se pagan con PM/objetos; no curar gratuitamente después de cada pelea.
+
+3. DIMENSIONES QUE SE MODIFICAN POR SEPARADO
+PROGRESIÓN: centrado en reclutamientos/misiones; exploración moderada; exploración frecuente. EXP por victorias reales. No dar niveles por calendario.
+PREPARACIÓN: 0 objetos; 10=5 pociones+3 tónicos+1 antídoto+1 estimulante; 30=10 pociones+10 tónicos+5 antídotos+5 estimulantes. Máximo diez por tipo. Premisa de mochila completa y capacidad económica se registran por separado.
+FORMACIÓN: Kael siempre + dos de Mira/Dorian/Theron/Wren/Elyra/Sable: quince parejas. Registrar la formación que realmente llega, no solo la solicitada.
+DON: fuego/agua/tierra/aire/luz/sombra. Sombra modifica la pelea con Destigio; no promediarlo sin desglose.
+ARMAS: últimas piezas del comercio de Ciudadela por familia original. Kael/Sable espada de bandido; Dorian hacha hierro; Theron maza hierro; Wren tridente tritón; Mira/Elyra arco curvo. Copias físicas suficientes. Sin armas de ciudades posteriores.
+DESGASTE: jefe aislado con recuperación inicial frente a asalto completo con recursos conservados. Evita atribuir al jefe una derrota causada por el tramo previo.
+SINERGIAS: afinidades y combos ganados. Reclutar no equivale a regalar afinidad75 ni arcos completos. Unión del puente se conserva; los demás se consultan con combos_disponibles.
+TÁCTICA: concentración de daño, sanación, estados, protección contra cargas anunciadas, administración de PM y combos disponibles. No oráculo de azar; no GameShark.
+
+4. PRERREQUISITOS QUE NO PUEDEN SALTARSE
+Wren: tres contratos de50oro y cuatro combates resueltos por contrato; doce en total.
+Theron: diario/códice/pruebas y guardián del códice.
+Dorian: búsqueda/cueva/troll de rescate con guardia permanente.
+Sable: dos victorias Gorrak y duelo por la mañana.
+Elyra: tres compañeros permanentes disponibles.
+Tónicos: aceptar encargo, matar veinte ents y entregar a Nessa; no regalar stock antes.
+Gremio especial: goblins10 → escolta Silvan → registro, cobros en orden. La cadena no es requisito general de reclutamiento; sirve para financiación.
+Batería: Wren activa o desfibrilador comprado; no introducir máquina gratuitamente.
+Runas: materiales y fabricación reales; no tratarlas como compra de botica.
+Calendario: diez peleas por tanda, nuevo paso de arco por tanda; dormir y avanzar horario nativos, deduplicados. No añadir tandas inventadas por cada recluta.
+
+5. QUÉ REGISTRAR EN CADA PELEA
+Victoria/derrota/huida/cierre narrativo; intentos; nivel y EXP; equipo y formación; PV/PM de entrada y salida; caídos y reanimaciones; consumibles usados por tipo; acciones de aliados/enemigos; tiempo aproximado y límite observado; mecanismo de victoria; bloqueo para siguiente misión.
+Destigio: separar victoria por eliminar sus seis escoltas de victoria por daño al jefe. Ambas continúan el juego, pero no miden el mismo desafío.
+
+6. ESCALA PROPUESTA (UMBRALES DE DISEÑO, NO HECHOS YA DEMOSTRADOS)
+E1 MUY FÁCIL: sin objetos gana ≥90% y conserva margen; cinco/diez/trenta apenas cambian resultados.
+E2 FÁCIL: sin objetos gana70–89%; preparación media≥90% y alta≥95%.
+E3 NORMAL: preparación media gana80–89% o mejor; alta≥95%; la preparación mejora claramente la supervivencia.
+E4 DIFÍCIL: media gana40–79%; alta≥80%. Pico aceptable en jefe si tiene señales y preparación posible.
+E5 MUY DIFÍCIL: media<40% o alta<80%; exige revisar si es una situación avanzada prevista.
+BLOQUEO: alta<50%, imposibilidad de requisitos, nivel requerido fuera del plazo o recursos no obtenibles. No usar como dificultad deseada de enemigos comunes.
+Si los porcentajes no encajan de forma monótona, marcar REVISAR DATOS/POLÍTICA/FORMACIÓN, no inventar un grado.
+Añadir ALERTA DE DESGASTE si el jefe aislado se supera pero el recorrido completo cae; ALERTA DE FORMACIÓN si solo funciona una pareja; ALERTA DE ECONOMÍA si la mochila supuesta no es financiable; ALERTA DE TIEMPO si reclutar/prepararse no cabe antes del día 30.
+Treinta semillas por celda como objetivo posterior de confirmación; cinco sirven para explorar, no para diferencias pequeñas ni certificación. Siempre mostrar n junto a porcentaje.
+
+7. OBJETIVOS SEGÚN LA INTENCIÓN DEL AUTOR
+Enemigos comunes: E1–E2, con pequeños gastos, sin muertes frecuentes del jugador competente.
+Misiones normales: E2–E3. Su requisito no debería ser más duro que la misión que habilita sin advertencia.
+Jefes de reclutamiento y guardianes: E3–E4 según recompensa y pistas.
+Destigio: pico previsto E4, con preparación alta viable y varias formaciones capaces.
+Situaciones de historia posteriores: E4–E5 únicamente cuando estén previstas y comunicadas.
+
+8. REGLA PARA SUBIR/BAJAR DIFICULTAD
+BAJAR: si un común produce caídos o bloquea; si media/alta no cubre objetivo; si un prerrequisito obliga a sobreentrenar; si una IA explota un personaje sin contrajuego accesible.
+SUBIR: si un jefe se supera consistentemente sin objetos, sin gastar PM y sin reaccionar a su patrón; primero reforzar decisión/patrón claro, después ajustar cifras.
+CONSERVAR: si cumple objetivo, distingue preparación y permite varias formaciones.
+No subir todos los enemigos porque el mejor equipo ganó; no bajar todo por el peor equipo. Revisar mediana, mejores y peores equipos, y casos particulares de Don.
+Orden de ajuste: mecánica/señal → composición → frecuencia de acciones → daño → PV. Cambiar una dimensión cada vez y repetir las mismas pruebas.
+
+9. ESTADO DE ESTE DOCUMENTO
+Metodología y ejecución exploratoria completas. Resultados en RESULTADOS.txt y CALIBRACION.txt; tabla visual en ESCALA_JEFES.png. No confundir el piloto con un resultado definitivo. El test previo de aldea figura en ../dificultad_aldea_20261012/ y tiene condiciones diferentes.
+
+ANOTACIONES DE LA EJECUCIÓN
+Durante el asalto la interfaz sólo admite poción/tónico entre batallas; magia curativa se usa dentro del combate, gastando turno. El arnés registra ambas clases de gasto por separado.
+El nivel no se asigna por días: se calcula con la EXP nativa. La política inicial puede retirarse tras ocho intentos de jefe; un bloqueo del bot no demuestra imposibilidad matemática ni que un humano no pueda reclutarlo. Mostrar día de retirada y número de intentos.
+
+CALIBRACIÓN ADICIONAL
+Se comparan jefes a niveles 8,12,16 con Kael+Mira+Wren, y Destigio con las quince parejas. Grupo recuperado al inicio de cada combate aislado. Reclutas y tónicos asumidos en laboratorio; esas pruebas no demuestran disponibilidad de todo ese grupo al nivel 8 ni economía de una ruta real. Desglosar por Don y registrar caídos además del éxito.

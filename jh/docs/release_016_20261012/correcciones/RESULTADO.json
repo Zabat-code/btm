@@ -1,0 +1,14 @@
+{
+  "resultado": "PASS",
+  "diario_solo_regreso": true,
+  "grupos": [
+    1,
+    2,
+    3
+  ],
+  "mira_altura_base": 320.5918884277344,
+  "mira_pose_base": 269.29718017578125,
+  "mira_factor_uniforme": true,
+  "kael_punos_movimiento_impacto": true,
+  "limpieza_animacion": true
+}

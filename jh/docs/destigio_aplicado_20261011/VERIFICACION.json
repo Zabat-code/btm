@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "lint": "Sin errores ni advertencias de guion en copia aislada de JH, antes de agregar el arnés QA.",
+  "pruebas": [
+    "Nueve respuestas: valores y desaprobaciones conservados",
+    "Robo nocturno y prueba REAL: cinco ataques, Don, limpieza de HUD/grupo",
+    "Huida REAL cierra la oportunidad sin otorgar Don",
+    "Laboratorio con libro entregado: diario personal, Ysolda viva, etapa, sin repetir recompensa",
+    "Laboratorio sin libro entregado: no atribuye robo a otras rutas",
+    "Guardar/cargar REAL conserva diario, registros y etapa",
+    "Final: tres fases SIMULADAS, Holy y muertes definitivas conservadas"
+  ],
+  "mecanica_sombra": "Comparación estructural con respaldo: instrucciones y consecuencias idénticas, solo frases y mensajes cambiados.",
+  "limites": [
+    "Final probado con combates abreviados solo en copia; no prueba de balance.",
+    "La prueba especial de Sombra sí usa sus cinco turnos reales y la huida real.",
+    "Guardadas que ya pasaron laboratorio no repiten la escena para añadir retroactivamente el diario."
+  ],
+  "entorno": "Primer intento restringido falló al iniciar renderizador; ejecución gráfica autorizada completó el recorrido y produjo QA_RESULTADO.json, con salida 0. El primer proceso persistía escribiendo errores en el mismo log y fue cerrado; no se conserva ese log combinado como evidencia limpia.",
+  "archivos_game_modificados": 6,
+  "docs": "AGENTS y ficha wiki actualizados; respaldo y diff de esta tarea conservados."
+}

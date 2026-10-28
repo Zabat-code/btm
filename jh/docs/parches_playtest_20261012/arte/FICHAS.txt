@@ -1,0 +1,7 @@
+Autorización: Gerardo 12 octubre, sprites propios de ladrón/rey y dormitorio bajo cabaña.
+Maestros sprites: game/images/sprites/prota1.png y mira_capas/base.png, revisados visualmente.
+Rey: humano maduro, carismático pero manipulador; rostro anime original, bigote y pelo negro peinado atrás; mezcla de jefe ladrón medieval y elegancia teatral de Dutch (RDR2), sin copiar rostro/frases. Chaleco bordado burdeos, camisa marfil, abrigo oscuro, pañuelo, botas, daga; sin armas modernas. Cuerpo completo, transparencia, hacia derecha.
+Ladrón: humano adulto ágil, rostro anime como Kael, capa corta gris, cuero gastado, daga, sin realismo fotográfico. Transparente cuerpo completo hacia derecha.
+Dormitorio: subnodo de guarida cabaña costa Ciudadela, subterráneo cerrado, seis catres, madera/piedra, lámparas siempre encendidas, sin ventanas/exterior, acabado acuarela BG. Referencia bg_sotano_bram.png solo material/textura; no reutilizar sus armas/estandartes.
+Símbolos: ninguno en estos recursos privados clandestinos; no heráldica ni logos aplicables.
+Kael por familia de arma: corte espada, punzante lanza, mazas, impacto hacha, proyectil arco, mano limpia guantes de cuero. Conservar maestros prota1 y bases específicas aprobadas de game/images/sprites/combate/armas. Cinco poses por familia: reposo/ataque/defensa/magia/daño. Orientación hacia izquierda como batalla, mismo vestuario y rostro. Hoja transparente 5 columnas sin textos, celdas independientes y pies en línea; escala por anatomía, no por tamaño del arma. No logos en ropa de Kael.

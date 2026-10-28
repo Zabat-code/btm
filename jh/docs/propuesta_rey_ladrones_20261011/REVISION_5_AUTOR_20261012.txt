@@ -1,0 +1,40 @@
+REY DE LOS LADRONES · REVISIÓN 5 DEL AUTOR
+12 octubre 2026 · SOLO DOCUMENTACIÓN, SIN IMPLEMENTACIÓN
+Esta revisión resuelve la entrada de Wren y los combates de las tres rutas directas. Prevalece sobre lo pendiente o genérico de revisiones 2–4 en esos puntos. Leer revisión 5 → 4 → 3 → 2.
+
+WREN · ENTRADA CONFIRMADA
+Usa magia para ubicar el mecanismo oculto. Al encontrar una runa, la rompe y permite el acceso. No necesita conocer la contraseña ni adelantar por defecto el aprendizaje de True Dispel de Alindras. La escena no se reduce a revelar una puerta que después sigue sin abrirse: localizar y romper la runa resuelve su vía de entrada. Si esto alerta a la banda antes de llegar al rehén todavía no se precisó.
+
+MIRA Y WREN · CIERRE CONFIRMADO
+Llegan donde está el grupo retenido, lo liberan y DESPUÉS deben pelear obligatoriamente contra el rey de los ladrones.
+No existe opción de terminar estas rutas directas escapando sin ese combate. Esto no borra la opción de pelear o escapar después del intercambio en las rutas que rescatan al prisionero del monasterio.
+La liberación precede al jefe: no mantener al rehén en cautiverio hasta ganar por una simplificación del código futuro. Si está vivo y disponible, considerar su participación según el sistema normal de combate; el autor no fijó una excepción de PV, PM o plazas.
+
+DORIAN · SECUENCIA DE COMBATE CONFIRMADA
+Rompe accidentalmente la puerta secreta durante su acción de romper cosas, según revisión 4.
+1. Primera batalla contra tres ladrones.
+2. Segunda batalla contra tres ladrones.
+3. Tercera batalla contra tres ladrones.
+4. Batalla contra el rey de los ladrones.
+Son TRES encuentros sucesivos de TRES enemigos y después el jefe. No equivale a nueve ladrones simultáneos, no incluye tres reyes ni exige que el total de miembros de la banda sea nueve o cuarenta.
+La secuencia desarrolla su ruta de mayor dificultad. El instante concreto en que libera al rehén durante este recorrido no se especificó en este mensaje: no dar por hecho que combate todo el grupo desde la primera oleada ni impedir su participación tras liberarlo por defecto.
+
+RUTAS DEL MONASTERIO CONSERVADAS
+Elyra, Sable y Theron mantienen sus planes para sacar al ladrón capturado. En el intercambio este revela el golpe y la fuga; el grupo queda libre y Kael puede pelear o escapar. El jefe obligatorio de Mira/Wren y las oleadas de Dorian son consecuencias específicas del rescate directo.
+La semana antigua ya fue sustituida por tres días; permanece la propuesta de liberación y huida de la banda si comienza el asalto mientras el encargo está pendiente. Prioridad temporal de ese evento si ya se inició un combate directo deberá definirse antes de implementar, sin convertirlo ahora en una escapatoria automática del jefe obligatorio.
+
+PUNTOS TODAVÍA ABIERTOS
+— Formación enemiga de cada oleada de Dorian, habilidades, PV/PM, recompensas y nivel del rey: ningún número de balance aprobado aquí.
+— Descanso o reposición entre las tres oleadas: no introducir curación completa automática ni prohibición de objetos por suposición.
+— Derrota, reintento y retirada en una secuencia obligatoria; registrar oleadas superadas para evitar repetir premios, pero política de recuperación pendiente.
+— Momento exacto de liberar al rehén en la ruta de Dorian.
+— Fuente que revela el plan del barco y el falso discurso a las rutas directas, que no realizan el intercambio.
+— Destino del rey al ganar: combate obligatorio no confirma muerte obligatoria. No se adjudica automáticamente a estas rutas el final de piratas que corresponde a dejar partir a la banda.
+— Plazo vencido sin asalto y casos de comitiva aún no definidos en revisión 4.
+
+VALORACIÓN DE DISEÑO, NO REGLA ADICIONAL
+Mira tiene una entrada por vigilancia; Wren por lectura de magia; ambas llegan al jefe tras liberar al grupo. Dorian precipita una alarma y soporta un recorrido de desgaste más largo. La diferencia ya puede percibirse en el juego sin asignar a todos las mismas peleas.
+Al elegir el plan conviene indicar que el rescate directo exige enfrentarse al rey y que la vía de Dorian tiene resistencia adicional. Recursos y recompensas necesitarán balance al implementarse; este documento no declara que las cuatro batallas estén probadas.
+
+ESTADO
+Guion, cabaña, reloj, party, asalto, Dorian, Mira, Wren, Ren, Destigio y tablas de viajes/enemigos conservados. No hay nuevos labels o combates jugables creados por esta revisión.

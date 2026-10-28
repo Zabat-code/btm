@@ -32,26 +32,34 @@ screen say(who, what, dialogue_color="#9da7b5"):
                 text who id "who" style "say_label" color dialogue_color
         text what id "what" style "say_dialogue"
 
-style window xalign 0.5 xfill True yalign 1.0 ysize 140 background Solid("#171923ee") padding (34, 12)
+style window xalign 0.5 xfill True yalign 1.0 ysize 140 background marco_interfaz_don() padding (34, 12)
 style say_label font "gui/battle_serif.ttf" xalign 0.0 size 20 color "#f4dfad" outlines [(1, "#171923", 0, 0)]
 style namebox xpos 0 xanchor 0.0 ypos 0 xmaximum 450 ysize 26 background None padding (0, 0)
 style say_dialogue font "gui/battle_serif.ttf" xpos 0 ypos 28 xmaximum 1212 size 20 line_spacing 3
 style namebox_window background None
 
 style default:
-    font "DejaVuSans.ttf"
+    font "gui/battle_serif.ttf"
     size 22
     color "#eeeeee"
+style frame:
+    background marco_interfaz_don()
 style button:
     padding (12, 8)
-    background Solid("#263343")
-    hover_background Solid("#405873")
+    background marco_interfaz_don("boton")
+    hover_background marco_interfaz_don("activo")
+    selected_background marco_interfaz_don("activo")
+    insensitive_background marco_interfaz_don("inactivo")
 style button_text:
     color "#eeeeee"
-    hover_color "#ffd700"
+    hover_color "#ffffff"
     insensitive_color "#777777"
 style main_menu_title is text:
     size 52
+style navigation_button is button:
+    ysize 46
+style navigation_button_text is button_text:
+    size 20
 style main_menu_version is text
 style page_label is button
 style page_label_text is button_text
@@ -115,15 +123,7 @@ screen controles_rapidos():
         textbutton "Opciones" text_size 14 action ShowMenu("preferences")
 
 # Presentación de fondos existentes para la portada. Cada imagen permanece 7 s.
-image bta_main_menu_slideshow = Animation(
-    "images/bg/bg_plaza_aldenbrock.png", 7.0,
-    "images/bg/bg_bosque_gris.png", 7.0,
-    "images/bg/bg_ciudadela_plaza-sin-banderas-dia-v1.png", 7.0,
-    "images/bg/bg_puerto_ballenar.png", 7.0,
-    "images/bg/bg_quazelia.png", 7.0,
-    "images/bg/bg_continente_olvidado.png", 7.0,
-    repeat=True
-)
+image bta_main_menu_slideshow = DynamicDisplayable(lambda st,at: (fondo_menu_contextual(),1.0))
 
 screen navigation():
     vbox:
@@ -152,14 +152,14 @@ screen main_menu():
         timer .2 action Start()
     on "show" action Function(audio_main_menu)
     add "bta_main_menu_slideshow" xysize (1280, 720)
-    # Capa suave de contraste para conservar legibilidad sin ocultar el arte.
     add Solid("#07101966")
     frame:
         xalign 0.095
         yalign 0.56
-        xsize 305
-        padding (20, 24)
-        background Solid("#101923c9")
+        xsize 320
+        ysize 440
+        padding (22, 24)
+        background marco_interfaz_don(neutro=True)
         use navigation
     if gui.show_name:
         vbox:
@@ -184,11 +184,12 @@ screen game_menu(title, scroll=None, yinitial=0.0):
         xsize 1030
         ysize 520
         padding (28, 24)
-        background Solid("#15202bd9")
+        background marco_interfaz_don()
         viewport:
             xsize 974
             ysize 472
             yinitial yinitial
+            scrollbars "vertical"
             mousewheel True
             draggable True
             pagekeys True
@@ -203,7 +204,8 @@ screen game_menu(title, scroll=None, yinitial=0.0):
     textbutton _("Volver"):
         action Return()
         xalign 0.5
-        ypos 650
+        ypos 628
+        text_size 18
 
 screen about():
     tag menu
@@ -225,7 +227,10 @@ screen file_slots(title, saving=False):
     use game_menu(title):
         vbox:
             spacing 12
-            text "Elige una ranura. La fecha indica el último guardado." size 18
+            hbox:
+                spacing 18
+                text "Elige una ranura. La fecha indica el último guardado." size 18 color "#d8c39a" xsize 730
+                textbutton btm_ui("Progreso JSON","JSON progress") id "btm-json-abrir" text_size 18 xsize 208 action ShowMenu("btm_progreso_json")
             button:
                 style "page_label"
                 key_events True
@@ -237,16 +242,26 @@ screen file_slots(title, saving=False):
                 spacing 12
                 for i in range(1, 7):
                     button:
+                        id ("partida-ranura-" + str(i))
                         xsize 310
                         ysize 130
-                        action (FileSave(i, action=Notify("Partida guardada correctamente en la ranura %d." % i)) if saving else FileLoad(i))
+                        background marco_guardada(i,"boton")
+                        hover_background marco_guardada(i,"activo")
+                        action (FileSave(i, action=Notify(_("Partida guardada correctamente en la ranura %d.") % i)) if saving else FileLoad(i))
                         sensitive (not saving or combate_actual is None)
                         vbox:
                             spacing 8
-                            text "Ranura [i]" size 20 color "#f4dfad"
-                            text FileTime(i, empty="Vacía", format="%d/%m/%Y · %H:%M") size 18
-                            if FileLoadable(i):
-                                text ("Último guardado" if FileNewest(i) else "Partida disponible") size 16 color "#b9c7d8"
+                            text (("Slot %d · %s" if _preferences.language == "english" else "Ranura %d · %s") % (i,nombre_don_guardada(i))) size 18 color color_guardada(i)
+                            hbox:
+                                spacing 10
+                                if FileLoadable(i):
+                                    add FileScreenshot(i) xysize (96, 54)
+                                vbox:
+                                    xsize 176
+                                    spacing 5
+                                    text FileTime(i, empty=_("Vacía"), format="%d/%m/%Y · %H:%M") size 16 color "#eeeeee"
+                                    if FileLoadable(i):
+                                        text ("Último guardado" if FileNewest(i) else "Partida disponible") size 14 color "#b9c7d8"
             hbox:
                 spacing 6
                 textbutton "Anterior" text_size 16 action FilePagePrevious()
@@ -271,12 +286,17 @@ screen preferences():
                     spacing 10
                     textbutton "Ventana" text_size 17 action Preference("display", "window")
                     textbutton "Pantalla completa" text_size 17 action Preference("display", "fullscreen")
-                text "Velocidad del texto" size 18
+                text "Velocidad del texto" size 18 color "#eeeeee"
                 bar style "bar" value Preference("text speed") xsize 420 ysize 22
                 textbutton ("Diálogo automático: ACTIVADO" if preferences.afm_enable else "Diálogo automático: DESACTIVADO") text_size 18 action Preference("auto-forward", "toggle")
-                text "Tiempo de avance automático" size 18
+                text "Tiempo de avance automático" size 18 color "#eeeeee"
                 bar style "bar" value Preference("auto-forward time") xsize 420 ysize 22
                 text "Auto avanza las frases. Las decisiones esperan tu elección." size 15 color "#b9b3a8" xsize 420
+                text "IDIOMA" size 21 color "#d8c39a"
+                hbox:
+                    spacing 12
+                    textbutton "Español" text_size 17 action Language("spanish")
+                    textbutton "English" text_size 17 action Language("english")
                 textbutton "Manual del jugador" text_size 17 action ShowMenu("manual_jugador")
                 textbutton "Fondos descubiertos" text_size 17 action ShowMenu("fondos_galeria")
                 if not main_menu:
@@ -285,13 +305,13 @@ screen preferences():
                 xsize 435
                 spacing 10
                 text "SONIDO" size 23 color "#d8c39a"
-                text "Volumen general" size 18
+                text "Volumen general" size 18 color "#eeeeee"
                 bar style "bar" value Preference("main volume") xsize 420 ysize 22
                 textbutton "Silenciar todo" text_size 16 action Preference("all mute", "toggle")
-                text "Música" size 18
+                text "Música" size 18 color "#eeeeee"
                 bar style "bar" value Preference("music volume") xsize 420 ysize 22
                 textbutton "Silenciar música" text_size 16 action Preference("music mute", "toggle")
-                text "Efectos y ambiente" size 18
+                text "Efectos y ambiente" size 18 color "#eeeeee"
                 bar style "bar" value Preference("sound volume") xsize 420 ysize 22
                 textbutton "Silenciar efectos" text_size 16 action Preference("sound mute", "toggle")
 
@@ -305,7 +325,7 @@ screen fondos_galeria():
                 if fondo_galeria_desbloqueado(_nodo) and renpy.loadable(_ruta):
                     frame:
                         xfill True
-                        background Solid("#14142a")
+                        background marco_interfaz_don()
                         padding (10, 8)
                         hbox:
                             spacing 14
@@ -314,7 +334,7 @@ screen fondos_galeria():
                 else:
                     frame:
                         xfill True
-                        background Solid("#101020")
+                        background marco_interfaz_don()
                         padding (10, 18)
                         text "Escenario no descubierto" size 18 color "#666677"
 
@@ -361,17 +381,22 @@ screen confirm(message, yes_action, no_action):
     add Solid("#000000bb")
     frame:
         xalign 0.5 yalign 0.5
+        xsize 840
+        padding (34, 30)
+        background marco_interfaz_don()
         vbox:
             xalign .5 yalign .5
             spacing 30
             label _(message):
                 style "confirm_prompt"
                 xalign 0.5
+                text_xmaximum 772
+                text_text_align .5
             hbox:
                 xalign 0.5
                 spacing 100
-                textbutton _("Sí") action yes_action
-                textbutton _("No") action no_action
+                textbutton _("Sí") id "confirm-yes" action yes_action
+                textbutton _("No") id "confirm-no" action no_action
 
 screen elegir_dificultad():
     modal True
@@ -379,25 +404,19 @@ screen elegir_dificultad():
     add Solid("#07101999")
     frame:
         xalign 0.5 yalign 0.5
-        xsize 620 ysize 420
-        background marco_combate_don(620, 420, "activo")
+        xsize 620 ysize 560
+        background marco_interfaz_don()
         padding (40, 30)
         vbox:
             spacing 20
             xalign 0.5
-            text "SELECT DIFFICULTY" size 36 color "#f1e5c8" xalign 0.5
-            text "Choose how you want to play." size 18 color "#c9b582" xalign 0.5
-            hbox:
-                spacing 20
-                xalign 0.5
-                vbox:
-                    spacing 8
-                    textbutton "NORMAL" text_size 24 action [SetVariable("dificultad", "normal"), SetVariable("exp_multiplicador", 1.0), SetVariable("oro_multiplicador", 1.0), Return()] xsize 220 ysize 80
-                    text "Standard EXP and gold." size 14 color "#c9b582" xalign 0.5
-                vbox:
-                    spacing 8
-                    textbutton "EASY" text_size 24 action [SetVariable("dificultad", "facil"), SetVariable("exp_multiplicador", 2.0), SetVariable("oro_multiplicador", 2.0), Return()] xsize 220 ysize 80
-                    text "Double EXP and gold." size 14 color "#c9b582" xalign 0.5
+            text "ELIGE LA DIFICULTAD" size 36 color "#f1e5c8" xalign 0.5
+            text "Elige cómo quieres jugar." size 18 color "#c9b582" xalign 0.5
+            vbox:
+                spacing 12
+                textbutton "FÁCIL" text_size 24 action [SetVariable("dificultad", "facil"), SetVariable("exp_multiplicador", 2.0), SetVariable("oro_multiplicador", 2.0), Return()] xsize 220 ysize 60
+                textbutton "NORMAL" text_size 24 action [SetVariable("dificultad", "normal"), SetVariable("exp_multiplicador", 1.5), SetVariable("oro_multiplicador", 1.5), Return()] xsize 220 ysize 60
+                textbutton "DIFÍCIL" text_size 24 action [SetVariable("dificultad", "dificil"), SetVariable("exp_multiplicador", 1.0), SetVariable("oro_multiplicador", 1.0), Return()] xsize 220 ysize 60
 
 screen elegir_idioma():
     modal True
@@ -406,12 +425,12 @@ screen elegir_idioma():
     frame:
         xalign 0.5 yalign 0.5
         xsize 620 ysize 380
-        background marco_combate_don(620, 380, "activo")
+        background marco_interfaz_don(neutro=True)
         padding (40, 30)
         vbox:
             spacing 20
             xalign 0.5
-            text "SELECT LANGUAGE" size 36 color "#f1e5c8" xalign 0.5
+            text "IDIOMA / LANGUAGE" size 36 color "#f1e5c8" xalign 0.5
             text "Elige el idioma del juego. / Choose the game language." size 18 color "#c9b582" xalign 0.5
             hbox:
                 spacing 20
@@ -435,7 +454,7 @@ screen elegir_nombre():
         yalign 0.5
         xsize 650
         padding (32, 28)
-        background Solid("#15202bf2")
+        background marco_interfaz_don()
         vbox:
             spacing 20
             text "¿Cómo te llamas?" size 32

@@ -1,0 +1,14 @@
+{
+  "archivo": "game/00_audio.rpy",
+  "antes_sha256": "18334b23812c9de1b4532c09cc17659a0b0ea0311fbadacdde867eb310d46dc4",
+  "despues_sha256": "0687bdc373c5a4e83b581faa536b4113013c793564d30fd84da795a6ec03eaea",
+  "resultado": "PASS",
+  "pruebas": [
+    "seis elementos ofensivos mapean a efectos existentes",
+    "cura conserva firma y volumen existentes",
+    "cancelación y elementos ausentes/desconocidos no suenan",
+    "seis rutas loadables existen",
+    "sintaxis del bloque Python válida"
+  ],
+  "alcance": "Corrección del selector de sonidos existentes; no activa canciones ni efectos nuevos. Prueba aislada de función real, no playtest de combate."
+}

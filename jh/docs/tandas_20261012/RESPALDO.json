@@ -1,0 +1,18 @@
+[
+  {
+    "path": "game/09_combate.rpy",
+    "sha256": "844106e3ba00635c0ceb7666d074a6b3ddbd08921ef57b3bacd171c6c0ad02b2"
+  },
+  {
+    "path": "game/04_nodos_base.rpy",
+    "sha256": "f388e5288a0ccfd083fa391dc47725b7b6ad51fa1241d2dfb6ca65d5825ff702"
+  },
+  {
+    "path": "game/31_ciudadela_dialogos.rpy",
+    "sha256": "5b12df1c67fba2751fab7b0d028516e299b9ecdd2075ccd66873775aba11858b"
+  },
+  {
+    "path": "game/65_campana_nodos.rpy",
+    "sha256": "fe6906264f31647992cca30f75de4a4387377b2c21b65220c97cb2f0bedb1e04"
+  }
+]

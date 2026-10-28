@@ -1,0 +1,1 @@
+Siete propuestas renderizadas en Ren'Py 8.5.3. No modifican las pantallas de combate activas de JH.

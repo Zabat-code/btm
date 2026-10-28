@@ -1,0 +1,137 @@
+init 999 python:
+    config.label_overrides['_main_menu'] = 'qa120_entrada'
+    config.label_overrides['start'] = 'qa120_entrada'
+    config.developer = True
+
+screen qa120_diario():
+    add Solid('#182029')
+    frame:
+        xpos 290 ypos 70 padding (20,15)
+        use mochila_bestiario(detalle_inicial=True)
+
+label qa120_entrada:
+    python:
+        from pathlib import Path
+        import json as qa120_json
+        resultado = []
+        assert len(ARTE_ENEMIGOS_120) == 120
+        assert len(set(r['sprite'] for r in ARTE_ENEMIGOS_120.values())) == 120
+        assert len(set(r['boceto'] for r in ARTE_ENEMIGOS_120.values())) == 120
+        for eid, r in ARTE_ENEMIGOS_120.items():
+            assert renpy.has_image(r['alias_sprite']), eid
+            assert renpy.loadable(r['sprite']) and renpy.loadable(r['boceto']), eid
+            assert bestiario_id(r['nombre']) == eid, eid
+            assert imagen_bestiario(eid) == r['alias_sprite'], eid
+            for archivo in (r['sprite'], r['boceto']):
+                superficie = renpy.load_surface(archivo)
+                assert superficie.get_width() > 0 and superficie.get_height() > 0, archivo
+            # El catálogo de desarrollo no revela el diario de una partida.
+            assert not entrada_bestiario_visible(eid), eid
+            assert boceto_bestiario(eid) is None and nota_kael(eid) == '', eid
+        resultado.append('120 identidades, sprites y bocetos registrados y cargables; diario oculto sin encuentros.')
+        assert len(ENEMIGOS_DB) == 88  # 82 JSON + seis entradas internas del asalto.
+        assert len(BESTIARIO_DB) == 123  # 120 criaturas + tres aliases históricos.
+        assert all(eid not in BESTIARIO_DB for eid in ALIASES_ARTE_ENEMIGOS if eid.startswith('asalto_'))
+        nuevos = [eid for eid,r in ARTE_ENEMIGOS_120.items() if r['origen'] == 'diseño original nuevo']
+        assert len(nuevos) == 39
+        for eid in nuevos:
+            assert ENEMIGOS_DB[eid]['encuentro_aleatorio'] is False
+            assert all(eid not in ids for ids in ZONAS_ENEMIGOS.values())
+            assert all(eid not in f for fs in FORMACIONES_ZONA.values() for f in fs)
+        resultado.append('39 diseños nuevos disponibles para pruebas y fuera de las rutas y formaciones actuales.')
+        assert bestiario_id('Sombra de Gerardo') == 'sombra_prota'
+        assert bestiario_id('Grifo de avanzada') == 'grifo_tormenta'
+        for elemento in ('fuego','agua','tierra','aire','luz'):
+            assert bestiario_id('Deidad Suprema de ' + elemento.capitalize()) == 'deidad_' + elemento
+        # El troll conserva su DB para botín y citas, pero tiene dibujo propio.
+        troll = crear_enemigo('Troll de las Rocas',720,40,32,24,24,'tierra','impacto',True,'troll1')
+        troll.db_id = 'troll_bosque'
+        assert id_arte_enemigo(troll) == 'troll_rocas'
+        assert sprite_rival_combate(troll) == 'enem120_troll_rocas'
+        assert especie_comentario_bestiario(troll) == 'troll_bosque'
+        registrar_encuentros_batalla([troll])
+        assert bestiario_encuentros['troll_bosque'] == bestiario_encuentros['troll_rocas'] == 1
+        resultado.append('Nombres dinámicos, deidades superiores y variante del troll resueltos sin cambiar su botín o especie de citas.')
+        bestiario_encuentros.clear()
+        bestiario_derrotados.clear()
+        for eid in ARTE_ENEMIGOS_120:
+            bestiario_encuentros[eid] = 1
+            assert boceto_bestiario(eid) == ARTE_ENEMIGOS_120[eid]['boceto']
+            assert nota_kael(eid)
+        resultado.append('120 dibujos y notas disponibles después de avistar cada identidad; se conserva la condición de acceso.')
+        BESTIARIO_DB['entrada_guardada_antigua'] = {'nombre':'Registro antiguo'}
+        del BESTIARIO_DB['espiritu_luz']
+        actualizar_catalogo_bestiario_tras_cargar()
+        assert 'espiritu_luz' in BESTIARIO_DB and BESTIARIO_DB['entrada_guardada_antigua']['nombre'] == 'Registro antiguo'
+        assert bestiario_encuentros['goblin_ratero'] == 1
+        del BESTIARIO_DB['entrada_guardada_antigua']
+        resultado.append('Reconstrucción tras cargar conserva contadores y registros antiguos adicionales.')
+        assert 'boceto' in dev_lista_arte('Bocetos','goblin_ratero')[0]
+        assert dev_lista_catalogo_enemigos('jabalí') == ['jabalí_acorazado']
+        assert dev_lista_catalogo_enemigos('jabali') == ['jabalí_acorazado']
+        # Registrar aliases enemigos no reemplaza los sprites narrativos.
+        for alias, archivo in [('prota1','images/sprites/prota1.png'),('ysolda1','images/sprites/ysolda1.png'),('miranda1','images/sprites/miranda1.png')]:
+            assert renpy.get_registered_image(alias).filename == archivo, alias
+        resultado.append('F10 filtra bocetos y nombres con/sin tildes; aliases de los personajes narrativos conservados.')
+        player_name = 'Kael'
+        bestiario_encuentros.clear()
+        bestiario_encuentros['goblin_ratero'] = 1
+        citas_bestiario['goblin_ratero'] = {'mira':{'nombre':'Mira','frase':'Se ve tan lindo cuando duerme.'}}
+        Path(config.basedir + '/qa120-resultados.json').write_text(qa120_json.dumps({'ok':True,'comprobaciones':resultado},ensure_ascii=False,indent=2))
+    show screen qa120_diario
+    $ renpy.pause(.6,hard=True)
+    $ renpy.screenshot(config.basedir+'/qa120-diario.png')
+    hide screen qa120_diario
+    show screen dev_catalogo_enemigos(seleccion_inicial='anguila_farol')
+    $ renpy.pause(.6,hard=True)
+    $ renpy.screenshot(config.basedir+'/qa120-f10.png')
+    hide screen dev_catalogo_enemigos
+    python:
+        flags['arma_inicial'] = True
+        player_don = 'tierra'
+        arma_elegida = 'corte'
+        party_activa[:] = ['mira','dorian']
+        restaurar_grupo()
+        e = crear_enemigo('Lothar Quimera',2800,140,70,62,45,'sombra','impacto',True,None)
+        combate_actual = preparar_batalla([e], 'bg_combate_ciudadela')
+    show screen battle_hud
+    $ renpy.pause(.6,hard=True)
+    $ renpy.screenshot(config.basedir+'/qa120-batalla.png')
+    hide screen battle_hud
+    $ combate_actual = None
+    $ renpy.load('qa120-compatibilidad')
+
+label qa120_guardado_anterior:
+    $ renpy.save('qa120-compatibilidad', extra_info='Antes de integrar 120 enemigos')
+    jump qa120_reanudar_guardado
+
+label qa120_reanudar_guardado:
+    python:
+        from pathlib import Path
+        import json as qa120_json
+        assert flags.get('qa120_guardada_previa')
+        assert len(ARTE_ENEMIGOS_120) == 120 and len(ENEMIGOS_DB) == 88
+        assert 'espiritu_luz' in BESTIARIO_DB
+        assert BESTIARIO_DB['entrada_guardada_antigua']['nombre'] == 'Registro antiguo guardado'
+        assert bestiario_encuentros['goblin_ratero'] == 3
+        assert bestiario_derrotados['goblin_ratero'] == 7
+        assert bestiario_theron['goblin_ratero'] is True
+        assert bajas_por_personaje['mira'] == 20
+        assert bajas_por_especie['mira']['goblin_ratero'] == 20
+        assert citas_bestiario['goblin_ratero']['mira']['frase'] == 'Se ve tan lindo cuando duerme.'
+        assert ('mira','goblin_ratero') in frases_bajas_dichas
+        assert boceto_bestiario('goblin_ratero') == ARTE_ENEMIGOS_120['goblin_ratero']['boceto']
+        assert boceto_bestiario('espiritu_luz') is None
+        assert bestiario_encuentros['asalto_sabueso'] == bestiario_encuentros['sabueso_brasas'] == 2
+        assert bestiario_derrotados['asalto_sabueso'] == bestiario_derrotados['sabueso_brasas'] == 3
+        assert avistado_catalogo_bestiario('sabueso_brasas')
+        assert derrotas_catalogo_bestiario('sabueso_brasas') == 3
+        assert citas_de_criatura('sabueso_brasas')[0]['nombre'] == 'Sable'
+        assert boceto_bestiario('sabueso_brasas') == ARTE_ENEMIGOS_120['sabueso_brasas']['boceto']
+        assert all(alias not in BESTIARIO_DB for alias in ALIASES_ARTE_ENEMIGOS if alias.startswith('asalto_'))
+        path = Path(config.basedir+'/qa120-resultados.json')
+        prueba = qa120_json.loads(path.read_text())
+        prueba['comprobaciones'].append('Guardada real de la versión previa cargada: encuentros, bajas, citas, notas de Theron y registro antiguo conservados; catálogo actualizado y criaturas desconocidas ocultas.')
+        prueba['guardada_anterior_cargada'] = True
+        path.write_text(qa120_json.dumps(prueba,ensure_ascii=False,indent=2))
+    $ renpy.quit()

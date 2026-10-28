@@ -1,0 +1,11 @@
+{
+  "resultado": "PASS",
+  "primera_vez_pm": 2,
+  "consulta_repetida_pm": 0,
+  "misma_batalla": true,
+  "batalla_posterior": true,
+  "sin_pm": true,
+  "silencio_consulta": true,
+  "objetivo_desconocido_no_gratis": true,
+  "jefe_sin_ficha": true
+}

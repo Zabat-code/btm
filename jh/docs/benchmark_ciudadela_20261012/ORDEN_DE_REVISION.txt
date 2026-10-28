@@ -1,0 +1,25 @@
+ORDEN DE REVISIÓN PARA EL BALANCE
+
+1. SABLE: primer candidato a suavizar o reubicar su dificultad.
+A niveles 8 y12, Kael+Mira+Wren no lo superaron en ninguna de las30 pruebas por mochila, aun con30 objetos. A nivel 16,97% con0/10 y100% con30. Es el pico más acusado. En recorridos exigió reintentos y a menudo entrenamiento. Revisar combinación de CTB×0.5 y daño físico×2, preservando identidad de sus runas. Son resultados de una política táctica; no prueban que sea imposible con otra estrategia.
+
+2. TROLL DEL RESCATE: revisar momento de acceso y preparación disponible.
+Nivel8:0% con0/10 y93% con30. Nivel12:100% en los tres perfiles. La guardia permanente y el Temblor sostienen el desgaste. No juzgarlo solamente por su victoria final cuando el bot ya entrenó y terminó veinte ents. Si se pretende rescatar a Dorian temprano, comprobar el nivel, tónicos y monedas que el jugador realmente dispone entonces.
+
+3. DESTIGIO: candidato prioritario a exigir más decisiones.
+Todos los3915 asaltos completados fueron superados, incluidos1305 sinconsumibles. En3900/3915 la victoria llegó eliminando seis escoltas, no por derrotar por daño al jefe. Revisar fuerza/composición de los refuerzos y condición de cierre antes de aumentar PV de Destigio: aumentar sólo sus PV puede no cambiar el desafío real.
+La calibración del grupo de referencia gana100% a niveles 8/12/16 en todos los perfiles; las quince parejas también ganan100% contra él a nivel 12. Comparar desgaste, porque las parejas tardan de forma distinta.
+
+4. GORRAK Y GUARDIANES: candidatos a incrementos moderados si se quiere un pico real de jefe.
+Grupo de referencia superó ambos Gorrak y los cinco guardianes a niveles 8/12/16 sin objetos. Revisar por formación y gasto de PM; no convertir automáticamente en problema un combate ganado con buena táctica. El Coliseo cuenta con Gorrak temporal de nivel 14, no es el mismo equipo que los demás.
+
+5. ENEMIGOS COMUNES: conservar inicialmente.
+En6297 encuentros normales/modelados de viajes, contratos y entrenamiento hubo12 derrotas y44 peleas con algún caído. El patrón global no respalda endurecerlos. Investigar casos aislados por desgaste/longitud de excursión si se desea pulirlos.
+
+6. EXPERIENCIA Y ECONOMÍA: evaluar como variables propias.
+La ruta centrada en reclutas/tónicos terminó entre13–16; la moderada16–19; la frecuente18–25. Esas bandas dependen de la política de exploración y requisitos elegidos; no son niveles garantizados para todo jugador.
+Las mochilas10 no fueron financiables con el oro restante en510/1305 variantes; las30 en1305/1305. Existencias ya adquiridas descontadas del coste. Esto no demuestra imposibilidad en el juego: faltan otras misiones de ingresos, otra política de compras o ahorro. No subir el daño pensando que todos pueden llevar30.
+
+Escala: E1 muy fácil,E2 fácil,E3 normal,E4 difícil,E5 muy difícil; BLOQUEO del bot cuando preparación alta no logra el combate. Umbrales provisionales explícitos en ESCALAS_Y_VARIABLES.txt. Objetivo: comunesE1–E2, misionesE2–E3, jefesE3–E4 y picos posteriores previstosE4–E5.
+
+Versión probada conserva dificultad Fácil fija. No se modificó balance ni scripts jugables. Todas las pruebas son simulaciones de funciones nativas con táctica heurística; cinco semillas por Don sirven para exploración. Repetir con más semillas y playtest humano antes de cambios finos. Reloj real de diez minutos sin certificar; disparador ciudadela_loop comprobado29no/30sí.

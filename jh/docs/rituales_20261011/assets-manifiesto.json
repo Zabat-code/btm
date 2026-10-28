@@ -1,0 +1,122 @@
+[
+  {
+    "archivo": "dorian-poses-v3.png",
+    "sha256": "6cf3e3a128a7a602babbe4394ec91bae1e8c19a826abf6f3d28aaced966b0617"
+  },
+  {
+    "archivo": "elyra-poses-v2.png",
+    "sha256": "847ae4aa6bc90a66dd742259cdc50e08cbac517e53244e5fb062e904d7ceb095"
+  },
+  {
+    "archivo": "espiritu-agua-v2.png",
+    "sha256": "941c581cd2f5da9bb518c5eed9abdf80aaf14351eee5830555eb90f270d6162c"
+  },
+  {
+    "archivo": "espiritu-aire-v2.png",
+    "sha256": "af184e0a1c01445c9adfab96d4e34abde6b1aa1b3ebb0d7f2cae377850bdf8e5"
+  },
+  {
+    "archivo": "espiritu-aire-v3.png",
+    "sha256": "663edabab68b1e41c28f180689e023ad300180f1795d4cf1b55e5bacf5267d83"
+  },
+  {
+    "archivo": "espiritu-fuego-v2.png",
+    "sha256": "e6342c3fd9b750f4e4c935b9707ff4e3387e8fb98145dd28a952e1d9299c6886"
+  },
+  {
+    "archivo": "espiritu-luz-v2.png",
+    "sha256": "2f775b288d49ffcf7c8eed9f6dfeb492d99acc4ce6c45b1aa4f996bc422f9138"
+  },
+  {
+    "archivo": "espiritu-tierra-v2.png",
+    "sha256": "bf142852b2915760880931c03a642129bf39a81ad4ab9902e62b6bba4b00b177"
+  },
+  {
+    "archivo": "estados-v2.png",
+    "sha256": "88417d5e15abb5d7def044f5353dde45fa4d0e8321b5ebafaffde89d6c804c6b"
+  },
+  {
+    "archivo": "kael-concentracion-v7.png",
+    "sha256": "4e9c8e9a0979029d1a97029d966622bd8b801d19b192e2c32a34821f2766ead6"
+  },
+  {
+    "archivo": "kael-liberacion-v7.png",
+    "sha256": "dff36d885dc00277f44899985f09fb70434f03786099e4ddad607331ba2276f1"
+  },
+  {
+    "archivo": "kael-poses-v2.png",
+    "sha256": "78a24b6e1c7d5a41159c3b547b603b67b5197c91d449a17efe4feed1ee194523"
+  },
+  {
+    "archivo": "materiales-v2.png",
+    "sha256": "433caf1d1370f3169cc4ad2181b450378dfcc286d7142449f1a5397826089c33"
+  },
+  {
+    "archivo": "mira-poses-v2.png",
+    "sha256": "dcf1481a32599d006c8064078754696bcce153afba16c7d5f778a7be1354b149"
+  },
+  {
+    "archivo": "primordial-agua-v1.png",
+    "sha256": "08cf21d4c8a9b81e46f240e8ca97b7de614a6a60374b2035b441e6ba7ef9e786"
+  },
+  {
+    "archivo": "primordial-aire-v1.png",
+    "sha256": "3b490143a76703fd4327b9d0a2d0fb366c933b21e75670b2e8d2b617121dfa88"
+  },
+  {
+    "archivo": "primordial-fuego-v1.png",
+    "sha256": "e10d408e05671058dbbbaaa33028cc7b066949daaf0d81909c7c2878366b7f1d"
+  },
+  {
+    "archivo": "primordial-luz-v1.png",
+    "sha256": "3d8accc6ac2bd33752eb6554795380cdd1a34f7a6973f540255c2c7b66ea86d2"
+  },
+  {
+    "archivo": "primordial-tierra-v1.png",
+    "sha256": "49a99941a32841341ddd1a0f090d0a46bc75e7b899beaee3d758b617f0d03924"
+  },
+  {
+    "archivo": "sable-poses-v2.png",
+    "sha256": "0c9ce8d2e44de43cd497e1d6523020071a2f857a3f48e1915b57780b31d9bdf6"
+  },
+  {
+    "archivo": "sable-recovery-v3.png",
+    "sha256": "8153d36d25975ec44f04dd93eeee625e9016355a0cfc6bab63f3bd1c9094fdcb"
+  },
+  {
+    "archivo": "sombra-bosque-v1.png",
+    "sha256": "1c7ce20302814a2077863c5bd365bf5fcd0506ea5d7ad0d88167d5464791553b"
+  },
+  {
+    "archivo": "sombra-continente-v1.png",
+    "sha256": "932a1772806098e15c2c5a93be23fa1ecd41e7fc21d1fdc5fe26b20a6ab392cf"
+  },
+  {
+    "archivo": "sombra-cuevas-v1.png",
+    "sha256": "9ecdecb4bbff1d37a0cc41b12e14c86408854985a6485f78ed2d2e2e54efe7be"
+  },
+  {
+    "archivo": "sombra-kael-v1.png",
+    "sha256": "3f5010b85fe6d8f91ce5bff66caa7999e494172976a546c56cc4a4caf6d8baf6"
+  },
+  {
+    "archivo": "theron-poses-v2.png",
+    "sha256": "c19291534e12d25be2a814b67242da1888bb30f9875d9308351cd69479e633aa"
+  },
+  {
+    "archivo": "wren-liberacion-v3.png",
+    "sha256": "a2a67cd1c908f5ac3eea65be5301c33cecb3f1cf2cbc2f79db3d75310a7f77fa"
+  },
+  {
+    "archivo": "wren-poses-v2.png",
+    "sha256": "7afd762c039b7f6061b663d2fcacb85f3af669c4e19ca665ed23e43deb0403da"
+  },
+  {
+    "archivo": "ysolda-poses-v2.png",
+    "sha256": "33103b981539243ecbf5d1158f542258ef7d79b0cffdf1a0b7a8a79185ec558b"
+  },
+  {
+    "archivo": "ysolda-poses-v3.png",
+    "sha256": "62ea75200f570c38246a9f80264e98f3b46039b564fa0902aeeef940de8af4b5"
+  }
+]

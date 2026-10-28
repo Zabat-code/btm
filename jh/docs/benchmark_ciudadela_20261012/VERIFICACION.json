@@ -1,0 +1,11 @@
+{
+  "rutas": 90,
+  "asaltos": 3915,
+  "destigios_aislados": 3915,
+  "calibracion_parejas": 4050,
+  "calibracion_jefes": 2430,
+  "conteos_correctos": true,
+  "ordinarios": 6297,
+  "fallos_ordinarios": 12,
+  "cambios_externos_scripts": []
+}

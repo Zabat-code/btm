@@ -1,0 +1,93 @@
+[
+  {
+    "id": "bg_costa_claro",
+    "description": "Transición del bosque hacia la costa: terreno plano ancho de tierra pálida y hierba baja, cada vez menos árboles gris verdosos, unos pocos árboles agrupados a izquierda y horizonte marino tenue al este. Sendero amplio transitable, no playa tropical ni montañas altas.",
+    "category": "fondo",
+    "region": "Bosque, costa y subsuelo de Ciudadela",
+    "reference": "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "secondary_reference": null,
+    "logos": "Sin banderas ni emblemas por instrucción vigente",
+    "destination": "game/images/bg/bg_costa_claro-v1.png",
+    "technical": "Horizontal 16:9, opaco, presentación 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual del juego Braviestale. Referencia adjunta 1: maestro aprobado de acabado acuarela/anime; conservar pinceladas orgánicas luminosas y simplificadas, textura pictórica, formas legibles. No copiar ciudad ni heráldica del maestro. Transición del bosque hacia la costa: terreno plano ancho de tierra pálida y hierba baja, cada vez menos árboles gris verdosos, unos pocos árboles agrupados a izquierda y horizonte marino tenue al este. Sendero amplio transitable, no playa tropical ni montañas altas.  Composición panorámica 16:9, 1536x864, espacio despejado para sprites y tercio inferior para diálogos. Opaco. Sin letras, interfaz, banderas, emblemas, logos, marcas de agua, personajes, monstruos, fotografía, render 3D o micrograno digital.",
+    "status": "Maestro y descripción revisados antes de producir"
+  },
+  {
+    "id": "bg_costa_barranco",
+    "description": "Mirador de un barranco costero en bosque templado: plataforma amplia segura de roca y hierba en primer plano, borde del acantilado al fondo derecho, bosque disperso a izquierda y abajo, mar lejano azul pálido. Camino que baja hacia el sur por la ladera, sin cabaña visible. Espacio abierto de cielo para futuras bestias voladoras, pero sin criaturas dibujadas.",
+    "category": "fondo",
+    "region": "Bosque, costa y subsuelo de Ciudadela",
+    "reference": "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "secondary_reference": null,
+    "logos": "Sin banderas ni emblemas por instrucción vigente",
+    "destination": "game/images/bg/bg_costa_barranco-v1.png",
+    "technical": "Horizontal 16:9, opaco, presentación 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual del juego Braviestale. Referencia adjunta 1: maestro aprobado de acabado acuarela/anime; conservar pinceladas orgánicas luminosas y simplificadas, textura pictórica, formas legibles. No copiar ciudad ni heráldica del maestro. Mirador de un barranco costero en bosque templado: plataforma amplia segura de roca y hierba en primer plano, borde del acantilado al fondo derecho, bosque disperso a izquierda y abajo, mar lejano azul pálido. Camino que baja hacia el sur por la ladera, sin cabaña visible. Espacio abierto de cielo para futuras bestias voladoras, pero sin criaturas dibujadas.  Composición panorámica 16:9, 1536x864, espacio despejado para sprites y tercio inferior para diálogos. Opaco. Sin letras, interfaz, banderas, emblemas, logos, marcas de agua, personajes, monstruos, fotografía, render 3D o micrograno digital.",
+    "status": "Maestro y descripción revisados antes de producir"
+  },
+  {
+    "id": "bg_costa_cabana",
+    "description": "Exterior de una cabaña modesta de madera envejecida y piedra bajo el barranco costero, protegida entre árboles templados y rocas. Puerta cerrada, tejado sencillo, sendero que sube al mirador; claros amplios de primer plano. Sin símbolos de ladrones, sin pasadizo visible ni personajes.",
+    "category": "fondo",
+    "region": "Bosque, costa y subsuelo de Ciudadela",
+    "reference": "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "secondary_reference": null,
+    "logos": "Sin banderas ni emblemas por instrucción vigente",
+    "destination": "game/images/bg/bg_costa_cabana-v1.png",
+    "technical": "Horizontal 16:9, opaco, presentación 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual del juego Braviestale. Referencia adjunta 1: maestro aprobado de acabado acuarela/anime; conservar pinceladas orgánicas luminosas y simplificadas, textura pictórica, formas legibles. No copiar ciudad ni heráldica del maestro. Exterior de una cabaña modesta de madera envejecida y piedra bajo el barranco costero, protegida entre árboles templados y rocas. Puerta cerrada, tejado sencillo, sendero que sube al mirador; claros amplios de primer plano. Sin símbolos de ladrones, sin pasadizo visible ni personajes.  Composición panorámica 16:9, 1536x864, espacio despejado para sprites y tercio inferior para diálogos. Opaco. Sin letras, interfaz, banderas, emblemas, logos, marcas de agua, personajes, monstruos, fotografía, render 3D o micrograno digital.",
+    "status": "Maestro y descripción revisados antes de producir"
+  },
+  {
+    "id": "bg_mina_entrada",
+    "description": "Entrada de una mina medieval abierta en la pared rocosa de una cantera gris cálida, boca oscura con estructura de madera robusta, tierra apisonada, algunas herramientas de minería y piedras a los lados. No ciudad ni fundición. Un ancho sendero entra al túnel y espacio amplio para sprites delante.",
+    "category": "fondo",
+    "region": "Bosque, costa y subsuelo de Ciudadela",
+    "reference": "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "secondary_reference": null,
+    "logos": "Sin banderas ni emblemas por instrucción vigente",
+    "destination": "game/images/bg/bg_mina_entrada-v1.png",
+    "technical": "Horizontal 16:9, opaco, presentación 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual del juego Braviestale. Referencia adjunta 1: maestro aprobado de acabado acuarela/anime; conservar pinceladas orgánicas luminosas y simplificadas, textura pictórica, formas legibles. No copiar ciudad ni heráldica del maestro. Entrada de una mina medieval abierta en la pared rocosa de una cantera gris cálida, boca oscura con estructura de madera robusta, tierra apisonada, algunas herramientas de minería y piedras a los lados. No ciudad ni fundición. Un ancho sendero entra al túnel y espacio amplio para sprites delante.  Composición panorámica 16:9, 1536x864, espacio despejado para sprites y tercio inferior para diálogos. Opaco. Sin letras, interfaz, banderas, emblemas, logos, marcas de agua, personajes, monstruos, fotografía, render 3D o micrograno digital.",
+    "status": "Maestro y descripción revisados antes de producir"
+  },
+  {
+    "id": "bg_mina_tunel_1",
+    "description": "Túnel sencillo de mina medieval, corredor ancho excavado en roca terrosa gris marrón, vigas de madera espaciadas, suelo de tierra y guijarros, lámpara de aceite cálida a un lado. Pasillo claramente transitable hacia el fondo. Sin habitación, grandes cristales, personajes ni raíles industriales.",
+    "category": "fondo",
+    "region": "Bosque, costa y subsuelo de Ciudadela",
+    "reference": "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "secondary_reference": null,
+    "logos": "Sin banderas ni emblemas por instrucción vigente",
+    "destination": "game/images/bg/bg_mina_tunel_1-v1.png",
+    "technical": "Horizontal 16:9, opaco, presentación 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual del juego Braviestale. Referencia adjunta 1: maestro aprobado de acabado acuarela/anime; conservar pinceladas orgánicas luminosas y simplificadas, textura pictórica, formas legibles. No copiar ciudad ni heráldica del maestro. Túnel sencillo de mina medieval, corredor ancho excavado en roca terrosa gris marrón, vigas de madera espaciadas, suelo de tierra y guijarros, lámpara de aceite cálida a un lado. Pasillo claramente transitable hacia el fondo. Sin habitación, grandes cristales, personajes ni raíles industriales.  Composición panorámica 16:9, 1536x864, espacio despejado para sprites y tercio inferior para diálogos. Opaco. Sin letras, interfaz, banderas, emblemas, logos, marcas de agua, personajes, monstruos, fotografía, render 3D o micrograno digital.",
+    "status": "Maestro y descripción revisados antes de producir"
+  },
+  {
+    "id": "bg_mina_tunel_2",
+    "description": "Segundo túnel de mina y conexión subterránea: galería natural de roca y tierra ocre, inclinación leve, pocas vigas viejas en el fondo, nichos minerales discretos, luz cálida escasa que permite leer todo el terreno. Corredor amplio y continuo, primer plano sencillo. Sin enormes cristales ni monstruos.",
+    "category": "fondo",
+    "region": "Bosque, costa y subsuelo de Ciudadela",
+    "reference": "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "secondary_reference": null,
+    "logos": "Sin banderas ni emblemas por instrucción vigente",
+    "destination": "game/images/bg/bg_mina_tunel_2-v1.png",
+    "technical": "Horizontal 16:9, opaco, presentación 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual del juego Braviestale. Referencia adjunta 1: maestro aprobado de acabado acuarela/anime; conservar pinceladas orgánicas luminosas y simplificadas, textura pictórica, formas legibles. No copiar ciudad ni heráldica del maestro. Segundo túnel de mina y conexión subterránea: galería natural de roca y tierra ocre, inclinación leve, pocas vigas viejas en el fondo, nichos minerales discretos, luz cálida escasa que permite leer todo el terreno. Corredor amplio y continuo, primer plano sencillo. Sin enormes cristales ni monstruos.  Composición panorámica 16:9, 1536x864, espacio despejado para sprites y tercio inferior para diálogos. Opaco. Sin letras, interfaz, banderas, emblemas, logos, marcas de agua, personajes, monstruos, fotografía, render 3D o micrograno digital.",
+    "status": "Maestro y descripción revisados antes de producir"
+  },
+  {
+    "id": "bg_mina_refugio",
+    "description": "Adaptar el sótano de referencia a una habitación de descanso de mineros medieval. Conservar composición amplia, piedra, pilares de madera y lámparas cálidas. Sustituir todas las armas, escudos y banderas por picos, palas, cascos sencillos, estantes de provisiones. Reemplazar yunque/forja por mesa de descanso con tazas, añadir dos catres sencillos contra pared. Sin emblemas ni texto. No conservar símbolos de la imagen original.",
+    "category": "fondo",
+    "region": "Bosque, costa y subsuelo de Ciudadela",
+    "reference": "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "secondary_reference": "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_sotano_bram.png",
+    "logos": "Sin banderas ni emblemas por instrucción vigente",
+    "destination": "game/images/bg/bg_mina_refugio-v1.png",
+    "technical": "Horizontal 16:9, opaco, presentación 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual del juego Braviestale. Referencia adjunta 1: maestro aprobado de acabado acuarela/anime; conservar pinceladas orgánicas luminosas y simplificadas, textura pictórica, formas legibles. No copiar ciudad ni heráldica del maestro. Adaptar el sótano de referencia a una habitación de descanso de mineros medieval. Conservar composición amplia, piedra, pilares de madera y lámparas cálidas. Sustituir todas las armas, escudos y banderas por picos, palas, cascos sencillos, estantes de provisiones. Reemplazar yunque/forja por mesa de descanso con tazas, añadir dos catres sencillos contra pared. Sin emblemas ni texto. No conservar símbolos de la imagen original. Referencia 2: base de composición a reciclar, aplicar los cambios indicados. Composición panorámica 16:9, 1536x864, espacio despejado para sprites y tercio inferior para diálogos. Opaco. Sin letras, interfaz, banderas, emblemas, logos, marcas de agua, personajes, monstruos, fotografía, render 3D o micrograno digital.",
+    "status": "Maestro y descripción revisados antes de producir"
+  }
+]

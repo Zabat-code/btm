@@ -1,0 +1,116 @@
+{
+  "alcance": "Verificación del trío actual; sin modificar posiciones ni sprites.",
+  "captura": "qa/trio-theron.png",
+  "ancho_virtual": 1280,
+  "mitad": 640,
+  "alto_visible_sobre_dialogo": 580,
+  "umbral_alpha": 128,
+  "criterio": "Contención horizontal de la silueta visible sobre el cuadro de diálogo, excluyendo margen transparente del PNG.",
+  "personajes": {
+    "mira": {
+      "fuente": "game/images/sprites/expresiones_corregidas/mira/neutral.png",
+      "espejado": false,
+      "centro": 160.0,
+      "zona": [
+        0,
+        640
+      ],
+      "bbox_alpha_fuente": [
+        268,
+        62,
+        771,
+        696
+      ],
+      "limites_visibles_x": [
+        -40.08,
+        372.38
+      ],
+      "limites_en_ancho_80": [
+        -2.505,
+        23.274
+      ],
+      "exceso_izquierda": 40.08,
+      "exceso_derecha": 0,
+      "contenido": false
+    },
+    "dorian": {
+      "fuente": "game/images/sprites/expresiones_corregidas/dorian/neutral.png",
+      "espejado": true,
+      "centro": 320.0,
+      "zona": [
+        0,
+        640
+      ],
+      "bbox_alpha_fuente": [
+        277,
+        14,
+        799,
+        696
+      ],
+      "limites_visibles_x": [
+        127.3,
+        555.34
+      ],
+      "limites_en_ancho_80": [
+        7.956,
+        34.709
+      ],
+      "exceso_izquierda": 0,
+      "exceso_derecha": 0,
+      "contenido": true
+    },
+    "theron": {
+      "fuente": "game/images/sprites/expresiones_corregidas/theron/neutral.png",
+      "espejado": false,
+      "centro": 480.0,
+      "zona": [
+        0,
+        640
+      ],
+      "bbox_alpha_fuente": [
+        255,
+        32,
+        758,
+        696
+      ],
+      "limites_visibles_x": [
+        269.26,
+        681.72
+      ],
+      "limites_en_ancho_80": [
+        16.829,
+        42.607
+      ],
+      "exceso_izquierda": 0,
+      "exceso_derecha": 41.72,
+      "contenido": false
+    },
+    "p": {
+      "fuente": "game/images/sprites/prota1.png",
+      "espejado": false,
+      "centro": 960.0,
+      "zona": [
+        640,
+        1280
+      ],
+      "bbox_alpha_fuente": [
+        222,
+        37,
+        805,
+        696
+      ],
+      "limites_visibles_x": [
+        722.2,
+        1200.26
+      ],
+      "limites_en_ancho_80": [
+        45.138,
+        75.016
+      ],
+      "exceso_izquierda": 0,
+      "exceso_derecha": 0,
+      "contenido": true
+    }
+  },
+  "resultado": "NO CUMPLE: Theron cruza la mitad; Mira se sale por el borde izquierdo."
+}

@@ -1,0 +1,118 @@
+default qa_dest_modo = ""
+default qa_dest_respuesta = "A favor"
+default qa_dest_resultados = []
+default qa_dest_batallas = []
+init 999 python:
+    config.label_overrides["start"] = "qa_destigio_start"
+    config.label_overrides["_main_menu"] = "qa_destigio_start"
+    config.label_overrides["iniciar_batalla"] = "qa_dest_batalla"
+    config.label_overrides["campana_creditos"] = "qa_dest_sin_creditos"
+    def qa_dest_tick():
+        if renpy.get_screen("don_recibido"):
+            return renpy.end_interaction(True)
+        if renpy.get_screen("choice"):
+            items = renpy.get_screen("choice").scope["items"]
+            item = next((i for i in items if renpy.substitute(i.caption) == store.qa_dest_respuesta), items[0])
+            return renpy.run(item.action)
+        if renpy.get_screen("battle_menu"):
+            return renpy.end_interaction("huir" if store.qa_dest_modo == "huir" else "atacar")
+        if renpy.get_screen("say") or renpy.get_screen("battle_hud"):
+            return renpy.end_interaction(True)
+
+screen qa_dest_auto():
+    zorder 500
+    timer .025 repeat True action Function(qa_dest_tick)
+    timer 150 action Quit(confirm=False)
+
+label qa_dest_batalla(enemigos, fondo="bg_claro_entrenamiento", *args, **kwargs):
+    $ qa_dest_batallas.append([e.nombre for e in enemigos])
+    return True
+
+label qa_dest_sin_creditos:
+    return
+
+label qa_destigio_start:
+    show screen qa_dest_auto
+    $ party_activa[:] = []
+    $ player_don = None
+    $ iniciar_mision("don_sombra", "Preguntas QA", "", "", "0/4")
+    python:
+        flags["sombra_prueba_aceptada"] = True
+        flags["sombra_respuestas"] = []
+        flags["sombra_desaprobaciones"] = 0
+    $ qa_dest_respuesta = "A favor"
+    call preguntas_forastero
+    $ assert flags["sombra_respuestas"] == ["a_favor"] * 3
+    $ assert flags["sombra_desaprobaciones"] == 0
+    $ flags["sombra_respuestas"] = []
+    $ qa_dest_respuesta = "En contra"
+    call preguntas_forastero
+    $ assert flags["sombra_respuestas"] == ["en_contra"] * 3
+    $ assert flags["sombra_desaprobaciones"] == 3
+    $ flags["sombra_respuestas"] = []
+    $ qa_dest_respuesta = "Indiferente"
+    call preguntas_forastero
+    $ assert flags["sombra_respuestas"] == ["indiferente"] * 3
+    $ qa_dest_resultados.append("Nueve respuestas: valores y desaprobaciones conservados")
+    $ current_node = "templo"
+    $ bloque = "mañana"
+    $ flags["sombra_libro_robado"] = False
+    call robar_libro_forastero
+    $ assert not flags["sombra_libro_robado"]
+    $ bloque = "noche"
+    call robar_libro_forastero
+    $ assert flags["sombra_libro_robado"] and flags["ysolda_falsa_alarma_pendiente"]
+    $ flags["sombra_libro_robado"] = False
+    $ flags["sombra_libro_entregado"] = True
+    $ qa_dest_modo = "prueba"
+    call batalla_prueba_forastero
+    $ assert flags["sombra_prueba_superada"] and player_don == "sombra" and combate_actual is None
+    $ assert not party_activa and not renpy.get_screen("battle_hud")
+    $ qa_dest_resultados.append("Robo nocturno y prueba REAL: cinco ataques, Don, limpieza de HUD/grupo")
+    $ player_don = None
+    $ flags["sombra_prueba_superada"] = False
+    $ iniciar_mision("don_sombra", "Preguntas QA", "", "", "0/4")
+    $ qa_dest_modo = "huir"
+    call batalla_prueba_forastero
+    $ assert flags["forastero_partio"] and not flags["sombra_prueba_superada"] and player_don is None
+    $ assert diario_misiones_secundarias["don_sombra"]["estado"] == "cerrada" and combate_actual is None
+    $ qa_dest_modo = ""
+    $ qa_dest_resultados.append("Huida REAL cierra la oportunidad sin otorgar Don")
+    $ demo_limite_ciudadela = False
+    $ campana_etapa = "palacio"
+    call campana_laboratorio
+    $ assert campana_etapa == "rey_escape" and flags["ysolda_diario_laboratorio_visto"]
+    $ assert inventario["diarios_destigio"] == 1 and flags["ysolda_viva"] and not flags["ysolda_poseida"]
+    $ _qa_dest_escenas = list(campana_escenas)
+    call campana_laboratorio
+    $ assert list(campana_escenas) == _qa_dest_escenas
+    $ qa_dest_resultados.append("Laboratorio con libro entregado: diario personal, Ysolda viva, etapa, sin repetir recompensa")
+    $ flags["sombra_libro_entregado"] = False
+    $ campana_etapa = "palacio"
+    call campana_laboratorio
+    $ assert flags["ysolda_diario_laboratorio_visto"] and inventario["diarios_destigio"] == 1
+    $ qa_dest_resultados.append("Laboratorio sin libro entregado: no atribuye robo a otras rutas")
+    $ renpy.save("qa-destigio")
+    $ renpy.pause(.05)
+    python:
+        from pathlib import Path
+        marker = Path(config.basedir,"carga.txt")
+        if not marker.exists():
+            marker.write_text("recargar")
+            flags["ysolda_diario_laboratorio_visto"] = False
+            inventario["diarios_destigio"] = 0
+            renpy.load("qa-destigio")
+    $ assert flags["ysolda_diario_laboratorio_visto"] and inventario["diarios_destigio"] == 1 and campana_etapa == "rey_escape"
+    $ qa_dest_resultados.append("Guardar/cargar REAL conserva diario, registros y etapa")
+    $ campana_etapa = "continente_final"
+    $ final_estado.clear()
+    $ qa_dest_respuesta = "Entrar en la sala · Iniciar el tramo final"
+    call campana_combate_final
+    $ assert len(qa_dest_batallas) == 3 and final_estado["fase"] == 3
+    $ assert final_estado["terminado"] and flags["destigio_muerto"] and flags["ysolda_muerta"] and not flags["ysolda_viva"] and not flags["ysolda_poseida"]
+    $ qa_dest_resultados.append("Final: tres fases SIMULADAS, Holy y muertes definitivas conservadas")
+    python:
+        import json
+        from pathlib import Path
+        Path(config.basedir,"resultado.json").write_text(json.dumps({"ok":True,"pruebas":list(qa_dest_resultados),"combates_final_simulados":list(qa_dest_batallas)},ensure_ascii=False,indent=2))
+    $ renpy.quit()

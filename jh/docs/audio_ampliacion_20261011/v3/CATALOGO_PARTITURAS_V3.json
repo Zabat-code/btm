@@ -1,0 +1,955 @@
+[
+  {
+    "id": "ballenar_port",
+    "title": "Ballenar · Mercado de las mareas",
+    "bpm_quarter": 92,
+    "meter": [
+      6,
+      8
+    ],
+    "bars": 120,
+    "seconds": 234.78263999999996,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/ballenar_port-v3.mid",
+    "midi_sha256": "318b664a5c8bc1c6e2e8a3c472735011442c7d8936fddb513ffe36e081923502",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 16
+      },
+      {
+        "name": "B",
+        "start_bar": 16,
+        "bars": 16
+      },
+      {
+        "name": "Avar",
+        "start_bar": 32,
+        "bars": 16
+      },
+      {
+        "name": "C",
+        "start_bar": 48,
+        "bars": 16
+      },
+      {
+        "name": "Bvar",
+        "start_bar": 64,
+        "bars": 16
+      },
+      {
+        "name": "D",
+        "start_bar": 80,
+        "bars": 16
+      },
+      {
+        "name": "Return",
+        "start_bar": 96,
+        "bars": 16
+      },
+      {
+        "name": "Link",
+        "start_bar": 112,
+        "bars": 8
+      }
+    ],
+    "programs": [
+      24,
+      25,
+      73,
+      32,
+      48
+    ],
+    "culture": "Fuente: tools/historias_ciudades/nombres_regionales.json BAL: Europa costera, tradición ibérica. Guitarras y movimiento costero; no se inventa un país específico.",
+    "loop_end_chord": [
+      2,
+      5,
+      9
+    ],
+    "loop_start_chord": [
+      2,
+      7,
+      11
+    ],
+    "loop_last_melody": 65
+  },
+  {
+    "id": "rovena_tide",
+    "title": "Rovena · Caleta resguardada",
+    "bpm_quarter": 70,
+    "meter": [
+      3,
+      4
+    ],
+    "bars": 96,
+    "seconds": 246.85718400000002,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/rovena_tide-v3.mid",
+    "midi_sha256": "0bf3211efbd06876ebff70411ea71da432a05a25578903e12a16d0e6d5f92cea",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 16
+      },
+      {
+        "name": "B",
+        "start_bar": 16,
+        "bars": 16
+      },
+      {
+        "name": "Avar",
+        "start_bar": 32,
+        "bars": 16
+      },
+      {
+        "name": "C",
+        "start_bar": 48,
+        "bars": 16
+      },
+      {
+        "name": "Bvar",
+        "start_bar": 64,
+        "bars": 16
+      },
+      {
+        "name": "Link",
+        "start_bar": 80,
+        "bars": 16
+      }
+    ],
+    "programs": [
+      24,
+      24,
+      73,
+      32,
+      42
+    ],
+    "culture": "Fuente: perfil de nombres ROV=España. Toque de guitarra española y cadencia descendente en B, conservando costa fría y sobriedad. La fuente musical usa el indicio de nombres, sin inventar una provincia.",
+    "loop_end_chord": [
+      0,
+      4,
+      9
+    ],
+    "loop_start_chord": [
+      2,
+      5,
+      9
+    ],
+    "loop_last_melody": 60
+  },
+  {
+    "id": "wyndmere_bay",
+    "title": "Wyndmere · Rumbos abiertos",
+    "bpm_quarter": 112,
+    "meter": [
+      3,
+      4
+    ],
+    "bars": 144,
+    "seconds": 231.428448,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/wyndmere_bay-v3.mid",
+    "midi_sha256": "91745452aba396d20c9e6d7f732c7d7a2dc86107517404145ca2abc9f7170469",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 16
+      },
+      {
+        "name": "B",
+        "start_bar": 16,
+        "bars": 16
+      },
+      {
+        "name": "Avar",
+        "start_bar": 32,
+        "bars": 16
+      },
+      {
+        "name": "C",
+        "start_bar": 48,
+        "bars": 16
+      },
+      {
+        "name": "Bvar",
+        "start_bar": 64,
+        "bars": 16
+      },
+      {
+        "name": "D",
+        "start_bar": 80,
+        "bars": 16
+      },
+      {
+        "name": "Solo",
+        "start_bar": 96,
+        "bars": 16
+      },
+      {
+        "name": "Return",
+        "start_bar": 112,
+        "bars": 16
+      },
+      {
+        "name": "Link",
+        "start_bar": 128,
+        "bars": 16
+      }
+    ],
+    "programs": [
+      21,
+      24,
+      73,
+      32,
+      48
+    ],
+    "culture": "Fuente: perfil de nombres WYN=Francia. Toque de musette/acordeón y vals 3/4 ágil, sin citar melodías ajenas ni atribuir una ciudad francesa concreta.",
+    "loop_end_chord": [
+      4,
+      7,
+      11
+    ],
+    "loop_start_chord": [
+      0,
+      4,
+      9
+    ],
+    "loop_last_melody": 67
+  },
+  {
+    "id": "lumensia_wind",
+    "title": "Lumensia · Jardines del viento",
+    "bpm_quarter": 76,
+    "meter": [
+      3,
+      4
+    ],
+    "bars": 104,
+    "seconds": 246.315888,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/lumensia_wind-v3.mid",
+    "midi_sha256": "87e81051ab5c90bf9e29b1a3b139f457836f1baa4b04d509d23bd32b4dd2dc13",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 16
+      },
+      {
+        "name": "B",
+        "start_bar": 16,
+        "bars": 16
+      },
+      {
+        "name": "C",
+        "start_bar": 32,
+        "bars": 16
+      },
+      {
+        "name": "Avar",
+        "start_bar": 48,
+        "bars": 16
+      },
+      {
+        "name": "D",
+        "start_bar": 64,
+        "bars": 16
+      },
+      {
+        "name": "Return",
+        "start_bar": 80,
+        "bars": 16
+      },
+      {
+        "name": "Link",
+        "start_bar": 96,
+        "bars": 8
+      }
+    ],
+    "programs": [
+      73,
+      46,
+      8,
+      42,
+      48
+    ],
+    "culture": "Ciudad sagrada del aprendizaje; Templo de Viento.",
+    "loop_end_chord": [
+      2,
+      7,
+      11
+    ],
+    "loop_start_chord": [
+      0,
+      4,
+      7
+    ],
+    "loop_last_melody": 59
+  },
+  {
+    "id": "slevferia_veil",
+    "title": "Slevferia · Entre dos mundos",
+    "bpm_quarter": 66,
+    "meter": [
+      6,
+      8
+    ],
+    "bars": 88,
+    "seconds": 240.000024,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/slevferia_veil-v3.mid",
+    "midi_sha256": "8f9c5418159f6b6d208f1c1df6cf21b49d2a69a1ec4d0ad633a93a72e25a3a08",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 16
+      },
+      {
+        "name": "B",
+        "start_bar": 16,
+        "bars": 16
+      },
+      {
+        "name": "C",
+        "start_bar": 32,
+        "bars": 16
+      },
+      {
+        "name": "Avar",
+        "start_bar": 48,
+        "bars": 16
+      },
+      {
+        "name": "Return",
+        "start_bar": 64,
+        "bars": 16
+      },
+      {
+        "name": "Link",
+        "start_bar": 80,
+        "bars": 8
+      }
+    ],
+    "programs": [
+      46,
+      46,
+      10,
+      42,
+      89
+    ],
+    "culture": "Hogar élfico canónico. «Ocelfo» se interpreta como transcripción pendiente de confirmación. Referencia solicitada: textura arpegiada del Prelude de FF I; melodías y armonía originales, sin grabación ajena.",
+    "loop_end_chord": [
+      3,
+      6,
+      11
+    ],
+    "loop_start_chord": [
+      4,
+      8,
+      11
+    ],
+    "loop_last_melody": 63
+  },
+  {
+    "id": "extenia_frontier",
+    "title": "Extenia · Orden de bronce",
+    "bpm_quarter": 96,
+    "meter": [
+      4,
+      4
+    ],
+    "bars": 96,
+    "seconds": 240.0,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/extenia_frontier-v3.mid",
+    "midi_sha256": "3b61042ab4df05e550a78a36e9f3deadd15749802f8c0273903a2aa231e0e559",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 16
+      },
+      {
+        "name": "B",
+        "start_bar": 16,
+        "bars": 16
+      },
+      {
+        "name": "C",
+        "start_bar": 32,
+        "bars": 16
+      },
+      {
+        "name": "Avar",
+        "start_bar": 48,
+        "bars": 16
+      },
+      {
+        "name": "Solo",
+        "start_bar": 64,
+        "bars": 16
+      },
+      {
+        "name": "Link",
+        "start_bar": 80,
+        "bars": 16
+      }
+    ],
+    "programs": [
+      0,
+      0,
+      71,
+      32,
+      59
+    ],
+    "culture": "Extenia confirmada por el autor; jazz clásico contenido, piano/clarinete/contrabajo y pulso rígido. No se atribuye una época concreta no confirmada.",
+    "loop_end_chord": [
+      0,
+      3,
+      5,
+      9
+    ],
+    "loop_start_chord": [
+      2,
+      5,
+      7,
+      10
+    ],
+    "loop_last_melody": 69
+  },
+  {
+    "id": "quazelia_circuits",
+    "title": "Quazelia · Circuitos vivos",
+    "bpm_quarter": 90,
+    "meter": [
+      4,
+      4
+    ],
+    "bars": 88,
+    "seconds": 234.666784,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/quazelia_circuits-v3.mid",
+    "midi_sha256": "98491769078f3fbc48d70a3955bb502033f94ffc73cb383c99cf41adc154c9aa",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 16
+      },
+      {
+        "name": "B",
+        "start_bar": 16,
+        "bars": 16
+      },
+      {
+        "name": "C",
+        "start_bar": 32,
+        "bars": 16
+      },
+      {
+        "name": "Avar",
+        "start_bar": 48,
+        "bars": 16
+      },
+      {
+        "name": "Return",
+        "start_bar": 64,
+        "bars": 16
+      },
+      {
+        "name": "Link",
+        "start_bar": 80,
+        "bars": 8
+      }
+    ],
+    "programs": [
+      11,
+      10,
+      73,
+      33,
+      89
+    ],
+    "culture": "Tecnología espiritual del canon, mallets definidos; pads solo sostenidos.",
+    "loop_end_chord": [
+      1,
+      4,
+      9
+    ],
+    "loop_start_chord": [
+      2,
+      6,
+      9
+    ],
+    "loop_last_melody": 61
+  },
+  {
+    "id": "sea_voyage",
+    "title": "Viaje · Horizonte de sal",
+    "bpm_quarter": 80,
+    "meter": [
+      6,
+      8
+    ],
+    "bars": 104,
+    "seconds": 234.00000000000003,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/sea_voyage-v3.mid",
+    "midi_sha256": "ac93259a8dd1753540b5162cc85f2fd09d01cfc3ff25ab74d8ccd11c152e2742",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 16
+      },
+      {
+        "name": "B",
+        "start_bar": 16,
+        "bars": 16
+      },
+      {
+        "name": "Avar",
+        "start_bar": 32,
+        "bars": 16
+      },
+      {
+        "name": "C",
+        "start_bar": 48,
+        "bars": 16
+      },
+      {
+        "name": "Bvar",
+        "start_bar": 64,
+        "bars": 16
+      },
+      {
+        "name": "Return",
+        "start_bar": 80,
+        "bars": 16
+      },
+      {
+        "name": "Link",
+        "start_bar": 96,
+        "bars": 8
+      }
+    ],
+    "programs": [
+      24,
+      46,
+      73,
+      42,
+      48
+    ],
+    "culture": "Travesía marítima; balanceo 3+3, diálogos y convivencia.",
+    "loop_end_chord": [
+      2,
+      6,
+      9
+    ],
+    "loop_start_chord": [
+      2,
+      7,
+      11
+    ],
+    "loop_last_melody": 66
+  },
+  {
+    "id": "flight_horizon",
+    "title": "Vuelo · Por encima de las nubes",
+    "bpm_quarter": 88,
+    "meter": [
+      4,
+      4
+    ],
+    "bars": 88,
+    "seconds": 239.999936,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/flight_horizon-v3.mid",
+    "midi_sha256": "c27b963a368aa70dc75acdac5bc55b566a7787f75f72842ed85f83bf2e3f3428",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 16
+      },
+      {
+        "name": "B",
+        "start_bar": 16,
+        "bars": 16
+      },
+      {
+        "name": "C",
+        "start_bar": 32,
+        "bars": 16
+      },
+      {
+        "name": "Avar",
+        "start_bar": 48,
+        "bars": 16
+      },
+      {
+        "name": "Return",
+        "start_bar": 64,
+        "bars": 16
+      },
+      {
+        "name": "Link",
+        "start_bar": 80,
+        "bars": 8
+      }
+    ],
+    "programs": [
+      10,
+      46,
+      73,
+      42,
+      89
+    ],
+    "culture": "Avión de Quazelia; melodía articulada y textura tecnológica suave.",
+    "loop_end_chord": [
+      1,
+      4,
+      9
+    ],
+    "loop_start_chord": [
+      2,
+      6,
+      9
+    ],
+    "loop_last_melody": 61
+  },
+  {
+    "id": "cavern_depths",
+    "title": "Subsuelo · La roca escucha",
+    "bpm_quarter": 64,
+    "meter": [
+      5,
+      4
+    ],
+    "bars": 48,
+    "seconds": 225.0,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/cavern_depths-v3.mid",
+    "midi_sha256": "9fc3d26073815f3ce08fcf47b50b4793c3030a1b91b5486a7d21be14cde69a4f",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 8
+      },
+      {
+        "name": "B",
+        "start_bar": 8,
+        "bars": 8
+      },
+      {
+        "name": "C",
+        "start_bar": 16,
+        "bars": 8
+      },
+      {
+        "name": "Avar",
+        "start_bar": 24,
+        "bars": 8
+      },
+      {
+        "name": "Return",
+        "start_bar": 32,
+        "bars": 8
+      },
+      {
+        "name": "Link",
+        "start_bar": 40,
+        "bars": 8
+      }
+    ],
+    "programs": [
+      15,
+      24,
+      8,
+      43,
+      42
+    ],
+    "culture": "Galerías naturales y mineras: 5/4 agrupado 3+2, percusión escasa y bajo firme.",
+    "loop_end_chord": [
+      0,
+      4,
+      9
+    ],
+    "loop_start_chord": [
+      2,
+      5,
+      9
+    ],
+    "loop_last_melody": 60
+  },
+  {
+    "id": "secta_whispers",
+    "title": "Secta · Bajo la puerta",
+    "bpm_quarter": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "bars": 72,
+    "seconds": 239.999904,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/secta_whispers-v3.mid",
+    "midi_sha256": "224647233177d349cd9f1bed6d250b68d7ad4b5a50f22a63ca1df2d98a2166c0",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 16
+      },
+      {
+        "name": "B",
+        "start_bar": 16,
+        "bars": 16
+      },
+      {
+        "name": "C",
+        "start_bar": 32,
+        "bars": 16
+      },
+      {
+        "name": "Return",
+        "start_bar": 48,
+        "bars": 16
+      },
+      {
+        "name": "Link",
+        "start_bar": 64,
+        "bars": 8
+      }
+    ],
+    "programs": [
+      24,
+      15,
+      8,
+      43,
+      92
+    ],
+    "culture": "Infiltración: amenaza contenida, espacio sin perder el pulso.",
+    "loop_end_chord": [
+      2,
+      5,
+      10
+    ],
+    "loop_start_chord": [
+      0,
+      4,
+      9
+    ],
+    "loop_last_melody": 70
+  },
+  {
+    "id": "forgotten_city",
+    "title": "Continente Olvidado · Lo que quedó",
+    "bpm_quarter": 58,
+    "meter": [
+      3,
+      4
+    ],
+    "bars": 72,
+    "seconds": 223.44832800000003,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/forgotten_city-v3.mid",
+    "midi_sha256": "a41ecc71847ed38517e384ec76d4887cc4a091d8c1dd58f6c71a2e5240a25e87",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 16
+      },
+      {
+        "name": "B",
+        "start_bar": 16,
+        "bars": 16
+      },
+      {
+        "name": "C",
+        "start_bar": 32,
+        "bars": 16
+      },
+      {
+        "name": "Return",
+        "start_bar": 48,
+        "bars": 16
+      },
+      {
+        "name": "Link",
+        "start_bar": 64,
+        "bars": 8
+      }
+    ],
+    "programs": [
+      0,
+      46,
+      73,
+      43,
+      42
+    ],
+    "culture": "Ruinas y memoria. Una cita breve transformada del motivo Hogar, sin reutilizar su progresión constante.",
+    "loop_end_chord": [
+      2,
+      6,
+      11
+    ],
+    "loop_start_chord": [
+      4,
+      7,
+      11
+    ],
+    "loop_last_melody": 62
+  },
+  {
+    "id": "battle_dragon",
+    "title": "Jefe · El despertar de la falla",
+    "bpm_quarter": 138,
+    "meter": [
+      4,
+      4
+    ],
+    "bars": 136,
+    "seconds": 236.521952,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/battle_dragon-v3.mid",
+    "midi_sha256": "9ffc407b292ea6074aa2124d98f8ec84cb45cc9ea822cfe0c607a50038d178b5",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 16
+      },
+      {
+        "name": "B",
+        "start_bar": 16,
+        "bars": 16
+      },
+      {
+        "name": "Avar",
+        "start_bar": 32,
+        "bars": 16
+      },
+      {
+        "name": "C",
+        "start_bar": 48,
+        "bars": 16
+      },
+      {
+        "name": "Bvar",
+        "start_bar": 64,
+        "bars": 16
+      },
+      {
+        "name": "D",
+        "start_bar": 80,
+        "bars": 16
+      },
+      {
+        "name": "Solo",
+        "start_bar": 96,
+        "bars": 16
+      },
+      {
+        "name": "Return",
+        "start_bar": 112,
+        "bars": 16
+      },
+      {
+        "name": "Link",
+        "start_bar": 128,
+        "bars": 8
+      }
+    ],
+    "programs": [
+      25,
+      29,
+      73,
+      33,
+      48
+    ],
+    "culture": "Folk rock pesado de jefe, cuerdas pulsadas claras y cuerdas sostenidas; no tema de dragón dormido.",
+    "loop_end_chord": [
+      1,
+      4,
+      9
+    ],
+    "loop_start_chord": [
+      2,
+      5,
+      9
+    ],
+    "loop_last_melody": 61
+  },
+  {
+    "id": "battle_miasma",
+    "title": "Jefe · Cuerpo del Miasma",
+    "bpm_quarter": 146,
+    "meter": [
+      4,
+      4
+    ],
+    "bars": 144,
+    "seconds": 236.712384,
+    "midi": "docs/audio_ampliacion_20261011/v3/midi/battle_miasma-v3.mid",
+    "midi_sha256": "ab62f9cdaba2f81dcbcac1e393b3735de926cb9ebe548ff9fdaf55a5bd1a45a3",
+    "sections": [
+      {
+        "name": "A",
+        "start_bar": 0,
+        "bars": 16
+      },
+      {
+        "name": "B",
+        "start_bar": 16,
+        "bars": 16
+      },
+      {
+        "name": "Avar",
+        "start_bar": 32,
+        "bars": 16
+      },
+      {
+        "name": "C",
+        "start_bar": 48,
+        "bars": 16
+      },
+      {
+        "name": "Bvar",
+        "start_bar": 64,
+        "bars": 16
+      },
+      {
+        "name": "D",
+        "start_bar": 80,
+        "bars": 16
+      },
+      {
+        "name": "Solo",
+        "start_bar": 96,
+        "bars": 16
+      },
+      {
+        "name": "Return",
+        "start_bar": 112,
+        "bars": 16
+      },
+      {
+        "name": "Link",
+        "start_bar": 128,
+        "bars": 16
+      }
+    ],
+    "programs": [
+      30,
+      29,
+      11,
+      34,
+      92
+    ],
+    "culture": "Amenaza final: distorsión moderada, células 3+3+2 dentro de 4/4, sin derivar a tempo libre.",
+    "loop_end_chord": [
+      2,
+      5,
+      10
+    ],
+    "loop_start_chord": [
+      0,
+      4,
+      9
+    ],
+    "loop_last_melody": 70
+  }
+]

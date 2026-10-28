@@ -1,0 +1,349 @@
+{
+  "version": "2026-10-19.1",
+  "file": "/home/gerardo/.hermes/profiles/telo/cache/scratch/pirata2/battle_pirate_v9.mid",
+  "sha256": "487d2f3c67972e758479e0c94d86e4ff7e07245f0ce4d9bca7c3bfb3be3f6b3c",
+  "profile": "dense",
+  "bars": 56,
+  "seconds": 89.6,
+  "tracks": [
+    {
+      "name": "lead_whistle",
+      "role": "lead",
+      "notes": 242,
+      "velocities": 53,
+      "spread": 70,
+      "range": [
+        62,
+        76
+      ],
+      "silent_bars": 2
+    },
+    {
+      "name": "rhythm_guitar",
+      "role": "rhythm_guitar",
+      "notes": 471,
+      "velocities": 46,
+      "spread": 53,
+      "range": [
+        53,
+        65
+      ],
+      "silent_bars": 2
+    },
+    {
+      "name": "bass_roots",
+      "role": "bass",
+      "notes": 144,
+      "velocities": 47,
+      "spread": 54,
+      "range": [
+        36,
+        45
+      ],
+      "silent_bars": 0
+    },
+    {
+      "name": "harmony_pad",
+      "role": "pad",
+      "notes": 74,
+      "velocities": 42,
+      "spread": 47,
+      "range": [
+        59,
+        69
+      ],
+      "silent_bars": 8
+    },
+    {
+      "name": "harmony_fiddle",
+      "role": "strings",
+      "notes": 73,
+      "velocities": 43,
+      "spread": 47,
+      "range": [
+        59,
+        69
+      ],
+      "silent_bars": 16
+    },
+    {
+      "name": "drums",
+      "role": "drums",
+      "notes": 556,
+      "velocities": 56,
+      "spread": 64,
+      "range": [
+        36,
+        54
+      ],
+      "silent_bars": 0
+    }
+  ],
+  "gates": [
+    {
+      "gate": "estructura",
+      "ok": true,
+      "detail": "notas cerradas y duración positiva"
+    },
+    {
+      "gate": "dinámica",
+      "ok": true,
+      "detail": ">=5 velocidades y amplitud >=10 en pistas con >=16 notas"
+    },
+    {
+      "gate": "registro",
+      "ok": true,
+      "detail": "rangos por rol dentro del contrato"
+    },
+    {
+      "gate": "espacio",
+      "ok": true,
+      "detail": "compases completos sin notas ni sustain: rhythm_guitar:2, harmony_pad:8, harmony_fiddle:16"
+    },
+    {
+      "gate": "solapamiento",
+      "ok": true,
+      "detail": "130 instantes con 2+; 0 prohibidos; 0 grupos próximos prohibidos; primeros ticks prohibidos=[]"
+    },
+    {
+      "gate": "patrones",
+      "ok": true,
+      "detail": "13 patrones/56 compases activos; máximo 10 (17.9%); límites >=3 patrones y <=50%"
+    },
+    {
+      "gate": "densidad",
+      "ok": true,
+      "detail": "min=3, max=16, 10 niveles; contraste entre secciones/bloques=11.50 (mínimo 2)"
+    },
+    {
+      "gate": "fills",
+      "ok": true,
+      "detail": "candidatos (heurística)=[4, 12, 20, 28, 36, 44, 52, 56]; intervalos=[8, 8, 8, 8, 8, 8, 4]; fuera de bordes=[]; periódico cada 4=False"
+    }
+  ],
+  "ok": true,
+  "collisions": [
+    {
+      "pitches": [
+        36,
+        42
+      ],
+      "count": 40,
+      "reason": null
+    },
+    {
+      "pitches": [
+        36,
+        49
+      ],
+      "count": 4,
+      "reason": null
+    },
+    {
+      "pitches": [
+        36,
+        51
+      ],
+      "count": 8,
+      "reason": null
+    },
+    {
+      "pitches": [
+        36,
+        54
+      ],
+      "count": 40,
+      "reason": null
+    },
+    {
+      "pitches": [
+        38,
+        42
+      ],
+      "count": 30,
+      "reason": null
+    },
+    {
+      "pitches": [
+        38,
+        51
+      ],
+      "count": 8,
+      "reason": null
+    }
+  ],
+  "near_collisions": [],
+  "fill_bars": [
+    4,
+    12,
+    20,
+    28,
+    36,
+    44,
+    52,
+    56
+  ],
+  "density_sections": [
+    [
+      "intro",
+      4.0
+    ],
+    [
+      "tema",
+      9.0
+    ],
+    [
+      "tema2",
+      9.0
+    ],
+    [
+      "jig",
+      9.0
+    ],
+    [
+      "climax",
+      14.5
+    ],
+    [
+      "puente",
+      9.0
+    ],
+    [
+      "climax2",
+      14.5
+    ],
+    [
+      "outro",
+      3.0
+    ]
+  ],
+  "limits": "Contrato de arreglo denso; no prueba timbre, enmascaramiento acústico, palm mute, armonía correcta ni calidad musical. Fills inferidos, no todos detectables.",
+  "plan_sha256": "bcdfcbc6581e7cb3b51ce7b74204e2af7bf388575c734aeac1fcefdc8acdc3f4",
+  "readings_sha256": {
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/references/GUIA-OPERATIVA.md": "9b271be9b921fa9f91eb33345564140ea5c1277c044fb4a345cd670cdb35a69b",
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/references/teoria-composicion.md": "d5d6f0b74e4ecfe55255a6f7e3cdb5b15bd177f8e9275b4177770bf6284049c5",
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/references/rendering.md": "d4f610b17efcaf93526bba62ef1ee46ee3611fe43e28bc0198acde539e299b13",
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/scripts/example_dense_arrangement.py": "b2cfa12e283388b3ab4b042a52bd0098c05a26b3c4b475f493e31bad684de57c"
+  },
+  "composer_argv": [
+    "compositor_pirata2.py",
+    "--plan",
+    "plan.json",
+    "--out",
+    "{draft}"
+  ],
+  "code_sha256": {
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/scripts/composition_guard.py": "bfb2d2d80c69431d22027e69cd359e97cef2c19d71328dcef362d68019f1ebde",
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/scripts/audit_arrangement.py": "f68e913a2767714d29cd7f865f05ea90fe05cf59466a00ec69319397df0bf517",
+    "/home/gerardo/.hermes/profiles/telo/skills/hermes-music/scripts/hermesmusic.py": "cba1c9d78f9c6ae49a0b0fe1545fddba3592b77a94fb2a11bd04ad9dd965fe68"
+  },
+  "plan": {
+    "profile": "dense",
+    "intent": "Batalla pirata v4. RE DORICO (IV mayor G = aventura, no luto). 12/8 real escrito como 4/4 con tresillos (negra=480 ticks, tresillo=160, sin redondeo). POLIRRITMIA 3:2 en el climax: bateria en 2, melodia en 3, el truco central de He's a Pirate. GUITARRA SOLO EN EL CLIMAX: medido, dominaba el 52.6% de la energia en v2 y tapaba todo; ahora suena en el 28.6% de los compases con el 43.4% de la energia, protagonismo local correcto. BATERIA ESCASA en intro/tema/puente: medido, dominaba el 50-62% de las notas de esas secciones y hacia el inicio repetitivo y alto. Melodia de shanty: ambito estrecho D4-A4, ondulante, empieza alto, resuelve en el compas 4. LOOP: el outro devuelve el motivo del intro. ANTI-FATIGA: 8 secciones contrastantes, 56 compases, rotacion de protagonista. 150 BPM.",
+    "tempo": 150,
+    "sections": [
+      {
+        "name": "intro",
+        "bars": 4,
+        "groove": "i",
+        "density": 4
+      },
+      {
+        "name": "tema",
+        "bars": 8,
+        "groove": "t",
+        "density": 9
+      },
+      {
+        "name": "tema2",
+        "bars": 8,
+        "groove": "t2",
+        "density": 9
+      },
+      {
+        "name": "jig",
+        "bars": 8,
+        "groove": "j",
+        "density": 9
+      },
+      {
+        "name": "climax",
+        "bars": 8,
+        "groove": "c",
+        "density": 14.5
+      },
+      {
+        "name": "puente",
+        "bars": 8,
+        "groove": "p",
+        "density": 9
+      },
+      {
+        "name": "climax2",
+        "bars": 8,
+        "groove": "c2",
+        "density": 14.5
+      },
+      {
+        "name": "outro",
+        "bars": 4,
+        "groove": "o",
+        "density": 3
+      }
+    ],
+    "instruments": [
+      {
+        "name": "lead_whistle",
+        "role": "lead",
+        "min": 60,
+        "max": 82,
+        "silent_bars": 2
+      },
+      {
+        "name": "rhythm_guitar",
+        "role": "rhythm_guitar",
+        "min": 48,
+        "max": 84,
+        "silent_bars": 2
+      },
+      {
+        "name": "bass_roots",
+        "role": "bass",
+        "min": 24,
+        "max": 60,
+        "silent_bars": 0
+      },
+      {
+        "name": "harmony_pad",
+        "role": "pad",
+        "min": 36,
+        "max": 90,
+        "silent_bars": 8
+      },
+      {
+        "name": "harmony_fiddle",
+        "role": "strings",
+        "min": 36,
+        "max": 90,
+        "silent_bars": 16
+      },
+      {
+        "name": "drums",
+        "role": "drums",
+        "min": 0,
+        "max": 0,
+        "silent_bars": 0
+      }
+    ],
+    "fill_bars": [
+      4,
+      12,
+      20,
+      28,
+      36,
+      44,
+      52,
+      56
+    ]
+  }
+}

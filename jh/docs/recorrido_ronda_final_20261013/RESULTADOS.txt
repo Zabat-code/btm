@@ -1,0 +1,122 @@
+RECORRIDO INTEGRAL · RESULTADOS
+Inicio aldea nivel3 conKael/Mira/Dorian. SeisDones,0/5/10pociones,5semillas.
+VerMETODO.txt:armas locales deCiudadela se asumen compradas,no economía íntegra de adquisición.
+
+90rutas:preparadas70;asaltos3150.
+Bloqueos:{'Cuervos antes del refugio': 5, 'Troll del puente': 7, 'preparada': 70, 'ents_previos_incompletos': 8}.
+Niveles llegada:{3: 90}.
+Niveles al día30 de perfiles preparados:{16: 17, 18: 25, 17: 16, 15: 2, 19: 8, 20: 2}.
+
+0 objetos:409/1050 asaltos ganados;mochilas financiadas1050/1050.
+10 objetos:653/1050 asaltos ganados;mochilas financiadas60/1050.
+30 objetos:966/1050 asaltos ganados;mochilas financiadas0/1050.
+
+TABLA GENERAL:conteos y normalización por estar en formación durante combate.
+Personaje | Combates | Bajas | Bajas/100combates | Daño total | Daño/combate | Cura total | Cura/combate | Estados/combate
+Kael | 31849 | 3019 | 9.48 | 7189153 | 225.73 | 409686 | 12.86 | 0.49
+Mira | 11952 | 848 | 7.1 | 3399231 | 284.41 | 449672 | 37.62 | 0.56
+Dorian | 5829 | 343 | 5.88 | 2029216 | 348.12 | 136817 | 23.47 | 1.1
+Theron | 13438 | 629 | 4.68 | 7043215 | 524.13 | 111957 | 8.33 | 0.2
+Wren | 15037 | 308 | 2.05 | 1365418 | 90.8 | 1266378 | 84.22 | 1.8
+Elyra | 3420 | 482 | 14.09 | 1646911 | 481.55 | 107039 | 31.3 | 0.48
+Sable | 10380 | 648 | 6.24 | 3326310 | 320.45 | 98681 | 9.51 | 0.0
+Gorrak temporal | 3150 | 0 | 0.0 | 1237375 | 392.82 | 4315 | 1.37 | 0.0
+
+MÁS BAJAS por100participaciones
+1. Elyra: 14.09
+2. Kael: 9.48
+3. Mira: 7.1
+4. Sable: 6.24
+5. Dorian: 5.88
+6. Theron: 4.68
+7. Wren: 2.05
+
+MÁS DAÑO porparticipación
+1. Theron: 524.13
+2. Elyra: 481.55
+3. Dorian: 348.12
+4. Sable: 320.45
+5. Mira: 284.41
+6. Kael: 225.73
+7. Wren: 90.8
+
+MÁS CURACIÓN EFECTIVA porparticipación
+1. Wren: 84.22
+2. Mira: 37.62
+3. Elyra: 31.3
+4. Dorian: 23.47
+5. Kael: 12.86
+6. Sable: 9.51
+7. Theron: 8.33
+
+MÁS ESTADOS APLICADOS porparticipación
+1. Wren: 1.8
+2. Dorian: 1.1
+3. Mira: 0.56
+4. Kael: 0.49
+5. Elyra: 0.48
+6. Theron: 0.2
+7. Sable: 0.0
+
+COMPARACIÓN EN LA MISMA BATALLA FINAL (Destigio):
+Personaje | Participaciones | Bajas/100 | Daño/combate | Cura/combate | Estados/combate
+Kael | 3150 | 82.95 | 649.85 | 74.3 | 0.63
+Mira | 1050 | 53.9 | 1002.8 | 180.77 | 1.25
+Dorian | 1050 | 29.71 | 1146.17 | 115.36 | 0.98
+Theron | 1050 | 44.1 | 1327.95 | 74.28 | 0.56
+Wren | 1050 | 13.71 | 312.34 | 905.64 | 7.61
+Elyra | 1050 | 45.9 | 1104.35 | 101.68 | 0.86
+Sable | 1050 | 61.71 | 801.8 | 93.98 | 0.0
+
+ATRIBUCIÓN COMPARTIDA/INCIERTA (no asignar entero a Kael):
+combo_compartido: {'participaciones': 0, 'acciones': 0, 'muertes': 0, 'dano': 213519, 'curacion': 0, 'estados': 2312, 'estados_nuevos': 1354, 'bajas_por100_combates': None, 'dano_por_combate': None, 'curacion_por_combate': None, 'estados_por_combate': None}
+
+Por principales jefes:
+Troll del puente: {'batallas': 90, 'victorias': 83, 'huidas': 0, 'cortes': 0, 'bajas': 51}
+Karmilla del patio: {'batallas': 78, 'victorias': 78, 'huidas': 0, 'cortes': 0, 'bajas': 0}
+Karmilla y cuervos de la cueva: {'batallas': 78, 'victorias': 0, 'huidas': 78, 'cortes': 0, 'bajas': 0}
+Guardián del códice: {'batallas': 78, 'victorias': 78, 'huidas': 0, 'cortes': 0, 'bajas': 0}
+Troll rescate Dorian: {'batallas': 120, 'victorias': 70, 'huidas': 0, 'cortes': 0, 'bajas': 233}
+Gorrak 1: {'batallas': 70, 'victorias': 70, 'huidas': 0, 'cortes': 0, 'bajas': 34}
+Gorrak 2: {'batallas': 113, 'victorias': 70, 'huidas': 0, 'cortes': 0, 'bajas': 144}
+Duelo recluta Sable: {'batallas': 178, 'victorias': 70, 'huidas': 0, 'cortes': 0, 'bajas': 399}
+Dragón de la Falla: {'batallas': 55, 'victorias': 22, 'huidas': 0, 'cortes': 0, 'bajas': 94}
+Rey de los ladrones: {'batallas': 67, 'victorias': 67, 'huidas': 0, 'cortes': 0, 'bajas': 0}
+Destigio: {'batallas': 3150, 'victorias': 2028, 'huidas': 0, 'cortes': 0, 'bajas': 5228}
+
+PELIGROS ATRIBUIDOS DIRECTAMENTE A ENEMIGOS (historia + Ciudadela + asaltos):
+Enemigo | Apariciones | Acciones | Daño al grupo | Bajas causadas | Daño recibido | Daño/aparición
+Destigio | 3150 | 97664 | 3082978 | 3689 | 1025294 | 978.72
+Coloso de raíz | 6300 | 47404 | 706476 | 571 | 6687159 | 112.14
+Grifo de tormenta | 6300 | 56770 | 880397 | 557 | 6677660 | 139.75
+Sable | 178 | 6969 | 318883 | 399 | 122989 | 1791.48
+Sabueso de brasas | 6300 | 29666 | 459943 | 293 | 5839685 | 73.01
+Troll de las Rocas | 120 | 5943 | 353355 | 233 | 81355 | 2944.62
+Gorrak | 183 | 7525 | 284133 | 178 | 137006 | 1552.64
+Lince de Cristal | 3177 | 3992 | 23974 | 111 | 579474 | 7.55
+Dragón de la Falla | 55 | 799 | 49790 | 94 | 75549 | 905.27
+Troll del Bosque | 90 | 989 | 29057 | 51 | 42770 | 322.86
+Cuervo Montañés | 3168 | 667 | 6583 | 30 | 297969 | 2.08
+Cuervo del Bosque | 790 | 1100 | 1542 | 24 | 22464 | 1.95
+Escarabajo de Cuarzo | 76 | 322 | 6369 | 16 | 18450 | 83.8
+Escarabajo de Cuarzo · Cristalino | 29 | 138 | 3114 | 12 | 7133 | 107.38
+Murciélago del Eco | 64 | 99 | 1230 | 5 | 7667 | 19.22
+Armadillo Ocre · Placas densas | 28 | 71 | 847 | 4 | 5469 | 30.25
+Murciélago del Eco · Resonante | 20 | 28 | 587 | 3 | 2824 | 29.35
+Cabra de Pizarra | 9 | 42 | 400 | 3 | 1473 | 44.44
+Lobo de Ceniza | 10188 | 7579 | 91203 | 2 | 856476 | 8.95
+Araña de Pedernal | 71 | 146 | 3603 | 2 | 11619 | 50.75
+
+DESTIGIO Y ESCOLTAS: daño directo durante los asaltos finales.
+Destigio | 3150 | 97664 | 3082978 | 3689 | 978.72
+Coloso de raíz | 3150 | 26198 | 362794 | 571 | 115.17
+Grifo de tormenta | 3150 | 26008 | 359350 | 555 | 114.08
+Sabueso de brasas | 3150 | 17228 | 229963 | 293 | 73.0
+Lince de Cristal | 3150 | 3794 | 21831 | 99 | 6.93
+Cuervo Montañés | 3150 | 602 | 5718 | 21 | 1.82
+Buitre del Risco | 3150 | 220 | 709 | 0 | 0.23
+
+Bajas=HP llega0 aunque se reanime;no muertes narrativas permanentes. Daño real sin exceso,curas efectivas en combate sinrevivir/sobrecuras. Bajas causadas por enemigo cuentan solo si el golpe directo del actor enemigo llevó a HP0; efectos periódicos quedan sin atribución enemiga directa.
+Los porcentajes describen estos bots con puntosFUE/VIT/DEF/SAB, no jugadores óptimos. Noche dobleev0 permanece0. Estados incluye renovación;estados_nuevos separados enJSON.
+Elyra entra última y enfrenta sobre todo tramos difíciles;ranking conjunto mezcla niveles/tramos. Para comparar aporte en mismo combate ver tablaDestigio. Estados incluye apoyo y perjuicios, no sólo efectos enemigos.
+Kael participa más veces:usar normalización para compararlo concompañeros. Datos de exploración/reclutamientos separados deasaltos enRESUMEN.json.

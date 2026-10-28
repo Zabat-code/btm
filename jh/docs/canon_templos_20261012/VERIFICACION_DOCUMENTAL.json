@@ -1,0 +1,15 @@
+{
+  "estado": "PASS",
+  "archivos_logica_datos_sin_cambios": 210,
+  "fuente_nueva": "S127",
+  "sha256_fuente": "9023dfe8650ce380ee98ff40739afddb05fa9f664df65708ec5347a31924e749",
+  "alcance": "solo documentación y comparación estática; no se aplicaron cambios jugables ni pruebas de motor",
+  "canon": [
+    "espíritu normal; dios contenido con Don correspondiente",
+    "post-game dioses verdaderos tras Destigio",
+    "Holy recompensa de Kael/Luz y aprendizaje tardío por nivel de Wren",
+    "Kael Sombra SOLO con Don de Sombra",
+    "Disipar todos los estados de ambos signos"
+  ],
+  "beneficiarios_nuevos": false
+}

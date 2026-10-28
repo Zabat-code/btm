@@ -1,0 +1,24 @@
+{
+  "estado": "PASS",
+  "pruebas": [
+    "Juicio de Vida: efectos, costes y turnos desde cada participante",
+    "Tríada de Acero: efectos, costes y turnos desde cada participante",
+    "Tríada Arcana: efectos, costes y turnos desde cada participante",
+    "Cacería Perfecta: efectos, costes y turnos desde cada participante",
+    "Pacto de Amparo: efectos, costes y turnos desde cada participante",
+    "Acero Fraternal: efectos, costes y turnos desde cada participante",
+    "24 rechazos: PM, caídos, turno pendiente e incapacitación, sin costes parciales",
+    "Silencio bloquea triple de casteo, no daño físico puro",
+    "Cacería respeta inmunidades",
+    "Fusión mágica funciona con seis Dones de Kael",
+    "Fusión conserva anulación por componente",
+    "Absorción sana al rival y el resultado informa recuperación neta",
+    "Cinco dobles de Kael anteriores siguen ejecutándose",
+    "Unión de Aldenbrock conservada",
+    "Afinidad75 para aprender; aprendizaje permanente",
+    "Doble Dorian exige rescate",
+    "Cancelación de objetivo no cobra ni consume turnos",
+    "Render nativo de preparación, unión e impacto de los combos disponibles",
+    "Guardado/carga nativo conserva estados, PM, PV y turnos; limpia animación temporal"
+  ]
+}

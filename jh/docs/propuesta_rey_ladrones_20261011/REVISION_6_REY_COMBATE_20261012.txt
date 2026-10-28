@@ -1,0 +1,44 @@
+REY DE LOS LADRONES · REVISIÓN 6: COMBATE DEL REY
+12 octubre 2026 · DIRECCIÓN AUTORAL DOCUMENTADA, SIN IMPLEMENTACIÓN
+Complementa revisiones 5–2. No modifica el itinerario, reloj o desenlaces anteriores.
+
+MECÁNICAS DEFINIDAS POR EL AUTOR
+— El rey tiene Don de Sombra.
+— Lanza invisibilidad.
+— Puede crear la ilusión de que hay tres reyes iguales. En realidad son él y dos ladrones normales disfrazados. No son tres cuerpos del rey, invocaciones nuevas ni fantasmas.
+— Mientras están disfrazados, los dos ladrones tienen los mismos stats que el rey. Esa igualdad es parte de la mecánica solicitada; no se reducen sus atributos por considerarlos «simples señuelos».
+— El rey usa una daga envenenada y causa de forma segura veneno O sangrado. No se añade azar que haga fallar la aplicación por defecto. El autor dice «o»: no se asignan automáticamente ambos estados en cada golpe.
+— El autor considera que estas herramientas bastan para crear dificultad; no se suman otras fases, resurrecciones, oleadas ni poderes por cuenta propia.
+
+LECTURA NARRATIVA
+El engaño del combate refleja al líder que presenta una apariencia falsa y usa a su gente para sostenerla. Los imitadores siguen siendo miembros de la banda, no una duplicación del Don en humanos. La igualdad de atributos mientras dura el disfraz no confirma que puedan usar todas las magias del rey; su repertorio aún debe definirse.
+La fuente de esa igualdad puede ser un efecto del rey, si el autor lo elige. No se declara ahora que una vestimenta ordinaria aumente por sí sola PV/PM o que todo ladrón tenga Sombra.
+
+ENCAJE COMPROBADO CON EL CÓDIGO ACTUAL
+Veneno y sangrado existen en game/14_estados.rpy. Las reglas base contemplan daño periódico, duración y persistencia; curar estados puede retirar ambos. game/70_repertorio_combate.rpy conserva manejo de daño periódico. No es necesario inventar nuevos nombres de estados para este jefe.
+La búsqueda en los archivos revisados de combate no encontró una mecánica de invisibilidad ya definida para el rey ni el sistema de dos imitadores de esta historia. Tener texto de una habilidad y estas propuestas documentadas no equivale a tener un jefe jugable.
+El sistema base puede rechazar estados por inmunidad; la garantía de este ataque y su relación con protecciones, evasión o resistencias deben especificarse al implementar. No se rebaja aquí el «seguro» solicitado ni se introduce una inmunidad nueva para el jefe.
+
+CONTRAJUEGO PROPUESTO PARA REVISIÓN, NO REGLAS APROBADAS
+1. Avisar visualmente del estado de invisibilidad y de su salida. Definir qué afecta: selección de objetivo, precisión, ocultación o evasión. No usar una ambigüedad visual como única explicación de ataques que nunca aciertan.
+2. Dar una forma comprobable de reconocer o quitar el disfraz: observación, un golpe que revele identidad o disipación. Elegir con el autor una de estas reglas, sin imponer que todos funcionen ni alterar los stats confirmados mientras el disfraz siga activo.
+3. Limitar duración o frecuencia de invisibilidad para que haya momentos donde responder. Valores pendientes; no se implementa una inmunidad permanente combinada con daño inevitable.
+4. Mostrar qué acción causa veneno y cuál sangrado, o anunciar la elección si comparten una acción. Garantía de aplicación no equivale a que ambos se apliquen siempre. Interpretación recomendada: el golpe que conecta aplica el estado sin una segunda tirada; pendiente ratificación si se pretende también que el golpe no pueda fallar.
+5. Mantener disponible la curación de estados según las reglas existentes, salvo decisión expresa del autor. Aplicación garantizada y posibilidad de limpiarla pueden coexistir.
+
+DIFICULTAD: VALORACIÓN, NO RESULTADO DE BALANCE
+Tres enemigos con atributos de jefe, presión de estados y ocultación ya constituyen un encuentro potencialmente muy exigente. Los dos imitadores no son mera decoración: si cada uno actúa con la agilidad y daño del rey, el grupo recibe presión de tres combatientes fuertes. No puede certificarse dificultad sin PV, velocidades, costes, turnos y condiciones de victoria.
+En Dorian, este jefe viene después de tres combates de tres ladrones. Su desgaste debe valorarse junto al jefe, sin sumar dificultad adicional por entusiasmo. Mira/Wren llegan tras liberar al rehén; formación y recursos deben respetar ese orden.
+No se presume muerte del rey al vencer, muerte automática de los imitadores, daño real causado por una ilusión a otros NPC ni recompensa triple de jefe por copiar atributos.
+
+DETALLES PENDIENTES, SIN DEFINIR POR SUPOSICIÓN
+— Momento en que aparecen los imitadores: inicio, habilidad del rey o fase posterior.
+— Qué comprende la copia de stats (PV/PM máximos y actuales, velocidad, defensas) y qué ocurre cuando se rompe el disfraz. No dar cifras más bajas por defecto.
+— Duración, coste y frecuencia de invisibilidad; comportamiento de los imitadores cuando él está oculto.
+— Repertorio y armas de los ladrones normales mientras están disfrazados.
+— Regla para elegir veneno o sangrado y duración de cada aplicación.
+— Condición de victoria: derrotar rey y ambos ladrones, o efecto sobre los otros al caer el rey.
+— Posibilidad de derrota/reintento y pagos únicos; no se añaden recompensas ni enemigos al juego.
+
+ESTADO
+Todo queda como diseño. No se creó AI, entidad de rey, habilidad de invisibilidad, disfraz, copia de atributos, estado garantizado ni batalla nueva. Ren, Destigio, party, reloj, asalto y otros arcos se conservan.

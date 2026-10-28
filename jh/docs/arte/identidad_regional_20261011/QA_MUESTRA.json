@@ -1,0 +1,23 @@
+{
+  "estado": "MUESTRA_PARA_REVISION_AUTOR",
+  "resolucion": [
+    1672,
+    941
+  ],
+  "herramienta": "image_gen integrada",
+  "imagen_original_generada": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-132d3ba3-8894-423a-a0e0-33230aedcf30.png",
+  "imagen_JH": "/home/gerardo/Desktop/btm/jh/docs/arte/identidad_regional_20261011/muestra_ciudadela_B_dia_v1.png",
+  "imagen_escritorio": "/home/gerardo/Desktop/Braviestale - identidad regional/muestra_ciudadela_B_dia_v1.png",
+  "sha256": "3582abd3c9abde27036f77977793ca87faa548974121efe42fb30c7f13b0ee63",
+  "logos_originales_verificados": 6,
+  "revision_visual": {
+    "banderas": 2,
+    "seleccion": "Ciudadela B",
+    "composicion_conservada": true,
+    "acabado_acuarela": true,
+    "emblema_floral_anterior_eliminado": true,
+    "sin_personajes_ni_UI": true
+  },
+  "integrado_en_juego": false,
+  "demos_modificadas": false
+}

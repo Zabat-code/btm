@@ -1,0 +1,200 @@
+{
+  "id": "extenia_frontier",
+  "title": "Extenia · Orden de bronce",
+  "version": 3,
+  "seconds": 240.0,
+  "file": "game/audio/ampliacion_20261011/music/v3/extenia_frontier-v3.ogg",
+  "sha256": "f0acb689f0f416cac9dd0b77971dceb2a017a1db3ee190648f6a5a65a45adb45",
+  "master": "docs/audio_ampliacion_20261011/v3/masters/extenia_frontier-v3.flac",
+  "master_sha256": "b28460064708858bb540e5fd211e89de102366cb8787c63d10e0489d7e01aa51",
+  "midi": "docs/audio_ampliacion_20261011/v3/midi/extenia_frontier-v3.mid",
+  "midi_sha256": "3b61042ab4df05e550a78a36e9f3deadd15749802f8c0273903a2aa231e0e559",
+  "gain_db": 29.64,
+  "loudness": {
+    "input_i": "-19.98",
+    "input_tp": "-4.73",
+    "input_lra": "7.40",
+    "input_thresh": "-30.00",
+    "output_i": "-19.56",
+    "output_tp": "-3.99",
+    "output_lra": "7.10",
+    "output_thresh": "-29.58",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.44"
+  },
+  "frames": 10584000,
+  "loop_master": {
+    "seam_delta": 0.0005353377782739699,
+    "natural_delta_p999": 0.08951859176158905,
+    "rms_before": 0.004014916718006134,
+    "rms_after": 0.10433200001716614,
+    "no_gap_samples": true,
+    "boundary_peak": 0.3988954424858093
+  },
+  "loop_ogg": {
+    "seam_delta": 0.0017809455748647451,
+    "natural_delta_p999": 0.08824270218610764,
+    "rms_before": 0.004012111574411392,
+    "rms_after": 0.10332456231117249,
+    "no_gap_samples": true,
+    "boundary_peak": 0.39528852701187134
+  },
+  "sections_audio": [
+    {
+      "name": "A",
+      "start": 0.0,
+      "end": 40.0,
+      "rms_dbfs": -23.459260299968705,
+      "peak": 0.547491192817688
+    },
+    {
+      "name": "B",
+      "start": 40.0,
+      "end": 80.0,
+      "rms_dbfs": -21.82301543239817,
+      "peak": 0.4998389780521393
+    },
+    {
+      "name": "C",
+      "start": 80.0,
+      "end": 120.0,
+      "rms_dbfs": -24.531914465368317,
+      "peak": 0.41000422835350037
+    },
+    {
+      "name": "Avar",
+      "start": 120.0,
+      "end": 160.0,
+      "rms_dbfs": -22.97790952344564,
+      "peak": 0.5789585709571838
+    },
+    {
+      "name": "Solo",
+      "start": 160.0,
+      "end": 200.0,
+      "rms_dbfs": -20.88132707645233,
+      "peak": 0.5771751403808594
+    },
+    {
+      "name": "Link",
+      "start": 200.0,
+      "end": 240.0,
+      "rms_dbfs": -23.61469449019959,
+      "peak": 0.45824384689331055
+    }
+  ],
+  "musical_score": {
+    "id": "extenia_frontier",
+    "result": "PASS musical de partitura completa",
+    "bars": 96,
+    "seconds": 240.0,
+    "tracks": [
+      {
+        "track": 0,
+        "notes": 0,
+        "first_tick": null,
+        "end_tick": 184320
+      },
+      {
+        "track": 1,
+        "notes": 245,
+        "first_tick": 0,
+        "end_tick": 184320
+      },
+      {
+        "track": 2,
+        "notes": 1408,
+        "first_tick": 0,
+        "end_tick": 184320
+      },
+      {
+        "track": 3,
+        "notes": 64,
+        "first_tick": 38400,
+        "end_tick": 184320
+      },
+      {
+        "track": 4,
+        "notes": 384,
+        "first_tick": 0,
+        "end_tick": 184320
+      },
+      {
+        "track": 5,
+        "notes": 128,
+        "first_tick": 0,
+        "end_tick": 184320
+      },
+      {
+        "track": 6,
+        "notes": 672,
+        "first_tick": 0,
+        "end_tick": 184320
+      }
+    ],
+    "notes": 2901,
+    "anchors_checked": 233,
+    "harmonic_events_checked": 2153,
+    "off_grid_notes": 0,
+    "section_counts": [
+      {
+        "name": "A",
+        "start_bar": 1,
+        "bars": 16,
+        "notes": 508,
+        "signature": "2f490d6e1c7f890e7bd88544a3aac5ded5b2b5dcdf6cb4d0e90fed09f2e2843a"
+      },
+      {
+        "name": "B",
+        "start_bar": 17,
+        "bars": 16,
+        "notes": 508,
+        "signature": "1b594e8535b72624293433ba00865c4ff7c59ead0b1178a88efc5c48fd86ba6a"
+      },
+      {
+        "name": "C",
+        "start_bar": 33,
+        "bars": 16,
+        "notes": 352,
+        "signature": "4d5e3e0213956e758fb4e2e338fcf469426364a6321355cac0eece306ca60ae0"
+      },
+      {
+        "name": "Avar",
+        "start_bar": 49,
+        "bars": 16,
+        "notes": 512,
+        "signature": "78cda32f320e6023ed16c5c5c4083e2d84420241ccfc36c5346e7fd77f6e96e3"
+      },
+      {
+        "name": "Solo",
+        "start_bar": 65,
+        "bars": 16,
+        "notes": 508,
+        "signature": "d1f5b2d2990cb8e82008116901339d9d4cb99504b1ff12cc0e8e371a351de901"
+      },
+      {
+        "name": "Link",
+        "start_bar": 81,
+        "bars": 16,
+        "notes": 513,
+        "signature": "c333a81429982940354e101921cc69688dd903d297e8d48b0fa21a2e6e0a6d4b"
+      }
+    ],
+    "end_chord": [
+      0,
+      3,
+      5,
+      9
+    ],
+    "start_chord": [
+      2,
+      5,
+      7,
+      10
+    ],
+    "loop_last_melody": 69,
+    "loop_first_melody": 70
+  },
+  "culture": "Extenia confirmada por el autor; jazz clásico contenido, piano/clarinete/contrabajo y pulso rígido. No se atribuye una época concreta no confirmada.",
+  "status": "corregida para revisión; sin integrar"
+}

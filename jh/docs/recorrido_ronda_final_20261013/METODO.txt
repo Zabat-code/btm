@@ -1,0 +1,5 @@
+Tanda solicitada: comienza aldea nivel 3 con Kael, Mira y Dorian. Seis Dones, mochila inicial de 0, 5 o 10 pociones, cinco semillas por combinación; solo perfiles que completan preparación pasan a 15 parejas de Ciudadela y 0, 10 o 30 objetos en el asalto de Destigio. Se mantienen las reglas, bot, armas locales asumidas compradas, misiones, ruta y niveles de la tanda integral previa.
+
+Los 30 objetos son un paquete hipotético de asalto que puede no financiarse en la ruta; se informarán victorias financiables aparte. Por encuentro se registran los héroes y por enemigo la especie/variante, apariciones, acciones, daño directo al grupo, bajas causadas por golpe directo y daño recibido. Estados periódicos enemigos no se asignan como daño directo. Las bajas significan HP llega a cero, aunque haya reanimación.
+
+Los escoltas de Destigio conservan las estadísticas normales de sus fábricas, sustituyendo al Troll de Dorian por Buitre del Risco del norte. El cambio de defensa del Troll solo corresponde a la fábrica del rescate. El cambio de Sable aplica al rival del duelo.

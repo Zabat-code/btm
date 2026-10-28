@@ -1,0 +1,12 @@
+# Fondos del norte de Ciudadela · ficha previa
+Autorización: rutas montañosas al norte solicitadas por Gerardo el 7/10/2026.
+Maestro aprobado revisado y adjunto en ambas generaciones: docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png. Fuente: docs/arte/BRAVIESTALE_BIBLIA_BG_v1.md. Acabado acuarela/anime, pincel amplio, colores cálidos y formas legibles.
+Identidad: laderas templadas al norte del Valle Hondo. Sin banderas, logos ni emblemas por instrucción vigente. No nieve perpetua ni edificios de otra región. Sin personajes, letras ni interfaz.
+
+## bg_montana_sendero
+Destino: game/images/bg/bg_montana_sendero-v1.png. Fondo exterior diurno para sendero, rocas y mirador. Camino pedregoso de montaña baja, ramal y mirador, riscos gris cálido, pinos dispersos, flores pequeñas, valle y Ciudadela distante al sur. Primer plano despejado para sprites, tercio inferior tranquilo para diálogos. Paisaje horizontal 16:9, opaco, render lógico 1280×720.
+Prompt: crear una ilustración acuarela/anime de un sendero pedregoso en las laderas templadas al norte de Ciudadela del Valle Hondo; bifurcación natural, riscos cálidos, pinos dispersos, flores y una vista lejana de la ciudad al sur. Coincidir exactamente con el acabado pictórico de la referencia, no con su escena urbana. Luz diurna, profundidad clara, primer plano ancho y despejado para personajes y tercio inferior tranquilo para interfaz. Horizontal 16:9. Sin personas, texto, logos, banderas, nieve ni marcas de agua.
+
+## bg_montana_cantera
+Destino: game/images/bg/bg_montana_cantera-v1.png. Fondo exterior diurno para paso y cantera. Montaña rocosa de la misma región, cantera antigua abierta al cielo con bloques cortados, camino practicable hacia un collado, pinos y arbustos escasos; herramientas abandonadas discretas, ninguna criatura incrustada. Paleta piedra ocre y gris azul, luz cálida; primer plano de combate libre. Horizontal 16:9, opaco, render lógico 1280×720.
+Prompt: crear una ilustración acuarela/anime de una pequeña cantera abandonada a cielo abierto en las montañas templadas al norte de Ciudadela del Valle Hondo; riscos gris cálido, grandes bloques de piedra cortada, camino hacia un collado al fondo, arbustos y pinos escasos, algunas herramientas discretas. Coincidir exactamente con el acabado pictórico de la referencia, no con su escena urbana. Luz cálida diurna, siluetas claras, primer plano ancho despejado para combatientes y tercio inferior tranquilo para interfaz. Horizontal 16:9. Sin personas, criaturas, texto, logos, banderas, nieve ni marcas de agua.

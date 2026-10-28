@@ -1,0 +1,37 @@
+[
+  {
+    "archivo": "game/59_ciudadela_norte.rpy",
+    "sha256": "3f1f86fc92731582de9603cacb1213ac8bdf428d4c069f2034c84812efe5b604",
+    "bytes": 20490
+  },
+  {
+    "archivo": "game/images/bg/bg_norte_bosque_rocas-v1.png",
+    "sha256": "82181be6d864c870700fe11ee52fa4bd753de1ee0fcfef8620c09319e0ba7d6b",
+    "bytes": 3099358
+  },
+  {
+    "archivo": "game/images/bg/bg_norte_campamento-v1.png",
+    "sha256": "3e86d04d2f62973559d95f18e4edff1576b19e99b1ac0bb10c79a5fe257b6653",
+    "bytes": 2991084
+  },
+  {
+    "archivo": "game/images/bg/bg_norte_cresta-v1.png",
+    "sha256": "0d85cd6dc428542226055999d5c89a01e84844ae9a1fcd2596a1e46b9ba8997a",
+    "bytes": 2803167
+  },
+  {
+    "archivo": "game/images/bg/bg_norte_desfiladero-v1.png",
+    "sha256": "c427815988b4c29b0871348f156f001854841f91a0bfba72898cb24c5afec647",
+    "bytes": 2698061
+  },
+  {
+    "archivo": "game/images/bg/bg_norte_ladera_alta-v1.png",
+    "sha256": "4ea5a0f684d8ed0c0b3c2a9b572117828d3e252a6fe56221b9333caaae877ef2",
+    "bytes": 2641010
+  },
+  {
+    "archivo": "game/images/bg/bg_norte_senderos-v1.png",
+    "sha256": "6b628e68301c2367b736e2e6ca0e882b831b4b4e480826934b734b1745e73923",
+    "bytes": 2930898
+  }
+]

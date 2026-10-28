@@ -1,0 +1,12 @@
+Configuración previa conservada: benchmark Destigio docs/destigio_secuaces_20261013, perfiles y estadísticas de origen en game/ según fuentes_benchmark_previo.json.
+Sable permanece sin cambios por decisión del autor.
+Solicitado: Gorrak segunda forma, resistencia mágica; aumentar ataque un tercio y velocidad una mitad respecto a su segunda forma actual.
+Solicitado: animales, doble vida y probabilidad de críticos 50%.
+Alcance de encuentros y valor de resistencia consultados al autor, pendientes de respuesta.
+Mochila30 exacta:10 pociones,10 tónicos de éter,5 antídotos,5 estimulantes;0 baterías.
+Fácil fijo de playtest: HP85%,ATK75%,AGI90%,estados85%. Ajuste adaptativo neutral en simulaciones.
+Theron: éxito alto en este escenario; no prueba de desequilibrio general. Chispa4PM, Calor reduce MDEF; interpretar junto a enemigos, niveles, compañeros y estrategia del bot.
+
+Aplicado provisionalmente: resistencia mágica GorrakII50%, incluye magia no elemental; absorción e inmunidad intactas. ATK+33.33% y AGI+50% sobre la segunda forma anterior, redondeo entero. Solo cinco escoltas de Destigio (sabueso,coloso,grifo,lince,cuervo):HPx2,críticos50% por impacto positivo,x1.5daño,físico o mágico. Troll intacto; guardianes originales y fauna original intactos. Orden sigue aleatorio. No modifica Fácil fijo ni Sable.
+
+Autor retoma para quitar Calor de Chispa de Theron:4PM,poder14,fuego,solo daño mágico. No tocar otros hechizos. GorrakII conserva MDEF7 anterior y añade reducción50% del daño mágico: aumenta resistencia, no disminuye. No se ejecuta nuevo benchmark por esta petición.

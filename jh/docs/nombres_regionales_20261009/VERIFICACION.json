@@ -1,0 +1,10 @@
+{
+  "npc": 166,
+  "renombrados": 158,
+  "conservados": 8,
+  "archivos_previos_conservados": 222,
+  "voces_y_nodos_estables": true,
+  "migracion_diario_idempotente": true,
+  "pruebas_historias": 7,
+  "renpy_lint_aislado": "sin errores"
+}

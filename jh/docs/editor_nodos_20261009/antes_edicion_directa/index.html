@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Braviestale · Editor de nodos</title><link rel="stylesheet" href="editor.css?v={{CSS_VERSION}}"></head>
+<body>
+<header><div class="eyebrow">BRAVIESTALE · BORRADOR LOCAL</div><h1>Organiza los caminos</h1>
+<p>Organiza cada continente con sus ciudades y rutas salvajes. Arrastra un lugar sobre otro para intercambiarlos con sus conexiones.</p>
+<nav><a href="../">Visor de mapas</a><a href="../npc/">Personajes</a><a href="../historias/">Historias</a></nav></header>
+<main>
+<div class="bar regions"><label for="continente">Continente</label><select id="continente"></select><label for="region">Vista</label><select id="region"></select><span id="cantidad"></span>
+<button id="nuevo" type="button">＋ Nuevo nodo</button><button id="deshacer" type="button">↶ Deshacer</button><button id="rehacer" type="button">↷ Rehacer</button></div>
+<div class="bar tools"><div class="modes" aria-label="Herramienta"><button id="modo-mover" type="button" aria-pressed="true">Mover</button><button id="modo-conectar" type="button" aria-pressed="false">Conectar</button><button id="modo-desconectar" type="button" aria-pressed="false">Desconectar</button></div>
+<label for="direccion">Dirección</label><select id="direccion"><option value="auto">Automática según posición</option><option value="norte">Norte ↑</option><option value="sur">Sur ↓</option><option value="este">Este →</option><option value="oeste">Oeste ←</option></select>
+<label class="check"><input id="ida-vuelta" type="checkbox" checked>Ida y vuelta</label>
+<label for="luz">Fondo</label><select id="luz"><option value="dia">Día</option><option value="noche">Noche</option></select>
+<label for="zoom">Tamaño</label><input id="zoom" type="range" min="0.45" max="1.1" step="0.05" value="0.7"><button id="centrar" type="button">Ver seleccionado</button></div>
+<p id="instruccion" class="hint">Mover: arrastra un nodo a una casilla libre. Selecciónalo para editar sus datos.</p>
+<p id="estado" role="status" aria-live="polite"></p>
+<div class="layout"><section class="map-panel" aria-label="Mapa editable"><div id="mapa-scroll" tabindex="0"><div id="mapa-canvas"></div></div><p class="compass">Norte ↑ · Oeste ← · Este → · Sur ↓</p></section>
+<aside><h2 id="seleccion-titulo">Lugar seleccionado</h2><img id="preview" alt="Fondo del lugar seleccionado"><p id="sin-fondo" hidden>Fondo pendiente</p>
+<form id="datos-nodo"><label for="nombre-nodo">Nombre del lugar</label><input id="nombre-nodo" maxlength="100" required>
+<p id="identificador" class="meta"></p><div class="coordinates"><label>Columna (este/oeste)<input id="pos-x" type="number" min="-100" max="100" step="1" required></label><label>Fila (norte/sur)<input id="pos-y" type="number" min="-100" max="100" step="1" required></label></div>
+<label for="fondo-nodo">Fondo del nodo</label><select id="fondo-nodo"></select>
+<label class="check"><input id="salvaje" type="checkbox">Zona salvaje</label>
+<label for="nota-nodo">Notas del borrador</label><textarea id="nota-nodo" rows="2" maxlength="1500"></textarea>
+<button type="submit">Aplicar datos</button></form><p id="habitantes" class="meta"></p><p id="condicion" class="meta"></p><p id="portal-nodo" class="meta"></p>
+<form id="accesos"><h3>Conexiones</h3><div id="campos-accesos"></div><button type="submit">Aplicar conexiones</button></form>
+<button id="eliminar" type="button" class="quiet">Eliminar este nodo</button>
+<details><summary id="revision-titulo">Revisar caminos</summary><ul id="avisos"></ul></details></aside></div>
+<div class="bar files"><button id="guardar" type="button">Guardar borrador</button><button id="exportar" type="button" class="primary">Exportar JSON</button><button id="importar" type="button">Abrir borrador</button><input id="archivo" type="file" accept=".json,application/json" hidden><button id="restablecer" type="button" class="quiet">Restablecer borrador</button></div>
+<p class="hint">El borrador se guarda automáticamente en este navegador. Exporta un JSON para conservar una copia y compartir tus cambios con Codex. Los mapas del juego se actualizarán cuando revisemos ese archivo.</p>
+<p class="hint">Deshacer y Rehacer conservan hasta ocho cambios recientes después de cerrar o recargar. Exporta una copia al terminar tu revisión.</p>
+<p class="hint">Las conexiones se muestran dentro del continente elegido. Las vistas generales incluyen ciudades, bosques, montañas y cuevas. El portal oculto hacia Slevferia se distingue con una línea de puntos.</p>
+</main>
+<dialog id="crear-dialogo"><form id="crear-nodo"><h2>Un nuevo lugar</h2><label for="crear-nombre">Nombre del nodo</label><input id="crear-nombre" required maxlength="100" placeholder="Ejemplo: Mirador del norte">
+<label for="crear-id">Identificador</label><input id="crear-id" required pattern="[a-zA-Z][a-zA-Z0-9_]*" maxlength="80"><p class="meta">Letras, números y guiones bajos; debe ser único.</p>
+<div class="coordinates"><label>Columna<input id="crear-x" type="number" min="-100" max="100" step="1" required></label><label>Fila<input id="crear-y" type="number" min="-100" max="100" step="1" required></label></div>
+<label for="crear-fondo">Fondo inicial</label><select id="crear-fondo"></select><label class="check"><input id="crear-salvaje" type="checkbox">Zona salvaje</label>
+<p id="crear-error" role="alert"></p><div class="bar"><button type="submit" class="primary">Crear nodo</button><button id="cancelar-crear" type="button">Cancelar</button></div></form></dialog>
+<dialog id="exportar-dialogo"><h2>Conserva tu borrador</h2><p id="exportar-resumen"></p>
+<p>Puedes descargar el archivo o copiar su contenido para conservarlo y traerlo de vuelta.</p>
+<div class="bar"><a id="descargar-json" class="download" download>Descargar JSON</a><button id="copiar-json" type="button">Copiar JSON</button><button id="cerrar-exportar" type="button">Cerrar</button></div>
+<details><summary>Ver contenido del archivo</summary><label for="exportar-contenido">Contenido del borrador</label><textarea id="exportar-contenido" rows="7" readonly></textarea></details><p id="exportar-estado" role="status"></p></dialog>
+<dialog id="importar-dialogo"><h2>Abre un borrador</h2><p>Elige un archivo exportado desde este editor o pega el JSON que copiaste.</p>
+<button id="elegir-archivo" type="button">Elegir archivo JSON</button><form id="pegar-borrador"><label for="importar-contenido">Pegar JSON del borrador</label><textarea id="importar-contenido" rows="7"></textarea>
+<p id="importar-error" role="alert"></p><div class="bar"><button type="submit" class="primary">Abrir JSON pegado</button><button id="cancelar-importar" type="button">Cancelar</button></div></form></dialog>
+<dialog id="restablecer-dialogo"><h2>Restablecer todos los mapas</h2><p>Esto recuperará la distribución original. Tu borrador actual quedará en el historial para recuperarlo con Deshacer, incluso después de recargar.</p><div class="bar"><button id="cancelar-restablecer" type="button" autofocus>Cancelar</button><button id="confirmar-restablecer" type="button">Restablecer mapas originales</button></div></dialog>
+<script src="../revision-datos.js?v={{DATA_VERSION}}"></script><script type="module" src="editor.js?v={{JS_VERSION}}"></script>
+</body></html>

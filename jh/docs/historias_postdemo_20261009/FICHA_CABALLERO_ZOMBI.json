@@ -1,0 +1,35 @@
+{
+  "id": "caballero_zombi",
+  "categoria": "enemigo de historia",
+  "uso": "Patrulla desaparecida de Bram después de la demo",
+  "fuente": "68_campana_arcos.rpy y ficha existente enemigos120",
+  "descripcion": "Original undead adult human knight revived without original soul, weathered pale-gray face with hollow amber eyes, short ragged dark hair under cracked plain steel half-helm. Corroded chainmail and dull steel chestplate, torn unmarked faded crimson cloth, two plated legs in old boots and two armored arms. Chipped straight steel sword held low in one hand, other open, slumped stubborn walking combat stance. No exposed organs, gore, heraldic symbols or fresh magical aura.",
+  "simbolos": "Se omiten todos los emblemas según indicación autoral vigente",
+  "maestros_revisados": [
+    "game/images/sprites/mira_capas/base.png",
+    "game/images/sprites/prota1.png"
+  ],
+  "diseno_revisado": "game/images/bestiario/bocetos_simples/caballero_zombi-boceto-simple-v1.png",
+  "referencias": [
+    "game/images/sprites/mira_capas/base.png",
+    "game/images/sprites/prota1.png",
+    "game/images/bestiario/bocetos_simples/caballero_zombi-boceto-simple-v1.png"
+  ],
+  "prompt": "Use case: stylized-concept. Asset type: ONE production full-body battle enemy sprite for Braviestale, real transparent PNG. Images 1 and 2 are APPROVED Mira and Kael PAINTERLY ANIME FINISH masters only: preserve their refined hand-painted brush texture, restrained shading, line detail and material treatment. Do not copy their faces or clothing onto a monster. Create an original dark fantasy RPG design with strong readable silhouette, expressive anatomy, believable joints, beautiful material detail and the exact project finish. No copying existing anime franchise characters. Isolated single creature or rival, full body including every foot, claw, horn, tail and wingtip; generous transparent margins on ALL sides, nothing clipped. Three-quarter combat-ready stance oriented toward screen RIGHT. The pose must feel ready to act while still working as a stable idle sprite. Soft neutral scene-independent lighting, coherent shadows within the body. Genuinely transparent empty background: no black rectangle, white page, painted checkerboard, halo, fog, scenery, ground plane, cast shadow, text, UI, labels, logos, faction insignia, added banners or random weapons. Do NOT inherit any brown/gray atmospheric glow from the style-reference images. Outside the creature silhouette every pixel must be fully transparent, alpha=0, except narrow natural antialiasing at the actual body edge. Clean cutout with ABSOLUTELY NO soft cloudy airbrush backdrop or ambient shadow around the body. One coherent design, no sheet, collage, alternative views, extra characters, unrelated anatomy or photorealism. Enemy: Caballero Zombi. Region: extenia. Specific complete design: Original undead adult human knight revived without original soul, weathered pale-gray face with hollow amber eyes, short ragged dark hair under cracked plain steel half-helm. Corroded chainmail and dull steel chestplate, torn unmarked faded crimson cloth, two plated legs in old boots and two armored arms. Chipped straight steel sword held low in one hand, other open, slumped stubborn walking combat stance. No exposed organs, gore, heraldic symbols or fresh magical aura. Image 3 is an existing approved rough field-sketch silhouette reference for the knight; preserve recognizable helmet, layered plate and mail, tattered cloth, two hands, two boots and one sword, while painting with the FINISH of images 1 and 2. Ignore all backgrounds and halos in the references. Unmarked armor; no flags, coats of arms, letters, logos, or symbols. Strictly isolated transparent background, absolutely no atmospheric halo. Full body and sword entirely inside transparent margins. Portrait composition.",
+  "herramienta": "image_gen integrada",
+  "destino": "game/images/enemigos/historias/caballero_zombi-v1.png",
+  "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-02404f62-2391-4f83-a7b9-c94edf033894.png",
+  "edicion": "image_gen: retirar únicamente el fondo y su halo, preservar caballero y encuadre",
+  "validacion": {
+    "tamano": [
+      1024,
+      1536
+    ],
+    "alpha": [
+      0,
+      254
+    ],
+    "sha256": "4b50b29fde061c906ed0943b09c21adb7fd2c0cc4b2611a53bc1f67168c25c07",
+    "puntos_exteriores_alpha_cero": true
+  }
+}

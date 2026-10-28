@@ -1,0 +1,21 @@
+{
+  "version_actual": 3,
+  "integrada": false,
+  "catalogo": "v3/CATALOGO_V3.json",
+  "verificacion": "v3/VERIFICACION_FINAL.json",
+  "generador": "tools/audio_ampliacion_20261011/v3",
+  "historico_v1": [
+    "PARTITURAS.json",
+    "RENDERES.json",
+    "VERIFICACION.json",
+    "midi/",
+    "v2/version_previa/"
+  ],
+  "historico_v2": "v2/",
+  "audios": [
+    "music/*-v1.ogg",
+    "music/v2/*-v2.ogg",
+    "music/v3/*-v3.ogg"
+  ],
+  "otros_audios_cambiados_desde_auditoria": []
+}

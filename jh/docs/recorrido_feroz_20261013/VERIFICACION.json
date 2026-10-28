@@ -1,0 +1,18 @@
+{
+  "validacion_nativa": true,
+  "conteos_y_claves": true,
+  "fuentes_cambiadas_durante_prueba": [
+    "screens.rpy",
+    "79_armas_accesibles.rpy"
+  ],
+  "cortes_acciones": 0,
+  "pasada_adaptativa_completa": true,
+  "rutas_totales": 120,
+  "asaltos_adaptativos": 45,
+  "fuentes_de_combate_sin_cambios": true,
+  "cambios_externos_interfaz_y_acceso_tienda": [
+    "screens.rpy",
+    "79_armas_accesibles.rpy"
+  ],
+  "impacto_prueba": "Ninguno: scripts jugables copiados al inicio; cambios externos de diálogo comercial/acceso UI no se integraron en la copia ni alteran las llamadas directas del arnés."
+}

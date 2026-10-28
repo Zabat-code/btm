@@ -1,0 +1,40 @@
+{
+  "id": "avion_interior",
+  "nombre": "Avión de Quazelia · cabina y descanso",
+  "categoria": "fondo",
+  "region": "Quazelia",
+  "destino": "arte de revisión para escenas de viaje; sin integración de guion",
+  "fuente": "Petición de Gerardo 11 octubre 2026: suficientemente grande para dormir; requiere dos personas para pilotear; futurista acorde a Quazelia",
+  "logotipos": {
+    "aprobado": null,
+    "uso": "Ninguno; no inventar emblema regional"
+  },
+  "arte_maestro": "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+  "referencias": [
+    "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+    "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_camino-dia-v1.png",
+    "/home/gerardo/Desktop/btm/jh/game/images/bg/ciudades_20261011/qaz_hangar-dia-v1.png"
+  ],
+  "descripcion": "Cabina de transporte grande con dos estaciones de pilotaje y alojamiento del grupo. Ocho literas como propuesta visual; número no fijado por el autor.",
+  "tecnica": {
+    "aspecto": "16:9",
+    "transparencia": false,
+    "hora": "día",
+    "acabado": "acuarela/anime"
+  },
+  "continuidad": "La nueva exigencia de dos pilotos sustituye para diseño lo anterior de pilotaje individual. No modificar ahora código, requisitos de viaje o asignación de copiloto: otras áreas están a cargo de otros agentes.",
+  "estado": "generado y verificado visualmente; revisión del autor pendiente; no integrado",
+  "prompt": "Use case: illustration-story. Asset: one complete 16:9 RenPy dialogue/exploration background, interior of the party's large long-range fantasy aircraft from Quazelia. Input image 1 is ONLY the approved watercolor/anime painting master: use its broad soft brushwork, simplified shapes and warm readable illustration, NOT its architecture, paving, flags or symbols. Image 2 supplies Quazelia's futuristic white and warm-gray materials, copper-bronze joints and restrained luminous turquoise spiritual circuits. Image 3 supplies matching materials only; its tiny training airplane is NOT this aircraft and must not dictate its size or propeller technology. Primary request: a spacious futuristic aircraft large enough for the adventuring party to sleep aboard, with exactly two separate piloting stations, pilot and copilot, side by side. Scene: view from the rear passenger/rest cabin looking forward along an ample central aisle into the cockpit. The recognizable curved fuselage ceiling and integrated oval side windows must make this clearly a transport aircraft interior, not a stone building, cathedral, palace, spaceship bridge or hotel. At the far end show two empty forward-facing pilot chairs, two independent control consoles with simple non-lettered luminous turquoise navigation instruments, and a broad forward windshield showing blue sky and distant clouds. Along each side of the living cabin, integrate two compact double-decker bunk modules (four berths on each side, eight total), with adult-length mattresses, pillows, plain cream bedding, minimal safety rails and small built-in storage below. Sleeping berths face the central aisle and remain clearly identifiable as beds. Keep proportions plausible for a medium expedition transport: generous but finite width and length, no immense hall. Smooth warm-gray nonslip metal/composite floor, subtly rounded white panels, copper fastenings and sparse turquoise spiritual circuit inlays; NO cobblestones, marble tiled paving, wood sailing ship trim or hanging palace lamps. Soft daylight and warm built-in ceiling strips; comfortable inhabited design without clutter. Composition: eye-level wide perspective, center and lower foreground 35 percent mostly unobstructed floor for character sprites and dialogue overlays; furnishings remain at the lateral edges, cockpit detail in upper middle. Preserve broad watercolor/anime finish with visible painterly color patches and softened edges; no glossy 3D, photographic materials, fine digital grain, hyperdetail or cyberpunk neon. No people, no creatures, no UI overlays, no lettering, no national flags or invented logos (Quazelia has no approved national emblem), no watermark, no borders, no collage. Single cohesive image, landscape 16:9.",
+  "resultado": {
+    "archivo": "game/images/bg/avion_20261011_190938/avion-interior-dia-v1.png",
+    "copia_escritorio": "/home/gerardo/Desktop/Braviestale-Avion-revision-20261011/avion-interior-dia-v1.png",
+    "origen": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-81b7bfcf-cbff-47d2-91cd-ab7cdad00530.png",
+    "tamano": [
+      1672,
+      941
+    ],
+    "sha256": "054ac446d52ad692016e88a46943e4325dbd4a800e1ab361dc5a6dc7e5e39ca3",
+    "herramienta": "image_gen integrada",
+    "observaciones": "Dos estaciones de pilotaje y literas laterales visibles; acabado acuarela y cabina futurista. La capacidad exacta y el exterior quedan por revisar con el autor. La generación no establece validación de requisitos jugables."
+  }
+}

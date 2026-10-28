@@ -1,0 +1,47 @@
+{
+  "browser": "Brave real",
+  "origin": "http://127.0.0.1:8765/audio-revision-20261011/",
+  "playback_strategy": "Blob de la canción completa elegida, desde el mismo origen ya autorizado; sin puerto nuevo",
+  "versions_checked": [
+    {
+      "id": "ballenar_port",
+      "version": 1,
+      "duration_browser": 62.61161,
+      "playing": true,
+      "bars_displayed": 32
+    },
+    {
+      "id": "ballenar_port",
+      "version": 2,
+      "duration_browser": 234.785533,
+      "playing": true
+    },
+    {
+      "id": "ballenar_port",
+      "version": 3,
+      "duration_browser": 234.785533,
+      "playing": true,
+      "seekable": [
+        0,
+        234.785533
+      ]
+    }
+  ],
+  "checked_ui": [
+    "selector actualiza descripción, título, compás, duración y compases",
+    "salto a Respuesta",
+    "salto a Enlace final",
+    "bucle vuelve a inicio manteniendo reproducción",
+    "Detener todo deja paused=true"
+  ],
+  "loop_observation": {
+    "requested_section_start": 219.130435,
+    "time_after_automatic_wrap": 0.010384,
+    "loop": true,
+    "paused": false
+  },
+  "console_errors": [],
+  "note": "Duración de navegador incluye aproximadamente 2,9 ms de preroll Vorbis frente al PCM decodificado; el desvío anterior de ~30 s desapareció.",
+  "screenshot": "docs/audio_ampliacion_20261011/v3/REPRODUCTOR_V3.png",
+  "screenshot_sha256": "d92b81ccb3c8f1fad65cf6df529f85ac5df127ec92fab265563751136ee809b3"
+}

@@ -1,0 +1,31 @@
+Investigación y adaptación · 11 octubre 2026
+
+FUENTES PRIMARIAS
+FF IV The Complete Collection PSP, manual de Square Enix (escaneo), pp.36–37:
+https://manuals.plus/m/e3646c63e0d3afc9d86d1be7e3c1201a69263a60bf98212e5cc2e5c84366456f_optim.pdf
+La progresión aumenta potencia y gasto; curación, protección, prisa, estados, disipación y análisis crean elecciones distintas. Algunas magias permiten elegir todos los objetivos. La escalera de seis versiones individuales/área es una adaptación del pedido de Gerardo: no todas las versiones de FF IV tienen hechizos de área separados. Band pertenece a The After Years, no confundirlo con FF IV base ni usar los Augments de DS como sistema PSP.
+
+FF V, manual oficial Squaresoft de Final Fantasy Anthology (escaneo conservado por museo), pp.18–23:
+https://www.musee-des-jeux-video.com/fr/manual/Playstation/38706_us-Final-Fantasy-Anthology-Final-Fantasy-VI.pdf
+Jobs y combinaciones: caballero protege, monje prepara golpes, ninja evita ataques, cazador mejora puntería y usa impactos múltiples; magia del tiempo, magia blanca/negra y habilidades de análisis cumplen funciones diferentes. El nombre del archivo del museo menciona VI, pero la primera parte del documento es V. Se toma identidad táctica, sin importar sus jobs como Dones adicionales.
+Presentación oficial del editor:
+https://store.steampowered.com/app/1173810/FINAL_FANTASY_V/
+
+Persona 5 Royal, Atlus:
+https://persona.atlus.com/p5r/
+Premia identificar debilidades y coordinar al equipo. Adaptación JH: reconocer tácticas, provocar estados pertinentes y cambiar prioridades. No incorporar turnos infinitos ni una rueda de daño elemental: la instrucción vigente de JH mantiene esa identidad en estados, anulación y absorción.
+
+Chrono Trigger, presentación oficial Square Enix:
+https://store.steampowered.com/app/613830/CHRONO_TRIGGER/
+La posición de rivales y las técnicas combinadas ofrecen decisiones de área y coordinación. JH conserva CTB y formación de tres; área/individual y los combos existentes son sus decisiones equivalentes. No afirmar que se ha importado el sistema de movimiento de Chrono Trigger.
+
+DECISIONES APLICADAS
+Catálogo editable en game/data/repertorio_20261011.json; CSV para revisión. IDs antiguos, primeros hechizos y combos preservados. Un Don por personaje, Kael sin Holy ni Fénix; su rama Luz ofensiva usa relámpagos. Wren mantiene Holy detrás del espíritu y nivel 56; Fénix permanece definitiva de historia. Mira amplía daño/curación tras mira_madre_curada. Sable mantiene técnicas físicas y requisitos de familia de armas.
+Los estados habituales duran tres acciones afectadas, no tres entradas de la cola que desaparezcan antes de actuar. Sueño/congelación dos, aturdimiento uno. Los jefes no aceptan Condena y tienen recuperación frente a control consecutivo. Ceguera reduce acierto, frío/pesado/desorientación ralentizan, Coraza protege de ambos daños, Bendición potencia magia/curación, Santuario reduce daño mágico, Claridad bloquea confusión, Foco potencia el próximo hechizo y se consume. Cubrir intercepta la mitad del daño directo; no redirige veneno. Prisa conserva su regla de acciones de combo.
+Coste validado antes de cargar PM, objetivos de aliado/rival/caído explícitos. Daño drenado usa pérdida real de PV. La absorción sana al objeto real con el daño completo; no la copia de cálculo. Disipar elimina beneficios e interrumpe preparación mágica. Sin objetivos/cancelación no se gasta turno.
+Doce jobs normales tienen tácticas legibles y PM finitos; conservadas IA de jefes, norte, cueva y trío. Rivales comunes sin IA especial desde nivel 7 tienen 40% más PV para sobrevivir a área; sin aumento de ataque por este ajuste. No se cambia el recorrido del dragón ni el triple narrativo del troll.
+Nueva pestaña Armas, equipo para activos/reservas/Wren temporal. Armas de botín/forja con bonos y copias reales; familias heredadas conservadas. No añadir armaduras. El naufragio registra y pierde equipo nuevo según la regla existente.
+
+VALIDACIÓN Y LÍMITES
+QA real Ren'Py aislado: objetivos, duración, silencio, absorción/anulación, drenajes, cubrir, resurrección, definitivas, repertorio, equipo de reservas/copia única, guardar/cargar y doce jobs. 192 simulaciones CTB reproducibles, niveles 8/12/30/60, grupo Kael/Mira/Dorian, grupo homogéneo y mixto; ataque básico frente a política de curación/área. Recursos completos al iniciar cada simulación. No representa desgaste de toda la campaña ni prueba humana de balance; las habilidades mejores requieren PM y es necesario probar descansos/objetos durante una ruta completa. Se conserva la partida abierta y las demos anteriores.
+Regresión real Ren/goblins y arco del trío pasan con el nuevo sistema. Capturas y resultados en qa/. Lint final se registra al cerrar también los fondos.

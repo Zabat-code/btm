@@ -1,0 +1,28 @@
+{
+  "archivos_modificados": [
+    "game/19_progresion.rpy",
+    "game/21_aldenbrock_dialogos.rpy",
+    "game/26_templos_elementales.rpy",
+    "game/31_ciudadela_dialogos.rpy",
+    "game/36_ciudadela_vidas_y_misiones.rpy",
+    "game/50_arcos_mira.rpy",
+    "game/52_arcos_wren.rpy",
+    "game/68_campana_arcos.rpy",
+    "game/71_epilogos.rpy",
+    "AGENTS.md",
+    "game/69_arcos_voces_autor.rpy"
+  ],
+  "sha256": {
+    "game/19_progresion.rpy": "64e4d09778158dd8eb6f1f0fd7aa14a15e358338ed4c60636305d74ccb318cf9",
+    "game/21_aldenbrock_dialogos.rpy": "cb35e2286d0596e7575fd6d47e749ebd3be57db81f2be2ba5aa06717b5f4e076",
+    "game/26_templos_elementales.rpy": "bc8cf0ff4b82aa985fb6da08c9b0a6362d21d69bbcbd8fe789bdbe9a03b231d5",
+    "game/31_ciudadela_dialogos.rpy": "deb683492a3a1dd4b4f98a33592020a8ce70b6c1f6fb55990c5e90fd9262a346",
+    "game/36_ciudadela_vidas_y_misiones.rpy": "b697ba58ccc25474943ed1e02afd6bd9ed05d389eeba25a0912b2d6b1eb75838",
+    "game/50_arcos_mira.rpy": "5536533d7393af6058216199a1c34f6f69759dace73ffdcf2cd6c0cab2b01218",
+    "game/52_arcos_wren.rpy": "47e39154870b9685a29aa355933dabd1026d9fd46d0ff245c27e73fa404c8f79",
+    "game/68_campana_arcos.rpy": "194377e58b1c66601fec7722e25b38a479f4ecc44e056cd8c4630c38ac9d6dd9",
+    "game/71_epilogos.rpy": "17b4d26fa6d0edee8a57e95e6c1da2ac05455aeafd3a644fae4cccac33f7d3cc",
+    "AGENTS.md": "0279d15cf1fae7cc533c779aabd7e537d85a5ea62ebad120c81149270920b281",
+    "game/69_arcos_voces_autor.rpy": "a6b7ff6d43d7d89cf596709777eaa1650fe367c32ee022df8a7754b83ba10140"
+  }
+}

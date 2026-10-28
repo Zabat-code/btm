@@ -1,0 +1,21 @@
+{
+  "logs": [
+    "Downloading engine...",
+    "Descargando parte 1/4\u2026",
+    "Downloading game data...",
+    "Descargando parte 1/4 \u00b7 Reintentando conexi\u00f3n\u2026",
+    "Descargando parte 1/4 \u00b7 Reintentando conexi\u00f3n\u2026",
+    "Descargando parte 1/4 \u00b7 Reintentando conexi\u00f3n\u2026",
+    "TypeError: network error TypeError: network error",
+    "No se pudo completar la descarga. Pulsa Reintentar: se conservar\u00e1n las partes terminadas: network error",
+    "More information may be available in the browser console or contained in the log.",
+    "Game archive not ready TypeError: network error"
+  ],
+  "errores": [],
+  "partes": [
+    "https://zabat-code.github.io/Braviestale-demo/jugar/game.zip.part000?archive=70693f7aa97839a393a86719b71409f074cf08d6d6fc9b2bcd78529e19d65e14",
+    "https://zabat-code.github.io/Braviestale-demo/jugar/game.zip.part000?archive=70693f7aa97839a393a86719b71409f074cf08d6d6fc9b2bcd78529e19d65e14",
+    "https://zabat-code.github.io/Braviestale-demo/jugar/game.zip.part000?archive=70693f7aa97839a393a86719b71409f074cf08d6d6fc9b2bcd78529e19d65e14",
+    "https://zabat-code.github.io/Braviestale-demo/jugar/game.zip.part000?archive=70693f7aa97839a393a86719b71409f074cf08d6d6fc9b2bcd78529e19d65e14"
+  ]
+}

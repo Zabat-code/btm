@@ -1,0 +1,90 @@
+{
+  "estado": "SIN CAMBIOS EN ENCUENTROS",
+  "fecha": "2026-10-11",
+  "causa_norte": "NORTE_FORMACIONES solo usa cuervo_del_bosque, lobo_ceniza, goblin_ratero y goblin_merodeador",
+  "causa_subsuelo": "game/68_trio_y_subsuelo.rpy implementa fauna 1–4 y batalla dragon_falla en 5, pero sus ganchos requieren campana_activa(): inaccesibles antes de la demo. Desbloquea dragon_subsuelo_derrotado al vencer/huir el dragón.",
+  "registro": "game/68_enemigos_postdemo.rpy registra arte y fichas pero no los añade a esas rutas",
+  "fauna_preparada": [
+    {
+      "id": "cabra_pizarra",
+      "nombre": "Cabra de Pizarra",
+      "zona": "norte_ciudadela",
+      "nivel": 17,
+      "sprite": "images/enemigos/catalogo120/cabra_pizarra-v1.png",
+      "archivo_existe": true
+    },
+    {
+      "id": "lince_cristal",
+      "nombre": "Lince de Cristal",
+      "zona": "norte_ciudadela",
+      "nivel": 17,
+      "sprite": "images/enemigos/catalogo120/lince_cristal-v1.png",
+      "archivo_existe": true
+    },
+    {
+      "id": "buitre_risco",
+      "nombre": "Buitre del Risco",
+      "zona": "norte_ciudadela",
+      "nivel": 17,
+      "sprite": "images/enemigos/catalogo120/buitre_risco-v1.png",
+      "archivo_existe": true
+    },
+    {
+      "id": "salamandra_basalto",
+      "nombre": "Salamandra de Basalto",
+      "zona": "subsuelo",
+      "nivel": 20,
+      "sprite": "images/enemigos/catalogo120/salamandra_basalto-v1.png",
+      "archivo_existe": true
+    },
+    {
+      "id": "armadillo_ocre",
+      "nombre": "Armadillo Ocre",
+      "zona": "subsuelo",
+      "nivel": 20,
+      "sprite": "images/enemigos/catalogo120/armadillo_ocre-v1.png",
+      "archivo_existe": true
+    },
+    {
+      "id": "arana_pedernal",
+      "nombre": "Araña de Pedernal",
+      "zona": "subsuelo",
+      "nivel": 20,
+      "sprite": "images/enemigos/catalogo120/arana_pedernal-v1.png",
+      "archivo_existe": true
+    },
+    {
+      "id": "geko_fosil",
+      "nombre": "Geco Fósil",
+      "zona": "subsuelo",
+      "nivel": 20,
+      "sprite": "images/enemigos/catalogo120/geko_fosil-v1.png",
+      "archivo_existe": true
+    },
+    {
+      "id": "escarabajo_cuarzo",
+      "nombre": "Escarabajo de Cuarzo",
+      "zona": "subsuelo",
+      "nivel": 20,
+      "sprite": "images/enemigos/catalogo120/escarabajo_cuarzo-v1.png",
+      "archivo_existe": true
+    },
+    {
+      "id": "dragon_falla",
+      "nombre": "Dragón de la Falla",
+      "zona": "subsuelo",
+      "nivel": 29,
+      "sprite": "images/enemigos/catalogo120/dragon_falla-v1.png",
+      "archivo_existe": true
+    },
+    {
+      "id": "garza_lancera",
+      "nombre": "Garza Lancera",
+      "zona": "bosque_costero",
+      "nivel": 18,
+      "sprite": "images/enemigos/catalogo120/garza_lancera-v1.png",
+      "archivo_existe": true
+    }
+  ],
+  "contradiccion_dragon": "Encargo anterior dragon_ceniza desde día 12 en camino exterior, separado del dragón dormido del subsuelo postdemo. Canon recordado por autor: cueva y conexión sur/norte al retirarse."
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "path": "game/77_ocio_teatro_casino.rpy",
+    "sha256": "ef4f01a92cc51907177adad39c3077f88dcb8a579a2b7c8c47ee32ee54febbc2"
+  },
+  {
+    "path": "game/python-packages/ocio_juegos.py",
+    "sha256": "809dc94a00f86293c677526e43847d5b42122183583a2b59851915cb4c6a458d"
+  },
+  {
+    "path": "game/09_combate.rpy",
+    "sha256": "844106e3ba00635c0ceb7666d074a6b3ddbd08921ef57b3bacd171c6c0ad02b2"
+  },
+  {
+    "path": "game/69_arcos_voces_autor.rpy",
+    "sha256": "8a43b559cfba5f36d5e58995ce598bf92d70c1eeb4bd8c77e406362f87c51bfc"
+  }
+]

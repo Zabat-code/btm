@@ -1,0 +1,40 @@
+BRAVIESTALE — MÚSICA V3 INTEGRADA EN JH — 12 octubre 2026
+
+Autorización: Gerardo solicita aplicar las canciones corregidas al juego para continuar probándolas.
+Las 14 versiones V3 están registradas y activas. No se elimina ni sobrescribe audio anterior; V1/V2 permanecen comparables en el reproductor. Sólo JH; demos sin reconstruir.
+
+ASIGNACIÓN
+Ballenar: ballenar_port. Rovena: rovena_tide. Wyndmere: wyndmere_bay.
+Lumensia: lumensia_wind. Slevferia: slevferia_veil.
+Extenia y palacio: extenia_frontier. Quazelia: quazelia_circuits.
+Base de la secta: secta_whispers. Continente Olvidado: forgotten_city.
+Subsuelo, galerías de mina y cuevas: cavern_depths; también las cloacas de Extenia.
+Barco y viajes marítimos: sea_voyage. Vuelos confirmados: flight_horizon.
+Batalla del Dragón de la Falla: battle_dragon; el dragón dormido conserva música de cueva.
+Final Destigio/Miasma/Lucifer: battle_miasma. El Destigio de la demo, otros jefes y duelos conservan sus temas específicos anteriores.
+
+FUNCIONAMIENTO
+La selección usa la región canónica de los nodos en NODOS. Las cuevas tienen prioridad sobre el tema de ciudad. Los vuelos y navegación activan un contexto musical después de confirmar el viaje; las cancelaciones no lo activan. Al llegar, finalizar o perder una batalla de travesía se cierra ese contexto y se restaura el lugar.
+El avance del reloj y la restauración de guardadas respetan viaje/combate. Al cargar se descarta la caché de peticiones de música/ambiente y se reafirma el contexto: una guardada durante un fundido puede contener una petición diferente de lo que todavía se escuchaba.
+El puente mantiene su prioridad narrativa. Karmilla conserva silencio musical, lluvia suave y gotera cada 90 segundos. Se conservan los temas de interlocutores, aldea, Ciudadela, dons, recuerdos, victoria/derrota y escenas emotivas previas.
+No se han integrado los 28 efectos ni los 6 ambientes nuevos de revisión por esta petición de música.
+
+CAMBIOS
+Nuevo: game/76_audio_regiones_v3.rpy (registro, aliases, selección y restauración).
+game/67_campana_viajes.rpy: cinco llamadas para abrir/cerrar los dos contextos de viaje, incluida salida tras derrota.
+game/95_qa_audio_pdf.rpy: la regresión histórica filtra los 14 temas nuevos y sigue cubriendo sus 32 originales.
+El archivo central game/00_audio.rpy no se modificó en esta integración.
+El catálogo, estado y reproductor indican V3 aplicada. El generador del reproductor preserva este estado al volver a ejecutarse, sin activar/desactivar canciones en RenPy.
+
+VERIFICACIÓN
+RenPy 8.5.3: 14 archivos loadable, aliases coincidentes y reproducción efectiva de los 14 en una copia aislada, con salida de audio dummy. No es una valoración por escucha de la mezcla en juego.
+119 nodos regionales comprobados, 16 destinos de cueva, selección de dragón real y perfiles de las fases finales. Regreso barco/puerto, conversación/mundo y jefe/cueva comprobados.
+Guardar/cargar de vuelo, dragón y refugio real comprobado. Se espera la finalización del fundido hasta seis segundos, sin dar por hecho que un plazo fijo de 1,1 segundos baste.
+Lint final sin errores ni avisos. Las guardadas y el juego abierto del autor no se tocaron.
+81 audios preexistentes intactos según SHA-256; V1, V2 y V3 conservadas sin alterar. Sin nuevos renders ni recomposición durante la integración.
+Evidencia: qa/proyecto/RESULTADO_QA.json, VERIFICACION_INTEGRACION.json y CAMBIOS_VIAJES.diff.
+
+PARA PROBAR
+Reinicia JH y carga tu partida para incorporar el registro y la restauración nuevos.
+Reproductor comparativo: http://127.0.0.1:8765/audio-revision-20261011/
+Los informes de diagnóstico/composición anteriores son históricos de la revisión previa a esta autorización; esta entrega fija el estado activo actual.

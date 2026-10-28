@@ -72,6 +72,7 @@ init python:
                         store.caidos[nombre] = 1
             if self.es_enemigo and not self.vivo:
                 registrar_baja_personaje(atacante, self)
+                registrar_baja_prueba_bram(atacante, self)
             self.dano_flotante = dano
             if not self.es_enemigo and dano > 0:
                 self.pose_arte = "dano"
@@ -334,7 +335,9 @@ screen battle_hud():
 
         for i, h in enumerate(b.heroes):
             if (h.vivo or reaccion_activa(h)) and h.img and h not in combo_actores_activos and not (ritual_actor_activo is h and (ritual_pose_disponible(h) or ritual_punos_activo)):
-                add imagen_combate(sprite_pose_combate(h), 205, 395) at transform_reaccion(h) xpos posicion_heroe_combate(i, b) ypos 540 xanchor 0.5 yanchor 1.0 id ("combate-heroe-%d" % i)
+                # A stable layout boundary prevents Transform state from the previous
+                # pose (fit dimensions) being merged with the next pose's crop zoom.
+                add Fixed(imagen_combate(sprite_pose_combate(h), 205, 395), fit_first=True) at transform_reaccion(h) xpos posicion_heroe_combate(i, b) ypos 540 xanchor 0.5 yanchor 1.0 id ("combate-heroe-%d" % i)
 
         add marco_combate_don(580, 126) xpos 16 ypos 540
 
@@ -380,7 +383,7 @@ screen battle_hud():
                         if getattr(b, "aviso", ""):
                             text ("Aviso: " + b.aviso) color "#efc58f" size 15 xmaximum 595
             if getattr(b, "aviso", ""):
-                timer 4.0 action Function(limpiar_aviso_combate, b, b.aviso_version)
+                timer .15 repeat True action Function(actualizar_aviso_combate, b)
 
 screen battle_menu(actor):
     if getattr(store.combate_actual, "auto", False):
@@ -398,7 +401,17 @@ screen battle_menu(actor):
         padding (6, 3)
         vbox:
             spacing 6
-            text "[actor.nombre] — elige acción" color acento_interfaz_combate() size 18
+            hbox:
+                spacing 12
+                text "[actor.nombre] — elige acción" color acento_interfaz_combate() size 18 xsize 285
+                if gorrak_publico_disponible(actor):
+                    button:
+                        id 'gorrak-publico-abrir'
+                        xsize 245 ysize 22 padding (3,0)
+                        background marco_combate_don(245,22,'boton')
+                        hover_background marco_combate_don(245,22,'activo')
+                        action Show('gorrak_publico_gestos',battle=store.combate_actual)
+                        text 'Dirigirse a las gradas' size 14 xalign .5 yalign .5
             grid 3 2:
                 spacing 7
                 for _nombre, _accion in [("Atacar", "atacar"), ("Magia / Técnica", "magic"), ("Combo", "combo"), ("Objeto", "objeto"), ("Defender", "defender"), ("Huir", "huir")]:
@@ -416,94 +429,109 @@ screen battle_item_menu(actor):
     style_prefix "combate_don"
     modal True
     zorder 25
+    default _action_info = None
     frame:
-        xpos 24 ypos 175 xsize 566 ysize 375
-        background marco_combate_don(566, 375) padding (14,12)
+        xpos 24 ypos 175 xsize 566 ysize 365
+        background marco_combate_don(566,365)
+        padding (20,18)
         vbox:
-            spacing 7
-            text "OBJETOS — [actor.nombre]" size 18 color acento_interfaz_combate()
+            spacing 6
+            text ayuda_idioma("Objetos","Items") size 24 color acento_interfaz_combate()
             viewport:
-                xsize 530 ysize 310 mousewheel True scrollbars "vertical"
+                xsize 526 ysize 246 mousewheel True draggable True
                 vbox:
-                    spacing 5
-                    textbutton "Poción x[inventario.get('pocion',0)]" text_size 17 action Return("pocion") sensitive (inventario.get("pocion",0)>0)
-                    textbutton "Tónico x[inventario.get('eter',0)]" text_size 17 action Return("eter") sensitive (inventario.get("eter",0)>0)
-                    textbutton "Antídoto x[inventario.get('antidoto',0)]" text_size 17 action Return("antidoto") sensitive (inventario.get("antidoto",0)>0)
-                    textbutton "Estimulante x[inventario.get('estimulante',0)]" text_size 17 action Return("estimulante") sensitive (inventario.get("estimulante",0)>0)
-                    textbutton "Dupoción x[inventario.get('dupocion',0)]" text_size 17 action Return("dupocion") sensitive (inventario.get("dupocion",0)>0)
-                    textbutton "Batería x[inventario.get('bateria',0)]" text_size 17 action Return("bateria") sensitive (inventario.get("bateria",0)>0 and tiene_desfibrilador())
-                    if inventario.get("bateria",0)>0 and not tiene_desfibrilador():
-                        text "Batería: falta desfibrilador o Wren en el equipo." size 12 color "#b9b3a8"
-                    for _elemento_runa in ("fuego", "agua", "tierra", "aire", "luz", "sombra"):
-                        if inventario.get("runa_"+_elemento_runa,0) > 0:
-                            textbutton ("Invocar " + _elemento_runa + " · " + str(inventario["runa_"+_elemento_runa])) text_size 17 action Return("runa_"+_elemento_runa)
-                    for _runa_apoyo in ("runa_doble_ataque", "runa_doble_defensa", "runa_doble_velocidad"):
-                        if inventario.get(_runa_apoyo,0)>0:
-                            textbutton (nombre_item_visible(_runa_apoyo) + " · " + str(inventario[_runa_apoyo])) text_size 17 action Return(_runa_apoyo)
-                    textbutton "Cancelar" text_size 17 action Return(False)
+                    spacing 3
+                    for it,c in inventario.items():
+                        if c>0 and item_combate_valido(it):
+                            fixed:
+                                xsize 526 ysize 38
+                                textbutton localize_presentation(nombre_item_visible(it)):
+                                    id ('item-'+it)
+                                    action Return(it)
+                                    hovered SetScreenVariable('_action_info',ayuda_objeto(actor,it))
+                                    text_size 18
+                                    xfill True
+                                    ysize 38
+            textbutton ayuda_idioma("Cancelar","Cancel") action Return(False) text_size 18 xfill True ysize 34
+    use battle_action_help(_action_info,ayuda_idioma("Señala un objeto para ver para que sirve y sus requisitos.","Point to an item to see its effect and requirements."))
+    key "game_menu" action Return(False)
 
-screen battle_magic_menu(actor):
+screen battle_magic_menu(actor, magias=None):
+    if magias is None:
+        $ magias = magias_actor(actor)
     style_prefix "combate_don"
     modal True
     zorder 25
-    $ lista = magias_actor(actor)
+    default _action_info = None
     frame:
-        xpos 24
-        ypos 235
-        xsize 566
-        ysize 405
-        background marco_combate_don(566, 405)
-        padding (14, 12)
+        xpos 24 ypos 175 xsize 566 ysize 365
+        background marco_combate_don(566,365)
+        padding (20,18)
         vbox:
-            spacing 7
-            text "Magia / Técnicas — [actor.nombre]" size 18 color acento_interfaz_combate()
+            spacing 6
+            text (ayuda_idioma("Magia de %s", "%s's magic") % actor.nombre) size 24 color acento_interfaz_combate()
             viewport:
-                ysize 308
-                scrollbars "vertical"
-                mousewheel True
+                xsize 526 ysize 246 mousewheel True draggable True
                 vbox:
-                    spacing 4
-                    if not lista:
-                        text "No hay técnicas disponibles." color "#888888"
-                    for m in lista:
-                        $ _mp = m.get("mp", 0)
-                        $ _txt = "%s%s  PM:%d" % (m["nombre"], " · todos" if m.get("area") or m.get("tipo") in ("cura_grupo", "apoyo_grupo") else "", _mp)
-                        if m.get("tipo")=="analizar":
-                            $ _txt = "Analizar · primera vez 2 PM / consulta gratis"
-                        textbutton _txt text_size 17 action Return(m) sensitive repertorio_usable(actor, m) tooltip m.get("descripcion", "")
-                        text m.get("descripcion", "") size 12 color "#bbb39e" xmaximum 510
-            textbutton "Cancelar" action Return(False)
+                    spacing 3
+                    for m in magias:
+                        fixed:
+                            xsize 526 ysize 38
+                            textbutton localize_presentation(m['nombre']):
+                                id ('magic-'+m['id'])
+                                action If(repertorio_usable(actor,m),Return(m),NullAction())
+                                text_color ("#f2e6d2" if repertorio_usable(actor,m) else "#777777")
+                                text_hover_color ("#fff3db" if repertorio_usable(actor,m) else "#777777")
+                                hovered SetScreenVariable('_action_info',ayuda_magia(actor,m))
+                                text_size 18
+                                xfill True
+                                ysize 38
+            textbutton ayuda_idioma("Cancelar","Cancel") action Return(False) text_size 18 xfill True ysize 34
+    use battle_action_help(_action_info,ayuda_idioma("Señala una magia para ver su coste y efecto.","Point to a spell to see its cost and effect."))
+    key "game_menu" action Return(False)
 
 screen battle_target(enemigos):
-    style_prefix "combate_don"
+    modal True
+    zorder 30
+    key "game_menu" action Return("cancelar")
+    use objetivos_por_sprite(enemigos, True)
+
+screen objetivos_por_sprite(objetivos, enemigos=False):
     modal True
     zorder 30
     key "game_menu" action Return("cancelar")
     $ b = store.combate_actual
-    for e in enemigos:
-        $ i = b.enemies.index(e)
-        $ _ox, _oy, _ow, _oh = zona_objetivo_enemigo_combate(i, b)
+    for _objetivo in objetivos:
+        if enemigos:
+            $ _indice = b.enemies.index(_objetivo)
+            $ _imagen, _ancho, _alto = perfil_enemigo_combate(_indice, b)
+            $ _x = posicion_enemigo_combate(_indice, b)
+            $ _pie = 510 if asalto_protegido(_objetivo) else 540
+        else:
+            $ _indice = b.heroes.index(_objetivo)
+            $ _imagen = imagen_combate(sprite_pose_combate(_objetivo), 205, 395)
+            $ _ancho, _alto = renpy.render(_imagen, 1280, 720, 0, 0).get_size()
+            $ _x = posicion_heroe_combate(_indice, b)
+            $ _pie = 540
         button:
-            id ("combate-objetivo-enemigo-%d" % i)
-            xpos _ox ypos _oy
-            xsize _ow ysize _oh padding (0, 0)
-            background Solid("#ffffff00") hover_background Solid("#f4d68b35")
-            action Return(e)
-            tooltip e.nombre
-            null
+            id ("objetivo-sprite-%d" % _indice)
+            xpos int(_x - _ancho / 2) ypos int(_pie - _alto)
+            xsize int(_ancho) ysize int(_alto)
+            padding (0, 0)
+            background None
+            focus_mask _imagen
+            action Return(_objetivo)
+            tooltip _objetivo.nombre
+            text "▼" align (.5, .02) size 22 color "#ffe6a2"
     frame:
-        xpos 24 ypos 548 xsize 566 ysize 116
-        background None padding (6, 3)
+        xpos 30 ypos 550 xsize 550 ysize 106
+        background None
         vbox:
-            spacing 6
-            text "Elige objetivo:" color acento_interfaz_combate() size 18
-            viewport:
-                xsize 548 ysize 54 mousewheel True scrollbars "horizontal"
-                hbox:
-                    spacing 5
-                    for e in enemigos:
-                        textbutton e.nombre xsize 174 text_size 15 action Return(e)
-            textbutton "Cancelar" text_size 15 action Return("cancelar")
+            spacing 8
+            text "Selecciona el sprite del objetivo" size 18 color acento_interfaz_combate()
+            if GetTooltip():
+                text GetTooltip() size 17 color "#fff1d4"
+            textbutton "Cancelar" action Return("cancelar") text_size 18
 
 label iniciar_batalla(lista_enemigos, bg="bg_combate_bosque", nonlethal=False, derrota_narrativa=None):
     # La escena de combate contiene solamente los sprites del combate.
@@ -601,13 +629,13 @@ label iniciar_batalla(lista_enemigos, bg="bg_combate_bosque", nonlethal=False, d
                     $ recordar_comando(actor, "atacar") if getattr(b, "auto", False) else None
                     jump elegir_accion_combate
                 else:
-                    $ _objetivos_item = [h for h in b.heroes if not h.vivo] if _item in OBJETOS_REANIMACION else asalto_objetivos_directos() if _item.startswith("runa_") and _item not in OBJETOS_RUNAS_DUPLES else heroes_vivos()
+                    $ _objetivos_item = objetivos_objeto_og(_item) if objeto_og_especial(_item) else [h for h in b.heroes if not h.vivo] if _item in OBJETOS_REANIMACION else asalto_objetivos_directos() if _item.startswith("runa_") and _item not in OBJETOS_RUNAS_DUPLES else heroes_vivos()
                     if not _objetivos_item:
                         $ b.mensaje = "No hay un objetivo válido para ese objeto."
                         $ recordar_comando(actor, "atacar") if getattr(b, "auto", False) else None
                         jump elegir_accion_combate
                     else:
-                        $ _destinatario = elegir_objetivo_combate(actor, _objetivos_item, "battle_ally_target")
+                        $ _destinatario = _objetivos_item[0] if objeto_og_grupal(_item) else elegir_objetivo_combate(actor, _objetivos_item, "battle_ally_target")
                         if _destinatario is not None:
                             $ _usado, b.mensaje = usar_item_batalla(_item, _destinatario)
                             if _usado:
@@ -715,12 +743,12 @@ label battle_end:
             store.estados_party[_h.pid] = {}
 
     $ contar_goblins_encargo(b)
+    $ confirmar_prueba_bram(b)
     if b.ganada:
         $ _batalla_narrativa = bool(b.enemies) and all(getattr(_e, "sin_recompensa", False) for _e in b.enemies)
         if not _batalla_narrativa:
             $ audio_battle_end(won=True)
             $ combates_ganados += 1
-            $ actualizar_mision("don_fuego", progreso=str(combates_ganados) + "/3") if diario_misiones_secundarias.get("don_fuego", {}).get("estado") == "activa" else None
             $ registrar_victoria()
         $ _oro_batalla = 0
         $ _loot_txt = []

@@ -1,0 +1,223 @@
+{
+  "resultado": "PASS",
+  "renpy": {
+    "temas": [
+      "ballenar_port",
+      "rovena_tide",
+      "wyndmere_bay",
+      "lumensia_wind",
+      "slevferia_veil",
+      "extenia_frontier",
+      "quazelia_circuits",
+      "sea_voyage",
+      "flight_horizon",
+      "cavern_depths",
+      "secta_whispers",
+      "forgotten_city",
+      "battle_dragon",
+      "battle_miasma"
+    ],
+    "nodos_regionales": {
+      "BAL": 14,
+      "ROV": 15,
+      "WYN": 12,
+      "LUM": 13,
+      "SLV": 12,
+      "EXT": 11,
+      "QAZ": 14,
+      "BASE": 4,
+      "PALACIO": 6,
+      "BARCO": 3,
+      "FINAL": 5
+    },
+    "seleccion_jefes": "dragón real, dos perfiles finales, demo y duelo conservados",
+    "retornos": "puerto/barco/otro puerto, interlocutor/mundo, jefe/cueva",
+    "guardar_cargar": [
+      "vuelo → Slevferia",
+      "jefe dragón",
+      "refugio sin música, lluvia suave, gotera 90 s"
+    ],
+    "resultado": "PASS: 14 temas reproducidos y contextos restaurados en RenPy"
+  },
+  "originales_juego_intactos": 81,
+  "v1_conservada": true,
+  "audios_versionados": [
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/lumensia_wind-v2.ogg",
+      "version": "v2",
+      "sha256": "34e6c6b637e3f08d8eeb7ba04731804113cfa88ab41147281c00a0cbd0f65e88",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/slevferia_veil-v2.ogg",
+      "version": "v2",
+      "sha256": "f48a75f6e83d8e93f259b757069e0170e2a8416244781da07469f726e47a8991",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/extenia_frontier-v2.ogg",
+      "version": "v2",
+      "sha256": "599929b4643e7418cbef4ed8ea9617e9ecacf46adcc07d949a5a19ccc69468b3",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/quazelia_circuits-v2.ogg",
+      "version": "v2",
+      "sha256": "56f495e33c701cb49d523630da535064014e0c553c9912b140261787a0628c8a",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/sea_voyage-v2.ogg",
+      "version": "v2",
+      "sha256": "5731cf6d6b3e08fc5e7f67ae058e8a7d91fa9dca351e74be2c5306c4024047c5",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/flight_horizon-v2.ogg",
+      "version": "v2",
+      "sha256": "e9a9a45e40af1be427bb4477e002a21be034ad7565a78eb49988105705866dcd",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/cavern_depths-v2.ogg",
+      "version": "v2",
+      "sha256": "bd3c2f567efc20ee4bb476284b99bc8f9f74706cda607ccbdb991279f15aba1f",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/secta_whispers-v2.ogg",
+      "version": "v2",
+      "sha256": "4894ba2a6e4ee70c8e0a0838ce698a8eb91bc63fbad2d091f99ec6f9dd84cd3e",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/forgotten_city-v2.ogg",
+      "version": "v2",
+      "sha256": "974e153155abac6145807821ddfdbdb8be8747bb88e83ab74bb4db71978aa843",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/battle_dragon-v2.ogg",
+      "version": "v2",
+      "sha256": "cb7d23b1be7142939ca2d5bef49977d893f11b257a46120e96ba0f4e340dfe40",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/battle_miasma-v2.ogg",
+      "version": "v2",
+      "sha256": "e1b9627cbee2c3d8d46e3a34bde95161cbe77f776dbc30d3a063359d837bb113",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/ballenar_port-v2.ogg",
+      "version": "v2",
+      "sha256": "3f1da7bf6d8cdfa8d7ce052fe6997f80781ca3f829ef6c276d912471b8e90173",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/rovena_tide-v2.ogg",
+      "version": "v2",
+      "sha256": "333f92b4607887e5773886b87efc9791908dea763e4828c9d14ac69161f89ce7",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v2/wyndmere_bay-v2.ogg",
+      "version": "v2",
+      "sha256": "f55b9c933088ee9bd7380b2ec8adedeb064376030495cb0f490eb9d484aadee2",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/lumensia_wind-v3.ogg",
+      "version": "v3",
+      "sha256": "2faffee4f0ec02332df1c5414cbd231828edddefc75c0deed141caf087e1063c",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/slevferia_veil-v3.ogg",
+      "version": "v3",
+      "sha256": "b7212ea33f67842b421b0553e13fea58656d916709a830aad3dae34ddfd1c5db",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/extenia_frontier-v3.ogg",
+      "version": "v3",
+      "sha256": "f0acb689f0f416cac9dd0b77971dceb2a017a1db3ee190648f6a5a65a45adb45",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/quazelia_circuits-v3.ogg",
+      "version": "v3",
+      "sha256": "223ebf2e58f9e0e75b5fe7ff9044a5bb178d1e3f2275b04f57e2c834c30053ab",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/sea_voyage-v3.ogg",
+      "version": "v3",
+      "sha256": "751108d864b98c0e1c5ccb21f5a49a5f27438a78e47564f64e0cb5bebc28e490",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/flight_horizon-v3.ogg",
+      "version": "v3",
+      "sha256": "b76c59b84ea95894cb93b2b6ae03b2feca1b9c16d54d43b6221b985809715c9b",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/cavern_depths-v3.ogg",
+      "version": "v3",
+      "sha256": "1cb4c664088a5416db794a620dd2620f346b4ecfb2b88f55fabee598197ec5e0",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/secta_whispers-v3.ogg",
+      "version": "v3",
+      "sha256": "08ae07809c46986c7b0f42795ad6a0bec93f7412b9507f8bffa6e91a34f35a01",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/forgotten_city-v3.ogg",
+      "version": "v3",
+      "sha256": "d202d01fbd6965cd7e5f021b1a71f58100f702900aadf2b8850ec32e056cfccc",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/battle_dragon-v3.ogg",
+      "version": "v3",
+      "sha256": "ed35c4b9eb36b25a91a14527b7da147c8965fd177664fdea9922bf48a7b9d0e3",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/battle_miasma-v3.ogg",
+      "version": "v3",
+      "sha256": "da3b2e56deede6468b70610b5edcb5259af5b43aa057100136b240b8b20ee1ca",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/ballenar_port-v3.ogg",
+      "version": "v3",
+      "sha256": "d449d131e3702d83ab71500caf8d4f89f131cea1a55300b8360f1e78cb496d7a",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/rovena_tide-v3.ogg",
+      "version": "v3",
+      "sha256": "7d147b91bb5690ac3698466913e22f7cfc2a05b43dec31da3fe19ffd46545676",
+      "intacta": true
+    },
+    {
+      "path": "game/audio/ampliacion_20261011/music/v3/wyndmere_bay-v3.ogg",
+      "version": "v3",
+      "sha256": "25c795c678290352f7f0c6a852c61f5e80cdcd4a56c267c46a2e7860645dff7e",
+      "intacta": true
+    }
+  ],
+  "files_changed": {
+    "game/76_audio_regiones_v3.rpy": "688d3be58f6bb74be4bb0daec123fcbe51c229702725444826c57cea2516eef0",
+    "game/67_campana_viajes.rpy": "fc31608c1ef172a19f9707366886a9677eb13733898762f9e1d7b46bbec15147",
+    "game/95_qa_audio_pdf.rpy": "7d090a5021dd460ce89153b6507724e2e6d6493cf6aa561f88d9d9923fb0d987",
+    "tools/audio_ampliacion_20261011/v3/publish.py": "cd6799361bec2d5cb95c8d1e5311c1c978fa5f79432a034d8dcf24010fbaf73b"
+  },
+  "demos_reconstruidas": false,
+  "fixture": "tools/audio_ampliacion_20261011/v3/qa_integracion.rpy",
+  "limits": "Salida dummy y prueba de integración; valoración de mezcla en juego a cargo del autor."
+}

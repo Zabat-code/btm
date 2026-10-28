@@ -1,0 +1,268 @@
+[
+  {
+    "id": "ballenar_port",
+    "bpm": 92,
+    "compas": [
+      6,
+      8
+    ],
+    "compases": 32,
+    "segundos": 62.608704,
+    "programas": [
+      24,
+      40,
+      21,
+      32
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/ballenar_port-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/ballenar_port-v1.ogg",
+    "sha256": "96ec39eabc565c9325a6279cab28f754660b802e1236ffd612c5ba1729e5b02c"
+  },
+  {
+    "id": "rovena_tide",
+    "bpm": 70,
+    "compas": [
+      3,
+      4
+    ],
+    "compases": 32,
+    "segundos": 82.285728,
+    "programas": [
+      74,
+      24,
+      42,
+      32
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/rovena_tide-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/rovena_tide-v1.ogg",
+    "sha256": "3e7066441fcaa1f7e8ddd905b07188d4bdd7646795d8fe0a5d904c2dfe5a892c"
+  },
+  {
+    "id": "wyndmere_bay",
+    "bpm": 112,
+    "compas": [
+      6,
+      8
+    ],
+    "compases": 32,
+    "segundos": 51.428544,
+    "programas": [
+      40,
+      25,
+      73,
+      32
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/wyndmere_bay-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/wyndmere_bay-v1.ogg",
+    "sha256": "9fe7920332e608facd88183edc12056017557f14f2d4a8fa5a3cbb67463cc93e"
+  },
+  {
+    "id": "lumensia_wind",
+    "bpm": 76,
+    "compas": [
+      3,
+      4
+    ],
+    "compases": 32,
+    "segundos": 75.789504,
+    "programas": [
+      73,
+      46,
+      48,
+      42
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/lumensia_wind-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/lumensia_wind-v1.ogg",
+    "sha256": "32de22cfbf3ab9db069e1b7aa91d461d2ad0ac50de8591b97723e1994b1422f9"
+  },
+  {
+    "id": "slevferia_veil",
+    "bpm": 66,
+    "compas": [
+      6,
+      8
+    ],
+    "compases": 32,
+    "segundos": 87.272736,
+    "programas": [
+      46,
+      8,
+      89,
+      42
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/slevferia_veil-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/slevferia_veil-v1.ogg",
+    "sha256": "a3bca747e50892a26801c7b2213e872dcecff3e9a8490806120b4b11cd7c6919"
+  },
+  {
+    "id": "extenia_frontier",
+    "bpm": 96,
+    "compas": [
+      4,
+      4
+    ],
+    "compases": 32,
+    "segundos": 80.0,
+    "programas": [
+      25,
+      60,
+      70,
+      32
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/extenia_frontier-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/extenia_frontier-v1.ogg",
+    "sha256": "d881810d7bc9c136b3d9c001598466431b398275f2eb75d78edd51c8c014da1f"
+  },
+  {
+    "id": "quazelia_circuits",
+    "bpm": 90,
+    "compas": [
+      4,
+      4
+    ],
+    "compases": 32,
+    "segundos": 85.333376,
+    "programas": [
+      11,
+      10,
+      89,
+      33
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/quazelia_circuits-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/quazelia_circuits-v1.ogg",
+    "sha256": "084b91a6d65dba43241c833fefd25d0efe5cc30920db62b9bcd4e8620caca4c9"
+  },
+  {
+    "id": "sea_voyage",
+    "bpm": 80,
+    "compas": [
+      6,
+      8
+    ],
+    "compases": 32,
+    "segundos": 72.0,
+    "programas": [
+      24,
+      73,
+      48,
+      42
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/sea_voyage-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/sea_voyage-v1.ogg",
+    "sha256": "a3d6019a1f4ea30fedfef1c0581601acef30ef0a0a518ed5ec548831fd900cad"
+  },
+  {
+    "id": "flight_horizon",
+    "bpm": 88,
+    "compas": [
+      4,
+      4
+    ],
+    "compases": 32,
+    "segundos": 87.272704,
+    "programas": [
+      10,
+      46,
+      89,
+      42
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/flight_horizon-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/flight_horizon-v1.ogg",
+    "sha256": "206db853ecfee3baead6d27aec21da76d54e11f078c1dc4e290bbb6ef32851a1"
+  },
+  {
+    "id": "cavern_depths",
+    "bpm": 64,
+    "compas": [
+      5,
+      4
+    ],
+    "compases": 32,
+    "segundos": 150.0,
+    "programas": [
+      42,
+      15,
+      8,
+      43
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/cavern_depths-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/cavern_depths-v1.ogg",
+    "sha256": "4cd6050e7d8f6dfdc224bcd227b7d32a2ac2352b3763c227b1252adb6dda959f"
+  },
+  {
+    "id": "secta_whispers",
+    "bpm": 72,
+    "compas": [
+      4,
+      4
+    ],
+    "compases": 32,
+    "segundos": 106.666624,
+    "programas": [
+      42,
+      24,
+      92,
+      43
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/secta_whispers-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/secta_whispers-v1.ogg",
+    "sha256": "7c1c3ff233a14c4a1211040dd276075168077e198b0e099d53e90f36784ec8fc"
+  },
+  {
+    "id": "forgotten_city",
+    "bpm": 58,
+    "compas": [
+      3,
+      4
+    ],
+    "compases": 32,
+    "segundos": 99.310368,
+    "programas": [
+      0,
+      42,
+      46,
+      48
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/forgotten_city-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/forgotten_city-v1.ogg",
+    "sha256": "020937e3c21b1fb4f5ab250de294df981e8337df5fcb7b7fd14cc803ef3f2dd6"
+  },
+  {
+    "id": "battle_dragon",
+    "bpm": 138,
+    "compas": [
+      4,
+      4
+    ],
+    "compases": 48,
+    "segundos": 83.478336,
+    "programas": [
+      48,
+      60,
+      40,
+      33
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/battle_dragon-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/battle_dragon-v1.ogg",
+    "sha256": "2de7f9f3b96732227849d2693a062d51cb5470eda60a10e28653c137d697932f"
+  },
+  {
+    "id": "battle_miasma",
+    "bpm": 146,
+    "compas": [
+      4,
+      4
+    ],
+    "compases": 48,
+    "segundos": 78.904128,
+    "programas": [
+      40,
+      30,
+      92,
+      33
+    ],
+    "archivo": "docs/audio_ampliacion_20261011/midi/battle_miasma-v1.mid",
+    "ogg": "game/audio/ampliacion_20261011/music/battle_miasma-v1.ogg",
+    "sha256": "bfc050e86b1867550474c4bdcf6512a7da8274b057b59764761c66d045ea8ca2"
+  }
+]

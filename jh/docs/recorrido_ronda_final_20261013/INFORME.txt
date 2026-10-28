@@ -1,0 +1,27 @@
+RONDA DE BALANCE · 13 OCTUBRE 2026
+
+Se probaron 90 rutas desde la aldea a nivel 3, con seis Dones, 0/5/10 pociones iniciales y cinco semillas. Setenta perfiles completaron la preparación y produjeron 3.150 asaltos contra Destigio: 15 parejas de compañeros por tres paquetes de objetos por cada perfil.
+
+Destigio ganó 2.028 de 3.150 batallas (64,4%). Con 0 objetos, el bot ganó 409/1.050 (39,0%); con 10 objetos, 653/1.050 (62,2%); con 30, 966/1.050 (92,0%). El paquete de 0 era asequible en las 1.050 pruebas. De las victorias con 10, solo 60 ocurrieron en intentos donde el grupo podía pagar el paquete; con 30, ninguno era financiable. Así que el resultado práctico de recursos fue 409 victorias sin objetos y 60 con el paquete de 10; el rendimiento con 30 representa una prueba hipotética.
+
+Comparado con la tanda anterior, Destigio subió de 0/1.020 a 409/1.050 victorias con 0 objetos; de 0/1.020 a 653/1.050 con 10; y de 61/1.020 a 966/1.050 con 30. Los tamaños y los perfiles de ruta no son idénticos, aunque se mantuvieron el bot, las parejas y la estructura de prueba.
+
+Enemigos y jefes que todavía requieren atención:
+
+| Encuentro | Victorias | Bajas de héroes |
+|---|---:|---:|
+| Duelo de Sable | 70/178 (39.3%) | 399 |
+| Dragón de la Falla | 22/55 (40.0%) | 94 |
+| Troll de rescate de Dorian | 70/120 (58.3%) | 233 |
+| Gorrak II | 70/113 (61.9%) | 144 |
+| Destigio | 2028/3150 (64.4%) | 5228 |
+
+Sable, ahora con AGI 27 y 40% de crítico, obtuvo 70 victorias en 178 intentos; el bot registró 399 caídas durante esos duelos. El troll del rescate de Dorian, con DEF 19, ganó 70 de 120 intentos. El Dragón, con ATQ 30, ganó 22 de 55. Las victorias repetidas después de reintentos se cuentan; los intentos no son muestras independientes.
+
+La atribución de daño directo en los 3.150 combates de Destigio muestra que él sigue siendo el principal peligro: 3.082.978 de daño al grupo y 3.689 bajas atribuidas a golpes directos (978,7 de daño y 1,17 bajas por batalla). Entre los escoltas, el Coloso causó 362.794 de daño y 571 bajas; el Grifo, 359.350 y 555; el Sabueso, 229.963 y 293. El Buitre del Risco causó 709 de daño y ninguna baja; actuó solo 220 veces en la rotación aleatoria. La sustitución del troll por el buitre redujo notablemente su aporte ofensivo en esta simulación.
+
+Los cuervos de la historia bajaron a ATQ 4 y crítico 5%; el encuentro previo al refugio pasó de 72/83 a 78/83 victorias frente a la ronda anterior. Karmilla del patio ganó 78/78. Gorrak II ganó 70/113 y el Rey ganó 67/67. Cinco rutas se bloquearon con los cuervos previos y siete con el troll del puente; ocho no completaron requisitos previos.
+
+La formación de Destigio quedó en DEF 12 y DEF mágica 16. El Sable compañero no fue modificado. El Buitre conserva la fábrica normal del Buitre del Risco. Las bajas son caídas a 0 HP, incluidas las que se reaniman, y las bajas enemigas se atribuyen solo cuando un golpe directo produjo el KO; no se infieren causantes de estados periódicos.
+
+El bot mantuvo los puntos de Kael balanceados en FUE/VIT/DEF/SAB. Las armas locales de la Ciudadela se asumen compradas, como en la tanda previa; no se simula toda la economía de su compra.

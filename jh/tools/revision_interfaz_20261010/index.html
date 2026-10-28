@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Braviestale · Interfaz de combate</title>
+  <link rel="stylesheet" href="visor.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div><p class="marca">BRAVIESTALE <span> / REVISIÓN VISUAL</span></p><h1>Interfaz de combate</h1><p class="intro">Antes del don y los seis dones, uno por uno.</p></div>
+      <span class="estado">Vista previa</span>
+    </header>
+    <nav id="dones" aria-label="Elegir una interfaz"></nav>
+    <section class="vista" aria-labelledby="titulo">
+      <div class="barra-vista">
+        <div><p class="numero" id="numero">01 / 07</p><h2 id="titulo">Antes del don</h2><p id="detalle">Marco sencillo, sin adornos en los extremos.</p></div>
+        <div class="acciones"><a id="descarga" href="sin-don.png" download>Descargar vista</a><button id="ampliar" type="button">Ampliar ↗</button></div>
+      </div>
+      <button class="imagen-boton" id="abrir-imagen" aria-label="Ampliar la interfaz seleccionada"><img id="imagen" src="sin-don.png" alt="Interfaz de combate antes del don" width="1280" height="720"></button>
+      <div class="pie-vista"><span><i class="vida"></i> Vida <i class="magia"></i> Magia <span class="nota-barras">· Enemigos sin cifras ni HP/MP</span></span><div class="pasos"><button id="anterior" aria-label="Vista anterior">←</button><span id="nombre-corto">Sin don</span><button id="siguiente" aria-label="Vista siguiente">→</button></div></div>
+    </section>
+    <div class="extras"><button id="ver-todas" aria-expanded="false" aria-controls="galeria">Ver las siete juntas ↓</button><a href="referencia.jpeg" target="_blank" rel="noopener">Boceto de referencia ↗</a></div>
+    <section id="galeria" aria-label="Las siete propuestas" hidden></section>
+    <p class="cierre">Las vistas están renderizadas en Ren’Py. Esta propuesta queda preparada para tu revisión antes de aplicarla al combate de JH.</p>
+  </main>
+  <dialog id="zoom" aria-labelledby="zoom-titulo"><div class="zoom-barra"><span id="zoom-titulo">Antes del don</span><button id="cerrar" autofocus>Cerrar ×</button></div><img id="imagen-zoom" src="sin-don.png" alt="Vista ampliada"></dialog>
+  <script src="visor.js"></script>
+</body>
+</html>

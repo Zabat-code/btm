@@ -1,0 +1,32 @@
+{
+  "estado": "PROPUESTA_DOCUMENTADA_NO_IMPLEMENTADA",
+  "archivos_game_comprobados": 209,
+  "archivos_game_modificados_durante_el_encargo": [],
+  "archivos_game_nuevos": [],
+  "guion_sin_cambios": true,
+  "brave": "Dos intentos fallidos por request-header policy; fuentes consultadas con herramienta web alternativa.",
+  "contenido": [
+    "PROPUESTA.txt",
+    "RESUMEN_Y_DECISIONES.txt",
+    "FUENTES.txt"
+  ],
+  "revisiones": [
+    "Canon, dirección del usuario y propuestas separados.",
+    "Banda preexistente; número de miembros no fijado.",
+    "Dos misiones, posiciones, consecuencias y base definidos como alternativas.",
+    "No vínculos nuevos con Ren, Destigio o secta.",
+    "Gobierno de Ciudadela confirmado: asamblea de sabios del monasterio, con rey continental en Extenia. Reglas específicas y cronología de la nueva historia pendientes.",
+    "Cifras de paga/XP identificadas como propuestas sin balance jugable."
+  ],
+  "pruebas_motor": "No procede: no se modificó ni implementó guion.",
+  "alcance_integridad": "Código .rpy/.py y datos .json, excluidos saves/cache. navigation.json de partidas no es guion y no fue modificado por este encargo.",
+  "aclaracion_politica": {
+    "fuente": "Aclaraciones explícitas del autor, con corrección por islas de Wren/Sable",
+    "archivo_canon": "SISTEMAS_POLITICOS.txt",
+    "propuesta_ladrones_actualizada": true,
+    "guion_modificado": [],
+    "archivos_jugables_comprobados": 210,
+    "sin_implementacion": true,
+    "resto_documentacion_previa": "Conservada; solo carpeta nueva de política y actualización de la propuesta de ladrones."
+  }
+}

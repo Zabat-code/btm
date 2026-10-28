@@ -1,0 +1,19 @@
+{
+  "resultado": "PASS",
+  "catalogos": {
+    "mira": 53,
+    "dorian": 37,
+    "theron": 31,
+    "wren": 34,
+    "elyra": 24,
+    "sable": 28
+  },
+  "restauracion_estado_azar_pagina": true,
+  "analizar_coste_pm": 2,
+  "casos": [
+    "normal",
+    "conocido",
+    "jefe"
+  ],
+  "equipar_companero": true
+}

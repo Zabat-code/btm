@@ -1,0 +1,10 @@
+{
+  "estado": "SOLO_DOCUMENTACION",
+  "archivos_jugables_comprobados": 211,
+  "modificados": [],
+  "fuentes_estados": [
+    "game/14_estados.rpy",
+    "game/70_repertorio_combate.rpy"
+  ],
+  "balance": "No implementado ni probado; igualdad de stats conservada como requisito autoral"
+}

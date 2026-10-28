@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-10-13",
+  "escenario": "Recorrido integral nivel 3, 6 Dones, tres mochilas 0/5/10 pociones con cinco semillas; 15 parejas en Ciudadela y asaltos a Destigio con 0/10/30 objetos.",
+  "cambios": {
+    "escolta_destigio": "Reemplaza al Troll de las Rocas por Buitre del Risco del norte; conserva los seis escoltas y las estadísticas normales de su fábrica norteña.",
+    "troll_dorian": "Defensa física -5, solo fábrica exclusiva del rescate.",
+    "dragon_falla": "Ataque -5, solo dragon_falla.",
+    "destigio": "Defensa física -6 y mágica -4.",
+    "cuervos_karmilla": "Cuervo del Bosque: ataque -2 y probabilidad de crítico -20 puntos porcentuales (0.25 a 0.05) en sus usos generales.",
+    "sable_duelo": "Rival del duelo de reclutamiento: +4 agilidad (23 a 27), 40% críticos. No modifica al compañero Sable.",
+    "karmilla": "Karmilla y Karmilla Arpía: ataque -2."
+  },
+  "telemetria_nueva": [
+    "acciones por especie/variante enemiga",
+    "daño directo causado al grupo",
+    "bajas de héroes causadas por golpe directo enemigo",
+    "daño recibido por enemigo",
+    "apariciones en formación"
+  ],
+  "limite_atribucion": "No atribuye como baja enemiga un KO de estado periódico sin atacante directo."
+}

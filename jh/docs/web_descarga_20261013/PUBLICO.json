@@ -1,0 +1,13 @@
+{
+  "estado": "PASS",
+  "arranque": true,
+  "recarga_sin_redescargar_partes": true,
+  "peticiones_partes_iniciales": 0,
+  "errores_js": [],
+  "caches": [
+    "braviestale-016",
+    "braviestale-download-70693f7aa97839a393a86719b71409f074cf08d6d6fc9b2bcd78529e19d65e14",
+    "braviestale-016-transport2"
+  ],
+  "partes_guardadas_verificadas": 26
+}

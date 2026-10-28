@@ -1,0 +1,322 @@
+[
+  {
+    "id": "sable_base",
+    "destination": "game/images/sprites/combate/sable-base-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "SABLE__Sable",
+    "source": "docs/arte/canon_personajes/SABLE__Sable.md",
+    "description": "24-year-old adult woman, long auburn ponytail, charcoal clothes, worn iron plate shoulders and chainmail, armored gloves and boots. Physical duelist, no magical Don.",
+    "weapon_design": "plain steel longsword with simple leather grip and straight undecorated guard",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/sable1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of SABLE. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: 24-year-old adult woman, long auburn ponytail, charcoal clothes, worn iron plate shoulders and chainmail, armored gloves and boots. Physical duelist, no magical Don. Weapon: plain steel longsword with simple leather grip and straight undecorated guard. Pose: balanced ready combat stance, weapon held at waist, eyes and nose pointing SCREEN LEFT. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-33a1bb48-769a-4aaa-b3a3-34cb99bb4ee2.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "sable_ataque",
+    "destination": "game/images/sprites/combate/sable-ataque-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "SABLE__Sable",
+    "source": "docs/arte/canon_personajes/SABLE__Sable.md",
+    "description": "24-year-old adult woman, long auburn ponytail, charcoal clothes, worn iron plate shoulders and chainmail, armored gloves and boots. Physical duelist, no magical Don.",
+    "weapon_design": "plain steel longsword with simple leather grip and straight undecorated guard",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/sable1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of SABLE. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: 24-year-old adult woman, long auburn ponytail, charcoal clothes, worn iron plate shoulders and chainmail, armored gloves and boots. Physical duelist, no magical Don. Weapon: plain steel longsword with simple leather grip and straight undecorated guard. Pose: a decisive sword swing toward SCREEN LEFT, sword angled down left, torso turned left. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-5f02ec58-d87c-4c5b-a199-aaaa10fda276.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "sable_defensa",
+    "destination": "game/images/sprites/combate/sable-defensa-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "SABLE__Sable",
+    "source": "docs/arte/canon_personajes/SABLE__Sable.md",
+    "description": "24-year-old adult woman, long auburn ponytail, charcoal clothes, worn iron plate shoulders and chainmail, armored gloves and boots. Physical duelist, no magical Don.",
+    "weapon_design": "plain steel longsword with simple leather grip and straight undecorated guard",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/sable1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of SABLE. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: 24-year-old adult woman, long auburn ponytail, charcoal clothes, worn iron plate shoulders and chainmail, armored gloves and boots. Physical duelist, no magical Don. Weapon: plain steel longsword with simple leather grip and straight undecorated guard. Pose: braced parry facing SCREEN LEFT, weapon held diagonally in front of upper body. No shield. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-f0c0b2be-754e-4196-bfa5-118663618dee.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "sable_dano",
+    "destination": "game/images/sprites/combate/sable-dano-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "SABLE__Sable",
+    "source": "docs/arte/canon_personajes/SABLE__Sable.md",
+    "description": "24-year-old adult woman, long auburn ponytail, charcoal clothes, worn iron plate shoulders and chainmail, armored gloves and boots. Physical duelist, no magical Don.",
+    "weapon_design": "plain steel longsword with simple leather grip and straight undecorated guard",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/sable1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of SABLE. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: 24-year-old adult woman, long auburn ponytail, charcoal clothes, worn iron plate shoulders and chainmail, armored gloves and boots. Physical duelist, no magical Don. Weapon: plain steel longsword with simple leather grip and straight undecorated guard. Pose: hurt recoil from an unseen blow arriving from SCREEN LEFT, pained expression, knees bent, weapon lowered but still held, eyes and nose SCREEN LEFT. No wounds or blood. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-77b902a1-105b-4d52-b05a-40c42447114c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "wren_base",
+    "destination": "game/images/sprites/combate/wren-base-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "WREN__Wren",
+    "source": "docs/arte/canon_personajes/WREN__Wren.md",
+    "description": "20-year-old adult woman, petite adult proportions (150cm), copper-brown braid, blue and ivory layered coat and tunic, dark trousers, brown boots, healer backpack and rolled blanket. Tired professional healer.",
+    "weapon_design": "small plain steel dagger with brown leather grip, no symbols",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/wren1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of WREN. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: 20-year-old adult woman, petite adult proportions (150cm), copper-brown braid, blue and ivory layered coat and tunic, dark trousers, brown boots, healer backpack and rolled blanket. Tired professional healer. Weapon: small plain steel dagger with brown leather grip, no symbols. Pose: balanced ready combat stance, weapon held at waist, eyes and nose pointing SCREEN LEFT. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-ccea564e-5e4b-4ef1-af7d-a6c4365d97c2.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "wren_ataque",
+    "destination": "game/images/sprites/combate/wren-ataque-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "WREN__Wren",
+    "source": "docs/arte/canon_personajes/WREN__Wren.md",
+    "description": "20-year-old adult woman, petite adult proportions (150cm), copper-brown braid, blue and ivory layered coat and tunic, dark trousers, brown boots, healer backpack and rolled blanket. Tired professional healer.",
+    "weapon_design": "small plain steel dagger with brown leather grip, no symbols",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/wren1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of WREN. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: 20-year-old adult woman, petite adult proportions (150cm), copper-brown braid, blue and ivory layered coat and tunic, dark trousers, brown boots, healer backpack and rolled blanket. Tired professional healer. Weapon: small plain steel dagger with brown leather grip, no symbols. Pose: controlled dagger thrust toward SCREEN LEFT, blade pointed left, other arm balanced behind. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-10c299c1-c539-4f8e-833f-c73119dad846.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "wren_defensa",
+    "destination": "game/images/sprites/combate/wren-defensa-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "WREN__Wren",
+    "source": "docs/arte/canon_personajes/WREN__Wren.md",
+    "description": "20-year-old adult woman, petite adult proportions (150cm), copper-brown braid, blue and ivory layered coat and tunic, dark trousers, brown boots, healer backpack and rolled blanket. Tired professional healer.",
+    "weapon_design": "small plain steel dagger with brown leather grip, no symbols",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/wren1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of WREN. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: 20-year-old adult woman, petite adult proportions (150cm), copper-brown braid, blue and ivory layered coat and tunic, dark trousers, brown boots, healer backpack and rolled blanket. Tired professional healer. Weapon: small plain steel dagger with brown leather grip, no symbols. Pose: braced parry facing SCREEN LEFT, weapon held diagonally in front of upper body. No shield. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-5c5c289d-9955-4122-a755-3967662485ec.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "wren_dano",
+    "destination": "game/images/sprites/combate/wren-dano-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "WREN__Wren",
+    "source": "docs/arte/canon_personajes/WREN__Wren.md",
+    "description": "20-year-old adult woman, petite adult proportions (150cm), copper-brown braid, blue and ivory layered coat and tunic, dark trousers, brown boots, healer backpack and rolled blanket. Tired professional healer.",
+    "weapon_design": "small plain steel dagger with brown leather grip, no symbols",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/wren1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of WREN. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: 20-year-old adult woman, petite adult proportions (150cm), copper-brown braid, blue and ivory layered coat and tunic, dark trousers, brown boots, healer backpack and rolled blanket. Tired professional healer. Weapon: small plain steel dagger with brown leather grip, no symbols. Pose: hurt recoil from an unseen blow arriving from SCREEN LEFT, pained expression, knees bent, weapon lowered but still held, eyes and nose SCREEN LEFT. No wounds or blood. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-78aea2aa-f1d3-44fe-a045-1e2759b0fbff.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "elyra_base",
+    "destination": "game/images/sprites/combate/elyra-base-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "ELYRA__Elyra",
+    "source": "docs/arte/canon_personajes/ELYRA__Elyra.md",
+    "description": "Young-adult-looking mature half-elf woman, long blonde hair, pointed ears, pale blue and ivory layered dress, brown leather bags, gloves, forearm protection and boots. Agile archer.",
+    "weapon_design": "simple graceful unadorned wooden longbow and one arrow",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/elyra1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of ELYRA. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: Young-adult-looking mature half-elf woman, long blonde hair, pointed ears, pale blue and ivory layered dress, brown leather bags, gloves, forearm protection and boots. Agile archer. Weapon: simple graceful unadorned wooden longbow and one arrow. Pose: balanced ready combat stance, weapon held at waist, eyes and nose pointing SCREEN LEFT. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-6b882b2e-f39b-47e8-9000-c32fe9537a1f.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "elyra_ataque",
+    "destination": "game/images/sprites/combate/elyra-ataque-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "ELYRA__Elyra",
+    "source": "docs/arte/canon_personajes/ELYRA__Elyra.md",
+    "description": "Young-adult-looking mature half-elf woman, long blonde hair, pointed ears, pale blue and ivory layered dress, brown leather bags, gloves, forearm protection and boots. Agile archer.",
+    "weapon_design": "simple graceful unadorned wooden longbow and one arrow",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/elyra1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of ELYRA. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: Young-adult-looking mature half-elf woman, long blonde hair, pointed ears, pale blue and ivory layered dress, brown leather bags, gloves, forearm protection and boots. Agile archer. Weapon: simple graceful unadorned wooden longbow and one arrow. Pose: shooting one arrow toward SCREEN LEFT, left hand holding bow forward and right hand releasing bowstring near cheek. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-fabe70d0-75ce-4364-9109-00cab0d61acc.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "elyra_defensa",
+    "destination": "game/images/sprites/combate/elyra-defensa-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "ELYRA__Elyra",
+    "source": "docs/arte/canon_personajes/ELYRA__Elyra.md",
+    "description": "Young-adult-looking mature half-elf woman, long blonde hair, pointed ears, pale blue and ivory layered dress, brown leather bags, gloves, forearm protection and boots. Agile archer.",
+    "weapon_design": "simple graceful unadorned wooden longbow and one arrow",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/elyra1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of ELYRA. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: Young-adult-looking mature half-elf woman, long blonde hair, pointed ears, pale blue and ivory layered dress, brown leather bags, gloves, forearm protection and boots. Agile archer. Weapon: simple graceful unadorned wooden longbow and one arrow. Pose: evasive step back with bow lowered and free arm guarding chest, eyes SCREEN LEFT. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-73c0c7a0-7e95-4e31-8479-6468e8280297.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "elyra_dano",
+    "destination": "game/images/sprites/combate/elyra-dano-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "ELYRA__Elyra",
+    "source": "docs/arte/canon_personajes/ELYRA__Elyra.md",
+    "description": "Young-adult-looking mature half-elf woman, long blonde hair, pointed ears, pale blue and ivory layered dress, brown leather bags, gloves, forearm protection and boots. Agile archer.",
+    "weapon_design": "simple graceful unadorned wooden longbow and one arrow",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/elyra1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of ELYRA. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: Young-adult-looking mature half-elf woman, long blonde hair, pointed ears, pale blue and ivory layered dress, brown leather bags, gloves, forearm protection and boots. Agile archer. Weapon: simple graceful unadorned wooden longbow and one arrow. Pose: hurt recoil from an unseen blow arriving from SCREEN LEFT, pained expression, knees bent, weapon lowered but still held, eyes and nose SCREEN LEFT. No wounds or blood. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-e4241574-149a-484e-9c7f-62d9cd7506d7.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "theron_base",
+    "destination": "game/images/sprites/combate/theron-base-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "THERON__Theron",
+    "source": "docs/arte/canon_personajes/THERON__Theron.md",
+    "description": "21-year-old adult man, ash-brown short hair, ivory long scholar coat with dark hood, brown leather straps and bags, black trousers, gloves and boots. Precise scholarly swordsman.",
+    "weapon_design": "plain steel longsword with simple brown grip, no symbols",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/theron1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of THERON. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: 21-year-old adult man, ash-brown short hair, ivory long scholar coat with dark hood, brown leather straps and bags, black trousers, gloves and boots. Precise scholarly swordsman. Weapon: plain steel longsword with simple brown grip, no symbols. Pose: balanced ready combat stance, weapon held at waist, eyes and nose pointing SCREEN LEFT. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-5671856c-3921-4a7d-bc6d-77fa9ac790fb.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "theron_ataque",
+    "destination": "game/images/sprites/combate/theron-ataque-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "THERON__Theron",
+    "source": "docs/arte/canon_personajes/THERON__Theron.md",
+    "description": "21-year-old adult man, ash-brown short hair, ivory long scholar coat with dark hood, brown leather straps and bags, black trousers, gloves and boots. Precise scholarly swordsman.",
+    "weapon_design": "plain steel longsword with simple brown grip, no symbols",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/theron1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of THERON. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: 21-year-old adult man, ash-brown short hair, ivory long scholar coat with dark hood, brown leather straps and bags, black trousers, gloves and boots. Precise scholarly swordsman. Weapon: plain steel longsword with simple brown grip, no symbols. Pose: a decisive sword swing toward SCREEN LEFT, sword angled down left, torso turned left. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-512b0810-b81a-4ee4-9f4e-bfca3f4b1426.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "theron_defensa",
+    "destination": "game/images/sprites/combate/theron-defensa-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "THERON__Theron",
+    "source": "docs/arte/canon_personajes/THERON__Theron.md",
+    "description": "21-year-old adult man, ash-brown short hair, ivory long scholar coat with dark hood, brown leather straps and bags, black trousers, gloves and boots. Precise scholarly swordsman.",
+    "weapon_design": "plain steel longsword with simple brown grip, no symbols",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/theron1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of THERON. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: 21-year-old adult man, ash-brown short hair, ivory long scholar coat with dark hood, brown leather straps and bags, black trousers, gloves and boots. Precise scholarly swordsman. Weapon: plain steel longsword with simple brown grip, no symbols. Pose: braced parry facing SCREEN LEFT, weapon held diagonally in front of upper body. No shield. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-47085a31-345c-4e3d-870d-5236cdcdcb4e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": "theron_dano",
+    "destination": "game/images/sprites/combate/theron-dano-v1.png",
+    "category": "variante de personaje para batalla",
+    "region": "THERON__Theron",
+    "source": "docs/arte/canon_personajes/THERON__Theron.md",
+    "description": "21-year-old adult man, ash-brown short hair, ivory long scholar coat with dark hood, brown leather straps and bags, black trousers, gloves and boots. Precise scholarly swordsman.",
+    "weapon_design": "plain steel longsword with simple brown grip, no symbols",
+    "logos": "No corresponde nuevo emblema: aventureros particulares sin uniforme institucional; identidad regional consultada; conservar los adornos personales del diseño específico aprobado, sin introducir identidad nacional.",
+    "references": [
+      "game/images/sprites/theron1.png",
+      "game/images/sprites/mira_capas/base.png",
+      "game/images/sprites/prota1.png",
+      "game/images/design_refs/approved/grupo_01_principales_aprobado.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE game-ready FULL BODY battle sprite of THERON. Image 1 is EXACT character identity/outfit reference. Images 2 and 3 are approved painterly anime finish; image 4 confirms original character design ONLY (do not copy its text or other characters). Preserve the exact face, hair, clothes, decorative trims and asymmetric accessories of image 1. Character: 21-year-old adult man, ash-brown short hair, ivory long scholar coat with dark hood, brown leather straps and bags, black trousers, gloves and boots. Precise scholarly swordsman. Weapon: plain steel longsword with simple brown grip, no symbols. Pose: hurt recoil from an unseen blow arriving from SCREEN LEFT, pained expression, knees bent, weapon lowered but still held, eyes and nose SCREEN LEFT. No wounds or blood. Allies always face LEFT: NOSE, EYES and chest toward the LEFT edge. Do not mirror asymmetric pouches, braid, ornaments or coat. Soft hand-painted anime shading and texture exactly matching Mira/Kael; original dark fantasy design, no copied franchise characters. True alpha transparent background, no vignette or glow or floor. Entire weapon, hair, clothing and BOTH boots inside canvas, character occupies no more than 85% of frame, 5% clear transparent margins on every edge, vertical 1024x1536. No text, logos, heraldry, new emblems, shields, extra weapons, blood, VFX or watermark.",
+    "state": "generado, seleccionado, integrado y probado en RenPy",
+    "output_hint": "Generated images are saved to /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce as /home/gerardo/.codex/generated_images/01a105c0-ffb1-7e03-b15e-8f205bece8ce/exec-ccb308f3-353a-4f5d-8611-25c7e78ccee8.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generator": "built-in image_gen"
+  }
+]

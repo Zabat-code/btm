@@ -1,0 +1,991 @@
+{
+  "estado": {
+    "completo": true,
+    "asaltos": 3915,
+    "piloto": false
+  },
+  "rutas": {
+    "centrado_misiones": {
+      "muestras": 30,
+      "completan_requisitos": 29,
+      "bloqueos": {
+        "sable": 1
+      },
+      "bloqueos_detalle": [
+        {
+          "don": "agua",
+          "semilla": 1,
+          "dia": 27,
+          "nivel": 14,
+          "razon": "sable"
+        }
+      ],
+      "niveles": {
+        "14": 16,
+        "15": 10,
+        "16": 1,
+        "13": 2
+      },
+      "encuentros_mediana": 55,
+      "oro_mediana": 76
+    },
+    "exploracion_moderada": {
+      "muestras": 30,
+      "completan_requisitos": 29,
+      "bloqueos": {
+        "sable": 1
+      },
+      "bloqueos_detalle": [
+        {
+          "don": "agua",
+          "semilla": 1,
+          "dia": 27,
+          "nivel": 14,
+          "razon": "sable"
+        }
+      ],
+      "niveles": {
+        "18": 13,
+        "16": 3,
+        "17": 7,
+        "19": 6
+      },
+      "encuentros_mediana": 73,
+      "oro_mediana": 91
+    },
+    "exploracion_frecuente": {
+      "muestras": 30,
+      "completan_requisitos": 29,
+      "bloqueos": {
+        "sable": 1
+      },
+      "bloqueos_detalle": [
+        {
+          "don": "agua",
+          "semilla": 1,
+          "dia": 27,
+          "nivel": 14,
+          "razon": "sable"
+        }
+      ],
+      "niveles": {
+        "24": 10,
+        "18": 1,
+        "21": 2,
+        "23": 7,
+        "25": 5,
+        "19": 1,
+        "22": 3
+      },
+      "encuentros_mediana": 115,
+      "oro_mediana": 435
+    }
+  },
+  "perfiles": {
+    "0": {
+      "casos": 1305,
+      "completan_asalto": 1305,
+      "tasa_asalto": 1.0,
+      "tasa_destigio_aislado": 1.0,
+      "no_financiables": 0,
+      "fallo_previo_destigio": {},
+      "pareja_incompleta": 0
+    },
+    "10": {
+      "casos": 1305,
+      "completan_asalto": 1305,
+      "tasa_asalto": 1.0,
+      "tasa_destigio_aislado": 1.0,
+      "no_financiables": 510,
+      "fallo_previo_destigio": {},
+      "pareja_incompleta": 0
+    },
+    "30": {
+      "casos": 1305,
+      "completan_asalto": 1305,
+      "tasa_asalto": 1.0,
+      "tasa_destigio_aislado": 1.0,
+      "no_financiables": 1305,
+      "fallo_previo_destigio": {},
+      "pareja_incompleta": 0
+    }
+  },
+  "parejas": {
+    "mira+dorian": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 17,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9082969432314411,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 17,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9082969432314411,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 17,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9082969432314411,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "mira+theron": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 11,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9234449760765551,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 11,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9234449760765551,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 11,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9234449760765551,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "mira+wren": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 11,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9303534303534303,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 11,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9303534303534303,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 11,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9303534303534303,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "mira+elyra": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 11,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9311708860759493,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 11,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9311708860759493,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 11,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9311708860759493,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "mira+sable": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 12,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9122171945701357,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 12,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9122171945701357,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 12,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9122171945701357,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "dorian+theron": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 15,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9215686274509803,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 15,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9223529411764706,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 15,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9223529411764706,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "dorian+wren": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 19,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9045871559633027,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 19,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9045871559633027,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 19,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9045871559633027,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "dorian+elyra": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 12,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9418777943368107,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 13,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9418777943368107,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 13,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9418777943368107,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "dorian+sable": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 24,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8532574320050601,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 25,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8535309503051438,
+          "consumidos_mediana": 1
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 25,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8535309503051438,
+          "consumidos_mediana": 1
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "theron+wren": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 13,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9306020066889632,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 13,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9306020066889632,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 13,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9306020066889632,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "theron+elyra": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 13,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9317995069843878,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 13,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9317995069843878,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 13,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9317995069843878,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "theron+sable": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 16,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8922509225092251,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 16,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8996889580093312,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 16,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8996889580093312,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "wren+elyra": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 12,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9365530303030303,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 12,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9365530303030303,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 12,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9365530303030303,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "wren+sable": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 24,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8302055406613047,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 24,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8302055406613047,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 24,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8302055406613047,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    },
+    "elyra+sable": {
+      "grado": "E1 Muy fácil",
+      "por_preparacion": {
+        "0": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 12,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9304589707927677,
+          "consumidos_mediana": 0
+        },
+        "10": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 12,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9304589707927677,
+          "consumidos_mediana": 0
+        },
+        "30": {
+          "muestras": 87,
+          "victorias": 87,
+          "tasa": 1.0,
+          "acciones_mediana": 12,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.9304589707927677,
+          "consumidos_mediana": 0
+        }
+      },
+      "victorias_asalto": {
+        "0": 1.0,
+        "10": 1.0,
+        "30": 1.0
+      }
+    }
+  },
+  "jefes_en_recorrido": {
+    "Guardián del códice": {
+      "muestras": 90,
+      "victorias": 90,
+      "tasa": 1.0,
+      "acciones_mediana": 6.0,
+      "peleas_con_caidos": 0,
+      "vida_final_mediana": 0.9662288930581614,
+      "consumidos_mediana": 0.0,
+      "nivel_mediana": 8.0,
+      "nivel_rango": [
+        8,
+        9
+      ]
+    },
+    "Troll rescate Dorian": {
+      "muestras": 90,
+      "victorias": 90,
+      "tasa": 1.0,
+      "acciones_mediana": 102.5,
+      "peleas_con_caidos": 3,
+      "vida_final_mediana": 0.7101096224116931,
+      "consumidos_mediana": 3.0,
+      "nivel_mediana": 13.0,
+      "nivel_rango": [
+        10,
+        15
+      ]
+    },
+    "Gorrak 1": {
+      "muestras": 90,
+      "victorias": 90,
+      "tasa": 1.0,
+      "acciones_mediana": 22.0,
+      "peleas_con_caidos": 0,
+      "vida_final_mediana": 0.8599269183922047,
+      "consumidos_mediana": 0.0,
+      "nivel_mediana": 13.0,
+      "nivel_rango": [
+        10,
+        15
+      ]
+    },
+    "Gorrak 2": {
+      "muestras": 90,
+      "victorias": 90,
+      "tasa": 1.0,
+      "acciones_mediana": 36.5,
+      "peleas_con_caidos": 0,
+      "vida_final_mediana": 0.7616997677899018,
+      "consumidos_mediana": 2.0,
+      "nivel_mediana": 13.0,
+      "nivel_rango": [
+        11,
+        15
+      ]
+    },
+    "Duelo recluta Sable": {
+      "muestras": 237,
+      "victorias": 87,
+      "tasa": 0.3670886075949367,
+      "acciones_mediana": 161,
+      "peleas_con_caidos": 177,
+      "vida_final_mediana": 0.5667789001122334,
+      "consumidos_mediana": 6,
+      "nivel_mediana": 14,
+      "nivel_rango": [
+        11,
+        16
+      ]
+    }
+  },
+  "por_don": {
+    "fuego": {
+      "0": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 17,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8249801113762928,
+          "consumidos_mediana": 0
+        }
+      },
+      "10": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 17,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8678733031674208,
+          "consumidos_mediana": 0
+        }
+      },
+      "30": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 17,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8463180362860192,
+          "consumidos_mediana": 1
+        }
+      }
+    },
+    "agua": {
+      "0": {
+        "casos": 180,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 180,
+          "victorias": 180,
+          "tasa": 1.0,
+          "acciones_mediana": 16.0,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8570756618734041,
+          "consumidos_mediana": 0.0
+        }
+      },
+      "10": {
+        "casos": 180,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 180,
+          "victorias": 180,
+          "tasa": 1.0,
+          "acciones_mediana": 16.0,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8926728586171311,
+          "consumidos_mediana": 0.0
+        }
+      },
+      "30": {
+        "casos": 180,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 180,
+          "victorias": 180,
+          "tasa": 1.0,
+          "acciones_mediana": 16.0,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8926728586171311,
+          "consumidos_mediana": 1.0
+        }
+      }
+    },
+    "tierra": {
+      "0": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 17,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8441461595824012,
+          "consumidos_mediana": 0
+        }
+      },
+      "10": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 16,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8781725888324873,
+          "consumidos_mediana": 0
+        }
+      },
+      "30": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 16,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8708065667380442,
+          "consumidos_mediana": 1
+        }
+      }
+    },
+    "aire": {
+      "0": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 17,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8531365313653136,
+          "consumidos_mediana": 0
+        }
+      },
+      "10": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 17,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8892782060266293,
+          "consumidos_mediana": 0
+        }
+      },
+      "30": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 18,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.885685884691849,
+          "consumidos_mediana": 2
+        }
+      }
+    },
+    "luz": {
+      "0": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 17,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.85623869801085,
+          "consumidos_mediana": 0
+        }
+      },
+      "10": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 16,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8867805186590766,
+          "consumidos_mediana": 0
+        }
+      },
+      "30": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 16,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8788598574821853,
+          "consumidos_mediana": 1
+        }
+      }
+    },
+    "sombra": {
+      "0": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 16,
+          "peleas_con_caidos": 2,
+          "vida_final_mediana": 0.8502673796791443,
+          "consumidos_mediana": 0
+        }
+      },
+      "10": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 15,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8787696019300362,
+          "consumidos_mediana": 0
+        }
+      },
+      "30": {
+        "casos": 225,
+        "tasa_asalto": 1.0,
+        "destigio": {
+          "muestras": 225,
+          "victorias": 225,
+          "tasa": 1.0,
+          "acciones_mediana": 15,
+          "peleas_con_caidos": 0,
+          "vida_final_mediana": 0.8766163793103449,
+          "consumidos_mediana": 1
+        }
+      }
+    }
+  },
+  "advertencias": []
+}

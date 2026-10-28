@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bg_cueva_eco",
+    "description": "Cueva del Eco: cámara natural amplia de roca gris cálida y tierra ocre apagada. Entrada lateral con luz diurna azul gris suave; interior gradualmente más oscuro, sin azul saturado. Algunas estalactitas discretas, piedra irregular, pequeño rastro húmedo; sin cristales gigantes, lago profundo, vigas ni lámparas. Suelo amplio despejado para un combate con troll y varios sprites. Apertura rocosa al fondo hacia galerías naturales.",
+    "category": "fondo",
+    "region": "Subsuelo de Ciudadela",
+    "logos": "Sin símbolos, emblemas ni banderas",
+    "references": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_mina_tunel_2-v1.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_combate_cueva.png"
+    ],
+    "destination": "game/images/bg/bg_cueva_eco-v1.png",
+    "technical": "Horizontal 16:9, opaco, juego 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual para Braviestale, acabado acuarela/anime aprobado. Referencia 1: maestro pictórico, pinceladas orgánicas, textura y formas simplificadas legibles; no copiar ciudad, flores ni emblemas. Referencia 2: destino visual de los túneles de mina, usar su geología gris cálida/ocre y pincel, pero reducir las intervenciones humanas según la etapa descrita. Referencia 3: cueva antigua, conservar solo la idea de cámara amplia apta para batalla; renovar su acabado y atmósfera. Cueva del Eco: cámara natural amplia de roca gris cálida y tierra ocre apagada. Entrada lateral con luz diurna azul gris suave; interior gradualmente más oscuro, sin azul saturado. Algunas estalactitas discretas, piedra irregular, pequeño rastro húmedo; sin cristales gigantes, lago profundo, vigas ni lámparas. Suelo amplio despejado para un combate con troll y varios sprites. Apertura rocosa al fondo hacia galerías naturales. Encuadre horizontal 16:9 1536x864, cámara a altura de personajes, primer plano ancho vacío, tercio inferior despejado para diálogo. Sin personajes, enemigos, letras, interfaz, logos, símbolos, banderas, marcas de agua. No fotografía ni render 3D. Evitar micrograno digital, oscuridad ilegible y cristales mágicos saturados.",
+    "status": "Maestro aprobado, túnel final y composición antigua revisados; referencia nueva de cueva se revisará antes de las etapas siguientes"
+  },
+  {
+    "id": "bg_subsuelo_natural",
+    "description": "Galería natural inicial: corredor ancho irregular de roca gris cálida y tierra ocre apagada, la misma geología que la Cueva del Eco. Residuos tenues de luz diurna azul gris al fondo, penumbra legible con sombras grises. Suelo suavemente desgastado, pequeñas piedras apartadas por el paso de personas. Sin paredes talladas, vigas, luces artificiales ni herramientas. No cristales gigantes ni lago.",
+    "category": "fondo",
+    "region": "Subsuelo de Ciudadela",
+    "logos": "Sin símbolos, emblemas ni banderas",
+    "references": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_mina_tunel_2-v1.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_cueva_eco-v1.png"
+    ],
+    "destination": "game/images/bg/bg_subsuelo_natural-v1.png",
+    "technical": "Horizontal 16:9, opaco, juego 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual para Braviestale, acabado acuarela/anime aprobado. Referencia 1: maestro pictórico, pinceladas orgánicas, textura y formas simplificadas legibles; no copiar ciudad, flores ni emblemas. Referencia 2: destino visual de los túneles de mina, usar su geología gris cálida/ocre y pincel, pero reducir las intervenciones humanas según la etapa descrita. Referencia 3: Cueva del Eco renovada, conservar roca, color y continuidad del ambiente. Galería natural inicial: corredor ancho irregular de roca gris cálida y tierra ocre apagada, la misma geología que la Cueva del Eco. Residuos tenues de luz diurna azul gris al fondo, penumbra legible con sombras grises. Suelo suavemente desgastado, pequeñas piedras apartadas por el paso de personas. Sin paredes talladas, vigas, luces artificiales ni herramientas. No cristales gigantes ni lago. Encuadre horizontal 16:9 1536x864, cámara a altura de personajes, primer plano ancho vacío, tercio inferior despejado para diálogo. Sin personajes, enemigos, letras, interfaz, logos, símbolos, banderas, marcas de agua. No fotografía ni render 3D. Evitar micrograno digital, oscuridad ilegible y cristales mágicos saturados.",
+    "status": "Maestro aprobado, túnel final y composición antigua revisados; referencia nueva de cueva se revisará antes de las etapas siguientes"
+  },
+  {
+    "id": "bg_subsuelo_excavado",
+    "description": "Galería de transición excavada a mano: misma roca gris cálida y tierra ocre, paredes todavía mayormente naturales con pequeñas marcas de pico a los costados y suelo algo nivelado. Una sola lámpara de aceite cálida pequeña en un nicho lejano, dejando el primer plano con luz neutra gris. Sin estructura de vigas completa ni marcos repetidos. Corredor ancho irregular transitable, pocos escombros apartados junto a paredes.",
+    "category": "fondo",
+    "region": "Subsuelo de Ciudadela",
+    "logos": "Sin símbolos, emblemas ni banderas",
+    "references": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_mina_tunel_2-v1.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_cueva_eco-v1.png"
+    ],
+    "destination": "game/images/bg/bg_subsuelo_excavado-v1.png",
+    "technical": "Horizontal 16:9, opaco, juego 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual para Braviestale, acabado acuarela/anime aprobado. Referencia 1: maestro pictórico, pinceladas orgánicas, textura y formas simplificadas legibles; no copiar ciudad, flores ni emblemas. Referencia 2: destino visual de los túneles de mina, usar su geología gris cálida/ocre y pincel, pero reducir las intervenciones humanas según la etapa descrita. Referencia 3: Cueva del Eco renovada, conservar roca, color y continuidad del ambiente. Galería de transición excavada a mano: misma roca gris cálida y tierra ocre, paredes todavía mayormente naturales con pequeñas marcas de pico a los costados y suelo algo nivelado. Una sola lámpara de aceite cálida pequeña en un nicho lejano, dejando el primer plano con luz neutra gris. Sin estructura de vigas completa ni marcos repetidos. Corredor ancho irregular transitable, pocos escombros apartados junto a paredes. Encuadre horizontal 16:9 1536x864, cámara a altura de personajes, primer plano ancho vacío, tercio inferior despejado para diálogo. Sin personajes, enemigos, letras, interfaz, logos, símbolos, banderas, marcas de agua. No fotografía ni render 3D. Evitar micrograno digital, oscuridad ilegible y cristales mágicos saturados.",
+    "status": "Maestro aprobado, túnel final y composición antigua revisados; referencia nueva de cueva se revisará antes de las etapas siguientes"
+  },
+  {
+    "id": "bg_subsuelo_reforzado",
+    "description": "Galería de transición con primeros refuerzos humanos: roca gris cálida y tierra ocre, todavía naturales e irregulares pero con marcas de pico, suelo nivelado. Un solo marco de madera rústico colocado más al fondo, un puntal lateral, dos lámparas pequeñas de aceite de luz cálida. Sin sucesión regular de vigas dominante. Primer plano amplio de roca natural, profundidad que conduce a la mina tratada por mineros.",
+    "category": "fondo",
+    "region": "Subsuelo de Ciudadela",
+    "logos": "Sin símbolos, emblemas ni banderas",
+    "references": [
+      "/home/gerardo/Desktop/btm/jh/docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_mina_tunel_2-v1.png",
+      "/home/gerardo/Desktop/btm/jh/game/images/bg/bg_cueva_eco-v1.png"
+    ],
+    "destination": "game/images/bg/bg_subsuelo_reforzado-v1.png",
+    "technical": "Horizontal 16:9, opaco, juego 1280×720",
+    "prompt": "Use case: stylized-concept. Fondo individual para Braviestale, acabado acuarela/anime aprobado. Referencia 1: maestro pictórico, pinceladas orgánicas, textura y formas simplificadas legibles; no copiar ciudad, flores ni emblemas. Referencia 2: destino visual de los túneles de mina, usar su geología gris cálida/ocre y pincel, pero reducir las intervenciones humanas según la etapa descrita. Referencia 3: Cueva del Eco renovada, conservar roca, color y continuidad del ambiente. Galería de transición con primeros refuerzos humanos: roca gris cálida y tierra ocre, todavía naturales e irregulares pero con marcas de pico, suelo nivelado. Un solo marco de madera rústico colocado más al fondo, un puntal lateral, dos lámparas pequeñas de aceite de luz cálida. Sin sucesión regular de vigas dominante. Primer plano amplio de roca natural, profundidad que conduce a la mina tratada por mineros. Encuadre horizontal 16:9 1536x864, cámara a altura de personajes, primer plano ancho vacío, tercio inferior despejado para diálogo. Sin personajes, enemigos, letras, interfaz, logos, símbolos, banderas, marcas de agua. No fotografía ni render 3D. Evitar micrograno digital, oscuridad ilegible y cristales mágicos saturados.",
+    "status": "Maestro aprobado, túnel final y composición antigua revisados; referencia nueva de cueva se revisará antes de las etapas siguientes"
+  }
+]

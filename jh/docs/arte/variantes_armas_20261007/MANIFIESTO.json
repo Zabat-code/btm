@@ -1,0 +1,82 @@
+[
+  {
+    "archivo": "game/images/sprites/combate/armas/kael-impacto-base-v1.png",
+    "tamano": [
+      1024,
+      1536
+    ],
+    "sha256": "880f65f9c4fe0aed98e7a8ed482cd521f03e66796f44ec514a84e57b6b24da0a"
+  },
+  {
+    "archivo": "game/images/sprites/combate/armas/kael-manolimpia-base-v1.png",
+    "tamano": [
+      1024,
+      1536
+    ],
+    "sha256": "bf7f14c4d075514a36ae7b17a2565461d3b42fc618ff8d5d988dc3842ad47f19"
+  },
+  {
+    "archivo": "game/images/sprites/combate/armas/kael-mazas-base-v1.png",
+    "tamano": [
+      1024,
+      1536
+    ],
+    "sha256": "fc49d0aecd15e8f9f74c11287f6af55cbafe676b0fe317e3322cd54756df6d92"
+  },
+  {
+    "archivo": "game/images/sprites/combate/armas/kael-proyectil-base-v1.png",
+    "tamano": [
+      1024,
+      1536
+    ],
+    "sha256": "0c9346166fea07f01c9298e04ca3a7c765f0ebb4098c87b2225e5e1957c939c4"
+  },
+  {
+    "archivo": "game/images/sprites/combate/armas/kael-punzante-base-v1.png",
+    "tamano": [
+      1024,
+      1536
+    ],
+    "sha256": "2b9264bab461bc212355a475bc11be42d19e7f72e599e0872947ebf12ad4b209"
+  },
+  {
+    "archivo": "game/images/sprites/combate/armas/sable-impacto-base-v1.png",
+    "tamano": [
+      1024,
+      1536
+    ],
+    "sha256": "748aa5198310de40bffb64f29411bfc682a1d6f0b32788f5b5cfa114668517c4"
+  },
+  {
+    "archivo": "game/images/sprites/combate/armas/sable-manolimpia-base-v1.png",
+    "tamano": [
+      1024,
+      1536
+    ],
+    "sha256": "aae72e2c006c10c0cf49de70abedb31639e0d970f2f312f5598cd09178b2baed"
+  },
+  {
+    "archivo": "game/images/sprites/combate/armas/sable-mazas-base-v1.png",
+    "tamano": [
+      1024,
+      1536
+    ],
+    "sha256": "378b7dd2be641087194c492e9c622c3947ca0990bb7849047525620c538712d1"
+  },
+  {
+    "archivo": "game/images/sprites/combate/armas/sable-proyectil-base-v2.png",
+    "tamano": [
+      1024,
+      1536
+    ],
+    "sha256": "c71b873376333d5282fd43b0345d725ae273c0e772df3b03f065b781deb0c560"
+  },
+  {
+    "archivo": "game/images/sprites/combate/armas/sable-punzante-base-v1.png",
+    "tamano": [
+      1024,
+      1536
+    ],
+    "sha256": "cdd240960b452e81968777f25ed868b71b83ddc0187679c8a80d8f50ae8221fa"
+  }
+]

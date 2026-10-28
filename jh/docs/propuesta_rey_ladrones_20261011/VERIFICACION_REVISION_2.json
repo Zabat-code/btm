@@ -1,0 +1,19 @@
+{
+  "estado": "DIRECCION_AUTORAL_DOCUMENTADA_SIN_IMPLEMENTAR",
+  "archivos_jugables_comprobados": 210,
+  "modificados": [],
+  "fuentes_locales": [
+    "game/01_config.rpy",
+    "game/data/repertorio_20261011.json",
+    "game/68_campana_arcos.rpy"
+  ],
+  "version_vigente": "REVISION_2_AUTOR_20261012.txt",
+  "pendientes_sin_inventar": [
+    "clave después de revelar puerta",
+    "información y cierre en rescates directos",
+    "vencimiento de la semana",
+    "Dorian",
+    "cronología frente a día 30",
+    "consecuencias de la batalla"
+  ]
+}

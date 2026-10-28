@@ -1,0 +1,1435 @@
+{
+  "fecha": "2026-10-08",
+  "alcance": "Todos los 92 nodos actuales de JH, incluidos los países posteriores, y los tres fondos del barco. 17 noches existentes conservadas, 41 variantes nuevas necesarias y siete fondos subterráneos de luz constante. Tarde con filtro solo fuera de los interiores constantes. Demos sin reconstruir.",
+  "modo": "image_gen integrado, edición por fondo",
+  "maestro": "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+  "referencia_noche": "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png",
+  "simbolos": "Sin banderas ni emblemas nuevos; excepción explícita vigente de Gerardo. Preservar diseño original.",
+  "recursos": [
+    {
+      "id": "bg_barco_proa",
+      "nombre": "Barco · proa y cubierta de convivencia · noche",
+      "categoria": "variante de fondo",
+      "region": "Barco del grupo en travesía marítima",
+      "dia": "game/images/bg/bg_barco_proa-v1.png",
+      "noche": "game/images/bg/bg_barco_proa-noche-v1.png",
+      "composicion": "Vista desde la cubierta central mirando hacia la proa, con dos mástiles reconocibles en profundidad, vela marfil en la parte superior, barandillas de madera y mar abierto. Parte baja y zonas laterales libres para sprites y caja de diálogo.",
+      "entrega": "PNG opaco, misma proporción y encuadre que el día; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_barco_proa-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados visualmente",
+      "prompt": "Use case: lighting-weather. Asset type: night background for Braviestale, opaque PNG, one full-frame landscape image. Image 1 is the DAY EDIT TARGET of this precise location; edit its lighting only. Image 2 is the APPROVED watercolor/anime painting finish master only; copy no buildings, banners or emblems. Image 3 is the existing painted night maritime reference for exposure and warm lamp/cool sky balance only, not a place to copy. Preserve image 1's exact camera, perspective, framing, geometry, all object positions, recognizable architecture, paths, floor, railing, furniture, rigging and scale. Night is a natural painted relighting, not a blue overlay: remove direct sunlight and daytime shadows, create restrained cool moonlit fill and meaningful warm light pools at the lamps already present. Maintain readable character staging areas and broad watercolor brushwork, soft painted transitions and coherent shadows. Do not redesign anything, add people or enemies, change the weather, introduce new flags/emblems, write text, add arbitrary furniture or modern lights, produce a collage or a transparent background. Convert the same TWO-MAST sailing ship PROW to fair-weather night at sea. Preserve BOTH masts, canvas folds, ropes, rail brackets, stairs, port-side hatch, cargo edges and benches exactly. The same lanterns cast warm amber light on nearby deck boards and ivory canvas; subdued blue-silver sea and sky, a restrained moon or stars only in the existing sky. Keep sea horizon, calm wave scale, ten-person ship volume and broad clear front deck. No port, land or different vessel.",
+      "estado": "integrado",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-08320fde-796c-479d-a1db-8d07a28141b6.png",
+      "revision_visual": "Mismos dos mástiles, velas, aparejos, bordas, escotilla y cubierta; faroles y mar nocturno, espacio de sprites conservado.",
+      "sha256": "8e3b6112c013535642b17eb0237e7ec0832c6c75cf0c352e0e2c60a1100e88f6"
+    },
+    {
+      "id": "bg_barco_camarotes",
+      "nombre": "Barco · camarotes compartidos · noche",
+      "categoria": "variante de fondo",
+      "region": "Barco del grupo en travesía marítima",
+      "dia": "game/images/bg/bg_barco_camarotes-v1.png",
+      "noche": "game/images/bg/bg_barco_camarotes-noche-v1.png",
+      "composicion": "Interior bajo cubierta ancho y de techo curvado, pasillo frontal despejado; cinco módulos de dos literas repartidos por las paredes, sin camas en el centro. Mesa comunitaria pequeña al fondo sin tapar el pasillo.",
+      "entrega": "PNG opaco, misma proporción y encuadre que el día; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_barco_camarotes-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados visualmente",
+      "prompt": "Use case: lighting-weather. Asset type: night background for Braviestale, opaque PNG, one full-frame landscape image. Image 1 is the DAY EDIT TARGET of this precise location; edit its lighting only. Image 2 is the APPROVED watercolor/anime painting finish master only; copy no buildings, banners or emblems. Image 3 is the existing painted night maritime reference for exposure and warm lamp/cool sky balance only, not a place to copy. Preserve image 1's exact camera, perspective, framing, geometry, all object positions, recognizable architecture, paths, floor, railing, furniture, rigging and scale. Night is a natural painted relighting, not a blue overlay: remove direct sunlight and daytime shadows, create restrained cool moonlit fill and meaningful warm light pools at the lamps already present. Maintain readable character staging areas and broad watercolor brushwork, soft painted transitions and coherent shadows. Do not redesign anything, add people or enemies, change the weather, introduce new flags/emblems, write text, add arbitrary furniture or modern lights, produce a collage or a transparent background. Convert the same shared ship CAMAROTES to night. Keep all FIVE double-bunk units, THREE on the left and TWO on the right, TEN visible beds, with every berth, pillow, curtain, storage chest, beam, center mast, rear table and staircase in the exact place. The same protected brass lanterns now supply the room's main amber light. Through the same portholes and stair opening show a dark sea/sky with gentle cool moonlight; replace sun patches with restrained lamp pools. Keep the front floor clear, headroom and broad lower berth; no new beds or lost beds.",
+      "estado": "integrado",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-05c87e48-4ef3-44e7-87aa-c5040d505cf1.png",
+      "revision_visual": "Mismo interior con diez camas, escalera, vigas y mesa; faroles cálidos y portillos nocturnos; sin redistribución.",
+      "sha256": "45366083f65393735f221ce39df81ab0d1525e23aa76fbc2b6ba9cd894386d91"
+    },
+    {
+      "id": "bg_barco_combate",
+      "nombre": "Barco · cubierta de combate · noche",
+      "categoria": "variante de fondo",
+      "region": "Barco del grupo en travesía marítima",
+      "dia": "game/images/bg/bg_barco_combate-v1.png",
+      "noche": "game/images/bg/bg_barco_combate-noche-v1.png",
+      "composicion": "Vista amplia de la cubierta mirando lateralmente al mar, perspectiva moderada. Mástiles y aparejos en los extremos o el plano posterior; zona central despejada para las dos formaciones de combate.",
+      "entrega": "PNG opaco, misma proporción y encuadre que el día; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_barco_combate-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados visualmente",
+      "prompt": "Use case: lighting-weather. Asset type: night background for Braviestale, opaque PNG, one full-frame landscape image. Image 1 is the DAY EDIT TARGET of this precise location; edit its lighting only. Image 2 is the APPROVED watercolor/anime painting finish master only; copy no buildings, banners or emblems. Image 3 is the existing painted night maritime reference for exposure and warm lamp/cool sky balance only, not a place to copy. Preserve image 1's exact camera, perspective, framing, geometry, all object positions, recognizable architecture, paths, floor, railing, furniture, rigging and scale. Night is a natural painted relighting, not a blue overlay: remove direct sunlight and daytime shadows, create restrained cool moonlit fill and meaningful warm light pools at the lamps already present. Maintain readable character staging areas and broad watercolor brushwork, soft painted transitions and coherent shadows. Do not redesign anything, add people or enemies, change the weather, introduce new flags/emblems, write text, add arbitrary furniture or modern lights, produce a collage or a transparent background. Convert the same sailing ship COMBAT DECK to fair-weather night at sea. Preserve both edge masts, canvas, rigging, horizon, bulwark, broad hatch at the far edge and small edge cargo exactly. The existing protected lamps supply warm edge light, while soft moonlit fill keeps BOTH formation floors clearly readable without daytime sunshine. No fighters, enemies, tentacles, grid or UI, new objects, storms or damaged ship.",
+      "estado": "integrado",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ce4d0126-9176-4f9c-b4b2-03d3ea8b8c2b.png",
+      "revision_visual": "Mismos dos mástiles, velas, aparejos, bordas, escotilla y cubierta; faroles y mar nocturno, espacio de sprites conservado.",
+      "sha256": "2bc186d4f046c9fadc52bb6763fca6a8ea1804c15e3bd65ce3cd450c5e6bc514"
+    },
+    {
+      "id": "bg_puente_troll",
+      "nombre": "Puente del Troll · noche",
+      "categoria": "variante de fondo",
+      "region": "puente_troll / llegada_puente_ciudadela",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_puente_troll.png",
+      "noche": "game/images/bg/bg_puente_troll-noche-v1.png",
+      "nodos": [
+        "puente_troll",
+        "llegada_puente_ciudadela"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_puente_troll.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: The existing worn stone arch bridge crosses a deep misty wooded gorge diagonally from the lower-left to the upper-right. Keep all cracked parapet stones, bordering rocks, trees, broken wooden stakes and existing torn cloth banners precisely in place, as well as the distant castle silhouette. Relight under muted cool moonlight through cloud cover; retain the same mist and gorge and visible stone walking surface. There are no lamps here: do not introduce torches, campfires, glowing crystals or buildings.",
+      "estado": "integrado",
+      "descripcion_visual": "The existing worn stone arch bridge crosses a deep misty wooded gorge diagonally from the lower-left to the upper-right. Keep all cracked parapet stones, bordering rocks, trees, broken wooden stakes and existing torn cloth banners precisely in place, as well as the distant castle silhouette. Relight under muted cool moonlight through cloud cover; retain the same mist and gorge and visible stone walking surface. There are no lamps here: do not introduce torches, campfires, glowing crystals or buildings.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-f32f424a-76bd-4472-9a44-ad31cbe8c8f7.png",
+      "revision_visual": "Revisión visual: conserva el puente en ruinas, el arco, el desfiladero y los árboles. La luz lunar y la niebla permiten distinguir el camino sin añadir objetos.",
+      "sha256": "7963cbcbf4865fd1091d164d041712ad74bea042ad169ba334cbca1faf08a287"
+    },
+    {
+      "id": "bg_bosque_gris",
+      "nombre": "Bosque Gris · noche",
+      "categoria": "variante de fondo",
+      "region": "bosque_gris / sendero_karmilla / entrada_aldenbrock / cruce_cueva_huida / bosque_sendero_oeste / bosque_adela",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_bosque_gris.png",
+      "noche": "game/images/bg/bg_bosque_gris-noche-v1.png",
+      "nodos": [
+        "bosque_gris",
+        "sendero_karmilla",
+        "entrada_aldenbrock",
+        "cruce_cueva_huida",
+        "bosque_sendero_oeste",
+        "bosque_adela"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_bosque_gris.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: The SAME grey woodland footpath recedes from the broad lower foreground toward the center-right distance, framed by old trees, roots and mossy rocks, with a distant faint castle silhouette. Keep the same leaf density, branches, rocks, ground and path bends, without turning it into a different lush forest. Night moonlight is filtered through the existing canopy and low mist; subdued grey blue/brown color, no magic glows, lamps, fireflies, new structures or altered terrain. Foreground remains readable.",
+      "estado": "integrado",
+      "descripcion_visual": "The SAME grey woodland footpath recedes from the broad lower foreground toward the center-right distance, framed by old trees, roots and mossy rocks, with a distant faint castle silhouette. Keep the same leaf density, branches, rocks, ground and path bends, without turning it into a different lush forest. Night moonlight is filtered through the existing canopy and low mist; subdued grey blue/brown color, no magic glows, lamps, fireflies, new structures or altered terrain. Foreground remains readable.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-fb26c3b5-b075-429b-9ffb-79abc113fae6.png",
+      "revision_visual": "Revisión visual: conserva el sendero, las raíces, el dosel y la silueta lejana. La iluminación nocturna es fría y mantiene legible el terreno.",
+      "sha256": "ac41fdd69367f9d45476e066226b5b6941ae33bc825a58bd13b5cf565d18d702"
+    },
+    {
+      "id": "bg_casa_mira",
+      "nombre": "Casa de Mira · noche",
+      "categoria": "variante de fondo",
+      "region": "casa_mira / casa_mira_regreso",
+      "tipo_luz": "interior",
+      "dia": "game/images/bg/bg_casa_mira.png",
+      "noche": "game/images/bg/bg_casa_mira-noche-v1.png",
+      "nodos": [
+        "casa_mira",
+        "casa_mira_regreso"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz nocturna por las ventanas y lámparas o velas existentes; conservar muebles y pasos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_casa_mira.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: The SAME timber-and-plaster domestic room has a stone fireplace on the left, central window with white curtains and a chest below, an arch to another room at center-right, shelves on both sides, and the table/chairs at the right. Preserve ALL furniture, plants, ceramics, blue textiles, window subdivisions and exterior distant roof shapes. The existing right-wall lantern and candles provide warm light; subtle ember glow may come from the same hearth. Outside both existing windows it is night; cool fill comes through the same panes, replacing the rectangular sunshine patches on the floor. No new lamps or redesigned room.",
+      "estado": "integrado",
+      "descripcion_visual": "The SAME timber-and-plaster domestic room has a stone fireplace on the left, central window with white curtains and a chest below, an arch to another room at center-right, shelves on both sides, and the table/chairs at the right. Preserve ALL furniture, plants, ceramics, blue textiles, window subdivisions and exterior distant roof shapes. The existing right-wall lantern and candles provide warm light; subtle ember glow may come from the same hearth. Outside both existing windows it is night; cool fill comes through the same panes, replacing the rectangular sunshine patches on the floor. No new lamps or redesigned room.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ebf1653a-b35a-46a5-b261-7b81b7f0a6ef.png",
+      "revision_visual": "Revisión visual: conserva las ventanas, el hogar y todo el mobiliario. El exterior es nocturno y las lámparas y velas existentes dan una luz cálida.",
+      "sha256": "d013ec90476217958238bb774740c704c7ec00595c909be5b347718a46265def"
+    },
+    {
+      "id": "bg_escuela_interior",
+      "nombre": "Escuela · noche",
+      "categoria": "variante de fondo",
+      "region": "escuela / escuela_aldenbrock",
+      "tipo_luz": "interior",
+      "dia": "game/images/bg/bg_escuela_interior.png",
+      "noche": "game/images/bg/bg_escuela_interior-noche-v1.png",
+      "nodos": [
+        "escuela",
+        "escuela_aldenbrock"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz nocturna por las ventanas y lámparas o velas existentes; conservar muebles y pasos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_escuela_interior.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Stone schoolroom with tall gridded windows on the left, the original castle drawing on the central chalkboard, a teacher desk on its raised platform, rows of student desks, right bookshelves, flowers, globes and the central star floor mosaic. Preserve every desk, chalk drawing, existing blue banner and emblem. Through the SAME window panes show the same distant skyline after dusk, deep midnight sky and softly moonlit roofs. Light ONLY the existing wall lanterns and visible candles, using warm restrained pools of light, cool window fill and legible desks. Remove sunny floor patches, retain all architecture.",
+      "estado": "integrado",
+      "descripcion_visual": "Stone schoolroom with tall gridded windows on the left, the original castle drawing on the central chalkboard, a teacher desk on its raised platform, rows of student desks, right bookshelves, flowers, globes and the central star floor mosaic. Preserve every desk, chalk drawing, existing blue banner and emblem. Through the SAME window panes show the same distant skyline after dusk, deep midnight sky and softly moonlit roofs. Light ONLY the existing wall lanterns and visible candles, using warm restrained pools of light, cool window fill and legible desks. Remove sunny floor patches, retain all architecture.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-0ac58325-ed0e-48a8-90f3-445e60d01c34.png",
+      "revision_visual": "Conserva el aula, el dibujo de la pizarra, los pupitres y el mosaico. Ventanas nocturnas y faroles existentes cálidos; sin manchas solares.",
+      "sha256": "d329a449f2f5c595d298088847978d2a646948d76771dccfb73bb3c7d07a3863"
+    },
+    {
+      "id": "bg_claro_entrenamiento",
+      "nombre": "Claro de Entrenamiento · noche",
+      "categoria": "variante de fondo",
+      "region": "claro_entrenamiento",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_claro_entrenamiento.png",
+      "noche": "game/images/bg/bg_claro_entrenamiento-noche-v1.png",
+      "nodos": [
+        "claro_entrenamiento"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_claro_entrenamiento.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Rural grassy training clearing with the SAME two straw dummies at center-left, two circular archery targets at center-right, dirt practice area, rear wood fence, bench front-left, existing green cloth banners, and weapon racks/spears/shields along the right edge. Keep the hill village and distant church silhouette. Night details: a subdued starry sky and gentle moonlight, the already-present lantern on the upper-right post glowing warmly, a few tiny existing village windows lit. Keep all target shapes and practice ground positions exactly; no additional lanterns or torches.",
+      "estado": "integrado",
+      "descripcion_visual": "Rural grassy training clearing with the SAME two straw dummies at center-left, two circular archery targets at center-right, dirt practice area, rear wood fence, bench front-left, existing green cloth banners, and weapon racks/spears/shields along the right edge. Keep the hill village and distant church silhouette. Night details: a subdued starry sky and gentle moonlight, the already-present lantern on the upper-right post glowing warmly, a few tiny existing village windows lit. Keep all target shapes and practice ground positions exactly; no additional lanterns or torches.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3d0c4702-90dd-4d5d-a145-877c871e8146.png",
+      "revision_visual": "Mantiene los dos muñecos, las dos dianas, el cercado y las armas. Luz lunar y farol existente; el área de entrenamiento sigue visible.",
+      "sha256": "3e0f6ed3c89a1d03a23db815bd7025230b107feb6342dc6c9d70e800c263f228"
+    },
+    {
+      "id": "bg_casa_dorian",
+      "nombre": "Casa de Dorian · noche",
+      "categoria": "variante de fondo",
+      "region": "casa_dorian / casa_dorian_regreso",
+      "tipo_luz": "interior",
+      "dia": "game/images/bg/bg_casa_dorian.png",
+      "noche": "game/images/bg/bg_casa_dorian-noche-v1.png",
+      "nodos": [
+        "casa_dorian",
+        "casa_dorian_regreso"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz nocturna por las ventanas y lámparas o velas existentes; conservar muebles y pasos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_casa_dorian.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Rustic timber and plaster home. Preserve the big rectangular window upper-left with its same distant town/castle view, long left dining table and benches with mugs, bread and fruit, bookshelves, center-wall swords and shield, existing green banner, kitchen arch center-right, right-edge staircase, rugs and chests. Turn the view through the SAME windows into cool nighttime. Warm illumination comes from the existing tabletop metal candlestick, existing hanging candle chandelier and wall lantern near the kitchen arch; subtle hearth glow in the rear kitchen if already visible. Maintain every stair, weapon, furniture position and floor texture. No new fixtures.",
+      "estado": "integrado",
+      "descripcion_visual": "Rustic timber and plaster home. Preserve the big rectangular window upper-left with its same distant town/castle view, long left dining table and benches with mugs, bread and fruit, bookshelves, center-wall swords and shield, existing green banner, kitchen arch center-right, right-edge staircase, rugs and chests. Turn the view through the SAME windows into cool nighttime. Warm illumination comes from the existing tabletop metal candlestick, existing hanging candle chandelier and wall lantern near the kitchen arch; subtle hearth glow in the rear kitchen if already visible. Maintain every stair, weapon, furniture position and floor texture. No new fixtures.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-5dfb5af2-a61e-4f64-8a0f-854b55cee73c.png",
+      "revision_visual": "Mantiene las escaleras, la mesa, los bancos, las armas y la cocina. Ventanas nocturnas y luz cálida del candelabro, vela y farol existentes.",
+      "sha256": "780d6e111625b65bda43dd7c2593cffbb2ff4dc7d654176765f898e328842dd5"
+    },
+    {
+      "id": "bg_huerto_plantacion",
+      "nombre": "Huerto · noche",
+      "categoria": "variante de fondo",
+      "region": "huerto",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_huerto_plantacion.png",
+      "noche": "game/images/bg/bg_huerto_plantacion-noche-v1.png",
+      "nodos": [
+        "huerto"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_huerto_plantacion.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Orchard and vegetable garden: retain the arching apple trees framing the upper corners, apples, front watering can and left barrel, fenced cabbage and tomato beds, central garden gate, right water barrel with metal tap and well base, apple basket, shed with hanging straw hat and stored tools, and distant SAME village/church. Convert sky to starry midnight with soft moonlight. Only the existing hanging lantern at the shed left corner may glow amber and a few same distant windows may glow. Keep garden geometry and every bed, plant and tool; readable soft silver-blue foreground, no new lights.",
+      "estado": "integrado",
+      "descripcion_visual": "Orchard and vegetable garden: retain the arching apple trees framing the upper corners, apples, front watering can and left barrel, fenced cabbage and tomato beds, central garden gate, right water barrel with metal tap and well base, apple basket, shed with hanging straw hat and stored tools, and distant SAME village/church. Convert sky to starry midnight with soft moonlight. Only the existing hanging lantern at the shed left corner may glow amber and a few same distant windows may glow. Keep garden geometry and every bed, plant and tool; readable soft silver-blue foreground, no new lights.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-e23ca183-49dd-4006-84b2-2c522157d789.png",
+      "revision_visual": "Mantiene los árboles, el portón, los cultivos, el barril y el cobertizo. Noche lunar con farol existente, sin modificar la distribución.",
+      "sha256": "bda9ef763f209e7b773978ad8dcd74b2ad3582ddc2660ef07bb21b7ac9959743"
+    },
+    {
+      "id": "bg_boticaria_interior",
+      "nombre": "Boticaria · noche",
+      "categoria": "variante de fondo",
+      "region": "boticaria / boticaria_aldenbrock",
+      "tipo_luz": "interior",
+      "dia": "game/images/bg/bg_boticaria_revision.png",
+      "noche": "game/images/bg/bg_boticaria_interior-noche-v1.png",
+      "nodos": [
+        "boticaria",
+        "boticaria_aldenbrock"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz nocturna por las ventanas y lámparas o velas existentes; conservar muebles y pasos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_boticaria_revision.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Wood and pale stone apothecary: retain left counter with mortar/pestle and bottles, brass balance, hanging herb bunches, left tall rectangular leaded windows, small drawer cabinet mid-right, back stone arch and rear window, shelves of bottles, barrels, right stool and green botanical textiles. Keep all existing drawings and furnishings exactly. Outside all SAME windows becomes moonlit night preserving roofs and church spire. Warm light from the existing counter lantern and hanging lanterns near the left beam and rear arch; glass bottles catch small amber highlights. Remove sunlight floor bands. No additional objects.",
+      "estado": "integrado",
+      "descripcion_visual": "Wood and pale stone apothecary: retain left counter with mortar/pestle and bottles, brass balance, hanging herb bunches, left tall rectangular leaded windows, small drawer cabinet mid-right, back stone arch and rear window, shelves of bottles, barrels, right stool and green botanical textiles. Keep all existing drawings and furnishings exactly. Outside all SAME windows becomes moonlit night preserving roofs and church spire. Warm light from the existing counter lantern and hanging lanterns near the left beam and rear arch; glass bottles catch small amber highlights. Remove sunlight floor bands. No additional objects.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-5c6b1d8d-3c77-460b-8a96-c48415dfc1f7.png",
+      "revision_visual": "Mantiene mostrador, frascos, cajones, hierbas y arco trasero. Ventanas nocturnas y faroles cálidos; desaparece la luz solar del suelo.",
+      "sha256": "8dc7bb2bc01cba40e6ef8ebdd3b86cc411b9970e98e1df9442f28134ac1f3488"
+    },
+    {
+      "id": "bg_templo",
+      "nombre": "Templo · noche",
+      "categoria": "variante de fondo",
+      "region": "templo",
+      "tipo_luz": "interior",
+      "dia": "game/images/bg/bg_templo.png",
+      "noche": "game/images/bg/bg_templo-noche-v1.png",
+      "nodos": [
+        "templo"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz nocturna por las ventanas y lámparas o velas existentes; conservar muebles y pasos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_templo.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Pale stone chapel with central altar, cross and candlesticks, central pointed window, left statue in alcove, timber pillars, symmetrical wood pews, green and cream botanical banners, flowers, side doors and floor mosaic. Keep every architectural and religious element already present. Through the SAME leaded windows show dark nighttime sky. Existing altar candles and wall sconces supply gentle amber light, cool moonlight makes the same aisle readable. Remove sun-cast floor shadows; do not add lamps, statues, banners or rearrange pews. Quiet and welcoming atmosphere.",
+      "estado": "integrado",
+      "descripcion_visual": "Pale stone chapel with central altar, cross and candlesticks, central pointed window, left statue in alcove, timber pillars, symmetrical wood pews, green and cream botanical banners, flowers, side doors and floor mosaic. Keep every architectural and religious element already present. Through the SAME leaded windows show dark nighttime sky. Existing altar candles and wall sconces supply gentle amber light, cool moonlight makes the same aisle readable. Remove sun-cast floor shadows; do not add lamps, statues, banners or rearrange pews. Quiet and welcoming atmosphere.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-000bbbf1-0631-4ebe-9b4b-661847ae639d.png",
+      "revision_visual": "Mantiene altar, bancos, imagen religiosa, ventanas y flores. Luz de las velas existentes y ventanas de noche, con pasillo legible.",
+      "sha256": "05aa11e4af24508228f6fde1f843792d8905595fd85e93f4ade629cdd28b1211"
+    },
+    {
+      "id": "bg_plaza_aldenbrock",
+      "nombre": "Plaza de Aldenbrock · noche",
+      "categoria": "variante de fondo",
+      "region": "plaza / plaza_aldenbrock / calle_oeste_aldenbrock",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_plaza_aldenbrock.png",
+      "noche": "game/images/bg/bg_plaza_aldenbrock-noche-v1.png",
+      "nodos": [
+        "plaza",
+        "plaza_aldenbrock",
+        "calle_oeste_aldenbrock"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_plaza_aldenbrock.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Aldenbrock village square. Keep left circular stone fountain with both flowing spouts, right announcement board under its tile canopy and both benches, original central stone stairs leading uphill, SAME houses and distant church, all hanging banners and shop signs already present. Night sky and cool moonlight on stone; existing street and wall lanterns glow amber, sparse same house windows lit. Fountain water stays flowing and catches small silver reflections. No new lanterns, stalls, banners or objects; preserve entire open foreground and all steps.",
+      "estado": "integrado",
+      "descripcion_visual": "Aldenbrock village square. Keep left circular stone fountain with both flowing spouts, right announcement board under its tile canopy and both benches, original central stone stairs leading uphill, SAME houses and distant church, all hanging banners and shop signs already present. Night sky and cool moonlight on stone; existing street and wall lanterns glow amber, sparse same house windows lit. Fountain water stays flowing and catches small silver reflections. No new lanterns, stalls, banners or objects; preserve entire open foreground and all steps.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-29047339-4404-4f8c-9762-9001948714cd.png",
+      "revision_visual": "Mantiene fuente, escaleras, bancos, tablón y casas. Agua con reflejos nocturnos, cielo de noche y faroles existentes.",
+      "sha256": "a3b46e6eb1f1ed83f59dbac4053bac59b09ada21458fb18cad059f5b7b244c8f"
+    },
+    {
+      "id": "bg_forja_interior",
+      "nombre": "Forja de Bram · noche",
+      "categoria": "variante de fondo",
+      "region": "forja / forja_aldenbrock",
+      "tipo_luz": "interior",
+      "dia": "game/images/bg/bg_forja_interior.png",
+      "noche": "game/images/bg/bg_forja_interior-noche-v1.png",
+      "nodos": [
+        "forja",
+        "forja_aldenbrock"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz nocturna por las ventanas y lámparas o velas existentes; conservar muebles y pasos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_forja_interior.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Bram's timber and stone blacksmith interior: retain right large stone forge and its metal hood, fire/coals, two anvils on stumps (central and right), existing tool racks, chain positions, left rectangular leaded windows, blue existing cloth banners, left workbench and weapon containers. Turn same windows to cool night with distant same church silhouettes. Forge fire and already-present hanging/wall lanterns cast warmer localized orange light; metals retain subtle reflections and cool shadow separation. Remove sunlight floor streaks. Keep workshop architecture and tools exactly. No new fire pits, weapons or signs.",
+      "estado": "integrado",
+      "descripcion_visual": "Bram's timber and stone blacksmith interior: retain right large stone forge and its metal hood, fire/coals, two anvils on stumps (central and right), existing tool racks, chain positions, left rectangular leaded windows, blue existing cloth banners, left workbench and weapon containers. Turn same windows to cool night with distant same church silhouettes. Forge fire and already-present hanging/wall lanterns cast warmer localized orange light; metals retain subtle reflections and cool shadow separation. Remove sunlight floor streaks. Keep workshop architecture and tools exactly. No new fire pits, weapons or signs.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-fc1f9176-1905-4493-a573-728c5248aa53.png",
+      "revision_visual": "Mantiene los dos yunques, la forja, cadenas, herramientas y ventanales. El fuego y los faroles iluminan el taller sin luz solar.",
+      "sha256": "926066b1ddcd0fadc2409025691bea569827d3bf7d51a53b03ce99ef3299d8d6"
+    },
+    {
+      "id": "bg_habitacion_kael",
+      "nombre": "Habitación de [player_name!q] · noche",
+      "categoria": "variante de fondo",
+      "region": "habitacion_kael",
+      "tipo_luz": "interior",
+      "dia": "game/images/bg/bg_habitacion_kael.png",
+      "noche": "game/images/bg/bg_habitacion_kael-noche-v1.png",
+      "nodos": [
+        "habitacion_kael"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz nocturna por las ventanas y lámparas o velas existentes; conservar muebles y pasos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_habitacion_kael.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Kael's bedroom: keep left wood bed with blue floral blanket, bedside table, all trunks including broad one below window, central SAME rectangular window and tied-back curtains, right writing desk/bookshelves/chair, wall blue cloak, sword leaning upright, boots, satchel, wall papers and banners. Night outside preserving same village and church geometry. Existing bedside lantern, sill lantern and right wall lantern glow warm and small; silver-blue moon fill enters the same glass panes without sunny shadows. Preserve all possessions and furniture/camera positions. Comfortable nighttime, no new candles, symbols or ornaments.",
+      "estado": "integrado",
+      "descripcion_visual": "Kael's bedroom: keep left wood bed with blue floral blanket, bedside table, all trunks including broad one below window, central SAME rectangular window and tied-back curtains, right writing desk/bookshelves/chair, wall blue cloak, sword leaning upright, boots, satchel, wall papers and banners. Night outside preserving same village and church geometry. Existing bedside lantern, sill lantern and right wall lantern glow warm and small; silver-blue moon fill enters the same glass panes without sunny shadows. Preserve all possessions and furniture/camera positions. Comfortable nighttime, no new candles, symbols or ornaments.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-a651b3c3-1c36-45ba-b934-68810295369a.png",
+      "revision_visual": "Conserva cama, baúles, escritorio, espada, botas y cortinas. Faroles existentes cálidos y ventana nocturna; sin cambios de mobiliario.",
+      "sha256": "c781c2adedb853b8a8a17867f0f0f179f4f400cd820d91adbfd75abb11c63928"
+    },
+    {
+      "id": "bg_avenida_comercial",
+      "nombre": "Distrito Artesanal · noche",
+      "categoria": "variante de fondo",
+      "region": "distrito_artesanal",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_avenida_comercial-v2.png",
+      "noche": "game/images/bg/bg_avenida_comercial-noche-v1.png",
+      "nodos": [
+        "distrito_artesanal"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_avenida_comercial-v2.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Straight stone commercial avenue with SAME symmetrical pale buildings, blue/cream shop awnings, front-left bread shop and baskets, fabric shop, right pottery/metalwares, potted flowers, existing street lanterns, central distant arch, tower silhouettes and blue roofs. Preserve all stalls, shop stock, awnings and the empty broad avenue. Night sky and restrained moonlit pavement; warm localized light from existing wall/standing shop lanterns and lit windows in the same structures. Clear blue-silver foreground with amber pools. Do not add street furniture, stalls, people or new heraldry.",
+      "estado": "integrado",
+      "descripcion_visual": "Straight stone commercial avenue with SAME symmetrical pale buildings, blue/cream shop awnings, front-left bread shop and baskets, fabric shop, right pottery/metalwares, potted flowers, existing street lanterns, central distant arch, tower silhouettes and blue roofs. Preserve all stalls, shop stock, awnings and the empty broad avenue. Night sky and restrained moonlit pavement; warm localized light from existing wall/standing shop lanterns and lit windows in the same structures. Clear blue-silver foreground with amber pools. Do not add street furniture, stalls, people or new heraldry.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b6165761-42bb-4bfc-bdb6-5d49dbb47a00.png",
+      "revision_visual": "Conserva fachadas, toldos, puestos, mercancías y arco. Iluminación de faroles existentes y cielo nocturno, avenida despejada.",
+      "sha256": "06f99b0304b82b926b6356a2e250ea16ae7e808eb63b495bf8438e588ee60084"
+    },
+    {
+      "id": "bg_puerto_ballenar",
+      "nombre": "puerto_ballenar · noche",
+      "categoria": "variante de fondo",
+      "region": "puerto_ballenar / calle_este_ballenar / calle_oeste_ballenar",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_puerto_ballenar.png",
+      "noche": "game/images/bg/bg_puerto_ballenar-noche-v1.png",
+      "nodos": [
+        "puerto_ballenar",
+        "calle_este_ballenar",
+        "calle_oeste_ballenar"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_puerto_ballenar.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Ballenar main port seen from paved waterfront. Preserve SAME large moored ship at left, small sailboat at right, cranes, piers/posts/ropes, lighthouse at center-left, hillside SAME architecture, left fish nets/barrels and crate lantern, right fish crates, anchor banner and whale sign already painted. Night sky and subdued silver-blue water reflecting the existing amber dock lanterns and house windows. Lighthouse existing lamp glows steadily; do not add sweeping beams. Keep sails and rigging exact, water calm and foreground readable. Retain the existing foreground seagull; tiny airborne daytime gull silhouettes may be absent at night, without adding birds or wildlife.",
+      "estado": "integrado",
+      "descripcion_visual": "Ballenar main port seen from paved waterfront. Preserve SAME large moored ship at left, small sailboat at right, cranes, piers/posts/ropes, lighthouse at center-left, hillside SAME architecture, left fish nets/barrels and crate lantern, right fish crates, anchor banner and whale sign already painted. Night sky and subdued silver-blue water reflecting the existing amber dock lanterns and house windows. Lighthouse existing lamp glows steadily; do not add sweeping beams. Keep sails and rigging exact, water calm and foreground readable. Retain the existing foreground seagull; tiny airborne daytime gull silhouettes may be absent at night, without adding birds or wildlife.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ea0ff7f9-fc66-491f-8ceb-2fbc60380829.png",
+      "revision_visual": "Conserva los barcos, las grúas, el faro, los amarres y las cajas. Luces cálidas reflejadas en agua nocturna; misma composición.",
+      "sha256": "cc0dd68946cf21f4ec6fce96e65c6c191fbb82ae45c2e1929116e9202dbe1252"
+    },
+    {
+      "id": "bg_taberna_ballenar",
+      "nombre": "taberna_ballenar · noche",
+      "categoria": "variante de fondo",
+      "region": "taberna_ballenar",
+      "tipo_luz": "interior",
+      "dia": "game/images/bg/bg_taberna_ballenar.png",
+      "noche": "game/images/bg/bg_taberna_ballenar-noche-v1.png",
+      "nodos": [
+        "taberna_ballenar"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz nocturna por las ventanas y lámparas o velas existentes; conservar muebles y pasos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_taberna_ballenar.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Maritime tavern with tall leaded windows on left showing the SAME harbor, ship masts and lighthouse, left dining tables/chairs, right bar with four stools, bottle and mug shelves, hanging existing anchor banner, rear arch/window/stools, rope fishing nets and glass floats. Night outside those same windows, subtle lighthouse glow and ship silhouettes. Existing many hanging and table lanterns produce comfortable amber pools, cool ambient fill near windows. Preserve every stool, table, cup, herb bunch, rigging ornament and bottles exactly; remove sunny floor patches. No additional lanterns, characters or emblems.",
+      "estado": "integrado",
+      "descripcion_visual": "Maritime tavern with tall leaded windows on left showing the SAME harbor, ship masts and lighthouse, left dining tables/chairs, right bar with four stools, bottle and mug shelves, hanging existing anchor banner, rear arch/window/stools, rope fishing nets and glass floats. Night outside those same windows, subtle lighthouse glow and ship silhouettes. Existing many hanging and table lanterns produce comfortable amber pools, cool ambient fill near windows. Preserve every stool, table, cup, herb bunch, rigging ornament and bottles exactly; remove sunny floor patches. No additional lanterns, characters or emblems.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-75151e74-f4aa-4d2d-b068-923025429956.png",
+      "revision_visual": "Mantiene barra, taburetes, mesas, redes, botellas y ventanas. Puerto nocturno visible y faroles cálidos; sin luz solar.",
+      "sha256": "46414cabb2f63adc050bb9576f4222f210b7672d9bf08d647f8857aeeb9be4f2"
+    },
+    {
+      "id": "bg_mercado_ballenar",
+      "nombre": "mercado_ballenar · noche",
+      "categoria": "variante de fondo",
+      "region": "mercado_ballenar",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_mercado_ballenar.png",
+      "noche": "game/images/bg/bg_mercado_ballenar-noche-v1.png",
+      "nodos": [
+        "mercado_ballenar"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_mercado_ballenar.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Ballenar waterfront market: preserve all fish crates, blue pottery, fruit baskets, barrels, cream/blue awnings, fishing nets, existing nautical banners, flowers, central steps to the water, moored ships and SAME distant lighthouse and hillside city. Night sky with soft moonlight over blue-silver water, amber glow from existing lanterns beneath awnings and on posts, sparse same city windows. Keep market stock and canopies in their exact positions, no packed-up/redesigned stalls or extra lights. Preserve open stone foreground.",
+      "estado": "integrado",
+      "descripcion_visual": "Ballenar waterfront market: preserve all fish crates, blue pottery, fruit baskets, barrels, cream/blue awnings, fishing nets, existing nautical banners, flowers, central steps to the water, moored ships and SAME distant lighthouse and hillside city. Night sky with soft moonlight over blue-silver water, amber glow from existing lanterns beneath awnings and on posts, sparse same city windows. Keep market stock and canopies in their exact positions, no packed-up/redesigned stalls or extra lights. Preserve open stone foreground.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-ccf2e3ec-cbbe-49cb-8f2e-feacefe53e2f.png",
+      "revision_visual": "Mantiene mercancías, puestos, toldos, escaleras y barcos. Faroles existentes, mar nocturno y faro encendido.",
+      "sha256": "8ccf04d3802c287a1eb25e7d4fef5681a5f407105f44b2931e3e24a5c0d193f8"
+    },
+    {
+      "id": "bg_playa_ballenar",
+      "nombre": "playa_ballenar · noche",
+      "categoria": "variante de fondo",
+      "region": "playa_ballenar",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_playa_ballenar.png",
+      "noche": "game/images/bg/bg_playa_ballenar-noche-v1.png",
+      "nodos": [
+        "playa_ballenar"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_playa_ballenar.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Ballenar beach looking across the same bay to the hillside harbor/cathedral and lighthouse. Retain exact beach outline, surf line, shallow wave scale, left rock stacks and natural rock arches, three sailboats, right rocky wall and existing blue banner, top-left leafy branch, foreground rocks and plants. Gentle midnight sky and silver moonlit sea with warm small lights in existing harbor windows and steady lighthouse lamp. Coast stays peaceful, no storm, extra ships, torches or new lamps on this unlit beach. Pale wet sand readable, remove daytime sun shadows without altering terrain.",
+      "estado": "integrado",
+      "descripcion_visual": "Ballenar beach looking across the same bay to the hillside harbor/cathedral and lighthouse. Retain exact beach outline, surf line, shallow wave scale, left rock stacks and natural rock arches, three sailboats, right rocky wall and existing blue banner, top-left leafy branch, foreground rocks and plants. Gentle midnight sky and silver moonlit sea with warm small lights in existing harbor windows and steady lighthouse lamp. Coast stays peaceful, no storm, extra ships, torches or new lamps on this unlit beach. Pale wet sand readable, remove daytime sun shadows without altering terrain.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-65eb3672-62c0-415e-a2cc-7298f14227fe.png",
+      "revision_visual": "Mantiene arena, espuma, rocas, barcos y costa. Luz lunar sobre el agua y luces del puerto lejano, sin añadir alumbrado a la playa.",
+      "sha256": "1b43405311e91dd409dc0893c298ee661f4d5a7dd0bfe2ed10706c1ab5c153b9"
+    },
+    {
+      "id": "bg_cuartel_ballenar",
+      "nombre": "cuartel_ballenar · noche",
+      "categoria": "variante de fondo",
+      "region": "cuartel_ballenar",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_cuartel_ballenar.png",
+      "noche": "game/images/bg/bg_cuartel_ballenar-noche-v1.png",
+      "nodos": [
+        "cuartel_ballenar"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_cuartel_ballenar.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Maritime guard barracks with the SAME large left arched openings showing harbor and ship, armor/helmet racks left, table and chairs centrally, wall city map, nautical shields/banners already painted, spears near right arch, foreground-left maps/quills and lantern, foreground-right helmet on crate. Convert outdoor view to moonlit night. Light existing ring candle chandelier, table candlesticks and front-left lantern for warm interior pools, cool fill from the open arches. Preserve all arms, map details, chairs and architecture; no guards, new weapons, lamps or flags. Floor must remain legible without sunshine.",
+      "estado": "integrado",
+      "descripcion_visual": "Maritime guard barracks with the SAME large left arched openings showing harbor and ship, armor/helmet racks left, table and chairs centrally, wall city map, nautical shields/banners already painted, spears near right arch, foreground-left maps/quills and lantern, foreground-right helmet on crate. Convert outdoor view to moonlit night. Light existing ring candle chandelier, table candlesticks and front-left lantern for warm interior pools, cool fill from the open arches. Preserve all arms, map details, chairs and architecture; no guards, new weapons, lamps or flags. Floor must remain legible without sunshine.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-9e1a3c49-cc66-4a79-8e22-e49b30877916.png",
+      "revision_visual": "Mantiene armaduras, escudos, lanzas, mapas, mesas y arcos. Velas y farol existentes iluminan el interior; puerto nocturno.",
+      "sha256": "16013c990f3640ac839d77d013d9a755f39908972ec3e22f36794cf2230617e1"
+    },
+    {
+      "id": "bg_templo_ballenar",
+      "nombre": "templo_ballenar · noche",
+      "categoria": "variante de fondo",
+      "region": "templo_ballenar",
+      "tipo_luz": "interior",
+      "dia": "game/images/bg/bg_templo_ballenar.png",
+      "noche": "game/images/bg/bg_templo_ballenar-noche-v1.png",
+      "nodos": [
+        "templo_ballenar"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz nocturna por las ventanas y lámparas o velas existentes; conservar muebles y pasos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_templo_ballenar.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Open-sided seaside chapel: retain central statue in pointed niche, same altar/cross/candles, central compass floor mosaic, wood pews, hanging lanterns, blue curtains and existing nautical banners, flower arrangements and large open archways revealing the SAME harbor/lighthouse and boats. Turn harbor and sky to gentle midnight; steady lighthouse lamp and distant same windows lit, moonlight on calm water. All existing candles and lanterns supply restrained amber warmth against cool maritime fill. Remove sun patches, keep aisle readable and preserve every object and architectural opening.",
+      "estado": "integrado",
+      "descripcion_visual": "Open-sided seaside chapel: retain central statue in pointed niche, same altar/cross/candles, central compass floor mosaic, wood pews, hanging lanterns, blue curtains and existing nautical banners, flower arrangements and large open archways revealing the SAME harbor/lighthouse and boats. Turn harbor and sky to gentle midnight; steady lighthouse lamp and distant same windows lit, moonlight on calm water. All existing candles and lanterns supply restrained amber warmth against cool maritime fill. Remove sun patches, keep aisle readable and preserve every object and architectural opening.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3c8ca1d0-5788-4d96-bc0e-cca8146bd273.png",
+      "revision_visual": "Mantiene altar, estatua, mosaico, bancos, arcos y cortinas. Velas y faroles cálidos con vista nocturna del mismo puerto.",
+      "sha256": "3a3f1f7d022ca7d722cad924ae40cfd0fa1a0157a15a37ad1cb8a3dfaf6df99a"
+    },
+    {
+      "id": "bg_sotano_bram",
+      "nombre": "sotano_bram · noche",
+      "categoria": "variante de fondo",
+      "region": "sotano_bram",
+      "tipo_luz": "subterráneo",
+      "dia": "game/images/bg/bg_sotano_bram.png",
+      "noche": "game/images/bg/bg_sotano_bram-noche-v1.png",
+      "nodos": [
+        "sotano_bram"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Conservar la roca y los soportes; iluminación de las lámparas o cristales ya presentes. Sin luz de luna ni estrellas si la cámara no tiene acceso al exterior.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_sotano_bram.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Bram's low-ceiling stone and timber basement workshop with left workbench/tool rack, swords already hung on wall, two banners, mid-right forge with coals and anvil on stump, right stone stairs up, shelves of ingots and chests, barrels and existing hanging/table/floor lanterns. Preserve exact stairs, beams and floor. Night detail: eliminate daylight entering from the top of the SAME stairwell, show a dark blue upper doorway with restrained spill from existing upstairs interior only. Existing lanterns and forge remain warm coherent light sources. Slightly cooler shadows elsewhere, no outdoor sky inside this basement, no new lamps or tools.",
+      "estado": "integrado",
+      "descripcion_visual": "Bram's low-ceiling stone and timber basement workshop with left workbench/tool rack, swords already hung on wall, two banners, mid-right forge with coals and anvil on stump, right stone stairs up, shelves of ingots and chests, barrels and existing hanging/table/floor lanterns. Preserve exact stairs, beams and floor. Night detail: eliminate daylight entering from the top of the SAME stairwell, show a dark blue upper doorway with restrained spill from existing upstairs interior only. Existing lanterns and forge remain warm coherent light sources. Slightly cooler shadows elsewhere, no outdoor sky inside this basement, no new lamps or tools.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-e623f774-1a8a-4bf9-bd07-947a290dde78.png",
+      "revision_visual": "Mantiene escaleras, herramientas, forja, yunque, baúles y vigas. Elimina la entrada de sol por la escalera; conserva faroles y fuego.",
+      "sha256": "aca17122ab2c705b0756c6eccb4643554079ed9caf6f410892436984bb09990e"
+    },
+    {
+      "id": "bg_caleta_rovena",
+      "nombre": "caleta_rovena · noche",
+      "categoria": "variante de fondo",
+      "region": "caleta_rovena",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_caleta_rovena.png",
+      "noche": "game/images/bg/bg_caleta_rovena-noche-v1.png",
+      "nodos": [
+        "caleta_rovena"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_caleta_rovena.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Rovena fishing cove with left pale cottages, green shutters and pink climbing flowers, the SAME stone steps and narrow docks, two moored fishing boats, foreground-left barrel/crates/nets, right dock/canopy/post and lantern, and right rocky coast with the SAME natural sea arch and clifftop monastery. Night sky, soft silver-blue water and rock, small warm light from existing two foreground hanging lanterns and sparse same cottage windows. Preserve all buildings, boats, ropes and coastline positions; remove tiny airborne daytime gulls only if needed. No new buildings, ships, lights or weather.",
+      "estado": "integrado",
+      "descripcion_visual": "Rovena fishing cove with left pale cottages, green shutters and pink climbing flowers, the SAME stone steps and narrow docks, two moored fishing boats, foreground-left barrel/crates/nets, right dock/canopy/post and lantern, and right rocky coast with the SAME natural sea arch and clifftop monastery. Night sky, soft silver-blue water and rock, small warm light from existing two foreground hanging lanterns and sparse same cottage windows. Preserve all buildings, boats, ropes and coastline positions; remove tiny airborne daytime gulls only if needed. No new buildings, ships, lights or weather.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-7d3fa8c3-f370-4ed4-beb8-294591c1d9d7.png",
+      "revision_visual": "Mantiene embarcaciones, muelles, redes, casas, flores y arco natural costero. Noche con faroles existentes y reflejos sobre el agua.",
+      "sha256": "95ce6350fb0f24c8ce78dc6ce95dbeb78d1a2aa13b7c59fdd8a53c48a77d323e"
+    },
+    {
+      "id": "bg_bahia_wyndmere",
+      "nombre": "bahia_wyndmere · noche",
+      "categoria": "variante de fondo",
+      "region": "bahia_wyndmere",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_bahia_wyndmere.png",
+      "noche": "game/images/bg/bg_bahia_wyndmere-noche-v1.png",
+      "nodos": [
+        "bahia_wyndmere"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_bahia_wyndmere.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Wyndmere sheltered bay from stone terrace stairs with two foreground flower balustrades, right descending stair, small dock below, large moored multi-mast ship mid-right and two smaller vessels, same lighthouse at left-center, white cathedral and arcaded waterfront to the right, distant castle/city on left hillside. Preserve every stair, vase, railing, vessel/mast/rigging and shoreline. Midnight with soft moonlight on bay, existing ship lanterns and SAME building windows produce amber water reflections; steady light in existing lighthouse. No added lamps to unlit foreground, no new ships, towers or flags.",
+      "estado": "integrado",
+      "descripcion_visual": "Wyndmere sheltered bay from stone terrace stairs with two foreground flower balustrades, right descending stair, small dock below, large moored multi-mast ship mid-right and two smaller vessels, same lighthouse at left-center, white cathedral and arcaded waterfront to the right, distant castle/city on left hillside. Preserve every stair, vase, railing, vessel/mast/rigging and shoreline. Midnight with soft moonlight on bay, existing ship lanterns and SAME building windows produce amber water reflections; steady light in existing lighthouse. No added lamps to unlit foreground, no new ships, towers or flags.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3bcc4d19-aeda-4f10-8175-5abdc477f3aa.png",
+      "revision_visual": "Conserva barcos y aparejos, muelles, escaleras, barandillas, faro y ciudad. Noche con reflejos de las luces existentes y suelo visible.",
+      "sha256": "ecbaf5c75a2d6838521521ce2b49035de407aa13f11cc200549e815634787e0f"
+    },
+    {
+      "id": "bg_lumenia",
+      "nombre": "lumenia · noche",
+      "categoria": "variante de fondo",
+      "region": "lumenia",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_lumenia.png",
+      "noche": "game/images/bg/bg_lumenia-noche-v1.png",
+      "nodos": [
+        "lumenia"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_lumenia.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Lumenia white stone seaside city seen from a broad empty terrace framed by flowers, pillars and balustrades. Keep exact right staircase, all existing blue banners, right wall lantern, SAME stepped city arcades and blue cathedral spires, boats, opposite-hill castle, potted vines and terrain. Natural painted midnight sky with soft silver-blue sea and stone. Warm glow from existing right wall lantern, sparse lit windows and SAME existing harbor lamps, coherent reflections in calm water. Preserve every terrace step and architectural opening, no new street fixtures or structures.",
+      "estado": "integrado",
+      "descripcion_visual": "Lumenia white stone seaside city seen from a broad empty terrace framed by flowers, pillars and balustrades. Keep exact right staircase, all existing blue banners, right wall lantern, SAME stepped city arcades and blue cathedral spires, boats, opposite-hill castle, potted vines and terrain. Natural painted midnight sky with soft silver-blue sea and stone. Warm glow from existing right wall lantern, sparse lit windows and SAME existing harbor lamps, coherent reflections in calm water. Preserve every terrace step and architectural opening, no new street fixtures or structures.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-b68018cc-f721-4908-98cd-28e793f3b37c.png",
+      "revision_visual": "Conserva terraza, escaleras, columnas, barcos, edificios y vegetación. Farol existente y ventanas nocturnas cálidas; mar azul oscuro.",
+      "sha256": "f71b169ba5bc8b63dd4bd03fc8edb4fb630888fcc2881d3d5ecf2f5345fd96a5"
+    },
+    {
+      "id": "bg_slevferia",
+      "nombre": "slevferia · noche",
+      "categoria": "variante de fondo",
+      "region": "slevferia",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_slevferia.png",
+      "noche": "game/images/bg/bg_slevferia-noche-v1.png",
+      "nodos": [
+        "slevferia"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_slevferia.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Slevferia leafy white-stone high terrace, left stairs/arches, large old tree across top, carved circular star floor design, potted lilies/vines, existing green banners, ornate lantern upper-left and smaller existing lamps under arches, distant tall cathedral to right overlooking waterfalls and sea ravine. Preserve tree branches, all railings, steps, bridge, cliff and cascade shapes exactly. Change to midnight: restrained cool moonlit stone, dark blue sky through canopy, waterfalls softly silver-lit. Existing ornate lamps and sparse distant same windows warm amber. No new lights, magical runes, glowing plants or extra cascades.",
+      "estado": "integrado",
+      "descripcion_visual": "Slevferia leafy white-stone high terrace, left stairs/arches, large old tree across top, carved circular star floor design, potted lilies/vines, existing green banners, ornate lantern upper-left and smaller existing lamps under arches, distant tall cathedral to right overlooking waterfalls and sea ravine. Preserve tree branches, all railings, steps, bridge, cliff and cascade shapes exactly. Change to midnight: restrained cool moonlit stone, dark blue sky through canopy, waterfalls softly silver-lit. Existing ornate lamps and sparse distant same windows warm amber. No new lights, magical runes, glowing plants or extra cascades.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-0956e570-64ae-4012-8448-f3842be6b7e6.png",
+      "revision_visual": "Mantiene árbol, escaleras, arcos, mosaico, puente y cascadas. Faroles existentes cálidos y piedra bajo luz lunar; sin rediseñar el terreno.",
+      "sha256": "65dba95f6dc6fd738e5055668b8c4e8056fc17608562b3293d528ed4469892ba"
+    },
+    {
+      "id": "bg_extenia",
+      "nombre": "extenia · noche",
+      "categoria": "variante de fondo",
+      "region": "extenia",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_extenia.png",
+      "noche": "game/images/bg/bg_extenia-noche-v1.png",
+      "nodos": [
+        "extenia"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_extenia.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Extenia fortified palace terrace: preserve SAME sprawling castle/city walls, aqueduct bridges and mountain horizon, foreground circular griffin-and-sword floor mosaic, empty terrace and balustrade, right red-carpeted stair, all existing red heraldic banners, tall banner poles, front-left and front-right iron braziers, and two braziers beside right stairs. Midnight sky, cool silver-blue stone and distant mountains; existing braziers give small coherent warm firelight pools and shadows. Sparse SAME castle windows glow warmly. Preserve the original heraldic drawings precisely without any new flags, emblems or fixtures.",
+      "estado": "integrado",
+      "descripcion_visual": "Extenia fortified palace terrace: preserve SAME sprawling castle/city walls, aqueduct bridges and mountain horizon, foreground circular griffin-and-sword floor mosaic, empty terrace and balustrade, right red-carpeted stair, all existing red heraldic banners, tall banner poles, front-left and front-right iron braziers, and two braziers beside right stairs. Midnight sky, cool silver-blue stone and distant mountains; existing braziers give small coherent warm firelight pools and shadows. Sparse SAME castle windows glow warmly. Preserve the original heraldic drawings precisely without any new flags, emblems or fixtures.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-05de1035-e3c6-49fe-a8a1-d6ebe548ff08.png",
+      "revision_visual": "Mantiene ciudad, terrazas, escaleras, mosaico y banderas originales. Los braseros existentes iluminan piedra nocturna; mismo encuadre.",
+      "sha256": "4a3af81ac0690f2dba864023c8eb1df7c4abf834ec7f2efb19ad71de5fec0453"
+    },
+    {
+      "id": "bg_combate_cueva",
+      "nombre": "Cueva del refugio · noche",
+      "categoria": "variante de fondo",
+      "region": "cueva_refugio / cueva_dorian_ciudadela",
+      "tipo_luz": "subterráneo",
+      "dia": "game/images/bg/bg_combate_cueva.png",
+      "noche": "game/images/bg/bg_combate_cueva-noche-v1.png",
+      "nodos": [
+        "cueva_refugio",
+        "cueva_dorian_ciudadela"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Conservar la roca y los soportes; iluminación de las lámparas o cristales ya presentes. Sin luz de luna ni estrellas si la cámara no tiene acceso al exterior.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_combate_cueva.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: The SAME original natural blue-gray cavern used by the refuge and Cueva del Eco. Preserve every stalactite/stalagmite, left violet-blue crystal cluster, small right crystals, flat open cracked combat floor, front rock corners, central pool and natural stone bridge at the back, roots on upper-right wall. Night variant of an enclosed cavern: reduce the ambient light spilling from deep rear openings, make the existing crystals' own subtle cool lilac light and reflections more apparent without enlarging crystals or adding any. Preserve readable floor and natural gray-brown rocks. NO visible moon, sky, windows, torches, timber supports or human interventions; keep the original painterly finish and camera exactly.",
+      "estado": "integrado_opcional",
+      "descripcion_visual": "The SAME original natural blue-gray cavern used by the refuge and Cueva del Eco. Preserve every stalactite/stalagmite, left violet-blue crystal cluster, small right crystals, flat open cracked combat floor, front rock corners, central pool and natural stone bridge at the back, roots on upper-right wall. Night variant of an enclosed cavern: reduce the ambient light spilling from deep rear openings, make the existing crystals' own subtle cool lilac light and reflections more apparent without enlarging crystals or adding any. Preserve readable floor and natural gray-brown rocks. NO visible moon, sky, windows, torches, timber supports or human interventions; keep the original painterly finish and camera exactly.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-a395b782-41db-4179-80fa-4dfcbdbaf324.png",
+      "revision_visual": "Mantiene cueva original, estalactitas, cristales, puente natural, agua y suelo. Iluminación tenue de cristales sin cielo ni intervención humana.",
+      "sha256": "afd2c3abd6f446f946149a853da88dec89d5cbb68b3b3191a08b189432cd7b07",
+      "uso_horario": "luz_constante",
+      "noche_en_juego": "game/images/bg/bg_combate_cueva.png",
+      "revision_alcance": "Conservar la iluminación subterránea a cualquier hora por indicación vigente de Gerardo"
+    },
+    {
+      "id": "bg_norte_bosque_rocas",
+      "nombre": "Cruce de la ladera · noche",
+      "categoria": "variante de fondo",
+      "region": "sendero_montana / mirador_montana / sendero_rocas_ciudadela",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_norte_bosque_rocas-v1.png",
+      "noche": "game/images/bg/bg_norte_bosque_rocas-noche-v1.png",
+      "nodos": [
+        "sendero_montana",
+        "mirador_montana",
+        "sendero_rocas_ciudadela"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_norte_bosque_rocas-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the landscape aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Low north mountain slope, mixture of woods and open pale rock. Preserve same front trail crossing and rising to upper-right, flanking leafy trunks, all rocks, daisies/blue flowers, middle valley forest and lake, distant waterfall and snowy mountains. Night sky and gentle moonlight on rocks, lake and trail, cool dark foliage with small silver rim highlights, foreground clearly walkable. There are NO existing lamps: add none, no torches, glowing flowers or new path branches. Retain exactly all terrain shapes and trees; no redesign.",
+      "estado": "integrado",
+      "descripcion_visual": "Low north mountain slope, mixture of woods and open pale rock. Preserve same front trail crossing and rising to upper-right, flanking leafy trunks, all rocks, daisies/blue flowers, middle valley forest and lake, distant waterfall and snowy mountains. Night sky and gentle moonlight on rocks, lake and trail, cool dark foliage with small silver rim highlights, foreground clearly walkable. There are NO existing lamps: add none, no torches, glowing flowers or new path branches. Retain exactly all terrain shapes and trees; no redesign.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-0ef6f766-66c4-426f-91dc-1345213ca172.png",
+      "revision_visual": "Conserva sendero, árboles, rocas, flores, valle, lago y cascada. Noche lunar legible sin añadir alumbrado ni caminos.",
+      "sha256": "778615598874f1dbb35efef02e2f81021819eb8e35f7e8661e04836c04dd0db8"
+    },
+    {
+      "id": "bg_orfanato",
+      "nombre": "Orfanato · noche",
+      "categoria": "variante de fondo",
+      "region": "orfanato_ciudadela",
+      "tipo_luz": "interior",
+      "dia": "game/images/bg/bg_orfanato-ciudadela-v1.png",
+      "noche": "game/images/bg/bg_orfanato-noche-v1.png",
+      "nodos": [
+        "orfanato_ciudadela"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz nocturna por las ventanas y lámparas o velas existentes; conservar muebles y pasos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_orfanato-ciudadela-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the DAY TARGET's native aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: This DAY TARGET is 1536x1024, aspect ratio 3:2. Preserve that same 3:2 canvas and full composition; DO NOT widen it to 16:9, crop, or shift furniture. The orphanage has four small beds across the back wall (two on each side of central window), same bookshelves with wooden toys, central table and stools, front-left table and stools, toy cart below left shelf, right arch into reading-room chairs. Preserve every bed/toy/shelf and the original central floor area. Night through the SAME pointed leaded windows, identical city silhouette. Only existing two hanging lanterns and right bedside lantern glow gently amber, cool window fill, remove sunshine. No extra beds, toys, lamps, people or heraldry.",
+      "estado": "integrado",
+      "descripcion_visual": "This DAY TARGET is 1536x1024, aspect ratio 3:2. Preserve that same 3:2 canvas and full composition; DO NOT widen it to 16:9, crop, or shift furniture. The orphanage has four small beds across the back wall (two on each side of central window), same bookshelves with wooden toys, central table and stools, front-left table and stools, toy cart below left shelf, right arch into reading-room chairs. Preserve every bed/toy/shelf and the original central floor area. Night through the SAME pointed leaded windows, identical city silhouette. Only existing two hanging lanterns and right bedside lantern glow gently amber, cool window fill, remove sunshine. No extra beds, toys, lamps, people or heraldry.",
+      "resolucion_real": [
+        1536,
+        1024
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-1c55770d-b3d2-4fd4-8956-be02ccfd563d.png",
+      "revision_visual": "Acuarela conservada, encuadre 3:2 y cuatro camas intactas. Ventanas nocturnas azules y lámparas existentes cálidas; se mantienen muebles, libros, juguetes y distribución.",
+      "sha256": "c6d5d13859f38c03e1b9ba289f478a358d7bea10feb0ea174d8a4463b8dc59be"
+    },
+    {
+      "id": "bg_coliseo_exterior",
+      "nombre": "Entrada del Coliseo · noche",
+      "categoria": "variante de fondo",
+      "region": "entrada_coliseo",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_coliseo_exterior-v2.png",
+      "noche": "game/images/bg/bg_coliseo_exterior-noche-v1.png",
+      "nodos": [
+        "entrada_coliseo"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_coliseo_exterior-v2.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the DAY TARGET's native aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Citadel coliseum outer facade: preserve exact huge oval arcaded pale stone building, central ornate closed blue double gates, twin small towers, balconies, carved trim, stairways, trees/vines/flowers, existing wall and tall branching street lamps, three benches along facade and empty cobbled foreground. Painted midnight sky, restrained silver-blue stone and warm light from ONLY the existing lanterns and dim glow inside existing arcade openings. Keep gateway and every arch position. No open doors, added torches, flags, crowds, new architecture or changed paving.",
+      "estado": "integrado",
+      "descripcion_visual": "Citadel coliseum outer facade: preserve exact huge oval arcaded pale stone building, central ornate closed blue double gates, twin small towers, balconies, carved trim, stairways, trees/vines/flowers, existing wall and tall branching street lamps, three benches along facade and empty cobbled foreground. Painted midnight sky, restrained silver-blue stone and warm light from ONLY the existing lanterns and dim glow inside existing arcade openings. Keep gateway and every arch position. No open doors, added torches, flags, crowds, new architecture or changed paving.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-89d29d1a-f59e-45a1-a39e-296272fb8ba6.png",
+      "revision_visual": "Misma fachada, puerta azul, arcadas, torres, vegetación, bancos y pavimento. Noche legible con farolas y luces existentes; acabado acuarela fiel.",
+      "sha256": "55c619ed17e8f43962590f257402108bb992968b1f34e8650c9e97d6b40d2229"
+    },
+    {
+      "id": "bg_norte_senderos",
+      "nombre": "Camino del norte · noche",
+      "categoria": "variante de fondo",
+      "region": "camino_norte_escolta / paso_montanoso / cantera_norte",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_norte_senderos-v1.png",
+      "noche": "game/images/bg/bg_norte_senderos-noche-v1.png",
+      "nodos": [
+        "camino_norte_escolta",
+        "paso_montanoso",
+        "cantera_norte"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_norte_senderos-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the DAY TARGET's native aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Middle northern mountain route: SAME broad dirt foreground splitting uphill-left and uphill-right, scattered pale rocks, small leafy trees, grasses/flowers, distant SAME stone viaduct, valley lake and snow peaks. Convert to moonlit midnight: dark blue sky with restrained stars, silver highlights on trail and stone, cool soft shadows in trees. Maintain exactly BOTH path branches and all mountain/lake/bridge geometry. No lamps, fires, travelers, new vegetation, magic glows or additional routes. Keep every trail legible.",
+      "estado": "integrado",
+      "descripcion_visual": "Middle northern mountain route: SAME broad dirt foreground splitting uphill-left and uphill-right, scattered pale rocks, small leafy trees, grasses/flowers, distant SAME stone viaduct, valley lake and snow peaks. Convert to moonlit midnight: dark blue sky with restrained stars, silver highlights on trail and stone, cool soft shadows in trees. Maintain exactly BOTH path branches and all mountain/lake/bridge geometry. No lamps, fires, travelers, new vegetation, magic glows or additional routes. Keep every trail legible.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-e09866e9-b7c4-4a1f-b146-a11ac3b2d751.png",
+      "revision_visual": "Se conserva el cruce del sendero, laderas, vegetación, puente, agua y montañas. Luz lunar sin lámparas ni estructuras añadidas; acuarela consistente.",
+      "sha256": "b1ce61b783940f0aff6501e695c04d7961915469892735df79e418b55e4d2894"
+    },
+    {
+      "id": "bg_norte_campamento",
+      "nombre": "Campamento de la caravana · noche",
+      "categoria": "variante de fondo",
+      "region": "campamento_escolta",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_norte_campamento-v1.png",
+      "noche": "game/images/bg/bg_norte_campamento-noche-v1.png",
+      "nodos": [
+        "campamento_escolta"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_norte_campamento-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the DAY TARGET's native aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Caravan camp on northern hillside. Preserve exact two ivory tents at left, cooking tripod/pot between tents, tent-post small existing lantern, barrel/wood crates, covered wagon at center-right, rope safety fence, uphill trail behind tents, original cliffs and distant city/viaduct/lake/mountains. Night sky and restrained moonlit terrain. Existing small lantern at left tent lights warmly; the tiny already-present cooking embers under the pot may glow softly, not become a new large campfire. Tiny SAME distant city windows. Keep tents and wagon precisely, clear staging floor. No new camp equipment, horses, people or flags.",
+      "estado": "integrado",
+      "descripcion_visual": "Caravan camp on northern hillside. Preserve exact two ivory tents at left, cooking tripod/pot between tents, tent-post small existing lantern, barrel/wood crates, covered wagon at center-right, rope safety fence, uphill trail behind tents, original cliffs and distant city/viaduct/lake/mountains. Night sky and restrained moonlit terrain. Existing small lantern at left tent lights warmly; the tiny already-present cooking embers under the pot may glow softly, not become a new large campfire. Tiny SAME distant city windows. Keep tents and wagon precisely, clear staging floor. No new camp equipment, horses, people or flags.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-da3412db-a95f-47b5-bd04-96736749fa1a.png",
+      "revision_visual": "Se mantienen dos tiendas, carro, cocina, farol, cuerda y ladera. Luz cálida limitada a farol y brasas existentes; ciudad distante iluminada y acuarela nocturna legible.",
+      "sha256": "013f71511950f680855694f8eb691ebf17f1295e1c5acca55bac24317681c02e"
+    },
+    {
+      "id": "bg_montana_cantera",
+      "nombre": "Fondo de la cantera · noche",
+      "categoria": "variante de fondo",
+      "region": "fondo_cantera",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_montana_cantera-v1.png",
+      "noche": "game/images/bg/bg_montana_cantera-noche-v1.png",
+      "nodos": [
+        "fondo_cantera"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_montana_cantera-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the DAY TARGET's native aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Mountain quarry with broad empty leveled foreground, terraced pale cut rock walls, original wood crane at far-left holding the SAME hanging stone block on rope/pulley, carts, crates, ladders/tools against walls, thin trees and climbing trail in upper center/right. Convert sky to midnight and use natural soft silver-blue moonlight; there are no lamps or torches, add none. Preserve terrain outline, suspended block, every crane strut, cart and tool position. Keep foreground rock texture and trail readable, avoid solid black shadows and new mining structures.",
+      "estado": "integrado",
+      "descripcion_visual": "Mountain quarry with broad empty leveled foreground, terraced pale cut rock walls, original wood crane at far-left holding the SAME hanging stone block on rope/pulley, carts, crates, ladders/tools against walls, thin trees and climbing trail in upper center/right. Convert sky to midnight and use natural soft silver-blue moonlight; there are no lamps or torches, add none. Preserve terrain outline, suspended block, every crane strut, cart and tool position. Keep foreground rock texture and trail readable, avoid solid black shadows and new mining structures.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-a8a4745f-2b69-4f03-8192-de9e0af9fc3f.png",
+      "revision_visual": "Geometría de cantera y terrazas conservada, con grúa, bloque suspendido, carros, cajas y herramientas en su sitio. Noche lunar sin luminarias añadidas.",
+      "sha256": "c3acad0dbae6a6f5839c4d197b2cdd7f82a20c80edc9c37c5fb557dbb87a38d8"
+    },
+    {
+      "id": "bg_norte_ladera_alta",
+      "nombre": "Collado de la caravana · noche",
+      "categoria": "variante de fondo",
+      "region": "collado_caravana",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_norte_ladera_alta-v1.png",
+      "noche": "game/images/bg/bg_norte_ladera_alta-noche-v1.png",
+      "nodos": [
+        "collado_caravana"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_norte_ladera_alta-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the DAY TARGET's native aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: High northern rocky slope/collado: same broad ascending trail winding up right cliff, worn stone steps upper-right, huge pale rock faces, small shrubs/grass, distant left city and viaduct over valley, lake, forest and snow mountains. Natural moonlit midnight, cool stone with gentle silver fill and soft edge shadows, tiny lights only in existing distant city windows. Preserve every step/rock/trail bend. No new lamps, torches, road branches, buildings, travelers or altered vegetation; path remains easy to distinguish.",
+      "estado": "integrado",
+      "descripcion_visual": "High northern rocky slope/collado: same broad ascending trail winding up right cliff, worn stone steps upper-right, huge pale rock faces, small shrubs/grass, distant left city and viaduct over valley, lake, forest and snow mountains. Natural moonlit midnight, cool stone with gentle silver fill and soft edge shadows, tiny lights only in existing distant city windows. Preserve every step/rock/trail bend. No new lamps, torches, road branches, buildings, travelers or altered vegetation; path remains easy to distinguish.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3dbb5455-6641-4c1d-a1b1-1fc05567a34f.png",
+      "revision_visual": "Pendiente, escalones, rocas y panorama de valle conservados; ciudad distante cálida y camino legible bajo iluminación lunar. Acuarela fiel.",
+      "sha256": "8b9cb6b771afbeca7c0f9bb5a3fd7478afb16008abfad2b09de4bef6c040e054"
+    },
+    {
+      "id": "bg_norte_desfiladero",
+      "nombre": "Desfiladero del norte · noche",
+      "categoria": "variante de fondo",
+      "region": "desfiladero_norte",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_norte_desfiladero-v1.png",
+      "noche": "game/images/bg/bg_norte_desfiladero-noche-v1.png",
+      "nodos": [
+        "desfiladero_norte"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_norte_desfiladero-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the DAY TARGET's native aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: High narrow rocky gorge above the caravan. Preserve exact huge left cliff face, distant spires and fog bank deep in canyon, broad front path bending uphill-right in switchbacks, each worn step, scattered shrubs and rocks, upper-right pass and sparse trees. Convert sky/fog to restrained moonlit midnight with soft silver-blue rock faces and visible trail. No lamps, fire, new paths, handrails, buildings or travelers. Keep all cliff silhouettes and direction of ascent exactly; painterly watercolor night, no dramatic storm or heavy new fog.",
+      "estado": "integrado",
+      "descripcion_visual": "High narrow rocky gorge above the caravan. Preserve exact huge left cliff face, distant spires and fog bank deep in canyon, broad front path bending uphill-right in switchbacks, each worn step, scattered shrubs and rocks, upper-right pass and sparse trees. Convert sky/fog to restrained moonlit midnight with soft silver-blue rock faces and visible trail. No lamps, fire, new paths, handrails, buildings or travelers. Keep all cliff silhouettes and direction of ascent exactly; painterly watercolor night, no dramatic storm or heavy new fog.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-1e53a125-48ed-4236-9d0c-b30f1bd332ce.png",
+      "revision_visual": "Desfiladero y sendero ascendente conservan el trazado y las paredes rocosas. Luz lunar legible, niebla en el mismo barranco y acabado acuarela; sin luminarias añadidas.",
+      "sha256": "a183620303d54ff670e768b27afe71e57db8c73d3af86227982f1092a4406f96"
+    },
+    {
+      "id": "bg_norte_cresta",
+      "nombre": "Cresta montañosa · noche",
+      "categoria": "variante de fondo",
+      "region": "cresta_norte",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_norte_cresta-v1.png",
+      "noche": "game/images/bg/bg_norte_cresta-noche-v1.png",
+      "nodos": [
+        "cresta_norte"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_norte_cresta-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the DAY TARGET's native aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Exposed high mountain ridge: SAME broad front stone path, irregular steps ascending the right rock wall and continuing over the upper-right crest, scattered tiny shrubs/flowers, left panoramic valley lake, wooded ridges, snow peaks and clouds/fog below. Night sky with restrained stars and gentle lunar fill; silver light on rocks and lake, blue-gray fog in the SAME position. No lamps, campfires, added paths or structures. Preserve every ridge silhouette and stair shape and ensure the climbing path is legible.",
+      "estado": "integrado",
+      "descripcion_visual": "Exposed high mountain ridge: SAME broad front stone path, irregular steps ascending the right rock wall and continuing over the upper-right crest, scattered tiny shrubs/flowers, left panoramic valley lake, wooded ridges, snow peaks and clouds/fog below. Night sky with restrained stars and gentle lunar fill; silver light on rocks and lake, blue-gray fog in the SAME position. No lamps, campfires, added paths or structures. Preserve every ridge silhouette and stair shape and ensure the climbing path is legible.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-6a04abf6-4bb8-4d3d-aced-c27c334f1eec.png",
+      "revision_visual": "Misma cresta, escalera por la derecha y valle panorámico. Cielo nocturno y reflejos lunares conservan geometría y claridad del camino.",
+      "sha256": "9866f23e5951ba3f094c401c69231f5aae4bce480ed3661a1b7780ebd10ff391"
+    },
+    {
+      "id": "bg_cueva_rocas_minera",
+      "nombre": "Cueva de las Rocas · noche",
+      "categoria": "variante de fondo",
+      "region": "cueva_rocas_norte",
+      "tipo_luz": "subterráneo",
+      "dia": "game/images/bg/bg_cueva_rocas_minera-v1.png",
+      "noche": "game/images/bg/bg_cueva_rocas_minera-noche-v1.png",
+      "nodos": [
+        "cueva_rocas_norte"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Conservar la roca y los soportes; iluminación de las lámparas o cristales ya presentes. Sin luz de luna ni estrellas si la cámara no tiene acceso al exterior.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_cueva_rocas_minera-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the DAY TARGET's native aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: The SAME ochre Cave of Rocks partly worked by miners, an enclosed cavern with large clear dusty floor, natural rough ochre walls/stalactites, large left timber support and hanging lantern, rear-right timber-framed mined passage with its lantern, left crates/bucket/pickaxe/shovel, leaning planks along far-right wall and dark foreground rock corners. Night is a restrained interior relighting: reduce diffuse ambient fill while keeping local amber light from ONLY the two existing lanterns, warm ochre rock close to flames and cooler neutral gray-brown shadows between pools. Preserve all tunnel and beam geometry and tools. No moon/sky/window, new lamps, crystals, people, mining equipment or altered rock colors/materials.",
+      "estado": "luz_constante",
+      "descripcion_visual": "The SAME ochre Cave of Rocks partly worked by miners, an enclosed cavern with large clear dusty floor, natural rough ochre walls/stalactites, large left timber support and hanging lantern, rear-right timber-framed mined passage with its lantern, left crates/bucket/pickaxe/shovel, leaning planks along far-right wall and dark foreground rock corners. Night is a restrained interior relighting: reduce diffuse ambient fill while keeping local amber light from ONLY the two existing lanterns, warm ochre rock close to flames and cooler neutral gray-brown shadows between pools. Preserve all tunnel and beam geometry and tools. No moon/sky/window, new lamps, crystals, people, mining equipment or altered rock colors/materials.",
+      "uso_horario": "luz_constante",
+      "noche_en_juego": "game/images/bg/bg_cueva_rocas_minera-v1.png",
+      "revision_alcance": "Conservar la iluminación subterránea a cualquier hora por indicación vigente de Gerardo"
+    },
+    {
+      "id": "bg_costa_claro",
+      "nombre": "Claro costero · noche",
+      "categoria": "variante de fondo",
+      "region": "costa_claro",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_costa_claro-v1.png",
+      "noche": "game/images/bg/bg_costa_claro-noche-v1.png",
+      "nodos": [
+        "costa_claro"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_costa_claro-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the DAY TARGET's native aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Open coastal clearing, exact enormous left framing tree and trunks, dirt foreground path opening onto flat meadow with scattered trees, two low wooden fence segments left and right, flowers and rocks, distant curving cliff coastline and ocean. Preserve every tree, fence, trail and coastline. Painted night sky with soft moonlight, silver wave reflections and cool readable ground; no lamps, fires, added buildings or people.",
+      "estado": "integrado",
+      "descripcion_visual": "Open coastal clearing, exact enormous left framing tree and trunks, dirt foreground path opening onto flat meadow with scattered trees, two low wooden fence segments left and right, flowers and rocks, distant curving cliff coastline and ocean. Preserve every tree, fence, trail and coastline. Painted night sky with soft moonlight, silver wave reflections and cool readable ground; no lamps, fires, added buildings or people.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-3ce2de41-1426-4363-b19c-21146a54708b.png",
+      "revision_visual": "Árbol izquierdo, cercas, camino abierto, pradera, rocas y costa conservados. Noche pintada con reflejo lunar sobre el mar; sin instalaciones añadidas.",
+      "sha256": "aa8da63e7b4d0b474a1035b23fdf33699338082a2217652b5a1fa5a45520da44"
+    },
+    {
+      "id": "bg_costa_barranco",
+      "nombre": "Mirador del barranco · noche",
+      "categoria": "variante de fondo",
+      "region": "costa_barranco",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_costa_barranco-v1.png",
+      "noche": "game/images/bg/bg_costa_barranco-noche-v1.png",
+      "nodos": [
+        "costa_barranco"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_costa_barranco-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the DAY TARGET's native aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Coastal cliff lookout: same flat grassy rocky foreground ledge, large trees framing left and upper edge, sloping forested cliffs, pale coastal rock stacks, wide right ocean and distant faint city silhouette. Exact coast and cliff geometry. Night sky, restrained moon and stars, soft cool rock illumination and silver waves, no lamps, fires or manmade additions.",
+      "estado": "integrado",
+      "descripcion_visual": "Coastal cliff lookout: same flat grassy rocky foreground ledge, large trees framing left and upper edge, sloping forested cliffs, pale coastal rock stacks, wide right ocean and distant faint city silhouette. Exact coast and cliff geometry. Night sky, restrained moon and stars, soft cool rock illumination and silver waves, no lamps, fires or manmade additions.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-7c0c1a24-afbd-4506-baf1-84068ea7a9cc.png",
+      "revision_visual": "Mirador, árboles, escalones rocosos, acantilados e islotes mantienen el diseño. Luz lunar sobre mar y terreno, acuarela legible sin estructuras nuevas.",
+      "sha256": "29aa620f61c18ec2aa88032601c2c6eb2408579e7ed4850a855efe4013802ea8"
+    },
+    {
+      "id": "bg_costa_cabana",
+      "nombre": "Cabaña del barranco · noche",
+      "categoria": "variante de fondo",
+      "region": "costa_cabana",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_costa_cabana-v1.png",
+      "noche": "game/images/bg/bg_costa_cabana-noche-v1.png",
+      "nodos": [
+        "costa_cabana"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Luz de luna discreta, cielo nocturno y sombras coherentes; encender solo luminarias existentes. Sin añadir arquitectura, caminos u objetos.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_costa_cabana-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the DAY TARGET's native aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: Stone-and-timber coastal cabin under original large trees at left: same chimney, shingled roof, blue-paned left window, vertical wooden closed door with iron strap/ring, single EXISTING lantern to the right of door, firewood/crates/barrels, rock steps climbing up-center to original railing, right foreground fence and ocean/cliffs. Night sky and lunar sea; light only the existing wall lantern and a subtle warm glow in the same window. Keep door closed and all stairs, buildings and objects precisely; no new passage, people or flags.",
+      "estado": "integrado",
+      "descripcion_visual": "Stone-and-timber coastal cabin under original large trees at left: same chimney, shingled roof, blue-paned left window, vertical wooden closed door with iron strap/ring, single EXISTING lantern to the right of door, firewood/crates/barrels, rock steps climbing up-center to original railing, right foreground fence and ocean/cliffs. Night sky and lunar sea; light only the existing wall lantern and a subtle warm glow in the same window. Keep door closed and all stairs, buildings and objects precisely; no new passage, people or flags.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-4ba69568-5653-494b-a796-95e9f7c50ec9.png",
+      "revision_visual": "Cabaña, puerta, ventana, escalera, chimenea, vegetación y costa conservados. Farol existente y ventana iluminados; noche pintada sin añadir pasadizo ni cambiar arquitectura.",
+      "sha256": "c488c1bb2f0f5cde9e55baf9d0367b84f896e308258d13ee9641a1003cb1a04c"
+    },
+    {
+      "id": "bg_mina_entrada",
+      "nombre": "Entrada de la mina · noche",
+      "categoria": "variante de fondo",
+      "region": "mina_entrada",
+      "tipo_luz": "exterior",
+      "dia": "game/images/bg/bg_mina_entrada-v1.png",
+      "noche": "game/images/bg/bg_mina_entrada-noche-v1.png",
+      "nodos": [
+        "mina_entrada"
+      ],
+      "composicion": "Entrada exterior: conservar portal, cantera, valle y cielo; noche en el exterior y lámparas existentes dentro del túnel.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_mina_entrada-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Target diurno, maestro y referencia nocturna revisados; descripción concreta y prompt completos",
+      "prompt": "Use case: lighting-weather. Asset type: Braviestale production background, one opaque full-frame PNG, preserve the DAY TARGET's native aspect ratio. Image 1 is the DAY EDIT TARGET of this exact place. Image 2 is the APPROVED watercolor/anime finish master ONLY; copy no city, architecture or heraldry from it. Image 3 is an existing painted NIGHT exposure reference ONLY, not a location to copy. Convert image 1 to natural painted nighttime while preserving its exact camera, perspective, crop, scale, geometry, paths, silhouette, architecture, furniture and object positions. Do not redesign or rearrange the location. Retain its watercolor brushwork and clear character/dialogue staging space. Remove direct sunshine and sun-cast shadows; use restrained cool ambient fill and coherent local warm light from lamps, candles, hearths or crystals ALREADY PRESENT, not an overall blue filter. Keep the scene clearly readable at night, including the foreground. Do not add people, enemies, new flags/emblems, buildings, extra furnishings, modern lighting, text, UI, weapons, extra roads, dramatic weather, digital grain, photorealism, collages or transparency. Preserve symbols already painted in the target without inventing new heraldry. Specific location and permitted night details: EXTERIOR quarry mine entrance at night. Preserve same pale rock face, large timber portal at middle-right, dark receding tunnel with its THREE EXISTING lamps, foreground dirt staging floor, left wooden railing overlooking open valley/sky, bucket/pickaxes/barrel/crates by portal, right mining cart and rock pile. Exterior sky becomes night with cool lunar fill on cliff, path and valley; existing portal and tunnel lamps glow gently amber at unchanged positions. No new lamps or excavations, no redesign, no people. Underground beyond doorway retains its local lamp lighting.",
+      "estado": "integrado",
+      "descripcion_visual": "EXTERIOR quarry mine entrance at night. Preserve same pale rock face, large timber portal at middle-right, dark receding tunnel with its THREE EXISTING lamps, foreground dirt staging floor, left wooden railing overlooking open valley/sky, bucket/pickaxes/barrel/crates by portal, right mining cart and rock pile. Exterior sky becomes night with cool lunar fill on cliff, path and valley; existing portal and tunnel lamps glow gently amber at unchanged positions. No new lamps or excavations, no redesign, no people. Underground beyond doorway retains its local lamp lighting.",
+      "resolucion_real": [
+        1672,
+        941
+      ],
+      "original_generado": "/home/gerardo/.codex/generated_images/01a1180b-f437-7f70-aaed-19833f216810/exec-9ac3a8b7-4fb1-405d-9724-8dc83542ad81.png",
+      "revision_visual": "La entrada exterior conserva portal de madera, herramientas, carro, cantera y vista del valle. Cielo nocturno y luz lunar exterior; las tres lámparas del túnel siguen en su ubicación.",
+      "sha256": "fe178b4606d85d286429d8b5e176c3c4a835a0f907e5c37cbb734844e48036c3"
+    },
+    {
+      "id": "bg_mina_tunel_1",
+      "nombre": "Túnel de la mina I · noche",
+      "categoria": "variante de fondo",
+      "region": "mina_tunel_1 / subsuelo_tramo_7",
+      "tipo_luz": "subterráneo",
+      "dia": "game/images/bg/bg_mina_tunel_1-v1.png",
+      "noche": "game/images/bg/bg_mina_tunel_1-noche-v1.png",
+      "nodos": [
+        "mina_tunel_1",
+        "subsuelo_tramo_7"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Conservar la roca y los soportes; iluminación de las lámparas o cristales ya presentes. Sin luz de luna ni estrellas si la cámara no tiene acceso al exterior.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_mina_tunel_1-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Falta inspección visual y descripción concreta del target antes de generar",
+      "prompt": null,
+      "estado": "luz_constante",
+      "uso_horario": "luz_constante",
+      "noche_en_juego": "game/images/bg/bg_mina_tunel_1-v1.png",
+      "revision_alcance": "Conservar la iluminación subterránea a cualquier hora por indicación vigente de Gerardo"
+    },
+    {
+      "id": "bg_mina_tunel_2",
+      "nombre": "Túnel de la mina II · noche",
+      "categoria": "variante de fondo",
+      "region": "mina_tunel_2 / subsuelo_tramo_6",
+      "tipo_luz": "subterráneo",
+      "dia": "game/images/bg/bg_mina_tunel_2-v1.png",
+      "noche": "game/images/bg/bg_mina_tunel_2-noche-v1.png",
+      "nodos": [
+        "mina_tunel_2",
+        "subsuelo_tramo_6"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Conservar la roca y los soportes; iluminación de las lámparas o cristales ya presentes. Sin luz de luna ni estrellas si la cámara no tiene acceso al exterior.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_mina_tunel_2-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Falta inspección visual y descripción concreta del target antes de generar",
+      "prompt": null,
+      "estado": "luz_constante",
+      "uso_horario": "luz_constante",
+      "noche_en_juego": "game/images/bg/bg_mina_tunel_2-v1.png",
+      "revision_alcance": "Conservar la iluminación subterránea a cualquier hora por indicación vigente de Gerardo"
+    },
+    {
+      "id": "bg_mina_refugio",
+      "nombre": "Refugio de mineros · noche",
+      "categoria": "variante de fondo",
+      "region": "mina_refugio",
+      "tipo_luz": "subterráneo",
+      "dia": "game/images/bg/bg_mina_refugio-v1.png",
+      "noche": "game/images/bg/bg_mina_refugio-noche-v1.png",
+      "nodos": [
+        "mina_refugio"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Conservar la roca y los soportes; iluminación de las lámparas o cristales ya presentes. Sin luz de luna ni estrellas si la cámara no tiene acceso al exterior.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_mina_refugio-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Falta inspección visual y descripción concreta del target antes de generar",
+      "prompt": null,
+      "estado": "luz_constante",
+      "uso_horario": "luz_constante",
+      "noche_en_juego": "game/images/bg/bg_mina_refugio-v1.png",
+      "revision_alcance": "Conservar la iluminación subterránea a cualquier hora por indicación vigente de Gerardo"
+    },
+    {
+      "id": "bg_subsuelo_roca_mixta",
+      "nombre": "Galería subterránea 1 · noche",
+      "categoria": "variante de fondo",
+      "region": "subsuelo_tramo_1 / subsuelo_tramo_2",
+      "tipo_luz": "subterráneo",
+      "dia": "game/images/bg/bg_subsuelo_roca_mixta-v1.png",
+      "noche": "game/images/bg/bg_subsuelo_roca_mixta-noche-v1.png",
+      "nodos": [
+        "subsuelo_tramo_1",
+        "subsuelo_tramo_2"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Conservar la roca y los soportes; iluminación de las lámparas o cristales ya presentes. Sin luz de luna ni estrellas si la cámara no tiene acceso al exterior.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_subsuelo_roca_mixta-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Falta inspección visual y descripción concreta del target antes de generar",
+      "prompt": null,
+      "estado": "luz_constante",
+      "uso_horario": "luz_constante",
+      "noche_en_juego": "game/images/bg/bg_subsuelo_roca_mixta-v1.png",
+      "revision_alcance": "Conservar la iluminación subterránea a cualquier hora por indicación vigente de Gerardo"
+    },
+    {
+      "id": "bg_subsuelo_roca_ocre",
+      "nombre": "Galería subterránea 3 · noche",
+      "categoria": "variante de fondo",
+      "region": "subsuelo_tramo_3 / subsuelo_tramo_4 / subsuelo_tramo_5",
+      "tipo_luz": "subterráneo",
+      "dia": "game/images/bg/bg_subsuelo_roca_ocre-v1.png",
+      "noche": "game/images/bg/bg_subsuelo_roca_ocre-noche-v1.png",
+      "nodos": [
+        "subsuelo_tramo_3",
+        "subsuelo_tramo_4",
+        "subsuelo_tramo_5"
+      ],
+      "composicion": "Mismo encuadre, cámara, escala, geometría y distribución que el recurso diurno. Conservar la roca y los soportes; iluminación de las lámparas o cristales ya presentes. Sin luz de luna ni estrellas si la cámara no tiene acceso al exterior.",
+      "entrega": "PNG opaco; mismo encuadre y proporción que el target; mostrar a 1280x720",
+      "referencias": [
+        "game/images/bg/bg_subsuelo_roca_ocre-v1.png",
+        "docs/arte/BG_CANONICO_CIUDADELA_PLAZA_DIA.png",
+        "game/images/bg/bg_muelle_ballenar-acuarela-noche-v1.png"
+      ],
+      "estado_previo": "Falta inspección visual y descripción concreta del target antes de generar",
+      "prompt": null,
+      "estado": "luz_constante",
+      "uso_horario": "luz_constante",
+      "noche_en_juego": "game/images/bg/bg_subsuelo_roca_ocre-v1.png",
+      "revision_alcance": "Conservar la iluminación subterránea a cualquier hora por indicación vigente de Gerardo"
+    }
+  ],
+  "revision_alcance": "Gerardo aclara que las minas son subterráneas: iluminación constante en siete fondos cerrados. La entrada de mina es exterior y sí tendrá noche. 41 variantes nocturnas necesarias; cueva nocturna ya creada queda opcional solo en F10."
+}

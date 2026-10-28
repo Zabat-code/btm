@@ -1,0 +1,7 @@
+Braviestale — música corregida V3 para revisar.
+14 canciones, 55.16 minutos.
+V1 y V2 conservadas; selector por canción, saltos de sección y muestra final→inicio.
+No integrada en el juego. SFX y ambientes sin cambios.
+Informe: INFORME_CAMBIOS_V3.txt
+Reproductor: http://127.0.0.1:8765/audio-revision-20261011/
+Sólo se carga la canción seleccionada, completa, antes de permitir saltos y mostrar su duración.

@@ -1,0 +1,29 @@
+Auditoría antes de aceptar resultados de Ciudadela · 12 octubre 2026
+Revisión independiente de ruta_reclutamientos y asalto_equipo, más revisión principal.
+Resultados anteriores a esta auditoría: exploratorios descartados, conservados en descartados_antes_auditoria.
+Cambios exclusivos del arnés aislado; ningún ajuste de balance en JH.
+
+Correcciones:
+- El actor se asigna a b.turno para conservar el CTB nativo al reanimar.
+- No conceder cura/reanimación al llegar día 30 por una pelea; sólo conservar descansos realmente ejecutados.
+- Revisar mañana antes de cada intento Sable.
+- Gorrak temporal únicamente durante guardián del Coliseo, no durante incursiones del viaje.
+- Movimientos por conexiones del mapa y filtros de acceso vigentes. Excluir bosque_gris de Aldenbrock de excursiones de Ciudadela.
+- Incursiones con planificación independiente del azar de combate; comparar preparación con eventos de entorno emparejados.
+- Registrar formación que efectivamente puede luchar al llegar al jefe, no sólo pareja deseada.
+- Aprender doble Sable mediante condición nativa al alcanzar15 de afinidad; usar combos disponibles.
+- Renovar apoyos cuando expiran; no excluirlos por haber una escolta entre objetivos.
+- Respetar doce peleas Wren; una excursión se detiene al agotarse el contrato para no seguir simulando sin curandera por error de bucle.
+- Familia original de Theron mazas, Wren punzante, Sable corte, con piezas de Ciudadela y copias suficientes.
+
+Límites conservados y declarados:
+- Equipo inicial ya adquirido y150oro reservados para tres contratos de Wren: condición del escenario, no certificación de economía completa. Coste nominal de armas: dos espadas48, dos arcos60, hacha50, maza45, tridente65 =376 monedas. (Se revisará contra inventario final.)
+- Mochilas0/10/30 del asalto son escenarios condicionados a poseer los objetos; se registra si el oro generado por ruta alcanza para comprarlas. No presentar una mochila no financiable como preparación lograda.
+- Bot compra suministros durante preparación con monedas reales y reserva dinero de contratos. Esto mantiene común la política de progreso antes de variar la mochila final.
+- Niveles mínimos tácticos7 troll/8 Gorrak/9 Sable son decisiones del bot, no bloqueos del juego.
+- Diálogos/recompensas de misión se reproducen como transiciones de estado verificadas después de ganar combates. No es un recorrido humano completo de interfaz y conversaciones.
+- Derrota mortal durante preparación registra intento y carga del estado anterior antes de entrenar; no se cuenta como viaje sin derrotas. Duelo no letal conserva penalización nativa25%.
+- Tiempo real de10min del asalto no certificado por simulación acelerada.
+- Táctica es heurística competente, no estrategia óptima ni estimación universal de habilidad humana.
+
+Correcciones finales: entre rescates sólo suministros de interfaz nativa (poción/tónico), ninguna magia fuera. Antes Destigio se usan suministros aún en fase rescate; después del corte no se cura gratis. Regreso al refugio debe alcanzar templo antes descansar. Asequibilidad de mochila descuenta existencias ya adquiridas y registra coste incremental. Resultados con magia fuera del asalto descartados en descartados_cura_fuera_asalto.

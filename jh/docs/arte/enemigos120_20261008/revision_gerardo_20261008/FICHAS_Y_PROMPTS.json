@@ -1,0 +1,53 @@
+{
+  "fecha": "2026-10-08",
+  "estado": "Correcciones concretas autorizadas; producción general sigue pausada",
+  "instruccion_usuario": "Corregir mano/garra de la arpía salina; encapuchado para aldea, descubierto para Extenia, mascarilla de tela y cambios leves amenazantes; bocetos con muchos menos detalles.",
+  "regla_dorada": "Targets y maestros Mira/Kael vistos y revisados antes de generar. Sin logos nuevos; conservar solo detalles del diseño original. No modificar demos.",
+  "maestros": [
+    "game/images/sprites/mira_capas/base.png",
+    "game/images/sprites/prota1.png"
+  ],
+  "recursos": [
+    {
+      "id": "harpia_salina",
+      "tipo": "sprite",
+      "categoria": "precise-object-edit",
+      "destino": "game/images/enemigos/catalogo120/harpia_salina-garras-v2.png",
+      "target": "game/images/enemigos/harpia_salina1.png",
+      "descripcion": "Corrección anatómica mínima: el sprite tiene dos pies con garras y una sola mano con garra en un brazo/ala; añadir su mano homóloga al otro brazo/ala, sin rediseñar la criatura.",
+      "referencias": [
+        "game/images/enemigos/harpia_salina1.png",
+        "game/images/sprites/mira_capas/base.png",
+        "game/images/sprites/prota1.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Asset type: ONE corrected existing Braviestale Harpía Salina battle sprite, real transparent PNG. Image 1 is the EXACT EDIT TARGET; images 2 and 3 are approved game painterly finish masters only. Make ONE small anatomical correction, preserving the existing bird-faced ivory/gray harpy, exact head, amber eye, beak, crest, feather colors, body, pose, both wings, tail and both existing clawed FEET. The raised scaly CLAWED HAND visible at the screen-RIGHT inner wing already exists. Add its matching scaly clawed HAND at the inner joint of the screen-LEFT wing/arm, close to the left side of her chest, naturally emerging from its own feathered wing-arm with a short forearm. That new left-side hand should clearly have three tapered curled fingers with black talons like the existing raised hand and a believable wrist. The two hands belong to the two existing wing-arms; do NOT add another arm or wing, do NOT change either foot, and do NOT mistake the existing two clawed feet for the missing hand. The new hand can be partially flexed in a threatening pose, but must be visible and readable beside the chest. Keep everything else as close to image 1 as possible: same silhouette, feather style, painterly anime brush texture, line work, shading, perspective and ivory/brown palette. Retain the full creature, all wing tips and all existing toes with a little empty margin. Actual transparent background, no scenery, paper, ground, cast shadow, halo, text, watermark, symbols, new garments or additional figures."
+    },
+    {
+      "id": "destigio_encapuchado",
+      "tipo": "sprite",
+      "categoria": "identity-preserve",
+      "destino": "game/images/sprites/destigio-encapuchado-mascara-v2.png",
+      "target": "game/images/sprites/destigio-asalto-v1.png",
+      "descripcion": "Destigio encapuchado de Ciudadela pasa a la aldea. Añadir mascarilla de la misma tela de la capa y pequeños cambios amenazantes de ropa. Reservar el antiguo sprite descubierto de aldea para Extenia. Sin alterar el rostro superior, identidad ni proporciones.",
+      "referencias": [
+        "game/images/sprites/destigio-asalto-v1.png",
+        "game/images/sprites/mira_capas/base.png",
+        "game/images/sprites/prota1.png"
+      ],
+      "prompt": "Use case: identity-preserve. Asset type: ONE minimally edited existing Destigio hooded full-body sprite for Braviestale, genuinely transparent PNG. Image 1 is the EXACT EDIT TARGET. Images 2 and 3 are approved project hand-painted anime finish masters only. Preserve Destigio's exact adult pale male identity, silver-white hair, cold light eyes, facial structure above the nose, hooded silhouette, full-body three-quarter pose, extended gloved palm, belts, buckled dark boots, layered charcoal-brown cloak, proportions, original brushwork and muted palette. Make only LIGHT costume changes to look more threatening. Add a fitted cloth face covering over the bridge/lower nose, mouth, cheeks and chin, made of the SAME matte charcoal-brown woven fabric as his hood and cloak, visibly folded and tucked into the neck wrap. His eyes and silver fringe remain visible; the lower face is entirely concealed. This is a cloth mask, NOT metal armor, a gas mask, a surgical mask or a skull mask. Slightly deepen the hood shadow at the brow, draw its rim a little lower, raise the wrapped collar, and make the already existing layered cloak shoulder/hem folds slightly sharper and heavier. Convey a cold, threatening look through the unchanged eyes. Keep the same pose, limbs, gloves and overall clothes. No new weapons, spikes, wings, monster anatomy, magical auras, glowing eyes, emblems, banners, ornamental redesign, chains added, background or ground. Full figure head-to-toe, all fingers and boots visible, a small transparent margin on every side, no crop. Genuinely transparent outside silhouette; no atmospheric cloudy backdrop, halo, labels, UI or watermark."
+    }
+  ],
+  "boceto_direccion": "Misma imagen y misma pose, trazo de lápiz rápido e imperfecto, pocos detalles, casi sin sombreado. No fotografía recoloreada ni ilustración de grabado perfecto. Primera muestra sobre arpía corregida; no rehacer el catálogo mientras siga la pausa.",
+  "identidades": {
+    "morwena": "Forma de grifo: cabello castaño, alas negras y crema, cuerpo de león y garras delanteras.",
+    "lothar": "Rey transformado en quimera: cara y barba plateadas, cabezas de carnero y reptil, manto rojo.",
+    "karmilla_arpia": "Forma de arpía: anciana de cabello gris, alas oscuras y ropa hecha jirones."
+  },
+  "asignaciones_destigio": {
+    "aldea": "Versión encapuchada corregida",
+    "ciudadela": "Conserva versión encapuchada corregida",
+    "extenia": "Sprite descubierto original game/images/enemigos/destigio1.png",
+    "ascendido": "Transformación del catálogo existente, no cambiar por inferencia"
+  },
+  "resultados": []
+}

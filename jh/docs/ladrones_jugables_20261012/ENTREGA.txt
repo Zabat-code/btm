@@ -1,0 +1,54 @@
+GREMIO DE LADRONES, CABAÑA Y PIRATAS · JH
+12 octubre 2026 · IMPLEMENTADO EN EL PROYECTO, SIN RECONSTRUIR DEMOS
+
+PARA PROBARLO DESDE EL PRINCIPIO
+Reinicia JH para cargar los scripts nuevos. En F10, elige «Rey de los ladrones · Probar misión completa (partida temporal)». Selecciona el acompañante cuyo plan quieres tener disponible y baja al sur desde el barranco para entrar en la cabaña. La prueba prepara Ren ya terminado, un grupo de tres compañeros, nivel 12, objetos y dinero, sin invulnerabilidad. En la captura, deja como rehén a otro compañero si quieres usar el plan elegido. Termina con el botón inferior o F10: el sistema de pruebas restaura datos y azar de la partida original. No sustituye un guardado de campaña ni aplica recompensas a la partida desde la que se abrió.
+
+PARA JUGAR EN LA CAMPAÑA
+1. Termina la misión de Ren, mediante escolta o denuncia. La cabaña no inicia la nueva historia mientras fugitivo_estado no sea rescatado/delatado.
+2. Lleva dos compañeros disponibles como mínimo. El motor admite dos activos; para la variante de tres se incluye el primer compañero disponible en reserva. La comitiva de esta escena se limita a tres, sin alterar MAX_PARTY_SIZE ni capturar otros NPC del mundo. Si solo hay cero/uno disponible, la entrada avisa y no inicia un cautiverio imposible de resolver.
+3. Desde Puerta Principal: sur a Camino Exterior, este a Claro costero, este a Mirador del barranco y sur a Cabaña del barranco. Descanso y secuestro automáticos en la primera visita válida, una sola vez.
+4. Se recuperan PV/PM de Kael y la comitiva disponible sin revivir caídos. Una franja después el rey propone el trato. Elige quién queda retenido; salen Kael y uno/dos compañeros. El plazo empieza al quedar libre: nueve franjas del reloj del mundo, tres días.
+5. En Plaza Central, habla con el compañero de viaje visible para elegir el plan. Si salen dos, eliges un plan y el otro ayuda en un puesto genérico. Antes de abrir la base puedes preparar/cambiar el plan; una entrada ya abierta conserva el plan del rescate comenzado.
+6. Sigue el lugar indicado en el Diario. Los rescates se realizan por conversaciones y narración: no hay minijuego de sigilo, inspección, humo o runas.
+
+RUTAS
+Elyra: habla con el Custodio del monasterio en biblioteca. Ella realiza la inspección y distrae a los guardias; Kael saca al detenido. El acceso normal al monasterio conserva sus reglas previas, sin bloquear los otros arcos.
+Sable: mismo custodio. Esperan a la noche; la infiltración se cuenta en diálogos. El segundo compañero vigila afuera. Sacan al detenido.
+Theron: mismo custodio. Excusa del cuaderno, fuego pequeño en habitación vacía, humo/evacuación y ayuda para apagarlo; Kael saca al detenido. No se otorga una magia nueva ni se crea un sistema de incendio.
+Mira: habla con el vigilante de la cabaña. Esperan a la noche; observa dónde entra alguien y oye la clave. Liberan al compañero antes del jefe obligatorio.
+Wren: vigilante de la cabaña. Su magia ubica el mecanismo; rompe la runa. No exige la contraseña ni adelanta True Dispel de Alindras. Liberan al compañero antes del jefe obligatorio. Es acción de guion, no hechizo nuevo en su menú.
+Dorian: vigilante de la cabaña. Rompe accidentalmente el acceso mientras desmonta lo que lo tapa. Tres batallas de tres ladrones, sin descanso automático, después libera al compañero y enfrenta al rey. Oleadas ganadas guardadas: retirarse/perder no repite esas oleadas ni da premios dobles.
+
+INTERCAMBIO Y ENGAÑO
+Tras Elyra/Sable/Theron, vuelve al vigilante de la cabaña con el detenido. Este explica que reconocía las reservas del monasterio para el gran golpe. El rey miente sobre revolución/reparto: quiere marcharse en su barco con algunos miembros. Cumple el intercambio y libera al rehén. El jugador elige enfrentar al jefe o salir con el grupo.
+Mira/Wren/Dorian no necesitan rescatar a ese detenido: encuentran en la base listas de reservas y plazas del barco, y el rey confirma su prioridad. Por estas rutas directas el combate es obligatorio para cerrar el enfrentamiento; una derrota permite retroceder y prepararse, no concede el final de escape del intercambio.
+La voz del rey usa atención personal, comida y pertenencia para exigir obediencia. Diálogos originales, sin nombres/frases/vestuario copiados de Dutch. Personajes funcionales nuevos: rey, vigilante, detenido y custodio. El punto de planificación usa la imagen del acompañante disponible, no una persona ajena al equipo.
+Ren conserva su misión, pagas y desenlaces; su testimonio cambia de experimentos a un dirigente torturando a un ladrón en el sótano. Ren no pertenece a la banda, no conoce al detenido y no identifica al torturador como Occam por defecto. Diarios de partidas antiguas pueden conservar el texto histórico: no se reescriben automáticamente.
+
+JEFE
+Rey con Don de Sombra y dos ladrones que imitan su apariencia. Sus imágenes vivas tienen el mismo tamaño; los imitadores copian ataque, defensa, agilidad, magia, defensa mágica, atributos auxiliares, PM y evasión del rey, manteniendo PV de ladrones normales. No adquieren por ello todas sus magias.
+Invisibilidad es buff positivo: evasión base 0,15 pasa a 0,30, durante las siguientes tres acciones del rey. No lo vuelve invisible visualmente ni impide seleccionarlo. La lanza al inicio de su ciclo de cinco acciones; Disipar puede retirarla como otro buff. Usa indicador existente de evasión/vuelo, sin efectos gráficos nuevos.
+Daga: solo un golpe que conecta y causa daño tira 50% de aplicar estado; si sale positivo, elige veneno o sangrado al 50/50. Nunca ambos. Se respetan protecciones/inmunidades existentes, incluido el acuerdo de Proteger sobre probabilidades del 50%. Los estados duran tres acciones del afectado.
+Al caer un imitador, se revela un segundo el ladrón original y sale del combate; no tiene una segunda barra. El rey derrotado y la banda se retiran sin nueva muerte narrativa obligatoria. Los combates de esta historia permiten retirada/derrota narrativa y recursos al 25% por la regla no mortal del motor; no invalidan las peleas obligatorias porque hay que volver a vencerlas para cerrar esas rutas.
+Nivel del encuentro fijado al capturar: nivel de Kael+2, entre 10 y 18. Reaparición final pirata entre 20 y 40 según nivel al llegar. Parámetros provisionales; requieren playtest de dificultad real, especialmente Dorian. No se cambia la dificultad de Destigio u otros enemigos.
+
+PLAZO, ASALTO Y MISIÓN OMITIDA
+El plazo deja de exigir el rescate cuando el rehén ya está libre; esperar no completa un jefe obligatorio pendiente. Si vence el plazo con un rehén aún retenido y sin asalto, la banda abandona el trato, libera al rehén y parte: decisión de integración necesaria para el caso que quedó abierto, sin matar compañeros automáticamente.
+Si empieza el asalto, se libera al rehén ANTES de construir el roster del evento. El ataque del día 30 se conserva. La banda huye y puede reaparecer como piratas, incluso si no hiciste su misión. Guardadas ya posteriores al asalto reciben esta continuidad al regresar al loop/viajar, sin repetir el ataque.
+Salir después del intercambio deja un día antes del robo y partida. El robo se informa por noticias del monasterio; en la huida por asalto no se presume que haya ocurrido. Se cancela cualquier trato pendiente sin duplicar premios o revivir personajes. Liberar del cautiverio de ladrones no equivale a salvar al compañero de los peligros propios del asalto.
+
+PIRATAS Y CASA
+En los viajes normales de barco: tres encuentros sucesivos, como máximo uno por número de viaje. Primeros dos: tres ladrones; tercero: rey e imitadores. Se puede repeler el abordaje o maniobrar y seguir. Una derrota vuelve a dejar el viaje pendiente, sin cambiar puerto ni consumir un día de navegación. Al superar/evitar la tercera aparición, la banda deja de perseguir esta ruta. Este número y cierre son decisiones de integración nuevas para dar una continuación finita, revisables por el autor.
+No se añade su barco a barco_estado, destinos, propiedad del jugador o reparación tras el naufragio. El barco de la banda permanece oculto/no utilizable.
+Vencer al rey permite usar la casa. Si la banda parte, «Revisar la cabaña abandonada» descubre el mecanismo expuesto y obtiene la base vacía. La interacción de revisión no muestra a un vigilante que sigue viviendo allí: es una acción del lugar. Base con descanso gratuito y visita a su sala, usando fondos existentes; no almacén de botín infinito ni nueva forja.
+Si la casa se obtuvo antes del final, la reunión se cuenta allí en los créditos de campaña. Si se obtuvo después, puede convocarse desde la casa una vez. No exige resucitar a Ysolda/Gorrak ni a otros muertos. La reunión heredada también deriva allí si hay base, sin depender de su vieja condición de Ysolda viva.
+
+PREMIOS Y GUARDADAS
+Rescate cerrado por jugador: 120 XP una vez. Engaño/desenlace resuelto: 220 XP una vez; victoria sobre rey añade 80 monedas. Tres encuentros piratas vencidos: 160 XP y 25 monedas por encuentro, una vez. Maniobrar no da premio de combate. Oleadas e imitadores sin premio automático de jefe. Cifras provisionales de implementación, no datos aprobados previamente de balance.
+Estado en ladrones_historia; flags de base y piratas. Misiones: ladrones_rehen y ladrones_secretos. Rehén excluido de activación, reclutamiento, NPC, convivencia y diario; el refresco antiguo del diario no puede devolverlo a la reserva. Cargar conserva rehén, plan, reloj, oleadas y premios. Personajes muertos/ausentes no se capturan ni reviven por esta historia.
+
+ARCHIVOS Y EVIDENCIA
+Principal: game/77_gremio_ladrones.rpy. Hooks mínimos en loops, conversación NPC, asalto, viajes, revelación de imitadores y epílogo. Manual y ficha de Ren/wiki actualizados. F10 en 99_dev_herramientas.rpy, excluido de demos como el resto de herramientas. Respaldos de archivos anteriores en antes/, con manifiesto.
+QA y límites registrados en VERIFICACION.json, QA_RESULTADO.json y LINT_FINAL.txt. Recorridos narrativos abreviaron combates solo en copia de prueba; IA del rey y combate de HUD se ejecutaron realmente con asistencia para validar flujo. No es certificación de balance. Arte reutilizado: rey con civil archivero y custodio con soldado, ladrones con sprite de ladrón del muelle, guarida con sótano existente. No se generaron sprites o fondos propios en este encargo.
+No se reconstruyeron demos ni se operó la partida abierta del autor. La propuesta anterior y sus revisiones permanecen como historia de decisiones, superadas por esta entrega jugable y las resoluciones explícitas anteriores.

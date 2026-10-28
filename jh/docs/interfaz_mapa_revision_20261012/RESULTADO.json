@@ -1,0 +1,22 @@
+{
+  "estado": "PASS",
+  "pruebas": [
+    {
+      "don": "sombra",
+      "dialogo": true,
+      "forja_compra": true,
+      "botica_compra": true,
+      "fichas_primera_segunda": true,
+      "mapa_centrado_sin_desconocidos": true
+    },
+    {
+      "don": "tierra",
+      "dialogo": true,
+      "forja_compra": true,
+      "botica_compra": true,
+      "fichas_primera_segunda": true,
+      "mapa_centrado_sin_desconocidos": true
+    }
+  ],
+  "limite": "Capturas y compras del motor real en copia aislada; no prueba de balance ni recorrido completo."
+}

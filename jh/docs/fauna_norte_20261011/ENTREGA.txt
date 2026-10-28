@@ -1,0 +1,8 @@
+Fauna de norte y cueva · JH · 11 octubre 2026
+Aplicado: norte fijo de niveles 7–11, grupos de tres linces, cuervos de montaña y formaciones mixtas de cabras/buitres. Cuervos de la huida conservan sus estadísticas.
+Cabras anuncian carga y quedan expuestas; linces acechan heridos, sangran y usan Aire con PM; buitres ralentizan; cuervos usan Aire/debilidad con PM. Regla común de tres para encuentros aleatorios desde Ciudadela, también después de la demo. No transforma duelos ni batallas de guion. Excepciones: jefes y parejas fuertes de las galerías.
+Tras rescatar a Dorian, cuatro galerías con especie propia y dos formaciones: niveles 12/14/16/18, dragón 20 en quinta cámara. Armadillos, murciélagos, arañas, escarabajos. Alta defensa física, baja defensa mágica, mazas penetran; veneno, confusión y estados con comportamiento real. El dragón dormido se retira herido y abre 5↔6; el encargo antiguo del día 12 ya no lo coloca fuera de la cueva.
+Arte: murciélago del Eco y boceto nuevos, registrados en docs/arte/murcielago_eco_20261011. Originales conservados.
+QA PASS: reglas/rutas/niveles/formaciones, costes de PM, contrajuego de cargas, antídotos, mazas/magia, confusión y fuego amigo en el bucle real, capturas y guardar/cargar. Evidencia qa/reglas_balance.json y qa/resultado.json. En la prueba de bucle real la confusión inicial se aplica en la fixture para garantizar ejercicio del gancho.
+Balance: diez semillas por escenario con grupo y recursos completos. Norte requiere más acciones y pierde más PV que el sur anterior; magia y respuesta a tácticas mejoran resultados. No verifica desgaste de todo el recorrido ni toda la campaña.
+Sin actualizar demos ni tocar la partida abierta. Reiniciar JH para cargar el nuevo código.

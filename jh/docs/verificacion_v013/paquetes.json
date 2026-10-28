@@ -1,0 +1,13 @@
+{
+  "windows_bytes": 731913656,
+  "windows_sha256": "33ec24f0bf4aa9172aa71744183b2848ef7e105d53c1c190f924721179890e56",
+  "rpa_sha256": "f0b5abc7e75f59c2909fda2a2d09dc25e252daaa3504c331332a9e95536ea4f4",
+  "rpa_files": 597,
+  "windows_extracted": "/tmp/jh-v013-win-extraido",
+  "linux_bytes": 724079988,
+  "linux_sha256": "4dc32ea39ef3a5174c6c762c4eaf162454d443652ea8eb2f0cc6fd64e683d8fc",
+  "linux_extracted": "/tmp/jh-v013-linux-extraido/Braviestale-demo-20261007-v013-linux64",
+  "linux_members": 1497,
+  "linux_rpa_sha256": "10dab4a251dcf70ddb5a9fba81d7d4328739f24c2bd595ca4d109c2d24975010",
+  "rpa_identico": false
+}

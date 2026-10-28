@@ -1,0 +1,54 @@
+{
+  "pass": true,
+  "grupos_comprobados": 300,
+  "horarios": [
+    {
+      "bloque": "mañana",
+      "df": 4,
+      "evasion": 0.05
+    },
+    {
+      "bloque": "tarde",
+      "df": 3,
+      "evasion": 0.05
+    },
+    {
+      "bloque": "noche",
+      "df": 3,
+      "evasion": 0.1
+    }
+  ],
+  "gorrak1_fase1": {
+    "atk": 30,
+    "df": 24,
+    "mdef": 15,
+    "agi": 28
+  },
+  "gorrak1_fase2": {
+    "atk": 60,
+    "df": 20,
+    "mdef": 20,
+    "agi": 42
+  },
+  "sable": {
+    "hp": 850,
+    "atk": 31,
+    "agi": 23,
+    "criticos": 0.0
+  },
+  "jefes": {
+    "guardian_codice": {
+      "hp": 270,
+      "atk": 9,
+      "mag": 6,
+      "dano_mult": 2.0
+    },
+    "dragon_falla": {
+      "hp": 1780,
+      "atk": 35,
+      "mag": 4,
+      "dano_mult": 2.0
+    }
+  },
+  "rey_hp": 1254
+}
