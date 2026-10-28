@@ -202,7 +202,7 @@ label btm_progreso_continuar:
         jump campana_loop
     if flags.get('llegada_ciudadela'):
         jump ciudadela_loop
-    jump node_loop
+    jump nodo_loop
 
 screen btm_progreso_json():
     tag menu
