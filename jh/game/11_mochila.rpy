@@ -326,23 +326,28 @@ screen mochila_party(tema="party"):
                     $ _r, _hm, _mm = asegurar_recursos(_pid)
                     frame:
                         xfill True background Solid(fondo_tarjeta_mochila(tema)) padding (10,8)
-                        vbox:
-                            spacing 5
-                            textbutton (("▼ " if abierto == _pid else "▶ ") + nombre_personaje(_pid)) text_size 20 text_color tinta_mochila(tema) action SetLocalVariable("abierto", None if abierto == _pid else _pid)
-                            text ("HP %d/%d · PM %d/%d" % (_r["hp"],_hm,_r["mp"],_mm)) size 16 color tinta_mochila(tema,"texto")
-                            if abierto == _pid:
-                                text "Armas disponibles" size 15 color tinta_mochila(tema,"texto")
-                                for _arma in list(dict.fromkeys(["manolimpia"] + armas_poseidas)):
-                                    $ _equipo_txt = ARMAS_NOMBRES.get(_arma,_arma) + (" · equipada" if _arma == arma_personaje(_pid) else "")
-                                    if _pid == "prota":
-                                        textbutton _equipo_txt text_size 15 action Function(equipar_prota_mochila, _arma)
-                                    else:
-                                        textbutton _equipo_txt text_size 15 action Function(equipar_companero, _pid, _arma)
-                            if _pid != "prota":
-                                hbox:
-                                    spacing 20
-                                    textbutton "Atributos" text_size 15 action Return(("party_stats", _pid))
-                                    textbutton "Quitar" text_size 15 sensitive (not (_pid == "wren" and flags.get("wren_combates_restantes",0))) action Function(cambiar_grupo_mochila, _pid, False)
+                        hbox:
+                            spacing 12
+                            vbox:
+                                xsize 580
+                                spacing 5
+                                textbutton (("▼ " if abierto == _pid else "▶ ") + nombre_personaje(_pid)) text_size 20 text_color tinta_mochila(tema) action SetLocalVariable("abierto", None if abierto == _pid else _pid)
+                                text ("HP %d/%d · PM %d/%d" % (_r["hp"],_hm,_r["mp"],_mm)) size 16 color tinta_mochila(tema,"texto")
+                                if abierto == _pid:
+                                    text "Armas disponibles" size 15 color tinta_mochila(tema,"texto")
+                                    for _arma in list(dict.fromkeys(["manolimpia"] + armas_poseidas)):
+                                        $ _equipo_txt = ARMAS_NOMBRES.get(_arma,_arma) + (" · equipada" if _arma == arma_personaje(_pid) else "")
+                                        if _pid == "prota":
+                                            textbutton _equipo_txt text_size 15 action Function(equipar_prota_mochila, _arma)
+                                        else:
+                                            textbutton _equipo_txt text_size 15 action Function(equipar_companero, _pid, _arma)
+                                if _pid != "prota":
+                                    hbox:
+                                        spacing 20
+                                        textbutton "Atributos" text_size 15 action Return(("party_stats", _pid))
+                                        textbutton "Quitar" text_size 15 sensitive (not (_pid == "wren" and flags.get("wren_combates_restantes",0))) action Function(cambiar_grupo_mochila, _pid, False)
+                            if retrato_grupo_activo(_pid):
+                                add retrato_grupo_activo(_pid) id ("retrato-"+_pid) xysize (64,64) yalign 0.0
                 text "Disponibles" size 20 color tinta_mochila(tema,"texto")
                 $ _reservas = [pid for pid in party_reserva if pid not in party_activa]
                 for _inicio in range(0, len(_reservas), 3):

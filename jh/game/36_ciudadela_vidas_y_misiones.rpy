@@ -109,6 +109,7 @@ init 70 python:
         e = crear_enemigo_db("gorrak")
         e.ai_profile = "gorrak"
         if (version == 2) or (version is None and victorias_gorrak() > 0):
+            e.nombre = ayuda_idioma("gorrak rebancha","Gorrak rematch")
             e.mdef = 7
             e.hp_max = int(e.hp_max * 1.30); e.hp = e.hp_max
             e.atk = int(e.atk * 1.20); e.df = int(e.df * 1.15); e.agi = int(e.agi * 1.10)

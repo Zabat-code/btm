@@ -186,11 +186,13 @@ init 870 python:
                 actor.mp-=4;maga.defendiendo=True
                 return "Bautista protege la preparación de Clivia. Se puede cambiar de objetivo."
         if perfil=="trio_mago":
-            if actor.mp>=6 and not getattr(actor,"cargando_ataque",False):
+            if actor.mp<6 or "silencio" in actor.estados:
+                actor.cargando_ataque=False
+            if actor.mp>=6 and "silencio" not in actor.estados and not getattr(actor,"cargando_ataque",False):
                 actor.cargando_ataque=True
                 return "Clivia concentra hielo. El siguiente turno puede defenderse o interrumpirse."
             if getattr(actor,"cargando_ataque",False):
-                actor.cargando_ataque=False;actor.mp=max(0,actor.mp-6)
+                actor.cargando_ataque=False;actor.usar_mp(6)
                 objetivo=renpy.random.choice(vivos)
                 dano=max(1,int(actor.mag*.85-objetivo.mdef*.3))
                 afin = afinidad_elemental_obj(objetivo,"agua")

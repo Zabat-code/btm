@@ -223,7 +223,7 @@ label eventos_coliseo:
             $ _enemigos_arena = [crear_enemigo_db("arena_guerrero") for _ in range(3)]
             $ _paga_arena = 40
         # Nivel 5: Gorrak
-        "Exhibición con Gorrak · 50 monedas" if "guerreros3" in coliseo_pruebas_ganadas:
+        "[etiqueta_exhibicion_gorrak()]" if "guerreros3" in coliseo_pruebas_ganadas:
             $ _evento_arena = "gorrak"
             $ _enemigos_arena = [enemigo_gorrak_revancha()]
             $ _paga_arena = 50
@@ -241,13 +241,15 @@ label eventos_coliseo:
             $ _enemigos_arena = [crear_enemigo_db("manticora_alfa")]
             $ _paga_arena = 80
         "Desafiar a Sable" if flags.get("mision_coliseo") and not flags.get("sable_reclutada") and bloque == "mañana":
-            call coliseo_pelea
+            call coliseo_pelea(desde_bastian=True)
             return
         "Volver":
             return
     $ iniciar_mision("coliseo_" + _evento_arena, "Coliseo: " + _evento_arena.replace("_", " ").title(), "Una prueba pública sin combate mortal.", "Gana el combate de exhibición.")
     call iniciar_batalla(_enemigos_arena, "bg_coliseo", True)
     if _return:
+        if _evento_arena == "gorrak":
+            $ registrar_victoria_gorrak()
         if _evento_arena not in coliseo_pruebas_ganadas:
             $ coliseo_pruebas_ganadas.append(_evento_arena)
         $ completar_mision("coliseo_" + _evento_arena, "Superé la prueba y recibí su premio.")

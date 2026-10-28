@@ -15,16 +15,18 @@ label theron_lyanwe_rechazo:
     theron "Eso es... inconveniente."
     return
 
-label coliseo_pelea:
+label coliseo_pelea(desde_bastian=False):
     # Una llamada antigua del calendario nunca debe trasladar al grupo
     # desde una cama o campamento hasta un duelo con Sable.
-    if current_node != "coliseo" or flags.get("sable_reclutada", False):
+    if (current_node != "coliseo" and not (desde_bastian and current_node == "entrada_coliseo")) or flags.get("sable_reclutada", False):
         return
     if bloque != "mañana":
         sable "Las exhibiciones las hago por la mañana. El resto del día también tengo cosas que hacer."
         return
     if victorias_gorrak() < 2:
+        show sable neutral at sprite_dialogo
         sable "Primero ganale dos veces a Gorrak. Una buena tarde la tiene cualquiera; quiero ver si puedes repetirla."
+        hide sable
         return
     scene bg_coliseo
     call sable_preparar_duelo
@@ -69,15 +71,9 @@ label gorrak_pelea:
     call iniciar_batalla([_g], "bg_coliseo", True)
     if _return:
         $ reaccion_publico_coliseo("victoria")
-        $ flags["gorrak_victorias"] = victorias_gorrak() + 1
-        $ flags["gorrak_derrotado"] = True
+        $ _hacha_gorrak_nueva = registrar_victoria_gorrak()
         gorrak "Bien peleado. Esta vez no tengo una excusa que le guste al público."
-        if flags["gorrak_victorias"] >= 2 and not flags.get("gorrak_hacha_entregada",False):
-            $ flags["gorrak_hacha_entregada"] = True
-            if "impacto" not in armas_poseidas:
-                $ armas_poseidas.append("impacto")
-            $ agregar_item_limitado("hacha_gorrak",1)
-            $ registrar_recompensa("Hacha de Gorrak", diario="Después de la revancha Gorrak me regaló su hacha de entrenamiento. Habilita el estilo Impacto.")
+        if _hacha_gorrak_nueva:
             gorrak "Esta hacha me acompañó cuando yo todavía peleaba por una cena. Cuídala. Ahora ya no es un préstamo."
         elif _revancha_gorrak:
             gorrak "Vas a obligarme a practicar también mi discurso de derrota."

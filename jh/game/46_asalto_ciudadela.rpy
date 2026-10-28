@@ -324,13 +324,15 @@ init 120 python:
         actor.ai_turn = getattr(actor,"ai_turn",0)+1
         if getattr(actor,"cargando_ataque",False):
             actor.cargando_ataque = False
+            if not pagar_magia_enemiga(actor):
+                return ataque_enemigo_sin_magia(actor,vivos)
             total = sum(h.recibir_dano(max(1,int(actor.mag*1.25-h.mdef*.3)),actor) for h in vivos)
             return actor.nombre+" libera su ataque anunciado (%d daño)." % total
-        if actor.ai_turn%4 == 0:
+        if actor.ai_turn%4 == 0 and actor.mp>=4 and "silencio" not in actor.estados:
             actor.cargando_ataque = True
             return actor.nombre+" prepara un ataque sobre todo el grupo. ¡Defiéndanse!"
         objetivo = renpy.random.choice(vivos)
-        dano = max(1,int(actor.mag*1.0-objetivo.mdef*.25)) if actor.ai_turn%2 == 0 else calcular_dano(actor,objetivo)
+        dano = max(1,int(actor.mag*1.0-objetivo.mdef*.25)) if actor.ai_turn%2 == 0 and pagar_magia_enemiga(actor) else calcular_dano(actor,objetivo)
         real = objetivo.recibir_dano(dano,actor)
         return "%s golpea a %s por %d." % (actor.nombre,objetivo.nombre,real)
 

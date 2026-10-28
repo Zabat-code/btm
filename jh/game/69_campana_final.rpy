@@ -31,12 +31,14 @@ init 830 python:
         actor.ai_turn = getattr(actor,"ai_turn",0) + 1
         if getattr(actor,"cargando_ataque",False):
             actor.cargando_ataque = False
+            if not pagar_magia_enemiga(actor):
+                return ataque_enemigo_sin_magia(actor,vivos)
             total = 0
             for h in vivos:
                 dano = max(1,int(actor.mag*2.0-h.mdef*.35))
                 total += h.recibir_dano(dano)
             return "Lucifer descarga la energía anunciada: %d de daño al grupo." % total
-        if actor.ai_turn % 4 == 0:
+        if actor.ai_turn % 4 == 0 and actor.mp>=4 and "silencio" not in actor.estados:
             actor.cargando_ataque = True
             return "Lucifer concentra Luz y Sombra. El próximo golpe alcanzará al grupo; defender reduce el daño."
         objetivo = renpy.random.choice(vivos)

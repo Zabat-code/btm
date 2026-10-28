@@ -290,6 +290,19 @@ init python:
 
 
 init python:
+    # The legacy mage already uses 4 MP. Reuse that cost for old unpriced spells;
+    # never charge once per target, change HP/ATK or refill an enemy's pool.
+    def pagar_magia_enemiga(actor,coste=4):
+        if coste<1 or not actor.vivo or actor.mp<coste or 'silencio' in actor.estados:
+            return False
+        return actor.usar_mp(coste)
+
+    def ataque_enemigo_sin_magia(actor,vivos):
+        objetivo=renpy.random.choice(vivos)
+        dano=calcular_dano(actor,objetivo)
+        real=objetivo.recibir_dano(dano,actor)
+        return "%s ataca a %s por %d." % (actor.nombre,objetivo.nombre,real)
+
     def ejecutar_ia_enemigo(actor):
         normalizar_curacion_sirena(actor)
         vivos = heroes_vivos()
@@ -326,7 +339,7 @@ init python:
 
         if profile == "lothar":
             objetivo=renpy.random.choice(vivos)
-            if actor.hp < actor.hp_max*.45 and actor.ai_turn % 2 == 0:
+            if actor.hp < actor.hp_max*.45 and actor.ai_turn % 2 == 0 and pagar_magia_enemiga(actor):
                 for h in vivos:
                     d=max(1,int(actor.mag*.55-h.mdef*.20)); h.recibir_dano(d, actor)
                 return "La Quimera libera magia sobre todo el grupo."
@@ -340,6 +353,8 @@ init python:
                 aplicar_estado_obj(actor,"prisa",2)
                 return "Morwena alza el vuelo. Su evasión aumenta."
             objetivo=renpy.random.choice(vivos)
+            if not pagar_magia_enemiga(actor):
+                return ataque_enemigo_sin_magia(actor,vivos)
             estado=renpy.random.choice(["confusion","desorientado","maldicion","vulnerable"])
             aplicar_estado_obj(objetivo,estado,2)
             d=max(1,int(actor.mag*.85-objetivo.mdef*.25)); objetivo.recibir_dano(d, actor)
@@ -349,18 +364,22 @@ init python:
             # Ataque fuerte anunciado: un turno para reaccionar.
             if getattr(actor,"cargando_ataque",False):
                 actor.cargando_ataque=False
+                if not pagar_magia_enemiga(actor):
+                    return ataque_enemigo_sin_magia(actor,vivos)
                 total=0
                 for h in vivos:
                     d=max(1,int(actor.mag*1.20-h.mdef*.30)); h.recibir_dano(d, actor); total+=d
                 return "Destigio libera el ataque anunciado (%d daño total)."%total
-            if actor.ai_turn % 4 == 0:
+            if actor.ai_turn % 4 == 0 and actor.mp>=4 and "silencio" not in actor.estados:
                 actor.cargando_ataque=True
                 return "Destigio concentra energía. El próximo ataque será devastador."
-            if profile=="destigio_final" and actor.ai_turn % 5 == 0:
+            if profile=="destigio_final" and actor.ai_turn % 5 == 0 and pagar_magia_enemiga(actor):
                 for h in vivos:
                     h.estados={e:v for e,v in h.estados.items() if not es_estado_positivo(e)}
                 return "Destigio disipa los efectos positivos del grupo."
             objetivo=renpy.random.choice(vivos)
+            if not pagar_magia_enemiga(actor):
+                return ataque_enemigo_sin_magia(actor,vivos)
             estado=renpy.random.choice(["quemadura","frio","desorientado","pesado","maldicion"])
             aplicar_estado_obj(objetivo,estado,2)
             d=max(1,int(actor.mag*.80-objetivo.mdef*.22)); objetivo.recibir_dano(d, actor)
@@ -370,10 +389,9 @@ init python:
 
         # Curandero: se cura si está herido, si no apoya.
         es_sirena=getattr(actor,'db_id',None)=='sirena_matriarca'
-        puede_curar=not es_sirena or (actor.mp>=4 and actor.curaciones_sirena<4)
-        if job == "curandero" and actor.hp < actor.hp_max*.55 and puede_curar:
+        puede_curar=actor.mp>=4 and 'silencio' not in actor.estados and (not es_sirena or actor.curaciones_sirena<4)
+        if job == "curandero" and actor.hp < actor.hp_max*.55 and puede_curar and pagar_magia_enemiga(actor):
             if es_sirena:
-                actor.mp-=4
                 actor.curaciones_sirena+=1
             actor.curar(max(8, int(actor.hp_max*.18)))
             return actor.nombre + " se cura."
