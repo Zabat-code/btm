@@ -1,4 +1,4 @@
-# Elenco del regreso: Nadia usa la transformación aprobada; el resto conserva su presentación.
+# Elenco del regreso: Nadia y Tomás usan sus transformaciones aprobadas.
 init 880 python:
     ALDEA_REPARTO_RETORNO = {
         "elric":"ald_iglesia", "greta":"plaza_aldenbrock",
@@ -10,9 +10,10 @@ init 880 python:
         _original = renpy.get_registered_image(_pid+"1")
         _imagen_retorno = "images/dev_placeholders/personajes/dev_ph_"+_pid+".png"
         _condicion_retorno = "campana_activa() and campana_region() == 'ALD_REGRESO'"
-        if _pid == "nadia":
-            _imagen_retorno = "images/sprites/nadia_loba_regreso.png"
-            # Conservar a Nadia humana antes del ataque; cubrir también el flujo heredado.
+        if _pid in ("nadia", "tomas"):
+            _imagen_retorno = ("images/sprites/nadia_loba_regreso.png" if _pid == "nadia"
+                else Transform("images/sprites/tomas_goblin_regreso.png", zoom=0.72))
+            # Conservar las formas humanas antes del ataque y cubrir el flujo heredado.
             _condicion_retorno += " or (not campana_activa() and flags.get('regreso_aldenbrock', False))"
         renpy.image(_pid+"1",ConditionSwitch(
             _condicion_retorno, _imagen_retorno,
