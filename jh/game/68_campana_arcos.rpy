@@ -213,6 +213,7 @@ label campana_dorian_familia:
         dorian "Nadia reconoció mi voz. Todavía me aferro a eso."
         return
     scene bg_casa_dorian
+    show nadia1 at sprite_dialogo_orientado("nadia")
     "Nadia levanta la cabeza cuando oye a Dorian. Tomas se aparta de la ventana; ambos conservan algo de sus gestos aunque sus cuerpos hayan cambiado."
     if flags.get("hacha_hector_recuperada"):
         "Nadia huele el mango del hacha y la sigue con la mirada. Dorian la guarda sin poder hablar."

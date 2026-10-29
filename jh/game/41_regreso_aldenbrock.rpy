@@ -40,6 +40,7 @@ label evento_echidna:
 
 label evento_dorian_casa:
     scene bg_casa_dorian
+    show nadia1 at sprite_dialogo_orientado("nadia")
     "Nadia, transformada en loba, reconoce a Dorian. Tomas sobrevive transformado. La casa está destrozada y Héctor no volvió del ataque."
     dorian "Papá tampoco volvió."
     call dorian_etapa2

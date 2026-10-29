@@ -1,4 +1,4 @@
-# Elenco reducido del regreso: sin habitantes nuevos ni diseños de transformación.
+# Elenco del regreso: Nadia usa la transformación aprobada; el resto conserva su presentación.
 init 880 python:
     ALDEA_REPARTO_RETORNO = {
         "elric":"ald_iglesia", "greta":"plaza_aldenbrock",
@@ -8,9 +8,14 @@ init 880 python:
     for _pid,_nodo in ALDEA_REPARTO_RETORNO.items():
         NODOS[_nodo]["npcs"] = list(dict.fromkeys(NODOS[_nodo]["npcs"]+[_pid]))
         _original = renpy.get_registered_image(_pid+"1")
+        _imagen_retorno = "images/dev_placeholders/personajes/dev_ph_"+_pid+".png"
+        _condicion_retorno = "campana_activa() and campana_region() == 'ALD_REGRESO'"
+        if _pid == "nadia":
+            _imagen_retorno = "images/sprites/nadia_loba_regreso.png"
+            # Conservar a Nadia humana antes del ataque; cubrir también el flujo heredado.
+            _condicion_retorno += " or (not campana_activa() and flags.get('regreso_aldenbrock', False))"
         renpy.image(_pid+"1",ConditionSwitch(
-            "campana_activa() and campana_region() == 'ALD_REGRESO'",
-            "images/dev_placeholders/personajes/dev_ph_"+_pid+".png",
+            _condicion_retorno, _imagen_retorno,
             "True",_original,predict_all=False))
 
     _aldea_npc_lugar_anterior = nodo_de_npc
