@@ -6723,14 +6723,14 @@ translate english strings:
     old "Lothar se levanta. Desde el balcón se ve despegar el dirigible."
     new "Lothar stands up. From the balcony you can see the airship taking off."
 
-    old "Lucifer concentra Luz y Sombra. El próximo golpe alcanzará al grupo; defender reduce el daño."
-    new "Lucifer concentrates Light and Shadow. The next blow will hit the group; defending reduces damage."
+    old "Lucyfer concentra Luz y Sombra. El próximo golpe alcanzará al grupo; defender reduce el daño."
+    new "Lucyfer concentrates Light and Shadow. The next blow will hit the group; defending reduces damage."
 
-    old "Lucifer descarga la energía anunciada: %d de daño al grupo."
-    new "Lucifer unleashes the announced energy: %d damage to the group."
+    old "Lucyfer descarga la energía anunciada: %d de daño al grupo."
+    new "Lucyfer unleashes the announced energy: %d damage to the group."
 
-    old "Lucifer es inmune a la magia elemental y a los estados. Los golpes físicos y los ataques sin elemento pueden dañarlo; curar y defender siguen funcionando."
-    new "Lucifer is immune to elemental magic and statuses. Physical hits and non-elemental attacks can damage him; healing and defending still work."
+    old "Lucyfer es inmune a la magia elemental y a los estados. Los golpes físicos y los ataques sin elemento pueden dañarlo; curar y defender siguen funcionando."
+    new "Lucyfer is immune to elemental magic and statuses. Physical hits and non-elemental attacks can damage him; healing and defending still work."
 
     old "Lucía, revisa el diario si necesitas recordar nuestro objetivo."
     new "Lucía, check the journal if you need to remember our objective."

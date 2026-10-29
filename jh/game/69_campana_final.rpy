@@ -6,7 +6,7 @@ init 830 python:
         "campana_lothar":"images/enemigos/catalogo120/lothar-v1.png",
         "campana_lothar_humano":"images/sprites/lothar1.png",
         "campana_destigio":"images/enemigos/catalogo120/destigio-v1.png",
-        "campana_lucifer":"images/enemigos/catalogo120/destigio_ascendido-v1.png",
+        "campana_lucifer":"images/enemigos/lucyfer-fase3.png",
         "campana_echidna":"images/enemigos/catalogo120/echidna-v1.png",
     }
     for _imagen,_archivo in CAMPANA_SPRITES.items():
@@ -27,7 +27,7 @@ init 830 python:
         if getattr(actor,"ai_profile",None) != "lucifer_campana":
             return _campana_ia_anterior(actor)
         vivos = heroes_vivos()
-        if not vivos: return "Lucifer pierde de vista al grupo."
+        if not vivos: return "Lucyfer pierde de vista al grupo."
         actor.ai_turn = getattr(actor,"ai_turn",0) + 1
         if getattr(actor,"cargando_ataque",False):
             actor.cargando_ataque = False
@@ -37,18 +37,18 @@ init 830 python:
             for h in vivos:
                 dano = max(1,int(actor.mag*2.0-h.mdef*.35))
                 total += h.recibir_dano(dano)
-            return "Lucifer descarga la energía anunciada: %d de daño al grupo." % total
+            return "Lucyfer descarga la energía anunciada: %d de daño al grupo." % total
         if actor.ai_turn % 4 == 0 and actor.mp>=4 and "silencio" not in actor.estados:
             actor.cargando_ataque = True
-            return "Lucifer concentra Luz y Sombra. El próximo golpe alcanzará al grupo; defender reduce el daño."
+            return "Lucyfer concentra Luz y Sombra. El próximo golpe alcanzará al grupo; defender reduce el daño."
         objetivo = renpy.random.choice(vivos)
         dano = calcular_dano(actor,objetivo)
         objetivo.recibir_dano(dano)
         if actor.ai_turn % 3 == 0:
             estado = renpy.random.choice(("ceguera","debilidad","silencio"))
             aplicar_estado_obj(objetivo,estado,2)
-            return "Lucifer golpea a %s por %d y provoca %s durante dos turnos." % (objetivo.nombre,dano,estado)
-        return "Lucifer golpea a %s por %d." % (objetivo.nombre,dano)
+            return "Lucyfer golpea a %s por %d y provoca %s durante dos turnos." % (objetivo.nombre,dano,estado)
+        return "Lucyfer golpea a %s por %d." % (objetivo.nombre,dano)
 
 label campana_marcar_salida:
     if "ruta_final" in campana_escenas:
@@ -110,9 +110,9 @@ label campana_combate_final:
     destigio "No voy a morir dentro de esto."
     "Se lanza al Miasma con el contenedor. El cristal revienta y una figura alada se incorpora entre la Luz y la Sombra."
     $ flags["ysolda_poseida"] = True
-    "Lucifer es inmune a la magia elemental y a los estados. Los golpes físicos y los ataques sin elemento pueden dañarlo; curar y defender siguen funcionando."
+    "Lucyfer es inmune a la magia elemental y a los estados. Los golpes físicos y los ataques sin elemento pueden dañarlo; curar y defender siguen funcionando."
     if final_estado.get("fase",0) < 3:
-        $ _camp_lucifer = campana_enemigo("Lucifer",40,"campana_lucifer",2.1,"luz","lucifer_campana")
+        $ _camp_lucifer = campana_enemigo("Lucyfer",40,"campana_lucifer",2.1,"luz","lucifer_campana")
         $ _camp_lucifer.afinidades_elementales = {e:"nulo" for e in ("fuego","agua","tierra","aire","luz","sombra")}
         $ _camp_lucifer.inmune_estados = True
         call iniciar_batalla([_camp_lucifer],"bg_combate_final")

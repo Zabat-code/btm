@@ -4929,14 +4929,14 @@ translate english strings:
     old "Bram y Ysolda escaparon por el bosque sur con los demás. Les contamos lo ocurrido en el puente; Bram buscará noticias de Dorian."
     new "Bram and Ysolda escaped through the southern forest with the others. We told them what happened at the bridge; Bram will look for news of Dorian."
 
-    old "Lucifer pierde de vista al grupo."
-    new "Lucifer loses sight of the party."
+    old "Lucyfer pierde de vista al grupo."
+    new "Lucyfer loses sight of the party."
 
-    old "Lucifer golpea a %s por %d y provoca %s durante dos turnos."
-    new "Lucifer hits %s for %d and inflicts %s for two turns."
+    old "Lucyfer golpea a %s por %d y provoca %s durante dos turnos."
+    new "Lucyfer hits %s for %d and inflicts %s for two turns."
 
-    old "Lucifer golpea a %s por %d."
-    new "Lucifer hits %s for %d."
+    old "Lucyfer golpea a %s por %d."
+    new "Lucyfer hits %s for %d."
 
     old "[player_name!q] intenta responder y empieza a llorar. Ysolda aprieta sus dedos con la fuerza que le queda."
     new "[player_name!q] tries to answer and begins to cry. Ysolda squeezes his fingers with what strength she has left."
