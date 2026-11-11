@@ -323,7 +323,7 @@ label campana_morwena:
         return
     scene bg_templo_ballenar
     morwena "¿Todavía buscan una respuesta que les guste?"
-    p "Vamos a sacar a los que quedan. Y vas a decirnos dónde está Destigio."
+    p "Vamos a sacar a los que quedan. Y vas a decirnos dónde está el Forastero."
     morwena "No sabes ni lo que estás mirando. Primero Karmilla, ahora mis registros. Todo lo que tocan lo arruinan."
     "Las garras de Morwena arrancan astillas de la mesa. Abre las alas sin apartar la mirada del grupo."
     $ qsave_prejefe("Morwena · base de Wyndmere")
@@ -333,7 +333,7 @@ label campana_morwena:
         return
     morwena "Que se pudra su aldea. No entienden nada…"
     "Su diario queda debajo del cuerpo. La primera página conserva el nombre de un orfanato de Extenia."
-    "Los apuntes hablan de Destigio como científico de la corte. No hay un tratamiento para Aldenbrock entre sus fórmulas."
+    "Los apuntes hablan del Forastero como científico de la corte. No hay un tratamiento para Aldenbrock entre sus fórmulas."
     $ flags["morwena_derrotada"] = True
     $ flags["morwena_muerta"] = True
     $ flags["morwena_diario_2"] = True
@@ -341,7 +341,7 @@ label campana_morwena:
     $ flags["extenia_ruta_abierta"] = True
     $ flags["ayuda_sanadores_ciudadela"] = True
     $ campana_cerrar_escena("morwena",experiencia=2800,oro=80)
-    $ agregar_diario("Liberamos a los sanadores. El diario de Morwena sitúa a Destigio en la corte de Extenia; no contiene la cura que esperábamos. El consejo organizará el envío de ayuda a Ciudadela.")
+    $ agregar_diario("Liberamos a los sanadores. El diario de Morwena sitúa al Forastero en la corte de Extenia; no contiene la cura que esperábamos. El consejo organizará el envío de ayuda a Ciudadela.")
     $ campana_fijar_etapa("extenia")
     return
 
@@ -426,7 +426,15 @@ label campana_laboratorio:
     if campana_etapa != "palacio":
         return
     scene bg_extenia
-    "La puerta del laboratorio está abierta. Destigio termina de escribir una línea y cierra el cuaderno con un dedo."
+    varin "El laboratorio no está en los archivos. Está bajo la corte, y mis escribas lo buscaron durante años sin dar con él."
+    varin "Mis soldados custodiaron las puertas que nadie quería nombrar. Yo fui quien las asignó. No me arrepiento."
+    varin "Cedric me habló de ustedes. Dijo que el que buscan sabe lo que es el Miasma."
+    varin "Si Extenia ha estado al tanto, nadie aquí podía decir que no sabía."
+    sargento_dariek "Soy Sargento Dariek. Apellido igual al del capitán que todos los de la campaña conocen."
+    sargento_dariek "Mi rey me dejó aquí con una orden: no seguir al Forastero. Mi rey me dejó aquí con miedo."
+    sargento_dariek "Pero ustedes vinieron. Y vinieron de nuevo. Y se fueron de nuevo."
+    sargento_dariek "Yo no puedo seguir al Forastero. Yo solo puedo vigilar la puerta."
+    "La puerta del laboratorio está abierta. El Forastero termina de escribir una línea y cierra el cuaderno con un dedo."
     destigio "Se tardaron menos de lo previsto. Morwena solía entregarme resultados muy constantes. Tendré que revisar mis expectativas."
     p "¿Dónde está Ysolda?"
     destigio "Viva. Su cuerpo tolera algo que destruye a los otros. Sería absurdo precipitar el cambio y perderla."
@@ -434,13 +442,13 @@ label campana_laboratorio:
     destigio "Ysolda. Lo sé. Me pides que ese nombre pese más que la posibilidad de dejar de consumirme. Comprenderás que no lo haga."
     "Se marcha por la puerta de la corte. Nadie del grupo consigue alcanzarlo antes de que la guardia la cierre."
     "En un cajón hay diarios escritos con distintas manos. Las fechas continúan entre un cuerpo y el siguiente."
-    "La nota abierta señala el origen de la gran batalla: el Continente Olvidado. Destigio necesita volver allí. El grupo guarda los cuadernos para no perder la pista."
+    "La nota abierta señala el origen de la gran batalla: el Continente Olvidado. El Forastero necesita volver allí. El grupo guarda los cuadernos para no perder la pista."
     $ inventario["diarios_destigio"] = 1
     $ inventario["diario_personal_ysolda"] = 1
     menu:
         "Leer los diarios antes de seguir":
             call campana_leer_diarios
-        "Guardar los diarios y seguir a Destigio":
+        "Guardar los diarios y seguir al Forastero":
             "Las voces de la guardia llegan desde la corte. Podrás leerlos después; no hace falta detener la persecución."
     $ flags["ysolda_viva"] = True
     $ flags["ysolda_muerta"] = False
@@ -448,7 +456,7 @@ label campana_laboratorio:
     $ flags["destigio_registros"] = True
     $ inventario["diarios_destigio"] = 1
     $ campana_cerrar_escena("laboratorio_extenia",experiencia=2500)
-    $ agregar_diario("Destigio confirmó que Ysolda vive y aún no realizó el cambio de cuerpo. Recuperamos sus registros y el diario personal de Ysolda. Una nota señala el Continente Olvidado como su destino. Podemos revisar los cuadernos sin detener la persecución.")
+    $ agregar_diario("El Forastero confirmó que Ysolda vive y aún no realizó el cambio de cuerpo. Recuperamos sus registros y el diario personal de Ysolda. Una nota señala el Continente Olvidado como su destino. Podemos revisar los cuadernos sin detener la persecución.")
     $ campana_fijar_etapa("rey_escape")
     return
 
@@ -456,16 +464,19 @@ label campana_rey:
     if campana_etapa != "rey_escape":
         return
     scene bg_extenia
-    "A través de una puerta entreabierta, el grupo ve a Destigio dejar un anillo en la mano del rey. Habla en voz baja; no se alcanza a distinguir la orden."
+    "A través de una puerta entreabierta, el grupo ve al Forastero dejar un anillo en la mano del rey. Habla en voz baja; no se alcanza a distinguir la orden."
     "Al retroceder, una bota tropieza con el soporte de una lámpara. El metal golpea el suelo."
     destigio "Ocúpate de ellos. Mi transporte ya está listo."
     "Lothar se levanta. Desde el balcón se ve despegar el dirigible."
+    lothar "El anillo no era una oferta. Era una firma."
+    lothar "El rey no huía. El rey negociaba."
     $ qsave_prejefe("Lothar · palacio de Extenia")
     $ _camp_lothar = campana_enemigo("Rey Lothar",27,"campana_lothar_humano",1.2,"luz")
     call iniciar_batalla([_camp_lothar],"bg_extenia")
     if not _return:
         return
     "El rey se dobla sobre sí mismo. Su silueta crece, se rompe y vuelve a levantarse con demasiadas extremidades."
+    lothar "Tú no eres mi rey. Tú no eres nadie."
     $ _camp_quimera = campana_enemigo("Lothar Quimera",28,"campana_lothar",1.8,"sombra","lothar")
     call iniciar_batalla([_camp_quimera],"bg_extenia")
     if not _return:
@@ -484,7 +495,7 @@ label campana_rey:
 label campana_salida_cloacas:
     "El aire salado llega antes que la luz. La salida desemboca junto a los amarres de servicio. Ferro está esperando con la pasarela preparada."
     maese_ferro "Los vimos salir por el otro lado de la ciudad. No parecía un buen momento para preguntar."
-    p "Destigio partió hacia el Continente Olvidado. Tenemos sus diarios y vimos el rumbo del dirigible."
+    p "El Forastero partió hacia el Continente Olvidado. Tenemos sus diarios y vimos el rumbo del dirigible."
     maese_ferro "No alcanzaremos una nave aérea. Pero podemos seguir ese rumbo. Primero suban."
     $ campana_ir("ext_muelle")
     return

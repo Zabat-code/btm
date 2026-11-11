@@ -30,9 +30,8 @@ label danques_conversacion:
         $ danques_hablar('danques','Primero necesitas un acompañante disponible y en condiciones. La investigación puede esperar.')
         return
     call screen danques_elegir_companero
-    if _return is None:
+    if not danques_elegir(_return):
         return
-    $ danques_elegir(_return)
     $ danques_hablar('danques','Nos reunimos en el camino de Extenia. He puesto las botellas y la granada en bolsillos distintos.')
     $ danques_hablar('prota','Me tranquiliza que eso haya necesitado una decisión.')
     return
@@ -105,13 +104,13 @@ label danques_escolta_uno:
         $ danques_reaccion('granada')
         $ danques_hablar('prota','Bien. Yo la cojo. Pero si me pasa algo, en tu informe escribes mi nombre bien grande.')
         $ danques_hablar('danques','Tengo una pluma excelente para los encabezados.')
-        $ danques_hablar(None,'Kael se acerca, se agacha y levanta la granada. Clic.')
+        $ danques_hablar(None,'[player_name!q] se acerca, se agacha y levanta la granada. Clic.')
         hide screen danques_escena
         $ _dq_explosion=danques_explosion()
         with hpunch
         show screen danques_escena(quemado=True,danques_izquierda=True)
         pause .6
-        $ danques_hablar(None,'Una nube de humo deja a Kael tiznado, inmóvil y con el pelo apuntando en direcciones incompatibles. Una arandela cae a sus pies. Después cae otra.')
+        $ danques_hablar(None,'Una nube de humo deja a [player_name!q] tiznado, inmóvil y con el pelo apuntando en direcciones incompatibles. Una arandela cae a sus pies. Después cae otra.')
         $ danques_hablar('danques','¡Ha funcionado!')
         $ danques_hablar('prota','El encabezado. Grande.')
         $ danques_hablar('danques','Sí. Y debajo: mecanismo inestable, peligroso y demasiado caro. Descartado. Esto ha sido un fallo mío.')

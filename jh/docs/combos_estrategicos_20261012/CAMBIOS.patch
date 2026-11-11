@@ -1,0 +1,54 @@
+--- antes/game/59_combo_puente.rpy
++++ game/59_combo_puente.rpy
+@@ -42,6 +42,7 @@
+             # Último esfuerzo del guion: gasta lo disponible sin bloquear ni dar PM.
+             h.mp = max(0, h.mp - magia["mp"])
+             guardar_recursos_combate(h)
++        combo_animar({"id":"kael_mira_dorian","miembros":["prota","mira","dorian"]}, participantes, [troll])
+         total, efectos = impacto_triple_aldenbrock(participantes, troll)
+         troll.hp = 1
+         resultado = {"dano":total, "magias":[m["nombre"] for pid,m in magias], "efectos":efectos}
+--- antes/game/15_tecnicas_combinadas.rpy
++++ game/15_tecnicas_combinadas.rpy
+@@ -142,6 +142,7 @@
+                 participantes[pid].usar_mp(combo["costos"][pid])
+                 if participantes[pid] is not actor:
+                     participantes[pid].turnos_combo_pendientes = 1
++            combo_animar(combo, participantes, [objetivo])
+             total, efectos = impacto_triple_aldenbrock(participantes, objetivo)
+             objetivo.recibir_dano(total, actor)
+             return "Unión de Aldenbrock: %d de daño%s. 4 PM de cada uno; un turno de los tres." % (total, (" + " + ", ".join(efectos)) if efectos else "")
+@@ -155,6 +156,7 @@
+                 participantes[pid].usar_mp(combo["costos"][pid])
+                 if participantes[pid] is not actor:
+                     participantes[pid].turnos_combo_pendientes = 1
++            combo_animar(combo, participantes, heroes_vivos())
+             total = 0
+             for h in heroes_vivos():
+                 cantidad = int(cantidad_curacion(cura, participantes["mira"].sab, h.hp_max)
+--- antes/game/59_combos_freemium.rpy
++++ game/59_combos_freemium.rpy
+@@ -94,6 +94,7 @@
+         costos = {"prota":0, "elyra":8 if item in RUNAS_COMBO_ELYRA else 6}
+         if item not in objetos_combo_elyra(elyra) or objetivo not in objetivos_combo_elyra(item) or not pagar_combo_freemium(combo, participantes, actor, costos):
+             return cancelar_combo_freemium("El objeto o los participantes ya no están disponibles.")
++        combo_animar(combo, participantes, [objetivo])
+         store.inventario[item] -= 1
+         # La repetición automática recuerda el objeto, además de la técnica.
+         actor.ultimo_comando = dict(getattr(actor, "ultimo_comando", {}) or {}, detalle=dict(combo, item=item))
+@@ -122,6 +123,7 @@
+             return ejecutar_combo_objetos_elyra(combo, participantes, actor)
+         if cid == "kael_wren_prisa":
+             pagar_combo_freemium(combo, participantes, actor)
++            combo_animar(combo, participantes, heroes_vivos())
+             for h in heroes_vivos():
+                 aplicar_estado_obj(h, "prisa", 3)
+             return "Preparados para Todo: Prisa durante tres acciones de cada aliado. Sin objetos; un turno de Kael y Wren."
+@@ -130,6 +132,7 @@
+         if objetivo not in asalto_objetivos_directos():
+             return cancelar_combo_freemium()
+         pagar_combo_freemium(combo, participantes, actor)
++        combo_animar(combo, participantes, [objetivo])
+         kael = participantes["prota"]
+         if cid == "kael_sable_escuela":
+             total = 0

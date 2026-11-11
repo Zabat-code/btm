@@ -8,7 +8,7 @@ label qa_coliseo_fugitivo:
         assert NODOS["ciudadela_plaza"]["conexiones"]["este"] == "entrada_coliseo"
         assert NODOS["coliseo"]["conexiones"]["oeste"] == "entrada_coliseo"
         assert "showman_coliseo" in npcs_visibles_nodo("entrada_coliseo")
-        assert {"guardia_coliseo_izq", "guardia_coliseo_der"} <= set(npcs_visibles_nodo("entrada_coliseo"))
+        assert {"guardia_coliseo_izq"} == set(npcs_visibles_nodo("entrada_coliseo")) & {"guardia_coliseo_izq", "guardia_coliseo_der"}
         assert not nodo_destino_disponible("paso_montanoso", "camino_norte_escolta")
         assert not resolver_fugitivo("rescatado")
         assert not resolver_fugitivo("delatado")
@@ -61,7 +61,7 @@ label qa_coliseo_fugitivo:
     python:
         assert flags.get("bastian_inocencia_contada")
         from pathlib import Path
-        Path(config.basedir,"qa-coliseo-fugitivo.txt").write_text("PASS: entrada con showman y dos soldadas; combates por diálogo; aceptación en gremio; identidad/disfraz; ruta bloqueada antes de aceptar; campamento con avance de día; entrega 50 única; reencuentro Extenia único; delación mediante diálogo 200 única; desenlaces excluyentes; inocencia y hostilidad posterior.\n")
+        Path(config.basedir,"qa-coliseo-fugitivo.txt").write_text("PASS: entrada con showman y un guardia por turno; combates por diálogo; aceptación en gremio; identidad/disfraz; ruta bloqueada antes de aceptar; campamento con avance de día; entrega 50 única; reencuentro Extenia único; delación mediante diálogo 200 única; desenlaces excluyentes; inocencia y hostilidad posterior.\n")
         fugitivo_estado = "sin_aceptar"
         fugitivo_identidad = False
         fugitivo_reencuentro = False

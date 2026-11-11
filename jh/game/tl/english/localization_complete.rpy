@@ -1129,7 +1129,7 @@ translate english strings:
     new "Enter your character's name and press Continue."
 
     old "Si lo dejas vacío, tu personaje se llamará Kael."
-    new "Leave it blank to name your character Kael."
+    new "Leave it blank to name your character [player_name!q]."
 
     old "Mira · Volver a la casa"
     new "Mira · Return to the house"
@@ -1231,7 +1231,7 @@ translate english strings:
     new "The Preacher speaks of Morwena and breaking human limits."
 
     old "Maese Ferro puede llevar al grupo a Bahía Wyndmere o Caleta Rovena."
-    new "Master Ferro can take the party to Bahía Wyndmere or Caleta Rovena."
+    new "Master Ferro can take the party to Wyndmere Bay or Rovena Cove."
 
     old "Marek murió protegiendo a Sable. Sable entró en berserker."
     new "Marek died protecting Sable. Sable went berserk."
@@ -1255,7 +1255,7 @@ translate english strings:
     new "Sword — Slashing (STR +4, AGI +2)"
 
     old "Lanza — Punzante (FUE +2, PER +4)"
-    new "Lance — Piercing (STR +2, PER +4)"
+    new "Spear — Piercing (STR +2, PER +4)"
 
     old "Maza — Mazas (FUE +5, DEF +2)"
     new "Mace — Maces (STR +5, DEF +2)"
@@ -1279,13 +1279,13 @@ translate english strings:
     new "I want to earn the Gift of Fire"
 
     old "Probé los puños, la espada, la lanza y el hacha"
-    new "I tried fists, sword, lance, and axe"
+    new "I tried fists, sword, spear, and axe"
 
     old "Eso quería ver. Ya sabes que cambiar de arma cambia también lo que te exige el combate."
     new "That's what I wanted to see. Now you know that changing weapons also changes what a fight demands of you."
 
     old "Puños, espada, lanza y hacha. Un enemigo derrotado por ti con cada una, en combates que ganes. Revisa qué te falta en el diario; la magia y los golpes de tus compañeros no cuentan para esta prueba."
-    new "Fists, sword, lance, and axe. Defeat an enemy yourself with each one, in battles you win. Check your journal for what you still need; magic and your companions' blows don't count for this trial."
+    new "Fists, sword, spear, and axe. Defeat an enemy yourself with each one, in battles you win. Check your journal for what you still need; magic and your companions' blows don't count for this trial."
 
     old "Prepararme para el examen: Cuidar al grupo"
     new "Prepare for the exam: Caring for the party"
@@ -1327,7 +1327,7 @@ translate english strings:
     new "Return with four and end the challenge"
 
     old "Decide si vas por el quinto goblin o vuelves con Dorian."
-    new "Decide whether to go for the fifth goblin or return with Dorian."
+    new "Decide whether to go after the fifth goblin or return to Dorian."
 
     old "Prepararme para el examen: pociones y PM"
     new "Prepare for the exam: Potions and MP"
@@ -1669,7 +1669,7 @@ translate english strings:
     new "[player_name!q] secures the bag to the emergency luggage and clears the passage."
 
     old "[player_name!q] despierta entre restos del barco. La bolsa de documentos está a su lado; las armas y buena parte de la carga se perdieron."
-    new "[player_name!q] wakes among the wreckage. The document bag is beside him; the weapons and much of the cargo were lost."
+    new "[player_name!q] wakes among the wreckage. The document bag is beside them; the weapons and much of the cargo were lost."
 
     old "El barco naufragó en el Pacífico. Gorrak murió manteniendo abierto el paso de evacuación. Perdimos las armas, equipo de combate, la mitad de consumibles comunes y una quinta parte del oro; documentos, tomos, objetos de misión y maestrías se conservaron."
     new "The ship sank in the Pacific. Gorrak died keeping the evacuation route open. We lost our weapons, combat equipment, half our common consumables, and a fifth of our gold; documents, tomes, quest items, and masteries were preserved."
@@ -2521,7 +2521,7 @@ translate english strings:
     new "Search for tracks with Dorian in the Gray Forest."
 
     old "Rastro encontrado"
-    new "Tracks found"
+    new "Trail found"
 
     old "Habla con el forastero sobre su encargo."
     new "Talk to the stranger about his task."
@@ -3178,7 +3178,7 @@ translate english strings:
     new "From the Ancients"
 
     old "Lo recibe de un portador capaz de transmitirlo y solo puede elegir uno"
-    new "They receive it from a bearer able to pass it on and can choose only one"
+    new "You receive it from a bearer able to pass it on and can choose only one"
 
     old "Compra dos y los mezcla"
     new "They buy two and mix them"
@@ -3289,7 +3289,7 @@ translate english strings:
     new " gathers its full power. Dispel or Silence cancels the blast."
 
     old "Don de Sombra · Enfrentar el reflejo de Kael"
-    new "Gift of Shadow · Face Kael's reflection"
+    new "Gift of Shadow · Face [player_name!q]'s reflection"
 
     old "Acuerdos de magia"
     new "Magic agreements"
@@ -3385,7 +3385,7 @@ translate english strings:
     new "Not enough available participants or MP."
 
     old "Lección de Acero: %d de daño. Sable golpea dos veces con críticos y Kael lo imita con dos golpes normales."
-    new "Steel Lesson: %d damage. Sable strikes twice with critical hits, and Kael imitates her with two normal blows."
+    new "Steel Lesson: %d damage. Sable strikes twice with critical hits, and [player_name!q] imitates her with two normal blows."
 
     old "Theron, hechizo %d: %s"
     new "Theron, spell %d: %s"
@@ -4072,7 +4072,7 @@ translate english strings:
     new "Talk to Nessa, Thrain, and Marta; compare their memories."
 
     old "0/3 clientes consultados"
-    new "0/3 customers consulted"
+    new "0/3 clients consulted"
 
     old "Repasar lo que sabemos"
     new "Review what we know"
@@ -4348,7 +4348,7 @@ translate english strings:
     new "[[INT 6] Pass her only what she asks for"
 
     old "Estoy ocupada, [player_name!q]. Siéntete querido por tu cuenta cinco minutos."
-    new "I'm busy, [player_name!q]. Feel loved on your own for five minutes."
+    new "I'm busy, [player_name!q]. You'll have to feel loved on your own for five minutes."
 
     old "Mostrarle mi espada"
     new "Show her my sword"
@@ -4447,7 +4447,7 @@ translate english strings:
     new "What if you can't find the source?"
 
     old "Sonríe apenas."
-    new "He barely smiles."
+    new "He smiles faintly."
 
     old "Te ves incómodo con el grupo"
     new "You look uncomfortable around the group"
@@ -4747,10 +4747,10 @@ translate english strings:
     new "Yes. But he makes you sweat on the way down. And the fast one gets bored waiting."
 
     old "Gorrak rueda los ojos. Sable apenas sonríe."
-    new "Gorrak rolls his eyes. Sable barely smiles."
+    new "Gorrak rolls his eyes. Sable smiles faintly."
 
     old "¿Sabes por qué seguimos siendo amigos? Porque nunca me has ganado una apuesta."
-    new "Know why we're still friends? Because you've never beaten me at a bet."
+    new "Know why we're still friends? Because you've never won a bet against me."
 
     old "Eso no es verdad. Te gané la de los escorpiones."
     new "That's not true. I won the scorpion bet."
@@ -4803,8 +4803,8 @@ translate english strings:
     old "Lord Varin"
     new "Lord Varin"
 
-    old "Sargento Kael"
-    new "Sergeant Kael"
+    old "Sargento Dariek"
+    new "Sergeant Dariek"
 
     old "Rey Lothar"
     new "King Lothar"
@@ -4984,16 +4984,16 @@ translate english strings:
     new "The Weight of Each Weapon"
 
     old "Bram quiere que aprenda las diferencias entre pelear con mis puños, una espada, una lanza y un hacha antes de ofrecerme su Don de Fuego."
-    new "Bram wants me to learn the difference between fighting with my fists, a sword, a lance, and an axe before offering me his Gift of Fire."
+    new "Bram wants me to learn the difference between fighting with my fists, a sword, a spear, and an axe before offering me his Gift of Fire."
 
     old "Derrota personalmente a un enemigo con cada opción: puños, espada, lanza y hacha. Usa ataques físicos y gana el combate. Después vuelve con Bram."
-    new "Personally defeat an enemy with each option: fists, sword, lance, and axe. Use physical attacks and win the battle. Then return to Bram."
+    new "Defeat an enemy yourself with each option: fists, sword, spear, and axe. Use physical attacks and win the battle. Then return to Bram."
 
     old "Bram quiere que conozca las armas por experiencia, no solo por su aspecto."
-    new "Bram wants me to know weapons through experience, beyond their appearance."
+    new "Bram wants me to learn about weapons through experience, not just by their appearance."
 
     old "Derrota personalmente a un enemigo con puños, espada, lanza y hacha. Después vuelve con Bram."
-    new "Personally defeat an enemy with fists, sword, lance, and axe. Then return to Bram."
+    new "Defeat an enemy yourself with fists, sword, spear, and axe. Then return to Bram."
 
     old "Una carta demasiado solemne"
     new "A Much Too Solemn Letter"
@@ -5032,7 +5032,7 @@ translate english strings:
     new "A smith shouldn't teach you to choose by the shine of a blade alone."
 
     old "Una espada te permite corregir el movimiento. La lanza exige que sepas mantener la distancia. Un hacha te obliga a comprometerte con cada golpe."
-    new "A sword lets you correct your movement. A lance demands that you keep your distance. An axe makes you commit to every blow."
+    new "A sword lets you correct your movement. A spear demands that you keep your distance. An axe makes you commit to every blow."
 
     old "Y con los puños descubres enseguida lo que cuesta acercarte demasiado."
     new "And your fists teach you very quickly what getting too close can cost."
@@ -5044,7 +5044,7 @@ translate english strings:
     new "I could. But drawings don't hit back."
 
     old "Derrota tú mismo a un enemigo con cada opción: puños, espada, lanza y hacha. No cuenta que tus compañeros lo hagan por ti, ni rematarlo con magia."
-    new "Defeat an enemy yourself with each option: fists, sword, lance, and axe. Your companions doing it for you doesn't count, nor does finishing one off with magic."
+    new "Defeat an enemy yourself with each option: fists, sword, spear, and axe. Your companions doing it for you doesn't count, nor does finishing one off with magic."
 
     old "Puedes comprar las armas aquí y cambiarlas en Armas, dentro de la mochila. Para los puños, equipa Mano limpia. Empieza con enemigos que puedas enfrentar; esto no es una invitación a hacerte matar."
     new "You can buy weapons here and switch them under Weapons in your inventory. For fists, equip Bare Hands. Start with enemies you can handle; this isn't an invitation to get yourself killed."
@@ -5080,7 +5080,7 @@ translate english strings:
     new "Yes. Though it took me rather longer to admit it than it took you to say it."
 
     old "Fue ella quien me compartió el Don de Luz. Después supe que vivía aquí. Mi familia tenía dinero para enviarme a cualquier lugar... así que elegí este. Quería ser su aprendiz."
-    new "She was the one who shared the Gift of Light with me. Then I learned she lived here. My family had enough money to send me anywhere... so I chose here. I wanted to be her apprentice."
+    new "She was the one who shared the Gift of Light with me. Then I learned she lived here. My family had enough money to send me anywhere... so I chose this place. I wanted to be her apprentice."
 
     old "¿Y tu familia aceptó?"
     new "And your family agreed?"
@@ -5092,7 +5092,7 @@ translate english strings:
     new "At first, I came for Ysolda. But when someone arrives injured and I can help... that matters too. I don't want everything I am to depend on whether she notices me."
 
     old "Elric alisa el papel sobre el banco, con un cuidado que no logra disimular sus nervios."
-    new "Elric smooths the paper on the bench, taking a care that does little to hide his nerves."
+    new "Elric smooths the paper on the bench, his careful movements doing little to hide his nerves."
 
     old "Aun así, quiero que sepa lo que siento. ¿Se la llevarías? Antes... ¿podrías pedirle a Mira que la revise? No sé a quién más pedírselo."
     new "Even so, I want her to know how I feel. Would you take it to her? First... could you ask Mira to review it? I don't know who else to ask."
@@ -5143,7 +5143,7 @@ translate english strings:
     new "She clears her throat and returns to the beginning, this time with a pencil."
 
     old "Aquí dice que daría su último aliento por ella. Voy a cambiarlo por que puede contar con él. Mucho más útil para alguien que cura enfermos."
-    new "Here he says he'd give his last breath for her. I'm changing it to saying she can count on him. Much more useful to someone who heals the sick."
+    new "Here he says he'd give his last breath for her. I'll change it to say she can count on him. Much more useful to someone who heals the sick."
 
     old "Le pedí que no pareciera un discurso funerario."
     new "I asked him not to make it sound like a funeral speech."
@@ -5155,7 +5155,7 @@ translate english strings:
     new "Mira crosses out two sentences, leaves others alone, and makes the signature visible."
 
     old "Listo. Sigue siendo su carta, no la mía. Solo se puede respirar entre una promesa y la siguiente."
-    new "Done. It's still his letter, not mine. Now you can just breathe between one promise and the next."
+    new "Done. It's still his letter, not mine. Now there's room to breathe between one promise and the next."
 
     old "Y la próxima vez empieza por «es de Elric». Es información importante."
     new "And next time, start with “it's from Elric.” That's important information."
@@ -5182,7 +5182,7 @@ translate english strings:
     new "I adore Elric for who he is. He has a good heart and truly cares about others. But he is a little intense."
 
     old "Todavía le falta crecer para ser un buen hombre. No porque yo tenga que elegirlo, sino para que pueda elegirse a sí mismo aunque mi respuesta no sea la que espera."
-    new "He still has some growing to do to become a good man. Not so that I have to choose him, but so he can choose himself even if my answer isn't the one he hopes for."
+    new "He still has some growing to do to become a good man. Not because I have to choose him, but so he can choose himself even if my answer isn't the one he hopes for."
 
     old "¿Qué quieres que le diga?"
     new "What should I tell him?"
@@ -5197,13 +5197,13 @@ translate english strings:
     new "Elric lets out the breath he has been holding."
 
     old "Entonces sabe lo que siento. De verdad."
-    new "Then she knows how I feel. Truly."
+    new "Then she knows how I feel. Really."
 
     old "Lo sabe. Pero no te prometió nada."
     new "She knows. But she didn't promise you anything."
 
     old "Lo sé. No voy a pedirte que inventes una respuesta mejor."
-    new "I know. I won't ask you to invent a better answer."
+    new "I know. I won't ask you to make up a better answer."
 
     old "Saca una pequeña bolsa de monedas y cuenta cuarenta y cinco, una por una."
     new "He takes out a small purse and counts out forty-five coins, one by one."
@@ -5272,7 +5272,7 @@ translate english strings:
     new "The House and the Promise"
 
     old "La cabaña escondía una banda. Nos capturaron mientras descansábamos. Dejaron salir a Kael con compañía y retienen a "
-    new "The cabin concealed a gang. They captured us while we rested. They let Kael leave with company and are holding "
+    new "The cabin concealed a gang. They captured us while we rested. They let [player_name!q] leave with company and are holding "
 
     old "Entramos al monasterio de noche, lo sacamos y nos vamos. Quien venga con nosotros vigila afuera."
     new "We enter the monastery at night, get him out, and leave. Whoever comes with us keeps watch outside."
@@ -5350,7 +5350,7 @@ translate english strings:
     new " that trade."
 
     old "Regresa con Silvan a las puertas de Ciudadela."
-    new "Return to Silvan at Ciudadela's gates."
+    new "Return with Silvan to the gates of the Citadel."
 
     old "Cargamento recogido · Regreso"
     new "Cargo collected · Return"
@@ -5377,7 +5377,7 @@ translate english strings:
     new "Talk to Bram at the Aldenbrock forge and check the path to the east."
 
     old "Ve al sur del camino exterior: pasarela de almacenes."
-    new "Head south from the Outer Road: warehouse walkway."
+    new "Head south of the outer road to the warehouse walkway."
 
     old "Los fieles separan a [_camp_nombres] junto al pasillo. [player_name!q] consigue salir por una ventana hacia la calle trasera."
     new "The faithful pull [_camp_nombres] aside near the corridor. [player_name!q] manages to escape through a window into the back street."
@@ -6130,7 +6130,7 @@ translate english strings:
     new "Sword"
 
     old "Lanza"
-    new "Lance"
+    new "Spear"
 
     old "Hacha"
     new "Axe"
@@ -7360,7 +7360,7 @@ translate english strings:
     new "Wind Step"
 
     old "Kael acelera sus tres próximas acciones."
-    new "Kael hastens his next three actions."
+    new "[player_name!q] hastens his next three actions."
 
     old "Viento contrario"
     new "Headwind"
@@ -8974,7 +8974,7 @@ translate english strings:
     new "Ree can explain again. Repeating the same afternoon won't finish the calendar."
 
     old "Kael no necesita un compañero concreto para aprender. Yo también empecé preguntando por cada mando."
-    new "Kael doesn't need a specific companion to learn. I started by asking about every control too."
+    new "[player_name!q] doesn't need a specific companion to learn. I started by asking about every control too."
 
     old "Prefiero un aterrizaje correcto a un despegue vistoso."
     new "I'd rather have a proper landing than a flashy takeoff."
@@ -11122,7 +11122,7 @@ translate english strings:
     new "I don't ask about the sea every time you sit. If you want to discuss what we recovered, I'm here."
 
     old "Bongani quiere compensar la pérdida de los visitantes y promete recuperar más de lo que puede. Kael o un compañero deben decidir qué significado tiene un objeto, sin que su valor se mida solo por utilidad."
-    new "Bongani wants to compensate visitors' loss and promises more recovery than he can deliver. Kael or a companion must decide an object's meaning beyond its usefulness."
+    new "Bongani wants to compensate visitors' loss and promises more recovery than he can deliver. [player_name!q] or a companion must decide an object's meaning beyond its usefulness."
 
     old "Uno o dos objetos fijados por la política de naufragio y cierre íntimo. No devolver el inventario entero ni revivir a Gorrak."
     new "One or two items fixed by shipwreck policy and an intimate ending. No full inventory restoration or reviving Gorrak."
@@ -11178,3 +11178,11 @@ translate english strings:
     old "Pago limitado y cierre de la relación con Kofi: pasa de prometer un sistema perfecto a ofrecer apoyo comprensible."
     new "Limited payment and closure with Kofi: he moves from promising a perfect system to offering understandable support."
 
+    old "No tienes que contármelo todo ahora, papá."
+    new "You don't have to tell me everything now, Dad."
+
+    old "¿Te ayudo a terminar esa pieza?"
+    new "Want a hand finishing that piece?"
+
+    old "Quedarme a su lado sin insistir"
+    new "Stay beside him without pressing him"

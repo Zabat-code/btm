@@ -376,6 +376,7 @@ label teatro_programacion:
 label teatro_escuchar_musica:
     $ teatro_escuchando = True
     $ audio_scene_start("extenia_frontier")
+    $ teatro_reproducir("extenia_frontier") if not teatro_repetir else None
     call screen teatro_sala_musica
     $ teatro_escuchando = False
     $ audio_scene_end()

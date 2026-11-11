@@ -13,8 +13,10 @@ label sable_etapa1:
 label sable_etapa2:
     scene bg_taberna
     show sable neutral at sprite_dialogo
-    "Sable despierta de un sueño: su antiguo grupo derrotado, Destigio experimentando con ellos, Geras desapareciendo entre gritos."
-    sable "Antes era samurái. Tenía Sombra, fuerza y demasiada confianza."
+    "Sable despierta de un sueño: su antiguo grupo derrotado, el Forastero experimentando con ellos, Geras desapareciendo entre gritos."
+    geras "No vine a cuidar a nadie. Vine porque Sable me pidió que no la buscaran."
+    geras "Si la encuentro, se lo diré. Si me encuentra ella, se lo dirá ella a mí."
+    sable "Antes era samurái. Tenía Sombra, fuerza y demasiado confianza."
     sable "Después me quedé sin Don. Así que aprendí a no necesitarlo."
     $ arc_stage["sable"] = max(arc_stage.get("sable", 0), 2)
     return

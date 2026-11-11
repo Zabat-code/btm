@@ -1,0 +1,634 @@
+{
+  "total_con_sprite": 75,
+  "npc_con_sprite": 74,
+  "identidades": [
+    {
+      "identidad": "p",
+      "tipo": "protagonista",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_revisada"
+    },
+    {
+      "identidad": "mira",
+      "tipo": "expresiones_5",
+      "expresiones_reales": [
+        "neutral",
+        "feliz",
+        "triste",
+        "enojado",
+        "sorprendido"
+      ],
+      "estado": "cerrada_sin_variante_abierta"
+    },
+    {
+      "identidad": "irene",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "dorian",
+      "tipo": "expresiones_5",
+      "expresiones_reales": [
+        "neutral",
+        "feliz",
+        "triste",
+        "enojado",
+        "sorprendido"
+      ],
+      "estado": "cerrada_sin_variante_abierta"
+    },
+    {
+      "identidad": "theron",
+      "tipo": "expresiones_5",
+      "expresiones_reales": [
+        "neutral",
+        "feliz",
+        "triste",
+        "enojado",
+        "sorprendido"
+      ],
+      "estado": "cerrada_sin_variante_abierta"
+    },
+    {
+      "identidad": "wren",
+      "tipo": "expresiones_5",
+      "expresiones_reales": [
+        "neutral",
+        "feliz",
+        "triste",
+        "enojado",
+        "sorprendido"
+      ],
+      "estado": "cerrada_sin_variante_abierta"
+    },
+    {
+      "identidad": "elyra",
+      "tipo": "expresiones_5",
+      "expresiones_reales": [
+        "neutral",
+        "feliz",
+        "triste",
+        "enojado",
+        "sorprendido"
+      ],
+      "estado": "cerrada_sin_variante_abierta"
+    },
+    {
+      "identidad": "sable",
+      "tipo": "expresiones_5",
+      "expresiones_reales": [
+        "neutral",
+        "feliz",
+        "triste",
+        "enojado",
+        "sorprendido"
+      ],
+      "estado": "cerrada_sin_variante_abierta"
+    },
+    {
+      "identidad": "gorrak",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "karmilla",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "morwena",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "destigio",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "occam",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "bram",
+      "tipo": "expresiones_5",
+      "expresiones_reales": [
+        "neutral",
+        "feliz",
+        "triste",
+        "enojado",
+        "sorprendido"
+      ],
+      "estado": "cerrada_sin_variante_abierta"
+    },
+    {
+      "identidad": "ysolda",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "hector",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "tomas",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "aldric",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "perrin",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "lia",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "miranda",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "greta",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "elric",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "granjero",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "soldado",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "nadia",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "forastero",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "loba",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "thrain",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "lyanwe",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "old_nessa",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "tobbin",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "marta",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "ralf",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "alindras",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "aldous",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "coral",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "miro",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "predicadora",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "maese_ferro",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "marek",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "orin",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "geras",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "varin",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "sargento_kael",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "lothar",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "cedric",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "ree",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "ivo",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "lia_quazelia",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "sacerdote_ciudadela",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "mercader_escolta",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "viuda_marina",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "aprendiz_sacerdote",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "guardia_puerta",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "vecina_elfa",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "cargador_orco",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "artesano_enano",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "refugiada_costurera",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "showman_coliseo",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "viajera_coliseo",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "fugitivo_ren",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "soldada_coliseo",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "guardia_control_ren",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "bardo_desmemoriado",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "marido_bardo",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "vecina_cueva",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "milo_orfanato",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "nico_orfanato",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "minero_galeria",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "ld_rey",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "ld_vigia",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "ld_cautivo",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "ld_sabio",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    },
+    {
+      "identidad": "ld_companero",
+      "tipo": "sprite_estatico",
+      "expresiones_reales": [
+        "neutral"
+      ],
+      "estado": "sin_variante_de_boca"
+    }
+  ]
+}

@@ -135,7 +135,7 @@ def construir_mundo():
         ("plaza_aldenbrock","Plaza de Aldenbrock",(4,4),"bg_plaza_aldenbrock"),
         ("calle_oeste_aldenbrock","Patio tras el templo",(3,5),"bg_plaza_aldenbrock"),
         ("forja_aldenbrock","Forja de Bram",(5,4),"bg_forja_interior"),
-        ("ald_habitacion_kael","Habitación de Kael",(6,4),"bg_habitacion_kael"),
+        ("ald_habitacion_kael","Habitación de [player_name!q]",(6,4),"bg_habitacion_kael"),
         ("casa_mira_regreso","Casa de Mira y Miranda",(2,3),"bg_casa_mira"),
         ("casa_dorian_regreso","Casa de Dorian",(5,3),"bg_casa_dorian"),
         ("ald_huerto_regreso","Huerto entre malezas",(6,3),"bg_huerto_plantacion"),

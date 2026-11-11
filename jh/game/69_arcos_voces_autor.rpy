@@ -238,7 +238,7 @@ label arcos_dorian_oferta:
     if not arcos_dorian_oferta_disponible():
         return
     oficial_mayor_arcos "He leído el informe de la defensa. Tú dirigías a ese grupo de aventureros, ¿verdad?"
-    dorian "No exactamente. Kael, Mira... Cada uno hizo su parte. Yo ayudé en la barricada."
+    dorian "No exactamente. [player_name!q], Mira... Cada uno hizo su parte. Yo ayudé en la barricada."
     oficial_mayor_arcos "Entonces reconoceré tu parte. Quiero proponerte para la formación de mando de división. Tendrás que prepararte y quedarte aquí."
     dorian "¿Mando de división?"
     "Dorian tarda en preguntar por los horarios. Por una vez, escucha la respuesta entera."

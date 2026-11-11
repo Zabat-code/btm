@@ -17,6 +17,59 @@ init 999 python:
     if renpy.loadable('data/dialogos_contexto_en.json'):
         with renpy.file('data/dialogos_contexto_en.json') as _loc_dialogos_file:
             _loc_en.update(_loc_json.load(_loc_dialogos_file))
+    # Protagonist name: legacy catalog/runtime strings may still contain "Kael".
+    # Keep original keys for saves/translations and generate parameterized keys.
+    _player_name_catalog_prefixes = (
+        'Acero y Magia: Kael',
+        'Combo aprendido: Acero y Magia. Kael',
+        'Combo aprendido: Doble Encantamiento. Kael',
+        'Combo aprendido: Lección de Acero. Kael',
+        'Combo aprendido: Preparados para Todo. Kael',
+        'El vigilante desata al compañero retenido. Kael',
+        'Encuentran al compañero retenido. Kael',
+        'Kael reconoce al detenido',
+        'Kael revisa el pestillo',
+        'Kael también cocina bien',
+        'Kael y Sable bajan',
+        'Kael: 0 PM · Elyra',
+        'Kael: seis dobles',
+        'La cabaña escondía una banda. Nos capturaron',
+        'Mientras Elyra alarga las preguntas',
+        'Preparados para Todo: Prisa durante',
+        'Proteger reduce a la mitad el daño recibido',
+        'Una parte del muro gira. Mira espera',
+        'Don de Sombra · Enfrentar el reflejo de Kael',
+        'Lección de Acero:',
+        'Kael acelera sus tres próximas acciones',
+        'Kael no necesita un compañero concreto',
+        'Bongani quiere compensar la pérdida de los visitantes',
+        'Prueba supervisada de recuperación. Solo en la segunda escolta; Kael',
+        'Primero dime los ingredientes y la dosis. No pienso beberla solo porque a Kael',
+        'Yo me apartaría un poco más. No de ti, Kael',
+        'Kael, cuando dices que vas a echarle una mano',
+        'Kael se acerca, se agacha y levanta la granada',
+        'Una nube de humo deja a Kael tiznado',
+        'Necesitamos a Kael y dos compañeros en condiciones',
+        'Kael abre el frasco. Los otros dos se mantienen cerca',
+        'Kael bebe el prototipo: recupera PM completos',
+        'No exactamente. Kael, Mira',
+        '¡Kael, ABAJO!',
+    )
+    _player_name_say_keys = set()
+    _player_name_legacy_texts = {}
+    for _old, _translated in list(_loc_en.items()):
+        if isinstance(_old, str) and 'Kael' in _old and _old.startswith(_player_name_catalog_prefixes):
+            _new_key = _old.replace('Kael', '[player_name!q]')
+            _loc_en.setdefault(_new_key, str(_translated).replace('Kael', '[player_name!q]'))
+            _player_name_legacy_texts[_old] = _new_key
+            _player_name_say_keys.add(_new_key)
+    _player_name_say_keys.update((
+        '¡[player_name!q], ABAJO!',
+        'No exactamente. [player_name!q], Mira... Cada uno hizo su parte. Yo ayudé en la barricada.',
+        '[player_name!q] también cocina bien. En su casa lo hacía muchas veces.',
+    ))
+    _loc_en['Acero y Magia: [player_name!q] causa %d y Theron %d de daño neto. Un turno de ambos.'] = 'Steel and Magic: [player_name!q] deals %d and Theron %d net damage. One turn from each.'
+    _loc_en['Habitación de [player_name!q]'] = "[player_name!q]'s Room"
     with renpy.file('localization_es.json') as _loc_file:
         _loc_es = _loc_json.load(_loc_file)
     _loc_presenter = _loc_runtime.Presenter({'english': _loc_en, 'spanish': _loc_es})
@@ -24,8 +77,43 @@ init 999 python:
     _loc_translated_values = {'english': set(_loc_en.values()), 'spanish': set(_loc_es.values())}
 
     def localize_presentation(text, protect_name=True):
+        # Historical journals already saved these literal prefixes. Rewrite only
+        # their presentation, never the saved diary or unrelated names.
+        if isinstance(text, str) and getattr(store, 'player_name', ''):
+            text = _player_name_legacy_texts.get(text, text)
+            if text.startswith('La cabaña escondía una banda. Nos capturaron mientras descansábamos. Dejaron salir a Kael con compañía y retienen a '):
+                text = text.replace('Kael', '[player_name!q]', 1)
+            elif text.startswith('Aprendimos Doble Encantamiento: Kael: 0 PM · Elyra:'):
+                text = text.replace('Kael', '[player_name!q]', 1)
+            elif 'Kael' in text and text.startswith(_player_name_catalog_prefixes):
+                text = text.replace('Kael', '[player_name!q]')
+        if isinstance(text, str) and _preferences.language == 'english':
+            if text == 'Aprendimos Doble Encantamiento: [player_name!q]: 0 PM · Elyra: 6 PM curas / 8 PM runas · un objeto, dos usos. Consume un turno de cada participante.':
+                return 'We learned Double Enchantment: [player_name!q]: 0 MP · Elyra: 6 MP heals / 8 MP runes · one item, two uses. Uses one turn per participant.'
+            diary_prefix = 'La cabaña escondía una banda. Nos capturaron mientras descansábamos. Dejaron salir a [player_name!q] con compañía y retienen a '
+            diary_suffix = '. Tenemos tres días, nueve franjas, desde la liberación.'
+            if text.startswith(diary_prefix) and text.endswith(diary_suffix):
+                hostage = text[len(diary_prefix):-len(diary_suffix)]
+                return ('The cabin concealed a gang. They captured us while we rested. '
+                        'They let [player_name!q] leave with company and are holding ' + hostage +
+                        '. We have three days, nine time blocks, from the time we were released.')
+            if 'Kael' in text and (text.startswith(('Steel', 'Combo', 'Ready', 'Double', 'The lookout', 'They find', 'While Elyra', 'A part of the wall', 'Gift of Shadow', 'We learned', 'Not exactly')) or '[player_name' not in text):
+                text = text.replace('Kael', str(getattr(store, 'player_name', 'Kael') or 'Kael'))
+                return text
         return _loc_presenter.text(text, _preferences.language or 'spanish',
             str(getattr(store, 'player_name', '')) if protect_name else '')
+
+    # Say statements interpolate before Text.set_text. Localize only the
+    # audited lines here, while their name placeholder is still intact.
+    def _player_name_say_filter(text):
+        if not isinstance(text, str):
+            return text
+        if 'Kael' in text and text.startswith(_player_name_catalog_prefixes):
+            text = text.replace('Kael', '[player_name!q]')
+        if _preferences.language == 'english' and text in _player_name_say_keys:
+            return _loc_en.get(text, text)
+        return text
+    config.say_menu_text_filters.append(_player_name_say_filter)
 
     # Ren'Py also uses substitute/interpolate for assets and other technical data.
     # Scope our extra localization to Text.set_text, and honor translate=False.

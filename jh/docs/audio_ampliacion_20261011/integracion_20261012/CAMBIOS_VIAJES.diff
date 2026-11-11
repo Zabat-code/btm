@@ -1,0 +1,41 @@
+--- antes/67_campana_viajes.rpy
++++ game/67_campana_viajes.rpy
+@@ -76,6 +76,7 @@
+         "Seguir en este puerto":
+             return
+     scene bg_barco_proa
++    $ audio_scene_start("sea_voyage")
+     maese_ferro "Amarren las bolsas. No necesito probar que flotan."
+     gorrak "Cada cual tiene un turno. Si una cuerda se mueve, avisen antes de discutir quién la ató."
+     call campana_charla_barco
+@@ -84,6 +85,7 @@
+         maese_ferro "¡Apártenlo de los amarres!"
+         call iniciar_batalla([crear_enemigo_db("triton_costero",20)],"bg_barco_combate")
+         if not _return:
++            $ audio_scene_end()
+             return
+     python:
+         for _tanda in range(3): avanzar_bloque()
+@@ -91,6 +93,7 @@
+         campana_puerto = _camp_destino_barco
+         campana_ir(CAMPANA_PUERTOS[_camp_destino_barco])
+     "Tras un día de navegación, el grupo llega a [_camp_nombre_destino]."
++    $ audio_scene_end()
+     $ renpy.save("auto-1")
+     return
+ 
+@@ -317,6 +320,7 @@
+                 pass
+             "Quedarse aquí":
+                 return
++    $ audio_scene_start("flight_horizon")
+     if campana_disponible("theron") and avion_estado.get("theron_piloto"):
+         theron "Ruta comprobada. Si cambio algo, te aviso antes de hacerlo."
+     else:
+@@ -334,5 +338,6 @@
+         $ campana_ir(CAMPANA_CIUDADES[_camp_destino_avion]["plaza"])
+     if _camp_destino_avion != "FINAL" and campana_etapa == "continente_final":
+         $ campana_fijar_etapa("mundo_abierto")
++    $ audio_scene_end()
+     $ renpy.save("auto-1")
+     return

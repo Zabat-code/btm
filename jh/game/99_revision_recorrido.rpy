@@ -150,7 +150,7 @@ screen dev_revision_selector():
                     textbutton "Coliseo · tres enemigos y estados a los pies" action Return(('combate','estados'))
                     for clave,titulo,lv,d,nodo,grupo in DEV_RECORRIDO:
                         textbutton (titulo+' · nivel '+str(lv)+' / día '+str(d)) action Return(('recorrido',clave))
-            textbutton "Salir y restaurar partida" action Return(None)
+            textbutton "Salir y restaurar partida" action Return(False)
 
 screen dev_catalogo_control():
     zorder 250
@@ -186,7 +186,7 @@ screen dev_dialogos_selector():
                     spacing 6
                     for nombre,archivo,cantidad in dev_dialogos_catalogo(personaje,filtro):
                         textbutton (nombre.replace('_',' ')+' · '+str(cantidad)+' líneas') text_size 17 action Return((personaje,nombre))
-            textbutton "Salir y restaurar partida" action Return(None)
+            textbutton "Salir y restaurar partida" action Return(False)
 
 label dev_revision_inicio:
     if not config.developer:
@@ -194,7 +194,7 @@ label dev_revision_inicio:
     $ dev_revision_activa=True
     hide screen dev_revision_control
     call screen dev_revision_selector
-    if _return is None:
+    if _return is False:
         $ dev_revision_activa=False
         return
     $ dev_revision_caso=_return
@@ -228,7 +228,7 @@ label dev_catalogo_inicio:
     hide screen dev_catalogo_control
     $ limpiar_reparto()
     call screen dev_dialogos_selector
-    if _return is None:
+    if _return is False:
         return
     $ dev_catalogo_personaje,dev_catalogo_label=_return
     $ dev_catalogo_lineas=dev_dialogo_lineas(dev_catalogo_label)

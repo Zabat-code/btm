@@ -3,7 +3,7 @@
 
 label morwena_diario_1:
     scene bg_templo_ballenar
-    "Un diario antiguo habla del orfanato y de los experimentos de Destigio."
+    "Un diario antiguo habla del orfanato y de los experimentos del Forastero."
     "«Karmilla volvió a funcionar. Él dice que su cuerpo acepta la arpía mejor que el mío acepta cualquier cosa.»"
     "«No voy a seguir siendo el resultado mediocre. Voy a entender lo que él entiende.»"
     "«Cuando habla del cuerpo y del alma, parece que el resto del mundo solo estuviera jugando a adivinar.»"
@@ -15,7 +15,7 @@ label morwena_diario_2:
     scene bg_templo_ballenar
     "En el cuerpo de Morwena hay un segundo diario."
     "«La esencia de grifo respondió. Esta vez los números son buenos.»"
-    "«Destigio se fue sin avisar. Debió considerar terminada la prueba.»"
+    "«El Forastero se fue sin avisar. Debió considerar terminada la prueba.»"
     "«Yo no la considero terminada. Continuaremos la investigación.»"
     "«Necesitamos sujetos, sanadores, registros y una ruta hacia el conocimiento élfico.»"
     $ inventario["diario_morwena_2"] = 1
@@ -24,7 +24,7 @@ label morwena_diario_2:
 
 label secta_reunion:
     scene bg_templo_ballenar
-    "Los fanáticos hablan de Morwena como maestra y continúan sus experimentos bajo su interpretación de las enseñanzas de Destigio."
+    "Los fanáticos hablan de Morwena como maestra y continúan sus experimentos bajo su interpretación de las enseñanzas del Forastero."
     morwena "Esperen."
     "Morwena olfatea el aire."
     morwena "Karmilla. Ese olor estuvo con mi hermana. Síganlos."
@@ -83,7 +83,7 @@ label morwena_pelea:
     scene bg_templo_ballenar
     morwena "Karmilla llamó monstruo a lo que no quiso terminar de comprender."
     "Morwena acomoda un instrumento sobre la mesa antes de mirarlos."
-    morwena "Destigio terminó su prueba y se marchó. El conocimiento no recibió la orden de marcharse con él."
+    morwena "El Forastero terminó su prueba y se marchó. El conocimiento no recibió la orden de marcharse con él."
     $ _m = crear_enemigo("Morwena — Grifo", 2500, 220, 50, 42, 72, "aire", "corte", True, "morwena1")
     $ _m.mag = 78
     $ _m.mdef = 64

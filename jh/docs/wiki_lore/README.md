@@ -48,12 +48,17 @@ Hay spoilers completos de fuentes de campaña. El contenido posterior a la demo 
 
 ## Aplicación narrativa
 
+- [Registro autoral del 31-10-2026: canon vigente, pendientes y propuestas del cierre](analisis/registro_autoral_20261031.md). Actualiza la distribución de fases de Destigio, separa propuestas de ataques y registra convivencia, descanso, cabaña, Maque y epílogos sin afirmar implementación.
+- [Cien propuestas por localidades: diez por población/hub, no canon ratificado ni eventos ya implementados](propuestas/ideas_ciudades_20261031.md).
+
 - [Estado narrativo de JH: lectura estática y límites de la auditoría (18-10-2026)](analisis/estado_narrativo_jh_20261018.md).
+- [Sesión del 29-10-2026: final de Destigio (confirmado) y epílogo (borrador)](analisis/sesion_20261029_final_destigio_y_epilogo.md).
 - [Mass Effect 2 y Dragon Age Origins/Inquisition: diálogos, personajes y consecuencias (18-10-2026)](analisis/mass_effect_dragon_age_20261018.md). Investigación externa y propuestas, **no canon ni cambios al juego**.
 
 - [Misión de Thrain y secuencias mineras](misiones/mina.md).
 - [Costa y ruta hacia Extenia](misiones/costa_y_extenia.md).
 - [Mapa de arcos y condiciones](misiones/arcos_existentes.md).
+- [Ramas y finales: estructura del desenlace](misiones/ramas_y_finales.md).
 - [Revelaciones y conocimiento de los personajes](misiones/revelaciones.md).
 - [Plantilla de artículo](plantillas/articulo.md).
 - [Plantilla de misión con consecuencias](plantillas/mision.md).

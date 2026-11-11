@@ -189,6 +189,8 @@ init 986 python:
             cura=next(m for m in magias_actor(participantes['mira']) if m['id']=='cura')
             sanado=0
             for h in heroes_vivos():
+                if not getattr(h, 'vivo', False) or getattr(h, 'hp', 0) <= 0:
+                    continue
                 cant=int(cantidad_curacion(cura,participantes['mira'].sab,h.hp_max)*(1.+arco_bonus('mira','cura'))*.75)
                 cant+=int(cantidad_curacion({'tipo':'cura_grupo','poder':10},participantes['wren'].sab,h.hp_max)*.5)
                 sanado+=h.curar(cant)
@@ -212,7 +214,7 @@ init 986 python:
             return 'Pacto de Amparo: Proteger, Fuerza y Precisión al equipo vivo, tres acciones. No consume objetos ni reanima.'
         return c['nombre']+': %d de daño físico. Un turno de cada participante.'%total
 
-    MANUAL_SECCIONES += [('Combos estratégicos','Kael: seis dobles; Acero Fraternal con Dorian tras rescate y afinidad 15. Cinco triples: Juicio de Vida cura y ataca; Tríada de Acero daño físico; Tríada Arcana fusión mágica; Cacería Perfecta debilita; Pacto de Amparo protege y potencia. Afinidad 75 por compañero o técnica ya aprendida; costes individuales y un turno por participante. Valores provisionales. Unión de Aldenbrock y dobles anteriores se conservan.')]
+    MANUAL_SECCIONES += [('Combos estratégicos','[player_name!q]: seis dobles; Acero Fraternal con Dorian tras rescate y afinidad 15. Cinco triples: Juicio de Vida cura y ataca; Tríada de Acero daño físico; Tríada Arcana fusión mágica; Cacería Perfecta debilita; Pacto de Amparo protege y potencia. Afinidad 75 por compañero o técnica ya aprendida; costes individuales y un turno por participante. Valores provisionales. Unión de Aldenbrock y dobles anteriores se conservan.')]
 
 screen combo_secuencia(visual):
     zorder 11

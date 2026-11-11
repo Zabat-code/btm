@@ -7,7 +7,7 @@ init python:
         store.flags["mision_alraune"] = True
         if "wren_alraune" in store.diario_misiones_secundarias:
             return
-        iniciar_mision("wren_alraune", "Las raíces del sendero", "Wren quiere investigar una planta que crece cerca de los rastros de monstruos.", "Gana tres combates contra clases diferentes de monstruos en el sendero de Karmilla. Después busca el brote con Wren.", "0/3 clases de monstruos")
+        iniciar_mision("wren_alraune", "Las raíces del sendero", "Wren quiere investigar una planta que crece cerca de los rastros de monstruos.", "Gana tres combates contra clases diferentes de monstruos en el sendero del Bosque. Después busca el brote con Wren.", "0/3 clases de monstruos")
 
     def iniciar_mision_theron():
         if store.flags.get("theron_desbloqueado"):
@@ -168,7 +168,7 @@ label theron_buscar_diario:
     $ flags["mision_occam_documentos"] = True
     theron "Está codificado. Necesitamos el códice que quedó en las ruinas del sendero. Ahora sí, voy contigo."
     $ arc_stage["theron"] = max(arc_stage.get("theron", 0), 1)
-    $ actualizar_mision("theron_occam", objetivo="Busca el códice con Theron en el sendero de Karmilla.", progreso="Diario obtenido")
+    $ actualizar_mision("theron_occam", objetivo="Busca el códice con Theron en el sendero del Bosque.", progreso="Diario obtenido")
     return
 
 label theron_buscar_codice:

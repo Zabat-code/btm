@@ -690,7 +690,7 @@
         "Reparto lo que el personal prepara. No cambio una dosis porque el frasco pese poco.",
         "Guiomar me enseñó a preguntar dos veces por el nombre."
       ],
-      "arte": "marcador",
+      "arte": "images/sprites/vecinos_20261031/vec_rov_len.png",
       "autoridad": "Nuevo enlace para revisión de Gerardo"
     },
     "vec_rov_resta": {
@@ -1959,7 +1959,7 @@
       "oficio": "alumna",
       "ciudad": "QAZ",
       "frases": [
-        "Kael no necesita un compañero concreto para aprender. Yo también empecé preguntando por cada mando.",
+        "[player_name!q] no necesita un compañero concreto para aprender. Yo también empecé preguntando por cada mando.",
         "Prefiero un aterrizaje correcto a un despegue vistoso."
       ],
       "arte": "marcador",
@@ -7230,7 +7230,7 @@
       "id": "QAZ-05",
       "titulo": "Bongani pregunta qué merece volver",
       "ciudad": "QAZ",
-      "prosa": "Bongani quiere compensar la pérdida de los visitantes y promete recuperar más de lo que puede. Kael o un compañero deben decidir qué significado tiene un objeto, sin que su valor se mida solo por utilidad.",
+      "prosa": "Bongani quiere compensar la pérdida de los visitantes y promete recuperar más de lo que puede. [player_name!q] o un compañero deben decidir qué significado tiene un objeto, sin que su valor se mida solo por utilidad.",
       "cierre": "Uno o dos objetos fijados por la política de naufragio y cierre íntimo. No devolver el inventario entero ni revivir a Gorrak.",
       "fuente": "misiones/QAZ-05.md",
       "version_propuesta": 2,

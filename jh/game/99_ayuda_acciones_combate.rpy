@@ -5,10 +5,10 @@ init 1250 python:
 
     AYUDA_COMBOS = {
         'kael_mira_auxilios':('Cura a todos los aliados vivos con la potencia de Cura de Mira. No reanima.','Heals all living allies using Mira\'s Heal potency. Does not revive.'),
-        'kael_mira_dorian':('Combina los ataques iniciales de Kael, Mira y Dorian contra un enemigo, conservando sus elementos y efectos.','Combines Kael, Mira and Dorian\'s opening spells against one enemy, keeping their elements and effects.'),
+        'kael_mira_dorian':('Combina los ataques iniciales de [player_name!q], Mira y Dorian contra un enemigo, conservando sus elementos y efectos.','Combines the opening spells of [player_name!q], Mira and Dorian against one enemy, keeping their elements and effects.'),
         'kael_dorian_acero':('Dos golpes fisicos contra un enemigo, uno de cada participante, con potencia aumentada.','Two strengthened physical hits against one enemy, one from each participant.'),
-        'kael_sable_escuela':('Sable intenta dos golpes criticos y Kael dos golpes normales contra un enemigo.','Sable attempts two critical hits and Kael two normal hits against one enemy.'),
-        'kael_theron_comparacion':('Kael ejecuta un golpe crítico y Theron lanza dos hechizos. Cada componente respeta sus afinidades.','Kael delivers a critical strike and Theron casts two spells. Each component respects affinities.'),
+        'kael_sable_escuela':('Sable intenta dos golpes criticos y [player_name!q] dos golpes normales contra un enemigo.','Sable attempts two critical hits and [player_name!q] two normal hits against one enemy.'),
+        'kael_theron_comparacion':('[player_name!q] ejecuta un golpe crítico y Theron lanza dos hechizos. Cada componente respeta sus afinidades.','[player_name!q] delivers a critical strike and Theron casts two spells. Each component respects affinities.'),
         'kael_elyra_objetos':('Consume una unidad y permite dos usos de una runa elemental, poción o antídoto. El segundo uso puede omitirse si no queda objetivo.','Consumes one unit and allows two uses of an elemental rune, potion or antidote. The second use may be skipped if no target remains.'),
         'kael_wren_prisa':('Prisa para todos los aliados vivos durante tres acciones. No consume objetos.','Haste for all living allies for three actions. Consumes no items.'),
         'dorian_mira':('Cura ligera y Proteger para todos los aliados vivos.','Light healing and Protect for all living allies.'),
@@ -18,9 +18,9 @@ init 1250 python:
         'dorian_wren':('Proteger y Coraza para todos los aliados vivos.','Protect and Shell for all living allies.'),
         'sable_elyra':('Aplica Vulnerable y Ceguera a los enemigos que admitan esos estados.','Applies Vulnerable and Blindness to susceptible enemies.'),
         'elyra_theron':('Aplica Debilidad y Desorientación a los enemigos que admitan esos estados.','Applies Weakness and Disorientation to susceptible enemies.'),
-        'triple_acero':('Tres golpes fisicos contra un enemigo: Dorian, Sable y Kael.','Three physical hits against one enemy: Dorian, Sable and Kael.'),
+        'triple_acero':('Tres golpes fisicos contra un enemigo: Dorian, Sable y [player_name!q].','Three physical hits against one enemy: Dorian, Sable and [player_name!q].'),
         'triple_arcana':('Un componente mágico por participante contra un enemigo. Respeta debilidades, resistencias y absorciones de cada elemento.','One magic component per participant against one enemy. Respects each element\'s weaknesses, resistances and absorption.'),
-        'triple_luz':('Cura al grupo vivo y Kael ejecuta un golpe físico. No reanima ni limpia estados.','Heals the living party and Kael makes a physical strike. Does not revive or cleanse statuses.'),
+        'triple_luz':('Cura al grupo vivo y [player_name!q] ejecuta un golpe físico. No reanima ni limpia estados.','Heals the living party and [player_name!q] makes a physical strike. Does not revive or cleanse statuses.'),
         'triple_caza':('Tres ataques fisicos; aplica Debilidad y Vulnerable durante tres acciones si el rival los admite.','Three physical attacks; inflicts Weakness and Vulnerable for three actions when the enemy is susceptible.'),
         'triple_amparo':('Proteger, Fuerza y Precisión al equipo vivo durante tres acciones. No consume objetos ni reanima.','Protect, Strength and Accuracy for the living party for three actions. Does not consume items or revive.'),
     }
@@ -71,14 +71,14 @@ init 1250 python:
     def ayuda_objeto_elyra(actor,elyra,item):
         info=ayuda_objeto(actor,item)
         mp=8 if item in RUNAS_COMBO_ELYRA else 6
-        info['cost']=ayuda_idioma('Kael: 0 PM · Elyra: %d PM · Consume 1 unidad; permite 2 usos.','Kael: 0 MP · Elyra: %d MP · Consumes 1 unit; allows 2 uses.') % mp
+        info['cost']=ayuda_idioma('[player_name!q]: 0 PM · Elyra: %d PM · Consume 1 unidad; permite 2 usos.','[player_name!q]: 0 MP · Elyra: %d MP · Consumes 1 unit; allows 2 uses.') % mp
         return info
 
     def ayuda_combo(actor,c):
         cost=localize_presentation(descripcion_combo(c))
         if _preferences.language=='english':cost=cost.replace(' PM',' MP')
         if c['id']=='kael_elyra_objetos':
-            cost=ayuda_idioma('Kael: 0 PM · Elyra: 6 PM (remedios) / 8 PM (runas) · Consume 1 objeto; hasta 2 usos.','Kael: 0 MP · Elyra: 6 MP (remedies) / 8 MP (runes) · Consumes 1 item; up to 2 uses.')
+            cost=ayuda_idioma('[player_name!q]: 0 PM · Elyra: 6 PM (remedios) / 8 PM (runas) · Consume 1 objeto; hasta 2 usos.','[player_name!q]: 0 MP · Elyra: 6 MP (remedies) / 8 MP (runes) · Consumes 1 item; up to 2 uses.')
         cost+=' · '+ayuda_idioma('1 turno por participante.','1 turn per participant.')
         pair=AYUDA_COMBOS.get(c['id'])
         desc=ayuda_idioma(*pair) if pair else localize_presentation(c.get('descripcion',''))

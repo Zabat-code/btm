@@ -49,7 +49,7 @@ label capitulo_slevferia:
 
 label slevferia_loop:
     call elyra_etapa3
-    "Alindras escucha el caso de las personas alteradas por Destigio."
+    "Alindras escucha el caso de las personas alteradas por el Forastero."
     alindras "Algunas alteraciones son capas mágicas adheridas al cuerpo y al alma. Puedo enseñarles a retirar efectos activos, no a borrar todo daño permanente."
     "Alindras enseña True Dispel a Wren y Mira."
     $ flags["true_dispel_wren"] = True
@@ -85,8 +85,7 @@ label extenia_loop:
             $ _i += 1
         call theron_etapa4
         call theron_regreso_occam
-    if not flags.get("bram_muerto", False):
-        call bram_final_extenia
+    call bram_final_extenia
     scene bg_extenia
     "En la corte, Lothar termina convertido en quimera. Cedric lo remata y toma el trono."
     $ _l = crear_enemigo("Lothar Quimera", 2800, 140, 70, 62, 45, "sombra", "impacto", True, None)

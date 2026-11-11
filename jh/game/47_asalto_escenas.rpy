@@ -1,4 +1,4 @@
-# Ataque del día 30: rescate, Destigio y fin de demo.
+# Ataque del día 30: rescate, Forastero y fin de demo.
 
 label asalto_inicio_ciudadela:
     if flags.get("asalto_ciudadela_iniciado") or flags.get("demo_destigio_resuelto"):
@@ -164,20 +164,20 @@ label asalto_tiempo_agotado:
     call screen asalto_equipo(2)
     $ asalto_elegir_equipo(_return)
     if player_don == "luz":
-        destigio "Esa Luz… Necesito comprobar si procede de ti."
+        forastero "Esa Luz… Necesito comprobar si procede de ti."
     elif player_don == "sombra":
-        destigio "El hijo del herrero. Qué grato volver a encontrarte. Veamos qué has aprendido del Don que te dejé."
+        forastero "El hijo del herrero. Qué grato volver a encontrarte. Veamos qué has aprendido del Don que te dejé."
         "[player_name!q] reconoce la voz del forastero. Su Don responde con un dolor que no había sentido antes."
-        "La Sombra apenas dañará a Destigio. Por el vínculo, sus ataques te harán más daño. Puedes detenerlo eliminando a todos sus secuaces."
+        "La Sombra apenas dañará al Forastero. Por el vínculo, sus ataques te harán más daño. Puedes detenerlo eliminando a todos sus secuaces."
     if "sable" in party_activa and asalto_capaz("sable"):
-        destigio "Sigues en pie. Te di por fallido demasiado pronto. Habrá que corregir esa anotación."
+        forastero "Sigues en pie. Te di por fallido demasiado pronto. Habrá que corregir esa anotación."
         sable "¡Monstruo bastardo! Esta vez acabaré contigo."
-        "Destigio observa los brazos de Sable y ladea la cabeza, atento a su postura."
-        destigio "Adelante. Quiero comprobar qué cambió desde la última vez."
-    destigio "Vengan."
+        "El Forastero observa los brazos de Sable y ladea la cabeza, atento a su postura."
+        forastero "Adelante. Quiero comprobar qué cambió desde la última vez."
+    forastero "Vengan."
     "Los monstruos que atacaban las calles se reúnen delante de él."
     hide destigio_asalto
-    $ qsave_prejefe("Destigio — asalto del día 30")
+    $ qsave_prejefe("Forastero — asalto del día 30")
     call iniciar_batalla(asalto_formacion_destigio(),"bg_ciudadela_plaza_destruida")
     if not _return:
         "Los secuaces te cortan la retirada. El ataque aún no ha terminado."
@@ -201,54 +201,84 @@ label destigio_ciudadela:
     return
 
 label asalto_holy:
+    $ _demo_dialogo_ilustrado_anterior = dialogo_ilustrado
+    $ dialogo_ilustrado = True
     scene bg_ciudadela_plaza_destruida
-    show ysolda1 at sprite_dialogo
+    show demo_ysolda_conjuro at demo_ysolda_entrada
+    $ renpy.pause(1.1, hard=True)
     ysolda "¡[player_name!q], abajo!"
     "Ysolda se interpone entre el grupo y Destigio. La Luz se concentra en sus manos."
     ysolda "Holy."
     $ audio_magic({"elemento":"luz","tipo":"ofensiva"})
+    $ demo_ocultar_hud = True
+    window hide
+    show demo_holy_esfera at demo_holy_expansion
+    $ renpy.pause(2.0, hard=True)
     scene white
+    $ renpy.pause(.35, hard=True)
+    scene expression im.Scale("images/cg/holy_destigio_aprobada_20261105.png", 1280, 720)
     with Dissolve(.3)
-    destigio "Así que aquella emisión era tuya. Un cuerpo humano la ha soportado… Debo conservarte. No puedo perder esta oportunidad."
+    $ demo_ocultar_hud = False
+    window show
+    "El Forastero hace acudir a los monstruos y se protege detrás de ellos mientras la Luz invade la plaza."
+    "Cuando la luz se disipa, el Forastero sigue en pie. Una quemadura le marca el rostro bajo la capucha; el miasma se arremolina en su brazo herido."
+    destigio "Debo reconocer que resultó útil tener monstruos de resguardo."
+    destigio "Esa Luz… Un cuerpo humano la ha soportado. Eres un ejemplar sin precedentes."
+    destigio "Valdrá la pena conservarte."
+    "El Forastero llama al dragón y señala al grupo."
+    destigio "Atácalos. A ella, tráemela con vida."
+    "El ataque del dragón arrasa la plaza y golpea al grupo antes de que pueda alcanzar a Ysolda."
+    "La criatura atrapa a Ysolda y alza el vuelo. Después recoge al Forastero y se aleja con ambos."
     $ flags["demo_destigio_resuelto"] = True
     $ flags["destigio_interes_ysolda"] = True
     $ flags["ysolda_secuestrada"] = True
     $ asalto["fase"] = "despertar"
     $ agregar_diario("Ysolda lanzó Holy durante el ataque a Ciudadela. El dragón se llevó a Ysolda y a Destigio.")
+    $ dialogo_ilustrado = _demo_dialogo_ilustrado_anterior
     jump demo_despertar_refugiados
 
 label demo_despertar_refugiados:
     $ bloque = "mañana"
-    $ current_node = "barrio_refugiados"
+    $ current_node = "templo_refugio"
     $ asalto_despertar_recursos()
     # El guardado de Ren'Py restaura el último checkpoint: registrar el cierre antes del diálogo.
     $ asalto["fase"] = "terminado"
     $ flags["asalto_resultados"] = dict(asalto.get("resultado",{}))
-    scene bg_barrio_refugiados
-    "[player_name!q] despierta en un catre del refugio. Intenta incorporarse y el dolor le corta la respiración."
+    scene bg_templo_refugio
+    "[player_name!q] despierta en una camilla del templo, con el cuerpo vendado. Le duele hasta respirar."
     if asalto.get("companeros",{}).get("mira")=="recuperado" and asalto_capaz("mira"):
         show mira neutral at sprite_dialogo
+        mira "Ya despertaste. No te muevas todavía."
+        p "¿Ysolda?"
+        mira "El dragón se la llevó. A ella y al hombre que dirigía a los monstruos."
+        "[player_name!q] intenta levantarse. El dolor lo obliga a detenerse; Mira le sostiene el hombro."
         mira "Quieto. Vas a abrirte las heridas."
-        mira "Cuando apareció Ysolda, su magia fue tan fuerte que los monstruos se alejaron de la ciudad."
-        mira "Pero el dragón se la llevó. A ella y a ese sujeto."
-        p "Tenemos que rescatarla."
-        mira "Sí. Pero ahora estás muy mal herido. Primero sánate y luego veremos."
-        mira "La ciudad está hecha un caos. Tenemos que ver qué podemos hacer… pero primero debes sanar para poder ayudar a los demás."
+        p "Tenemos que ir por ella."
+        mira "Sí. Pero no puedes ayudarla si te desplomas antes de llegar a la puerta."
+        p "...Está bien. Me quedaré, por ahora."
+        mira "Vamos a encontrarla. Pero primero déjame cuidarte."
+        "[player_name!q] se recuesta a regañadientes. No piensa abandonar a Ysolda."
         hide mira
     else:
         show aprendiz_sacerdote1 at sprite_dialogo
-        aprendiz_sacerdote "Soy Nerea, la asistente del sacerdote. Estaba en el templo cuando comenzó el ataque. No intentes levantarte."
-        aprendiz_sacerdote "La magia de Ysolda hizo que los monstruos se alejaran de la ciudad. El dragón se llevó a Ysolda y al hombre que los dirigía."
-        p "Tenemos que rescatarla."
-        aprendiz_sacerdote "Primero tienes que sanar. Estás muy mal herido. Después veremos cómo ayudar."
-        aprendiz_sacerdote "La ciudad está hecha un caos. Los demás también nos necesitan, pero así no puedes salir a buscarlos."
+        aprendiz_sacerdote "Soy Nerea, la asistente del sacerdote. Estás en el templo."
+        p "¿Ysolda?"
+        aprendiz_sacerdote "El dragón se la llevó. También se llevó al hombre que dirigía a los monstruos."
+        "[player_name!q] intenta levantarse. El dolor lo obliga a detenerse; Nerea le sostiene el hombro."
+        aprendiz_sacerdote "No. Te abrirás las heridas."
+        p "Tenemos que ir por ella."
+        aprendiz_sacerdote "Y no podrás hacerlo si empeoras. Necesitas descansar antes de salir."
+        p "...Está bien. Me quedaré, por ahora."
+        aprendiz_sacerdote "Cuídate primero. Ella necesita que estés en condiciones de buscarla."
+        "[player_name!q] se recuesta a regañadientes. No piensa abandonar a Ysolda."
         hide aprendiz_sacerdote1
     $ renpy.save("demo-end")
     "Partida guardada."
     if not demo_limite_ciudadela:
         $ campana_preparar_recuperacion()
         jump campana_loop
-    centered "BRAVIESTALE\n\nFIN DE LA DEMOSTRACIÓN"
+    scene black
+    call screen demo_cartel_final
     if renpy.os.environ.get("BTM_QA") == "asalto":
         jump qa_asalto_final
     $ renpy.full_restart()

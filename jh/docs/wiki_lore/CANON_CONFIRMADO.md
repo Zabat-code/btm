@@ -1,5 +1,13 @@
 # Canon confirmado en esta sesión
 
+## Actualización vigente del 31 de octubre de 2026
+
+El [registro autoral del cierre](analisis/registro_autoral_20261031.md) separa lo confirmado, lo pendiente de desarrollar y las propuestas. **La asignación de fases anterior que situaba Lucyfer en tercera queda superada:** ahora el recorrido confirmado es Destigio humano → inmersión con Ysolda y Lucyfer aéreo sobre el lago, grupo en tierra → nueva inmersión, derrumbe y forma colosal. No son cuatro batallas. BG y monstruo se producen separados, sin el puente erróneo del mockup y sin acabado hiperrealista. Lucyfer base ya terminado se conserva.
+
+Esta aclaración no elimina por inferencia los finales/rutas de Ysolda; el encaje preciso de Holy y del derrumbe antiguo con la nueva secuencia sigue señalado como pendiente. Los ataques descritos como «qué tal si», incluido Mal de ojo y las alternativas de la forma colosal, figuran como propuestas en definición, no balance ratificado. La aclaración posterior fija el aniversario de **19 años**, tras **365 días transcurridos desde el inicio**, con evento durante la aventura y reunión ilustrada del buen final después de los epílogos y recogidas en avión. Ver [alcance y casos pendientes](misiones/cumpleanos_19_y_reunion.md). La aclaración posterior convierte la fiesta en cierre/recompensa de completitud y permite reconocer aniversarios adicionales con la edad correspondiente; no debe quedar fijada siempre en 19 ni abrirse sólo por esperar días. La puerta de arcos sigue independiente de Ysolda viva. No fija una fecha absoluta ni permite duplicar el mismo cumpleaños. Ver [recuperación ambiental y propuestas de memoriales](misiones/cierre_completitud_y_memoria.md), que no autorizan nuevas muertes.
+
+Las secciones históricas de fases del 29 se conservan debajo para trazabilidad; no deben utilizarse para revertir esa dirección nueva. Las cien ideas urbanas son [propuestas](propuestas/ideas_ciudades_20261031.md), no cien hechos de canon ni cien implementaciones.
+
 ## Curso de vuelo: decisión posterior confirmada
 
 Durante la semana en Quazelia, Kael toma el curso por las tardes con o sin Theron. Si Theron está presente, ambos aprenden juntos. Theron quiere ser el piloto y Kael le deja hacerlo. Kael también sabe pilotar y puede hacerlo cuando Theron no esté.
@@ -80,7 +88,7 @@ El autor reemplazó la propuesta compleja del asistente por [este recorrido](mis
 
 Tras el rey/quimera, Cedric lo mata y el grupo huye por cloacas. Destigio escapa en dirigible; el barco del grupo naufraga en una tormenta del Pacífico, pierde equipo y Gorrak muere heroicamente. Quazelia ocupa una semana; avión con Theron, pterodáctilos sin él. Aprendizaje del avión por el protagonista aún por decidir.
 
-El final tiene tres fases: la tercera fusiona a Destigio con Ysolda en Lucifer (Luz/Sombra). Ysolda recupera conciencia, se aplica Holy, provoca derrumbe; Destigio sale como humo y es destruido. Ysolda muere y se despide de Kael. No hay final de Ysolda viva por llegar temprano. Después, créditos y partida nueva o continuación.
+**Versión histórica del reparto de fases, parcialmente superada el 31-10-2026; ver el registro vigente al inicio de esta página.** El final tiene tres fases: la tercera fusiona a Destigio con Ysolda en Lucifer (Luz/Sombra). Ysolda recupera conciencia, se aplica Holy, provoca derrumbe; Destigio sale como humo y es destruido. Ysolda muere y se despide de Kael en la ruta principal. La única excepción es la ruta directa: obtener el avión y volar al Continente Olvidado sin pasar por otra ciudad ni salir de él; si el grupo se desvía o pasan quince días, muere. Después, créditos y partida nueva o continuación.
 
 
 ## Viaje en avión confirmado
@@ -115,11 +123,13 @@ No inventar todavía el origen de los elfos ni cómo practicaban sus doctrinas a
 
 ## Tres fases: deterioro y cambio forzado
 
+**HISTÓRICO EN CUANTO AL REPARTO DE FASES:** los párrafos siguientes documentan la versión anterior. La aclaración del 31 sitúa Lucyfer en segunda y la forma colosal en tercera. El encaje de Holy/derrumbe antiguo debe reconciliarse, no inventarse.
+
 Primera fase: Destigio enfrenta al grupo con su cuerpo actual. Segunda fase: usa más poder; ese cuerpo empieza a romperse y deja de soportar la energía. Si continúa así, morirá.
 
 Por la presión del grupo, se lanza al Miasma con el contenedor que mantiene el cuerpo inconsciente de Ysolda y apresura el cambio. La tercera fase es la fusión Luz/Sombra, Lucifer. No era su plan precipitarla desde el principio: la batalla fuerza una operación que quería estudiar con cuidado.
 
-El contenedor debe estar establecido en la escena antes de la transición. Ataques y parámetros de las fases siguen pendientes. Se mantiene el desenlace autoral: Ysolda recupera conciencia, usa Holy sobre sí misma, ocurre el derrumbe, Destigio sale como humo y queda destruido, y ella muere después de despedirse de Kael.
+El contenedor debe estar establecido en la escena antes de la transición. Ataques y parámetros de las fases siguen pendientes. Se mantiene el desenlace autoral: Ysolda recupera conciencia, usa Holy sobre sí misma, ocurre el derrumbe, Destigio sale como humo y queda destruido, y ella muere después de despedirse de Kael en la ruta principal. La ruta directa es la única excepción.
 
 
 ## Destrucción definitiva: aclaración del autor
@@ -128,6 +138,58 @@ Destigio original era un dios de la destrucción: una entidad colectiva excepcio
 
 En la actualidad Destigio existe más como un fantasma que se apodera de cuerpos y los consume desde dentro. No dispone de la resistencia ni del cuerpo que tenía durante la gran batalla. Su cuerpo actual se rompe al aumentar poder y fuerza la fusión apresurada con Ysolda.
 
-Ysolda usa Holy sobre sí misma, es decir, sobre el cuerpo que comparte con Destigio. La magia lo hiere gravemente y conduce a su destrucción; también causa daño mortal a Ysolda. Ella conserva solo un breve tiempo para despedirse. Esta acción es su sacrificio consciente para terminar con él, no una resurrección fallida ni un final dependiente de los días. No queda otro núcleo superviviente por defecto: el autor explica esta destrucción como cierre definitivo.
+Ysolda usa Holy sobre sí misma, es decir, sobre el cuerpo que comparte con Destigio. La magia lo hiere gravemente y conduce a su destrucción; también causa daño mortal a Ysolda. Ella conserva solo un breve tiempo para despedirse. Esta acción es su sacrificio consciente para terminar con él, no una resurrección fallida. En la ruta directa, la fusión no ha avanzado lo suficiente y Ysolda sobrevive; es la única excepción. No queda otro núcleo superviviente por defecto: el autor explica esta destrucción como cierre definitivo.
 
 La causa del desenlace es la vulnerabilidad actual de Destigio y el ataque desde el huésped compartido, no que Ysolda supere por fuerza a los cinco portadores antiguos. Se mantiene la salida de Destigio como humo, su discurso y la despedida establecidos por el autor. El destino específico de las almas retenidas y del Miasma no queda definido por esta aclaración; no añadir otra batalla o misión obligatoria para cerrar el juego.
+
+## Batalla final: escenario, fases y forma de Lucifer
+
+Decisiones del autor, 29 de octubre de 2026, conservadas como histórico. El reparto de fases y las peticiones posteriores de arma/ataques se actualizan en el registro del 31; no afirmar que ambas distribuciones siguen vigentes simultáneamente. El registro completo de aquella sesión está en [la sesión del 29 de octubre](analisis/sesion_20261029_final_destigio_y_epilogo.md).
+
+**Escenario.** La batalla ocurre bajo tierra: una caverna con un lago subterráneo de Miasma, el laboratorio improvisado de Destigio a un lado y la cápsula de Ysolda en ese laboratorio, visible antes de la transición. Hay niebla de Miasma evaporado que se deposita como ollín. La salida es una escalera que se rompe durante el derrumbe.
+
+**Fase 1.** Destigio pelea contra los siete a la vez, ataca y recibe daño. Está sin tiempo, a punto de terminar el ritual, y siente desprecio por los chicos por interponerse. No señala a Kael como excepción ni lo llama «el que une»: esa línea queda retirada.
+
+**Fase 2.** Abusa de su cuerpo actual con más magia de la que soporta. La piel se le agrieta y sangra por varias partes; los ojos se le ponen negros y la sangre también. Al ver que no puede más, se lanza al lago con la cápsula de Ysolda para apresurar la fusión.
+
+**Fase 3.** Lucifer mide tres metros. Su arma es una espada de obsidiana hecha de Miasma solidificado, con el báculo de Ysolda atravesando el centro de la hoja. Usa la espada y truenos rojos. Se mantiene la inmunidad elemental y los efectos negativos.
+
+**Diseño.** Cuerpo musculoso, andrógino, sin sexo designado, mezcla de rasgos de Ysolda y Destigio. Piel blanca con venas negras marcadas. Ojos amarillos sin blanco. Cabello largo de Ysolda con mechones plateados. Ropa de Ysolda teñida de negro, con patrones reconocibles, que cubre de la cintura para abajo y le queda corta, dejando ver las pantorrillas. Pies descalzos, sucios de alquitrán. Seis alas: dos de paloma, dos de cuervo, dos de murciélago.
+
+**Nombre.** Theron lo reconoce como Lucifer por lo que leyó en los archivos del templo viejo de Quazelia, donde aparece como criatura mitológica de luz corrompida. No inventa el nombre.
+
+**Derrota.** Destigio no se despide con calma: al ser derrotado maldice a la humanidad con rabia y desesperación. Se mantiene el resto del desenlace: Holy, derrumbe, escape, salida como humo y muerte de Ysolda en la ruta principal. La ruta directa es la única excepción.
+
+## Estructura del final: ruta principal, variantes y reunión
+
+Decisiones del autor, 29 de octubre de 2026.
+
+**Ruta principal.** Destigio es derrotado e Ysolda muere. El grupo actual —quienes estén en la party, activa o en reserva— recibe su desenlace según cómo se desarrolló su arco. Cada personaje tiene alrededor de tres desenlaces posibles.
+
+**Extensión.** Solo si todos los arcos están completos se abre una escena adicional: la reunión de todo el grupo en la cabaña del sur, la casa al sur de Ciudadela que funciona como base y lugar compartido. Se suma después de los epílogos individuales.
+
+**Variantes por pareja.** La historia del epílogo cambia según a quién elija el protagonista como pareja, y esas variantes afectan al final.
+
+**Factores.** Arco, reclutamiento, pareja, muertes y finalización de todos los arcos.
+
+**Ruta directa de Ysolda.** La única forma de que sobreviva es obtener el avión y volar de inmediato al Continente Olvidado sin pasar por otra ciudad y sin salir de él. Si el grupo se monta en el avión y va a otra ciudad, o si sale del continente, la ruta se pierde para siempre y Ysolda muere al matar a Destigio.
+
+**Variante de los quince días.** Si el grupo va a pelear con Destigio y han pasado quince días o más desde que obtuvo el avión, la fusión ya se completó: Destigio está en su fase 3, ataca directamente y tiene el doble de vida, un 20% más de agilidad y un 15% más de defensa física y mágica. En esa variante Ysolda muere.
+
+**Epílogo bueno.** Se abre al completar todos los arcos de los personajes jugables (Dorian, Mira, Theron, Wren, Elyra y Sable), con o sin Ysolda viva. No exige que Bram esté vivo ni que no haya caídos.
+
+**Muertes y reclutamiento.** Ysolda solo puede morir en el final. Mira, Dorian, Theron, Sable, Elyra, Wren y Marek pueden morir o no ser reclutados; sus desenlaces deben reflejar ambos casos. Bram no muere.
+
+Mapa completo y diferencias con el código: [ramas y finales](misiones/ramas_y_finales.md).
+
+
+## Precisión autoral posterior · cura de aldeanos y recuperación del continente
+
+Autoridad: ampliación expresa de encargo del 31-10-2026 (`AMPLIACION-FORJAS-PROPUESTAS-GALGAMES.md` y mensaje directo). Esta precisión sustituye la ambigüedad anterior del gran árbol; no convierte propuestas anteriores en eventos ya implementados.
+
+- Derrotar al jefe NO vuelve humanos automáticamente a los aldeanos. Permanecen transformados hasta la cura con ayuda del reino élfico.
+- Con cura resuelta, el epílogo puede mostrar la aldea humana. Sin cura, hay convivencia pacífica aun siendo monstruos; no implica resurrección ni amnesia.
+- El gran árbol de Ysolda se condiciona a su muerte real. Si vive, la recuperación se expresa mediante vegetación y fauna pequeña, por ejemplo aves: no memorial de una muerte que no ocurrió.
+- Condicionar Elric y su epílogo con Ysolda a sus estados reales. No fabricar muertes de Bram ni resolver el padre de Maddy sin autoridad adicional.
+
+Estado: dirección confirmada; implementación/CG y matriz de rutas todavía pendientes de cotejo. La gran fiesta sigue dependiendo de completitud por arcos, no del simple paso de días ni de Ysolda viva; aniversarios y edad se reconocen según el tiempo real.

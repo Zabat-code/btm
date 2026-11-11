@@ -1,5 +1,20 @@
 # Dudas y contradicciones
 
+## Pendientes del cierre añadidos el 31 de octubre de 2026
+
+El [registro autoral vigente](analisis/registro_autoral_20261031.md) distingue **canon confirmado pendiente de implementar** de **propuesta pendiente de concretar/ratificar**. No volver a preguntar como desconocida la secuencia de tres batallas: esa asignación ya está aclarada.
+
+Siguen abiertos, con ese alcance:
+1. Apoyo exacto del grupo después del derrumbe y nombre de la forma colosal, si el autor quiere uno.
+2. Encaje de Holy/derrumbe de la versión anterior con la nueva inmersión que inicia la forma colosal, sin inventar una cuarta batalla.
+3. Geometría final del arma: el encargo reciente pide lanza, mientras la descripción del 29 decía espada de obsidiana/báculo. Conservar el original y registrar el cambio, no afirmar dos decisiones simultáneas equivalentes.
+4. Repertorio/balance: coste, daño, frecuencia y blancos de `unholy`; lista de Mal de ojo, interpretación del 35% por efecto, inmunidades y límite global de estados; selección entre esferas/brazos extensibles como propuestas de fase3.
+5. Detalles particulares de epílogos, pareja/oficios/ciudades y escenas de años posteriores. El autor ya concretó cumpleaños **19** y **365 días transcurridos**, reunión ilustrada en cabaña y recogidas por Theron; La aclaración posterior permite años/aniversarios adicionales y una edad correspondiente, sin forzar otra vez 19. Siguen abiertos el checklist exacto de completitud, sincronización de la fiesta con calendario, disparador sin desfase y recogidas cuando Theron no esté. Los memoriales y sus ambigüedades están delimitados en [cierre y memoria](misiones/cierre_completitud_y_memoria.md); la mención condicional de Bram no sustituye por sí sola el canon que lo mantiene vivo. Ver [cumpleaños y reunión](misiones/cumpleanos_19_y_reunion.md). La puerta por arcos y la independencia de Ysolda viva no están reabiertas por esta lista.
+6. Plano/costes/desbloqueos de habitaciones de la cabaña, cámara de Perrin, retroactividad del álbum y relación de las CG con la foto del cierre.
+7. Interpretación de la frase transcrita «cuadera/acuarela» sobre los fondos. El objetivo explícito de acabado sí es Kael/Mira, no Irene; no hacer de una transcripción ambigua un requisito nuevo.
+
+Los parámetros y escenas añadidos a las [cien ideas urbanas](propuestas/ideas_ciudades_20261031.md) conservan autoridad de propuesta según cada ficha. Escribirlos o probar un prototipo no cierra estas dudas. Los pendientes históricos siguientes se conservan con sus respuestas posteriores; no se borran ni se elevan todos a canon.
+
 ## Curso de vuelo: decisión posterior confirmada
 
 Durante la semana en Quazelia, Kael toma el curso por las tardes con o sin Theron. Si Theron está presente, ambos aprenden juntos. Theron quiere ser el piloto y Kael le deja hacerlo. Kael también sabe pilotar y puede hacerlo cuando Theron no esté.
@@ -318,7 +333,7 @@ Precisar asignación avión/pterodáctilos por supervivencia de Theron, diferenc
 
 P24: avión con Theron, pterodáctilos sin él, una semana en Quazelia. Aprendizaje del protagonista sigue abierto. El naufragio lo causa una tormenta en el Pacífico, con muerte heroica de Gorrak y pérdida de equipo.
 
-El final de Ysolda es fijo: muerte después de Holy sobre sí misma y despedida. Quedan descartadas supervivencia por rescate temprano y cuenta antigua desde Ciudadela. Las preguntas restantes de implementación están al final del recorrido vigente.
+El final de Ysolda es fijo en la ruta principal: muerte después de Holy sobre sí misma y despedida. La única excepción es la ruta directa al Continente Olvidado sin desvíos. Queda descartada la cuenta antigua desde Ciudadela. Las preguntas restantes de implementación están al final del recorrido vigente.
 
 ## Destino de Destigio: enlace confirmado por Gerardo
 
@@ -337,4 +352,4 @@ Continúan abiertos el mecanismo de destrucción definitiva del núcleo, destino
 
 ## Destrucción definitiva resuelta
 
-El autor confirma que Destigio actual es un fantasma dependiente de huéspedes, mucho más vulnerable que su forma divina original. Holy desde el cuerpo compartido lo destruye y causa la muerte de Ysolda tras su despedida. No se exige una nueva operación contra otro núcleo. El destino de almas y Miasma sigue sin especificarse, como consecuencia de mundo, no obstáculo para ese cierre.
+El autor confirma que Destigio actual es un fantasma dependiente de huéspedes, mucho más vulnerable que su forma divina original. Holy desde el cuerpo compartido lo destruye y causa la muerte de Ysolda tras su despedida en la ruta principal; en la ruta directa, Ysolda sobrevive. No se exige una nueva operación contra otro núcleo. El destino de almas y Miasma sigue sin especificarse, como consecuencia de mundo, no obstáculo para ese cierre.

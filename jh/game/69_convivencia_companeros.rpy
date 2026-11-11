@@ -331,7 +331,7 @@ label convivencia_momento(contexto, nocturno=False):
         sable "Eso está muy bueno. ¿Cuándo aprendiste?"
         theron "Las recetas también tienen medidas, pasos y resultados que puedo repetir. Esta versión salió mejor que la anterior."
         dorian "Yo seguí un paso y casi me quedo sin papa."
-        wren "Kael también cocina bien. En su casa lo hacía muchas veces."
+        wren "[player_name!q] también cocina bien. En su casa lo hacía muchas veces."
         dorian "Sí. Si estuviera aquí, habría escondido las papas antes de darme un cuchillo."
         elyra "Entonces ya tenemos dos personas a las que aceptar una invitación."
         elyra "Puedes empezar alcanzándome los platos."

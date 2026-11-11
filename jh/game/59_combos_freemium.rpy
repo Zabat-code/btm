@@ -126,7 +126,7 @@ init 190 python:
             combo_animar(combo, participantes, heroes_vivos())
             for h in heroes_vivos():
                 aplicar_estado_obj(h, "prisa", 3)
-            return "Preparados para Todo: Prisa durante tres acciones de cada aliado. Sin objetos; un turno de Kael y Wren."
+            return "Preparados para Todo: Prisa durante tres acciones de cada aliado. Sin objetos; un turno de [player_name!q] y Wren."
         objetivos = asalto_objetivos_directos()
         objetivo = elegir_objetivo_combate(actor, objetivos, "battle_target") if objetivos else None
         if objetivo not in asalto_objetivos_directos():
@@ -140,7 +140,7 @@ init 190 python:
                 if not objetivo.vivo or objetivo.hp <= 0:
                     break
                 total += golpe_fisico_combo(participantes[pid], objetivo, critico)
-            return "Lección de Acero: %d de daño. Sable golpea dos veces con críticos y Kael lo imita con dos golpes normales." % total
+            return "Lección de Acero: %d de daño. Sable golpea dos veces con críticos y [player_name!q] lo imita con dos golpes normales." % total
         fisico = golpe_fisico_combo(kael, objetivo, True)
         magia_kael = MAGIA_PROTA[store.player_don][0]
         estado = magia_kael.get("estado")
@@ -161,7 +161,7 @@ init 190 python:
             store.flags["theron_combo_muestras"] = store.flags.get("theron_combo_muestras", 0) + 1
             store.flags["theron_combo_fisico"] = store.flags.get("theron_combo_fisico", 0) + fisico
             store.flags["theron_combo_magico"] = store.flags.get("theron_combo_magico", 0) + magico
-        return "Acero y Magia: Kael causa %d y Theron %d de daño neto. Un turno de ambos." % (fisico, magico)
+        return "Acero y Magia: [player_name!q] causa %d y Theron %d de daño neto. Un turno de ambos." % (fisico, magico)
 
     def puede_aprender_combo_freemium(pid):
         combo = next((c for c in COMBOS_FREEMIUM if pid in c["miembros"]), None)
@@ -221,7 +221,7 @@ label aprender_combo_freemium(npc):
             sable "La mejor práctica está en el campo de batalla. Cuando veamos una oportunidad, daré dos golpes; tú copiarás lo que haga."
             p "Con un enemigo delante, será difícil olvidarlo."
             sable "Y más difícil para él ignorarnos. Pero tendremos que dedicarle nuestro turno los dos."
-            "Combo aprendido: Lección de Acero. Kael: 8 PM; Sable: 4 PM. Dos críticos de Sable y dos golpes normales de Kael."
+            "Combo aprendido: Lección de Acero. [player_name!q]: 8 PM; Sable: 4 PM. Dos críticos de Sable y dos golpes normales de [player_name!q]."
         elif npc == "theron":
             theron "Usas poco tu Don. La magia puede hacer mucho daño sin acercarte al enemigo."
             p "Un golpe no gasta magia y sale rápido. Y si el enemigo anula mi Don, me quedo con una mano vacía."
@@ -229,7 +229,7 @@ label aprender_combo_freemium(npc):
             theron "Con cien muestras podríamos llegar a un veredicto."
             p "¿Cien? Empieza con veinte comparaciones completas y luego hablamos."
             theron "Hecho. Tú golpeas primero; yo pruebo mi magia después."
-            "Combo aprendido: Acero y Magia. Kael: 6 PM; Theron: 8 PM. Un crítico imbuido y dos hechizos básicos de Theron; un turno de ambos."
+            "Combo aprendido: Acero y Magia. [player_name!q]: 6 PM; Theron: 8 PM. Un crítico imbuido y dos hechizos básicos de Theron; un turno de ambos."
         elif npc == "elyra":
             p "Siempre busco lo mismo en la mochila cuando las cosas se complican. Ojalá pudiera hacer que rindiera más."
             elyra "Puedo imbuir un objeto y repartir su efecto en dos usos. Sobre todo una runa: su magia se presta muy bien."
@@ -238,7 +238,7 @@ label aprender_combo_freemium(npc):
             elyra "También sirve para una poción o un antídoto. Los tónicos, las baterías y los estimulantes no: no puedo duplicar esa energía ni una reanimación."
             p "Entonces guardamos una unidad y actuamos juntos."
             elyra "Una unidad, mi magia y un turno de cada uno. Si ya usamos la primera mitad, cancelar la segunda no devuelve lo gastado."
-            "Combo aprendido: Doble Encantamiento. Kael: 0 PM; Elyra: 6 PM con poción o antídoto, 8 PM con runa."
+            "Combo aprendido: Doble Encantamiento. [player_name!q]: 0 PM; Elyra: 6 PM con poción o antídoto, 8 PM con runa."
         elif npc == "wren":
             p "¿Qué llevas en esa mochila? Parece que estás preparada para cualquier cosa."
             wren "Eso intento. Lo que me falta hoy puede hacerle falta a alguien mañana."
@@ -246,7 +246,7 @@ label aprender_combo_freemium(npc):
             wren "Con las proporciones correctas. Hagámoslo con energía mágica: así conservamos las provisiones."
             p "Yo preparo el impulso y tú lo repartes."
             wren "A todos los que sigan en pie. Nos dará prisa durante tres acciones, pero tú y yo tendremos que dedicarle un turno."
-            "Combo aprendido: Preparados para Todo. Kael: 4 PM; Wren: 10 PM. Prisa al grupo, sin consumir objetos."
+            "Combo aprendido: Preparados para Todo. [player_name!q]: 4 PM; Wren: 10 PM. Prisa al grupo, sin consumir objetos."
         $ agregar_diario("Aprendimos " + _combo_aprendido["nombre"] + ": " + descripcion_combo(_combo_aprendido) + ". Consume un turno de cada participante.")
     if npc == "theron" and charla_combo_freemium_pendiente("theron"):
         call conclusion_comparacion_theron

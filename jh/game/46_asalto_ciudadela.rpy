@@ -82,6 +82,8 @@ init 120 python:
     def asalto_reloj_tick():
         asalto_reloj_actualizar()
         if asalto_en_curso():
+            # Retener el tiempo real del call screen al cargar, no su inicio.
+            renpy.retain_after_load()
             renpy.block_rollback()
         if asalto_en_curso() and store.asalto["restante"] <= 0:
             store.asalto["fase"] = "vencido"
@@ -194,7 +196,7 @@ init 120 python:
         return e
 
     def asalto_formacion_destigio():
-        d = crear_enemigo("Destigio",1100,120,24,18,22,"sombra","impacto",True,"destigio_asalto")
+        d = crear_enemigo("Forastero",1100,120,24,18,22,"sombra","impacto",True,"destigio_asalto")
         d.nivel = 16
         d.mag = 32
         d.mdef = 20
@@ -229,7 +231,7 @@ init 120 python:
             b.heroes = b.heroes[:2]+[g]
         if asalto_jefe(b):
             b.asalto_exposicion = 0
-            b.mensaje = "Destigio está protegido: solo magia de área lo alcanza. Elimina sus escoltas para abrir dos acciones de ataque directo."
+            b.mensaje = "El Forastero está protegido: solo magia de área lo alcanza. Elimina sus escoltas para abrir dos acciones de ataque directo."
         return b
 
     _asalto_fin_base = fin_batalla_check
@@ -248,7 +250,7 @@ init 120 python:
                 if not getattr(b,"asalto_exposicion_abierta",False):
                     b.asalto_exposicion = 2
                     b.asalto_exposicion_abierta = True
-                    b.mensaje = "¡Destigio está al alcance! Dos acciones antes de que lleguen más secuaces."
+                    b.mensaje = "¡El Forastero está al alcance! Dos acciones antes de que lleguen más secuaces."
                 elif b.asalto_exposicion <= 0:
                     nuevos = d.asalto_reserva[:2]
                     d.asalto_reserva = d.asalto_reserva[2:]
@@ -258,7 +260,7 @@ init 120 python:
                     b.enemies = nuevos+[d]
                     registrar_encuentros_batalla(nuevos, b)
                     b.asalto_exposicion_abierta = False
-                    b.mensaje = "Destigio llama a otros dos secuaces. Quedan %d por llegar." % len(d.asalto_reserva)
+                    b.mensaje = "El Forastero llama a otros dos secuaces. Quedan %d por llegar." % len(d.asalto_reserva)
             return False
         return _asalto_fin_base()
 
@@ -305,7 +307,7 @@ init 120 python:
     _asalto_magia_base = ejecutar_magia
     def ejecutar_magia(actor,magia,objetivo=None):
         if objetivo is not None and asalto_protegido(objetivo) and not magia.get("area") and magia.get("tipo") in ("ofensiva","debuff","debuff_fisico","analizar"):
-            return "Destigio está fuera de alcance detrás de sus escoltas."
+            return "El Forastero está fuera de alcance detrás de sus escoltas."
         anterior = store.asalto_contexto_dano
         store.asalto_contexto_dano = "area" if magia.get("area") and magia.get("tipo") == "ofensiva" else "directo"
         try:

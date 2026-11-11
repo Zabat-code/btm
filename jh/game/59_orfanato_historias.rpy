@@ -28,6 +28,17 @@ init 280 python:
                 entrada["texto"] = entrada["texto"].replace("Los carros rojos", "Sombreros de paja").replace("cuenta carros rojos", "cuenta sombreros de paja")
     config.after_load_callbacks.append(migrar_milo_sombreros)
 
+    def migrar_milo_tratamiento_g27():
+        # Las partidas anteriores a G27 ya pueden tener el tratamiento
+        # completado, pero no guardan el día de entrega. Fijar el día cargado
+        # conserva la visita posterior exigida por la escena y evita dejarla
+        # bloqueada para siempre por el valor por defecto del condicional.
+        if (getattr(store, "milo_tratamiento", None) == "completada"
+                and isinstance(getattr(store, "flags", None), dict)
+                and "milo_tratamiento_dia" not in store.flags):
+            store.flags["milo_tratamiento_dia"] = store.dia
+    config.after_load_callbacks.append(migrar_milo_tratamiento_g27)
+
     _acciones_antes_orfanato = acciones_arcos_nodo
     def acciones_arcos_nodo(nodo):
         acciones = _acciones_antes_orfanato(nodo)
@@ -67,6 +78,15 @@ label dialogo_milo_orfanato:
         "Quedarme un rato":
             "[player_name!q] arrima una silla. Por un rato solo miran la calle."
             milo_orfanato "Ese es de paja. Ahora tú cuentas el siguiente."
+        "Contar el siguiente sombrero con Milo" if milo_tratamiento == "completada" and dia > flags.get("milo_tratamiento_dia", dia) and not flags.get("milo_broma_sombreros", False):
+            "Milo señala un sombrero que cruza la calle y te cede el turno con una solemnidad exagerada."
+            p "Ese cuenta. Pero el siguiente lo cuentas tú."
+            milo_orfanato "Trato hecho. Si pasa uno con cinta roja, no vale: ese lo estoy esperando yo."
+            $ flags["milo_broma_sombreros"] = 1
+        "Recordar el acuerdo de los sombreros" if flags.get("milo_broma_sombreros") == 1:
+            p "He venido a comprobar si respetaste nuestro acuerdo."
+            milo_orfanato "Lo respeté. El siguiente sombrero sigue siendo tuyo, pero no te acostumbres a ganar."
+            $ flags["milo_broma_sombreros"] = 2
         "Volver después":
             pass
     return

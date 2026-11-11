@@ -1,0 +1,577 @@
+--- antes/19_progresion.rpy
++++ game/19_progresion.rpy
+@@ -96,7 +96,7 @@
+     def actualizar_definitivas():
+         desbloqueadas = set(store.definitivas_desbloqueadas)
+ 
+-        if store.flags.get("arco_wren_completado", False) and store.flags.get("ralf_vivo", False):
++        if store.flags.get("arco_wren_completado", False):
+             desbloqueadas.add("fenix")
+         if store.flags.get("mira_madre_curada", False):
+             desbloqueadas.add("manantial_helado")
+--- antes/21_aldenbrock_dialogos.rpy
++++ game/21_aldenbrock_dialogos.rpy
+@@ -457,6 +457,12 @@
+                 "Todavía no":
+                     ysolda "Entonces todavía no."
+                     return
++        "¿Por qué te gusta ayudar a los niños?":
++            call arcos_ysolda_acogida
++        "¿Qué sueñas para ti?":
++            call arcos_ysolda_suenos
++        "¿De dónde viene tu afición a apostar?":
++            call arcos_ysolda_apuestas
+         "¿Jugamos algo?" if oro >= 5 and not any(store.caidos.get(pid, 0) > 0 for pid in store.caidos):
+             ysolda "Una partida. Cinco monedas. Y no pongas esa cara; ser sacerdotisa no me obliga a dejarte ganar."
+             call apuesta_moneda_ysolda
+--- antes/26_templos_elementales.rpy
++++ game/26_templos_elementales.rpy
+@@ -18,7 +18,7 @@
+         "agua": ("mira", "Glaciar"),
+         "tierra": ("dorian", "Terremoto"),
+         "aire": ("elyra", "Tempestad"),
+-        "luz": ("wren", "Luz Serena"),
++        "luz": ("wren", "Holy"),
+     }
+ 
+     def templo_disponible(elemento):
+@@ -40,7 +40,7 @@
+             call pelea_espiritu_elemental("tierra")
+         "Templo del Aire" if player_don != "aire" and not espiritus_derrotados["aire"]:
+             call pelea_espiritu_elemental("aire")
+-        "Templo de la Luz" if player_don != "luz" and not espiritus_derrotados["luz"]:
++        "Templo de la Luz" if current_node == "ext_templo" and not espiritus_derrotados["luz"]:
+             call pelea_espiritu_elemental("luz")
+         "Volver":
+             return
+--- antes/31_ciudadela_dialogos.rpy
++++ game/31_ciudadela_dialogos.rpy
+@@ -39,6 +39,12 @@
+         "¿Perdiste algo durante la huida?" if not flags.get("ysolda_libros_recuperados", False):
+             call ysolda_mision_libros_cueva
+             return
++        "¿Por qué te gusta ayudar a los niños?":
++            call arcos_ysolda_acogida
++        "¿Qué sueñas para ti?":
++            call arcos_ysolda_suenos
++        "¿De dónde viene tu afición a apostar?":
++            call arcos_ysolda_apuestas
+         "¿Jugamos algo?":
+             ysolda "Me gustaría, de verdad. Pero estoy demasiado ocupada con los refugiados."
+             ysolda "Cuando esto se calme, te gano dos veces para compensar."
+@@ -175,6 +181,12 @@
+             p "Puedo irme."
+             mira "No. Quédate. Pero en modo decorativo."
+             $ modificar_afinidad("mira", 2)
++
++        "¿Qué te gustaría hacer cuando esto se calme?":
++            call arcos_mira_suenos
++
++        "Quedarme un rato contigo":
++            call arcos_mira_compania
+ 
+         "¿Cómo estás?":
+             "Mira tarda en responder; primero termina de doblar una venda."
+--- antes/36_ciudadela_vidas_y_misiones.rpy
++++ game/36_ciudadela_vidas_y_misiones.rpy
+@@ -462,6 +462,8 @@
+ label apuesta_moneda_ysolda:
+     if oro < 5:
+         return
++    if not flags.get("ysolda_apuestas_recuerdo"):
++        call arcos_ysolda_apuestas
+     menu:
+         "Cara":
+             $ _moneda_elegida = 0
+--- antes/50_arcos_mira.rpy
++++ game/50_arcos_mira.rpy
+@@ -45,7 +45,10 @@
+     miranda "Miraldy..."
+     mira "Mamá."
+     "Mira la abraza. Aldric no vuelve. La casa tampoco vuelve a ser la misma."
+-    mira "No puedo arreglar el pasado. Pero sí puedo decidir qué hago desde ahora."
++    mira "Mamá... quería contarte tantas cosas."
++    miranda "Te escucho."
++    "Mira sigue abrazándola. Por una vez deja que la siguiente pregunta espere."
++    mira "Hoy no sé por dónde empezar. ¿Podemos quedarnos así un momento?"
+     $ flags["mira_madre_curada"] = True
+     $ flags["arco_mira_completado"] = True
+     $ arc_stage["mira"] = 4
+@@ -58,7 +61,9 @@
+         return
+     $ audio_scene_start("romance_quiet")
+     scene bg_casa_mira
+-    mira "No necesito que me rescates. Pero sí me gusta saber que me eliges."
++    "Mira roza la mano de [player_name!q] y después entrelaza sus dedos con los suyos."
++    mira "Sé pedirte vendas y cuerdas. Esto me sale bastante peor."
++    mira "Me gusta estar contigo. También cuando no estamos resolviendo nada."
+     menu:
+         "Quiero estar contigo":
+             $ iniciar_romance("mira")
+--- antes/52_arcos_wren.rpy
++++ game/52_arcos_wren.rpy
+@@ -20,6 +20,15 @@
+     ralf "Ella trabaja en el gremio, hace pociones, estudia y luego viene a vigilar que yo siga respirando."
+     wren "Qué exagerado."
+     ralf "Dormiste sentada ayer."
++    wren "Solo estaba descansando los ojos."
++    ralf "Con una cuchara en la mano. Te guardé la cena."
++    "Ralf acerca un cuaderno. Entre las cuentas ha dibujado un pez con una boca desproporcionada."
++    ralf "Ese es el que voy a pescar. Todavía no lo sabe."
++    wren "Ese pez pesa más que tú."
++    ralf "Por eso quería pedirte ayuda, no permiso para imaginarlo."
++    "Wren mira el dibujo antes de buscar otra vez los frascos. Esta vez se sienta para terminar la cena."
++    wren "Bueno. Enséñame dónde piensas encontrarlo."
++    $ flags["ralf_proyecto_pesca"] = True
+     $ arc_stage["wren"] = max(arc_stage.get("wren", 0), 2)
+     $ audio_scene_end()
+     return
+@@ -32,26 +41,70 @@
+     wren "Puedes hacer cosas normales dentro de la casa."
+     ralf "No puedo pasar la vida vivo solo para que tú no tengas miedo."
+     "Wren abre la boca para discutir. No encuentra una respuesta que no haya usado ya cien veces y vuelve a cerrarla."
++    wren "Si te cansas, volvemos."
++    ralf "Si me canso, te lo digo. Pero no me preguntes en cada esquina."
++    wren "Dos esquinas."
++    ralf "Wren."
++    "Ella deja la bolsa de medicinas junto a la puerta y le acerca su abrigo. No intenta ponérselo por él."
++    wren "Está bien. ¿Feria o muelle?"
++    ralf "Muelle. Quiero elegir yo el sitio."
++    "Pasan un rato junto al agua. Ralf dirige dónde sentarse; Wren aguanta dos veces las ganas de preguntarle si está cansado."
++    ralf "Puedes mirar el agua también. No me voy a evaporar."
++    wren "¿Y si quiero mirar a mi hermano?"
++    ralf "Entonces míralo. Pero trae pan la próxima vez."
++    wren "¿Para los peces?"
++    ralf "Para mí."
++    $ flags["ralf_salida_elegida"] = True
+     $ arc_stage["wren"] = max(arc_stage.get("wren", 0), 3)
+     $ audio_scene_end()
+     return
+ 
+ label wren_etapa4:
++    if flags.get("arco_wren_completado") or not campana_disponible("wren") or not campana_vivo("ralf"):
++        return
+     $ audio_scene_start("loss_farewell")
+     scene bg_caleta_rovena
+     show wren neutral at sprite_dialogo
+-    "Ralf deja de respirar. Los colgantes de ambos empiezan a brillar."
+-    wren "No. No te vas."
+-    "Wren siente a su madre; Ralf, a su padre."
+-    wren "Fénix."
+-    "La luz devuelve a Ralf. Los colgantes se rompen: las almas de sus padres ya no necesitan permanecer ancladas."
+-    ralf "Creo que... estoy bien."
+-    "Wren ríe y llora al mismo tiempo. Sus ojos tienen un brillo que no estaba allí cuando la conocieron."
+-    $ flags["ralf_vivo"] = True
++    "Ralf ha dejado el cuaderno junto a la cama. Le cuesta mantener los ojos abiertos."
++    ralf "Hoy no quiero salir. Quiero descansar."
++    "Wren toma el frasco y se detiene cuando él apoya una mano sobre la suya."
++    ralf "No estoy enfadado contigo. Me gustó ir al muelle."
++    wren "A mí también."
++    ralf "Quédate aquí. Sin hacer nada un rato."
++    "Wren deja el frasco y se sienta a su lado. Cuando la respiración de Ralf se apaga, todavía le sostiene la mano."
++    if flags.get("ralf_collar_bendecido") and not flags.get("ralf_bendicion_consumida"):
++        "El collar de Ralf emite la misma luz que recibió bajo el altar de Extenia. El de Wren responde."
++        "Ella reconoce una presencia familiar. La bendición sostiene por un instante el vínculo de los colgantes."
++        wren "Si todavía quieres volver, estoy aquí."
++        "Wren pronuncia Fénix. El vínculo no arrastra el alma de Ralf: sostiene una puerta mientras él decide cruzarla."
++        "La luz atraviesa las cuentas del collar; el pecho de Ralf vuelve a moverse."
++        "Los colgantes se quiebran. La luz se retira con las presencias que los acompañaban."
++        ralf "Vi a mamá. Y a papá."
++        wren "¿Los dos?"
++        ralf "Se alegraron de verme. Papá dijo que todavía me quedaban muchas cosas por hacer."
++        ralf "Yo quería quedarme descansando. Mamá me preguntó si eso era todo lo que quería."
++        "Ralf busca el cuaderno con la mirada. Wren lo coloca donde pueda alcanzarlo."
++        ralf "También quiero vivir. Pescar ese pez ridículo. Volver a la feria."
++        ralf "Y estar contigo. Pero no solo para que tú estés bien."
++        wren "No tienes que cuidarme tú solo."
++        "Wren le acaricia el pelo. Ralf cierra los ojos un momento; cuando vuelve a abrirlos, la luz ya no está."
++        ralf "Entonces hoy me dejas dormir. Mañana discutimos lo del pez."
++        wren "Mañana."
++        $ flags["ralf_bendicion_consumida"] = True
++        $ flags["ralf_vivo"] = True
++        $ flags["ralf_destino_arco"] = "vida"
++        $ agregar_diario("La bendición recibida antes de la despedida permitió que Wren devolviera a Ralf con Fénix. Él vio a sus padres y quiso vivir por sus propios deseos. Los colgantes se rompieron; el don no puede repetirse.")
++    else:
++        "Wren espera una respuesta del collar. No llega. Acerca la frente a la mano de Ralf y permanece allí."
++        wren "Puedes descansar."
++        "La casa queda en silencio. Wren no recoge todavía los frascos ni el cuaderno."
++        $ flags["ralf_vivo"] = False
++        $ flags["ralf_destino_arco"] = "descanso"
++        $ campana_estado_personaje("ralf", "muerto", "Despedida en Rovena", "rov_casa_wren")
++        $ agregar_diario("Ralf pidió descansar. Wren estuvo con él hasta su despedida; no hubo una bendición preparada en su collar. Su muerte no borra la vida que eligió compartir.")
+     $ flags["arco_wren_completado"] = True
+     $ arc_stage["wren"] = 4
+     $ modificar_afinidad("wren", 20)
+-    $ agregar_diario("Wren usó Fénix. Ralf se curó y las almas de sus padres finalmente descansaron.")
+     $ audio_scene_end()
+     return
+ 
+--- antes/68_campana_arcos.rpy
++++ game/68_campana_arcos.rpy
+@@ -33,6 +33,8 @@
+                 acciones.append(("Bram y Thrain · Elegir el próximo trabajo","campana_bram_oficio"))
+         if nodo == "rov_casa_wren" and campana_disponible("wren") and store.flags.get("ralf_traslado_rovena") and not store.flags.get("arco_wren_completado"):
+             acciones.append(("Wren y Ralf · Pasar un rato en casa","campana_wren_ralf"))
++        elif nodo == "rov_casa_wren" and campana_disponible("wren") and store.flags.get("arco_wren_completado"):
++            acciones.append(("Wren · Volver a casa","arcos_wren_revisita"))
+         if nodo == "wyn_casa_orin" and campana_disponible("sable") and not store.flags.get("arco_sable_completado"):
+             acciones.append(("Sable · Volver a la mesa familiar","campana_sable_familia"))
+         if nodo == "wyn_varadero" and campana_disponible("sable") and store.arc_stage.get("sable",0)>=3 and not store.flags.get("arco_sable_completado"):
+@@ -137,13 +139,23 @@
+         else:
+             hector "Cuando puedan volver, avisen. Prefiero una noticia corta a otro mes imaginando qué pasó."
+     elif npc == "ralf":
+-        ralf "Wren ya tiene una lista de cosas que no debo hacer. Estoy preparando una lista de cosas que sí."
++        if flags.get("arco_wren_completado"):
++            ralf "Estoy cambiando la lista. Algunas cosas ya las hice. Otras resultaron bastante aburridas."
++            ralf "Pescar todavía no. Ese pez me debe una conversación."
++        else:
++            ralf "Wren ya tiene una lista de cosas que no debo hacer. Estoy preparando una lista de cosas que sí."
+     elif npc == "orin":
+         orin "Hay una silla de sobra. No hace falta que tengan algo importante que contar para sentarse."
+     elif npc == "marek":
+         marek "Las redes se secan aquí. Si las apartas, avisa; después termino buscándolas en cualquier lado."
+     elif npc == "mira":
+-        mira "Podemos hablar mientras termino esto. Si ves que cuento los frascos, espera un momento antes de hacerme reír."
++        menu:
++            "¿Qué te gustaría hacer cuando esto se calme?":
++                call arcos_mira_suenos
++            "Quedarme un rato contigo":
++                call arcos_mira_compania
++            "Cómo va la preparación":
++                mira "Podemos hablar mientras termino esto. Si ves que cuento los frascos, espera un momento antes de hacerme reír."
+     elif npc == "dorian":
+         dorian "¿Otra ruta? Bien. Esta vez leí el mapa. La mitad, por lo menos."
+     elif npc == "wren":
+@@ -264,8 +276,18 @@
+         $ flags["wren_visita_dia"] = dia
+         $ campana_cerrar_escena("wren_autonomia")
+     elif "wren_autonomia" in campana_escenas and dia > flags.get("wren_visita_dia",dia):
+-        call wren_etapa4
+-        $ campana_cerrar_escena("wren_final",experiencia=1600)
++        "Ralf está cansado. Wren ha dejado una silla junto a su cama."
++        if not flags.get("ralf_collar_bendecido"):
++            wren "Nos hablaron del Espíritu de Luz en el templo de Extenia. Quiero preguntar por estos colgantes antes de despedirme de cualquier esperanza."
++            "La bendición solo puede prepararse mientras Ralf vive. Iniciar su última despedida ahora cerrará esa posibilidad."
++        menu:
++            "Quedarse con Ralf · Su último deseo":
++                call wren_etapa4
++                if flags.get("arco_wren_completado"):
++                    $ campana_cerrar_escena("wren_final",experiencia=1600)
++            "Continuar la visita sin iniciar la despedida":
++                ralf "Déjame el cuaderno cerca. Hoy no escribiré mucho."
++                return
+     else:
+         ralf "Hoy estoy leyendo. Mañana podemos ver qué queda de la lista."
+     return
+--- antes/71_epilogos.rpy
++++ game/71_epilogos.rpy
+@@ -67,6 +67,11 @@
+         if romance_state.get("wren") == "pareja":
+             wren "Gracias por quedarte."
+             $ agregar_diario("Epílogo: Wren y el protagonista están juntos.")
++    elif arc_stage.get("wren", 0) >= 4:
++        scene bg_caleta_rovena
++        "Wren conserva el cuaderno de Ralf. Sigue trabajando y escribiendo, pero deja algunas tardes libres. No todos los días consigue disfrutarlas."
++        wren "A veces quiero contárselo antes de recordar."
++        $ agregar_diario("Epílogo: Wren vive con el recuerdo de Ralf. Su duelo no borra sus proyectos ni la posibilidad de recibir ayuda.")
+     else:
+         scene bg_caleta_rovena
+         "Wren sigue trabajando demasiado y aún no aprende a vivir para sí misma."
+--- antes/AGENTS.md
++++ AGENTS.md
+@@ -253,3 +253,11 @@
+ ## Magia, armas, enemigos y fondos encomendados · 11 octubre 2026
+ 
+ Gerardo autoriza investigar FF IV PSP, Persona 5, Chrono Trigger y jobs FF V; ampliar y pulir habilidades propias por personaje, armas de compañeros y enemigos difíciles con contrajuego. Un Don por personaje; Luz cura/buff/electricidad/tiempo, Sombra ilusión/debuff/gravedad/toxinas/drenaje, Fuego ataque/explosión/láser, Tierra defensa/roca/arena, Agua incluye hielo/curación menor, Aire agilidad/control/curación inferior. Kael híbrido, luz ofensiva de relámpagos, nunca copia definitivas de sus amigos ni Fénix; puede resucitar. Mira mejora sus dos especialidades después de su arco materno. Después del combate, completar BG restantes usando mapa del autor, apuntes de países/épocas e historia; leer fuentes antes de producir. Mantener respaldos/guardar-cargar y solo JH; no reconstruir demos. Bautista combina guiños Heiter y Sein (confirmado por el autor), sprite revisión 2 y v1 conservada.
++
++## Arcos y voces del autor · 11 octubre 2026
++
++Gerardo autoriza aplicar desarrollo a Ralf/Wren, Dorian, Mira y Ysolda. Canon actualizado: visitar al Espíritu de Luz en `ext_templo` con Wren concede Holy (30 PM) y bendice una vez el collar mientras Ralf vive y su arco sigue abierto. Bendecido: Fénix sostiene el vínculo, Ralf ve a sus padres y decide vivir por sus propios deseos y estar con Wren; colgantes consumidos. Sin bendición: muere acompañado; advertencia y opción de posponer la despedida. Esto reemplaza la resurrección incondicional anterior solo para arcos pendientes. Ambos cierres dan Fénix y la misma experiencia; guardadas con arco cerrado se conservan.
++
++Dorian recibe reconocimiento por la barricada, corrige al oficial que lo confundía con líder, prueba formación para mando de división y deja temporalmente el equipo en Ciudadela. Dos visitas posteriores en días distintos permiten que decida regresar: su sueño sigue, quiere compartirlo con Kael y Mira. No sustituir arco familiar/Héctor ni resucitar caídos para esta subtrama. Mira gana deseos de ocio, baile y salir con su madre, cercanía voluntaria y humor; afecto no obliga a romance.
++
++Ysolda fue acogida por la dueña del orfanato; desea gran familia/casa de acogida y cantar en un teatro una noche. Le gusta apostar por un amigo que inventaba juegos; lo adoptaron y nunca volvieron a verse. El autor establece que hoy es dueño de la casa de apuestas de Ballenar: al oír Aldenbrock pregunta por Ysolda desaparecida y recuerda cómo era antes del sacerdocio. No inventar nombre del amigo ni muerte suya. Recuerdos competitivos, bromistas, atentos y tímidos al cantar; variantes para noticia de la muerte final de Ysolda. Casa visitable por acción desde mercado con fondo existente, sin reconstruir mapa ni demos. Guion `69_arcos_voces_autor.rpy`; decisiones y alcance: [docs/arcos_autor_20261011/RESOLUCIONES.txt](docs/arcos_autor_20261011/RESOLUCIONES.txt).
+--- /dev/null
++++ game/69_arcos_voces_autor.rpy
+@@ -0,0 +1,280 @@
++# Desarrollo autorizado por el autor, 11 octubre 2026. Estado persistente en flags.
++define oficial_mayor_arcos = Character("Oficial mayor", color="#c6b68a")
++define dueno_apuestas_arcos = Character("Dueño de la casa de apuestas", color="#d8bb87")
++define espiritu_luz_arcos = Character("Espíritu de Luz", color="#eee3ac")
++image bg_apuestas_autor = "images/bg/ciudades_20261011/nuevo_bal_1-dia-v1.png"
++
++init 965 python:
++    # La visita ya es el requisito narrativo; no bloquear Holy hasta nivel 56.
++    MAGIAS_ESPIRITU["wren"]["magia"]["nivel"] = 1
++    def arcos_bendecir_collar():
++        if store.current_node != "ext_templo" or not campana_disponible("wren"):
++            return False
++        if store.flags.get("arco_wren_completado") or not store.flags.get("ralf_vivo", True) or not campana_vivo("ralf"):
++            return False
++        if store.flags.get("ralf_collar_bendecido"):
++            return False
++        store.flags["ralf_collar_bendecido"] = True
++        agregar_diario("El Espíritu de Luz bendijo el collar de Ralf mientras él vivía. El vínculo ofrece una oportunidad de volver, si Ralf la desea; no obliga a su alma.")
++        return True
++
++    def arcos_dorian_formacion():
++        return bool(store.flags.get("dorian_en_formacion"))
++
++    _arcos_disponible_anterior = campana_disponible
++    def campana_disponible(pid, reclutado=True):
++        if pid == "dorian" and arcos_dorian_formacion():
++            return False
++        return _arcos_disponible_anterior(pid, reclutado)
++
++    _arcos_roster_anterior = campana_roster
++    def campana_roster():
++        return [p for p in _arcos_roster_anterior() if p != "dorian" or not arcos_dorian_formacion()]
++
++    def arcos_dorian_oferta_disponible():
++        return (campana_activa() and store.flags.get("campana_recuperado")
++            and store.asalto.get("companeros", {}).get("dorian") == "recuperado"
++            and campana_disponible("dorian") and not store.caidos.get("dorian", 0)
++            and not store.flags.get("dorian_formacion_regreso"))
++
++    def arcos_dorian_partir():
++        if not arcos_dorian_oferta_disponible(): return False
++        store.flags["dorian_en_formacion"] = True
++        store.flags["dorian_formacion_inicio"] = store.dia
++        store.continuidad_personajes["dorian"] = {"estado":"formacion_ciudadela", "causa":"Reconocimiento por la defensa", "lugar":"puertas_ciudadela"}
++        store.party_activa[:] = [p for p in store.party_activa if p != "dorian"]
++        store.party_reserva[:] = [p for p in store.party_reserva if p != "dorian"]
++        iniciar_mision("dorian_formacion", "Un puesto entre los suyos", "El oficial mayor reconoció la defensa de Dorian. Él decidió probar la formación para dirigir una división y se quedó en Ciudadela.", "Visita a Dorian en las puertas de Ciudadela otro día. Su formación lo mantiene fuera del grupo.")
++        return True
++
++    def arcos_dorian_regresar():
++        if not arcos_dorian_formacion() or not campana_vivo("dorian"):
++            return False
++        if store.continuidad_personajes.get("dorian", {}).get("estado") != "formacion_ciudadela":
++            return False
++        store.flags["dorian_en_formacion"] = False
++        store.flags["dorian_formacion_regreso"] = True
++        campana_estado_personaje("dorian", "disponible", "Eligió regresar al grupo", store.current_node)
++        if "dorian" not in store.party_reserva and "dorian" not in store.party_activa:
++            store.party_reserva.append("dorian")
++        completar_mision("dorian_formacion", "Dorian probó la formación y decidió volver. Sigue deseando ser caballero, pero quiere compartir el camino con los suyos.")
++        return True
++
++    _arcos_acciones_anteriores = acciones_arcos_nodo
++    def acciones_arcos_nodo(nodo):
++        acciones = list(_arcos_acciones_anteriores(nodo))
++        if not campana_activa(): return acciones
++        if nodo == "ext_templo" and campana_disponible("wren"):
++            if not store.flags.get("espiritu_luz_recompensa") or (not store.flags.get("arco_wren_completado") and campana_vivo("ralf") and store.flags.get("ralf_vivo", True) and not store.flags.get("ralf_collar_bendecido")):
++                acciones.append(("Wren · Visitar al Espíritu de Luz", "arcos_templo_luz"))
++        if nodo == "ciudadela_plaza" and arcos_dorian_oferta_disponible():
++            acciones.append(("Dorian · El reconocimiento del oficial mayor", "arcos_dorian_oferta"))
++        if nodo == "puertas_ciudadela" and arcos_dorian_formacion() and campana_vivo("dorian") and store.continuidad_personajes.get("dorian",{}).get("estado") == "formacion_ciudadela":
++            acciones.append(("Dorian · Visitarlo durante su formación", "arcos_dorian_visita"))
++        if nodo == "mercado_ballenar":
++            acciones.append(("Casa de apuestas · Hablar con el dueño", "arcos_casa_apuestas"))
++        return acciones
++
++label arcos_templo_luz:
++    if current_node != "ext_templo" or not campana_disponible("wren"):
++        return
++    scene bg_templo
++    wren "Dicen que aquí la Luz escucha. Necesito algo más que rumores."
++    espiritu_luz_arcos "La Luz puede herir para proteger. Aprende a dirigirla sin confundir fuerza con dominio."
++    if not flags.get("espiritu_luz_recompensa"):
++        $ flags["espiritu_luz_recompensa"] = True
++        $ agregar_diario("Wren aprendió Holy, magia ofensiva de Luz, al visitar al Espíritu de Extenia.")
++        "Wren aprende Holy, una magia poderosa de daño de Luz."
++    if not flags.get("arco_wren_completado") and flags.get("ralf_vivo", True) and campana_vivo("ralf"):
++        wren "Mi hermano tiene un collar como este. Eran de nuestros padres."
++        espiritu_luz_arcos "El vínculo permanece. Puedo bendecirlo mientras aún vive. Cuando llegue la despedida, él deberá elegir."
++        wren "Quiero que pueda hacerlo."
++        $ _arcos_bendicion_nueva = arcos_bendecir_collar()
++        if _arcos_bendicion_nueva:
++            "Una claridad breve recorre el colgante de Wren. En Rovena, el de Ralf recibe la misma bendición."
++    else:
++        espiritu_luz_arcos "Una bendición preparada ahora no puede cambiar una despedida que ya ocurrió."
++    return
++
++label arcos_wren_revisita:
++    if not flags.get("arco_wren_completado") or not campana_disponible("wren"):
++        return
++    scene bg_caleta_rovena
++    if flags.get("ralf_vivo", True) and campana_vivo("ralf"):
++        ralf "Hoy no pesqué nada. Ese pez tiene demasiada suerte."
++        wren "O demasiada práctica esquivándote."
++        ralf "Mañana voy con otra carnada. ¿Me acompañas?"
++        wren "Después del desayuno. Y el pan lo traes tú."
++    else:
++        "El cuaderno sigue junto a la ventana. Wren abre una página donde quedó un pez enorme."
++        wren "Hoy traje pan de más otra vez."
++        "Parte el sobrante y te acerca un trozo. Se queda mirando el dibujo un rato."
++        wren "Puedes quedarte. No hace falta que se te ocurra qué decir."
++    return
++
++label arcos_mira_suenos:
++    mira "Quiero conocer una ciudad sin empezar buscando su boticaria. Entrar en una tienda porque me gusta un vestido."
++    mira "Y aprender a bailar. Bien. Dorian dice que sabe, pero su demostración casi nos cuesta una mesa."
++    p "¿Lo tienes todo planeado?"
++    mira "Tengo una lista. También tiene cosas que quizá no me gusten cuando las pruebe. Quiero poder descubrirlo."
++    mira "A veces me siento culpable por pensar en eso cuando mamá está enferma. Luego ella me pregunta si pienso pasarme la vida contando frascos."
++    mira "Me gustaría que un día viniera conmigo. Que discutamos por un color horrible y volvamos riéndonos."
++    $ flags["mira_suenos_hablados"] = True
++    return
++
++label arcos_mira_compania:
++    mira "¿Puedes sentarte conmigo? Hoy me apetece tenerte cerca."
++    menu:
++        "Sentarme y ofrecerle el brazo":
++            "Mira se acomoda a tu lado y se apoya en tu brazo."
++            mira "Así. Si empiezas a contar problemas, te cobro la consulta."
++            p "Pensaba quedarme callado."
++            mira "Qué suerte. Yo tengo bastante que contarte."
++        "Sentarme a conversar":
++            "Mira hace sitio a su lado."
++            mira "Te voy a contar una tontería. No intentes buscarle utilidad."
++            mira "Hoy ensayé un paso de baile mientras ordenaba. Un frasco sobrevivió por pura caridad."
++        "Ahora tengo que seguir":
++            mira "Está bien. Búscame cuando puedas sentarte de verdad."
++    return
++
++label arcos_ysolda_acogida:
++    ysolda "Cuando llegué al orfanato había perdido todo lo que sabía llamar hogar. La dueña me guardó un lugar en la mesa."
++    ysolda "No esperaba que yo supiera agradecerlo. Me cuidó igual cuando fui insoportable. Hubo días bastante largos."
++    ysolda "Quiero darles eso a otros. Una casa de acogida, alguien que recuerde cómo les gusta la sopa."
++    p "¿Y una familia?"
++    ysolda "Grande. Con niños, ruido y gente que se quede porque quiere. Me gusta imaginar esa mesa."
++    $ flags["ysolda_acogida_hablada"] = True
++    return
++
++label arcos_ysolda_suenos:
++    ysolda "Quiero abrir esa casa. Pero también hay una cosa que me cuesta decir sin sentirme vanidosa."
++    ysolda "Canto cuando tengo tiempo. He practicado mucho más de lo que parece."
++    p "Podrías cantar en el teatro."
++    ysolda "Eso quiero. Una noche en que me presenten por mi nombre y se levante el telón. Ser una cantante."
++    ysolda "Todavía me da vergüenza que me escuchen ensayar. Es bastante absurdo, considerando que quiero llenar una sala."
++    ysolda "Y quiero que aplaudan. Ahí está; ya lo dije."
++    $ flags["ysolda_canto_hablado"] = True
++    return
++
++label arcos_ysolda_apuestas:
++    ysolda "Un amigo del orfanato apostaba por cualquier cosa. Quién llegaba primero al patio, a quién le tocaba lavar los platos..."
++    ysolda "Nos hacía reír incluso en los días en que nadie tenía ganas. Lo adoptaron y nunca volvimos a vernos."
++    ysolda "Cuando una moneda gira me acuerdo de él. Y también me gusta ganar, aunque a veces diga que solo juego para hacer compañía."
++    p "¿No te da vergüenza?"
++    ysolda "Recordarlo, ninguna. Entretener la mente también hace falta. Lo que me cuesta admitir es cuánto me fastidia perder."
++    $ flags["ysolda_apuestas_recuerdo"] = True
++    return
++
++label arcos_casa_apuestas:
++    if current_node != "mercado_ballenar":
++        return
++    scene bg_apuestas_autor
++    if not flags.get("ysolda_amigo_presentado"):
++        "En la casa de apuestas, el dueño termina de contar una paga antes de recibirte."
++        dueno_apuestas_arcos "Si vienes a jugar, espera a que termine. Si vienes a cobrar, también. Prefiero equivocarme una sola vez."
++        p "Soy de Aldenbrock."
++        dueno_apuestas_arcos "Aldenbrock... Me suena. ¿Qué ha sido de Ysolda? Me dijeron que una sacerdotisa con ese nombre vivía allí."
++        if not campana_vivo("ysolda"):
++            p "Murió. Nos ayudó hasta el final."
++            $ flags["ysolda_amigo_sabe_muerte"] = True
++            "El dueño aparta las monedas y deja la cuenta sin terminar."
++            dueno_apuestas_arcos "Gracias por decírmelo. Yo seguía pensando que algún día entraría por esa puerta."
++        elif flags.get("ysolda_secuestrada") or continuidad_personajes.get("ysolda", {}).get("estado") == "cautivo":
++            p "Está desaparecida. La estamos buscando."
++            "El dueño deja de ordenar las monedas."
++            dueno_apuestas_arcos "¿Desaparecida? ¿Desde cuándo?"
++            p "Desde el ataque. Todavía estamos siguiendo las pistas."
++            dueno_apuestas_arcos "Si averiguas algo, vuelve. No voy a cobrarte por ocupar una silla."
++        else:
++            p "Es ella. La conocemos."
++            dueno_apuestas_arcos "Entonces dile que aquí hay alguien que todavía le debe una revancha."
++        dueno_apuestas_arcos "Crecimos juntos en un orfanato. Me adoptaron. Nos despedimos creyendo que sería fácil volver a encontrarnos."
++        dueno_apuestas_arcos "Nunca volví a verla. Cuando oí lo de Aldenbrock, no supe si era nuestra Ysolda o solo el mismo nombre."
++        $ flags["ysolda_amigo_presentado"] = True
++        $ agregar_diario("El dueño de la casa de apuestas de Ballenar creció con Ysolda. Lo adoptaron y nunca volvieron a verse; al reconocer Aldenbrock preguntó por ella.")
++    if not campana_vivo("ysolda") and not flags.get("ysolda_amigo_sabe_muerte"):
++        p "Volví para contarte lo de Ysolda. No sobrevivió."
++        "El dueño deja el vaso sobre la mesa y tarda en contestar."
++        dueno_apuestas_arcos "Gracias por volver. Quédate un momento, si puedes."
++        $ flags["ysolda_amigo_sabe_muerte"] = True
++
++label arcos_casa_apuestas_temas:
++    menu:
++        "¿Cómo era antes de ser sacerdotisa?":
++            dueno_apuestas_arcos "Juraba que no quería jugar. Después quería revisar las reglas si perdía. Y si ganaba, te repetía el resultado durante una semana."
++            dueno_apuestas_arcos "Una vez apostamos quién aguantaba más sin hablar. Perdió por preguntarme si estaba triste. Quería ganar, pero no pudo dejarme tranquilo sin saberlo."
++            if flags.get("ysolda_apuestas_recuerdo"):
++                p "Ella recuerda que inventabas apuestas para divertirlos."
++            else:
++                p "¿Jugaban mucho?"
++            dueno_apuestas_arcos "Tenía buen público. Ella se reía y luego afirmaba que el chiste era malísimo."
++            dueno_apuestas_arcos "Le gustaba estar rodeada de gente. A veces se enfadaba porque todos la buscaban, y cinco minutos después iba a ver por qué nadie la había llamado."
++            dueno_apuestas_arcos "Cantaba mientras recogíamos el patio. Si te veía escuchando, empezaba a darte órdenes para disimular."
++            dueno_apuestas_arcos "Cuando me adoptaron, apostó que yo lloraría primero. Nunca tuvimos ganas de comprobar quién ganó."
++            $ flags["ysolda_amigo_recuerdos"] = True
++            $ agregar_diario("Su amigo recuerda a Ysolda competitiva, bromista, pendiente de los demás y tímida al cantar, mucho antes de ser sacerdotisa.")
++        "Contarle lo que Ysolda sueña" if flags.get("ysolda_acogida_hablada") or flags.get("ysolda_canto_hablado"):
++            if flags.get("ysolda_acogida_hablada"):
++                p "Me habló de tener una gran familia y abrir una casa de acogida."
++                dueno_apuestas_arcos "Siempre faltaba un sitio en nuestra mesa y ella arrastraba otra silla. No me sorprende que soñara con eso."
++            if flags.get("ysolda_canto_hablado"):
++                p "También me habló de cantar en un teatro. Aunque fuera una noche."
++                if campana_vivo("ysolda"):
++                    dueno_apuestas_arcos "Yo compraría una entrada. Sin apostar nada. Bueno... quizá a que esta vez acepta el aplauso."
++                else:
++                    dueno_apuestas_arcos "Me habría gustado escucharla sin que se escondiera. Habría aplaudido hasta que me mandara callar."
++        "Despedirme":
++            scene expression NODOS[current_node]["bg"]
++            return
++    jump arcos_casa_apuestas_temas
++
++label arcos_dorian_oferta:
++    if not arcos_dorian_oferta_disponible():
++        return
++    oficial_mayor_arcos "He leído el informe de la defensa. Tú dirigías a ese grupo de aventureros, ¿verdad?"
++    dorian "No exactamente. Kael, Mira... Cada uno hizo su parte. Yo ayudé en la barricada."
++    oficial_mayor_arcos "Entonces reconoceré tu parte. Quiero proponerte para la formación de mando de división. Tendrás que prepararte y quedarte aquí."
++    dorian "¿Mando de división?"
++    "Dorian tarda en preguntar por los horarios. Por una vez, escucha la respuesta entera."
++    dorian "Era lo que quería. Siempre. Pero ustedes seguirían sin mí."
++    p "Podemos visitarte. Quiero saber qué quieres hacer tú."
++    dorian "Probarlo. Si renuncio ahora, voy a imaginar durante años que ya era comandante. Y ni siquiera he empezado."
++    menu:
++        "Acompañarlo en la despedida":
++            dorian "Dile a Mira que sigo debiéndole ese baile. Si se ríe, que se ría delante de mí cuando vuelvan."
++            p "No tienes que ganarte un permiso para volver."
++            dorian "Lo sé. Cuesta un poco creérselo."
++            $ arcos_dorian_partir()
++            "Dorian se queda en Ciudadela. Durante su formación estará fuera del grupo."
++        "Conversarlo con calma antes de despedirnos":
++            dorian "Sí. Quiero contárselo a todos antes de presentarme. Volvamos después."
++    return
++
++label arcos_dorian_visita:
++    if not arcos_dorian_formacion() or not campana_vivo("dorian") or continuidad_personajes.get("dorian",{}).get("estado") != "formacion_ciudadela":
++        return
++    if dia <= flags.get("dorian_formacion_inicio", dia):
++        dorian "Acabo de llegar. Todavía estoy buscando dónde dejaron mi cama."
++    elif not flags.get("dorian_formacion_contacto"):
++        dorian "Hoy me hicieron explicar una retirada. Yo quería empezar por las cargas gloriosas."
++        dorian "Me gusta aprender esto. Pero al terminar fui a contarle a Mira una tontería y me acordé de que no estaba."
++        dorian "Antes pensaba en el uniforme. Nunca había imaginado la cena después."
++        $ flags["dorian_formacion_contacto"] = dia
++        $ actualizar_mision("dorian_formacion", objetivo="Vuelve a hablar con Dorian otro día; está pensando qué desea compartir con los suyos.")
++    elif dia <= flags["dorian_formacion_contacto"]:
++        dorian "Quédate un rato. Hoy no quiero decidirlo mientras todavía estoy pensando."
++    else:
++        dorian "Le dije al oficial que quiero regresar con ustedes."
++        p "¿Ya no quieres ser caballero?"
++        dorian "Claro que quiero. Pero imaginé que conseguía el rango y ustedes se enteraban por una carta. Me quitó las ganas de presumir."
++        if campana_vivo("mira"):
++            dorian "Quiero tener a Mira cerca. Y a ti. Que vean lo que hago, que me digan cuando meto la pata."
++        else:
++            dorian "Extraño a Mira. Y quiero seguir contigo mientras podamos compartir el camino."
++        dorian "Puedo seguir entrenando. El oficial me dejó tareas; parece que volver con mis amigos tampoco me libra de estudiar."
++        p "Te haremos preguntas."
++        dorian "Ya empezaron a arruinarlo. Vámonos."
++        $ arcos_dorian_regresar()
++        "Dorian vuelve a estar disponible en el grupo."
++    return

@@ -1,0 +1,325 @@
+--- antes/game/08_armas.rpy
++++ game/08_armas.rpy
+@@ -59,8 +59,7 @@
+             return 0
+         atk=atacante.atk; df=defensor.df
+         if "fuerza" in getattr(atacante,"estados",{}): atk=int(atk*1.30)
+-        if "debilidad" in getattr(atacante,"estados",{}): atk=int(atk*.70)
+-        if "escudo" in getattr(defensor,"estados",{}): df=int(df*1.35)
++        if "debilidad" in getattr(atacante,"estados",{}): atk=max(1,int(atk*2./3))
+         base=max(1,int((atk-df//2) * (1 + getattr(atacante, "nivel", 1) * .07)))
+         var=max(1,int(base*.08))
+         base+=random.randint(-var,var)
+--- antes/game/09_combate.rpy
++++ game/09_combate.rpy
+@@ -57,7 +57,7 @@
+             # GameShark: solo afecta esta build de playtest y únicamente si el tester lo activa.
+             if self.es_enemigo and getattr(store, "gameshark_one_hit", False):
+                 dano = max(int(dano), self.hp)
+-            if self.defendiendo or getattr(self, "guardia_permanente", False):
++            if "escudo" in self.estados or self.defendiendo or getattr(self, "guardia_permanente", False):
+                 dano = max(1, dano // 2)
+                 self.defendiendo = bool(getattr(self, "guardia_permanente", False))
+             if (not self.es_enemigo) and getattr(store, "gameshark_god_mode", False):
+--- antes/game/24_prueba_don_prota.rpy
++++ game/24_prueba_don_prota.rpy
+@@ -6,6 +6,8 @@
+         return
+ 
+     if player_don == "sombra":
++        if not magia_sombra_disponible():
++            return
+         "En el Continente Olvidado, el Miasma reacciona con tu Don."
+         "Te sientes mal. El mundo se apaga."
+         "Cuando abres los ojos, estás solo frente a una copia de ti mismo."
+@@ -27,27 +29,20 @@
+         $ party_activa = _party_guardada
+         if _return:
+             "La sombra desaparece. No dice nada."
+-            $ flags["sombra_interior_derrotada"] = True
+-            $ flags["prueba_don_completada"] = True
+-            $ actualizar_definitivas()
+-            $ ritual_bendicion("prota", "sombra")
++            $ magia_recompensa_kael("sombra")
+         return
+ 
+     scene bg_templo
+     "La cámara del templo queda en silencio."
+     "La deidad vinculada a tu Don se manifiesta."
+     "No te ofrece otro Don. Quiere comprobar cuánto has hecho con el que ya tienes."
+-    $ _nombre = "Deidad de " + player_don.capitalize()
+-    $ _e = crear_enemigo(_nombre, 2600, 180, 66, 54, 58, player_don, "impacto", True, "ritual_espiritu_"+player_don)
+-    $ _e.mag = 76
+-    $ _e.mdef = 62
+-    $ _e.afinidades_elementales[player_don] = "resiste"
++    $ _e = magia_crear_guardian(player_don,"prueba")
++    $ _nombre = _e.nombre
+     $ qsave_prejefe(_nombre)
+     call iniciar_batalla([_e], "ritual_bg_"+player_don)
+     if not _return:
+         return
+-    $ flags["prueba_don_completada"] = True
+-    $ actualizar_definitivas()
+-    $ ritual_bendicion("prota", player_don)
+-    "Tu Don alcanza su forma ofensiva máxima. Puedes invocar al espíritu elemental."
++    $ magia_recompensa_kael(player_don)
++    $ _especial_ganada = magia_especial_kael(player_don)["nombre"]
++    "El dios contenido reconoce tu Don. Obtienes la invocación y [_especial_ganada]."
+     return
+--- antes/game/26_templos_elementales.rpy
++++ game/26_templos_elementales.rpy
+@@ -27,37 +27,29 @@
+     def recompensa_espiritu(elemento):
+         pid, nombre = ESPIRITU_RECOMPENSA[elemento]
+         store.flags["espiritu_%s_recompensa" % elemento] = True
+-        agregar_diario("%s aprendió %s tras vencer al Espíritu de %s." % (pid.capitalize(), nombre, elemento.capitalize()))
++        if pid == "wren":
++            agregar_diario("Wren obtuvo su invocación de apoyo tras vencer al Espíritu de Luz. Holy se aprende por nivel tardío.")
++        else:
++            agregar_diario("%s aprendió %s tras vencer al Espíritu de %s." % (pid.capitalize(), nombre, elemento.capitalize()))
+ 
+ label menu_espiritus_elementales:
+     if current_node not in RITUAL_TEMPLOS:
+         "Cada diario elemental te espera en su propio templo. Debes viajar allí y tocarlo."
+         return
+-    "Los diarios de los templos abren un camino a los mundos primordiales."
+-    menu:
+-        "Templo del Fuego" if RITUAL_TEMPLOS.get(current_node) == "fuego" and player_don != "fuego" and not espiritus_derrotados["fuego"]:
+-            call pelea_espiritu_elemental("fuego")
+-        "Templo del Agua" if RITUAL_TEMPLOS.get(current_node) == "agua" and player_don != "agua" and not espiritus_derrotados["agua"]:
+-            call pelea_espiritu_elemental("agua")
+-        "Templo de la Tierra" if RITUAL_TEMPLOS.get(current_node) == "tierra" and player_don != "tierra" and not espiritus_derrotados["tierra"]:
+-            call pelea_espiritu_elemental("tierra")
+-        "Templo del Aire" if RITUAL_TEMPLOS.get(current_node) == "aire" and player_don != "aire" and not espiritus_derrotados["aire"]:
+-            call pelea_espiritu_elemental("aire")
+-        "Templo de la Luz" if current_node == "ext_templo" and not espiritus_derrotados["luz"]:
+-            call pelea_espiritu_elemental("luz")
+-        "Volver":
+-            return
+-    jump menu_espiritus_elementales
++    call ritual_diario_elemental
++    return
+ 
+ label pelea_espiritu_elemental(elemento):
++    if flags.get("destigio_muerto"):
++        call pelea_deidad_postgame(elemento)
++        return
++    if elemento == player_don:
++        call prueba_don_protagonista
++        return
+     $ qsave_prejefe("Espíritu de " + elemento.capitalize())
+     scene bg_templo
+     "Tocas el diario del templo. Sus páginas te transportan al mundo primordial de [elemento]."
+-    $ _nombre = "Espíritu de " + elemento.capitalize()
+-    $ _e = crear_enemigo(_nombre, 850 + nivel*10, 80, 35 + nivel//2, 30 + nivel//3, 28 + nivel//4, elemento, "impacto", True, "ritual_espiritu_"+elemento)
+-    $ _e.mag = 34 + nivel//2
+-    $ _e.mdef = 28 + nivel//3
+-    $ _e.afinidades_elementales[elemento] = "resiste"
++    $ _e = magia_crear_guardian(elemento,"espiritu")
+     call iniciar_batalla([_e], "ritual_bg_"+elemento)
+     if not _return:
+         return
+@@ -88,19 +80,23 @@
+     jump menu_deidades_postgame
+ 
+ label pelea_deidad_postgame(elemento):
++    if not flags.get("destigio_muerto"):
++        "La versión verdadera del dios solo aparece después de vencer a Destigio."
++        return
++    if deidades_postgame_derrotadas.get(elemento):
++        "Ya superaste esta prueba del dios verdadero."
++        return
+     $ qsave_prejefe("Deidad Suprema de " + elemento.capitalize())
+     scene bg_templo
+     "La presencia del templo cambia por completo."
+     "La verdadera deidad de [elemento] toma forma."
+-    $ _nombre = "Deidad Suprema de " + elemento.capitalize()
+-    $ _e = crear_enemigo(_nombre, 5200, 260, 92, 78, 72, elemento, "impacto", True, None)
+-    $ _e.mag = 105
+-    $ _e.mdef = 88
+-    $ _e.afinidades_elementales[elemento] = "absorbe"
+-    call iniciar_batalla([_e], "bg_templo")
++    $ _e = magia_crear_guardian(elemento,"verdadero")
++    call iniciar_batalla([_e], "ritual_bg_"+elemento)
+     if not _return:
+         return
+     $ deidades_postgame_derrotadas[elemento] = True
++    if elemento == player_don:
++        $ magia_recompensa_kael(elemento)
+     $ agregar_diario("Superé la prueba postgame de la Deidad de %s." % elemento.capitalize())
+     "La deidad acepta el resultado y desaparece."
+     return
+--- antes/game/69_arcos_voces_autor.rpy
++++ game/69_arcos_voces_autor.rpy
+@@ -5,8 +5,8 @@
+ image bg_apuestas_autor = "images/bg/ciudades_20261011/nuevo_bal_1-dia-v1.png"
+ 
+ init 965 python:
+-    # La visita ya es el requisito narrativo; no bloquear Holy hasta nivel 56.
+-    MAGIAS_ESPIRITU["wren"]["magia"]["nivel"] = 1
++    # Holy se aprende por nivel tardío; la visita conserva el ritual del collar.
++    MAGIAS_ESPIRITU["wren"]["magia"]["nivel"] = 56
+     def arcos_bendecir_collar():
+         if store.current_node != "ext_templo" or not campana_disponible("wren"):
+             return False
+@@ -83,11 +83,10 @@
+         return
+     scene bg_templo
+     wren "Dicen que aquí la Luz escucha. Necesito algo más que rumores."
+-    espiritu_luz_arcos "La Luz puede herir para proteger. Aprende a dirigirla sin confundir fuerza con dominio."
+-    if not flags.get("espiritu_luz_recompensa"):
+-        $ flags["espiritu_luz_recompensa"] = True
+-        $ agregar_diario("Wren aprendió Holy, magia ofensiva de Luz, al visitar al Espíritu de Extenia.")
+-        "Wren aprende Holy, una magia poderosa de daño de Luz."
++    espiritu_luz_arcos "La Luz puede herir para proteger. Con el tiempo dominarás Holy. El diario abre la prueba del templo."
++    if not flags.get("wren_visita_espiritu_luz"):
++        $ flags["wren_visita_espiritu_luz"] = True
++        $ agregar_diario("Wren visitó al Espíritu de Extenia. Holy se aprende por nivel; la invocación se obtiene al superar la prueba del diario.")
+     if not flags.get("arco_wren_completado") and flags.get("ralf_vivo", True) and campana_vivo("ralf"):
+         wren "Mi hermano tiene un collar como este. Eran de nuestros padres."
+         espiritu_luz_arcos "El vínculo permanece. Puedo bendecirlo mientras aún vive. Cuando llegue la despedida, él deberá elegir."
+--- antes/game/70_repertorio_combate.rpy
++++ game/70_repertorio_combate.rpy
+@@ -95,10 +95,8 @@
+         if "coraza" in dst:
+             d.df=int(d.df*1.25)
+         if "vulnerable" in dst:
+-            d.df=max(1,int(d.df*.75))
++            d.df=max(1,int(d.df*2./3))
+         valor=_rep_fisico_original(a,d)
+-        if valor and "vulnerable" in dst:
+-            valor=int(valor*1.15)
+         if valor and "precision" in st and renpy.random.random()<.25:
+             valor=int(valor*1.5)
+             defensor.impacto_critico=True
+@@ -109,9 +107,9 @@
+         a=_rep_copy.copy(actor); d=_rep_copy.copy(objetivo)
+         st=actor.estados; dst=objetivo.estados
+         if "bendicion" in st: a.mag=int(a.mag*1.2)
+-        if "maldicion" in st: a.mag=max(1,int(a.mag*.8))
++        if "maldicion" in st: a.mag=max(1,int(a.mag*2./3))
+         if "coraza" in dst: d.mdef=int(d.mdef*1.25)
+-        if "calor" in dst: d.mdef=max(1,int(d.mdef*.9))
++        if "calor" in dst: d.mdef=max(1,int(d.mdef*2./3))
+         # La absorción debe sanar al objetivo real, nunca a la copia de cálculo.
+         af=afinidad_elemental_obj(objetivo,elemento) if elemento and not no_elemental else None
+         if af == "absorbe":
+@@ -290,9 +288,11 @@
+                     af=", ".join("%s: %s"%(e,v) for e,v in obj.afinidades_elementales.items() if v!="normal") or "afinidades normales"
+                     mensajes.append("%s · %s. %s"%(obj.nombre,af,repertorio_pista(obj)))
+                 elif tipo == "disipa":
+-                    obj.estados={e:t for e,t in obj.estados.items() if not es_estado_positivo(e)}
++                    obj.estados={}
++                    obj.fuentes_estados={}
++                    obj._estados_inicio={}
+                     if getattr(obj,"rep_carga",False): obj.rep_carga=False
+-                    mensajes.append("%s pierde beneficios y preparación mágica."%obj.nombre)
++                    mensajes.append("%s pierde todos los estados positivos y negativos y su preparación mágica."%obj.nombre)
+                 elif tipo in ("debuff","debuff_fisico"):
+                     ok=repertorio_estado(obj,magia)
+                     mensajes.append("%s: %s."%(obj.nombre,magia.get("estado") if ok else "resiste"))
+@@ -330,6 +330,8 @@
+                                 valor=0
+                             else: valor,_=dano_magico(actor,obj,magia.get("poder",12),magia.get("elemento"),magia.get("no_elemental",False))
+                         valor=int(valor*magia.get("multiplicador",1.)*(1.4 if foco else 1.))
++                        if tipo=="ofensiva" and magia.get("invocacion_wren") and af not in ("nulo","absorbe"):
++                            valor=max(1,valor)
+                         actor._golpe_directo=not magia.get("area")
+                         try: real=obj.recibir_dano(valor,actor)
+                         finally: actor._golpe_directo=False
+--- antes/game/73_rituales_elementales.rpy
++++ game/73_rituales_elementales.rpy
+@@ -291,7 +291,9 @@
+     if not _elemento_diario:
+         return
+     "Al tocar el diario, sus páginas responden al latido de tu corazón."
+-    if _elemento_diario == player_don:
++    if flags.get("destigio_muerto"):
++        call pelea_deidad_postgame(_elemento_diario)
++    elif _elemento_diario == player_don:
+         if nivel < 50:
+             "La prueba de tu propio Don requiere nivel 50."
+             return
+--- antes/game/data/repertorio_20261011.json
++++ game/data/repertorio_20261011.json
+@@ -113,7 +113,7 @@
+         "nivel": 9,
+         "mp": 3,
+         "tipo": "tecnica",
+-        "descripcion": "Un golpe; retira la guardia y reduce la defensa.",
++        "descripcion": "Un golpe; retira la guardia y reduce la defensa en un tercio durante tres acciones.",
+         "repertorio": true,
+         "fisica": true,
+         "rompe": true,
+@@ -305,7 +305,7 @@
+         "nivel": 22,
+         "mp": 8,
+         "tipo": "apoyo",
+-        "descripcion": "Un aliado: defensa física +35% durante tres acciones.",
++        "descripcion": "Proteger: reduce a la mitad el daño recibido durante tres acciones del afectado. Caso confirmado de estado: 50% pasa a 30%; otras tasas pendientes.",
+         "repertorio": true,
+         "efecto": "escudo"
+       },
+@@ -495,7 +495,7 @@
+         "nivel": 12,
+         "mp": 4,
+         "tipo": "disipa",
+-        "descripcion": "Retira hasta tres beneficios del rival y cancela una carga mágica.",
++        "descripcion": "Elimina TODOS los estados positivos y negativos del rival, sin límite, y cancela una preparación mágica estándar.",
+         "repertorio": true
+       },
+       {
+@@ -613,7 +613,7 @@
+         "nivel": 10,
+         "mp": 5,
+         "tipo": "debuff",
+-        "descripcion": "Reduce defensa y aumenta daño físico recibido durante tres acciones.",
++        "descripcion": "Reduce la defensa física en un tercio durante tres acciones.",
+         "repertorio": true,
+         "estado": "vulnerable",
+         "prob": 0.8
+@@ -624,7 +624,7 @@
+         "nivel": 16,
+         "mp": 7,
+         "tipo": "debuff",
+-        "descripcion": "Reduce fuerza física, tres acciones.",
++        "descripcion": "Reduce el ataque físico en un tercio durante tres acciones.",
+         "repertorio": true,
+         "estado": "debilidad",
+         "prob": 0.8
+@@ -858,7 +858,7 @@
+         "nivel": 5,
+         "mp": 5,
+         "tipo": "apoyo",
+-        "descripcion": "Un aliado: defensa física +35%, tres acciones.",
++        "descripcion": "Proteger: reduce a la mitad el daño recibido durante tres acciones del afectado. Caso confirmado de estado: 50% pasa a 30%; otras tasas pendientes.",
+         "repertorio": true,
+         "efecto": "escudo"
+       },
+@@ -878,7 +878,7 @@
+         "nivel": 38,
+         "mp": 8,
+         "tipo": "disipa",
+-        "descripcion": "Elimina beneficios del rival y corta su carga mágica.",
++        "descripcion": "Elimina TODOS los estados positivos y negativos del rival, sin límite, y cancela una preparación mágica estándar.",
+         "repertorio": true
+       },
+       {
+@@ -1271,7 +1271,7 @@
+         "nivel": 24,
+         "mp": 7,
+         "tipo": "apoyo",
+-        "descripcion": "Un aliado: defensa física +35%, tres acciones.",
++        "descripcion": "Proteger: reduce a la mitad el daño recibido durante tres acciones del afectado. Caso confirmado de estado: 50% pasa a 30%; otras tasas pendientes.",
+         "repertorio": true,
+         "efecto": "escudo"
+       },
+@@ -1643,7 +1643,7 @@
+         "nivel": 10,
+         "mp": 5,
+         "tipo": "apoyo",
+-        "descripcion": "Un aliado: defensa física +35% durante tres acciones.",
++        "descripcion": "Proteger: reduce a la mitad el daño recibido durante tres acciones del afectado. Caso confirmado de estado: 50% pasa a 30%; otras tasas pendientes.",
+         "repertorio": true,
+         "efecto": "escudo"
+       },

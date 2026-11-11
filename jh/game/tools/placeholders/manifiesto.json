@@ -2423,6 +2423,7 @@
         "este": "ext_camino"
       },
       "npcs": [
+        "danques_extenia",
         "vec_ext_ruma",
         "vec_ext_sen"
       ],
@@ -5778,6 +5779,19 @@
         "coliseo"
       ]
     },
+    "danques_extenia": {
+      "nombre": "Danques Extenia",
+      "color": "#303ca6",
+      "fuente": "Reparto declarado del nodo",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "danques_extenia",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_danques_extenia.png",
+      "nodos": [
+        "ext_boticaria"
+      ]
+    },
     "darel_extenia": {
       "nombre": "Wesley",
       "color": "#a66430",
@@ -5841,6 +5855,17 @@
         "wyn_varadero"
       ]
     },
+    "director_teatro": {
+      "nombre": "Director",
+      "color": "#d7bc91",
+      "fuente": "game/77_ocio_teatro_casino.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "director_teatro",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_director_teatro.png",
+      "nodos": []
+    },
     "dorian": {
       "nombre": "Dorian",
       "color": "#b58c70",
@@ -5854,6 +5879,17 @@
         "barrio_refugiados",
         "casa_dorian"
       ]
+    },
+    "dueno_apuestas_arcos": {
+      "nombre": "Dueño de la casa de apuestas",
+      "color": "#d8bb87",
+      "fuente": "game/69_arcos_voces_autor.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "dueno_apuestas_arcos",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_dueno_apuestas_arcos.png",
+      "nodos": []
     },
     "eiran_lumensia": {
       "nombre": "Lorenzo",
@@ -5919,6 +5955,17 @@
       "humo": false,
       "id": "enlace_quazelia",
       "archivo": "images/dev_placeholders/personajes/dev_ph_enlace_quazelia.png",
+      "nodos": []
+    },
+    "espiritu_luz_arcos": {
+      "nombre": "Espíritu de Luz",
+      "color": "#eee3ac",
+      "fuente": "game/69_arcos_voces_autor.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "espiritu_luz_arcos",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_espiritu_luz_arcos.png",
       "nodos": []
     },
     "fael_ballenar": {
@@ -6033,6 +6080,17 @@
         "plaza_aldenbrock"
       ]
     },
+    "guardia_control_ren": {
+      "nombre": "Guardia de la puerta",
+      "color": "#bdcbd7",
+      "fuente": "game/37_coliseo_fugitivo.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "guardia_control_ren",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_guardia_control_ren.png",
+      "nodos": []
+    },
     "guardia_muralla": {
       "nombre": "Guardia Muralla",
       "color": "#81a630",
@@ -6143,6 +6201,61 @@
       "humo": false,
       "id": "karmilla",
       "archivo": "images/dev_placeholders/personajes/dev_ph_karmilla.png",
+      "nodos": []
+    },
+    "ld_cautivo": {
+      "nombre": "Ladrón capturado",
+      "color": "#c2baaa",
+      "fuente": "game/77_gremio_ladrones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "ld_cautivo",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_ld_cautivo.png",
+      "nodos": []
+    },
+    "ld_companero": {
+      "nombre": "Compañero de viaje",
+      "color": "#d4c7ac",
+      "fuente": "game/77_gremio_ladrones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "ld_companero",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_ld_companero.png",
+      "nodos": []
+    },
+    "ld_rey": {
+      "nombre": "Rey de los ladrones",
+      "color": "#dac79a",
+      "fuente": "game/77_gremio_ladrones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "ld_rey",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_ld_rey.png",
+      "nodos": []
+    },
+    "ld_sabio": {
+      "nombre": "Custodio del monasterio",
+      "color": "#c0c8d1",
+      "fuente": "game/77_gremio_ladrones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "ld_sabio",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_ld_sabio.png",
+      "nodos": []
+    },
+    "ld_vigia": {
+      "nombre": "Vigilante de la cabaña",
+      "color": "#cab99b",
+      "fuente": "game/77_gremio_ladrones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "ld_vigia",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_ld_vigia.png",
       "nodos": []
     },
     "lectora_biblioteca": {
@@ -6256,6 +6369,28 @@
         "muelle_ballenar",
         "qaz_muelle"
       ]
+    },
+    "maque_lio": {
+      "nombre": "Lio",
+      "color": "#b6d1df",
+      "fuente": "game/99_maque_orfanato.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "maque_lio",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_maque_lio.png",
+      "nodos": []
+    },
+    "maque_personaje": {
+      "nombre": "Maque",
+      "color": "#a9bba1",
+      "fuente": "game/99_maque_orfanato.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "maque_personaje",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_maque_personaje.png",
+      "nodos": []
     },
     "marek": {
       "nombre": "Marek",
@@ -6507,6 +6642,17 @@
         "monasterio_eruditos"
       ]
     },
+    "oficial_mayor_arcos": {
+      "nombre": "Oficial mayor",
+      "color": "#c6b68a",
+      "fuente": "game/69_arcos_voces_autor.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "oficial_mayor_arcos",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_oficial_mayor_arcos.png",
+      "nodos": []
+    },
     "old_nessa": {
       "nombre": "Nessa",
       "color": "#a5d6a7",
@@ -6555,6 +6701,17 @@
       "humo": false,
       "id": "p",
       "archivo": "images/dev_placeholders/personajes/dev_ph_p.png",
+      "nodos": []
+    },
+    "payaso_teatro": {
+      "nombre": "Payaso",
+      "color": "#e9ac8d",
+      "fuente": "game/77_ocio_teatro_casino.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false,
+      "id": "payaso_teatro",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_payaso_teatro.png",
       "nodos": []
     },
     "perrin": {
@@ -6688,15 +6845,15 @@
         "qaz_oficina"
       ]
     },
-    "sargento_kael": {
-      "nombre": "Sargento Kael",
+    "sargento_dariek": {
+      "nombre": "Sargento Dariek",
       "color": "#b0bec5",
       "fuente": "game/02_personajes.rpy",
       "nota": "",
       "nodos_extra": [],
       "humo": false,
-      "id": "sargento_kael",
-      "archivo": "images/dev_placeholders/personajes/dev_ph_sargento_kael.png",
+      "id": "sargento_dariek",
+      "archivo": "images/dev_placeholders/personajes/dev_ph_sargento_dariek.png",
       "nodos": []
     },
     "selme_slevferia": {
@@ -8818,6 +8975,12 @@
       "color": "#2f5b3d",
       "archivo": "images/dev_placeholders/escenas/dev_ph_escena_bg_academia.png"
     },
+    "bg_apuestas_autor": {
+      "id": "bg_apuestas_autor",
+      "nombre": "Apuestas Autor",
+      "color": "#2f355b",
+      "archivo": "images/dev_placeholders/escenas/dev_ph_escena_bg_apuestas_autor.png"
+    },
     "bg_avenida_comercial": {
       "id": "bg_avenida_comercial",
       "nombre": "Avenida Comercial",
@@ -9250,6 +9413,12 @@
       "color": "#2f535b",
       "archivo": "images/dev_placeholders/escenas/dev_ph_escena_bg_taberna_ballenar.png"
     },
+    "bg_teatro_extenia": {
+      "id": "bg_teatro_extenia",
+      "nombre": "Teatro Extenia",
+      "color": "#332f5b",
+      "archivo": "images/dev_placeholders/escenas/dev_ph_escena_bg_teatro_extenia.png"
+    },
     "bg_templo": {
       "id": "bg_templo",
       "nombre": "Templo",
@@ -9296,17 +9465,21 @@
     "images/dev_placeholders/personajes/dev_ph_copista_monasterio.png": "5780546c7dd79a741a4f297033337ae9a754626417d1811c103a1f8ce0dccabb",
     "images/dev_placeholders/personajes/dev_ph_coral.png": "5ed0f7c9bf96f9db6b00a6a49eace66d5a4fb0b8e7e37addca3a8597cddecbef",
     "images/dev_placeholders/personajes/dev_ph_cuidador_coliseo.png": "5ae2d69092478ecbd8d17a45401025fcc312af6ef62940acad32635b2701613c",
+    "images/dev_placeholders/personajes/dev_ph_danques_extenia.png": "eb41b9f68d1353967acda64de8d9d5ec156630da9053c6000152f6660226d941",
     "images/dev_placeholders/personajes/dev_ph_darel_extenia.png": "d62d7183d719ae34e210e2abfbf642bcdf8ee7f28206dc7a10b1e7cf4d197aef",
     "images/dev_placeholders/personajes/dev_ph_denko_quazelia.png": "02d78797afcf354562ce6af750498b11063cc3ddedecc68af628ea6b25001d41",
     "images/dev_placeholders/personajes/dev_ph_destigio.png": "2d8eb22d4a1ebb433fc92454f8513452411994aced1d4db793116791547d4df5",
     "images/dev_placeholders/personajes/dev_ph_devoto_templo.png": "411ab8520e0d52738a2e6edbee897a4d5f29f576c549604d0b7056825e2d69f7",
     "images/dev_placeholders/personajes/dev_ph_dima_wyndmere.png": "5ea6302c18f480e0f8939dc7e8c5bf428298e0d7fbbb09a14083c0ddd383e85b",
+    "images/dev_placeholders/personajes/dev_ph_director_teatro.png": "cc158da05a7feb6332f15fa1c4f18ea126f99606cce3dd7e47d517c47df0b481",
     "images/dev_placeholders/personajes/dev_ph_dorian.png": "d0fe2eb85e9cae50929e2f33b7c368f4df532a9dbbaeb1324a1f1d2b715bf580",
+    "images/dev_placeholders/personajes/dev_ph_dueno_apuestas_arcos.png": "109211849165f2bbea90110b97b6a04bb113db896a090f9b8b664e1bbabc8131",
     "images/dev_placeholders/personajes/dev_ph_eiran_lumensia.png": "31658a457ea04a46526cf436c74214b4fa80e9d2bdd4e145e5c84dbd09d924b1",
     "images/dev_placeholders/personajes/dev_ph_eldan_rovena.png": "333e80d613a2793fdc5ca2d1f234ad72bf00980b085f6b7c242be2c496b4438a",
     "images/dev_placeholders/personajes/dev_ph_elric.png": "589408a93052c5d08ad1c4c15a8ea36add0e7bcb870e6cb60a60c0fc235abbb1",
     "images/dev_placeholders/personajes/dev_ph_elyra.png": "dbeb58b24faf17cb57138b6ea01e7b40a4162a842cc3874099f5531a5ec9f6df",
     "images/dev_placeholders/personajes/dev_ph_enlace_quazelia.png": "63d936e2f59a1dc426f0dac31cf72bbce912bf4d029b372a121625c32e512322",
+    "images/dev_placeholders/personajes/dev_ph_espiritu_luz_arcos.png": "4a076632bddafd8374993b30f1e66c193a4fca692de78a2a4539c26cea716a5b",
     "images/dev_placeholders/personajes/dev_ph_fael_ballenar.png": "a42f06c09d45f687cbfbafb4658db5a044b68d9b4935528f930fb10543cb33fd",
     "images/dev_placeholders/personajes/dev_ph_fael_wyndmere.png": "b3a22e51b8ced2392e2aa1b8261caf2c1d9b8accf29ce508995bc30b7ff6a123",
     "images/dev_placeholders/personajes/dev_ph_forastero.png": "3ab54b599fa1d1cc2b99f65d92c6e46a778f0334c4e794d955d07b2ca7714c40",
@@ -9316,15 +9489,21 @@
     "images/dev_placeholders/personajes/dev_ph_gorrak.png": "b41cd234019fb582530e7fefc93546544af43f775c556af299baf34317edf226",
     "images/dev_placeholders/personajes/dev_ph_granjero.png": "7a0fabc5cf5abd527bb58126008785f34668c2fd6b86dcf797bdc4aef368748f",
     "images/dev_placeholders/personajes/dev_ph_greta.png": "0bf5cc6e27b806fbee2b4bfe4cffb2f1d05d7dd0957cfa326e7d7484f70f7650",
+    "images/dev_placeholders/personajes/dev_ph_guardia_control_ren.png": "657c46fd2097d2f4ba08403c3df7108996c960740d1ef948fe1ba1d85394101a",
     "images/dev_placeholders/personajes/dev_ph_guardia_muralla.png": "66692bf600f69cc75fa6269423f0bb8f2e4d464a2c430110a8a0007ffecb0c7f",
     "images/dev_placeholders/personajes/dev_ph_guardia_puerta.png": "d05e71f4c1abf189522d72e8840111ac897cbfa838a2c707d6f597f5f22329aa",
     "images/dev_placeholders/personajes/dev_ph_guardia_puerta_sur.png": "a38b13c7473a0c636d60010272abb8d9dd25712e6e7fc90e4e0b1ebed503416d",
     "images/dev_placeholders/personajes/dev_ph_hector.png": "06ef02d930744b893aac1a84f452be7f8233d3394631418cb81639e907b7711e",
-    "images/dev_placeholders/personajes/dev_ph_ilis_rovena.png": "46c455ffa0daeb6eb1de4bf60500a5509c83185451aa9f755cfbf1380e2be32e",
+    "images/dev_placeholders/personajes/dev_ph_ilis_rovena.png": "2e70a1e8bec8d3c1bb0561f7e217493e81df8e419506a6f70bc7241911ace2ea",
     "images/dev_placeholders/personajes/dev_ph_irene.png": "b25fcfdacce8f1792936ee0fce7c6190fb0db0c69dd1cf39e390da8767f12245",
     "images/dev_placeholders/personajes/dev_ph_ivo.png": "e332c112fe31fef010dcc6fc1f485c1dfb94aa8b5032b4ffec3befa89fab1a2e",
     "images/dev_placeholders/personajes/dev_ph_jefe_ballenar.png": "36572155d0c8ebec848ce30d4b6f070fdd502f1288f26624c7d0b2fb8df379fa",
     "images/dev_placeholders/personajes/dev_ph_karmilla.png": "add861d0f8d44ebefc162aa1b76615dedb7f39ded473d51bec81a06a057d5428",
+    "images/dev_placeholders/personajes/dev_ph_ld_cautivo.png": "f41537c52b8f9a57280f6b1c4f5a31a273f90b8e7d3bfba69c4bd67c660f3a40",
+    "images/dev_placeholders/personajes/dev_ph_ld_companero.png": "6772a7b0780742a94f21838dadeabddf66c07c2b3e96f7bacf9b41e92d3bac48",
+    "images/dev_placeholders/personajes/dev_ph_ld_rey.png": "5794057c0606edee491ae17949877980e70de20487279d587db6e18d6bad09ff",
+    "images/dev_placeholders/personajes/dev_ph_ld_sabio.png": "051fec296cec309626cb62aa6e8a96aa1ed31235373d2272f57bf9642d4cac45",
+    "images/dev_placeholders/personajes/dev_ph_ld_vigia.png": "20b09edd05cfebddf6cfdb6ee9701e211e07109cd186d7a3e512284dca6e0984",
     "images/dev_placeholders/personajes/dev_ph_lectora_biblioteca.png": "cf231c981bac984b4654209f2e400abbfae6299d1a310c893ba2bca643f66e5d",
     "images/dev_placeholders/personajes/dev_ph_leda_ballenar.png": "f104e0467aa4e46ee5d062b937c22c291a6d06036ab2d229ede8f33bffec3a91",
     "images/dev_placeholders/personajes/dev_ph_lia.png": "527df2287703f67e8d82530bb95d8e016a09efc8a89892cc510cac84246c0f85",
@@ -9334,6 +9513,8 @@
     "images/dev_placeholders/personajes/dev_ph_lurea_slevferia.png": "7280ebc6200ee2d0e8ad99e6e8fa6f29de9510879c4838b803ecc34a6555c6ba",
     "images/dev_placeholders/personajes/dev_ph_lyanwe.png": "05b1f69f1590547c8334c7a1496290c75d2d3485387e67082c776c253a5aeb19",
     "images/dev_placeholders/personajes/dev_ph_maese_ferro.png": "ec8233a618ca2f67d7466909078dd42be4f729ec08ba7d3f5c7dd145ee6bb89e",
+    "images/dev_placeholders/personajes/dev_ph_maque_lio.png": "d981683dd47675fac0d1f49bd27d8b859f64770bb4f46abaca9c0c5ca29d7874",
+    "images/dev_placeholders/personajes/dev_ph_maque_personaje.png": "842f8fb31d85e99adae1414efec6a6c28bde18fcd84d7fb0ece52b4968c2d3fa",
     "images/dev_placeholders/personajes/dev_ph_marek.png": "6ae61f66d2bb6eb0ec57375029b48816349bf355cca694974af9c3e975e0b36b",
     "images/dev_placeholders/personajes/dev_ph_marido_bardo.png": "db28cab599f7b5198ab698d36ba837d3d06cafe38792a2ea90d3f2d61c2d48d8",
     "images/dev_placeholders/personajes/dev_ph_marta.png": "c9e10ca20f453e1fe54e6f014aae45f9a8a96e457138cbdc934f99f0f7d55f1d",
@@ -9353,10 +9534,12 @@
     "images/dev_placeholders/personajes/dev_ph_nima_extenia.png": "b113c398ceb5107da064188ba84f3eb606a24670319ec5843d75eb0ebc727a9d",
     "images/dev_placeholders/personajes/dev_ph_novicia_monasterio.png": "23b93fd7390f495d1b56a269b825e51d9859da6e37be126831db9d028796b37c",
     "images/dev_placeholders/personajes/dev_ph_occam.png": "5a7a1ca18e0abd4a729cdbeb00354c00f5434a8fe5ee2c6dcb960471e232b919",
+    "images/dev_placeholders/personajes/dev_ph_oficial_mayor_arcos.png": "e03a2cf98956b9c8e402699841c7e9a915280ba1616dcd2d49ae6f608b09beb8",
     "images/dev_placeholders/personajes/dev_ph_old_nessa.png": "ef8949beebe356aaac0eb7d5914b275bb94cc8e0bae01447edef189d582ba768",
     "images/dev_placeholders/personajes/dev_ph_orin.png": "1ac0bd254c77979b7fa64fac61c5e55fb60fa411609efd7b5ebaa11e34ed84c5",
     "images/dev_placeholders/personajes/dev_ph_osa_lumensia.png": "218b414a1c8ce7c818d5df50ec76c7551d6b9f9f2bd04f32719ed54114d8adbb",
     "images/dev_placeholders/personajes/dev_ph_p.png": "570fa58ce30f96328f8bdbbd0d4c967538a0b9a8b2ca279787d8f2d7b828bcd3",
+    "images/dev_placeholders/personajes/dev_ph_payaso_teatro.png": "fcad9a1de9f11580ba714e36da161ffc269b69b0cd8832fc0757a15aa8e748ff",
     "images/dev_placeholders/personajes/dev_ph_perrin.png": "a593facb9ffdf6d1f6c3d52800944eb113e7379d84d6ec9a1dbf28fee0e28b84",
     "images/dev_placeholders/personajes/dev_ph_predicadora.png": "93d1cee2d57a7b575defc7c6c5d9bf92a8ad30f91cdc35888527c5ceceecfcc4",
     "images/dev_placeholders/personajes/dev_ph_pregonero_puerta.png": "194bfb264c80668b7674c96bfd33c6e26f6bd696e0426edaea789c026bfa3481",
@@ -9367,7 +9550,7 @@
     "images/dev_placeholders/personajes/dev_ph_sable.png": "8a988176d18e1342832455145c8b90d982368c4887f82a41629409aa2fe85492",
     "images/dev_placeholders/personajes/dev_ph_sacerdote_ciudadela.png": "2abb4e36c345b906344bd42f731e02b1e9d49d2ef46fbff752dc99eb73fd5ec1",
     "images/dev_placeholders/personajes/dev_ph_safira_quazelia.png": "f98a9f451c3d54ff52dc5ee7ad4e6c939460be3a6bc0bb025f88bc3615fcde84",
-    "images/dev_placeholders/personajes/dev_ph_sargento_kael.png": "9d2ba45578979c1b3f131c2ecb03b070db72a39be9a5cca880dad58d239dd2f9",
+    "images/dev_placeholders/personajes/dev_ph_sargento_dariek.png": "853624aaad48226089a9a9ce8c29fb971fe06d36054c7dff62db0b1831a90745",
     "images/dev_placeholders/personajes/dev_ph_selme_slevferia.png": "f8df62726823592c514bc8df0a46153f9182cafb6c0ad9632797966db2020928",
     "images/dev_placeholders/personajes/dev_ph_showman_coliseo.png": "6be0479fa6dad1f37654a5a4a775d0a2b1da9d3d5de38b071649ab5951b145d5",
     "images/dev_placeholders/personajes/dev_ph_soldada_coliseo.png": "5e11774a1ecb109c31ad4ddf256c177b22b9b891fbaa4adc6ee33a9b865c2be5",
@@ -9726,6 +9909,7 @@
     "images/dev_placeholders/fondos/dev_ph_nodo_wyn_templo.png": "8866094dac0c595a07fecbcaa37d54c8b58830b5e2c5cc4b855374e88168e6c5",
     "images/dev_placeholders/fondos/dev_ph_nodo_wyn_varadero.png": "47dcdb5ed1932ec37f01e059392dac8fd354607b1aa4d8da4b4f2d923e5b7e77",
     "images/dev_placeholders/escenas/dev_ph_escena_bg_academia.png": "e120384c0f432b8fd6c40f8bdde02f37cef5ae4b91e531a23e095652c8ae06c9",
+    "images/dev_placeholders/escenas/dev_ph_escena_bg_apuestas_autor.png": "c3b87ded612c2ccd5f79620ea62f5ec8a11af95e9630bfeef9c4c7535cab4dab",
     "images/dev_placeholders/escenas/dev_ph_escena_bg_avenida_comercial.png": "f6d72999dc6c49b763f539f8e16d7fccbf63feccff41e1697409aedb96c82219",
     "images/dev_placeholders/escenas/dev_ph_escena_bg_avenida_principal.png": "041d24fed25e1b5516a4d9a581518296348eaa3629a38bf774ec4310cf9ce022",
     "images/dev_placeholders/escenas/dev_ph_escena_bg_bahia_wyndmere.png": "1fc840e51d519340770cdb08605aabb4dd0f0cd8430d5429518a9b2c5afda0ad",
@@ -9798,6 +9982,7 @@
     "images/dev_placeholders/escenas/dev_ph_escena_bg_subsuelo_roca_ocre.png": "70ae9194b2f40962cce21d14a8f9b98648ac0393e8672dc63ebfaeffbd848a2b",
     "images/dev_placeholders/escenas/dev_ph_escena_bg_taberna.png": "0b62d288e47c10ef749c2a4bd792c0c5ac1bf3ffafbe179f3608f03815635410",
     "images/dev_placeholders/escenas/dev_ph_escena_bg_taberna_ballenar.png": "2ef90df35cc23ace862d552ad18174dc3553df0053e89502bc2791a3c05b7782",
+    "images/dev_placeholders/escenas/dev_ph_escena_bg_teatro_extenia.png": "c0d8746d26734d250eff3fbda9753b113d449440009f2091b496a456111f3591",
     "images/dev_placeholders/escenas/dev_ph_escena_bg_templo.png": "bbbbe7859716d2b1f7b8f8581a4d8c4fc07ce915bf53c097481e12a62d30cb9f",
     "images/dev_placeholders/escenas/dev_ph_escena_bg_templo_ballenar.png": "8e01820da5bea9ab72d60c86f42b457efa5c192811f924c3f8a3ba739b624c19",
     "images/dev_placeholders/escenas/dev_ph_escena_bg_templo_refugio.png": "24d3f827816783fbc843205ddb33a29fc3c0b5a5eafb52ff37b881d5a5fb4d2e"
@@ -9805,7 +9990,7 @@
   "resumen": {
     "mapas": 18,
     "nodos": 194,
-    "personajes": 261,
-    "escenas": 76
+    "personajes": 275,
+    "escenas": 78
   }
 }

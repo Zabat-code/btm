@@ -1,0 +1,209 @@
+--- antes/game/02_personajes.rpy
++++ game/02_personajes.rpy
+@@ -181,20 +181,19 @@
+     ypos 720
+ 
+ transform sprite_dialogo:
+-    # Mantiene la misma escala del sprite en el nodo; la entrada al dialogo
+-    # solo cambia la posicion para que no haya un tercer tamano inesperado.
+-    zoom 0.40
+-    xanchor 0.5
+-    yanchor 1.0
+-    xpos 280
+-    ypos 720
++    # Encuadre aprobado: rostros grandes y cuerpo visible hasta el ombligo.
++    zoom 0.82
++    xanchor 0.5
++    yanchor 0.0
++    xpos 320
++    ypos 10
+ 
+ transform sprite_prota_dialogo:
+-    zoom 0.40
+-    xanchor 0.5
+-    yanchor 1.0
+-    xpos 1000
+-    ypos 720
++    zoom 0.82
++    xanchor 0.5
++    yanchor 0.0
++    xpos 960
++    ypos 10
+ 
+ transform sprite_prota_fuera:
+     zoom 0.40
+--- antes/game/59_dialogos_visibles.rpy
++++ game/59_dialogos_visibles.rpy
+@@ -5,8 +5,8 @@
+ default puesta_dialogo = {}
+ default kael_presente_dialogo = True
+ 
+-transform sprite_conversacion(x=280, inicio=262, escala=.40, giro=1.0):
+-    zoom escala xzoom giro xanchor .5 yanchor 1.0 ypos 720
++transform sprite_conversacion(x=320, inicio=302, escala=.82, giro=1.0, alto=10, ancla=0.):
++    zoom escala xzoom giro xanchor .5 yanchor ancla ypos alto
+     xpos inicio
+     ease .16 xpos x
+ 
+@@ -52,8 +52,14 @@
+         inicio = store.posiciones_conversacion.get(pid, x - 18)
+         store.posiciones_conversacion[pid] = x
+         enanos = ("thrain", "artesano_enano", "aprendiz_distrito", "cliente_nessa_frascos", "ayudante_thrain", "cuidador_coliseo", "barquero_muelle")
+-        escala = .28 if pid in ("milo_orfanato", "nico_orfanato") else .312 if pid in enanos else .40
+-        giro = giro_sprite("prota" if pid == "p" else pid, "izquierda" if x >= 550 else "derecha")
++        # Mismo aumento que Mira/Kael, conservando las proporciones de niños y enanos.
++        escala = .574 if pid in ("milo_orfanato", "nico_orfanato") else .6396 if pid in enanos else .82
++        hacia = "izquierda" if x >= 550 else "derecha"
++        companeros = ("mira", "dorian", "wren", "theron", "elyra", "sable")
++        externos = any(p != "p" and p not in companeros for p in store.reparto_conversacion)
++        if pid != "p" and not externos and pid not in store.puesta_dialogo:
++            hacia = "derecha"
++        giro = giro_sprite("prota" if pid == "p" else pid, hacia)
+         return sprite_conversacion(x, inicio, escala, giro)
+ 
+     def mostrar_interlocutor(pid, event, interact=True, **kwargs):
+@@ -97,32 +103,39 @@
+             store.reparto_conversacion.remove(saliente)
+             store.imagenes_conversacion.pop(saliente, None)
+             store.posiciones_conversacion.pop(saliente, None)
++        # Los compañeros mostrados antes de la primera frase también quedan detrás.
++        if pid in store.reparto_conversacion:
++            store.reparto_conversacion.remove(pid)
++            store.reparto_conversacion.append(pid)
+         posiciones = posiciones_reparto_dialogo(store.reparto_conversacion)
+         for participante in store.reparto_conversacion:
+             for tag in (participante, participante + "1", participante + "_escena"):
+                 renpy.hide(tag)
+         for tag in ("npc_sprite", "npc_ciudad", "prota_ciudad", "prota1", "prota_sprite"):
+             renpy.hide(tag)
+-        for participante in store.reparto_conversacion:
++        for indice, participante in enumerate(store.reparto_conversacion):
+             renpy.show(store.imagenes_conversacion[participante],
+                 tag=etiqueta_interlocutor(participante),
+                 at_list=[transformar_interlocutor(participante, posiciones[participante])],
+-                zorder=20 if participante == pid else 8)
++                zorder=20 if participante == pid else 8 + indice)
+ 
+     def posiciones_reparto_dialogo(reparto):
+         companeros = ("mira", "dorian", "wren", "theron", "elyra", "sable")
+         externos = [pid for pid in reparto if pid != "p" and pid not in companeros]
+-        aliados = [pid for pid in companeros if pid in reparto]
+-        posiciones = {"p": 1060}
++        # El último interlocutor queda delante; los anteriores se escalonan detrás.
++        aliados = [pid for pid in reparto if pid in companeros]
++        posiciones = {"p": 1060 if externos or len(aliados) > 2 else 960}
+         if externos:
+-            for i, pid in enumerate(externos):
+-                posiciones[pid] = 230 + i * 130
++            casillas = (320,) if len(externos) == 1 else (190, 410) if len(externos) == 2 else (130, 350, 570)
++            for pid, x in zip(externos, casillas):
++                posiciones[pid] = x
+             for i, pid in enumerate(aliados):
+-                posiciones[pid] = 880 - i * 150
++                posiciones[pid] = 780 - i * 220
+         else:
+             # Un intercambio personal conserva a los dos frente a frente.
+-            for i, pid in enumerate(aliados):
+-                posiciones[pid] = 280 + i * 170
++            casillas = (320,) if len(aliados) == 1 else (220, 500) if len(aliados) == 2 else (130, 350, 570)
++            for pid, x in zip(aliados, casillas):
++                posiciones[pid] = x
+         posiciones.update(store.puesta_dialogo)
+         return posiciones
+ 
+--- antes/game/35_ajustes_sin_arte.rpy
++++ game/35_ajustes_sin_arte.rpy
+@@ -260,10 +260,10 @@
+         return .312 if pid in ("thrain", "artesano_enano") else .40
+ 
+ transform sprite_dialogo_orientado(pid, hacia="derecha"):
+-    zoom escala_sprite_civil(pid)
++    zoom (escala_sprite_civil(pid) * 2.05)
+     xzoom giro_sprite(pid, hacia)
+-    xanchor .5 yanchor 1.0
+-    xpos 280 ypos 720
++    xanchor .5 yanchor 0.0
++    xpos 320 ypos 10
+ 
+ transform pulso_impacto:
+     alpha .8
+--- antes/game/59_orfanato_historias.rpy
++++ game/59_orfanato_historias.rpy
+@@ -73,7 +73,7 @@
+             $ flags["orfanato_abierto"] = True
+             scene bg_orfanato
+         $ puesta_dialogo = {"aprendiz_sacerdote":230, "milo_orfanato":780, "p":1060}
+-        show milo_orfanato1 at sprite_conversacion(780,780,.28)
++        show milo_orfanato1 at sprite_conversacion(780,780,.574)
+         $ inventario["jarabe_milo"] -= 1
+         "Nerea revisa el frasco y apunta la dosis en su cuaderno. Milo mira desde la ventana."
+         aprendiz_sacerdote "Gracias. Esto puede aliviarlo; no voy a prometerle que mañana estará curado."
+@@ -121,7 +121,7 @@
+                 pass
+     elif pan_orfanato == "acuerdo":
+         $ puesta_dialogo = {"marta":230, "nico_orfanato":780, "p":1060}
+-        show nico_orfanato1 at sprite_conversacion(780, 780, .28)
++        show nico_orfanato1 at sprite_conversacion(780, 780, .574)
+         "Nico queda junto a la puerta. Mira el suelo mientras [player_name!q] explica dónde terminó el pan."
+         nico_orfanato "No lo vendí. Se lo di a los chicos."
+         marta "Eso explica para qué. Todavía falta arreglar que lo tomaste sin pedírmelo."
+--- antes/game/59_audio_puente_emocional.rpy
++++ game/59_audio_puente_emocional.rpy
+@@ -10,8 +10,8 @@
+         "caida": (None, 0., None, 0., .18),
+         "duelo": ("loss_farewell", .36, None, 0., .45),
+         "huida": (None, 0., None, 0., 1.2),
+-        "lluvia": (None, 0., "rain_soft", .30, 1.2),
+-        "refugio": ("inn_home", .28, "rain_soft", .16, 1.1),
++        "lluvia": (None, 0., "rain_soft", .14, 1.2),
++        "refugio": (None, 0., "rain_soft", .10, 1.1),
+     }
+ 
+     def audio_puente_restaurar():
+@@ -32,8 +32,28 @@
+     def audio_puente_finalizar(restaurar=True):
+         estaba_activo = getattr(store, "audio_puente_fase", None) is not None
+         store.audio_puente_fase = None
++        renpy.music.stop(channel="gotera", fadeout=.25)
+         if restaurar and estaba_activo:
+             audio_restore_world()
+ 
+     # También conserva duelo/silencio/lluvia al cargar una partida en esta escena.
+     config.after_load_callbacks.append(audio_puente_restaurar)
++
++    GOTERA_KARMILLA_INTERVALO = 90.0
++    GOTERA_KARMILLA_ARCHIVO = "audio/ambience/gotera_karmilla-v1.ogg"
++    renpy.music.register_channel("gotera", mixer="sound", loop=False, stop_on_mute=True)
++
++    def gotera_karmilla_activa():
++        return (store.audio_puente_fase == "refugio"
++                and store.current_node == "casa_karmilla_interior"
++                and store.combate_actual is None)
++
++    def gotera_karmilla_sonar():
++        if gotera_karmilla_activa():
++            renpy.music.play(GOTERA_KARMILLA_ARCHIVO, channel="gotera", loop=False, relative_volume=.18)
++
++    config.overlay_screens.append("gotera_casa_karmilla")
++
++screen gotera_casa_karmilla():
++    if gotera_karmilla_activa() and not main_menu:
++        timer GOTERA_KARMILLA_INTERVALO repeat True action Function(gotera_karmilla_sonar)
+--- antes/game/57_eventos_secundarios_v2.rpy
++++ game/57_eventos_secundarios_v2.rpy
+@@ -66,7 +66,6 @@
+     while not _estancia_terminada:
+         $ current_node = "casa_karmilla_interior"
+         scene bg_casa_karmilla_interior
+-        $ audio_puente_finalizar()
+         call screen nodo_casa_karmilla
+         if _return == "mochila":
+             call pantalla_mochila_abrir
+@@ -86,6 +85,7 @@
+             $ bloque = "tarde"
+         else:
+             $ _estancia_terminada = True
++    $ audio_puente_finalizar()
+     show karmilla_civil at sprite_dialogo
+     show mira neutral at sprite_nodo(850)
+     "Los cuervos golpean la ventana. Primero uno; después tantos que sus alas oscurecen el cristal."

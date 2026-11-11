@@ -63,7 +63,7 @@ init 110 python:
             return False
         store.fugitivo_estado = "en_ruta"
         store.flags["fugitivo_ruta_abierta"] = True
-        actualizar_mision("escolta_bastian", objetivo="Desde la muralla sube por la puerta de las montañas y la ladera hasta el paso; gira al este y luego al norte al campamento. Acampa y espera la caravana; también puedes denunciarlo a las soldadas del Coliseo.", progreso="Ren viaja con el grupo, sin ocupar plaza de combate")
+        actualizar_mision("escolta_bastian", objetivo="Desde la muralla sube por la puerta de las montañas y la ladera hasta el paso; gira al este y luego al norte al campamento. Acampa y espera la caravana; también puedes denunciarlo a la guardia del Coliseo.", progreso="Ren viaja con el grupo, sin ocupar plaza de combate")
         return True
 
     def resolver_fugitivo(destino):
@@ -153,7 +153,7 @@ label dialogo_guardia_fugitivo:
                     "Confirmar la delación":
                         $ _ren_entregado = resolver_fugitivo("delatado")
                         if _ren_entregado:
-                            "Las soldadas rodean a Ren. Una le retira la peluca; la otra le ata las manos. No ofrece resistencia."
+                            "El guardia detiene a Ren, le retira la peluca y le ata las manos. No ofrece resistencia."
                             fugitivo_ren "Bastián te pidió una escolta. Supongo que el cartel pagaba más."
                             soldada_coliseo "Identificado. Aquí están las doscientas monedas. Nosotras lo llevaremos ante el magistrado."
                     "No; seguir con la escolta":

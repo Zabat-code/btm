@@ -1499,7 +1499,7 @@
         "nivel": 10,
         "mp": 6,
         "tipo": "apoyo",
-        "descripcion": "Kael acelera sus tres próximas acciones.",
+        "descripcion": "[player_name!q] acelera sus tres próximas acciones.",
         "repertorio": true,
         "efecto": "prisa",
         "solo_self": true

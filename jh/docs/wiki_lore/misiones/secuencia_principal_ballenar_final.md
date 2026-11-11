@@ -124,9 +124,9 @@ El grupo llega al Continente Olvidado y combate con Destigio en tres fases. Las 
 
 Al agotar su vida, Ysolda recupera conciencia y lanza Holy sobre sí misma. El lugar empieza a derrumbarse; el grupo escapa. Lucifer emerge entre escombros, vuelve a ser Ysolda y Destigio sale de su cuerpo como humo negro, pronuncia su discurso y queda destruido.
 
-Ysolda muere por la magia usada contra sí misma y por no soportar dos Dones con tanta energía. Consuela a Kael mientras llora, le pide ser valiente, le recuerda que es capaz de muchas cosas y agradece que la hayan salvado. La salvación aquí es liberarla de Destigio, no evitar su muerte.
+Ysolda muere por la magia usada contra sí misma y por no soportar dos Dones con tanta energía. Consuela a Kael mientras llora, le pide ser valiente, le recuerda que es capaz de muchas cosas y agradece que la hayan salvado. La salvación aquí es liberarla de Destigio. En la ruta principal no se evita su muerte; la única excepción es la ruta directa al Continente Olvidado sin desvíos.
 
-Este desenlace reemplaza los finales viejos con supervivencia de Ysolda según días. No inventar una ruta de rescate temprano que la salve. El núcleo, las almas atrapadas y el Miasma después de la destrucción todavía requieren una explicación de cierre; no alterar por eso su despedida.
+Este desenlace reemplaza los finales viejos con supervivencia de Ysolda según días. La única excepción es la ruta directa: obtener el avión y volar al Continente Olvidado sin pasar por otra ciudad ni salir de él; si se desvía o pasan quince días, muere. El núcleo, las almas atrapadas y el Miasma después de la destrucción todavía requieren una explicación de cierre; no alterar por eso su despedida.
 
 ## 19. Créditos y continuación
 
@@ -183,7 +183,7 @@ Primera fase: Destigio enfrenta al grupo con su cuerpo actual. Segunda fase: usa
 
 Por la presión del grupo, se lanza al Miasma con el contenedor que mantiene el cuerpo inconsciente de Ysolda y apresura el cambio. La tercera fase es la fusión Luz/Sombra, Lucifer. No era su plan precipitarla desde el principio: la batalla fuerza una operación que quería estudiar con cuidado.
 
-El contenedor debe estar establecido en la escena antes de la transición. Ataques y parámetros de las fases siguen pendientes. Se mantiene el desenlace autoral: Ysolda recupera conciencia, usa Holy sobre sí misma, ocurre el derrumbe, Destigio sale como humo y queda destruido, y ella muere después de despedirse de Kael.
+El contenedor debe estar establecido en la escena antes de la transición. Ataques y parámetros de las fases siguen pendientes. Se mantiene el desenlace autoral: Ysolda recupera conciencia, usa Holy sobre sí misma, ocurre el derrumbe, Destigio sale como humo y queda destruido, y ella muere después de despedirse de Kael en la ruta principal. La ruta directa es la única excepción.
 
 
 ## Destrucción definitiva: aclaración del autor
@@ -192,6 +192,6 @@ Destigio original era un dios de la destrucción: una entidad colectiva excepcio
 
 En la actualidad Destigio existe más como un fantasma que se apodera de cuerpos y los consume desde dentro. No dispone de la resistencia ni del cuerpo que tenía durante la gran batalla. Su cuerpo actual se rompe al aumentar poder y fuerza la fusión apresurada con Ysolda.
 
-Ysolda usa Holy sobre sí misma, es decir, sobre el cuerpo que comparte con Destigio. La magia lo hiere gravemente y conduce a su destrucción; también causa daño mortal a Ysolda. Ella conserva solo un breve tiempo para despedirse. Esta acción es su sacrificio consciente para terminar con él, no una resurrección fallida ni un final dependiente de los días. No queda otro núcleo superviviente por defecto: el autor explica esta destrucción como cierre definitivo.
+Ysolda usa Holy sobre sí misma, es decir, sobre el cuerpo que comparte con Destigio. La magia lo hiere gravemente y conduce a su destrucción; también causa daño mortal a Ysolda. Ella conserva solo un breve tiempo para despedirse. Esta acción es su sacrificio consciente para terminar con él, no una resurrección fallida. En la ruta directa, la fusión no ha avanzado lo suficiente y Ysolda sobrevive; es la única excepción. No queda otro núcleo superviviente por defecto: el autor explica esta destrucción como cierre definitivo.
 
 La causa del desenlace es la vulnerabilidad actual de Destigio y el ataque desde el huésped compartido, no que Ysolda supere por fuerza a los cinco portadores antiguos. Se mantiene la salida de Destigio como humo, su discurso y la despedida establecidos por el autor. El destino específico de las almas retenidas y del Miasma no queda definido por esta aclaración; no añadir otra batalla o misión obligatoria para cerrar el juego.

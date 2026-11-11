@@ -26,7 +26,8 @@ label qa_bardo_memoria:
         _qa_estado_ren_bardo = fugitivo_estado
         fugitivo_estado = "encargado"
         current_node = "entrada_coliseo"
-        assert {"showman_coliseo", "viajera_coliseo", "guardia_coliseo_izq", "guardia_coliseo_der"} <= set(npcs_visibles_nodo(current_node))
+        assert {"showman_coliseo", "viajera_coliseo", "guardia_coliseo_izq"} <= set(npcs_visibles_nodo(current_node))
+        assert "guardia_coliseo_der" not in npcs_visibles_nodo(current_node)
         fugitivo_estado = _qa_estado_ren_bardo
         assert not aceptar_ayuda_bardo()
         assert not nodo_destino_disponible("biblioteca", "monasterio_eruditos")

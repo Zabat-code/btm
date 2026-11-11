@@ -177,6 +177,9 @@ label trueques_lia:
     return
 
 label dialogo_estudiantes_ciudadela(npc):
+    if viajeros_gestiona(npc):
+        call estudiantes_viajeros_visita(npc)
+        return
     if npc == "perrin":
         perrin "Reconozco tu cara entre tanta gente. No sabes cuánto ayuda eso. Trajimos las libretas; lo demás estamos tratando de reconstruirlo."
         menu:

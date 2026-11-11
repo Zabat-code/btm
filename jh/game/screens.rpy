@@ -100,7 +100,7 @@ init python:
 
 screen quick_menu():
     zorder 200
-    if not main_menu and not renpy.get_screen("elegir_nombre"):
+    if not main_menu and not demo_ocultar_hud and not renpy.get_screen("elegir_nombre"):
         if combate_actual is not None and renpy.get_screen("battle_hud"):
             use controles_rapidos_combate_don
         else:
@@ -364,7 +364,7 @@ screen help():
         vbox:
             spacing 16
             text "CÓMO JUGAR" color "#d8c39a"
-            text "Escribe tu nombre y pulsa Continuar. Si lo dejas vacío, se usará Kael." size 19
+            text "Escribe tu nombre y pulsa Continuar. El nombre es obligatorio." size 19
             text "Haz clic en el diálogo, o pulsa Espacio o Enter, para avanzar. En las decisiones, pulsa la opción que quieras." size 19
             text "Usa los botones del mapa para viajar y hablar con los personajes. Revisa la mochila, el grupo y el diario para preparar tus aventuras." size 19
             text "En combate, elige una acción y su objetivo. Revisa la salud y los puntos de magia de tu grupo." size 19
@@ -458,13 +458,12 @@ screen elegir_nombre():
         vbox:
             spacing 20
             text "¿Cómo te llamas?" size 32
-            text "Escribe el nombre de tu personaje y pulsa Continuar." size 19
+            text "Elige el nombre de tu protagonista. Si lo dejas vacío, se usará Kael." size 19
             input:
                 value ScreenVariableInputValue("nombre")
                 length 24
                 exclude "{}[]\\"
                 xsize 580
-            text "Si lo dejas vacío, tu personaje se llamará Kael." size 17
             textbutton "Continuar" id "continuar_nombre" action Return(nombre.strip() or "Kael") xalign 0.5
     key "K_RETURN" action Return(nombre.strip() or "Kael")
     key "K_KP_ENTER" action Return(nombre.strip() or "Kael")

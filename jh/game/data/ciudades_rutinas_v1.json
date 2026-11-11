@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "cities": {
+    "CIU": {
+      "plaza": "ciudadela_plaza",
+      "bar": "taberna_marta",
+      "arena": "coliseo",
+      "work": "gremio",
+      "study": "biblioteca",
+      "care": "barrio_refugiados",
+      "break": "templo_refugio",
+      "inn": "taberna_marta",
+      "meal": "taberna_marta",
+      "walk": "muralla",
+      "theatre": null
+    },
+    "BAL": {
+      "plaza": "puerto_ballenar",
+      "bar": "taberna_ballenar",
+      "arena": null,
+      "work": null,
+      "study": "bal_posada",
+      "care": "bal_boticaria",
+      "break": "playa_ballenar",
+      "inn": "bal_posada",
+      "meal": "taberna_ballenar",
+      "walk": "muelle_ballenar",
+      "theatre": null
+    },
+    "ROV": {
+      "plaza": "caleta_rovena",
+      "bar": "rov_taberna",
+      "arena": null,
+      "work": null,
+      "study": "rov_posada",
+      "care": "rov_boticaria",
+      "break": "rov_embarcadero",
+      "inn": "rov_posada",
+      "meal": "rov_taberna",
+      "walk": "rov_camino",
+      "theatre": null
+    },
+    "WYN": {
+      "plaza": "bahia_wyndmere",
+      "bar": "wyn_taberna",
+      "arena": null,
+      "work": null,
+      "study": "wyn_posada",
+      "care": "wyn_boticaria",
+      "break": "wyn_rompeolas",
+      "inn": "wyn_posada",
+      "meal": "wyn_taberna",
+      "walk": "wyn_rompeolas",
+      "theatre": null
+    },
+    "LUM": {
+      "plaza": "lumenia",
+      "bar": "lum_taberna",
+      "arena": null,
+      "work": null,
+      "study": "lum_archivo",
+      "care": "lum_boticaria",
+      "break": "lum_jardin",
+      "inn": "lum_posada",
+      "meal": "lum_taberna",
+      "walk": "lum_camino",
+      "theatre": null
+    },
+    "SLV": {
+      "plaza": "slevferia",
+      "bar": null,
+      "arena": null,
+      "work": null,
+      "study": "slv_archivo",
+      "care": "slv_boticaria",
+      "break": "slv_canal",
+      "inn": "slv_posada",
+      "meal": "slv_mesa_comun",
+      "walk": "slv_camino",
+      "theatre": null
+    },
+    "EXT": {
+      "plaza": "extenia",
+      "bar": "ext_taberna",
+      "arena": null,
+      "work": null,
+      "study": "ext_posada",
+      "care": "ext_boticaria",
+      "break": "ext_muelle",
+      "inn": "ext_posada",
+      "meal": "ext_taberna",
+      "walk": "ext_camino",
+      "theatre": "nuevo_cont_principal_4"
+    },
+    "QAZ": {
+      "plaza": "qaz_plaza",
+      "bar": null,
+      "arena": null,
+      "work": null,
+      "study": "qaz_comedor",
+      "care": "qaz_memorial",
+      "break": "qaz_muelle",
+      "inn": "qaz_posada",
+      "meal": "qaz_comedor",
+      "walk": "qaz_camino",
+      "theatre": null
+    },
+    "ALD": {
+      "plaza": "plaza_aldenbrock",
+      "bar": null,
+      "arena": null,
+      "work": null,
+      "study": "escuela_aldenbrock",
+      "care": "escuela_aldenbrock",
+      "break": "plaza_aldenbrock",
+      "inn": "escuela_aldenbrock",
+      "meal": "escuela_aldenbrock",
+      "walk": "plaza_aldenbrock",
+      "theatre": null
+    }
+  }
+}

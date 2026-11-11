@@ -201,12 +201,13 @@ screen gameshark_hotkey():
     zorder 190
     key "K_F10" action Show("dev_herramientas")
     # Indicador pequeño para no confundir esta build con una release.
-    frame:
-        xalign 0.995
-        yalign 0.995
-        background Solid("#280d0dcc")
-        padding (7, 3)
-        text "Herramientas · F10" size 12 color "#ffb3a7"
+    if not demo_ocultar_hud:
+        frame:
+            xalign 0.995
+            yalign 0.995
+            background Solid("#280d0dcc")
+            padding (7, 3)
+            text "Herramientas · F10" size 12 color "#ffb3a7"
 
 screen gameshark_panel():
     modal True

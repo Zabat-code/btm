@@ -16,8 +16,8 @@ init python:
     RELATOS_ENCARGOS_GREMIO = {
         "goblins": {
             "contexto": "Los goblins eligen a quienes cargan bolsas y no pueden correr. Los vecinos ya están dando un rodeo para entrar a Ciudadela; lo que empieza como un robo termina dejando a alguien sin comida o medicinas.",
-            "condiciones": "Búscalos en el sendero de Karmilla. Son grupos de tres; necesito diez goblins derrotados desde que aceptas el trabajo. También cuentan los goblins de otros combates normales durante el encargo. Vuelve cuando completes los diez.",
-            "objetivo": "Derrota a 10 goblins; el sendero de Karmilla permite buscarlos. Después informa a Irene y cobra.",
+            "condiciones": "Búscalos en el sendero del Bosque. Son grupos de tres; necesito diez goblins derrotados desde que aceptas el trabajo. También cuentan los goblins de otros combates normales durante el encargo. Vuelve cuando completes los diez.",
+            "objetivo": "Derrota a 10 goblins; el sendero del Bosque permite buscarlos. Después informa a Irene y cobra.",
             "cierre": "Diez goblins fueron derrotados. Irene registró el trabajo y pagó el encargo.",
             "respuesta": "Bien. Que una familia pueda pasar con sus bolsas sin perderlas ya es un resultado. Si aparecen nuevos ataques, abriré otro aviso; este queda cerrado.",
         },
@@ -37,15 +37,15 @@ init python:
         },
         "manticora": {
             "contexto": "Los avisos del sendero hablan de una mantícora, no de otra manada de lobos. Una criatura así puede alcanzar a alguien que se aleje del grupo; mandar escoltas pequeñas una por una solo multiplicaría el peligro.",
-            "condiciones": "Busquen a la Mantícora Alfa desde el sendero de Karmilla. Es un contrato para un grupo preparado: lleven curas y acuerden cómo retirarse antes de entrar. Si no pueden sostener la pelea, el informe vale más que otro desaparecido.",
-            "objetivo": "Localiza y vence a la Mantícora Alfa en el sendero de Karmilla; informa a Irene para cobrar.",
+            "condiciones": "Busquen a la Mantícora Alfa desde el sendero del Bosque. Es un contrato para un grupo preparado: lleven curas y acuerden cómo retirarse antes de entrar. Si no pueden sostener la pelea, el informe vale más que otro desaparecido.",
+            "objetivo": "Localiza y vence a la Mantícora Alfa en el sendero del Bosque; informa a Irene para cobrar.",
             "cierre": "La Mantícora Alfa fue derrotada. Irene cerró el aviso de peligro y entregó la paga del contrato.",
             "respuesta": "Cerrar este aviso evita que otra escolta entre pensando que solo hay lobos. La recompensa incluye los aguijones acordados; no los manipulen con la mano descubierta.",
         },
         "ciclope": {
             "contexto": "El Cíclope Acorazado convierte el sendero en un cuello de botella: no hace falta que persiga a todos si nadie se atreve a pasar junto a él. Los viajeros esperan y la patrulla no tiene gente para enfrentarlo y vigilar las puertas a la vez.",
-            "condiciones": "Su armadura es la razón de la paga. No cuenten con derribarlo repitiendo el mismo golpe. Partan desde el sendero de Karmilla, observen sus defensas y vuelvan si les faltan recursos.",
-            "objetivo": "Vence al Cíclope Acorazado en el sendero de Karmilla y vuelve con Irene para cerrar el aviso.",
+            "condiciones": "Su armadura es la razón de la paga. No cuenten con derribarlo repitiendo el mismo golpe. Partan desde el sendero del Bosque, observen sus defensas y vuelvan si les faltan recursos.",
+            "objetivo": "Vence al Cíclope Acorazado en el sendero del Bosque y vuelve con Irene para cerrar el aviso.",
             "cierre": "El Cíclope Acorazado fue derrotado. Irene cerró el aviso que impedía atravesar el sendero y pagó al grupo.",
             "respuesta": "Ahora la patrulla puede concentrarse en vigilar el paso. No voy a dar el sendero entero por seguro, pero esa amenaza concreta ya está resuelta.",
         },

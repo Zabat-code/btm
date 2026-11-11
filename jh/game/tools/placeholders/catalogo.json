@@ -3469,6 +3469,7 @@
         "este": "ext_camino"
       },
       "npcs": [
+        "danques_extenia",
         "vec_ext_ruma",
         "vec_ext_sen"
       ],

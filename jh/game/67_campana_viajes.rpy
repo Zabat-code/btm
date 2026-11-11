@@ -208,6 +208,8 @@ label campana_contacto_quazelia:
     enlace_quazelia "El traductor no vuelve ciertas las palabras. Díganme qué pasó y qué pueden mostrar."
     p "Alguien secuestró a una sanadora. Estos diarios explican por qué necesita regresar al lugar de una antigua batalla. Vimos partir su dirigible antes de salir de Extenia."
     enlace_quazelia "Necesito comparar esos registros con el rumbo. Mientras tanto les daremos equipo de campo. Nadie debe salir a buscar a los suyos sin lo necesario."
+    ivo "La grúa está en el hangar. Si hay algo que mover, primero despejamos el paso."
+    lia_quazelia "Los sanadores que buscan no siempre llegan sanos. A veces llegan con la magia a medio deshacer."
     python:
         for _arma in ("corte","punzante","mazas","impacto","proyectil"):
             if _arma not in armas_poseidas: armas_poseidas.append(_arma)
@@ -294,7 +296,7 @@ label campana_leccion_vuelo:
     $ avanzar_bloque()
     $ campana_recuperar("prota")
     if len(quazelia_curso["dias"]) >= 7:
-        $ avion_estado.update(habilitado=True,kael_piloto=True,theron_piloto=campana_disponible("theron"))
+        $ avion_estado.update(habilitado=True,kael_piloto=True,theron_piloto=campana_disponible("theron"),dia_obtencion=dia,ruta_directa_ysolda=True,salio_del_continente=False)
         if campana_disponible("theron"):
             call theron_etapa4
         ree "Ya pueden usar el avión. Cada plaza autorizada tiene un lugar de llegada; el Continente Olvidado requiere preparar una expedición."
@@ -324,6 +326,7 @@ label campana_viaje_avion:
                 pass
             "Quedarse aquí":
                 return
+    $ campana_registrar_vuelo(_camp_destino_avion)
     $ audio_scene_start("flight_horizon")
     if campana_disponible("theron") and avion_estado.get("theron_piloto"):
         theron "Ruta comprobada. Si cambio algo, te aviso antes de hacerlo."

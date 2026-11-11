@@ -71,7 +71,6 @@ label integrar_extenia:
         call theron_etapa3
         call theron_etapa4
 
-    if not flags.get("bram_muerto", False):
-        call bram_final_extenia
+    call bram_final_extenia
 
     return

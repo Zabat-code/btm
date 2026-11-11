@@ -362,6 +362,7 @@ init python:
 
         if profile in ("destigio_ciudadela","destigio_final"):
             # Ataque fuerte anunciado: un turno para reaccionar.
+            _nombre_boss = "El Forastero" if profile == "destigio_ciudadela" else "Destigio"
             if getattr(actor,"cargando_ataque",False):
                 actor.cargando_ataque=False
                 if not pagar_magia_enemiga(actor):
@@ -369,21 +370,21 @@ init python:
                 total=0
                 for h in vivos:
                     d=max(1,int(actor.mag*1.20-h.mdef*.30)); h.recibir_dano(d, actor); total+=d
-                return "Destigio libera el ataque anunciado (%d daño total)."%total
+                return "%s libera el ataque anunciado (%d daño total)."%(_nombre_boss,total)
             if actor.ai_turn % 4 == 0 and actor.mp>=4 and "silencio" not in actor.estados:
                 actor.cargando_ataque=True
-                return "Destigio concentra energía. El próximo ataque será devastador."
+                return "%s concentra energía. El próximo ataque será devastador."%_nombre_boss
             if profile=="destigio_final" and actor.ai_turn % 5 == 0 and pagar_magia_enemiga(actor):
                 for h in vivos:
                     h.estados={e:v for e,v in h.estados.items() if not es_estado_positivo(e)}
-                return "Destigio disipa los efectos positivos del grupo."
+                return "%s disipa los efectos positivos del grupo."%_nombre_boss
             objetivo=renpy.random.choice(vivos)
             if not pagar_magia_enemiga(actor):
                 return ataque_enemigo_sin_magia(actor,vivos)
             estado=renpy.random.choice(["quemadura","frio","desorientado","pesado","maldicion"])
             aplicar_estado_obj(objetivo,estado,2)
             d=max(1,int(actor.mag*.80-objetivo.mdef*.22)); objetivo.recibir_dano(d, actor)
-            return "Destigio lanza magia cambiante: %d daño + %s."%(d,estado)
+            return "%s lanza magia cambiante: %d daño + %s."%(_nombre_boss,d,estado)
 
         job = getattr(actor, "job", "guerrero")
 

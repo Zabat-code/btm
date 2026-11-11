@@ -1,0 +1,290 @@
+--- antes/game/20_tutorial.rpy
++++ game/20_tutorial.rpy
+@@ -185,7 +185,7 @@
+         return
+     $ player_don = "sombra"
+     $ flags["tutorial_don_obtenido"] = True
+-    forastero "La Sombra no es maldad. Es la parte de la verdad que nadie quiere iluminar."
++    forastero "La Sombra no exige odio. Es un Don; lo demás son decisiones tuyas. No confundas lo que puedes hacer con lo que alguien te permite hacer."
+     $ completar_mision("don_sombra", "El forastero me transmitió el Don de Sombra.")
+     $ cancelar_otras_pruebas_don("don_sombra")
+     $ fijar_objetivo_principal("Prepararme para partir", "Ya elegí mi Don. Aldenbrock sigue siendo mi hogar, pero ahora tengo que terminar mis asuntos aquí y prepararme para el camino.", "Completa tus asuntos pendientes en Aldenbrock.", True)
+--- antes/game/21_aldenbrock_dialogos.rpy
++++ game/21_aldenbrock_dialogos.rpy
+@@ -768,11 +768,11 @@
+             call examen_pista_forastero
+         "¿Quién eres?" if not flags.get("talk_forastero_quien", False):
+             $ flags["talk_forastero_quien"] = True
+-            forastero "Un investigador. Estudio la vida y las decisiones que la gente toma para conservarla."
++            forastero "Un investigador. Esta aldea está resultando más interesante de lo previsto. Familias distintas, respuestas distintas… hay mucho que aprender."
+             p "¿Un científico?"
+-            forastero "Si necesitas una palabra, esa sirve."
++            forastero "Científico. Sí, esa palabra me gusta. Permite hacer preguntas sin que todos esperen una plegaria."
+         "Quiero aprender de ti" if player_don is None and not flags.get("sombra_prueba_aceptada", False):
+-            forastero "Tres preguntas. Después, un encargo. Puedo transmitirte un Don, pero quiero conocer a quien lo recibirá."
++            forastero "Tres preguntas y un encargo. Después comprobaremos tu reacción en combate. Puedo transmitirte un Don; me interesa saber qué harás con él."
+             menu:
+                 "Acepto":
+                     $ flags["sombra_prueba_aceptada"] = True
+@@ -783,9 +783,9 @@
+         "Continuar las preguntas" if player_don is None and flags.get("sombra_prueba_aceptada", False) and len(flags.get("sombra_respuestas", [])) < 3:
+             call preguntas_forastero
+         "Hablar del encargo" if player_don is None and len(flags.get("sombra_respuestas", [])) == 3 and not flags.get("sombra_robo_aceptado", False):
+-            forastero "La iglesia conserva un libro antiguo sobre el alma. Ysolda no me permitirá estudiarlo. Traémelo y te daré mi Don."
++            forastero "La iglesia conserva un libro antiguo sobre el alma. Ysolda no me permitirá estudiarlo. Traémelo y podremos terminar tu prueba."
+             forastero "Hazlo de noche. Durante el día Ysolda lo lleva siempre encima; por la noche lo guarda en un cajón de su escritorio."
+-            forastero "Intenta robarlo esta noche. Yo estaré por aquí."
++            forastero "Ella quiere protegerlo. Yo necesito lo que contiene. Puedes decidir que su permiso importa más; entonces no habrá encargo."
+             menu:
+                 "Acepto robar el libro":
+                     $ flags["sombra_robo_aceptado"] = True
+@@ -795,7 +795,7 @@
+         "Entregar el libro antiguo" if player_don is None and flags.get("sombra_libro_robado", False):
+             $ flags["sombra_libro_robado"] = False
+             $ flags["sombra_libro_entregado"] = True
+-            forastero "Vale. Te dije que con el libro bastaba, pero quiero ponerte a prueba. Vamos a luchar."
++            forastero "Excelente. Lo has conservado intacto. Ahora falta la prueba de combate: observaré cómo reaccionas cuando no puedes imponerte por fuerza."
+             call batalla_prueba_forastero
+         "Adiós":
+             return
+--- antes/game/47_asalto_escenas.rpy
++++ game/47_asalto_escenas.rpy
+@@ -163,16 +163,16 @@
+     call screen asalto_equipo(2)
+     $ asalto_elegir_equipo(_return)
+     if player_don == "luz":
+-        destigio "¿Serás tú la luz que estoy buscando?"
++        destigio "Esa Luz… Necesito comprobar si procede de ti."
+     elif player_don == "sombra":
+-        destigio "Mira nada más… el hijo del herrero. ¿Cómo te ha ido con el Don que te dejé? Vamos a ver cuánto dominas la Sombra."
++        destigio "El hijo del herrero. Qué grato volver a encontrarte. Veamos qué has aprendido del Don que te dejé."
+         "[player_name!q] reconoce la voz del forastero. Su Don responde con un dolor que no había sentido antes."
+         "La Sombra apenas dañará a Destigio. Por el vínculo, sus ataques te harán más daño. Puedes detenerlo eliminando a todos sus secuaces."
+     if "sable" in party_activa and asalto_capaz("sable"):
+-        destigio "Qué interesante. Un intento fallido, aún con fuerzas para pelear. Veamos cuánto resistes esta vez."
++        destigio "Sigues en pie. Te di por fallido demasiado pronto. Habrá que corregir esa anotación."
+         sable "¡Monstruo bastardo! Esta vez acabaré contigo."
+-        "Destigio se ríe."
+-        destigio "Inténtalo. Demuéstrame de qué eres capaz."
++        "Destigio observa los brazos de Sable y ladea la cabeza, atento a su postura."
++        destigio "Adelante. Quiero comprobar qué cambió desde la última vez."
+     destigio "Vengan."
+     "Los monstruos que atacaban las calles se reúnen delante de él."
+     hide destigio_asalto
+@@ -208,7 +208,7 @@
+     $ audio_magic({"elemento":"luz","tipo":"ofensiva"})
+     scene white
+     with Dissolve(.3)
+-    destigio "Así que eras tú la luz de aquel día. Es una pena que hayas fallado. Ahora eres mía."
++    destigio "Así que aquella emisión era tuya. Un cuerpo humano la ha soportado… Debo conservarte. No puedo perder esta oportunidad."
+     $ flags["demo_destigio_resuelto"] = True
+     $ flags["destigio_interes_ysolda"] = True
+     $ flags["ysolda_secuestrada"] = True
+--- antes/game/58_revision_aldea.rpy
++++ game/58_revision_aldea.rpy
+@@ -82,11 +82,11 @@
+     while len(flags.get("sombra_respuestas", [])) < 3:
+         $ _pregunta_sombra = len(flags.get("sombra_respuestas", []))
+         if _pregunta_sombra == 0:
+-            forastero "Un investigador intenta salvar a unos enfermos experimentando con personas sanas que no dieron su consentimiento. ¿Un fin valioso justifica esos medios?"
++            forastero "Un investigador se está muriendo. Puede intentar salvarse experimentando con personas sanas que no dieron su consentimiento. ¿Su propia vida justifica esos medios?"
+         elif _pregunta_sombra == 1:
+-            forastero "Puedes salvar a cinco personas sacrificando a una inocente. ¿Elegirías el mayor beneficio para el mayor número?"
+-        else:
+-            forastero "Una criatura consciente fue creada en un laboratorio. Su creador puede deshacerla para corregir un experimento. ¿Crearla le da derecho a disponer de su vida?"
++            forastero "Para seguir viviendo, una criatura necesita alimentarse de personas. ¿Su necesidad le da derecho a hacerlo?"
++        else:
++            forastero "Una criatura consciente fue creada en un laboratorio. Su creador decide deshacerla para corregir un experimento. ¿Haberla creado le da derecho a disponer de su vida?"
+         menu:
+             "A favor":
+                 $ _respuesta_sombra = "a_favor"
+@@ -96,31 +96,31 @@
+                 $ _respuesta_sombra = "indiferente"
+         if _pregunta_sombra == 0:
+             if _respuesta_sombra == "a_favor":
+-                forastero "Los enfermos están muy débiles. Nada asegura que sobrevivan al tratamiento. ¿Pondrías en peligro a alguien sano de tu familia por esa esperanza?"
+-                forastero "Aceptar un coste es sencillo mientras imaginas que lo pagará otro."
++                forastero "¿Mantendrías esa respuesta si una de esas personas sanas fuera alguien de tu familia?"
++                forastero "Bien. Me interesa dónde colocas el límite cuando el coste tiene un nombre."
+             elif _respuesta_sombra == "en_contra":
+-                forastero "Una mala respuesta para mi investigación. Si uno de los enfermos fuera alguien a quien amas, ¿mantendrías ese límite mientras lo ves morir?"
+-            else:
+-                forastero "Puedes mantenerte al margen hasta que te pidan ofrecer el brazo para el experimento. La indiferencia resulta cómoda desde fuera."
++                forastero "¿Y si fueras tú quien está muriendo? Puedes conservar el límite. Solo quiero saber si también lo conservarías entonces."
++            else:
++                forastero "No decides mientras el problema es ajeno. Anotaré eso; no es lo mismo que aceptar."
+         elif _pregunta_sombra == 1:
+             if _respuesta_sombra == "a_favor":
+-                forastero "Imagina que esa única persona es un amigo tuyo, o alguien de tu familia. Los cinco son desconocidos. ¿Seguirías aceptando el sacrificio?"
++                forastero "Ustedes crían animales para comer. Supongo que la criatura podría describirse de una forma parecida. ¿Cambiarías de respuesta si te eligiera a ti?"
+             elif _respuesta_sombra == "en_contra":
+-                forastero "No es la respuesta que esperaba. ¿Y si entre esos cinco estuviera tu familia, y el único sacrificado fuera un desconocido?"
+-            else:
+-                forastero "Aunque no elijas, habrá muertos. Si alguien cercano estuviera entre ellos, tu silencio también tendría un peso."
++                forastero "Entonces le exiges que se extinga. Comprendo tu preferencia por las personas. Me pregunto qué preferiría ella."
++            else:
++                forastero "La criatura seguirá teniendo hambre aunque no te interese. Veremos si tu respuesta cambia cuando se acerque."
+         else:
+             if _respuesta_sombra == "a_favor":
+-                forastero "¿Qué diferencia hay con un padre que asegura ser dueño de sus hijos porque les dio la vida? ¿El origen de una vida alcanza para convertirla en propiedad?"
++                forastero "Concedes autoridad al creador. ¿La conservaría si la criatura llegara a comprender más que él?"
+             elif _respuesta_sombra == "en_contra":
+-                forastero "Desapruebas al creador. Pero si esa criatura pusiera en peligro a tu familia, ¿seguirías negándole el derecho a deshacerla?"
+-            else:
+-                forastero "Si esa criatura fuera tú, ¿te daría igual que alguien decidiera cuándo dejas de existir?"
++                forastero "La criatura puede negarse a ser un ensayo fallido. En eso coincido. Su existencia le pertenece, aunque al creador le resulte inconveniente."
++            else:
++                forastero "Si esa criatura fueras tú, creo que tendrías una opinión bastante precisa."
+         $ flags["sombra_respuestas"] = list(flags.get("sombra_respuestas", [])) + [_respuesta_sombra]
+         $ flags["sombra_desaprobaciones"] = flags.get("sombra_desaprobaciones", 0) + int(_respuesta_sombra == "en_contra")
+         $ sincronizar_rutas_don()
+         $ actualizar_mision("don_sombra", objetivo="Habla con el forastero sobre su encargo." if len(flags["sombra_respuestas"]) == 3 else "Continúa las preguntas del forastero.", progreso=str(len(flags["sombra_respuestas"])) + "/4")
+-    forastero "Ya tengo tus tres respuestas. Me interesa lo que queda de ellas cuando la decisión te toca de cerca."
++    forastero "Qué bien. Tres respuestas, y ninguna sirve igual en todas las circunstancias. Me interesa observar qué conservas cuando te toca actuar."
+     return
+ 
+ label robar_libro_forastero:
+@@ -182,7 +182,7 @@
+             jump turno_prueba_forastero
+         if _accion_forastero == "huir":
+             call finalizar_interfaz_prueba
+-            forastero "Qué decepción. No vales la pena."
++            forastero "Prefieres retirarte. No obtendré la respuesta que buscaba; doy por terminada la prueba."
+             $ flags["forastero_partio"] = True
+             $ actualizar_mision("don_sombra", objetivo="El forastero se marchó. La oportunidad se perdió.")
+             $ diario_misiones_secundarias["don_sombra"]["estado"] = "cerrada"
+@@ -191,12 +191,12 @@
+             if _accion_forastero == "atacar":
+                 call finalizar_interfaz_prueba
+                 "Con apenas fuerzas para mantenerte de pie, vuelves a atacar."
+-                forastero "Interesante. Me agradas."
++                forastero "Interesante. Ya conocías la diferencia de fuerzas y has vuelto a intentarlo. Quiero ver hasta dónde puedes desarrollarte."
+                 $ flags["forastero_partio"] = True
+                 $ flags["sombra_prueba_superada"] = True
+                 $ sincronizar_rutas_don()
+                 call don_sombra
+-                forastero "Espero que cuando nos volvamos a ver seas mucho más fuerte."
++                forastero "Espero encontrarte mucho más fuerte. Sería una lástima no volver a observarte."
+                 "El Forastero recoge el libro y se marcha."
+                 return
+             if _accion_forastero == "pocion":
+@@ -219,11 +219,11 @@
+             $ b.mensaje = "Levantas la guardia. El Forastero observa tu postura."
+         $ renpy.pause(.45)
+         if _turno_forastero == 1:
+-            $ b.mensaje = "Forastero: Te falta un poco más de odio. Si no atacas con la intención de matarme, no me harás daño."
++            $ b.mensaje = "Forastero: No hay daño. Tu voluntad y tu fuerza todavía no producen el mismo resultado."
+         elif _turno_forastero == 2:
+-            $ b.mensaje = "Forastero: Supongo que sabes usar un arma, pero no sabes cómo herir a tu enemigo."
++            $ b.mensaje = "Forastero: Repites el movimiento. ¿Esperas un resultado distinto o estás comprobando el anterior?"
+         elif _turno_forastero == 3:
+-            $ b.mensaje = "Forastero: Creo que esperaba demasiado de ti."
++            $ b.mensaje = "Forastero: La diferencia de fuerzas no ha cambiado. Voy a comprobar qué haces cuando también pierdes la ventaja de mantenerte en pie."
+         else:
+             $ asegurar_recursos("prota")[0]["hp"] = 1
+             $ _heroe_prueba.hp = 1
+--- antes/game/66_campana_historia.rpy
++++ game/66_campana_historia.rpy
+@@ -427,21 +427,35 @@
+         return
+     scene bg_extenia
+     "La puerta del laboratorio está abierta. Destigio termina de escribir una línea y cierra el cuaderno con un dedo."
+-    destigio "Se tardaron menos de lo que esperaba. Morwena siempre confunde insistencia con método."
++    destigio "Se tardaron menos de lo previsto. Morwena solía entregarme resultados muy constantes. Tendré que revisar mis expectativas."
+     p "¿Dónde está Ysolda?"
+-    destigio "Viva. Un espécimen perfecto merece cuidado. No voy a arruinar una oportunidad única precipitando el cambio."
++    destigio "Viva. Su cuerpo tolera algo que destruye a los otros. Sería absurdo precipitar el cambio y perderla."
+     p "No es un espécimen."
+-    destigio "Por supuesto. Tiene un nombre. También lo tienen mis cuadernos."
++    destigio "Ysolda. Lo sé. Me pides que ese nombre pese más que la posibilidad de dejar de consumirme. Comprenderás que no lo haga."
+     "Se marcha por la puerta de la corte. Nadie del grupo consigue alcanzarlo antes de que la guardia la cierre."
+     "En un cajón hay diarios escritos con distintas manos. Las fechas continúan entre un cuerpo y el siguiente."
+-    "Una nota señala el origen de la gran batalla: el Continente Olvidado. Destigio necesita volver allí."
++    "Los primeros apuntes describen un cuerpo de minero: aprender sus costumbres, pasar inadvertido, alimentarse. Después aparecen mediciones de un envejecimiento demasiado rápido."
++    "Entre los registros del científico del reino hay listas de prisioneros. Una misma anotación los distribuye entre alimentación y ensayos, sin detenerse en sus nombres."
++    "Una página del Continente Olvidado tiene dos entradas tachadas: dos cuerpos perdidos al intentar controlar el Miasma. Debajo, la presión del lápiz ha rasgado el papel."
++    "La siguiente nota repite: 'No regresar sin resolver la incompatibilidad. Recuperar la potencia anterior. Eliminar los límites del huésped.'"
++    "Sobre la gran batalla solo figura hambre y destrucción. No hay un plan de conquista escrito detrás de aquel caos."
++    if flags.get("sombra_libro_entregado", False):
++        "El libro antiguo que entregaste al forastero está junto a esos registros, abierto por un capítulo sobre el alma."
++        p "Era para esto."
++    "En otro cajón encuentras un cuaderno con el nombre de Ysolda. Es su diario personal, separado de los registros de Destigio."
++    "Una entrada habla de una casa de acogida: 'Quiero que quien llegue encuentre una mesa con sitio. Como la que hubo para mí. Tal vez algún día tenga una familia tan grande que necesite dos.'"
++    "Entre esas páginas hay versos corregidos muchas veces: 'Hoy volví a practicar bajito. Una noche en el teatro. Solo una. Y que no me tiemble la voz.'"
++    "En el margen de una cuenta de gastos dejó una nota: 'Esto no cuenta como apostar. Casi.'"
++    p "Tenemos que sacarla de aquí. Todavía quiere hacer todas estas cosas."
++    $ flags["ysolda_diario_laboratorio_visto"] = True
++    "El grupo guarda el diario aparte. Las notas de Destigio señalan el origen de la gran batalla: el Continente Olvidado. Necesita volver allí."
+     $ flags["ysolda_viva"] = True
+     $ flags["ysolda_muerta"] = False
+     $ flags["ysolda_poseida"] = False
+     $ flags["destigio_registros"] = True
+     $ inventario["diarios_destigio"] = 1
+     $ campana_cerrar_escena("laboratorio_extenia",experiencia=2500)
+-    $ agregar_diario("Destigio confirmó que Ysolda vive y aún no realizó el cambio de cuerpo. Sus diarios señalan el Continente Olvidado como destino: debe volver al origen de la gran batalla.")
++    $ agregar_diario("Destigio confirmó que Ysolda vive y aún no realizó el cambio de cuerpo. Sus registros describen cuerpos que envejecen rápidamente y dos perdidos por el Miasma; busca recuperar su potencia sin límites de huésped en el Continente Olvidado. Encontramos también el diario personal de Ysolda: una casa de acogida, una gran familia y una noche cantando en el teatro.")
+     $ campana_fijar_etapa("rey_escape")
+     return
+ 
+--- antes/game/69_campana_final.rpy
++++ game/69_campana_final.rpy
+@@ -86,9 +86,9 @@
+     scene bg_continente_olvidado
+     "El contenedor está junto a una grieta de Miasma. Ysolda permanece inmóvil detrás del cristal."
+     p "Ysolda."
+-    destigio "No la despiertes. Todavía estoy estudiando algo que ninguno de ustedes habría sabido encontrar."
++    destigio "No abras el contenedor. Dos cuerpos se perdieron antes de que pudiera medir esta reacción. El de ella está resistiendo."
+     p "Se acabó. Aléjate del contenedor."
+-    destigio "Siempre ponen el final antes del resultado."
++    destigio "Quieren llevársela y dejarme esperando a que este cuerpo se agote. No aceptaré ese resultado."
+     if final_estado.get("fase",0) < 1:
+         $ _camp_destigio1 = campana_enemigo("Destigio",38,"campana_destigio",1.5,"sombra","destigio_final")
+         call iniciar_batalla([_camp_destigio1],"bg_combate_final")
+@@ -96,7 +96,7 @@
+             return
+         $ final_estado["fase"] = 1
+     "Destigio reúne más energía. La piel de sus manos se abre antes de que termine el gesto."
+-    destigio "Este cuerpo…"
++    destigio "La degradación se ha acelerado… No. Todavía no."
+     "Su siguiente paso deja una mancha oscura. El grupo lo ha obligado a usar más de lo que puede soportar."
+     if final_estado.get("fase",0) < 2:
+         $ _camp_destigio2 = campana_enemigo("Destigio · huésped quebrado",39,"campana_destigio",1.7,"sombra","destigio_final")
+@@ -140,7 +140,7 @@
+         "El aire de la grieta señala una abertura hacia el exterior. El grupo consigue atravesarla entre los escombros."
+     "Una silueta se levanta detrás. Sus alas se deshacen y Ysolda cae sobre las piedras."
+     "De su cuerpo sale un humo negro. La voz de Destigio se rompe mientras intenta reunirse."
+-    destigio "La guerra… todos esos cuerpos… ¿Para terminar aquí?"
++    destigio "No… Otro cuerpo. Tiene que haber otro…"
+     "El humo se dispersa antes de alcanzar otro huésped. La voz se apaga."
+     $ flags["destigio_muerto"] = True
+     $ flags["ysolda_poseida"] = False
+--- antes/AGENTS.md
++++ AGENTS.md
+@@ -1,3 +1,5 @@
++Actualización de Gerardo · 11 octubre 2026: aplicar a JH las muestras aceptadas de rituales, espíritus, diarios e invocaciones. Supera la restricción previa «solo wiki visual test» para este alcance. Entrega y límites de balance: [docs/rituales_20261011/ENTREGA.md](docs/rituales_20261011/ENTREGA.md). No reconstruir demos por esta integración.
++
+ # Instrucciones de JH
+ 
+ JH es el proyecto principal de Braviestale. Mantener sus decisiones y documentación accesibles dentro de este proyecto.
+@@ -289,3 +291,8 @@
+ Esta aclaración de Gerardo precisa y revisa la lectura anterior. Gran Guerra: caos SIN mente deliberativa, hambre/destrucción (Te Kā como referencia de presencia, sin importar origen/redención). Posesión del minero: entidad fría que aprende a mezclarse y adaptarse al mundo; mata por necesidad, sin seleccionar criminales ni dejar rastros como objetivo de su fachada. Al conocer/controlar cuerpos descubre deterioro rápido; mediante ciencia concibe recuperar su poder anterior y ser una criatura SIN límites. No quiere culto ni alabanzas; el poder sí pertenece al objetivo revisado de superar fragilidad/dependencia, no reducirlo solo a supervivencia inmediata. Científico del reino: acceso a prisioneros para experimentar/comer. Intento de controlar Miasma en el Continente Olvidado/Perdido cuesta dos cuerpos disponibles; se preocupa y se sobreenfoca en investigar una solución. No inferir posesión simultánea ni transferencia completa de recuerdos.
+ 
+ Humanos: los considera criaturas simples/inferiores y compara alimentarse con un granjero matando animales. Ciencia/cultura le dan elegancia aprendida. Se habitúa a Morwena/Karmilla como mascotas y experimentos con buenos resultados; por eso ven su cara afable. En la aldea está genuinamente de buen humor por sujetos/genéticas nuevas y variables prometedoras. No escribirlo siempre monocorde, cruel por diversión o amable por compasión humana. Parasyte, la fachada de Dexter sin Código de Harry y Adam de NieR:Automata Ver1.1a (aprendizaje/refinamiento, no deseo de morir) son ahora referencias prioritarias. Registrar sin reescribir aún los diálogos: `docs/destigio_referencias_20261011/EVOLUCION_AUTOR.txt`. Lectura inicial y catálogo permanecen como archivo comparativo; ejemplos PROPUESTOS por fases, no canon implementado. Desenlace de Ysolda/Destigio existente conservado en esta aclaración.
++
++
++## Destigio aplicado al juego · 11 octubre 2026
++
++Gerardo autoriza ahora aplicar lo trabajado a JH, ajustar la prueba de Sombra y mencionar el diario de Ysolda en su laboratorio. Supera la restricción anterior de investigación sin guion para este alcance. Activos: forastero curioso y afable por nuevas variables, tres dilemas sobre propia supervivencia/alimentación/autonomía, combate sin exigencia de odio; científico clínico en asalto y laboratorio, registros de deterioro y dos cuerpos perdidos por el Miasma, miedo al perder huésped en el final. Objetivo recuperado: potencia anterior y existencia sin límites. Conservados condiciones, respuesta/tinte, Don, robo, cinco turnos y consecuencias, combate y desenlace definitivo. Diario PERSONAL de Ysolda separado del libro antiguo sobre el alma; sus sueños se leen en Extenia, el libro robado solo aparece si se entregó. Guardadas posteriores no repiten el laboratorio. Solo JH; demos y juego abierto conservados. Entrega: [docs/destigio_aplicado_20261011/ENTREGA.txt](docs/destigio_aplicado_20261011/ENTREGA.txt).
+--- antes/docs/wiki_lore/personajes/DESTIGIO__Destigio.md
++++ docs/wiki_lore/personajes/DESTIGIO__Destigio.md
+@@ -78,3 +78,10 @@
+ Se acostumbra a Morwena y Karmilla como mascotas y experimentos de buenos resultados: con ellas muestra una cara más afable. En la aldea está de buen humor por sujetos con genéticas nuevas y variables prometedoras. La afabilidad puede ser sincera sin implicar que reconozca a los humanos como iguales. La cronología fina de las visitas y la adquisición exacta de conocimientos al poseer cuerpos no se deducen automáticamente.
+ 
+ Fuente y distinción entre hechos del autor, referencias y propuestas de voz: [EVOLUCION_AUTOR.txt](../../destigio_referencias_20261011/EVOLUCION_AUTOR.txt). No se modifican scripts ni el desenlace existente en esta revisión.
++
++
++## Aplicación jugable autorizada · 11 octubre 2026
++
++La evolución anterior está aplicada a los diálogos activos de Aldenbrock, prueba de Sombra, asalto de Ciudadela, laboratorio de Extenia y final. La prueba observa decisiones de supervivencia sin exigir odio; su trato afable procede del interés por resultados. Los registros del laboratorio muestran envejecimiento acelerado y dos cuerpos perdidos intentando controlar Miasma. Se busca recuperar la potencia anterior y superar límites de huésped, conservando el cierre definitivo.
++
++En Extenia se encuentra también el diario personal de Ysolda, con sus deseos de casa de acogida, gran familia y cantar una noche en el teatro, y una broma sobre apuestas. Es distinto del libro antiguo sobre el alma: este solo aparece si Kael se lo entregó al forastero. Nuevas entradas redactadas para esta aplicación, sin convertirlas en cura, recompensa o arco adicional. [Entrega y alcance](../../destigio_aplicado_20261011/ENTREGA.txt).

@@ -102,6 +102,8 @@ label dialogo_bram:
             $ sincronizar_prueba_bram()
             bram "Puños, espada, lanza y hacha. Un enemigo derrotado por ti con cada una, en combates que ganes. Revisa qué te falta en el diario; la magia y los golpes de tus compañeros no cuentan para esta prueba."
             return
+        "[forja_titulo_ayuda()]" if forja_bram_ofertas():
+            call forja_bram_ayuda
         "Luego hablamos":
             bram "Aquí voy a estar."
             return
@@ -511,7 +513,7 @@ label dialogo_ysolda:
             return
         "Mostrarle la cinta azul de ofrenda" if inventario.get("cinta_azul_iglesia", 0) > 0 and not flags.get("ysolda_cinta_elric", False):
             $ flags["ysolda_cinta_elric"] = True
-            $ inventario["cinta_azul_iglesia"] = max(0, inventario.get("cinta_azul_iglesia", 0) - 1)
+            $ devolver_objeto_tutorial("cinta_azul_iglesia")
             p "Encontré esta cinta. ¿Es de la iglesia?"
             ysolda "Sí. Elric las ata a los cestos cuando sube por flores. Dice que así no mezcla las ofrendas con las hierbas del camino."
             "Ysolda sonríe con una paciencia que parece muy practicada."

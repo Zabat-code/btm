@@ -10,7 +10,7 @@ init 250 python:
         store.tonico_nessa_ents = 0
         iniciar_mision("tonicos_nessa", "La esencia del bosque",
             "Nessa quiere refinar tónicos que recuperen PM. Necesita estudiar la esencia de veinte ents derrotados después de aceptar el encargo.",
-            "Derrota 20 ents. Puedes buscarlos en el sendero de Karmilla o el sendero de las rocas; después lleva las esencias a Nessa.", "0/20 ents")
+            "Derrota 20 ents. Puedes buscarlos en el sendero del Bosque o el sendero de las rocas; después lleva las esencias a Nessa.", "0/20 ents")
         return True
 
     def registrar_ents_tonico_nessa(b):
@@ -45,7 +45,7 @@ label encargo_tonicos_nessa:
     if tonico_nessa_estado == "sin_aceptar":
         old_nessa "Estoy tratando de refinar un tónico para recuperar puntos de magia. La esencia de los ents podría ser lo que falta, pero todavía no logro estabilizarla."
         old_nessa "Son esas criaturas del bosque que parecen árboles vivos. Necesito la esencia de veinte. Si los derrotas, recoge una muestra de cada uno; la guardaremos aparte de tus materiales."
-        old_nessa "Búscalos por el sendero de Karmilla o el sendero de las rocas. Suelen moverse de a tres y usan magia de Tierra. Lleva compañía."
+        old_nessa "Búscalos por el sendero del Bosque o el sendero de las rocas. Suelen moverse de a tres y usan magia de Tierra. Lleva compañía."
         menu:
             "Aceptar: derrotar 20 ents y recoger sus esencias":
                 $ aceptar_tonicos_nessa()

@@ -1,0 +1,120 @@
+--- antes/68_campana_arcos.rpy
++++ game/68_campana_arcos.rpy
+@@ -157,7 +157,10 @@
+             "Cómo va la preparación":
+                 mira "Podemos hablar mientras termino esto. Si ves que cuento los frascos, espera un momento antes de hacerme reír."
+     elif npc == "dorian":
+-        dorian "¿Otra ruta? Bien. Esta vez leí el mapa. La mitad, por lo menos."
++        if flags.get("dorian_formacion_regreso"):
++            call arcos_dorian_ruta
++        else:
++            dorian "¿Otra ruta? Bien. Esta vez leí el mapa. La mitad, por lo menos."
+     elif npc == "wren":
+         wren "Revisé las vendas. Revisa tú que podamos volver antes de necesitar más."
+     elif npc == "elyra":
+--- antes/69_arcos_voces_autor.rpy
++++ game/69_arcos_voces_autor.rpy
+@@ -44,7 +44,7 @@
+         store.continuidad_personajes["dorian"] = {"estado":"formacion_ciudadela", "causa":"Reconocimiento por la defensa", "lugar":"puertas_ciudadela"}
+         store.party_activa[:] = [p for p in store.party_activa if p != "dorian"]
+         store.party_reserva[:] = [p for p in store.party_reserva if p != "dorian"]
+-        iniciar_mision("dorian_formacion", "Un puesto entre los suyos", "El oficial mayor reconoció la defensa de Dorian. Él decidió probar la formación para dirigir una división y se quedó en Ciudadela.", "Visita a Dorian en las puertas de Ciudadela otro día. Su formación lo mantiene fuera del grupo.")
++        iniciar_mision("dorian_formacion", "Un puesto entre los suyos", "El oficial mayor reconoció la defensa de Dorian. Él decidió probar la formación para dirigir una división y se quedó en Ciudadela.", "Visita a Dorian en las puertas de Ciudadela otro día. Probará la formación durante cuatro días; mientras tanto estará fuera del grupo.")
+         return True
+ 
+     def arcos_dorian_regresar():
+@@ -52,8 +52,11 @@
+             return False
+         if store.continuidad_personajes.get("dorian", {}).get("estado") != "formacion_ciudadela":
+             return False
++        if store.dia - store.flags.get("dorian_formacion_inicio", store.dia) < 4:
++            return False
+         store.flags["dorian_en_formacion"] = False
+         store.flags["dorian_formacion_regreso"] = True
++        store.flags["dorian_formacion_aprendizaje"] = True
+         campana_estado_personaje("dorian", "disponible", "Eligió regresar al grupo", store.current_node)
+         if "dorian" not in store.party_reserva and "dorian" not in store.party_activa:
+             store.party_reserva.append("dorian")
+@@ -256,18 +259,30 @@
+         return
+     if dia <= flags.get("dorian_formacion_inicio", dia):
+         dorian "Acabo de llegar. Todavía estoy buscando dónde dejaron mi cama."
+-    elif not flags.get("dorian_formacion_contacto"):
+-        dorian "Hoy me hicieron explicar una retirada. Yo quería empezar por las cargas gloriosas."
+-        dorian "Me gusta aprender esto. Pero al terminar fui a contarle a Mira una tontería y me acordé de que no estaba."
+-        dorian "Antes pensaba en el uniforme. Nunca había imaginado la cena después."
++    elif not flags.get("dorian_formacion_contacto") and dia - flags.get("dorian_formacion_inicio", dia) < 4:
++        "Dorian extiende un mapa lleno de anotaciones. Ha corregido una ruta y marcado dónde podría descansar una patrulla."
++        dorian "Hoy me hicieron explicar una retirada. Encontré una salida que no habían visto dos compañeros. Después tuve que explicar cómo llegarían los heridos."
++        dorian "Me quedé después de la clase para corregirla. Cuando encajó todo, quise empezar otro ejercicio."
++        oficial_mayor_arcos "La primera ruta era buena. La segunda llevaba a todos. Si sigues trabajando así, puedes avanzar en esta formación."
++        "Dorian espera a que el oficial se aleje antes de sonreír abiertamente."
++        dorian "¿Oíste? Y todavía nos faltan maniobras y relevos. Quiero probarlos."
++        dorian "Al terminar fui a contarle a Mira una tontería y me acordé de que no estaba. Antes pensaba en el uniforme. Nunca había imaginado la cena después."
+         $ flags["dorian_formacion_contacto"] = dia
+-        $ actualizar_mision("dorian_formacion", objetivo="Vuelve a hablar con Dorian otro día; está pensando qué desea compartir con los suyos.")
+-    elif dia <= flags["dorian_formacion_contacto"]:
++        $ actualizar_mision("dorian_formacion", objetivo="Vuelve a hablar con Dorian otro día, cuando haya probado cuatro días de formación. Le gusta aprender y está pensando cómo seguir su camino.")
++    elif dia <= flags.get("dorian_formacion_contacto", 0) and dia - flags.get("dorian_formacion_inicio", dia) < 4:
+         dorian "Quédate un rato. Hoy no quiero decidirlo mientras todavía estoy pensando."
++    elif dia - flags.get("dorian_formacion_inicio", dia) < 4:
++        dorian "Todavía quiero probar las maniobras y terminar estos ejercicios. Cuando termine estos cuatro días hablamos."
++        dorian "Puedes quedarte a comer. Hoy sí tengo algo que contar antes de preguntar por ustedes."
+     else:
+-        dorian "Le dije al oficial que quiero regresar con ustedes."
++        "Dorian dobla un informe de prácticas. El oficial lo alcanza antes de que guarde sus cosas."
++        oficial_mayor_arcos "Puedes continuar aquí. Has mejorado y quiero verte trabajar con la siguiente promoción."
++        dorian "Gracias. Me costó decidirlo. Quiero regresar con mis compañeros."
++        "El oficial le devuelve el informe con las correcciones y le señala qué ejercicios puede seguir practicando fuera."
++        dorian "Me salió bien. Podría quedarme. Pensar en marcharme me da pena, y también un poco de miedo a arrepentirme."
+         p "¿Ya no quieres ser caballero?"
+-        dorian "Claro que quiero. Pero imaginé que conseguía el rango y ustedes se enteraban por una carta. Me quitó las ganas de presumir."
++        dorian "Claro que quiero. Aquí me gustó hacer las cosas bien incluso cuando nadie aplaudía. Quiero seguir aprendiendo."
++        dorian "También imaginé que conseguía el rango y ustedes se enteraban por una carta. Me faltaban las personas con las que quería celebrarlo."
+         if campana_vivo("mira"):
+             dorian "Quiero tener a Mira cerca. Y a ti. Que vean lo que hago, que me digan cuando meto la pata."
+         else:
+@@ -278,3 +293,19 @@
+         $ arcos_dorian_regresar()
+         "Dorian vuelve a estar disponible en el grupo."
+     return
++
++label arcos_dorian_ruta:
++    if not flags.get("dorian_formacion_regreso") or not campana_disponible("dorian"):
++        return
++    "Dorian abre el mapa antes de recoger su equipo. Marca una salida y un punto donde detenerse."
++    dorian "Podemos llegar por aquí. Si alguien se queda atrás, volvemos a este cruce."
++    p "¿También leíste la otra mitad del mapa?"
++    dorian "Entera. Hasta la letra pequeña. Me molestó descubrir cuántas veces estaba caminando encima de ella."
++    if campana_disponible("mira") and not caidos.get("mira", 0):
++        dorian "Mira, ¿cada cuánto te vendría bien una parada para revisar las vendas?"
++        mira "Antes de que alguien tenga que pedírmela. Ese cruce sirve."
++        dorian "Lo marco. Y después del repaso me debes una crítica del entrenamiento; las del oficial ya me las sé."
++    else:
++        dorian "Voy a revisar las correas antes de salir. En las prácticas aprendí cuánto tiempo se pierde cuando se rompe una en medio del camino."
++    dorian "Todavía quiero ser caballero. Para la próxima práctica te toca llevar el mapa y yo te hago las preguntas."
++    return
+--- antes/71_epilogos.rpy
++++ game/71_epilogos.rpy
+@@ -8,6 +8,10 @@
+     if "dorian" not in party_reserva and "dorian" not in party_activa:
+         return
+     if arc_stage.get("dorian", 0) >= 4:
++        if flags.get("dorian_formacion_regreso"):
++            scene bg_plaza_aldenbrock
++            "Dorian conserva los ejercicios del oficial. Entrena con los suyos y aprende a preparar relevos antes de pedir a otros que resistan."
++            $ agregar_diario("Epílogo: Dorian conserva la disciplina aprendida en Ciudadela y sigue preparándose para ser caballero junto a los suyos.")
+         if flags.get("dorian_con_sable_epilogo", False):
+             scene bg_taberna
+             "Dorian y Sable comparten una bebida y discuten sobre entrenamiento. No necesitan convertirse en pareja para entenderse."
+--- antes/AGENTS.md
++++ AGENTS.md
+@@ -261,3 +261,8 @@
+ Dorian recibe reconocimiento por la barricada, corrige al oficial que lo confundía con líder, prueba formación para mando de división y deja temporalmente el equipo en Ciudadela. Dos visitas posteriores en días distintos permiten que decida regresar: su sueño sigue, quiere compartirlo con Kael y Mira. No sustituir arco familiar/Héctor ni resucitar caídos para esta subtrama. Mira gana deseos de ocio, baile y salir con su madre, cercanía voluntaria y humor; afecto no obliga a romance.
+ 
+ Ysolda fue acogida por la dueña del orfanato; desea gran familia/casa de acogida y cantar en un teatro una noche. Le gusta apostar por un amigo que inventaba juegos; lo adoptaron y nunca volvieron a verse. El autor establece que hoy es dueño de la casa de apuestas de Ballenar: al oír Aldenbrock pregunta por Ysolda desaparecida y recuerda cómo era antes del sacerdocio. No inventar nombre del amigo ni muerte suya. Recuerdos competitivos, bromistas, atentos y tímidos al cantar; variantes para noticia de la muerte final de Ysolda. Casa visitable por acción desde mercado con fondo existente, sin reconstruir mapa ni demos. Guion `69_arcos_voces_autor.rpy`; decisiones y alcance: [docs/arcos_autor_20261011/RESOLUCIONES.txt](docs/arcos_autor_20261011/RESOLUCIONES.txt).
++
++
++## Continuidad de Dorian · ajuste del autor, 11 octubre 2026
++
++Gerardo pide reforzar el gusto y aptitud de Dorian para la formación, una posibilidad real de continuar y aprendizaje visible al regresar. Corrige la duración a CUATRO días del juego, no una semana: puede volver al visitar las puertas desde el cuarto día, incluso sin una visita anterior; mientras tanto continúa fuera del equipo. El oficial reconoce su ejercicio de retirada y le ofrece seguir. Dorian valora lo vivido, duda al marcharse y conserva su ambición; luego prepara rutas, puntos de reunión y descansos con los suyos. Conversación postdemo y epílogo reconocen la formación; arco familiar y guardadas con regreso ya completado se conservan. Mira se revisa sin nuevas modificaciones en esta petición. Registro: [docs/dorian_continuidad_20261011/ENTREGA.txt](docs/dorian_continuidad_20261011/ENTREGA.txt).

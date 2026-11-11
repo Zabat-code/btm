@@ -84,8 +84,8 @@ init python:
 
     def descripcion_combo(combo):
         if combo["id"] == "kael_elyra_objetos":
-            return "Kael: 0 PM · Elyra: 6 PM curas / 8 PM runas · un objeto, dos usos"
-        nombres = {"prota":store.player_name or "Kael"}
+            return "[player_name!q]: 0 PM · Elyra: 6 PM curas / 8 PM runas · un objeto, dos usos"
+        nombres = {"prota":store.player_name or "Protagonista"}
         costos = combo.get("costos", {})
         if costos:
             return " · ".join("%s: %d PM" % (nombres.get(pid, pid.capitalize()), costos[pid])
@@ -175,11 +175,13 @@ init python:
         dur=1+tier
         if cid=="dorian_mira":
             for h in heroes_vivos():
-                h.curar(max(5,int(h.hp_max*(.04+.03*tier)))); aplicar_estado_obj(h,"escudo",dur)
+                if getattr(h, "vivo", False) and getattr(h, "hp", 0) > 0:
+                    h.curar(max(5,int(h.hp_max*(.04+.03*tier)))); aplicar_estado_obj(h,"escudo",dur)
             return "Guardia de Marea: cura ligera + protección."
         if cid=="mira_wren":
             for h in heroes_vivos():
-                h.curar(max(8,int(h.hp_max*(.08+.04*tier)))); curar_estados_obj(h,"purificacion")
+                if getattr(h, "vivo", False) and getattr(h, "hp", 0) > 0:
+                    h.curar(max(8,int(h.hp_max*(.08+.04*tier)))); curar_estados_obj(h,"purificacion")
             return "Manos Sanadoras: cura y limpia estados."
         if cid=="dorian_theron":
             for h in heroes_vivos(): aplicar_estado_obj(h,"fuerza",dur)

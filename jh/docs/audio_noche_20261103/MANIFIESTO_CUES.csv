@@ -1,0 +1,13 @@
+cue,source,kind,status,verification,owner_note
+main_theme,game/audio/music/main_theme.ogg,music,existing-active,file exists; no new render,existing selector in game/00_audio.rpy
+battle_boss,game/audio/music/battle_boss.ogg,music,existing-active,file exists; no new render,do not replace another window's work
+battle_folk,game/audio/music/battle_folk.ogg,music,existing-active,file exists; no new render,existing battle alias
+ballenar_port-v3,game/audio/ampliacion_20261011/music/v3/ballenar_port-v3.ogg,music,variant-unapproved,file exists; no in-game approval,master/v3 artifact from earlier audio work
+battle_dragon-v3,game/audio/ampliacion_20261011/music/v3/battle_dragon-v3.ogg,music,variant-unapproved,file exists; no in-game approval,master/v3 artifact from earlier audio work
+battle_miasma-v3,game/audio/ampliacion_20261011/music/v3/battle_miasma-v3.ogg,music,variant-unapproved,file exists; no in-game approval,master/v3 artifact from earlier audio work
+shadow_cast,game/audio/sfx/magic/shadow_cast.wav,sfx-pilot,existing-route,file exists; routing verified in audio_magic,read-only pilot for shadow action
+fire_cast,game/audio/sfx/magic/fire_cast.wav,sfx-existing,file exists; routing verified in audio_magic,element mapping already present
+water_cast,game/audio/sfx/magic/water_cast.wav,sfx-existing,file exists; routing verified in audio_magic,element mapping already present
+earth_cast,game/audio/sfx/magic/earth_cast.wav,sfx-existing,file exists; routing verified in audio_magic,element mapping already present
+air_cast,game/audio/sfx/magic/air_cast.wav,sfx-existing,file exists; routing verified in audio_magic,element mapping already present
+light_heal,game/audio/sfx/magic/light_heal.wav,sfx-existing,file exists; cure route verified in audio_magic,do not treat route check as listening approval

@@ -28,6 +28,8 @@ Sincero, torpe, perseverante, algo romántico.
 Se corrige a sí mismo; intenta sonar digno y termina humano.
 
 ## Relaciones clave
+
+> **Propuesta autoral posterior, no implementación:** [cierre opcional de Ysolda y Elric con una gran familia/casa de acogida](../propuestas_20261031/13_epilogo_ysolda_elric.md), condicionado a supervivencia de ella y recuperación de él estando vivo. No revivir muertos ni convertir esta variante en desenlace universal.
 Ysolda: admiración/enamoramiento. Kael: confidente accidental.
 
 ## Arco / función a largo plazo

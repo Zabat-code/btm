@@ -16,6 +16,8 @@ label elyra_etapa2:
     scene bg_lumenia
     show elyra neutral at sprite_dialogo
     "Elyra abre la casa que heredó de su padre humano. Algunas habitaciones siguen casi iguales después de décadas."
+    thomas "Mira, hija… yo no te prometí llegar a verte crecer. Te prometí llegar a verte nacer."
+    thomas "Y no llegué. Pero tú naciste. Eso es lo único que me juraste."
     elyra "Podemos dormir aquí. El techo es mío; la comida no aparece por magia, así que compramos provisiones."
     "Los viejos muebles hacen que doscientos años parezcan mucho menos."
     $ flags["elyra_casa_visitada"] = True

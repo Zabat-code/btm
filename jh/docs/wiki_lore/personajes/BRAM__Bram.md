@@ -33,7 +33,7 @@ Frases concretas. El subtexto aparece en manos, martillo, pausas, cosas que deci
 Kael: hijo. Diara: esposa fallecida. Thrain: no se conocían; Thrain reconoce su oficio y le ofrece trabajo.
 
 ## Arco / función a largo plazo
-Padre que evita el pasado → recuerdos de Diara → verdad de Extenia → posibilidad de recuperar un lugar propio como herrero.
+Padre que evita el pasado → recuerdos de Diara → verdad de Extenia → posibilidad de recuperar un lugar propio como herrero. **Muerte:** no muere en el canon actual.
 
 ## Rutina / presencia en mundo
 Ciudadela: Refugiados hasta oferta de Thrain; luego herrería día/tarde y refugio de noche.

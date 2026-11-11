@@ -38,6 +38,10 @@ init 600 python:
                 store.puesta_dialogo.clear()
                 store.prioridades_dialogo.clear()
                 store.interlocutor_nodo_actual = None
+                if "resetear_boca_npc" in globals():
+                    resetear_boca_npc()
+                if "resetear_mira_piloto" in globals():
+                    resetear_mira_piloto()
     config.scene_callbacks.append(limpiar_reparto)
 
     def imagen_interlocutor(pid):
@@ -47,15 +51,17 @@ init 600 python:
             attrs = renpy.get_attributes("prota") or ("neutral",)
             nombre = "prota " + " ".join(attrs)
             return nombre if renpy.has_image(nombre) else "prota neutral"
-        if pid == "destigio" and renpy.showing("destigio_asalto"):
+        if pid in ("destigio", "forastero") and renpy.showing("destigio_asalto"):
             return "destigio_asalto"
         if pid == "karmilla":
             return "karmilla_alterada" if renpy.showing("karmilla_alterada") else "karmilla_civil"
-        if renpy.has_image(pid + " neutral"):
+        # `has_image` sin exact=True acepta prefijos: un sprite simple puede
+        # fingir que soporta el atributo neutral y fallar al mostrarse.
+        if renpy.has_image(pid + " neutral", exact=True):
             attrs = renpy.get_attributes(pid) or ("neutral",)
             nombre = pid + " " + " ".join(attrs)
-            return nombre if renpy.has_image(nombre) else pid + " neutral"
-        if renpy.has_image(pid + "1"):
+            return nombre if renpy.has_image(nombre, exact=True) else pid + " neutral"
+        if renpy.has_image(pid + "1", exact=True):
             return pid + "1"
         return None
 
@@ -106,8 +112,10 @@ init 600 python:
     def transformar_interlocutor(pid, x):
         recorte, escala, ancho = perfil_interlocutor(pid)
         nuevo = pid not in store.posiciones_conversacion
+        # Kael entra desde la derecha; los interlocutores desde la izquierda.
+        # Una reubicación conserva la última posición y no reinicia la entrada.
         inicio = store.posiciones_conversacion.get(pid,
-            -ancho if x < config.screen_width / 2.0 else config.screen_width + ancho)
+            config.screen_width + ancho if pid == "p" else -ancho)
         store.posiciones_conversacion[pid] = x
         hacia = "izquierda" if x >= config.screen_width / 2.0 else "derecha"
         giro = giro_sprite("prota" if pid == "p" else pid, hacia)
@@ -115,7 +123,7 @@ init 600 python:
         # proporción de pantalla. absolute conserva estas coordenadas en píxeles.
         return sprite_conversacion(absolute(x), absolute(inicio), escala, giro,
             alto=absolute(140 if pid == "milo_orfanato" else 10),
-            recorte=recorte, duracion=.48 if nuevo else .16)
+            recorte=recorte, duracion=.5 if nuevo else .16)
 
     def preparar_prioridad_dialogos(lineas=None):
         if store.prioridades_dialogo:
@@ -136,7 +144,12 @@ init 600 python:
         for tag in ("npc_sprite", "npc_ciudad", "prota_ciudad", "prota1", "prota_sprite"):
             renpy.hide(tag)
         for indice, participante in enumerate(orden):
-            renpy.show(store.imagenes_conversacion[participante],
+            imagen = store.imagenes_conversacion[participante]
+            if "imagen_boca_npc" in globals():
+                imagen = imagen_boca_npc(participante, imagen)
+            elif "imagen_mira_piloto" in globals():
+                imagen = imagen_mira_piloto(participante, imagen)
+            renpy.show(imagen,
                 tag=etiqueta_interlocutor(participante),
                 at_list=[transformar_interlocutor(participante, posiciones[participante])],
                 zorder=20 if participante == hablante else 8 + indice)
@@ -153,8 +166,24 @@ init 600 python:
                 store.reparto_conversacion.append(participante)
                 store.imagenes_conversacion[participante] = imagen
         presentar_reparto_dialogo(pid)
+        # Presentar un frame antes de que el callback del primer diálogo
+        # vuelva a mostrar los sprites; sin interacción la entrada se cancela.
+        # La pausa es interrumpible para respetar avance y saltado del jugador.
+        if store.reparto_conversacion:
+            renpy.pause(.5, hard=False)
 
     def mostrar_interlocutor(pid, event, interact=True, **kwargs):
+        if event == "end" and "resetear_boca_npc" in globals():
+            resetear_boca_npc()
+        if event in ("slow_done", "interact", "end") and pid == "mira":
+            # Al terminar la revelación ya no se simula voz. Se permite el
+            # idle/parpadeo únicamente si una capa alineada fue instalada.
+            if getattr(store, "mira_piloto_hablante", None) == "mira":
+                store.mira_piloto_estado = "idle" if event == "slow_done" else "neutral"
+                if event == "end":
+                    resetear_mira_piloto()
+                presentar_reparto_dialogo("mira")
+            return
         if event != "begin" or not interact or store.combate_actual is not None or store.dialogo_ilustrado:
             return
         if pid == "viajera_coliseo":
@@ -165,9 +194,21 @@ init 600 python:
             pid = actual
         elif pid == "soldada_coliseo" and actual in ("guardia_coliseo_izq", "guardia_coliseo_der"):
             pid = actual
+        if "resetear_mira_piloto" in globals():
+            resetear_mira_piloto()
+        if "activar_boca_npc" in globals():
+            activar_boca_npc(pid)
         imagen = imagen_interlocutor(pid)
         if not imagen:
             return
+        if "resetear_mira_piloto" in globals() and pid == "mira":
+            resetear_mira_piloto()
+            # Sin ninguna capa no activar callbacks de animación ni redibujar
+            # el reparto: el fallback debe conservar el comportamiento previo.
+            if (mira_piloto_neutral(pid, imagen) and
+                    (MIRA_PILOTO_BOCA_DISPONIBLE or MIRA_PILOTO_OJOS_DISPONIBLES)):
+                store.mira_piloto_hablante = "mira"
+                store.mira_piloto_estado = "hablando"
         preparar_prioridad_dialogos()
         renpy.hide_screen("notify")
         # No reintroducir personajes que el guion ya ocultó al salir de escena.
@@ -196,6 +237,9 @@ init 600 python:
         for amigo in tuple(dict.fromkeys(companeros + tuple(store.puesta_dialogo) + tuple(_interlocutores_conocidos))):
             imagen_amigo = imagen_interlocutor(amigo)
             if not imagen_amigo or amigo == "p" and not store.kael_presente_dialogo:
+                continue
+            # A shared presentation tag is not evidence that every alias/person is present.
+            if amigo not in store.reparto_conversacion and imagen_amigo.split()[0] in {im.split()[0] for im in store.imagenes_conversacion.values()}:
                 continue
             if amigo not in store.reparto_conversacion and any(renpy.showing(tag) for tag in (amigo, amigo + "1", amigo + "_escena", imagen_amigo.split()[0])):
                 store.reparto_conversacion.append(amigo)

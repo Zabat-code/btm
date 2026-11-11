@@ -146,7 +146,7 @@ label historias_escena(mid):
     call historias_lineas(_historias_escena["lineas"])
     if _historias_escena.get("opciones"):
         call screen campana_lista_opciones("¿Cómo acompañas este encuentro?",[(o["id"],o["texto"]) for o in _historias_escena["opciones"]])
-        if _return is None:
+        if _return is False:
             "Puedes retomarlo aquí. La decisión sigue pendiente."
             return
         $ _historias_eleccion = _return

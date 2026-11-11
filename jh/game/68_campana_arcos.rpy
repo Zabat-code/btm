@@ -171,6 +171,8 @@ label campana_conversacion_original(npc):
         elyra "Tenemos tiempo para mirar alrededor. Esa es mi parte favorita de tener un plan."
     elif npc == "sable":
         sable "Si hay algo que decir, dilo. Si no, podemos caminar sin llenar el silencio."
+    elif npc in ("perrin", "lia") and viajeros_gestiona(npc):
+        call estudiantes_viajeros_visita(npc)
     elif campana_region() == "BAL":
         call conversacion_npc_ballenar(npc)
     elif campana_region() == "ALD_REGRESO":

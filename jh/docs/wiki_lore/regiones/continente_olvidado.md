@@ -1,6 +1,6 @@
 # Continente Olvidado
 
-**Actualización de autoridad:** la secuencia extensa posterior del autor prevalece sobre los resúmenes antiguos: aldea antes de Ballenar; Morwena no da cura; Gorrak muere en el naufragio; Ysolda muere tras liberar su cuerpo con Holy en el final. No hay ruta temprana que la salve. Véase [recorrido vigente](../misiones/secuencia_principal_ballenar_final.md).
+**Actualización de autoridad:** la secuencia extensa posterior del autor prevalece sobre los resúmenes antiguos: aldea antes de Ballenar; Morwena no da cura; Gorrak muere en el naufragio; Ysolda muere tras liberar su cuerpo con Holy en la ruta principal; la única excepción es la ruta directa al Continente Olvidado, sin desviarse a otra ciudad ni salir de él. Véase [recorrido vigente](../misiones/secuencia_principal_ballenar_final.md).
 
 
 [Índice de la wiki](../README.md) · Revisión: 8 octubre 2026
@@ -10,6 +10,10 @@
 ## Información documentada
 
 Ruinas de una civilización caída en la dirección regional; laboratorio de Destigio y rescate de Ysolda en guiones posteriores. No convertir automáticamente todo el continente en una única ciudad ni fijar una fecha de caída.
+
+## Aclaración posterior: recuperación visible tras el desenlace
+
+El autor pide mostrar vegetación que comienza a crecer tras liberar las almas, para que el lugar antes muerto refleje la victoria. Un posible gran árbol en el punto de muerte de Ysolda es un guiño condicional: no declarar que murió si fue rescatada ni encerrar su alma en un árbol por inferencia. La frase transcrita «gran algo» y el diseño concreto se conservan para confirmar antes del arte final. Véase [cierre de completitud y memoria](../misiones/cierre_completitud_y_memoria.md). No hay implementación/CG certificadas por esta nota.
 
 ## Consecuencias para diseño
 

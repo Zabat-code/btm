@@ -20,7 +20,7 @@ init 810 python:
         "infiltracion": {"rov_tejidos": ("Observar cómo actúan los fieles","campana_pistas_secta"), "rov_reunion": ("Entrar con el disfraz","campana_infiltracion")},
         "base_secta": {"rov_reunion": ("Revisar el salón abandonado","campana_mapa_base"), "wyn_base_entrada": ("Abrir paso en la base","campana_base_entrada"), "wyn_base_depositos": ("Atravesar los depósitos","campana_base_depositos"), "wyn_base_celdas": ("Abrir las celdas","campana_rescatar_cautivos"), "wyn_base_laboratorio": ("Enfrentarse a Morwena","campana_morwena")},
         "extenia": {"ext_palacio_patio": ("Buscar una entrada al palacio","campana_acceso_palacio")},
-        "palacio": {"ext_guardia": ("Resolver el control de guardia","campana_guardia_palacio"), "ext_calabozo": ("Escuchar a Cedric","campana_cedric_libera"), "ext_corredor": ("Hablar con Cedric","campana_cedric_armas"), "ext_laboratorio": ("Seguir a Destigio y revisar sus registros","campana_laboratorio")},
+        "palacio": {"ext_guardia": ("Resolver el control de guardia","campana_guardia_palacio"), "ext_calabozo": ("Escuchar a Cedric","campana_cedric_libera"), "ext_corredor": ("Hablar con Cedric","campana_cedric_armas"), "ext_laboratorio": ("Seguir al Forastero y revisar sus registros","campana_laboratorio")},
         "rey_escape": {"ext_salon_rey": ("Observar el salón del rey","campana_rey")},
         "persecucion": {"ext_salida_cloacas": ("Salir al muelle","campana_salida_cloacas"), "ext_muelle": ("Seguir el rumbo del dirigible","campana_temporal")},
         "quazelia_reunion": {"qaz_costa": ("Buscar entre los restos","campana_reunir_companeros"), "qaz_puesto": ("Preguntar por los retenidos","campana_reunir_companeros"), "qaz_boticaria": ("Reconocer a los pacientes","campana_reunir_companeros"), "qaz_oficina": ("Explicar lo ocurrido","campana_contacto_quazelia")},
@@ -154,6 +154,7 @@ label campana_loop:
         $ audio_sync_world()
         scene expression NODOS[current_node]["bg"]
         show screen campana_orientacion
+        call retaguardia_explicar_si_procede
         call screen nodo_screen(current_node)
         $ _campana_choice = _return
         hide screen campana_orientacion
@@ -166,6 +167,7 @@ label campana_loop:
                 call control_salida_ren
                 if probabilidad_encuentro_nodo(current_node) > 0:
                     call encuentro_salvaje
+                call ysolda_canto_nocturno_si_procede
             else:
                 "El paso está cerrado. El diario indica qué falta para continuar."
         elif _campana_choice[0] == "historia":

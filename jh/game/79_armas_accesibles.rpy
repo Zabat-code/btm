@@ -15,6 +15,11 @@ init 998 python:
     PRECIOS_NIVEL = {int(nivel): precio for nivel, precio in _armas_data["precios_nivel"].items()}
     FAMILIAS_DATA = _armas_data["familias"]
 
+    from arsenal_nombres_20261031 import EN as ARSENAL_NOMBRES_EN
+    def arsenal_nombre_visible(item):
+        if _preferences.language=='english' and item in ARSENAL_NOMBRES_EN:return ARSENAL_NOMBRES_EN[item]
+        return nombre_item_visible(item)
+
     # Mapa de todas las armas por familia y nivel
     # Cada entrada: (nombre_interno, familia, nivel, variante, nombre_visible, stats)
     TODAS_ARMAS = []
@@ -139,7 +144,7 @@ init 998 python:
         """Vender un material al 75% de su valor."""
         if item not in MATERIALES_VENTA:
             return False
-        if store.inventario.get(item, 0) <= 0:
+        if not arsenal_lugar_valido() or arsenal_cantidad_vendible(item) <= 0:
             return False
         precio_venta = int(MATERIALES_VENTA[item] * 0.75)
         store.inventario[item] -= 1
@@ -159,7 +164,7 @@ init 998 python:
         return comprar_cantidad(runa, precio_con_carisma(stock[runa]), 1) == 1
 
     def arsenal_cantidad_vendible(item):
-        usadas = sum(equipo_objeto(pid) == item for pid in equipo_roster()) if item in ARMAS_POR_NOMBRE else 0
+        usadas = sum(equipo_objeto(pid) == item for pid in equipo_roster()) if item in ARMAS_POR_NOMBRE or item in EQUIPO_ARMAS else 0
         return max(0, store.inventario.get(item, 0) - usadas)
 
     _arsenal_acciones_anteriores=acciones_arcos_nodo
@@ -181,7 +186,7 @@ label arsenal_comercio:
         if not isinstance(_arsenal_item, str) or _arsenal_item not in ARMAS_POR_NOMBRE:
             return
         if arsenal_comprar(_arsenal_item):
-            $ renpy.notify('Compraste ' + ARMAS_POR_NOMBRE[_arsenal_item]["nombre_visible"] + '. Equípala desde Mochila → Armas.')
+            $ renpy.notify(ayuda_idioma('Compraste ','Bought ')+arsenal_nombre_visible(_arsenal_item)+ayuda_idioma('. Equípala desde Mochila → Armas.','. Equip it from Bag → Weapons.'))
 
 label arsenal_venta_materiales:
     if not arsenal_lugar_valido():
@@ -192,7 +197,7 @@ label arsenal_venta_materiales:
         if not isinstance(_arsenal_item, str) or _arsenal_item not in MATERIALES_VENTA:
             return
         if arsenal_vender_material(_arsenal_item):
-            $ renpy.notify('Vendiste ' + nombre_item_visible(_arsenal_item) + ' por ' + str(int(MATERIALES_VENTA[_arsenal_item] * 0.75)) + ' monedas.')
+            $ renpy.notify(ayuda_idioma('Vendiste ','Sold ')+arsenal_nombre_visible(_arsenal_item)+ayuda_idioma(' por ',' for ')+str(int(MATERIALES_VENTA[_arsenal_item]*0.75))+ayuda_idioma(' monedas.',' coins.'))
 
 label arsenal_runas:
     if not arsenal_lugar_valido():
@@ -210,13 +215,13 @@ screen arsenal_tienda():
     modal True
     zorder 60
     frame:
-        xalign .5 ypos 410 xsize 1180 ysize 255 padding (24,16) background marco_combate_don(1180,255)
+        xalign .5 ypos 225 xsize 1180 ysize 440 padding (24,16) background marco_combate_don(1180,440)
         vbox:
             spacing 6
-            text comercio_titulo('herreria') size 24 color '#eed8b2'
-            text 'Oro: [oro] · Una copia por personaje · Equipa desde Mochila → Armas' size 17
+            text ayuda_idioma(comercio_titulo('herreria'),'Armory') size 24 color '#eed8b2'
+            text (ayuda_idioma('Oro: %d · Compra una unidad por clic · Equipa desde Mochila → Armas','Gold: %d · Buy one at a time · Equip from Bag → Weapons') % oro) size 17
             viewport:
-                ysize 112 mousewheel True scrollbars 'vertical'
+                ysize 295 mousewheel True scrollbars 'vertical'
                 vbox:
                     spacing 8
                     for item in arsenal_stock():
@@ -225,14 +230,14 @@ screen arsenal_tienda():
                             spacing 20
                             fixed:
                                 xsize 660 ysize 48
-                                text item["nombre_visible"] + ' · ' + item["familia"] + ' Nv.' + str(item["nivel"]) size 18 xmaximum 660 color '#eed8b2'
-                            textbutton ('Comprar · %d monedas · tienes %d/10' % (precio, inventario.get(item["nombre_interno"], 0))):
+                                text arsenal_nombre_visible(item['nombre_interno']) + ' · ' + ayuda_idioma(item['familia'],{'corte':'slashing','punzante':'piercing','mazas':'maces','impacto':'impact','proyectil':'ranged','manolimpia':'unarmed'}.get(item['familia'],item['familia'])) + ayuda_idioma(' Nv.',' Lv.') + str(item['nivel']) size 18 xmaximum 660 color '#eed8b2'
+                            textbutton (ayuda_idioma('Comprar · %d oro · tienes %d/10','Buy · %d gold · owned %d/10') % (precio, inventario.get(item["nombre_interno"], 0))):
                                 xsize 400 ysize 44 padding (18,8)
                                 background marco_combate_don(400,44,"boton")
                                 hover_background marco_combate_don(400,44,"activo")
                                 text_size 18
                                 action Return(item["nombre_interno"]) sensitive (limite_compra(item["nombre_interno"], precio) > 0)
-            textbutton 'Volver':
+            textbutton ayuda_idioma('Volver','Back'):
                 xsize 420 ysize 44 padding (24,8)
                 background marco_combate_don(420,44,"boton")
                 hover_background marco_combate_don(420,44,"activo")
@@ -245,15 +250,17 @@ screen arsenal_venta():
     modal True
     zorder 60
     frame:
-        xalign .5 ypos 410 xsize 1180 ysize 255 padding (24,16) background marco_combate_don(1180,255)
+        xalign .5 ypos 225 xsize 1180 ysize 440 padding (24,16) background marco_combate_don(1180,440)
         vbox:
             spacing 6
-            text 'VENDER MATERIALES · 75% del valor' size 24 color '#eed8b2'
-            text 'Oro: [oro] · Vendes al 75% del precio de compra' size 17
+            text ayuda_idioma('VENDER MATERIALES · 75% del valor base','SELL MATERIALS · 75% of base value') size 24 color '#eed8b2'
+            text (ayuda_idioma('Oro: %d · Elige una unidad · La última copia equipada se conserva','Gold: %d · Choose one at a time · The last equipped copy is protected') % oro) size 17
             viewport:
-                ysize 112 mousewheel True scrollbars 'vertical'
+                ysize 295 mousewheel True scrollbars 'vertical'
                 vbox:
                     spacing 8
+                    if not any(inventario.get(it,0)>0 for it in MATERIALES_VENTA):
+                        text ayuda_idioma('No tienes materiales para vender.','You have no materials to sell.') size 20 color '#eed8b2'
                     for item in sorted(MATERIALES_VENTA.keys()):
                         $ cant = inventario.get(item, 0)
                         if cant > 0:
@@ -262,14 +269,14 @@ screen arsenal_venta():
                                 spacing 20
                                 fixed:
                                     xsize 660 ysize 48
-                                    text nombre_item_visible(item) + ' · tienes %d' % cant size 18 xmaximum 660 color '#eed8b2'
-                                textbutton ('Vender · %d monedas c/u' % precio_venta):
+                                    text arsenal_nombre_visible(item) + ayuda_idioma(' · tienes %d; disponibles %d',' · owned %d; available %d') % (cant,arsenal_cantidad_vendible(item)) size 18 xmaximum 660 color '#eed8b2'
+                                textbutton (ayuda_idioma('Vender 1 · %d oro','Sell 1 · %d gold') % precio_venta):
                                     xsize 400 ysize 44 padding (18,8)
                                     background marco_combate_don(400,44,"boton")
                                     hover_background marco_combate_don(400,44,"activo")
                                     text_size 18
-                                    action Return(item) sensitive (cant > 0)
-            textbutton 'Volver':
+                                    action Return(item) sensitive (arsenal_cantidad_vendible(item) > 0)
+            textbutton ayuda_idioma('Volver','Back'):
                 xsize 420 ysize 44 padding (24,8)
                 background marco_combate_don(420,44,"boton")
                 hover_background marco_combate_don(420,44,"activo")

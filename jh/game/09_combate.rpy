@@ -159,7 +159,7 @@ init python:
                 descubrir_bestiario(_enemigo.nombre)
         b.heroes = []
 
-        pid = store.player_name or "Kael"
+        pid = store.player_name or "Protagonista"
         elem = store.player_don or "tierra"
         arma = store.arma_elegida or "manolimpia"
 
@@ -243,7 +243,7 @@ init python:
         if b is None:
             return False
         # Algunos combates narrativos terminan al demostrar suficiente daño,
-        # sin matar al rival (Troll, Karmilla temprana, Destigio del demo).
+        # sin matar al rival (Troll, Karmilla temprana, Forastero del demo).
         for e in b.enemies:
             _ratio = getattr(e, "victoria_hp_ratio", None)
             if e.vivo and _ratio is not None and e.hp <= int(e.hp_max * _ratio):
@@ -714,6 +714,10 @@ label iniciar_batalla(lista_enemigos, bg="bg_combate_bosque", nonlethal=False, d
         elif actor is not None:
             $ b.mensaje = ejecutar_ia_enemigo(actor)
             $ consumir_turno(actor, "atacar")
+            # A20 integration: save/load resumes AFTER B's paid action and CTB cost.
+            # A standalone checkpoint statement cannot replay charge/payment on load.
+            if getattr(actor, "btm_final_phase", None) in (1, 2, 3):
+                $ renpy.checkpoint()
             $ renpy.pause(0.12 if getattr(b, "auto", False) else 0.35, hard=True)
             $ limpiar_poses_combate(b)
             call ladrones_revelaciones
@@ -779,7 +783,7 @@ label battle_end:
         elif _batalla_narrativa and asalto_en_curso():
             "El paso queda despejado. ¡No pierdan tiempo!"
         elif _batalla_narrativa and asalto_jefe(b):
-            "Destigio retrocede. El grupo se mantiene en pie."
+            "El Forastero retrocede. El grupo se mantiene en pie."
         elif _batalla_narrativa:
             "El combate se interrumpe antes de llegar a un desenlace mortal."
         else:

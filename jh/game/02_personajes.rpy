@@ -62,7 +62,7 @@ define geras = Character("Geras", color="#9fa8da")
 
 # ─── Extenia / Quazelia ───
 define varin = Character("Lord Varin", color="#ce93d8")
-define sargento_kael = Character("Sargento Kael", color="#b0bec5")
+define sargento_dariek = Character("Sargento Dariek", color="#b0bec5")
 define lothar = Character("Rey Lothar", color="#ef5350")
 define cedric = Character("Príncipe Cedric", color="#ab47bc")
 define ree = Character("Capitana Ree", color="#4dd0e1")
@@ -240,7 +240,7 @@ image miro1 = "images/sprites/miro1.png"
 image predicadora1 = "images/sprites/predicadora1.png"
 image maese_ferro1 = "images/sprites/maese_ferro1.png"
 image varin1 = "images/sprites/varin1.png"
-image sargento_kael1 = "images/sprites/sargento_kael1.png"
+image sargento_dariek1 = "images/sprites/sargento_dariek1.png"
 image lothar1 = "images/sprites/lothar1.png"
 image ivo1 = "images/sprites/ivo1.png"
 image lia_quazelia1 = "images/sprites/lia_quazelia1.png"

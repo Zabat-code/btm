@@ -1,6 +1,6 @@
 # YSOLDA
 
-**Actualización de autoridad:** la secuencia extensa posterior del autor prevalece sobre los resúmenes antiguos: aldea antes de Ballenar; Morwena no da cura; Gorrak muere en el naufragio; Ysolda muere tras liberar su cuerpo con Holy en el final. No hay ruta temprana que la salve. Véase [recorrido vigente](../misiones/secuencia_principal_ballenar_final.md).
+**Actualización de autoridad:** la secuencia extensa posterior del autor prevalece sobre los resúmenes antiguos: aldea antes de Ballenar; Morwena no da cura; Gorrak muere en el naufragio; Ysolda muere tras liberar su cuerpo con Holy en la ruta principal; la única excepción es la ruta directa al Continente Olvidado, sin desviarse a otra ciudad ni salir de él. Véase [recorrido vigente](../misiones/secuencia_principal_ballenar_final.md). La muerte solo ocurre en el final del combate; no hay muerte previa.
 
 
 [Índice de la wiki](../README.md) · Revisión: 8 octubre 2026
@@ -39,6 +39,8 @@ Devota, bondadosa, competente y con autoridad real. La fe se demuestra haciendo 
 Cálida pero firme. Puede reprender a un sacerdote clasista sin levantar la voz. Humor suave cuando tiene tiempo.
 
 ## Relaciones clave
+
+> **Propuesta autoral posterior, no implementación:** [cierre opcional de Ysolda y Elric con una gran familia/casa de acogida](../propuestas_20261031/13_epilogo_ysolda_elric.md), condicionado a supervivencia de ella y recuperación de él estando vivo. No revivir muertos ni convertir esta variante en desenlace universal.
 Elric: joven devoto cuya muerte/ausencia pesa en ella. Kael: guía moral sin imponer. Refugiados: responsabilidad directa.
 
 ## Arco / función a largo plazo
@@ -79,6 +81,6 @@ Destigio original era un dios de la destrucción: una entidad colectiva excepcio
 
 En la actualidad Destigio existe más como un fantasma que se apodera de cuerpos y los consume desde dentro. No dispone de la resistencia ni del cuerpo que tenía durante la gran batalla. Su cuerpo actual se rompe al aumentar poder y fuerza la fusión apresurada con Ysolda.
 
-Ysolda usa Holy sobre sí misma, es decir, sobre el cuerpo que comparte con Destigio. La magia lo hiere gravemente y conduce a su destrucción; también causa daño mortal a Ysolda. Ella conserva solo un breve tiempo para despedirse. Esta acción es su sacrificio consciente para terminar con él, no una resurrección fallida ni un final dependiente de los días. No queda otro núcleo superviviente por defecto: el autor explica esta destrucción como cierre definitivo.
+Ysolda usa Holy sobre sí misma, es decir, sobre el cuerpo que comparte con Destigio. La magia lo hiere gravemente y conduce a su destrucción; también causa daño mortal a Ysolda. Ella conserva solo un breve tiempo para despedirse. Esta acción es su sacrificio consciente para terminar con él, no una resurrección fallida. En la ruta directa, la fusión no ha avanzado lo suficiente y Ysolda sobrevive; es la única excepción. No queda otro núcleo superviviente por defecto: el autor explica esta destrucción como cierre definitivo.
 
 La causa del desenlace es la vulnerabilidad actual de Destigio y el ataque desde el huésped compartido, no que Ysolda supere por fuerza a los cinco portadores antiguos. Se mantiene la salida de Destigio como humo, su discurso y la despedida establecidos por el autor. El destino específico de las almas retenidas y del Miasma no queda definido por esta aclaración; no añadir otra batalla o misión obligatoria para cerrar el juego.

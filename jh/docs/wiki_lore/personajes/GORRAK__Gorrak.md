@@ -1,6 +1,6 @@
 # GORRAK
 
-**Actualización de autoridad:** la secuencia extensa posterior del autor prevalece sobre los resúmenes antiguos: aldea antes de Ballenar; Morwena no da cura; Gorrak muere en el naufragio; Ysolda muere tras liberar su cuerpo con Holy en el final. No hay ruta temprana que la salve. Véase [recorrido vigente](../misiones/secuencia_principal_ballenar_final.md).
+**Actualización de autoridad:** la secuencia extensa posterior del autor prevalece sobre los resúmenes antiguos: aldea antes de Ballenar; Morwena no da cura; Gorrak muere en el naufragio; Ysolda muere tras liberar su cuerpo con Holy en la ruta principal; la única excepción es la ruta directa al Continente Olvidado, sin desviarse a otra ciudad ni salir de él. Véase [recorrido vigente](../misiones/secuencia_principal_ballenar_final.md).
 
 
 [Índice de la wiki](../README.md) · Revisión: 8 octubre 2026

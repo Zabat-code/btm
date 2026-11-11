@@ -1,6 +1,6 @@
 # Destigio: origen, derrota y regreso
 
-**Actualización de autoridad:** la secuencia extensa posterior del autor prevalece sobre los resúmenes antiguos: aldea antes de Ballenar; Morwena no da cura; Gorrak muere en el naufragio; Ysolda muere tras liberar su cuerpo con Holy en el final. No hay ruta temprana que la salve. Véase [recorrido vigente](../misiones/secuencia_principal_ballenar_final.md).
+**Actualización de autoridad:** la secuencia extensa posterior del autor prevalece sobre los resúmenes antiguos: aldea antes de Ballenar; Morwena no da cura; Gorrak muere en el naufragio; Ysolda muere tras liberar su cuerpo con Holy en la ruta principal; la única excepción es la ruta directa al Continente Olvidado, sin desviarse a otra ciudad ni salir de él. Véase [recorrido vigente](../misiones/secuencia_principal_ballenar_final.md).
 
 
 [Índice de la wiki](../README.md) · 8 octubre 2026
@@ -46,7 +46,7 @@ Primera fase: Destigio enfrenta al grupo con su cuerpo actual. Segunda fase: usa
 
 Por la presión del grupo, se lanza al Miasma con el contenedor que mantiene el cuerpo inconsciente de Ysolda y apresura el cambio. La tercera fase es la fusión Luz/Sombra, Lucifer. No era su plan precipitarla desde el principio: la batalla fuerza una operación que quería estudiar con cuidado.
 
-El contenedor debe estar establecido en la escena antes de la transición. Ataques y parámetros de las fases siguen pendientes. Se mantiene el desenlace autoral: Ysolda recupera conciencia, usa Holy sobre sí misma, ocurre el derrumbe, Destigio sale como humo y queda destruido, y ella muere después de despedirse de Kael.
+El contenedor debe estar establecido en la escena antes de la transición. Ataques y parámetros de las fases siguen pendientes. Se mantiene el desenlace autoral: Ysolda recupera conciencia, usa Holy sobre sí misma, ocurre el derrumbe, Destigio sale como humo y queda destruido, y ella muere después de despedirse de Kael en la ruta principal. La ruta directa es la única excepción.
 
 
 ## Destrucción definitiva: aclaración del autor
@@ -55,6 +55,13 @@ Destigio original era un dios de la destrucción: una entidad colectiva excepcio
 
 En la actualidad Destigio existe más como un fantasma que se apodera de cuerpos y los consume desde dentro. No dispone de la resistencia ni del cuerpo que tenía durante la gran batalla. Su cuerpo actual se rompe al aumentar poder y fuerza la fusión apresurada con Ysolda.
 
-Ysolda usa Holy sobre sí misma, es decir, sobre el cuerpo que comparte con Destigio. La magia lo hiere gravemente y conduce a su destrucción; también causa daño mortal a Ysolda. Ella conserva solo un breve tiempo para despedirse. Esta acción es su sacrificio consciente para terminar con él, no una resurrección fallida ni un final dependiente de los días. No queda otro núcleo superviviente por defecto: el autor explica esta destrucción como cierre definitivo.
+Ysolda usa Holy sobre sí misma, es decir, sobre el cuerpo que comparte con Destigio. La magia lo hiere gravemente y conduce a su destrucción; también causa daño mortal a Ysolda. Ella conserva solo un breve tiempo para despedirse. Esta acción es su sacrificio consciente para terminar con él, no una resurrección fallida. En la ruta directa, la fusión no ha avanzado lo suficiente y Ysolda sobrevive; es la única excepción. No queda otro núcleo superviviente por defecto: el autor explica esta destrucción como cierre definitivo.
 
 La causa del desenlace es la vulnerabilidad actual de Destigio y el ataque desde el huésped compartido, no que Ysolda supere por fuerza a los cinco portadores antiguos. Se mantiene la salida de Destigio como humo, su discurso y la despedida establecidos por el autor. El destino específico de las almas retenidas y del Miasma no queda definido por esta aclaración; no añadir otra batalla o misión obligatoria para cerrar el juego.
+
+
+## Batalla final: escenario y forma de Lucifer
+
+Confirmado por el autor el 29 de octubre de 2026. La batalla ocurre bajo tierra, en una caverna con un lago de Miasma y el laboratorio improvisado a un lado, entre niebla que se deposita como ollín. En la fase 1 Destigio pelea contra los siete a la vez, ataca y recibe daño. En la fase 2 abusa de su cuerpo, se le agrieta la piel, los ojos y la sangre se le ponen negros, y se lanza al lago con la cápsula de Ysolda. En la fase 3, Lucifer mide tres metros y usa una espada de obsidiana de Miasma con el báculo de Ysolda en el centro, además de truenos rojos. Theron reconoce el nombre en los archivos del templo viejo de Quazelia. Al ser derrotado, Destigio maldice a la humanidad en vez de despedirse con calma.
+
+Registro completo, con el diseño visual para el sprite de batalla: [sesión del 29 de octubre](analisis/sesion_20261029_final_destigio_y_epilogo.md).

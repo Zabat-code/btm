@@ -382,17 +382,7 @@ label dialogo_thrain:
         "Comprar armas para el grupo":
             call arsenal_comercio
         "Vender materiales de forja":
-            $ _vendido = 0
-            python:
-                for _it,_precio in MATERIALES_VENTA.items():
-                    if _it in EQUIPO_ARMAS:
-                        continue
-                    _cant = inventario.get(_it,0)
-                    if _cant > 0:
-                        _vendido += _cant*int(_precio*0.75)
-                        inventario[_it] = 0
-            $ oro += _vendido
-            thrain "Te pago [_vendido] monedas por todo."
+            call arsenal_venta_materiales
         "¿Hace mucho que trabajas aquí?":
             p "¿Llevas mucho tiempo en esta herrería?"
             thrain "Unos cuantos años. Al principio reparaba bisagras y herramientas; las armas vinieron después."
@@ -400,6 +390,8 @@ label dialogo_thrain:
             thrain "Conozco lo que rompen. Hay quien dobla la misma azada todos los meses y todavía le echa la culpa al suelo."
             p "¿Y sigues arreglándosela?"
             thrain "Claro. De algo hay que vivir."
+        "[forja_titulo_inspeccion()]" if forja_inspeccion_permitida():
+            call forja_thrain_inspeccion
         "No, gracias":
             return
     return
@@ -410,6 +402,8 @@ label dialogo_bram_ciudadela:
             bram "Thrain trabaja como si quisiera ganarle una discusión al metal. Me cae bien."
         else:
             bram "No pensé que acabaría trabajando en otra forja tan pronto. Pero las manos ocupadas piensan menos tonterías."
+        if forja_bram_ofertas():
+            call forja_bram_ayuda
         return
     bram "No te preocupes por mí. Hay gente que perdió más que una casa."
     menu:
@@ -426,6 +420,8 @@ label dialogo_bram_ciudadela:
             return
         "¿Cómo estás?":
             bram "Cansado. Pero entero. Por ahora alcanza."
+        "[forja_titulo_ayuda()]" if forja_bram_ofertas():
+            call forja_bram_ayuda
         "Luego hablamos":
             return
     return
@@ -885,6 +881,7 @@ label ciudadela_loop:
             call encuentro_refugiados_aldenbrock
         if current_node == "gremio" and not flags.get("irene_bienvenida", False):
             call bienvenida_irene
+        call retaguardia_explicar_si_procede
         call screen nodo_screen(current_node)
         $ choice = _return
 
@@ -1085,6 +1082,7 @@ label revisar_eventos_ciudadela:
     call control_salida_ren
     # Encuentros incidentales al entrar; dormir no cambia de lugar al jugador.
     call encuentros_locales_ciudadela
+    call ysolda_canto_nocturno_si_procede
     return
 
 label fin_capitulo_ciudadela:

@@ -128,7 +128,7 @@ init 995 python:
         e = _ultima_crear_enemigo(nombre,hp,mp,atk,df,agi,elemento,arma,es_jefe,img)
         if nombre in ("Karmilla", "Karmilla Arpía"):
             e.atk = max(1, e.atk - 2)
-        if nombre == "Destigio":
+        if nombre in ("Destigio", "Forastero"):
             e.df = max(0, e.df - 6)
             e.mdef = max(0, e.mdef - 4)
         return e

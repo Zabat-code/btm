@@ -36,9 +36,9 @@ label ysolda_mision_libros_cueva:
     menu:
         "Iré a buscarlos" if not flags.get("ysolda_libros_aceptados", False):
             $ aceptar_libros_ysolda()
-            ysolda "La entrada está al oeste del sendero de Karmilla. No hace falta correr riesgos si el camino se pone mal."
+            ysolda "La entrada está al oeste del sendero del Bosque. No hace falta correr riesgos si el camino se pone mal."
         "Recuérdame dónde buscar" if flags.get("ysolda_libros_aceptados", False):
-            ysolda "En la cueva al oeste del sendero de Karmilla. Mira recordará el sitio."
+            ysolda "En la cueva al oeste del sendero del Bosque. Mira recordará el sitio."
         "Ahora no":
             pass
     return

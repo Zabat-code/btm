@@ -252,7 +252,7 @@ screen danques_elegir_companero():
             text localize_presentation('Elige un solo acompañante para la escolta') size 26 color '#eed8b2'
             for pid in danques_candidatos():
                 textbutton nombre_personaje(pid) action Return(pid)
-            textbutton localize_presentation('Volver') action Return(None)
+            textbutton localize_presentation('Volver') action Return(False)
 
 screen danques_escena(enemigos=(),granada=False,marcha=False,quemado=False,danques_izquierda=False,cierre=False,retirada=False):
     zorder 5

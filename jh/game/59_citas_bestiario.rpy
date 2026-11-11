@@ -112,11 +112,17 @@ init python:
         if store.asalto.get("fase") in ("rescate", "jefe", "vencido"):
             return None
         vivos = {h.pid for h in b.heroes if h.vivo}
+        elegidos = []
         for pid, eid in candidatos:
             if pid not in VOCES_BESTIARIO or pid not in vivos:
                 continue
             if store.bajas_por_especie.get(pid, {}).get(eid, 0) < 20 or pid in store.citas_bestiario.get(eid, {}):
                 continue
+            elegidos.append((pid, eid))
+        if elegidos:
+            # Solo se presenta una cita por victoria; conservar las demás.
+            store.frases_bajas_pendientes.extend(elegidos[1:])
+            pid, eid = elegidos[0]
             return pid, eid, frase_de_criatura(pid, eid)
         return None
 

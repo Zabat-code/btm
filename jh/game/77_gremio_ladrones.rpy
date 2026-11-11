@@ -339,9 +339,9 @@ label ladrones_captura:
     ld_rey "Necesito saber que volverás. Tú necesitas que todos salgan. Podemos acordarlo sin seguir apretando esas cuerdas."
     ld_rey "Los sabios guardan el dinero de la ciudad bajo sus libros. Dicen pensar por todos, pero cuando alguien pide su parte, cierran la puerta. Queremos devolverla a quienes no tienen nada."
     "Alguien protesta porque esa parte también debe pagar las comidas de la banda. El rey lo calla con una mirada y te acerca una silla."
-    call screen campana_lista_opciones("Una persona queda como rehén · Elige quién",[(pid,nombre_personaje(pid)) for pid in _ld_comitiva])
-    if _return not in _ld_comitiva:
-        $ _return=_ld_comitiva[-1]
+    $ _return = False
+    while _return not in _ld_comitiva:
+        call screen campana_lista_opciones("Una persona queda como rehén · Elige quién",[(pid,nombre_personaje(pid)) for pid in _ld_comitiva])
     $ ladrones_historia["rehen"]=_return
     $ ladrones_historia["salieron"]=[pid for pid in _ld_comitiva if pid!=_return]
     $ ladrones_historia.update(fase="trato",limite=ld_reloj()+9)
@@ -351,7 +351,7 @@ label ladrones_captura:
     "Vuelven a cubrirles la cabeza antes de conducirlos afuera. Conoces la casa, pero no dónde está la puerta."
     $ iniciar_mision("ladrones_rehen","Una persona se queda","La banda de la cabaña exige sacar a un ladrón del monasterio. Retiene a un compañero y da tres días.","Habla con el compañero de viaje en Plaza Central para elegir un plan.")
     $ iniciar_mision("ladrones_secretos","La casa y la promesa","El rey asegura que roba para los pobres. Debemos descubrir qué guarda su base y salir juntos.","Libera al grupo y averigua qué pretende la banda.")
-    $ agregar_diario("La cabaña escondía una banda. Nos capturaron mientras descansábamos. Dejaron salir a Kael con compañía y retienen a "+nombre_personaje(ladrones_historia["rehen"])+". Tenemos tres días, nueve franjas, desde la liberación.")
+    $ agregar_diario("La cabaña escondía una banda. Nos capturaron mientras descansábamos. Dejaron salir a [player_name!q] con compañía y retienen a "+nombre_personaje(ladrones_historia["rehen"])+". Tenemos tres días, nueve franjas, desde la liberación.")
     $ current_node="costa_cabana"
     return
 
@@ -458,19 +458,19 @@ label ladrones_monasterio:
             return
         scene bg_monasterio
         sable "Sin correr. Si nos oyen antes de llegar, no tendremos por dónde sacarlo."
-        "Kael y Sable bajan durante el cambio de vigilancia. Sable mantiene ocupada la puerta mientras Kael libera al detenido."
+        "[player_name!q] y Sable bajan durante el cambio de vigilancia. Sable mantiene ocupada la puerta mientras [player_name!q] libera al detenido."
     elif ladrones_historia["plan"]=="elyra":
         scene bg_monasterio
         elyra "Vengo con la inspección. Revisaremos también a quienes tienen abajo."
         ld_sabio "Inspeccionar no significa llevarse a un detenido."
         elyra "Por eso les pido que me acompañen. Quiero que me expliquen qué ocurrió aquí."
-        "Mientras Elyra alarga las preguntas con los guardias que conoce, Kael aparta al prisionero del corredor y lo conduce a la salida."
+        "Mientras Elyra alarga las preguntas con los guardias que conoce, [player_name!q] aparta al prisionero del corredor y lo conduce a la salida."
     else:
         scene bg_monasterio
         theron "Dejé un cuaderno. No, el de las notas correctas. El otro pueden conservarlo."
         "En una habitación vacía prende un pequeño fuego. Cuando el humo llega al corredor, avisan para evacuar y apagarlo."
         ld_sabio "¡Saquen a quienes están abajo! ¡Nadie se queda en la escalera!"
-        "Kael reconoce al detenido entre las personas que salen. Theron ayuda a apagar el fuego antes de reunirse con él fuera."
+        "[player_name!q] reconoce al detenido entre las personas que salen. Theron ayuda a apagar el fuego antes de reunirse con él fuera."
         theron "La evacuación funcionó. No voy a llamarla una buena forma de ordenar los cuadernos."
     ld_cautivo "¿Me llevan otra vez a una celda?"
     p "Alguien quiere que vuelvas. Primero sal de aquí."
@@ -504,7 +504,7 @@ label ladrones_directo:
             return
         mira "Ahí. No empujó la pared: habló delante de esa marca. Espera a que termine."
         ld_vigia "La mesa tiene sitio."
-        "Una parte del muro gira. Mira espera que los pasos se alejen y repite la clave antes de bajar con Kael."
+        "Una parte del muro gira. Mira espera que los pasos se alejen y repite la clave antes de bajar con [player_name!q]."
     elif _ld_plan=="wren":
         wren "La pared no es lo que parece. El mecanismo está detrás de una alteración."
         "Wren sigue la resonancia hasta una runa. Su magia permite localizarla; luego rompe la marca y el cierre deja de responder."
@@ -526,7 +526,7 @@ label ladrones_directo:
                 $ current_node="costa_cabana"
                 return
             $ ladrones_historia["oleadas"]+=1
-    "Encuentran al compañero retenido. Kael desata sus manos antes de mirar hacia la sala de las mesas."
+    "Encuentran al compañero retenido. [player_name!q] desata sus manos antes de mirar hacia la sala de las mesas."
     $ _ld_liberado=ld_restaurar_rehen()
     if _ld_liberado:
         $ renpy.say(getattr(store,_ld_liberado),"Sabía que volverían. Vamos a salir juntos.")
@@ -551,7 +551,7 @@ label ladrones_intercambio:
     $ current_node="ladrones_guarida"
     scene bg_sotano_bram
     ld_rey "Mírate. Volviste. Cumplir una promesa todavía sirve para algo."
-    "El vigilante desata al compañero retenido. Kael espera a que llegue a su lado antes de responder."
+    "El vigilante desata al compañero retenido. [player_name!q] espera a que llegue a su lado antes de responder."
     $ _ld_liberado=ld_restaurar_rehen()
     $ completar_mision("ladrones_rehen","Rescatamos al ladrón y el rey liberó al compañero en el intercambio.")
     $ ld_premio("rescate",120)
@@ -726,5 +726,5 @@ label ladrones_noche_casa:
         wren "Eso también. La mochila tiene más paciencia que yo."
     elif not flags.get("ladrones_noche_casa_tranquila"):
         $ flags["ladrones_noche_casa_tranquila"] = True
-        "Kael revisa el pestillo y baja la llama de las lámparas. El cuarto conserva una luz suave. Por una vez, nadie tiene que hacer guardia frente a una celda."
+        "[player_name!q] revisa el pestillo y baja la llama de las lámparas. El cuarto conserva una luz suave. Por una vez, nadie tiene que hacer guardia frente a una celda."
     return

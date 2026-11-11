@@ -592,8 +592,8 @@
       "nodos_extra": [],
       "humo": false
     },
-    "sargento_kael": {
-      "nombre": "Sargento Kael",
+    "sargento_dariek": {
+      "nombre": "Sargento Dariek",
       "color": "#b0bec5",
       "fuente": "game/02_personajes.rpy",
       "nota": "",
@@ -2084,6 +2084,118 @@
       "nombre": "Anselmo",
       "color": "#59a630",
       "fuente": "game/data/historias_postdemo.json",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "danques_extenia": {
+      "nombre": "Danques Extenia",
+      "color": "#303ca6",
+      "fuente": "Reparto declarado del nodo",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "director_teatro": {
+      "nombre": "Director",
+      "color": "#d7bc91",
+      "fuente": "game/77_ocio_teatro_casino.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "dueno_apuestas_arcos": {
+      "nombre": "Dueño de la casa de apuestas",
+      "color": "#d8bb87",
+      "fuente": "game/69_arcos_voces_autor.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "espiritu_luz_arcos": {
+      "nombre": "Espíritu de Luz",
+      "color": "#eee3ac",
+      "fuente": "game/69_arcos_voces_autor.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "guardia_control_ren": {
+      "nombre": "Guardia de la puerta",
+      "color": "#bdcbd7",
+      "fuente": "game/37_coliseo_fugitivo.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "ld_cautivo": {
+      "nombre": "Ladrón capturado",
+      "color": "#c2baaa",
+      "fuente": "game/77_gremio_ladrones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "ld_companero": {
+      "nombre": "Compañero de viaje",
+      "color": "#d4c7ac",
+      "fuente": "game/77_gremio_ladrones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "ld_rey": {
+      "nombre": "Rey de los ladrones",
+      "color": "#dac79a",
+      "fuente": "game/77_gremio_ladrones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "ld_sabio": {
+      "nombre": "Custodio del monasterio",
+      "color": "#c0c8d1",
+      "fuente": "game/77_gremio_ladrones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "ld_vigia": {
+      "nombre": "Vigilante de la cabaña",
+      "color": "#cab99b",
+      "fuente": "game/77_gremio_ladrones.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "maque_lio": {
+      "nombre": "Lio",
+      "color": "#b6d1df",
+      "fuente": "game/99_maque_orfanato.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "maque_personaje": {
+      "nombre": "Maque",
+      "color": "#a9bba1",
+      "fuente": "game/99_maque_orfanato.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "oficial_mayor_arcos": {
+      "nombre": "Oficial mayor",
+      "color": "#c6b68a",
+      "fuente": "game/69_arcos_voces_autor.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "payaso_teatro": {
+      "nombre": "Payaso",
+      "color": "#e9ac8d",
+      "fuente": "game/77_ocio_teatro_casino.rpy",
       "nota": "",
       "nodos_extra": [],
       "humo": false

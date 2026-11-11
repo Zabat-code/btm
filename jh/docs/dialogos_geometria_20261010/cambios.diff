@@ -1,0 +1,189 @@
+--- antes/AGENTS.md
++++ AGENTS.md
+@@ -133,3 +133,7 @@
+ Gerardo aprueba aplicar el tamaño del ejemplo y revisar tres personajes detrás unos de otros a la izquierda. **El encuadre grande está ahora activo en JH**, con Kael a la derecha y el interlocutor actual delante del grupo; se respetan las posiciones específicas del guion y las proporciones de niños/enanos. Visor con los cuatro hablantes del grupo: http://127.0.0.1:8765/mapa-borrador/escenas-puente/#trio.
+ 
+ También corrige el audio de Karmilla: solo lluvia más suave, tanto afuera como dentro; una gota tenue cada 90 segundos en la casa, sin truenos. El silencio musical y la lluvia continúan durante su estancia y se liberan antes de los cuervos. Recorrido, guardar/cargar, intervalo real de 90,006 segundos y capturas comprobados. Entrega: [docs/dialogos_grandes_20261010/ENTREGA.md](docs/dialogos_grandes_20261010/ENTREGA.md). El cómic y la ilustración emocional siguen siendo muestras; las demos, el editor y la pausa general se conservan.
++
++## Centros reutilizables de diálogos · 10 octubre 2026
++
++Gerardo sustituye las casillas manuales del grupo por una regla automática: mitad de pantalla y centros equidistantes, priorizando al hablante por encima de los oyentes. Aclara que el sistema debe **poder reutilizarse** sin causar problemas en el juego. Aplicado a JH: `mitad / (N + 1)`, márgenes iguales y centros estables al cambiar de hablante; tres a la izquierda quedan en 160/320/480, Kael solo a la derecha en 960. Entrar/salir redistribuye el grupo. Se conservan el tamaño aprobado, las proporciones y las puestas narrativas explícitas. 13 capturas, medición de centros renderizados, capas, guardar/cargar real y lint pasan. Visor con guía opcional de puntos y mitad: http://127.0.0.1:8765/mapa-borrador/escenas-puente/?revision=geometria-1#trio. Entrega: [docs/dialogos_geometria_20261010/ENTREGA.md](docs/dialogos_geometria_20261010/ENTREGA.md). Audio, arte, mapas, demos y editor se conservan; sigue pausado el desarrollo general.
+--- antes/game/59_dialogos_visibles.rpy
++++ game/59_dialogos_visibles.rpy
+@@ -54,13 +54,11 @@
+         enanos = ("thrain", "artesano_enano", "aprendiz_distrito", "cliente_nessa_frascos", "ayudante_thrain", "cuidador_coliseo", "barquero_muelle")
+         # Mismo aumento que Mira/Kael, conservando las proporciones de niños y enanos.
+         escala = .574 if pid in ("milo_orfanato", "nico_orfanato") else .6396 if pid in enanos else .82
+-        hacia = "izquierda" if x >= 550 else "derecha"
+-        companeros = ("mira", "dorian", "wren", "theron", "elyra", "sable")
+-        externos = any(p != "p" and p not in companeros for p in store.reparto_conversacion)
+-        if pid != "p" and not externos and pid not in store.puesta_dialogo:
+-            hacia = "derecha"
++        hacia = "izquierda" if x >= config.screen_width / 2.0 else "derecha"
+         giro = giro_sprite("prota" if pid == "p" else pid, hacia)
+-        return sprite_conversacion(x, inicio, escala, giro)
++        # Los centros pueden ser fraccionarios; ATL interpreta float como
++        # proporción de pantalla. absolute conserva estas coordenadas en píxeles.
++        return sprite_conversacion(absolute(x), absolute(inicio), escala, giro)
+ 
+     def mostrar_interlocutor(pid, event, interact=True, **kwargs):
+         if event != "begin" or not interact or store.combate_actual is not None:
+@@ -76,6 +74,7 @@
+             if previo != pid and not renpy.showing(etiqueta_interlocutor(previo)):
+                 store.reparto_conversacion.remove(previo)
+                 store.imagenes_conversacion.pop(previo, None)
++                store.posiciones_conversacion.pop(previo, None)
+         anterior = pid in store.reparto_conversacion
+         if anterior:
+             store.reparto_conversacion.remove(pid)
+@@ -85,6 +84,8 @@
+             saliente = next(p for p in store.reparto_conversacion if p != "p")
+             renpy.hide(etiqueta_interlocutor(saliente))
+             store.reparto_conversacion.remove(saliente)
++            store.imagenes_conversacion.pop(saliente, None)
++            store.posiciones_conversacion.pop(saliente, None)
+         # Kael escucha aunque su siguiente línea aún no haya llegado.
+         if store.kael_presente_dialogo and "p" not in store.reparto_conversacion:
+             store.reparto_conversacion.insert(0, "p")
+@@ -103,17 +104,17 @@
+             store.reparto_conversacion.remove(saliente)
+             store.imagenes_conversacion.pop(saliente, None)
+             store.posiciones_conversacion.pop(saliente, None)
+-        # Los compañeros mostrados antes de la primera frase también quedan detrás.
+-        if pid in store.reparto_conversacion:
+-            store.reparto_conversacion.remove(pid)
+-            store.reparto_conversacion.append(pid)
+-        posiciones = posiciones_reparto_dialogo(store.reparto_conversacion)
+-        for participante in store.reparto_conversacion:
++        # El reparto conserva la recencia para retirar participantes antiguos.
++        # Las imágenes conservan el orden de entrada: hablar cambia la capa,
++        # sin intercambiar los puntos de los personajes presentes.
++        orden = [p for p in store.imagenes_conversacion if p in store.reparto_conversacion]
++        posiciones = posiciones_reparto_dialogo(orden)
++        for participante in orden:
+             for tag in (participante, participante + "1", participante + "_escena"):
+                 renpy.hide(tag)
+         for tag in ("npc_sprite", "npc_ciudad", "prota_ciudad", "prota1", "prota_sprite"):
+             renpy.hide(tag)
+-        for indice, participante in enumerate(store.reparto_conversacion):
++        for indice, participante in enumerate(orden):
+             renpy.show(store.imagenes_conversacion[participante],
+                 tag=etiqueta_interlocutor(participante),
+                 at_list=[transformar_interlocutor(participante, posiciones[participante])],
+@@ -122,20 +123,18 @@
+     def posiciones_reparto_dialogo(reparto):
+         companeros = ("mira", "dorian", "wren", "theron", "elyra", "sable")
+         externos = [pid for pid in reparto if pid != "p" and pid not in companeros]
+-        # El último interlocutor queda delante; los anteriores se escalonan detrás.
+         aliados = [pid for pid in reparto if pid in companeros]
+-        posiciones = {"p": 1060 if externos or len(aliados) > 2 else 960}
+-        if externos:
+-            casillas = (320,) if len(externos) == 1 else (190, 410) if len(externos) == 2 else (130, 350, 570)
+-            for pid, x in zip(externos, casillas):
+-                posiciones[pid] = x
+-            for i, pid in enumerate(aliados):
+-                posiciones[pid] = 780 - i * 220
+-        else:
+-            # Un intercambio personal conserva a los dos frente a frente.
+-            casillas = (320,) if len(aliados) == 1 else (220, 500) if len(aliados) == 2 else (130, 350, 570)
+-            for pid, x in zip(aliados, casillas):
+-                posiciones[pid] = x
++        mitad = config.screen_width / 2.0
++        izquierda = externos if externos else aliados
++        derecha = (aliados if externos else []) + (["p"] if "p" in reparto else [])
++        posiciones = {}
++        # Centros equidistantes, incluyendo el margen hasta ambos límites.
++        # Funciona con cualquier tamaño de grupo, sin casillas por personaje.
++        for inicio, grupo in ((0.0, izquierda), (mitad, derecha)):
++            paso = mitad / (len(grupo) + 1)
++            for indice, participante in enumerate(grupo, 1):
++                posiciones[participante] = inicio + paso * indice
++        # Las escenas con una puesta explícita conservan sus lados narrativos.
+         posiciones.update(store.puesta_dialogo)
+         return posiciones
+ 
+--- antes/tools/puente_emocional_20261010/exportar_visor.py
++++ tools/puente_emocional_20261010/exportar_visor.py
+@@ -18,6 +18,9 @@
+     shutil.copy2(QA / ("duo-" + name + ".png"), ASSETS / ("dialogo-aplicado-" + name + ".png"))
+ for name in ("mira", "dorian", "theron", "kael"):
+     shutil.copy2(QA / ("trio-" + name + ".png"), ASSETS / ("trio-" + name + ".png"))
++GEOMETRIA = ROOT / "docs/dialogos_geometria_20261010/qa"
++for name in ("mira", "dorian", "theron", "kael"):
++    shutil.copy2(GEOMETRIA / ("trio-" + name + ".png"), ASSETS / ("trio-geometria-" + name + ".png"))
+ for name in ("battle_boss.ogg", "loss_farewell.ogg", "inn_home.ogg"):
+     shutil.copy2(ROOT / "game/audio/music" / name, ASSETS / name)
+ shutil.copy2(ROOT / "game/audio/ambience/amb_lluvia_suave-v1.ogg", ASSETS / "amb_lluvia_suave-v1.ogg")
+--- antes/tools/puente_emocional_20261010/index.html
++++ tools/puente_emocional_20261010/index.html
+@@ -5,7 +5,7 @@
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Braviestale · El puente — prueba de escenas</title>
+   <link rel="stylesheet" href="style.css">
+-  <script src="visor.js?v=grandes-gotera-2" defer></script>
++  <script src="visor.js?v=geometria-1" defer></script>
+ </head>
+ <body>
+   <main>
+@@ -44,10 +44,17 @@
+       <figure><img id="dialogue-image" src="assets/dialogo-aplicado-mira.png" alt="Mira y Kael ampliados desde el ombligo, con el diálogo de Mira visible." width="1178" height="663"><figcaption id="dialogue-caption">Tamaño aplicado: cabezas completas y ambos rostros visibles.</figcaption></figure>
+     </section>
+ 
+-    <section id="trio" class="view" aria-label="Tres personajes escalonados a la izquierda" hidden>
+-      <div class="view-heading"><div><h2>Tres a la izquierda, Kael a la derecha</h2><p>El que habla pasa al frente. Los otros dos permanecen detrás, con sus rostros visibles.</p></div><button type="button" class="quiet" id="enlarge-trio" data-enlarge="assets/trio-mira.png" data-alt="Tres compañeros a la izquierda y Kael a la derecha">Ampliar grupo</button></div>
+-      <div class="controls before"><button type="button" data-trio="mira" class="selected" aria-pressed="true">Habla Mira</button><button type="button" data-trio="dorian" aria-pressed="false">Habla Dorian</button><button type="button" data-trio="theron" aria-pressed="false">Habla Theron</button><button type="button" data-trio="kael" aria-pressed="false">Habla Kael</button></div>
+-      <figure><img id="trio-image" src="assets/trio-mira.png" alt="Mira delante de Dorian y Theron a la izquierda; Kael escucha a la derecha." width="1178" height="663"><figcaption id="trio-caption">Mira al frente; Dorian y Theron detrás.</figcaption></figure>
++    <section id="trio" class="view" aria-label="Tres personajes con centros equidistantes a la izquierda" hidden>
++      <div class="view-heading"><div><h2>Tres centros, distancias iguales</h2><p>Conservan su sitio al hablar. El hablante queda por encima; los demás pueden quedar parcialmente tapados.</p></div><button type="button" class="quiet" id="enlarge-trio" data-enlarge="assets/trio-geometria-mira.png" data-alt="Tres compañeros con centros equidistantes y Kael a la derecha">Ampliar grupo</button></div>
++      <div class="controls before"><button type="button" data-trio="mira" class="selected" aria-pressed="true">Habla Mira</button><button type="button" data-trio="dorian" aria-pressed="false">Habla Dorian</button><button type="button" data-trio="theron" aria-pressed="false">Habla Theron</button><button type="button" data-trio="kael" aria-pressed="false">Habla Kael</button><button type="button" id="toggle-guides" class="quiet" aria-pressed="false">Ver puntos y mitad</button></div>
++      <figure><div class="stage trio-stage"><img id="trio-image" src="assets/trio-geometria-mira.png" alt="Mira habla desde su centro fijo; Dorian y Theron quedan detrás y Kael escucha a la derecha." width="1178" height="663">
++        <svg id="trio-guides" viewBox="0 0 1280 720" role="img" aria-label="Mitad de pantalla en 640; centros izquierdos en 160, 320 y 480, separados por la misma distancia" hidden>
++          <g stroke="#ffe99b" stroke-width="2" stroke-dasharray="9 7"><path d="M160 0V578 M320 0V578 M480 0V578"/></g>
++          <path d="M640 0V578" stroke="#69dfec" stroke-width="4"/>
++          <g fill="#ffe99b" stroke="#161918" stroke-width="3"><circle cx="160" cy="340" r="8"/><circle cx="320" cy="340" r="8"/><circle cx="480" cy="340" r="8"/></g>
++          <g fill="#ffe99b" stroke="#161918" stroke-width="5" paint-order="stroke" font-family="system-ui,sans-serif" font-size="20" text-anchor="middle"><text x="160" y="30">160</text><text x="320" y="30">320</text><text x="480" y="30">480</text><text x="640" y="30" fill="#69dfec">Mitad</text></g>
++        </svg>
++      </div><figcaption id="trio-caption">Mira al frente, sin cambiar los centros del grupo.</figcaption></figure>
+     </section>
+ 
+     <section class="sound" aria-label="Secuencia de audio del puente">
+--- antes/tools/puente_emocional_20261010/style.css
++++ tools/puente_emocional_20261010/style.css
+@@ -5,3 +5,4 @@
+ .tabs{position:sticky;top:0;z-index:30;background:var(--bg);padding-top:12px}
+ 
+ .stage,figure>img{max-width:121vh;margin-inline:auto}
++.trio-stage{aspect-ratio:1280/720}.trio-stage>img{display:block;width:100%;height:auto}.trio-stage>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+--- antes/tools/puente_emocional_20261010/visor.js
++++ tools/puente_emocional_20261010/visor.js
+@@ -50,19 +50,25 @@
+   choose("[data-dialogue]", "data-dialogue", button.dataset.dialogue);
+ }));
+ const trios = {
+-  mira: "Mira al frente; Dorian y Theron detrás.",
+-  dorian: "Dorian al frente; Mira y Theron detrás.",
+-  theron: "Theron al frente; Mira y Dorian detrás.",
+-  kael: "Habla Kael; los tres compañeros siguen visibles a la izquierda."
++  mira: "Mira al frente, sin cambiar los centros del grupo.",
++  dorian: "Dorian al frente; Mira y Theron conservan su sitio detrás.",
++  theron: "Theron al frente; Mira y Dorian conservan su sitio detrás.",
++  kael: "Habla Kael; los tres centros de la izquierda permanecen en el mismo lugar."
+ };
+ all("[data-trio]").forEach(button => button.addEventListener("click", () => {
+-  const speaker = button.dataset.trio, file = "assets/trio-" + speaker + ".png";
++  const speaker = button.dataset.trio, file = "assets/trio-geometria-" + speaker + ".png";
+   $("#trio-image").src = file;
+   $("#trio-image").alt = trios[speaker];
+   $("#trio-caption").textContent = trios[speaker];
+   $("#enlarge-trio").dataset.enlarge = file;
+   choose("[data-trio]", "data-trio", speaker);
+ }));
++$("#toggle-guides").addEventListener("click", () => {
++  const visible = $("#trio-guides").hasAttribute("hidden");
++  $("#trio-guides").toggleAttribute("hidden", !visible);
++  $("#toggle-guides").setAttribute("aria-pressed", String(visible));
++  $("#toggle-guides").textContent = visible ? "Ocultar puntos y mitad" : "Ver puntos y mitad";
++});
+ all("[data-enlarge]").forEach(button => button.addEventListener("click", () => {
+   $("#zoom-image").src = button.dataset.enlarge;
+   $("#zoom-image").alt = button.dataset.alt;

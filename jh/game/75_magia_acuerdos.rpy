@@ -66,7 +66,7 @@ init 980 python:
         store.flags[clave]=True;store.flags['prueba_don_completada']=True
         if elemento=='sombra':store.flags['sombra_interior_derrotada']=True
         actualizar_definitivas();ritual_bendicion('prota',elemento)
-        if nuevo:agregar_diario('%s obtuvo %s al superar la prueba de su Don.'%(store.player_name or 'Kael',magia_especial_kael(elemento)['nombre']))
+        if nuevo:agregar_diario('%s obtuvo %s al superar la prueba de su Don.'%(store.player_name or 'Protagonista',magia_especial_kael(elemento)['nombre']))
         return nuevo
 
     _acuerdo_magias_original=magias_actor
@@ -161,10 +161,10 @@ init 980 python:
     _acuerdo_acciones_original=acciones_arcos_nodo
     def acciones_arcos_nodo(nodo):
         lista=list(_acuerdo_acciones_original(nodo))
-        if magia_sombra_disponible(nodo):lista.append(('Don de Sombra · Enfrentar el reflejo de Kael','magia_prueba_sombra'))
+        if magia_sombra_disponible(nodo):lista.append(('Don de Sombra · Enfrentar el reflejo de [player_name!q]','magia_prueba_sombra'))
         return lista
 
-    MANUAL_SECCIONES += [('Acuerdos de magia','Proteger reduce a la mitad el daño recibido. Caso confirmado de estados: 50% pasa a 30%; las demás tasas no tienen regla general nueva. Debilitamientos de ataque/defensa: atributo a dos tercios durante tres acciones del afectado. Disipar elimina buenos y malos. Holy de Wren se aprende al nivel 56 provisional; Kael/Luz la obtiene de su prueba. Espíritus, dioses contenidos y dioses verdaderos tienen repertorios distintos. Los valores requieren balance de campaña.')]
+    MANUAL_SECCIONES += [('Acuerdos de magia','Proteger reduce a la mitad el daño recibido. Caso confirmado de estados: 50% pasa a 30%; las demás tasas no tienen regla general nueva. Debilitamientos de ataque/defensa: atributo a dos tercios durante tres acciones del afectado. Disipar elimina buenos y malos. Holy de Wren se aprende al nivel 56 provisional; [player_name!q]/Luz la obtiene de su prueba. Espíritus, dioses contenidos y dioses verdaderos tienen repertorios distintos. Los valores requieren balance de campaña.')]
 
 label magia_prueba_sombra:
     if not magia_sombra_disponible():

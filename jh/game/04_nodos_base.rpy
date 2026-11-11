@@ -160,6 +160,7 @@ screen nodo_screen(nodo_id):
     for _npc_index, npc_id in enumerate(_npcs_nodo):
             $ pos_x, sprite_zoom = posicion_npc_nodo(nodo_id, npc_id, _npc_index, len(_npcs_nodo))
             $ sprite_name = dev_sprite_npc(npc_id) if config.developer and hasattr(store, "dev_sprite_npc") else npc_id + "1"
+            $ sprite_name = guardias_sprite_nodo(nodo_id, npc_id, sprite_name)
             $ sprite_zoom *= .78 if npc_id in ("thrain", "artesano_enano", "aprendiz_distrito", "cliente_nessa_frascos", "ayudante_thrain", "cuidador_coliseo", "barquero_muelle") else 1.0
             if renpy.has_image(sprite_name):
                 imagebutton:
@@ -257,6 +258,7 @@ label nodo_loop:
         $ audio_sync_world()
         scene expression NODOS[current_node]["bg"]
         call aviso_forja_nocturna
+        call retaguardia_explicar_si_procede
         call screen nodo_screen(current_node)
         $ choice = _return
         if choice is None:

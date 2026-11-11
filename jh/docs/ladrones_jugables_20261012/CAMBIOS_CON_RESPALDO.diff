@@ -1,0 +1,347 @@
+--- antes/AGENTS.md
++++ AGENTS.md
+@@ -1,3 +1,5 @@
++Gerardo · 12 octubre 2026: autoriza diseñar y aplicar seis dobles centrados en Kael y cinco triples por estrategia: Mira/Wren cura+ataque, Dorian/Sable físico, Mira/Theron mágico, Elyra/Sable debuffs, Elyra/Wren buffs. Ysolda fuera de combos (solo Holy en Ciudadela). Implementado en game/77_combos_estrategicos.rpy con arte de fusiones y animación compartida. Mantener Unión y dobles heredados. Costes/bonus provisionales; un turno por integrante. Entrega: [docs/combos_estrategicos_20261012/ENTREGA.md](docs/combos_estrategicos_20261012/ENTREGA.md).
++
+ Gerardo · 12 octubre 2026: icono propio para cada buff/debuff a los pies de aliados y enemigos; sin números ni texto, ocultos durante animaciones. Implementación visual en game/76_iconos_estados.rpy; catálogo y entrega en docs/iconos_estados_20261012/. No modificar efectos, probabilidades, duración ni combos por esta petición.
+ 
+ Autorización vigente de Gerardo · 12 octubre 2026 UTC: aplicar acuerdos de magia y progresión, superando notas anteriores de solo análisis/solo Wren. Disipar todos los estados; Proteger mitad y caso 50→30; debuffs dos tercios por tres acciones pendientes de confirmar rondas; Holy Wren tardío provisional 56; templos según Don y Destigio; Kael Sombra SOLO Don Sombra. Compañero de Kael excluido sin eliminar contenido. Balance post-game pendiente. Entrega: [docs/magia_acuerdos_20261012/ENTREGA.md](docs/magia_acuerdos_20261012/ENTREGA.md). Un worker y pruebas aisladas de prioridad baja; conservar terminal para revisión de Hernesto.
+@@ -309,3 +311,19 @@
+ ## Música V3 aplicada · 12 octubre 2026
+ 
+ Gerardo autoriza aplicar las 14 canciones V3 para probarlas en JH. Registro/selección en `game/76_audio_regiones_v3.rpy`; ciudades, cuevas, secta, continente final y viajes, con temas de jefe sólo para Dragón de la Falla y fases finales de Miasma. Contextos de barco/vuelo cierran al llegar o perder; cargar reafirma viaje/combate y conserva prioridad del puente, silencio/lluvia de Karmilla y gotera 90 s. V1/V2/V3 y 81 audios previos conservados; no integrar SFX/ambientes nuevos ni reconstruir demos por esta autorización. RenPy reproduce los 14, rutas/restauración/guardar-cargar y lint pasan en copia aislada. Entrega: [docs/audio_ampliacion_20261011/integracion_20261012/ENTREGA.txt](docs/audio_ampliacion_20261011/integracion_20261012/ENTREGA.txt).
++
++
++## Casino y teatro · 12 octubre 2026
++
++Gerardo autoriza cuatro juegos de apuestas con importe libre y cuatro actividades teatrales. Implementados en `game/77_ocio_teatro_casino.rpy` y módulo puro `game/python-packages/ocio_juegos.py`: moneda, dos dados, cubiletes con pista de Percepción y mayor/menor con riesgo/pago visibles; Casa de apuestas en Mercado Ballenar y desde el dueño, manteniendo su historia de Ysolda. Teatro de Extenia usa ID del borrador `nuevo_cont_principal_4`, al norte de la herrería en casilla libre (4,1) del mapa activo; ninguna otra ubicación desplazada. Música 46 piezas, ocho chistes, audición de Kael contra tres actores falsos y poesía de Mira presente/viva. Ensayo con PV ficticios: cancelación preventiva a umbral 20%, sin recursos reales, recompensas ni XP. Conservar partidas pendientes, retornos de temas/programa y despedida. Arte de actores/director/payaso y armas VISUALES sigue provisional/reutilizado; no presentarlo como diseño definitivo. Sólo JH, sin reconstruir demos. Reglas, guardar/cargar y combate real del ensayo pasan en copia aislada; entrega y capturas en `docs/ocio_20261012/ENTREGA.txt` y `qa/`. Respaldo de scripts anterior conservado. Un worker, prioridad baja, sin modificar áreas de otros agentes.
++
++
++## Gremio de ladrones y piratas jugables · 12 octubre 2026
++
++Gerardo autoriza implementar y preparar la misión completa; pide rescates sencillos por diálogos/NPC, sin minijuegos. Supera el estado documental de `docs/propuesta_rey_ladrones_20261011`. Principal: `game/77_gremio_ladrones.rpy`; [entrega y cómo jugar](docs/ladrones_jugables_20261012/ENTREGA.txt). Ren termina antes de abrir la cabaña; su testimonio ahora es un dirigente torturando a un ladrón en el sótano del monasterio, no experimentos ni pertenencia de Ren a la banda. Ciudadela dirigida por sabios del monasterio; la revolución del rey es una mentira para el grupo, su objetivo es el robo de reservas y fuga en barco. Voz con inspiración estructural en Dutch, sin copiar frases/imagen.
++
++Primera visita válida a la cabaña: descanso/captura automáticos, liberación una franja después, un rehén y tres días (nueve franjas). Dos activos y hasta un tercero disponible en reserva forman la comitiva; sin dos disponibles se avisa antes de iniciar. Elección de plan con compañero en Plaza Central; segundo acompaña en apoyo. Elyra/Sable/Theron: custodio en biblioteca, rescate contado por diálogos e intercambio con jefe opcional o salida. Mira: vigilancia nocturna/clave; Wren: localiza mecanismo y rompe runa; ambas liberan antes del jefe obligatorio. Dorian: puerta rota, tres oleadas de tres y rey; reintentos conservan oleadas. Rehén excluido de grupo/NPC/diario/carga, sin revivir muertos ni alterar arcos familiares. Plazo deja de contar para la extorsión al liberar al rehén; no permite omitir jefe obligatorio. Vencimiento aún con rehén: integración elegida libera y deja partir la banda, sin muerte automática.
++
++Rey Sombra: invisibilidad es buff positivo de evasión x2 durante tres acciones propias, no ocultación visual. Dos imitadores con mismos atributos/PM/evasión y PV normales; mismo tamaño visible. Daga: 50% aplicar un estado, luego 50/50 veneno/sangrado; protecciones normales conservadas. Imitador caído muestra ladrón normal un segundo. Retirada/derrota narrativa permiten volver; batalla sin premio automático duplicado. Balance provisional.
++
++Asalto día 30 conservado: liberar rehén antes de construir roster, la banda también parte si no se hizo la misión. Continuidad para guardadas posteriores al asalto. Tres encuentros piratas en viajes de barco, sin adquirir su barco oculto, sin restaurar el barco destruido del grupo. Casa obtenible al vencer o revisar abandono; descanso gratuito, reunión del epílogo allí si se obtuvo, incluso si se obtuvo en postgame. Arte reutilizado, no nueva producción ni cambios de demos/editor. F10 → Rey de los ladrones abre prueba temporal completa; vuelve restaurando partida y azar mediante el controlador de herramientas. QA real de recorridos/UI/guardar-cargar/IA/HUD/F10 y lint; combates narrativos abreviados para flujo, balance completo pendiente del playtest del autor.
+--- antes/game/23_recursos_manual.rpy
++++ game/23_recursos_manual.rpy
+@@ -123,7 +123,7 @@
+         ("Diálogo automático: a tu ritmo", "El botón Diálogo auto: sí/no de la barra inferior activa o detiene el avance de las frases. También puedes cambiarlo en Opciones, donde ves si está ACTIVADO o DESACTIVADO y ajustas el tiempo entre frases. Este modo avanza el texto, pero espera tu respuesta en las decisiones. El combate automático tiene su propio botón y realiza acciones de batalla: es un control distinto."),
+         ("Ratón y teclado", "Haz clic en botones para actuar. Clic en el diálogo, Espacio o Enter: siguiente frase. Esc o clic derecho: abrir el menú. F11: pantalla completa. H: ocultar o mostrar el texto. Atrás o RePág: volver a una frase anterior cuando sea posible. Usa la rueda del ratón para recorrer las páginas largas del manual y de los menús."),
+         ("Guardar, cargar y volver al inicio", "Guardar conserva tu progreso en una ranura, como una casilla para tu partida. Escoge una página y una ranura en Guardar: al terminar aparece Partida guardada correctamente. Cada ranura muestra la fecha y hora del último guardado. Cargar usa esas mismas páginas y ranuras para retomar la partida. Sobrescribir reemplaza el guardado anterior y pide confirmación. Guardados automáticos y rápidos están separados. La pestaña Guardar de la mochila abre estos mismos menús. Durante el combate no se puede guardar. En Opciones, Ir a la pantalla de inicio pide confirmación: guarda antes para conservar tus últimos avances."),
+-        ("Orientarse en Ciudadela", "La plaza es el centro. Al norte están la muralla y la entrada a las montañas; al sur, la avenida y la puerta principal hacia el bosque. El gremio queda al oeste de la plaza; el templo, al oeste del gremio. Debajo del templo está el orfanato, al oeste del barrio de refugiados. La biblioteca está al norte del gremio y al oeste de la muralla; el monasterio solo comunica con la biblioteca. El gremio también comunica al sur con el barrio y la muralla al este con el distrito artesanal. El muelle está al este de la posada de Marta. El Coliseo queda al este de la plaza. La botica está al este del distrito artesanal, al norte de la entrada del Coliseo. En la mochila, Mapa ofrece cuatro vistas: Ciudadela, Montañas del norte, Bosque del sur y Subsuelo. Cada ruta usa siempre los mismos lugares y direcciones. Una línea es un camino; un nodo marcado con × todavía no se puede alcanzar. Los encargos de Irene y las peticiones de los vecinos abren los sectores indicados en el Diario. En la ladera, el mirador está al este, las rocas al oeste y el paso al norte. Al salir por la puerta principal, el Camino Exterior conecta al sur con la cueva del refugio. Hacia el oeste se encuentran Adela y la Cueva del Eco; al este, el claro costero y el barranco. La cabaña queda al sur del barranco. El paso subterráneo de siete tramos se abre tras rescatar a Dorian y comunica con la Cueva de las Rocas. La mina está al oeste del fondo de la cantera. Estas rutas nuevas todavía no tienen misiones de ladrones ni combates de mazmorra."),
++        ("Orientarse en Ciudadela", "La plaza es el centro. Al norte están la muralla y la entrada a las montañas; al sur, la avenida y la puerta principal hacia el bosque. El gremio queda al oeste de la plaza; el templo, al oeste del gremio. Debajo del templo está el orfanato, al oeste del barrio de refugiados. La biblioteca está al norte del gremio y al oeste de la muralla; el monasterio solo comunica con la biblioteca. El gremio también comunica al sur con el barrio y la muralla al este con el distrito artesanal. El muelle está al este de la posada de Marta. El Coliseo queda al este de la plaza. La botica está al este del distrito artesanal, al norte de la entrada del Coliseo. En la mochila, Mapa ofrece cuatro vistas: Ciudadela, Montañas del norte, Bosque del sur y Subsuelo. Cada ruta usa siempre los mismos lugares y direcciones. Una línea es un camino; un nodo marcado con × todavía no se puede alcanzar. Los encargos de Irene y las peticiones de los vecinos abren los sectores indicados en el Diario. En la ladera, el mirador está al este, las rocas al oeste y el paso al norte. Al salir por la puerta principal, el Camino Exterior conecta al sur con la cueva del refugio. Hacia el oeste se encuentran Adela y la Cueva del Eco; al este, el claro costero y el barranco. La cabaña queda al sur del barranco. El paso subterráneo de siete tramos se abre tras rescatar a Dorian y comunica con la Cueva de las Rocas. La mina está al oeste del fondo de la cantera. La historia de los ladrones de la cabaña se abre tras terminar la misión de Ren. Lleva al menos dos compañeros disponibles: uno quedará retenido y tendrás tres días para resolver el trato. Los planes se eligen con el compañero de viaje en Plaza Central y avanzan mediante NPC. La guarida y su barco son cosas distintas: conseguir la casa no concede el barco."),
+         ("Mapa y exploración", "Un nodo es un lugar del mapa, por ejemplo la forja o la plaza. Usa las flechas o los destinos disponibles para moverte. Una flecha apagada indica que todavía no puedes pasar. Habla con los personajes presentes para recibir información o tareas. Los lugares y las personas disponibles cambian según tu progreso y la hora del día."),
+         ("Tiempo, descanso y fatiga", "Cada día tiene mañana, tarde y noche. Esperar / pasar el tiempo avanza una tanda. Dormir en tu habitación o en el refugio es gratis; una habitación en la posada de Marta cuesta 10 monedas y otros alojamientos cuestan 1. Dormir recupera salud y magia de los compañeros vivos y reinicia la fatiga. En esta demo el cansancio no reduce los atributos. Dormir no reanima a los caídos. Revisa tus recursos antes de salir a combatir."),
+         ("Mochila, grupo y diario", "La mochila reúne Objetos, Magia, Mapa, Grupo, Atributos, Bestiario, Diario, Manual y Guardar. Grupo permite elegir quién te acompaña; puedes llevar hasta [MAX_PARTY_SIZE] compañeros activos. Los disponibles que no estén activos no pelean. Diario muestra el objetivo principal, las tareas pendientes y las completadas. Si no sabes qué hacer, empieza por el Diario y después revisa el Mapa."),
+--- antes/game/04_nodos_base.rpy
++++ game/04_nodos_base.rpy
+@@ -301,6 +301,7 @@
+     if campana_activa():
+         jump campana_loop
+     while True:
++        call ladrones_eventos
+         $ normalizar_ubicacion_actual()
+         # Guardados antiguos podían conservar este loop en Ciudadela.
+         # Su controlador propio ejecuta horarios, misiones y acompañantes.
+@@ -500,6 +501,9 @@
+     return
+ 
+ label conversacion_npc(npc):
++    if npc in LD_NPCS:
++        call ladrones_conversacion(npc)
++        return
+     $ audio_dialogue_mode(True, npc)
+     # Si el jugador hace clic en un NPC visible, la conversación ocurre en el nodo actual.
+     # Los horarios mueven NPCs entre escenas, pero nunca cambian el fondo a mitad del diálogo.
+--- antes/game/31_ciudadela_dialogos.rpy
++++ game/31_ciudadela_dialogos.rpy
+@@ -782,6 +782,7 @@
+     $ flags["llegada_ciudadela"] = True
+ 
+     while True:
++        call ladrones_eventos
+         $ normalizar_ubicacion_actual()
+         call migrar_busqueda_dorian_cueva
+         if dia_ciudadela >= 30 and not flags.get("asalto_ciudadela_iniciado") and not flags.get("demo_destigio_resuelto"):
+@@ -843,6 +844,9 @@
+     return
+ 
+ label conversacion_npc_ciudadela(npc):
++    if npc in LD_NPCS:
++        call ladrones_conversacion(npc)
++        return
+     $ audio_dialogue_mode(True, npc)
+     $ iniciar_conversacion_nodo(npc)
+     if npc in ("old_nessa", "thrain", "marta"):
+--- antes/game/47_asalto_escenas.rpy
++++ game/47_asalto_escenas.rpy
+@@ -6,6 +6,7 @@
+     scene expression NODOS[current_node]["bg"]
+     "La Ciudadela despierta con su ruido de siempre: carros, voces y el olor del pan recién hecho."
+     "Por un momento, parece un día como cualquier otro."
++    call ladrones_asalto
+     $ asalto_preparar()
+     play sound "audio/sfx/world/campanas_asalto.wav"
+     "Una campanada corta la mañana. Después otra. Y otra, demasiado deprisa."
+--- antes/game/09_combate.rpy
++++ game/09_combate.rpy
+@@ -530,7 +530,7 @@
+ 
+         if actor is not None and actor in b.heroes:
+             label elegir_accion_combate:
+-            $ accion = comando_auto(actor) if getattr(b, "auto", False) else renpy.call_screen("battle_menu", actor=actor)
++            $ accion = comando_auto(actor) if getattr(b, "auto", False) else renpy.call_screen("teatro_menu_batalla" if getattr(b, "teatro_audicion", False) else "battle_menu", actor=actor)
+ 
+             if accion == "atacar":
+                 $ vivos = asalto_objetivos_directos()
+@@ -655,14 +655,17 @@
+ 
+             $ renpy.pause(0.08 if getattr(b, "auto", False) else 0.25, hard=True)
+             $ limpiar_poses_combate(b)
++            call ladrones_revelaciones
+ 
+         elif actor is not None:
+             $ b.mensaje = ejecutar_ia_enemigo(actor)
+             $ consumir_turno(actor, "atacar")
+             $ renpy.pause(0.12 if getattr(b, "auto", False) else 0.35, hard=True)
+             $ limpiar_poses_combate(b)
++            call ladrones_revelaciones
+ 
+ label battle_end:
++    call ladrones_revelaciones
+     hide screen ritual_ritmo
+     hide screen ritual_secuencia
+     $ ritual_actor_activo = None
+@@ -672,6 +675,11 @@
+     hide screen notify
+     $ b = store.combate_actual
+     hide screen battle_hud
++
++    if getattr(b, "teatro_audicion", False):
++        $ _teatro_exito = bool(b.ganada and not b.teatro_cancelada)
++        $ teatro_cerrar_audicion(b)
++        return _teatro_exito
+ 
+     python:
+         for _h in b.heroes:
+@@ -739,6 +747,8 @@
+         if getattr(b, "nonlethal", False):
+             if getattr(b, "derrota_narrativa", None) == "ren_control":
+                 "La patrulla nos hace retroceder. Ren se pierde entre quienes esperan en la puerta y vuelve a reunirse con nosotros dentro de la ciudad."
++            elif getattr(b, "derrota_narrativa", None) == "ladrones":
++                "La banda obliga al grupo a retroceder. Consiguen apartarse antes de quedar rodeados."
+             else:
+                 "La exhibición termina antes de que alguien resulte herido de verdad."
+             python:
+--- antes/game/69_campana_final.rpy
++++ game/69_campana_final.rpy
+@@ -185,6 +185,7 @@
+             "Elyra vuelve a abrir una ventana que había dejado cerrada. Hay lugares a los que todavía quiere regresar."
+         if campana_disponible("sable"):
+             "Sable se queda un rato junto al muelle. Cuando está lista, busca al grupo."
++        call ladrones_reunion_epilogo
+         centered "Historia y dirección\nZabat-code\n\nBraviestale · JH"
+         $ campana_cerrar_escena("creditos_campana")
+     $ campana_fijar_etapa("terminada")
+--- antes/game/68_campana_arcos.rpy
++++ game/68_campana_arcos.rpy
+@@ -95,6 +95,10 @@
+     return
+ 
+ label campana_conversacion_temas(npc):
++    if npc in LD_NPCS:
++        call ladrones_conversacion(npc)
++        $ despedir_conversacion()
++        return
+     if campana_region() == "ALD_REGRESO" and npc in ALDEA_REPARTO_RETORNO:
+         call campana_aldea_habitante(npc)
+         return
+--- antes/game/67_campana_viajes.rpy
++++ game/67_campana_viajes.rpy
+@@ -79,6 +79,10 @@
+     $ audio_scene_start("sea_voyage")
+     maese_ferro "Amarren las bolsas. No necesito probar que flotan."
+     gorrak "Cada cual tiene un turno. Si una cuerda se mueve, avisen antes de discutir quién la ató."
++    call ladrones_piratas
++    if not _return:
++        $ audio_scene_end()
++        return
+     call campana_charla_barco
+     if barco_estado.get("viajes",0)>0 and renpy.random.random()<.25:
+         "Ferro señala una estela que se acerca a la cubierta. Algo golpea el casco."
+--- antes/game/72_reunion_final.rpy
++++ game/72_reunion_final.rpy
+@@ -5,6 +5,9 @@
+ # ════════════════════════════════════════════════════════════════
+ 
+ label reunion_final:
++    if ladrones_historia.get("base"):
++        call ladrones_reunion_epilogo
++        return
+     $ todos_arcos = all(arc_stage.get(p, 0) >= 4 for p in ["dorian", "mira", "theron", "wren", "elyra", "sable"])
+     $ todos_vivos = not flags.get("bram_muerto", False) and not flags.get("ysolda_muerta", False)
+     $ nadie_caido = len(caidos) == 0
+--- antes/game/37_coliseo_fugitivo.rpy
++++ game/37_coliseo_fugitivo.rpy
+@@ -173,14 +173,15 @@
+     $ flags["ren_sin_peluca"] = True
+     show fugitivo_ren1 at sprite_dialogo
+     fugitivo_ren "Entré en el monasterio para robar un tesoro. Joyas, plata... comida y una cama para unos meses. No voy a decirte que fui allí a salvar a nadie."
+-    fugitivo_ren "Me equivoqué de escalera. Había un laboratorio abajo. Uno de los directores daba órdenes y tenían personas atadas a las mesas. Experimentaban con ellas."
+-    fugitivo_ren "No sé qué intentaban hacer. Escuché a alguien pedir agua. Cuando traté de abrir una puerta, un empleado me vio la cara. Escapé sin las joyas. Después apareció el cartel."
++    fugitivo_ren "Me equivoqué de escalera. Abajo, uno de los dirigentes tenía a un hombre atado. Lo golpeaba y le preguntaba quién lo había mandado a reconocer las reservas."
++    fugitivo_ren "Era un ladrón, por lo que alcancé a oír. No lo conocía ni sabía con quién trabajaba. Le oí pedir agua. Cuando intenté abrir la puerta, un empleado me vio la cara. Escapé sin las joyas. Después apareció el cartel."
++    $ flags["ren_testimonio_sotano"] = True
+     fugitivo_ren "He robado antes. Nunca lastimé a nadie. Ahora dicen que ataqué al que me vio; es más fácil buscar a un ladrón que escuchar lo que vio."
+     menu:
+         "¿Por qué acudiste a Bastián?":
+             fugitivo_ren "Participé en sus eventos cuando faltaban luchadores. Un día perdí hasta las botas. Él me pagó igual y me dejó dormir detrás de la arena. Era el único lugar donde todavía tenía un amigo."
+         "¿Tienes pruebas del laboratorio?":
+-            fugitivo_ren "Mi palabra y lo que vi. No te voy a vender una certeza que no puedo demostrar. Si alguien investiga, que no mande aviso antes de bajar."
++            fugitivo_ren "Mi palabra y lo que vi. No te voy a vender una certeza que no puedo demostrar. Si alguien busca a ese hombre, que recuerde que estaba en el sótano, cerca de las reservas."
+         "¿Qué harás en Extenia?":
+             fugitivo_ren "Buscar trabajo con la caravana. Sé hacer inventario y reconocer un candado malo. Preferiría cobrar por lo primero."
+     "Hacen turnos junto al fuego. Nadie llega durante la noche; al clarear se oyen las ruedas de una caravana."
+@@ -208,14 +209,14 @@
+     scene bg_extenia
+     show fugitivo_ren1 at sprite_dialogo
+     fugitivo_ren "¡Tú! Ahora cuento cajas, no cerraduras. La caravana cumplió su palabra."
+-    fugitivo_ren "Bastián escribió: el empleado admitió que lo obligaron a acusarme. No hubo robo ni agresión aquella noche. Del laboratorio todavía nadie quiere hablar."
++    fugitivo_ren "Bastián escribió: el empleado admitió que lo obligaron a acusarme. No hubo robo ni agresión aquella noche. Del hombre que tenían abajo todavía nadie quiere hablar."
+     menu:
+         "¿Te vas a quedar aquí?":
+             fugitivo_ren "Por ahora. Tengo un catre, un sueldo y alguien que nota si no vuelvo. Es más de lo que creía posible."
+         "No olvidé lo que contaste del monasterio":
+             fugitivo_ren "Yo tampoco. Ojalá quienes quedaron dentro encuentren una salida sin tener que usar otra cara."
+     $ fugitivo_reencuentro = True
+-    $ agregar_diario("Encontré a Ren en Extenia, trabajando con la caravana. Su acusación fue retirada; su testimonio sobre el laboratorio sigue sin investigarse.")
++    $ agregar_diario("Encontré a Ren en Extenia, trabajando con la caravana. Su acusación fue retirada; su testimonio sobre el detenido del sótano sigue sin aclararse.")
+     hide fugitivo_ren1
+     return
+ 
+--- antes/game/99_dev_herramientas.rpy
++++ game/99_dev_herramientas.rpy
+@@ -66,6 +66,7 @@
+                 textbutton "Simulador de arte · fondos, sprites, expresiones y audio" action [Hide("dev_herramientas"), Show("dev_simulador_arte")]
+                 textbutton "Fondos y personajes provisionales · desarrollar el guion" action [Hide("dev_herramientas"), Show("dev_placeholders")] sensitive bool(DEV_PLACEHOLDERS)
+                 textbutton "Battle Lab · enemigos y duelos de Gorrak / Sable" action Function(dev_abrir_prueba, "battle_lab_start") sensitive (combate_actual is None)
++                textbutton "Rey de los ladrones · Probar misión completa (partida temporal)" action Function(dev_abrir_prueba, "ld_prueba_inicio") sensitive (combate_actual is None)
+                 textbutton "GameShark · atributos, objetos, mundo y auditoría" action [Hide("dev_herramientas"), Show("gameshark_panel")]
+                 text "Pruebas de conversación y expresiones" size 20 color "#f4dfad"
+                 hbox:
+@@ -161,3 +162,70 @@
+                                 text_size 13
+                                 xsize 302
+                                 action (Function(dev_audio_previa, _archivo) if categoria == "Audio" else SetScreenVariable("fondo" if _archivo.startswith("images/bg/") else ("sprite1" if capa == 1 else "sprite2"), _archivo))
++
++# Prueba manual de la misión; dev_abrir_prueba restaura el estado al salir.
++default ld_prueba_activa = False
++
++screen ld_prueba_control():
++    zorder 245
++    if ld_prueba_activa:
++        key "K_F10" action Jump("ld_prueba_fin")
++        frame:
++            xpos 18 ypos 675 padding (10,5) background Solid("#17130ddd")
++            textbutton "Terminar prueba y restaurar partida · F10" text_size 16 action Jump("ld_prueba_fin")
++
++label ld_prueba_inicio:
++    if not config.developer:
++        return
++    "Esta prueba es temporal. Al terminar con F10 se restaura la partida desde la que abriste Herramientas. Elige el compañero cuyo plan quieres probar; podrás decidir quién queda retenido."
++    call screen campana_lista_opciones("Plan que quieres tener disponible",[(pid,nombre_personaje(pid)) for pid in ("elyra","sable","theron","mira","wren","dorian")])
++    if _return not in ("elyra","sable","theron","mira","wren","dorian"):
++        return
++    $ _ld_prueba_plan=_return
++    python:
++        # Conservar las claves base que los horarios antiguos consultan directamente.
++        flags.update(llegada_ciudadela=True,dorian_recuperado=True,dorian_perdido=False,acceso_monasterio=True,
++            tutorial_don_obtenido=True,forastero_partio=True,asalto_ciudadela_iniciado=False,
++            demo_destigio_resuelto=False,dorian_en_formacion=False,companeros_capturados=[],
++            reunion_base_ladrones=False,ladrones_base_conseguida=False)
++        for _pid in ("mira","dorian","theron","wren","elyra","sable"):
++            flags[_pid+"_muerto"]=False
++            flags[_pid+"_muerta"]=False
++            flags[_pid+"_reclutado"]=False
++            flags[_pid+"_reclutada"]=False
++        caidos.clear()
++        continuidad_personajes.clear()
++        personajes_muertos.clear() if hasattr(store,"personajes_muertos") else None
++        campana_etapa="previa"
++        asalto={}
++        fugitivo_estado="rescatado"
++        dia=10;dia_ciudadela=10;bloque="mañana"
++        nivel=12;player_don="luz";arma_elegida="manolimpia"
++        _f=fila_progresion("prota",12)
++        fuerza=_f["fue"];defensa=_f["def"];agilidad=_f["agi"];vitalidad=_f["vit"]
++        intelecto=_f["int"];sabiduria=_f["sab"];voluntad=_f["vol"];percepcion=_f["per"];suerte=_f["sue"]
++        oro=100
++        inventario.update(pocion=10,antidoto=10,eter=5,reanimador=3)
++        ladrones_historia={"version":1,"fase":"cerrada","rehen":None,"salieron":[],"plan":None,"limite":None,"entrada":False,"base":False,"oleadas":0,"piratas":False,"encuentros_mar":0,"ultimo_viaje":-1,"ultimo_nodo":None,"aviso":None,"premios":[],"grupo_antes":[]}
++        _crew=list(dict.fromkeys([_ld_prueba_plan,"mira","wren","sable"]))[:3]
++        party_activa[:]=_crew[:2];party_reserva[:]=_crew[2:]
++        for _pid in _crew: flags[_pid+"_reclutado"]=True
++        flags["wren_combates_restantes"]=0
++        flags["wren_reclutada"]="wren" in _crew
++        estados_party.clear()
++        restaurar_grupo()
++        gameshark_god_mode=False;gameshark_one_hit=False
++        current_node="costa_barranco"
++        ld_prueba_activa=True
++    show screen ld_prueba_control
++    call ciudadela_loop
++    jump ld_prueba_fin
++
++label ld_prueba_fin:
++    hide screen ld_prueba_control
++    hide screen battle_hud
++    hide screen ritual_ritmo
++    hide screen ritual_secuencia
++    $ combate_actual=None
++    $ ld_prueba_activa=False
++    return
+--- antes/game/65_campana_nodos.rpy
++++ game/65_campana_nodos.rpy
+@@ -142,6 +142,7 @@
+ label campana_loop:
+     $ campana_migrar()
+     while True:
++        call ladrones_eventos
+         $ campana_normalizar_equipo()
+         $ normalizar_ubicacion_actual()
+         $ audio_sync_world()
+--- antes/docs/wiki_lore/misiones/costa_y_extenia.md
++++ docs/wiki_lore/misiones/costa_y_extenia.md
+@@ -28,3 +28,10 @@
+ - [game/37_coliseo_fugitivo.rpy](../fuentes/textos/F-2359d96ff1e3.md) · original: [37_coliseo_fugitivo.rpy](</home/gerardo/Desktop/btm/jh/game/37_coliseo_fugitivo.rpy>)
+ - [game/60_bosque_costa_mina.rpy](../fuentes/textos/F-ff67b45dba02.md) · original: [60_bosque_costa_mina.rpy](</home/gerardo/Desktop/btm/jh/game/60_bosque_costa_mina.rpy>)
+ - [docs/norte_ciudadela_20261007/ENTREGA.md](../fuentes/textos/F-bcc004882b6f.md) · original: [ENTREGA.md](</home/gerardo/Desktop/btm/jh/docs/norte_ciudadela_20261007/ENTREGA.md>)
++
++
++## Ladrones de la cabaña · implementación del autor, 12 octubre 2026
++
++La nota de pendientes anterior queda superada para esta historia: `game/77_gremio_ladrones.rpy` conecta cabaña, guarida, captura, un rehén, plazo de tres días y seis planes por NPC. Ren debe tener su misión cerrada; su testimonio ahora trata de un ladrón torturado en el monasterio. El rey miente sobre la revolución: busca robar las reservas y partir en un barco oculto. Mira/Wren rescatan directamente y enfrentan al jefe; Dorian tiene tres batallas de tres ladrones antes del rey; Elyra/Sable/Theron resuelven el rescate del detenido por diálogos y el intercambio deja elegir pelear o salir.
++
++El asalto libera al rehén antes de sus rescates. Si no se hizo la misión, la banda también huye y aparece como piratas en viajes posteriores. Conseguir la casa no concede el barco. La reunión del epílogo puede celebrarse allí. [Cómo jugar, decisiones y límites](../../ladrones_jugables_20261012/ENTREGA.txt). El resto de propuestas costeras permanece sin aprobar por esta anotación.
+--- antes/docs/wiki_lore/personajes/Ren.md
++++ docs/wiki_lore/personajes/Ren.md
+@@ -4,7 +4,7 @@
+ 
+ **Estado:** documentado en el proyecto; no ratificado automáticamente por el autor.
+ 
+-Fugitivo del arco del Coliseo; aparece inicialmente bajo la identidad de Viajera. Su relato vincula una tentativa de robo con el descubrimiento de experimentos. Tratar el testimonio como lo que el personaje cuenta, pendiente de ratificación autoral.
++Fugitivo del arco del Coliseo; aparece inicialmente bajo la identidad de Viajera. Actualización del autor aplicada el 12 octubre: su tentativa de robo lo lleva al sótano del monasterio, donde ve a un dirigente torturando a un ladrón detenido. Ren no conoce la banda ni pertenece a ella. Se conserva escolta, denuncia, recompensa y retirada de las falsas acusaciones; se sustituye el testimonio antiguo sobre experimentos para conectar la nueva historia de la cabaña.
+ 
+ ## Fuente
+ 
+@@ -13,3 +13,6 @@
+ ## Pendiente
+ 
+ Confirmar continuidad y ampliar solo con decisiones del autor.
++
++
++La cabaña se abre después de cerrar la misión de Ren; la nueva liberación del detenido avanza por NPC y planes de compañeros. [Entrega jugable](../../ladrones_jugables_20261012/ENTREGA.txt).

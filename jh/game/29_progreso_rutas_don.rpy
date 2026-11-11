@@ -5,7 +5,7 @@ init python:
 
     }
 
-    # Portador que entrega cada prueba de Don. No usar "Destigio" en la aldea:
+    # Portador que entrega cada prueba de Don. No usar "Forastero" en la aldea:
     # el Forastero se presenta como investigador y solo la prueba de Sombra es suya.
     PORTADORES_PRUEBA_DON = {
         "luz": "Ysolda",

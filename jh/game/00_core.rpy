@@ -280,7 +280,8 @@ default flags = {
     "mira_en_party": False,
     "mira_madre_congelada": False,
     "mira_madre_curada": False,
-    "ralf_vivo": False,
+    "ralf_vivo": True,
+    "ralf_initial_state_version": 1,
     "morwena_derrotada": False,
     "ysolda_muerta": False,
     "llegada_ciudadela": False,
@@ -399,6 +400,9 @@ label after_load:
             asegurar_recursos(_pid)
     $ audio_sync_world()
     if campana_activa() and combate_actual is None and asalto.get("fase") == "terminado" and campana_etapa == "recuperacion":
+        # Restore after_load dynamic values (notably _begin_rollback) before
+        # leaving its call. Otherwise future progress is lost on loading.
+        $ renpy.pop_call()
         jump campana_loop
     return
 

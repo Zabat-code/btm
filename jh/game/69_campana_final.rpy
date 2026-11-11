@@ -86,39 +86,18 @@ label campana_combate_final:
         "Prepararme primero":
             return
     scene bg_continente_olvidado
-    "El contenedor está junto a una grieta de Miasma. Ysolda permanece inmóvil detrás del cristal."
-    p "Ysolda."
-    destigio "No abras el contenedor. Dos cuerpos se perdieron antes de que pudiera medir esta reacción. El de ella está resistiendo."
-    p "Se acabó. Aléjate del contenedor."
-    destigio "Quieren llevársela y dejarme esperando a que este cuerpo se agote. No aceptaré ese resultado."
-    if final_estado.get("fase",0) < 1:
-        $ _camp_destigio1 = campana_enemigo("Destigio",38,"campana_destigio",1.5,"sombra","destigio_final")
-        call iniciar_batalla([_camp_destigio1],"bg_combate_final")
-        if not _return:
-            return
-        $ final_estado["fase"] = 1
-    "Destigio reúne más energía. La piel de sus manos se abre antes de que termine el gesto."
-    destigio "La degradación se ha acelerado… No. Todavía no."
-    "Su siguiente paso deja una mancha oscura. El grupo lo ha obligado a usar más de lo que puede soportar."
-    if final_estado.get("fase",0) < 2:
-        $ _camp_destigio2 = campana_enemigo("Destigio · huésped quebrado",39,"campana_destigio",1.7,"sombra","destigio_final")
-        call iniciar_batalla([_camp_destigio2],"bg_combate_final")
-        if not _return:
-            return
-        $ final_estado["fase"] = 2
-    "Destigio pierde una rodilla contra el suelo. Mira el contenedor y arrastra hacia él el cuerpo que se deshace."
-    destigio "No voy a morir dentro de esto."
-    "Se lanza al Miasma con el contenedor. El cristal revienta y una figura alada se incorpora entre la Luz y la Sombra."
-    $ flags["ysolda_poseida"] = True
-    "Lucyfer es inmune a la magia elemental y a los estados. Los golpes físicos y los ataques sin elemento pueden dañarlo; curar y defender siguen funcionando."
-    if final_estado.get("fase",0) < 3:
-        $ _camp_lucifer = campana_enemigo("Lucyfer",40,"campana_lucifer",2.1,"luz","lucifer_campana")
-        $ _camp_lucifer.afinidades_elementales = {e:"nulo" for e in ("fuego","agua","tierra","aire","luz","sombra")}
-        $ _camp_lucifer.inmune_estados = True
-        call iniciar_batalla([_camp_lucifer],"bg_combate_final")
-        if not _return:
-            return
-        $ final_estado["fase"] = 3
+    # New battle module only; keep A's entry gates and epilogue calls below.
+    if btm_b_route(dia, avion_estado)["late"]:
+        "El contenedor está abierto y vacío. El Miasma ocupa la sala."
+    elif final_estado.get("fase", 0) == 0 and not final_estado.get("btm_b"):
+        "El contenedor está junto al lago de Miasma. Ysolda permanece inmóvil detrás del cristal."
+        p "Ysolda."
+        destigio "No abras el contenedor. Dos cuerpos se perdieron antes de que pudiera medir esta reacción. El de ella está resistiendo."
+        p "Se acabó. Aléjate del contenedor."
+        destigio "Quieren llevársela y dejarme esperando a que este cuerpo se agote. No aceptaré ese resultado."
+    call btm_b_run_final
+    if not _return:
+        return
     $ campana_fijar_etapa("despedida")
     call campana_despedida
     call campana_creditos
@@ -127,70 +106,86 @@ label campana_combate_final:
 label campana_despedida:
     if "despedida_ysolda" in campana_escenas:
         return
-    "La figura alada se queda inmóvil. Por un instante, Ysolda consigue mirar al grupo con sus propios ojos."
+    # Old native saves may return past the new phase loop; farewell cannot
+    # certify a pending final. Shared entry catches all old battle call sites.
+    if campana_etapa == "despedida" and btm_b_farewell_needs_battle():
+        call btm_b_run_final
+        if not _return:
+            $ campana_fijar_etapa("continente_final")
+            return
+    "La forma colosal se queda inmóvil y el Miasma empieza a ceder. Por un instante, Ysolda consigue mirar al grupo con sus propios ojos."
     ysolda "Ahora. Salgan."
     p "¡Espera!"
     ysolda "Holy."
     $ audio_magic({"elemento":"luz","tipo":"ofensiva"})
     scene white
     with Dissolve(.3)
-    "La Luz nace dentro del cuerpo compartido. El suelo se abre y el techo cae sobre la grieta."
+    "La Luz nace dentro del cuerpo compartido y atraviesa el Miasma. Los restos del laboratorio caen sobre la grieta."
     scene bg_continente_olvidado
     if flags.get("ruta_escape_preparada"):
         "Las marcas permiten encontrar el paso entre el polvo. El grupo vuelve hacia el claro sin perderse entre las ruinas."
     else:
         "El aire de la grieta señala una abertura hacia el exterior. El grupo consigue atravesarla entre los escombros."
-    "Una silueta se levanta detrás. Sus alas se deshacen y Ysolda cae sobre las piedras."
+    "Una silueta se levanta detrás. El Miasma que la rodea se deshace y Ysolda cae sobre las piedras."
     "De su cuerpo sale un humo negro. La voz de Destigio se rompe mientras intenta reunirse."
     destigio "No… Otro cuerpo. Tiene que haber otro…"
     "El humo se dispersa antes de alcanzar otro huésped. La voz se apaga."
     $ flags["destigio_muerto"] = True
+    $ flags["almas_liberadas"] = True
     $ flags["ysolda_poseida"] = False
-    $ flags["ysolda_sacrificada"] = True
-    "[player_name!q] llega hasta Ysolda y le sostiene la mano. La magia ha dejado un daño que el cuerpo ya no puede soportar."
-    p "Te encontramos. Podemos llevarte…"
-    ysolda "Me encontraron. Me sacaron de allí."
-    "[player_name!q] intenta responder y empieza a llorar. Ysolda aprieta sus dedos con la fuerza que le queda."
-    ysolda "Sé valiente, [player_name!q]. Eres capaz de muchas cosas. No tienes que hacerlas todas solo."
-    ysolda "Gracias por salvarme."
-    "El apretón se afloja. [player_name!q] se queda a su lado. Nadie le pide que se levante todavía."
-    $ flags["ysolda_muerta"] = True
-    $ flags["ysolda_viva"] = False
-    $ flags["ysolda_secuestrada"] = False
-    $ campana_estado_personaje("ysolda","muerto","Sacrificio final")
+    $ _camp_ysolda_vive = avion_estado.get("ruta_directa_ysolda", False) and (dia - avion_estado.get("dia_obtencion", dia)) < 15
+    if _camp_ysolda_vive:
+        $ flags["ysolda_sacrificada"] = False
+        $ flags["ysolda_muerta"] = False
+        $ flags["ysolda_muerto"] = False
+        $ flags["ysolda_viva"] = True
+        $ flags["ysolda_secuestrada"] = False
+        "[player_name!q] llega hasta Ysolda. El pulso sigue."
+        ysolda "Sabía que vendrían."
+        ysolda "Todavía estoy aquí. No pienso desperdiciarlo."
+        $ campana_estado_personaje("ysolda","disponible","Rescatada a tiempo")
+        $ agregar_diario("El grupo llegó al Continente Olvidado sin desviarse. Ysolda recuperó su voluntad y lanzó Holy desde el cuerpo compartido. Destigio fue destruido y ella sobrevivió.")
+    else:
+        $ flags["ysolda_sacrificada"] = True
+        "[player_name!q] llega hasta Ysolda y le sostiene la mano. La magia ha dejado un daño que el cuerpo ya no puede soportar."
+        p "Te encontramos. Podemos llevarte…"
+        ysolda "Me encontraron. Me sacaron de allí."
+        "[player_name!q] intenta responder y empieza a llorar. Ysolda aprieta sus dedos con la fuerza que le queda."
+        ysolda "Sé valiente, [player_name!q]. Eres capaz de muchas cosas. No tienes que hacerlas todas solo."
+        ysolda "Gracias por salvarme."
+        "El apretón se afloja. [player_name!q] se queda a su lado. Nadie le pide que se levante todavía."
+        $ flags["ysolda_muerta"] = True
+        $ flags["ysolda_viva"] = False
+        $ flags["ysolda_secuestrada"] = False
+        $ campana_estado_personaje("ysolda","muerto","Sacrificio final")
+        $ agregar_diario("Ysolda recuperó su voluntad y lanzó Holy desde el cuerpo compartido. Destigio fue destruido definitivamente. Ella murió tras despedirse y agradecer que la hubiéramos liberado.")
     $ final_estado["terminado"] = True
     $ flags["escape_continente"] = True
     $ campana_cerrar_escena("despedida_ysolda")
-    $ agregar_diario("Ysolda recuperó su voluntad y lanzó Holy desde el cuerpo compartido. Destigio fue destruido definitivamente. Ella murió tras despedirse y agradecer que la hubiéramos liberado.")
+    # The ordinary ending goes directly to credits; its postgame flight list
+    # does not return to FINAL, so show this existing consequence on escape.
+    call cierre_brotes_continente
+    return
+
+label campana_reunion_final:
+    call reunion_final
     return
 
 label campana_creditos:
     if "creditos_campana" not in campana_escenas:
         scene black
         centered "BRAVIESTALE"
-        "El regreso no borra lo ocurrido. En Ciudadela, los heridos reciben la ayuda que fue posible reunir. En el Coliseo, el nombre de Gorrak queda entre las historias que cuentan quienes volvieron."
-        if campana_disponible("mira"):
-            if flags.get("mira_madre_curada"):
-                "Mira vuelve a sentarse junto a Miranda. Las tareas siguen allí; esta vez puede compartirlas."
-            else:
-                "Mira conserva sus apuntes de tratamiento. Aún tiene preguntas que quiere resolver."
-        if campana_disponible("dorian"):
-            if flags.get("arco_dorian_completado"):
-                "Dorian encuentra tiempo para escuchar a Héctor sin prepararse una respuesta. Después discuten por cómo apilar leña."
-            else:
-                "Dorian sigue pensando en su familia. Ya sabe que no tiene que buscarla solo."
-        if dorian_sable_epilogo_conjunto():
-            $ flags["dorian_con_sable_epilogo"] = True
-            "Dorian y Sable comparten una bebida y discuten sobre entrenamiento. No necesitan convertirse en pareja para entenderse."
-        if campana_disponible("wren"):
-            "Wren revisa sus bolsas antes de volver con Ralf. Deja que alguien más cargue una de ellas."
-        if campana_disponible("theron"):
-            "Theron conserva las correcciones junto a sus notas antiguas. No arranca las páginas donde se equivocó."
-        if campana_disponible("elyra"):
-            "Elyra vuelve a abrir una ventana que había dejado cerrada. Hay lugares a los que todavía quiere regresar."
-        if campana_disponible("sable"):
-            "Sable se queda un rato junto al muelle. Cuando está lista, busca al grupo."
+        "El regreso no borra lo ocurrido. En Ciudadela, los heridos reciben la ayuda que fue posible reunir."
+        if not campana_vivo("gorrak"):
+            "En el Coliseo, el nombre de Gorrak queda entre las historias que cuentan quienes volvieron."
+        call cierre_epilogos_grupo
         call ladrones_reunion_epilogo
+        if c17_fiesta_lista():
+            menu:
+                "Reunirnos ahora para la fiesta de completitud":
+                    call campana_reunion_final
+                "Continuar los asuntos pendientes y reunirnos después":
+                    pass
         centered "Historia y dirección\nZabat-code\n\nBraviestale · JH"
         $ campana_cerrar_escena("creditos_campana")
     $ campana_fijar_etapa("terminada")
@@ -198,7 +193,10 @@ label campana_creditos:
     $ renpy.save("campana-completada")
     menu:
         "Continuar los asuntos pendientes después del final":
-            "La exploración continúa después de la despedida. Ysolda y Gorrak permanecen muertos; el barco destruido no vuelve. El avión permite regresar a las ciudades."
+            if flags.get("ysolda_viva", False):
+                "La exploración continúa después de la despedida. Ysolda sobrevivió; Gorrak permanece muerto y el barco destruido no vuelve. El avión permite regresar a las ciudades."
+            else:
+                "La exploración continúa después de la despedida. Ysolda y Gorrak permanecen muertos; el barco destruido no vuelve. El avión permite regresar a las ciudades."
             return
         "Cargar la partida anterior al tramo final" if renpy.can_load("antes-final"):
             $ renpy.load("antes-final")

@@ -47,7 +47,7 @@ init 998 python:
         nodo=getattr(store,'current_node',None)
         if fondo.startswith(('bg_barco_','bg_combate_barco')) or NODOS.get(nodo,{}).get('region_campana')=='BARCO':
             return 'battle_ship_theme'
-        # Mantener duelos del Coliseo; no confundir Destigio de la demo con el final.
+        # Mantener duelos del Coliseo; no confundir el Forastero de la demo con el final.
         if getattr(battle, "nonlethal", False) or getattr(store, "current_node", None) == "coliseo":
             return _audio_v3_battle_anterior(battle)
         enemies = getattr(battle, "enemies", []) or []
@@ -84,6 +84,8 @@ init 998 python:
         if battle is not None:
             _audio_play("music", AUDIO_MUSIC[audio_battle_theme(battle)], True, .35, .25, .76)
             renpy.music.set_volume(.18, delay=.25, channel="ambience")
+        elif getattr(store, "teatro_escuchando", False) and getattr(store, "audio_scene_music", None):
+            teatro_reproducir(store.audio_scene_music)
         else:
             audio_restore_world()
 

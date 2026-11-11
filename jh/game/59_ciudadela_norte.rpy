@@ -238,7 +238,7 @@ init 280 python:
                      "buscar_dorian":"Desde la puerta principal baja al camino exterior. Avanza al oeste por el sendero hasta Adela y continúa al oeste a la cueva.",
                      "gremio_ciclope":ENCARGOS_GREMIO["ciclope"]["objetivo"]}
         if store.fugitivo_estado == "en_ruta":
-            objetivos["escolta_bastian"] = "Desde la muralla sube por la puerta de las montañas y la ladera hasta el paso; gira al este y luego al norte al campamento. Acampa y espera la caravana; también puedes denunciarlo a las soldadas del Coliseo."
+            objetivos["escolta_bastian"] = "Desde la muralla sube por la puerta de las montañas y la ladera hasta el paso; gira al este y luego al norte al campamento. Acampa y espera la caravana; también puedes denunciarlo a la guardia del Coliseo."
         if not store.flags.get("ysolda_libros_en_mochila") and not store.flags.get("ysolda_libros_recuperados"):
             objetivos["ysolda_libros"] = "Desde el camino exterior entra al sur en la cueva del refugio. Recupera los libros y entrégalos a Ysolda."
         for mid, objetivo in objetivos.items():

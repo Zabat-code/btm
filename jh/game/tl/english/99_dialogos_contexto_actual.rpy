@@ -155,7 +155,7 @@ translate english miranda_explicar_pociones_49fd1153:
     p "You know me. You could sell me the whole shelf."
 
 translate english miranda_explicar_pociones_1fcafa4b:
-    miranda "Then I'd have to come looking for you because you couldn't carry it. Let's start with knowing what you're buying."
+    miranda "Then I'd have to come looking for you because you couldn't carry it. Let's start by making sure you know what you're buying."
 
 translate english miranda_explicar_pociones_449cf9d0:
     p "How do I know which one to use when someone's hurt?"
@@ -179,7 +179,7 @@ translate english dialogo_gorrak_coliseo_66b7a808:
     p "What did you see from your side?"
 
 translate english dialogo_gorrak_coliseo_60f5fca8:
-    gorrak "You knew how to answer me, and then you backed it up. Your mouth opens the show. Your legs have to finish it."
+    gorrak "You knew how to answer me, and then you backed it up. Talking starts the show; your legs have to finish it."
 
 translate english dialogo_gorrak_coliseo_0f9343e0:
     gorrak "That you'd rather fight than talk. Fair enough. But if you never look at the stands, you won't know whether they're behind you or looking for the exit."
@@ -223,3 +223,34 @@ translate english dialogo_gorrak_coliseo_84177922:
 translate english dialogo_gorrak_coliseo_bd273dbc:
     gorrak "Tell Bastián. He handles the bill and the schedule. I handle making you work for it."
 
+
+# Training with Dorian and the temple: native IDs for the source dialogue.
+translate english entrenar_con_dorian_bc338985:
+    dorian "First I need to recover. Let's go to the temple before training."
+
+translate english entrenar_con_dorian_a7e22b85:
+    dorian "Before we fight: a weapon's stats matter as much as its style."
+
+translate english entrenar_con_dorian_f71d1a36:
+    dorian "Changing your build can change how you approach a fight."
+
+translate english entrenar_con_dorian_0d31f885:
+    "Dorian is waiting for you at the training grounds."
+
+translate english entrenar_con_dorian_142ed425:
+    dorian "Ready to train?"
+
+translate english entrenar_con_dorian_68d3c236:
+    "Well done!"
+
+translate english entrenar_con_dorian_ef02cd65:
+    dorian "Good work, [player_name]."
+
+translate english entrenar_con_dorian_057d6872:
+    "You need to rest."
+
+translate english resucitar_en_templo_375d4b34:
+    ysolda "You have no fallen companions."
+
+translate english resucitar_en_templo_e808c438:
+    ysolda "Here in Aldenbrock, I won't charge you to bring someone back to life."
