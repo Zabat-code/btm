@@ -180,5 +180,5 @@ label qa_exportar_expresiones:
             for _expr in ("neutral", "feliz", "triste", "enojado", "sorprendido"):
                 _composicion = expresion_compuesta(_pid, _expr)
                 _superficie = renpy.load_surface(_composicion)
-                renpy.pygame.image.save(_superficie, str(_carpeta / (_expr + ".png")))
+                renpy.pygame.image.save(_superficie, str(_carpeta / (_expr + ".webp")))
     $ renpy.quit()

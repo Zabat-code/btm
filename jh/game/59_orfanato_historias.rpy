@@ -1,9 +1,9 @@
 # Habitantes del orfanato y dos encargos con consecuencias persistentes.
 define milo_orfanato = Character("Milo", color="#a7c9df")
 define nico_orfanato = Character("Nico", color="#c3d19c")
-image milo_orfanato1 = "images/sprites/milo-orfanato-v1.png"
-image nico_orfanato1 = "images/sprites/nico-orfanato-v1.png"
-image bg_orfanato = Transform("images/bg/bg_orfanato-ciudadela-v1.png", xysize=(1280,720))
+image milo_orfanato1 = "images/sprites/milo-orfanato-v1.webp"
+image nico_orfanato1 = "images/sprites/nico-orfanato-v1.webp"
+image bg_orfanato = Transform("images/bg/bg_orfanato-ciudadela-v1.webp", xysize=(1280,720))
 default milo_tratamiento = "sin_aceptar"
 default pan_orfanato = "sin_aceptar"
 

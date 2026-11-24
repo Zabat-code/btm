@@ -6,12 +6,12 @@ define ld_vigia = Character("Vigilante de la cabaña", color="#cab99b")
 define ld_cautivo = Character("Ladrón capturado", color="#c2baaa")
 define ld_sabio = Character("Custodio del monasterio", color="#c0c8d1")
 define ld_companero = Character("Compañero de viaje", color="#d4c7ac")
-image ld_rey1 = "images/sprites/rey_ladrones-anime-v1.png"
-image ld_vigia1 = "images/enemigos/ladron-anime-v2.png"
-image ld_cautivo1 = "images/enemigos/ladron-anime-v2.png"
-image ld_sabio1 = "images/sprites/soldado1.png"
-image ld_companero1 = "images/sprites/civil_artesano-v2.png"
-image ld_rey_combate = "images/sprites/rey_ladrones-anime-v1.png"
+image ld_rey1 = "images/sprites/rey_ladrones-anime-v1.webp"
+image ld_vigia1 = "images/enemigos/ladron-anime-v2.webp"
+image ld_cautivo1 = "images/enemigos/ladron-anime-v2.webp"
+image ld_sabio1 = "images/sprites/soldado1.webp"
+image ld_companero1 = "images/sprites/civil_artesano-v2.webp"
+image ld_rey_combate = "images/sprites/rey_ladrones-anime-v1.webp"
 
 init 987 python:
     import copy as _ld_copy
@@ -22,9 +22,9 @@ init 987 python:
         getattr(store,_ld_pid).callback = _ld_functools.partial(mostrar_interlocutor,_ld_pid)
         HORARIOS[_ld_pid] = ["mañana","tarde","noche"]
     NODOS["ladrones_guarida"] = {"bg":"bg_sotano_bram","npcs":["ld_rey","ld_cautivo"],"conexiones":{"norte":"costa_cabana"}}
-    renpy.image("ld_ladron_anime", "images/enemigos/ladron-anime-v2.png")
-    renpy.image("bg_ladrones_dormitorio", Transform("images/bg/bg_ladrones_dormitorio-v1.png", xysize=(1280,720)))
-    BG_VARIANTES_NOCTURNAS["bg_ladrones_dormitorio"] = {"constante":True,"dia":"images/bg/bg_ladrones_dormitorio-v1.png","existente":True}
+    renpy.image("ld_ladron_anime", "images/enemigos/ladron-anime-v2.webp")
+    renpy.image("bg_ladrones_dormitorio", Transform("images/bg/bg_ladrones_dormitorio-v1.webp", xysize=(1280,720)))
+    BG_VARIANTES_NOCTURNAS["bg_ladrones_dormitorio"] = {"constante":True,"dia":"images/bg/bg_ladrones_dormitorio-v1.webp","existente":True}
     NODOS["ladrones_dormitorio"] = {"bg":"bg_ladrones_dormitorio","npcs":[],"conexiones":{"norte":"ladrones_guarida"}}
     NODOS["ladrones_guarida"]["conexiones"]["sur"] = "ladrones_dormitorio"
     MAPAS_CIUDADELA["sur"].update({"ladrones_guarida":(7,3),"ladrones_dormitorio":(7,4)})
@@ -40,7 +40,7 @@ init 987 python:
     def ld_imagen_companero(st,at):
         candidatos=ld_estado().get("salieron",[])
         pid=next((p for p in candidatos if campana_disponible(p)),None)
-        return renpy.displayable(imagen_interlocutor(pid) if pid else "images/sprites/civil_artesano-v2.png"),.2
+        return renpy.displayable(imagen_interlocutor(pid) if pid else "images/sprites/civil_artesano-v2.webp"),.2
     renpy.image("ld_companero1",DynamicDisplayable(ld_imagen_companero))
 
     def ld_estado():

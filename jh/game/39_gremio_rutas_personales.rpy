@@ -1,6 +1,6 @@
 # El tablón y quien pide ayuda comparten los mismos flags, diario y premios.
 define vecina_cueva = Character("Adela", color="#d4c4a9")
-image vecina_cueva1 = "images/sprites/miranda1.png"
+image vecina_cueva1 = "images/sprites/miranda1.webp"
 
 init 130 python:
     def es_nodo_ciudadela(nodo):

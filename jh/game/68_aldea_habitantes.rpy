@@ -8,11 +8,11 @@ init 880 python:
     for _pid,_nodo in ALDEA_REPARTO_RETORNO.items():
         NODOS[_nodo]["npcs"] = list(dict.fromkeys(NODOS[_nodo]["npcs"]+[_pid]))
         _original = renpy.get_registered_image(_pid+"1")
-        _imagen_retorno = "images/dev_placeholders/personajes/dev_ph_"+_pid+".png"
+        _imagen_retorno = "images/dev_placeholders/personajes/dev_ph_"+_pid+".webp"
         _condicion_retorno = "campana_activa() and campana_region() == 'ALD_REGRESO'"
         if _pid in ("nadia", "tomas"):
-            _imagen_retorno = ("images/sprites/nadia_loba_regreso.png" if _pid == "nadia"
-                else Transform("images/sprites/tomas_goblin_regreso.png", zoom=0.72))
+            _imagen_retorno = ("images/sprites/nadia_loba_regreso.webp" if _pid == "nadia"
+                else Transform("images/sprites/tomas_goblin_regreso.webp", zoom=0.72))
             # Conservar las formas humanas antes del ataque y cubrir el flujo heredado.
             _condicion_retorno += " or (not campana_activa() and flags.get('regreso_aldenbrock', False))"
         renpy.image(_pid+"1",ConditionSwitch(

@@ -87,15 +87,15 @@ init 986 python:
                     q=min(1,(p-.32)/.32);mx=xs[i]+(union-xs[i])*q
                     for j in range(3):
                         idx={'fuego':8,'agua':5,'tierra':1,'aire':6,'luz':11,'sombra':3}.get(elementos[i],11)
-                        pegar(ritual_recorte('materiales-v2.png',idx,32+j*8),mx+combo_math.sin(p*20+j)*15,375+combo_math.cos(j*2+p*18)*25)
-            if not fisico and not apoyo and .48<p<.70 and renpy.loadable('images/combos_20261012/fusiones-v1.png'):
+                        pegar(ritual_recorte('materiales-v2.webp',idx,32+j*8),mx+combo_math.sin(p*20+j)*15,375+combo_math.cos(j*2+p*18)*25)
+            if not fisico and not apoyo and .48<p<.70 and renpy.loadable('images/combos_20261012/fusiones-v1.webp'):
                 pareja=['tierra','fuego'] if 'tierra' in elementos and 'fuego' in elementos else elementos[:2]
                 indice=combo_fusion(pareja);fw,fh=COMBO_ATLAS_CELDA
-                rec=im.Crop('images/combos_20261012/fusiones-v1.png',((indice%4)*fw,(indice//4)*fh,fw,fh))
+                rec=im.Crop('images/combos_20261012/fusiones-v1.webp',((indice%4)*fw,(indice//4)*fh,fw,fh))
                 tam=int(90+90*(p-.48)/.22)
                 pegar(Transform(rec,xysize=(tam,tam)),union,385)
             if p>.58:
-                q=min(1,(p-.58)/.28);atlas='images/combos_20261012/fusiones-v1.png'
+                q=min(1,(p-.58)/.28);atlas='images/combos_20261012/fusiones-v1.webp'
                 fusion=5 if cid in ('kael_mira_auxilios','mira_wren','triple_luz') else 6 if apoyo else 7 if len(set(elementos))>=3 else combo_fusion(elementos)
                 for k,o in enumerate(objetivos):
                     x=txs[k]
@@ -105,9 +105,9 @@ init 986 python:
                             c.circle(color,(int(x),425),int(22+q*50+z*8),2)
                             for j in range(5):
                                 a=p*8+j*1.256+z*.4;dx=combo_math.cos(a)*(30+q*32);dy=combo_math.sin(a)*22
-                                pegar(ritual_recorte('materiales-v2.png',11,16+int(q*12)),x+dx,410+dy-q*35)
+                                pegar(ritual_recorte('materiales-v2.webp',11,16+int(q*12)),x+dx,410+dy-q*35)
                     if cid=='triple_caza':
-                        pegar(ritual_recorte('estados-v2.png',12+min(5,int(q*5)),140),x,405)
+                        pegar(ritual_recorte('estados-v2.webp',12+min(5,int(q*5)),140),x,405)
                     if not fisico and renpy.loadable(atlas):
                         # Atlas cuadrícula 4x2; dimensiones leídas del recurso integrado.
                         fw,fh=COMBO_ATLAS_CELDA

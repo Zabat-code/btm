@@ -9,5 +9,5 @@ init 1307 python:
     for _clero_pid31, _clero_archivo31 in CLERO_ARTE_31.items():
         renpy.image(_clero_pid31+'1', ConditionSwitch(
             'dev_placeholders_activados()', 'dev_placeholder_'+_clero_pid31,
-            'True', 'images/sprites/clero_20261031/'+_clero_archivo31+'.png',
+            'True', 'images/sprites/'+_clero_archivo31+'.webp',
             predict_all=False))

@@ -14,7 +14,7 @@ init 1002 python:
         NOMBRES_ITEMS[_it]=_nombre
         DESCRIPCIONES_ITEMS_NARRATIVOS[_it]=_descripcion
     danques=Character('Danques',color='#d6b779',callback=_dq_func.partial(mostrar_interlocutor,'danques_extenia'))
-    renpy.image('danques_extenia1','danques_assets/danques-sprite-v2.png')
+    renpy.image('danques_extenia1','danques_assets/danques-sprite-v2.webp')
     NODOS_POR_NPC['danques_extenia']='ext_boticaria'
     NODOS['ext_boticaria']['npcs']=list(dict.fromkeys(NODOS['ext_boticaria'].get('npcs',[])+['danques_extenia']))
     _dq_nombre_antes=nombre_personaje
@@ -266,14 +266,14 @@ screen danques_escena(enemigos=(),granada=False,marcha=False,quemado=False,danqu
                 xpos (120+i*180) ypos 452 xanchor .5 padding (5,3) background '#17242de6'
                 text localize_presentation('Berserk · DEF ×2') size 16 color '#ffb09b'
     if granada:
-        add 'danques_assets/granada.png' xpos 410 ypos 435 anchor (.5,1.0)
+        add 'danques_assets/granada.webp' xpos 410 ypos 435 anchor (.5,1.0)
     if retirada:
         add imagen_combate('danques_extenia1',170,240) at danques_corre_derecha(90 if danques_izquierda else 760) id 'danques-salida'
     else:
         add imagen_combate('danques_extenia1',170,240) xpos (90 if danques_izquierda else 760) ypos 450 anchor (.5,1.0)
     add imagen_combate('combate_prota',160,300) xpos (420 if quemado else 980) ypos 450 anchor (.5,1.0) matrixcolor (TintMatrix('#756754') if quemado else IdentityMatrix())
     if quemado:
-        add 'danques_assets/estallido.png' at danques_humo xpos 420 ypos 270 anchor (.5,.5)
+        add 'danques_assets/estallido.webp' at danques_humo xpos 420 ypos 270 anchor (.5,.5)
     if danques_estado.get('companero'):
         add imagen_combate('combate_'+danques_estado['companero'],160,300) xpos 1160 ypos 450 anchor (.5,1.0)
     if cierre:

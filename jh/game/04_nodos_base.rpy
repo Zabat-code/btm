@@ -19,20 +19,20 @@ init python:
     def flecha_nodo_asset(direccion, estado="idle"):
         """
         Prioridad:
-        1) arte nuevo: images/ui/nodos/flecha_<direccion>_<estado>.png
-        2) arte nuevo sin estado: images/ui/nodos/flecha_<direccion>.png
+        1) arte nuevo: images/ui/nodos/flecha_<direccion>_<estado>.webp
+        2) arte nuevo sin estado: images/ui/nodos/flecha_<direccion>.webp
         3) flechas antiguas cardinales
         4) None -> botón tipográfico de respaldo.
         """
         candidatos = [
-            "images/ui/nodos/flecha_%s_%s.png" % (direccion, estado),
-            "images/ui/nodos/flecha_%s.png" % direccion,
+            "images/ui/nodos/flecha_%s_%s.webp" % (direccion, estado),
+            "images/ui/nodos/flecha_%s.webp" % direccion,
         ]
         legacy = {
-            "norte": "images/ui/flecha_n.png",
-            "sur": "images/ui/flecha_s.png",
-            "este": "images/ui/flecha_e.png",
-            "oeste": "images/ui/flecha_o.png",
+            "norte": "images/ui/flecha_n.webp",
+            "sur": "images/ui/flecha_s.webp",
+            "este": "images/ui/flecha_e.webp",
+            "oeste": "images/ui/flecha_o.webp",
         }
         if direccion in legacy:
             candidatos.append(legacy[direccion])
@@ -234,8 +234,8 @@ screen nodo_screen(nodo_id):
             background marco_combate_don(64,64,"boton")
             padding (5,5)
             imagebutton:
-                idle "images/ui/reloj_esperar.png"
-                hover Transform("images/ui/reloj_esperar.png", alpha=.78)
+                idle "images/ui/reloj_esperar.webp"
+                hover Transform("images/ui/reloj_esperar.webp", alpha=.78)
                 tooltip "Esperar · Pasar una tanda"
                 action Return(("esperar", None))
 

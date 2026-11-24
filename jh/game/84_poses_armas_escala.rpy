@@ -66,9 +66,9 @@ init 990 python:
         if actor.pid=="prota" and not actor.es_enemigo:
             return imagen_combate(kael_pose_arma(actor,"magia" if paso in (1,2,3,4) else "base"),205,395)
         archivo,orden=RITUAL_POSES[actor.pid];indice=orden[min(paso,len(orden)-1)]
-        if actor.pid=='wren' and paso==4:archivo='wren-liberacion-v3.png';indice=0
-        if actor.pid=='sable' and paso==5:archivo='sable-recovery-v3.png';indice=0
-        if actor.pid=='ysolda' and paso in (2,3,4):archivo='ysolda-poses-v3.png'
+        if actor.pid=='wren' and paso==4:archivo='wren-liberacion-v3.webp';indice=0
+        if actor.pid=='sable' and paso==5:archivo='sable-recovery-v3.webp';indice=0
+        if actor.pid=='ysolda' and paso in (2,3,4):archivo='ysolda-poses-v3.webp'
         x,y,w,h=RITUAL_CROPS[archivo][indice]
         alto_base=renpy.render(imagen_combate(actor.img,205,395),1280,720,0,0).get_size()[1]
         h0=RITUAL_CROPS[archivo][0][3]
@@ -82,4 +82,4 @@ init 990 python:
 
 init 990 python:
     # Mantener el identificador del enemigo para partidas y bestiario existentes.
-    renpy.image("ladron_muelle1", "images/enemigos/ladron-anime-v2.png")
+    renpy.image("ladron_muelle1", "images/enemigos/ladron-anime-v2.webp")

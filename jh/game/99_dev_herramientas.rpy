@@ -3,7 +3,7 @@ init 800 python:
     import copy as _dev_copy
     import types as _dev_types
 
-    DEV_ARTE_ARCHIVOS = sorted(f for f in renpy.list_files() if f.lower().endswith(('.png', '.jpg', '.jpeg', '.webp')) and f.startswith('images/'))
+    DEV_ARTE_ARCHIVOS = sorted(f for f in renpy.list_files() if f.lower().endswith(('.webp', '.webp', '.webp', '.webp')) and f.startswith('images/'))
     DEV_ARTE_EXPRESIONES = sorted(n for n in renpy.list_images() if ' ' in n and n.split()[0] in ('prota','mira','dorian','bram','wren','theron','sable','elyra'))
     DEV_ARTE_AUDIO = sorted(f for f in renpy.list_files() if f.startswith('audio/') and f.lower().endswith(('.ogg','.wav','.mp3','.opus')))
 
@@ -93,7 +93,7 @@ screen dev_simulador_arte():
     zorder 240
     default categoria = "Fondos"
     default filtro = ""
-    default fondo = "images/bg/bg_plaza_aldenbrock.png"
+    default fondo = "images/bg/bg_plaza_aldenbrock.webp"
     default sprite1 = "prota neutral"
     default sprite2 = None
     default capa = 1

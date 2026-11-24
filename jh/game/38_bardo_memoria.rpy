@@ -8,8 +8,8 @@ default bardo_pieza = None
 
 define bardo_desmemoriado = Character("[nombre_bardo_memoria()]", color="#d9bf8d")
 define marido_bardo = Character("Berto", color="#b8c5ce")
-image bardo_desmemoriado1 = "images/sprites/miro1.png"
-image marido_bardo1 = "images/sprites/marek1.png"
+image bardo_desmemoriado1 = "images/sprites/miro1.webp"
+image marido_bardo1 = "images/sprites/marek1.webp"
 
 init 120 python:
     PISTAS_BARDO = ("templo", "taberna", "biblioteca", "monasterio")
@@ -214,7 +214,7 @@ label enfrentamiento_marido_bardo:
     "Berto se acerca con los puños cerrados. El grupo se interpone antes de que alcance a Leandro."
     menu:
         "Detener a Berto sin matarlo":
-            $ _berto = crear_enemigo("Berto", 420, 0, 45, 24, 22, "tierra", "manolimpia", False, "images/sprites/marek1.png")
+            $ _berto = crear_enemigo("Berto", 420, 0, 45, 24, 22, "tierra", "manolimpia", False, "images/sprites/marek1.webp")
             $ _berto.sin_recompensa = True
             call iniciar_batalla([_berto], "bg_muelle_ballenar", True)
             if not _return:

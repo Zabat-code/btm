@@ -2,9 +2,9 @@
 # No arte nuevo, BG global, cambio de historia ni aprobación artística.
 init 999 python:
     _ncbbg_nodes={
-        'bal_herreria':('bg_bal_herreria_interior_20261101','images/bg/ciudades_20261011/bal_herreria-dia-v1.png'),
-        'bal_registro':('bg_bal_registro_interior_20261101','images/bg/ciudades_20261011/bal_registro-dia-v1.png'),
-        'bal_consejo':('bg_bal_consejo_interior_20261101','images/bg/ciudades_20261011/bal_consejo-dia-v1.png'),
+        'bal_herreria':('bg_bal_herreria_interior_20261101','images/bg/ciudades_20261011/bal_herreria-dia-v1.webp'),
+        'bal_registro':('bg_bal_registro_interior_20261101','images/bg/ciudades_20261011/bal_registro-dia-v1.webp'),
+        'bal_consejo':('bg_bal_consejo_interior_20261101','images/bg/ciudades_20261011/bal_consejo-dia-v1.webp'),
     }
     for _ncbbg_node,(_ncbbg_tag,_ncbbg_file) in _ncbbg_nodes.items():
         if not renpy.loadable(_ncbbg_file):raise Exception('Falta interior existente de Ballenar: '+_ncbbg_file)

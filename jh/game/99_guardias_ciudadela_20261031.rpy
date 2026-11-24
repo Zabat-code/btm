@@ -5,7 +5,7 @@ init 1306 python:
     for _gv in ('original_sin_arma','mujer','corpulento','mujer_bronceada','rubio_alto'):
         _gtag = 'guardia_variante_31_' + _gv
         GUARDIAS_ARTE_31[_gv] = _gtag
-        renpy.image(_gtag, 'images/sprites/guardias_ciudadela_20261031/soldado_ciudadela_' + _gv + '.png')
+        renpy.image(_gtag, 'images/sprites/guardias_ciudadela_20261031/soldado_ciudadela_' + _gv + '.webp')
 
     def guardias_aplican_nodo(nodo):
         return any(nodo in _g for _g in MAPAS_CIUDADELA.values())

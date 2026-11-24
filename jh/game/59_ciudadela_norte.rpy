@@ -1,13 +1,13 @@
 # Rutas fijas de Ciudadela tras la llegada. La huida mantiene su recorrido.
-image bg_montana_sendero = Transform("images/bg/bg_montana_sendero-v1.png", xysize=(1280,720))
-image bg_montana_cantera = Transform("images/bg/bg_montana_cantera-v1.png", xysize=(1280,720))
+image bg_montana_sendero = Transform("images/bg/bg_montana_sendero-v1.webp", xysize=(1280,720))
+image bg_montana_cantera = Transform("images/bg/bg_montana_cantera-v1.webp", xysize=(1280,720))
 
-image bg_norte_bosque_rocas = Transform("images/bg/bg_norte_bosque_rocas-v1.png", xysize=(1280,720))
-image bg_norte_senderos = Transform("images/bg/bg_norte_senderos-v1.png", xysize=(1280,720))
-image bg_norte_ladera_alta = Transform("images/bg/bg_norte_ladera_alta-v1.png", xysize=(1280,720))
-image bg_norte_campamento = Transform("images/bg/bg_norte_campamento-v1.png", xysize=(1280,720))
-image bg_norte_desfiladero = Transform("images/bg/bg_norte_desfiladero-v1.png", xysize=(1280,720))
-image bg_norte_cresta = Transform("images/bg/bg_norte_cresta-v1.png", xysize=(1280,720))
+image bg_norte_bosque_rocas = Transform("images/bg/bg_norte_bosque_rocas-v1.webp", xysize=(1280,720))
+image bg_norte_senderos = Transform("images/bg/bg_norte_senderos-v1.webp", xysize=(1280,720))
+image bg_norte_ladera_alta = Transform("images/bg/bg_norte_ladera_alta-v1.webp", xysize=(1280,720))
+image bg_norte_campamento = Transform("images/bg/bg_norte_campamento-v1.webp", xysize=(1280,720))
+image bg_norte_desfiladero = Transform("images/bg/bg_norte_desfiladero-v1.webp", xysize=(1280,720))
+image bg_norte_cresta = Transform("images/bg/bg_norte_cresta-v1.webp", xysize=(1280,720))
 
 init 280 python:
     # Coordenadas de cruceta. Se comparten con el borrador exportado.

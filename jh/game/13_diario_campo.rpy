@@ -116,7 +116,7 @@ init python:
             import unicodedata
             canon = ALIAS_BOCETOS_INICIALES.get(eid, eid)
             canon = "".join(c for c in unicodedata.normalize("NFD", canon) if not unicodedata.combining(c))
-            detallado = "images/bestiario/bocetos120/%s-boceto-v1.png" % canon
+            detallado = "images/bestiario/bocetos120/%s-boceto-v1.webp" % canon
             if renpy.loadable(detallado):
                 return Image(detallado)
         archivo = archivo_boceto_inicial(eid)

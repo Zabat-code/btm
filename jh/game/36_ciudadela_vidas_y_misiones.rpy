@@ -9,20 +9,20 @@ define cargador_orco = Character("Ruk", color="#bfd0ac")
 define artesano_enano = Character("Borin", color="#d9bd9d")
 define refugiada_costurera = Character("Celia", color="#d8b8cb")
 
-image mercader_escolta1 = "images/sprites/silvan-v1.png"
-image viuda_marina1 = "images/sprites/rebeca-v1.png"
-image aprendiz_sacerdote1 = "images/sprites/nerea-v1.png"
-image sacerdote_ciudadela1 = "images/sprites/sacerdote_ciudadela-v1.png"
-image guardia_puerta1 = "images/sprites/soldado1.png"
-image guardia_muralla1 = "images/sprites/soldado1.png"
-image guardia_puerta_sur1 = Transform("images/sprites/soldado1.png", xzoom=-1)
-image vecina_elfa1 = "images/sprites/civil_elfa-v2.png"
-image cargador_orco1 = "images/sprites/ruk-civil-v1.png"
-image artesano_enano1 = "images/sprites/borin-v1.png"
-image refugiada_costurera1 = "images/sprites/celia-v1.png"
-image combate_prota = "images/sprites/combate/kael-v1.png"
-image combate_mira = "images/sprites/combate/mira-v1.png"
-image combate_dorian = "images/sprites/combate/dorian-v1.png"
+image mercader_escolta1 = "images/sprites/silvan-v1.webp"
+image viuda_marina1 = "images/sprites/rebeca-v1.webp"
+image aprendiz_sacerdote1 = "images/sprites/nerea-v1.webp"
+image sacerdote_ciudadela1 = "images/sprites/sacerdote_ciudadela-v1.webp"
+image guardia_puerta1 = "images/sprites/soldado1.webp"
+image guardia_muralla1 = "images/sprites/soldado1.webp"
+image guardia_puerta_sur1 = Transform("images/sprites/soldado1.webp", xzoom=-1)
+image vecina_elfa1 = "images/sprites/civil_elfa-v2.webp"
+image cargador_orco1 = "images/sprites/ruk-civil-v1.webp"
+image artesano_enano1 = "images/sprites/borin-v1.webp"
+image refugiada_costurera1 = "images/sprites/celia-v1.webp"
+image combate_prota = "images/sprites/combate/kael-v1.webp"
+image combate_mira = "images/sprites/combate/mira-v1.webp"
+image combate_dorian = "images/sprites/combate/dorian-v1.webp"
 
 init 70 python:
     HORARIOS.update({pid:["mañana","tarde","noche"] for pid in ("guardia_puerta", "guardia_puerta_sur", "guardia_muralla", "viuda_marina", "refugiada_costurera", "artesano_enano", "vecina_elfa", "cargador_orco")})
@@ -499,24 +499,23 @@ transform sprite_prota_autoridad:
 # Personas de paso: no son reclutables ni presentan secretos de la trama.
 init 100 python:
     POBLACION_CIUDADELA = {
-        "pregonero_puerta": ("Informador de la puerta", "puertas_ciudadela", "images/sprites/civil_archivero-v2.png", "El gremio deja sus avisos junto a la plaza. Si buscas una familia, pregunta en el refugio antes de perderte por los barrios."),
-        "vendedora_plaza": ("Vendedora de la plaza", "ciudadela_plaza", "images/sprites/civil_vecina-v2.png", "Hay quienes compran una fruta y quienes vuelven para hablar. Ya sé quién es quién, aunque todos digan que solo venían por fruta."),
-        "musico_avenida": ("Cronista de la avenida", "avenida_principal", "images/sprites/civil_archivero-v2.png", "Recojo las noticias que traen los carros. Primero las comparo; después las anoto. Un rumor repetido no siempre es una noticia cierta."),
-        "aprendiz_distrito": ("Aprendiz de carpintería", "distrito_artesanal", "images/sprites/civil_artesano-v2.png", "Hoy aprendí a medir dos veces. Mañana espero aprenderlo antes de cortar."),
-        "cliente_nessa_frascos": ("Cliente de la botica", "botica_old_nessa", "images/sprites/civil_artesano-v2.png", "Vengo por un frasco para mi padre. Dice que la medicina sabe mejor si me quedo un rato a charlar mientras la toma."),
-        "cliente_nessa_vendas": ("Vecina de la botica", "botica_old_nessa", "images/sprites/civil_vecina-v2.png", "Nessa me enseñó a vendar sin cortar la circulación. Ahora mi hijo cree que todas las madres estudiaron eso."),
-        "ayudante_thrain": ("Ayudante de la herrería", "herreria_thrain", "images/sprites/civil_artesano-v2.png", "Thrain me deja afilar las herramientas de trabajo. Las espadas, todavía no. Prefiero devolver una pala segura que presumir de una espada torcida."),
-        "lectora_biblioteca": ("Lectora de la biblioteca", "biblioteca", "images/sprites/civil_elfa-v2.png", "Hay un registro de llegadas junto a los mapas. A veces una línea escrita a tiempo evita que alguien siga buscando en la ciudad equivocada."),
-        "archivero_biblioteca": ("Archivero", "biblioteca", "images/sprites/civil_archivero-v2.png", "No guardamos estos nombres porque sean importantes para un rey. Los guardamos porque alguien puede venir a preguntar por ellos."),
-        "copista_monasterio": ("Copista del monasterio", "monasterio_eruditos", "images/sprites/civil_archivero-v2.png", "Copiar es fácil hasta que encuentras dos versiones distintas de la misma fecha. Ahí empieza el verdadero trabajo."),
-        "novicia_monasterio": ("Ayudante del archivo", "monasterio_eruditos", "images/sprites/civil_vecina-v2.png", "Mi turno termina cuando devuelven el último libro. Hoy alguien olvidó un marcapáginas con una lista de compras; lo guardé por si vuelve."),
-        "aficionada_coliseo": ("Aficionada del Coliseo", "coliseo", "images/sprites/civil_vecina-v2.png", "Vengo por las exhibiciones. Gorrak exagera todo, pero siempre se fija en que el que perdió pueda levantarse."),
-        "cuidador_coliseo": ("Cuidador de la arena", "coliseo", "images/sprites/civil_artesano-v2.png", "Mi trabajo empieza donde terminan los aplausos. Rastrillo, arena y revisar que nadie haya dejado una hoja suelta."),
-        "barquero_muelle": ("Barquero", "muelle_ciudadela", "images/sprites/civil_artesano-v2.png", "La corriente cambia cerca del segundo poste. Si vas a dejar flores, hazlo desde aquí; el agua las lleva lejos del casco."),
-        "moza_muelle": ("Trabajadora del muelle", "muelle_ciudadela", "images/sprites/civil_elfa-v2.png", "A los que llegan les enseño la plaza. A los que salen les pregunto si llevan agua. Parece poco, pero lo hago todos los días."),
-        "devoto_templo": ("Vecino del templo", "templo_refugio", "images/sprites/civil_archivero-v2.png", "Prendo una vela por mi hermano. Después llevo agua al patio. Me gusta que este lugar sirva también cuando se apagan las velas."),
-        "vigia_muralla": ("Vigía de la muralla", "muralla", "images/sprites/soldado1.png", "Desde aquí veo primero las columnas de polvo y después las caras. Con el tiempo aprendes a alegrarte cuando reconoces un carro."),
-        "cartografo_gremio": ("Cartógrafo del gremio", "gremio", "images/sprites/civil_archivero-v2.png", "Cada viajero dibuja el camino de una manera. Yo comparo sus notas y marco también dónde pudieron descansar. Un mapa no debería mandarte solo a un sitio: debería ayudarte a regresar."),
+        "pregonero_puerta": ("Informador de la puerta", "puertas_ciudadela", "images/sprites/civil_archivero-v2.webp", "El gremio deja sus avisos junto a la plaza. Si buscas una familia, pregunta en el refugio antes de perderte por los barrios."),
+        "vendedora_plaza": ("Vendedora de la plaza", "ciudadela_plaza", "images/sprites/civil_vecina-v2.webp", "Hay quienes compran una fruta y quienes vuelven para hablar. Ya sé quién es quién, aunque todos digan que solo venían por fruta."),
+        "musico_avenida": ("Cronista de la avenida", "avenida_principal", "images/sprites/civil_archivero-v2.webp", "Recojo las noticias que traen los carros. Primero las comparo; después las anoto. Un rumor repetido no siempre es una noticia cierta."),
+        "aprendiz_distrito": ("Aprendiz de carpintería", "distrito_artesanal", "images/sprites/civil_artesano-v2.webp", "Hoy aprendí a medir dos veces. Mañana espero aprenderlo antes de cortar."),
+        "cliente_nessa_frascos": ("Cliente de la botica", "botica_old_nessa", "images/sprites/civil_artesano-v2.webp", "Vengo por un frasco para mi padre. Dice que la medicina sabe mejor si me quedo un rato a charlar mientras la toma."),
+        "cliente_nessa_vendas": ("Vecina de la botica", "botica_old_nessa", "images/sprites/civil_vecina-v2.webp", "Nessa me enseñó a vendar sin cortar la circulación. Ahora mi hijo cree que todas las madres estudiaron eso."),
+        "ayudante_thrain": ("Ayudante de la herrería", "herreria_thrain", "images/sprites/civil_artesano-v2.webp", "Thrain me deja afilar las herramientas de trabajo. Las espadas, todavía no. Prefiero devolver una pala segura que presumir de una espada torcida."),
+        "lectora_biblioteca": ("Lectora de la biblioteca", "biblioteca", "images/sprites/civil_elfa-v2.webp", "Hay un registro de llegadas junto a los mapas. A veces una línea escrita a tiempo evita que alguien siga buscando en la ciudad equivocada."),
+        "archivero_biblioteca": ("Archivero", "biblioteca", "images/sprites/civil_archivero-v2.webp", "No guardamos estos nombres porque sean importantes para un rey. Los guardamos porque alguien puede venir a preguntar por ellos."),
+        "copista_monasterio": ("Copista del monasterio", "monasterio_eruditos", "images/sprites/civil_archivero-v2.webp", "Copiar es fácil hasta que encuentras dos versiones distintas de la misma fecha. Ahí empieza el verdadero trabajo."),
+        "novicia_monasterio": ("Ayudante del archivo", "monasterio_eruditos", "images/sprites/civil_vecina-v2.webp", "Mi turno termina cuando devuelven el último libro. Hoy alguien olvidó un marcapáginas con una lista de compras; lo guardé por si vuelve."),
+        "aficionada_coliseo": ("Aficionada del Coliseo", "coliseo", "images/sprites/civil_vecina-v2.webp", "Vengo por las exhibiciones. Gorrak exagera todo, pero siempre se fija en que el que perdió pueda levantarse."),
+        "cuidador_coliseo": ("Cuidador de la arena", "coliseo", "images/sprites/civil_artesano-v2.webp", "Mi trabajo empieza donde terminan los aplausos. Rastrillo, arena y revisar que nadie haya dejado una hoja suelta."),
+        "barquero_muelle": ("Barquero", "muelle_ciudadela", "images/sprites/civil_artesano-v2.webp", "La corriente cambia cerca del segundo poste. Si vas a dejar flores, hazlo desde aquí; el agua las lleva lejos del casco."),
+        "moza_muelle": ("Trabajadora del muelle", "muelle_ciudadela", "images/sprites/civil_elfa-v2.webp", "A los que llegan les enseño la plaza. A los que salen les pregunto si llevan agua. Parece poco, pero lo hago todos los días."),
+        "devoto_templo": ("Vecino del templo", "templo_refugio", "images/sprites/civil_archivero-v2.webp", "Prendo una vela por mi hermano. Después llevo agua al patio. Me gusta que este lugar sirva también cuando se apagan las velas."),
+        "vigia_muralla": ("Vigía de la muralla", "muralla", "images/sprites/soldado1.webp", "Desde aquí veo primero las columnas de polvo y después las caras. Con el tiempo aprendes a alegrarte cuando reconoces un carro."),
     }
     PERSONAJES_TRANSEUNTES = {}
     for pid,(nombre,nodo,ruta,frase) in POBLACION_CIUDADELA.items():

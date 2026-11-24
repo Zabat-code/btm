@@ -1,15 +1,15 @@
 # Registro opcional de poses reales de jefes. No crea poses ni modifica sprites.
 init 1330 python:
     BTM_BOSS_VARIANT_CANDIDATES = {
-        "destigio1": "images/enemigos/variantes_jefes/destigio1_{pose}.png",
-        "destigio_asalto": "images/enemigos/variantes_jefes/destigio_asalto_{pose}.png",
-        "karmilla1": "images/enemigos/variantes_jefes/karmilla1_{pose}.png",
-        "karmilla_alterada": "images/enemigos/variantes_jefes/karmilla_alterada_{pose}.png",
-        "morwena1": "images/enemigos/variantes_jefes/morwena1_{pose}.png",
-        "troll1": "images/enemigos/variantes_jefes/troll1_{pose}.png",
-        "lothar1": "images/enemigos/variantes_jefes/lothar1_{pose}.png",
-        "asalto_dragon": "images/enemigos/variantes_jefes/asalto_dragon_{pose}.png",
-        "lucyfer-fase3": "images/enemigos/variantes_jefes/lucyfer-fase3_{pose}.png",
+        "destigio1": "images/enemigos/variantes_jefes/destigio1_{pose}.webp",
+        "destigio_asalto": "images/enemigos/variantes_jefes/destigio_asalto_{pose}.webp",
+        "karmilla1": "images/enemigos/variantes_jefes/karmilla1_{pose}.webp",
+        "karmilla_alterada": "images/enemigos/variantes_jefes/karmilla_alterada_{pose}.webp",
+        "morwena1": "images/enemigos/variantes_jefes/morwena1_{pose}.webp",
+        "troll1": "images/enemigos/variantes_jefes/troll1_{pose}.webp",
+        "lothar1": "images/enemigos/variantes_jefes/lothar1_{pose}.webp",
+        "asalto_dragon": "images/enemigos/variantes_jefes/asalto_dragon_{pose}.webp",
+        "lucyfer-fase3": "images/enemigos/variantes_jefes/lucyfer-fase3_{pose}.webp",
     }
 
     def btm_jefe_variante(actor, pose):

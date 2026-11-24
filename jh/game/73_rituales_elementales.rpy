@@ -11,17 +11,17 @@ init 970 python:
     RITUAL_DIR = 'images/rituales_20261011/'
     RITUAL_CROPS = ritual_json.loads(renpy.file(RITUAL_DIR+'recortes.json').read())
     RITUAL_TEMPLOS = {'templo':'fuego','templo_ballenar':'agua','rov_templo_tierra':'tierra','lum_templo':'aire','ext_templo':'luz'}
-    RITUAL_SPIRITS = {e:'espiritu-'+e+'-v'+('3' if e=='aire' else '2')+'.png' for e in ('fuego','agua','tierra','aire','luz')}
-    RITUAL_SPIRITS['sombra']='sombra-kael-v1.png'
+    RITUAL_SPIRITS = {e:'espiritu-'+e+'-v'+('3' if e=='aire' else '2')+'.webp' for e in ('fuego','agua','tierra','aire','luz')}
+    RITUAL_SPIRITS['sombra']='sombra-kael-v1.webp'
     RITUAL_COLORES = {'fuego':'#ff9044','agua':'#70dfff','tierra':'#c99e60','aire':'#bde6bd','luz':'#fff5ce','sombra':'#55506e'}
-    RITUAL_POSES = {'prota':('kael-poses-v2.png',[0,1,3,3,4,5]),'mira':('mira-poses-v2.png',[0,0,2,2,3,5]),'dorian':('dorian-poses-v3.png',[0,0,1,2,3,5]),'theron':('theron-poses-v2.png',[0,1,2,2,3,5]),'wren':('wren-poses-v2.png',[0,1,2,2,3,5]),'elyra':('elyra-poses-v2.png',[5,0,0,0,3,5]),'ysolda':('ysolda-poses-v2.png',[0,1,2,2,3,5]),'sable':('sable-poses-v2.png',[0,2,2,3,4,5])}
+    RITUAL_POSES = {'prota':('kael-poses-v2.webp',[0,1,3,3,4,5]),'mira':('mira-poses-v2.webp',[0,0,2,2,3,5]),'dorian':('dorian-poses-v3.webp',[0,0,1,2,3,5]),'theron':('theron-poses-v2.webp',[0,1,2,2,3,5]),'wren':('wren-poses-v2.webp',[0,1,2,2,3,5]),'elyra':('elyra-poses-v2.webp',[5,0,0,0,3,5]),'ysolda':('ysolda-poses-v2.webp',[0,1,2,2,3,5]),'sable':('sable-poses-v2.webp',[0,2,2,3,4,5])}
     RITUAL_ARMAS = {'prota':'corte','mira':'proyectil','dorian':'impacto','theron':'mazas','wren':'punzante','elyra':'proyectil','ysolda':'baculo','sable':'corte'}
     for _el,_archivo in RITUAL_SPIRITS.items():
         renpy.image('ritual_espiritu_'+_el,RITUAL_DIR+_archivo)
     for _el in ('fuego','agua','tierra','aire','luz'):
-        renpy.image('ritual_bg_'+_el,Transform(RITUAL_DIR+'primordial-'+_el+'-v1.png',xysize=(1280,720)))
+        renpy.image('ritual_bg_'+_el,Transform(RITUAL_DIR+'primordial-'+_el+'-v1.webp',xysize=(1280,720)))
     for _fase in ('bosque','cuevas','continente'):
-        renpy.image('ritual_bg_sombra_'+_fase,Transform(RITUAL_DIR+'sombra-'+_fase+'-v1.png',xysize=(1280,720)))
+        renpy.image('ritual_bg_sombra_'+_fase,Transform(RITUAL_DIR+'sombra-'+_fase+'-v1.webp',xysize=(1280,720)))
 
     def ritual_recorte(archivo,indice=0,alto=300):
         x,y,w,h=RITUAL_CROPS[archivo][indice]
@@ -29,10 +29,10 @@ init 970 python:
 
     def ritual_pose(actor,paso):
         archivo,orden=RITUAL_POSES[actor.pid];indice=orden[paso]
-        if actor.pid=='prota' and paso in (1,2,3,4): archivo='kael-'+('liberacion' if paso==4 else 'concentracion')+'-v7.png';indice=0
-        if actor.pid=='wren' and paso==4: archivo='wren-liberacion-v3.png';indice=0
-        if actor.pid=='sable' and paso==5: archivo='sable-recovery-v3.png';indice=0
-        if actor.pid=='ysolda' and paso in (2,3,4): archivo='ysolda-poses-v3.png'
+        if actor.pid=='prota' and paso in (1,2,3,4): archivo='kael-'+('liberacion' if paso==4 else 'concentracion')+'-v7.webp';indice=0
+        if actor.pid=='wren' and paso==4: archivo='wren-liberacion-v3.webp';indice=0
+        if actor.pid=='sable' and paso==5: archivo='sable-recovery-v3.webp';indice=0
+        if actor.pid=='ysolda' and paso in (2,3,4): archivo='ysolda-poses-v3.webp'
         if actor.pid=='mira':
             # Un mismo factor para todos los fotogramas: no agrandar cada recorte.
             base=imagen_combate(actor.img,205,395)
@@ -212,7 +212,7 @@ init 970 python:
                             i=b.heroes.index(aliado) if not aliado.es_enemigo else b.enemies.index(aliado)
                             x=posicion_heroe_combate(i,b) if not aliado.es_enemigo else posicion_enemigo_combate(i,b)
                             for j in range(3):
-                                pegar(ritual_recorte('materiales-v2.png',11,35),x+ritual_math.sin(j*2+p*15)*25,450-j*35-(p-.78)*120)
+                                pegar(ritual_recorte('materiales-v2.webp',11,35),x+ritual_math.sin(j*2+p*15)*25,450-j*35-(p-.78)*120)
                     if el=='luz' and not self.magia.get('invocacion_wren'):c.circle('#ffffff',(int(ax-28),315),int(900*max(0,(p-.4)/.35)),0)
                 elif p>.65:
                     q=min(1,(p-.65)/.13)
@@ -225,7 +225,7 @@ init 970 python:
                         elif self.magia.get('estado')=='congelado':row=1
                         elif el=='fuego' and q>=1:row=0
                         else:row=None
-                        if row is not None:pegar(ritual_recorte('estados-v2.png',row*6+min(5,int((p-.65)*20)),180),tx,495)
+                        if row is not None:pegar(ritual_recorte('estados-v2.webp',row*6+min(5,int((p-.65)*20)),180),tx,495)
                         elif el=='sombra' and not tipo.startswith('cura'):
                             # Sombra viaja como una estela oscura, nunca como tierra.
                             for j in range(5):
@@ -241,7 +241,7 @@ init 970 python:
                             if tipo.startswith('cura'):idx=11
                             for j in range(5):
                                 x=ax+(tx-ax)*q+ritual_math.sin(j*2+p*15)*22;y=390+ritual_math.cos(j*2+p*12)*45
-                                pegar(ritual_recorte('materiales-v2.png',(7 if el=='aire' and j%2 else 0 if el=='tierra' and j%2 else 4 if el=='agua' and j%2 else idx),40+j*12),x,y)
+                                pegar(ritual_recorte('materiales-v2.webp',(7 if el=='aire' and j%2 else 0 if el=='tierra' and j%2 else 4 if el=='agua' and j%2 else idx),40+j*12),x,y)
                             c.circle(color,(int(tx),415),int(20+45*q),2)
             renpy.redraw(self,0)
             return r
@@ -259,7 +259,7 @@ init 970 python:
                     elif any(es_estado_positivo(e) for e in estados):row=3
                     else:row=2
                     frame=int(st*7)%6
-                    d=ritual_recorte('estados-v2.png',row*6+frame,150)
+                    d=ritual_recorte('estados-v2.webp',row*6+frame,150)
                     rr=renpy.render(d,1280,720,st,at);w,h=rr.get_size()
                     x=posicion_enemigo_combate(i,b) if enemigos else posicion_heroe_combate(i,b)
                     r.blit(rr,(int(x-w/2),int(535-h)))

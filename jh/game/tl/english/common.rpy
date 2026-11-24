@@ -9,8 +9,8 @@ translate english strings:
     old "[player_name!q] también cocina bien. En su casa lo hacía muchas veces."
     new "[player_name!q] cooks well too. He used to do it often at home."
 
-    old "Prioridad: 1) arte nuevo: images/ui/nodos/flecha_<direccion>_<estado>.png 2) arte nuevo sin estado: images/ui/nodos/flecha_<direccion>.png 3) flechas antiguas cardinales 4) None -> botón tipográfico de respaldo."
-    new "Priority: 1) new art: images/ui/nodos/flecha_<direccion>_<estado>.png 2) new art without state: images/ui/nodos/flecha_<direccion>.png 3) old cardinal arrows 4) None -> typographic fallback button."
+    old "Prioridad: 1) arte nuevo: images/ui/nodos/flecha_<direccion>_<estado>.webp 2) arte nuevo sin estado: images/ui/nodos/flecha_<direccion>.webp 3) flechas antiguas cardinales 4) None -> botón tipográfico de respaldo."
+    new "Priority: 1) new art: images/ui/nodos/flecha_<direccion>_<estado>.webp 2) new art without state: images/ui/nodos/flecha_<direccion>.webp 3) old cardinal arrows 4) None -> typographic fallback button."
 
     old "/ día"
     new "/ day"

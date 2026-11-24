@@ -8,7 +8,8 @@
 define p = Character("[player_name]", color="#ffffff", image="prota")
 define mira = Character("Mira", color="#4fc3f7", image="mira")
 define irene = Character("Irene", color="#a7d7ca")
-image irene1 = "images/sprites/irene1.png"
+image irene1 = "images/sprites/irene1.webp"
+image greg1 = "images/sprites/greg1.webp"
 define dorian = Character("Dorian", color="#a1887f", image="dorian")
 define theron = Character("Theron", color="#ff7043", image="theron")
 define wren = Character("Wren", color="#fff176", image="wren")
@@ -73,7 +74,7 @@ define lia_quazelia = Character("Lía de Quazelia", color="#f48fb1")
 #  SPRITES
 # ════════════════════════════════════════════════════════════════
 
-image prota1 = "images/sprites/prota1.png"
+image prota1 = "images/sprites/prota1.webp"
 
 image mira1 = expresion_compuesta("mira", "neutral")
 
@@ -86,88 +87,88 @@ image wren1 = expresion_compuesta("wren", "neutral")
 image elyra1 = expresion_compuesta("elyra", "neutral")
 
 image sable1 = expresion_compuesta("sable", "neutral")
-image gorrak1 = "images/enemigos/gorrak1.png"
+image gorrak1 = "images/enemigos/gorrak1.webp"
 
-image ysolda1 = "images/sprites/ysolda1.png"
+image ysolda1 = "images/sprites/ysolda1.webp"
 image bram1 = expresion_compuesta("bram", "neutral")
-image aldric1 = "images/sprites/aldric1.png"
-image miranda1 = "images/sprites/miranda1.png"
-image hector1 = "images/sprites/hector_medieval.png"
-image tomas1 = Transform("images/sprites/tomas1.png", zoom=0.72)
-image greta1 = "images/sprites/greta1.png"
-image elric1 = "images/sprites/elric1.png"
-image soldado1 = "images/sprites/soldado1.png"
-image loba1 = "images/enemigos/loba1.png"
-image thrain1 = "images/sprites/thrain1.png"
-image lyanwe1 = "images/sprites/lyanwe1.png"
-image old_nessa1 = "images/sprites/old_nessa1.png"
-image tobbin1 = "images/sprites/tobbin1.png"
-image marta1 = "images/sprites/marta1.png"
-image nadia1 = "images/sprites/nadia1.png"
-image forastero1 = "images/sprites/forastero1.png"
-image ralf1 = "images/sprites/ralf1.png"
-image alindras1 = "images/sprites/alindras1.png"
+image aldric1 = "images/sprites/aldric1.webp"
+image miranda1 = "images/sprites/miranda1.webp"
+image hector1 = "images/sprites/hector_medieval.webp"
+image tomas1 = Transform("images/sprites/tomas1.webp", zoom=0.72)
+image greta1 = "images/sprites/greta1.webp"
+image elric1 = "images/sprites/elric1.webp"
+image soldado1 = "images/sprites/soldado1.webp"
+image loba1 = "images/enemigos/loba1.webp"
+image thrain1 = "images/sprites/thrain1.webp"
+image lyanwe1 = "images/sprites/lyanwe1.webp"
+image old_nessa1 = "images/sprites/old_nessa1.webp"
+image tobbin1 = "images/sprites/tobbin1.webp"
+image marta1 = "images/sprites/marta1.webp"
+image nadia1 = "images/sprites/nadia1.webp"
+image forastero1 = "images/sprites/forastero1.webp"
+image ralf1 = "images/sprites/ralf1.webp"
+image alindras1 = "images/sprites/alindras1.webp"
 
-image goblin1 = "images/enemigos/goblin1.png"
-image goblin_arquero1 = "images/enemigos/goblin_arquero1.png"
-image lobo_salvaje1 = "images/enemigos/lobo_salvaje1.png"
-image troll1 = "images/enemigos/troll1.png"
-image alraune1 = "images/enemigos/alraune1.png"
-image karmilla1 = "images/enemigos/karmilla1.png"
-image morwena1 = "images/enemigos/morwena1.png"
-image destigio1 = "images/enemigos/destigio1.png"
-image occam1 = "images/enemigos/occam1.png"
+image goblin1 = "images/enemigos/goblin1.webp"
+image goblin_arquero1 = "images/enemigos/goblin_arquero1.webp"
+image lobo_salvaje1 = "images/enemigos/lobo_salvaje1.webp"
+image troll1 = "images/enemigos/troll1.webp"
+image alraune1 = "images/enemigos/alraune1.webp"
+image karmilla1 = "images/enemigos/karmilla1.webp"
+image morwena1 = "images/enemigos/morwena1.webp"
+image destigio1 = "images/enemigos/destigio1.webp"
+image occam1 = "images/enemigos/occam1.webp"
 
 # ════════════════════════════════════════════════════════════════
 #  BACKGROUNDS — Aldenbrock
 # ════════════════════════════════════════════════════════════════
-image bg_forja_interior = Transform("images/bg/bg_forja_interior.png", xysize=(1280, 720))
-image bg_habitacion_kael = Transform("images/bg/bg_habitacion_kael.png", xysize=(1280, 720))
-image bg_plaza_aldenbrock = Transform("images/bg/bg_plaza_aldenbrock.png", xysize=(1280, 720))
-image bg_escuela_interior = Transform("images/bg/bg_escuela_interior.png", xysize=(1280, 720))
-image bg_academia = Transform("images/bg/bg_academia.png", xysize=(1280, 720))
-image bg_boticaria_interior = Transform("images/bg/bg_boticaria_revision.png", xysize=(1280, 720))
-image bg_claro_entrenamiento = Transform("images/bg/bg_claro_entrenamiento.png", xysize=(1280, 720))
-image bg_casa_mira = Transform("images/bg/bg_casa_mira.png", xysize=(1280, 720))
-image bg_casa_dorian = Transform("images/bg/bg_casa_dorian.png", xysize=(1280, 720))
-image bg_bosque_gris = Transform("images/bg/bg_bosque_gris.png", xysize=(1280, 720))
-image bg_huerto_plantacion = Transform("images/bg/bg_huerto_plantacion.png", xysize=(1280, 720))
-image bg_puente_troll = Transform("images/bg/bg_puente_troll.png", xysize=(1280, 720))
-image bg_templo = Transform("images/bg/bg_templo.png", xysize=(1280, 720))
-image bg_sotano_bram = Transform("images/bg/bg_sotano_bram.png", xysize=(1280, 720))
+image bg_forja_interior = Transform("images/bg/bg_forja_interior.webp", xysize=(1280, 720))
+image bg_habitacion_kael = Transform("images/bg/bg_habitacion_kael.webp", xysize=(1280, 720))
+image bg_plaza_aldenbrock = Transform("images/bg/bg_plaza_aldenbrock.webp", xysize=(1280, 720))
+image bg_escuela_interior = Transform("images/bg/bg_escuela_interior.webp", xysize=(1280, 720))
+image bg_academia = Transform("images/bg/bg_academia.webp", xysize=(1280, 720))
+image bg_boticaria_interior = Transform("images/bg/bg_boticaria_revision.webp", xysize=(1280, 720))
+image bg_claro_entrenamiento = Transform("images/bg/bg_claro_entrenamiento.webp", xysize=(1280, 720))
+image bg_casa_mira = Transform("images/bg/bg_casa_mira.webp", xysize=(1280, 720))
+image bg_casa_dorian = Transform("images/bg/bg_casa_dorian.webp", xysize=(1280, 720))
+image bg_bosque_gris = Transform("images/bg/bg_bosque_gris.webp", xysize=(1280, 720))
+image bg_huerto_plantacion = Transform("images/bg/bg_huerto_plantacion.webp", xysize=(1280, 720))
+image bg_puente_troll = Transform("images/bg/bg_puente_troll.webp", xysize=(1280, 720))
+image bg_templo = Transform("images/bg/bg_templo.webp", xysize=(1280, 720))
+image bg_sotano_bram = Transform("images/bg/bg_sotano_bram.webp", xysize=(1280, 720))
 
 # ─── Ciudadela ───
 
 # ─── Puerto Ballenar ───
-image bg_puerto_ballenar = Transform("images/bg/bg_puerto_ballenar.png", xysize=(1280, 720))
-image bg_taberna_ballenar = Transform("images/bg/bg_taberna_ballenar.png", xysize=(1280, 720))
-image bg_mercado_ballenar = Transform("images/bg/bg_mercado_ballenar.png", xysize=(1280, 720))
-image bg_playa_ballenar = Transform("images/bg/bg_playa_ballenar.png", xysize=(1280, 720))
-image bg_cuartel_ballenar = Transform("images/bg/bg_cuartel_ballenar.png", xysize=(1280, 720))
-image bg_templo_ballenar = Transform("images/bg/bg_templo_ballenar.png", xysize=(1280, 720))
+image bg_puerto_ballenar = Transform("images/bg/bg_puerto_ballenar.webp", xysize=(1280, 720))
+image bg_taberna_ballenar = Transform("images/bg/bg_taberna_ballenar.webp", xysize=(1280, 720))
+image bg_mercado_ballenar = Transform("images/bg/bg_mercado_ballenar.webp", xysize=(1280, 720))
+image bg_playa_ballenar = Transform("images/bg/bg_playa_ballenar.webp", xysize=(1280, 720))
+image bg_cuartel_ballenar = Transform("images/bg/bg_cuartel_ballenar.webp", xysize=(1280, 720))
+image bg_templo_ballenar = Transform("images/bg/bg_templo_ballenar.webp", xysize=(1280, 720))
 
 # ─── Otros capítulos ───
-image bg_caleta_rovena = Transform("images/bg/bg_caleta_rovena.png", xysize=(1280, 720))
-image bg_bahia_wyndmere = Transform("images/bg/bg_bahia_wyndmere.png", xysize=(1280, 720))
-image bg_lumenia = Transform("images/bg/bg_lumenia.png", xysize=(1280, 720))
-image bg_slevferia = Transform("images/bg/bg_slevferia.png", xysize=(1280, 720))
-image bg_extenia = Transform("images/bg/bg_extenia.png", xysize=(1280, 720))
-image bg_quazelia = Transform("images/bg/bg_quazelia.png", xysize=(1280, 720))
-image bg_quazelia_bunker_entrada = Transform("images/bg/bg_quazelia_bunker_entrada.png", xysize=(1280, 720))
-image bg_continente_olvidado = Transform("images/bg/bg_continente_olvidado.png", xysize=(1280, 720))
+image bg_caleta_rovena = Transform("images/bg/bg_caleta_rovena.webp", xysize=(1280, 720))
+image bg_bahia_wyndmere = Transform("images/bg/bg_bahia_wyndmere.webp", xysize=(1280, 720))
+image bg_lumenia = Transform("images/bg/bg_lumenia.webp", xysize=(1280, 720))
+image bg_slevferia = Transform("images/bg/bg_slevferia.webp", xysize=(1280, 720))
+image bg_extenia = Transform("images/bg/bg_extenia.webp", xysize=(1280, 720))
+image bg_quazelia = Transform("images/bg/bg_quazelia.webp", xysize=(1280, 720))
+image bg_quazelia_bunker_entrada = Transform("images/bg/bg_quazelia_bunker_entrada.webp", xysize=(1280, 720))
+image bg_continente_olvidado = Transform("images/bg/bg_continente_olvidado.webp", xysize=(1280, 720))
 
 # ─── Combate ───
-image bg_combate_bosque = Transform("images/bg/bg_combate_bosque.png", xysize=(1280, 720))
-image bg_combate_cueva = Transform("images/bg/bg_combate_cueva.png", xysize=(1280, 720))
-image bg_combate_ciudadela = Transform("images/bg/bg_combate_ciudadela.png", xysize=(1280, 720))
-image bg_combate_puertas = Transform("images/bg/bg_combate_puertas.png", xysize=(1280, 720))
-image bg_combate_final = Transform("images/bg/bg_combate_final.png", xysize=(1280, 720))
+image bg_combate_bosque = Transform("images/bg/bg_combate_bosque.webp", xysize=(1280, 720))
+image bg_combate_cueva = Transform("images/bg/bg_combate_cueva.webp", xysize=(1280, 720))
+image bg_combate_ciudadela = Transform("images/bg/bg_combate_ciudadela.webp", xysize=(1280, 720))
+image bg_combate_puertas = Transform("images/bg/bg_combate_puertas.webp", xysize=(1280, 720))
+image bg_combate_final = Transform("images/bg/bg_combate_final.webp", xysize=(1280, 720))
 
 # ─── UI ───
-image flecha_n = "images/ui/flecha_n.png"
-image flecha_s = "images/ui/flecha_s.png"
-image flecha_e = "images/ui/flecha_e.png"
-image flecha_o = "images/ui/flecha_o.png"
+image flecha_n = "images/ui/flecha_n.webp"
+image flecha_s = "images/ui/flecha_s.webp"
+image flecha_e = "images/ui/flecha_e.webp"
+image flecha_o = "images/ui/flecha_o.webp"
 
 # ════════════════════════════════════════════════════════════════
 #  TRANSFORMS
@@ -227,30 +228,42 @@ transform bg_escalado:
 
 
 # ─── Sprites aprobados añadidos 2026-09-21 ───
-image orin1 = "images/sprites/orin1.png"
-image marek1 = "images/sprites/marek1.png"
-image geras1 = "images/sprites/geras1.png"
-image perrin1 = "images/sprites/perrin1.png"
-image lia1 = "images/sprites/lia1.png"
-image ree1 = "images/sprites/ree1.png"
-image cedric1 = "images/sprites/cedric1.png"
-image aldous1 = "images/sprites/aldous1.png"
-image coral1 = "images/sprites/coral1.png"
-image miro1 = "images/sprites/miro1.png"
-image predicadora1 = "images/sprites/predicadora1.png"
-image maese_ferro1 = "images/sprites/maese_ferro1.png"
-image varin1 = "images/sprites/varin1.png"
-image sargento_dariek1 = "images/sprites/sargento_dariek1.png"
-image lothar1 = "images/sprites/lothar1.png"
-image ivo1 = "images/sprites/ivo1.png"
-image lia_quazelia1 = "images/sprites/lia_quazelia1.png"
-image granjero1 = "images/sprites/granjero1.png"
-image bram_joven1 = "images/sprites/bram_joven1.png"
+image orin1 = "images/sprites/orin1.webp"
+image marek1 = "images/sprites/marek1.webp"
+image geras1 = "images/sprites/geras1.webp"
+image perrin1 = "images/sprites/perrin1.webp"
+image lia1 = "images/sprites/lia1.webp"
+image ree1 = "images/sprites/ree1.webp"
+image cedric1 = "images/sprites/cedric1.webp"
+image aldous1 = "images/sprites/aldous1.webp"
+image coral1 = "images/sprites/coral1.webp"
+image miro1 = "images/sprites/miro1.webp"
+image predicadora1 = "images/sprites/predicadora1.webp"
+image maese_ferro1 = "images/sprites/maese_ferro1.webp"
+image varin1 = "images/sprites/varin1.webp"
+image sargento_dariek1 = "images/sprites/sargento_dariek1.webp"
+image lothar1 = "images/sprites/lothar1.webp"
+image ivo1 = "images/sprites/ivo1.webp"
+image lia_quazelia1 = "images/sprites/lia_quazelia1.webp"
+image granjero1 = "images/sprites/granjero1.webp"
+image bram_joven1 = "images/sprites/bram_joven1.webp"
 
 
 # ─── BG aprobados añadidos para build de prueba ───
 
-image bg_combate_coliseo = Transform("images/bg/bg_coliseo_revision.png", xysize=(1280,720))
-image jabali_acorazado1 = "images/enemigos/jabali_acorazado1.png"
-image karmilla_civil = "images/sprites/karmilla_civil.png"
-image karmilla_alterada = "images/enemigos/karmilla_alterada.png"
+image bg_combate_coliseo = Transform("images/bg/bg_coliseo_revision.webp", xysize=(1280,720))
+image jabali_acorazado1 = "images/enemigos/jabali_acorazado1.webp"
+image karmilla_civil = "images/sprites/karmilla_civil.webp"
+image karmilla_alterada = "images/enemigos/karmilla_alterada.webp"
+
+define grogf = Character("Grogf", color="#8d6e63")
+define maura_mina = Character("Maura", color="#a1887f")
+define brummel = Character("Brummel", color="#90a4ae")
+define torkeyn = Character("Torkeyn", color="#b0bec5")
+image grogf1 = "images/sprites/grogf1.webp"
+# Grogf es el nombre canónico del jefe de cuadrilla de la mina (hermano de
+# Thrain, esposo de Maura) y usa su propio retrato desde 84_encargos...
+# Maura y Brummel siguen con marcador provisional; Torkeyn reutiliza el civil
+# enano genérico. Todo se registra en 84_encargos_enanos_cueva.rpy (init 995),
+# después de que exista campana_placeholder_npc(). No apuntar a archivos
+# inexistentes: renpy.has_image() los daría por válidos y fallaría al mostrarlos.

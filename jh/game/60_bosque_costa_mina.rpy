@@ -1,17 +1,17 @@
 # Rutas y fondos de JH. Ladrones, base y combates de mazmorra pendientes.
 define minero_galeria = Character("Minero", color="#d2ba8f", what_outlines=[(2, "#66543b", 0, 0)])
-image minero_galeria1 = "images/sprites/civil_artesano-v2.png"
-image bg_subsuelo_roca_mixta = Transform("images/bg/bg_subsuelo_roca_mixta-v1.png", xysize=(1280,720))
-image bg_subsuelo_roca_ocre = Transform("images/bg/bg_subsuelo_roca_ocre-v1.png", xysize=(1280,720))
-image bg_cueva_rocas_minera = Transform("images/bg/bg_cueva_rocas_minera-v1.png", xysize=(1280,720))
+image minero_galeria1 = "images/sprites/civil_artesano-v2.webp"
+image bg_subsuelo_roca_mixta = Transform("images/bg/bg_subsuelo_roca_mixta-v1.webp", xysize=(1280,720))
+image bg_subsuelo_roca_ocre = Transform("images/bg/bg_subsuelo_roca_ocre-v1.webp", xysize=(1280,720))
+image bg_cueva_rocas_minera = Transform("images/bg/bg_cueva_rocas_minera-v1.webp", xysize=(1280,720))
 
-image bg_costa_claro = Transform("images/bg/bg_costa_claro-v1.png", xysize=(1280,720))
-image bg_costa_barranco = Transform("images/bg/bg_costa_barranco-v1.png", xysize=(1280,720))
-image bg_costa_cabana = Transform("images/bg/bg_costa_cabana-v1.png", xysize=(1280,720))
-image bg_mina_entrada = Transform("images/bg/bg_mina_entrada-v1.png", xysize=(1280,720))
-image bg_mina_tunel_1 = Transform("images/bg/bg_mina_tunel_1-v1.png", xysize=(1280,720))
-image bg_mina_tunel_2 = Transform("images/bg/bg_mina_tunel_2-v1.png", xysize=(1280,720))
-image bg_mina_refugio = Transform("images/bg/bg_mina_refugio-v1.png", xysize=(1280,720))
+image bg_costa_claro = Transform("images/bg/bg_costa_claro-v1.webp", xysize=(1280,720))
+image bg_costa_barranco = Transform("images/bg/bg_costa_barranco-v1.webp", xysize=(1280,720))
+image bg_costa_cabana = Transform("images/bg/bg_costa_cabana-v1.webp", xysize=(1280,720))
+image bg_mina_entrada = Transform("images/bg/bg_mina_entrada-v1.webp", xysize=(1280,720))
+image bg_mina_tunel_1 = Transform("images/bg/bg_mina_tunel_1-v1.webp", xysize=(1280,720))
+image bg_mina_tunel_2 = Transform("images/bg/bg_mina_tunel_2-v1.webp", xysize=(1280,720))
+image bg_mina_refugio = Transform("images/bg/bg_mina_refugio-v1.webp", xysize=(1280,720))
 
 init 290 python:
     # La cueva de la misión conserva su ID; el acceso rocoso norte es otro lugar.

@@ -7,14 +7,14 @@ default mira_piloto_hablante = None
 default mira_piloto_estado = "neutral"
 
 init -4 python:
-    MIRA_PILOTO_BOCA = "images/sprites/mira_piloto/mouth_open_aprobada.png"
-    MIRA_PILOTO_OJOS_CERRADOS = "images/sprites/mira_piloto/eyes_closed.png"
+    MIRA_PILOTO_BOCA = "images/sprites/mira_piloto/mouth_open_aprobada.webp"
+    MIRA_PILOTO_OJOS_CERRADOS = "images/sprites/mira_piloto/eyes_closed.webp"
     # La capa aprobada se activa solo si el motor puede cargar el recurso.
     MIRA_PILOTO_BOCA_DISPONIBLE = renpy.loadable(MIRA_PILOTO_BOCA)
     MIRA_PILOTO_OJOS_DISPONIBLES = renpy.loadable(MIRA_PILOTO_OJOS_CERRADOS)
 
     # Las capas futuras deben ser PNG RGBA de 1024x1536, transparentes salvo
-    # la región facial y alineadas con mira_capas/base.png. Sin ambas
+    # la región facial y alineadas con mira_capas/base.webp. Sin ambas
     # comprobaciones, el fallback es el recurso ya registrado por el juego.
     if MIRA_PILOTO_BOCA_DISPONIBLE:
         renpy.image("mira piloto boca_abierta", im.Composite(
@@ -43,7 +43,7 @@ init -4 python:
         store.mira_piloto_hablante = None
         store.mira_piloto_estado = "neutral"
 
-# Solo se selecciona desde Python cuando eyes_closed.png existe. La pausa
+# Solo se selecciona desde Python cuando eyes_closed.webp existe. La pausa
 # irregular evita un ciclo rápido y no pretende sincronizarse con una voz.
 image mira piloto idle:
     "mira neutral"

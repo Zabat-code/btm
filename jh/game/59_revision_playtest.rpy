@@ -140,8 +140,8 @@ init 180 python:
             return int(centro - ancho / 2) - 3, int(pie - alto) - 3, int(ancho) + 6, int(alto) + 6
         return centro - 85, 210, 170, 325
 
-image bg_coliseo_exterior = Transform("images/bg/bg_coliseo_exterior-v2.png", xysize=(1280,720))
-image bg_avenida_comercial = Transform("images/bg/bg_avenida_comercial-v2.png", xysize=(1280,720))
+image bg_coliseo_exterior = Transform("images/bg/bg_coliseo_exterior-v2.webp", xysize=(1280,720))
+image bg_avenida_comercial = Transform("images/bg/bg_avenida_comercial-v2.webp", xysize=(1280,720))
 
 init 185 python:
     NODOS["entrada_coliseo"]["bg"] = "bg_coliseo_exterior"

@@ -2,9 +2,9 @@
 # Do not replace deliberate later assignments or touch any other city/CG.
 init 999 python:
     _nclbg_nodes={
-        'lum_archivo':('bg_lum_archivo_interior_20261101','images/bg/ciudades_20261011/lum_archivo-dia-v1.png'),
-        'lum_taberna':('bg_lum_taberna_interior_20261101','images/bg/ciudades_20261011/lum_taberna-dia-v1.png'),
-        'lum_posada':('bg_lum_posada_interior_20261101','images/bg/ciudades_20261011/lum_posada-dia-v1.png'),
+        'lum_archivo':('bg_lum_archivo_interior_20261101','images/bg/ciudades_20261011/lum_archivo-dia-v1.webp'),
+        'lum_taberna':('bg_lum_taberna_interior_20261101','images/bg/ciudades_20261011/lum_taberna-dia-v1.webp'),
+        'lum_posada':('bg_lum_posada_interior_20261101','images/bg/ciudades_20261011/lum_posada-dia-v1.webp'),
     }
     for _nclbg_node,(_nclbg_tag,_nclbg_file) in _nclbg_nodes.items():
         if not renpy.loadable(_nclbg_file):raise Exception('Missing existing Lumensia interior: '+_nclbg_file)

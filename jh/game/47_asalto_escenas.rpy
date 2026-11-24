@@ -216,7 +216,7 @@ label asalto_holy:
     $ renpy.pause(2.0, hard=True)
     scene white
     $ renpy.pause(.35, hard=True)
-    scene expression im.Scale("images/cg/holy_destigio_aprobada_20261105.png", 1280, 720)
+    scene expression im.Scale("images/cg/holy_destigio_aprobada_20261105.webp", 1280, 720)
     with Dissolve(.3)
     $ demo_ocultar_hud = False
     window show

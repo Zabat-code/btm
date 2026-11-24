@@ -9,9 +9,9 @@ default teatro_respaldo = None
 
 define director_teatro = Character("Director", color="#d7bc91")
 define payaso_teatro = Character("Payaso", color="#e9ac8d")
-image bg_teatro_extenia = "images/bg/ciudades_20261011/nuevo_cont_principal_4-dia-v1.png"
+image bg_teatro_extenia = "images/bg/ciudades_20261011/nuevo_cont_principal_4-dia-v1.webp"
 # Decorados provisionales a partir del arte existente; no se altera ningún original.
-image teatro_dragon_utileria = Transform("images/enemigos/catalogo120/dragon_falla-v1.png", matrixcolor=SaturationMatrix(.35)*TintMatrix("#d9b686"))
+image teatro_dragon_utileria = Transform("images/enemigos/catalogo120/dragon_falla-v1.webp", matrixcolor=SaturationMatrix(.35)*TintMatrix("#d9b686"))
 image teatro_fantasma_utileria = Transform("sombra_humana1", matrixcolor=BrightnessMatrix(.55)*SaturationMatrix(0.), alpha=.8)
 image teatro_vampiro_utileria = Transform("bandido_costero1", matrixcolor=TintMatrix("#d4a6ca"))
 

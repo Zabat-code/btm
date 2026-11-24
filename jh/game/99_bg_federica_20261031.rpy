@@ -2,7 +2,7 @@
 # Reuse this node's existing medical/apothecary interior. No PNG is replaced,
 # no deity/rank is named, no global city background or node ID is changed.
 init 999 python:
-    _fdbg_asset_31 = 'images/bg/ciudades_20261011/lum_boticaria-dia-v1.png'
+    _fdbg_asset_31 = 'images/bg/ciudades_20261011/lum_boticaria-dia-v1.webp'
     _fdbg_tag_31 = 'bg_lum_boticaria_interior_20261031'
     if not renpy.loadable(_fdbg_asset_31):
         raise Exception('Missing existing Lumensia apothecary interior: '+_fdbg_asset_31)

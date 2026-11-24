@@ -13,8 +13,8 @@ init 985 python:
         return name + ' · ' + kind + '\n' + effect + '\n' + remaining
 
     ICONOS_ESTADOS_DIR = 'images/estados_iconos_20261012/'
-    ICONOS_ESTADOS = {estado:ICONOS_ESTADOS_DIR+estado+'.png' for estado in ESTADOS
-                      if renpy.loadable(ICONOS_ESTADOS_DIR+estado+'.png')}
+    ICONOS_ESTADOS = {estado:ICONOS_ESTADOS_DIR+estado+'.webp' for estado in ESTADOS
+                      if renpy.loadable(ICONOS_ESTADOS_DIR+estado+'.webp')}
 
     def iconos_estados_ocultos(b):
         if not b:return True

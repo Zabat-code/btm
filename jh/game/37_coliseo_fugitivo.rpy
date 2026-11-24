@@ -8,12 +8,12 @@ define viajera_coliseo = Character("Viajera", color="#c8b5d7")
 define fugitivo_ren = Character("Ren", color="#c8b5d7")
 define soldada_coliseo = Character("Guardia del Coliseo", color="#bdcbd7")
 define guardia_control_ren = Character("Guardia de la puerta", color="#bdcbd7")
-image guardia_control_ren1 = "images/sprites/soldado1.png"
-image showman_coliseo1 = "images/sprites/bastian-v1.png"
-image viajera_coliseo1 = "images/sprites/ren_disfraz-v1.png"
-image fugitivo_ren1 = "images/sprites/ren_revelado-v1.png"
-image guardia_coliseo_izq1 = "images/sprites/soldado1.png"
-image guardia_coliseo_der1 = Transform("images/sprites/soldado1.png", xzoom=-1)
+image guardia_control_ren1 = "images/sprites/soldado1.webp"
+image showman_coliseo1 = "images/sprites/bastian-v1.webp"
+image viajera_coliseo1 = "images/sprites/ren_disfraz-v1.webp"
+image fugitivo_ren1 = "images/sprites/ren_revelado-v1.webp"
+image guardia_coliseo_izq1 = "images/sprites/soldado1.webp"
+image guardia_coliseo_der1 = Transform("images/sprites/soldado1.webp", xzoom=-1)
 
 init 110 python:
     NODOS["ciudadela_plaza"]["conexiones"]["este"] = "entrada_coliseo"
@@ -220,7 +220,7 @@ label reencuentro_fugitivo_extenia:
     hide fugitivo_ren1
     return
 
-image soldada_coliseo1 = "images/sprites/soldado1.png"
+image soldada_coliseo1 = "images/sprites/soldado1.webp"
 
 init 905 python:
     ENEMIGOS_DB["guardia_patrulla_ren"] = dict(ENEMIGOS_DB["arena_veterano"],

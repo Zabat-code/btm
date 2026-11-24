@@ -1,19 +1,19 @@
 init python:
     # Fondos visibles en Opciones según el progreso real del mapa.
     FONDOS_GALERIA = [
-        ("habitacion_kael", "Tu habitación", "images/bg/bg_habitacion_kael.png"),
-        ("forja", "Forja de Bram", "images/bg/bg_forja_interior.png"),
-        ("plaza", "Plaza de Aldenbrock", "images/bg/bg_plaza_aldenbrock.png"),
-        ("casa_mira", "Casa de Mira", "images/bg/bg_casa_mira.png"),
-        ("casa_dorian", "Casa de Dorian", "images/bg/bg_casa_dorian.png"),
-        ("boticaria", "Boticaria", "images/bg/bg_boticaria_revision.png"),
-        ("templo", "Templo", "images/bg/bg_templo.png"),
-        ("bosque_gris", "Bosque Gris", "images/bg/bg_bosque_gris.png"),
-        ("puente_troll", "Puente del Troll", "images/bg/bg_puente_troll.png"),
-        ("ciudadela", "Plaza de la Ciudadela", "images/bg/bg_ciudadela_plaza-sin-banderas-dia-v1.png"),
-        ("puerto_ballenar", "Puerto Ballenar", "images/bg/bg_puerto_ballenar.png"),
-        ("quazelia", "Quazelia", "images/bg/bg_quazelia.png"),
-        ("continente_olvidado", "Continente Olvidado", "images/bg/bg_continente_olvidado.png"),
+        ("habitacion_kael", "Tu habitación", "images/bg/bg_habitacion_kael.webp"),
+        ("forja", "Forja de Bram", "images/bg/bg_forja_interior.webp"),
+        ("plaza", "Plaza de Aldenbrock", "images/bg/bg_plaza_aldenbrock.webp"),
+        ("casa_mira", "Casa de Mira", "images/bg/bg_casa_mira.webp"),
+        ("casa_dorian", "Casa de Dorian", "images/bg/bg_casa_dorian.webp"),
+        ("boticaria", "Boticaria", "images/bg/bg_boticaria_revision.webp"),
+        ("templo", "Templo", "images/bg/bg_templo.webp"),
+        ("bosque_gris", "Bosque Gris", "images/bg/bg_bosque_gris.webp"),
+        ("puente_troll", "Puente del Troll", "images/bg/bg_puente_troll.webp"),
+        ("ciudadela", "Plaza de la Ciudadela", "images/bg/bg_ciudadela_plaza-sin-banderas-dia-v1.webp"),
+        ("puerto_ballenar", "Puerto Ballenar", "images/bg/bg_puerto_ballenar.webp"),
+        ("quazelia", "Quazelia", "images/bg/bg_quazelia.webp"),
+        ("continente_olvidado", "Continente Olvidado", "images/bg/bg_continente_olvidado.webp"),
     ]
 
     def fondo_galeria_desbloqueado(nodo_id):
@@ -176,7 +176,7 @@ screen main_menu():
 
 screen game_menu(title, scroll=None, yinitial=0.0):
     # Menús ilustrados: conservar contexto visual y usar un panel compacto translúcido.
-    add "images/bg/bg_plaza_aldenbrock.png" xysize (1280, 720)
+    add "images/bg/bg_plaza_aldenbrock.webp" xysize (1280, 720)
     add Solid("#07101999")
     frame:
         xalign 0.5
@@ -400,7 +400,7 @@ screen confirm(message, yes_action, no_action):
 
 screen elegir_dificultad():
     modal True
-    add "images/bg/bg_habitacion_kael.png" xysize (1280, 720)
+    add "images/bg/bg_habitacion_kael.webp" xysize (1280, 720)
     add Solid("#07101999")
     frame:
         xalign 0.5 yalign 0.5
@@ -420,7 +420,7 @@ screen elegir_dificultad():
 
 screen elegir_idioma():
     modal True
-    add "images/bg/bg_habitacion_kael.png" xysize (1280, 720)
+    add "images/bg/bg_habitacion_kael.webp" xysize (1280, 720)
     add Solid("#07101999")
     frame:
         xalign 0.5 yalign 0.5
@@ -447,7 +447,7 @@ screen elegir_idioma():
 screen elegir_nombre():
     modal True
     default nombre = "Kael"
-    add "images/bg/bg_habitacion_kael.png" xysize (1280, 720)
+    add "images/bg/bg_habitacion_kael.webp" xysize (1280, 720)
     add Solid("#07101999")
     frame:
         xalign 0.5

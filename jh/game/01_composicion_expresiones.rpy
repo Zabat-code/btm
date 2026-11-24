@@ -6,7 +6,7 @@ init -5 python:
 
     def expresion_compuesta(pid, gesto="neutral"):
         gesto = {"enojada": "enojado", "sorprendida": "sorprendido"}.get(gesto, gesto)
-        ruta = "images/sprites/expresiones_corregidas/%s/%s.png" % (pid, gesto)
+        ruta = "images/sprites/expresiones_corregidas/%s/%s.webp" % (pid, gesto)
         if renpy.loadable(ruta):
             return ruta
         d = COMPOSICION_GESTOS[pid]

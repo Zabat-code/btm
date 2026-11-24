@@ -17,8 +17,8 @@ init python:
             quitar_companero(pid)
 
     def _mochila_icon():
-        if renpy.loadable("images/recursos/mochila.png"):
-            return "images/recursos/mochila.png"
+        if renpy.loadable("images/recursos/mochila.webp"):
+            return "images/recursos/mochila.webp"
         return Text("M", size=42, color="#d8c39a", outlines=[(2, "#2a2117", 0, 0)])
 
     MOCHILA_TABS = [

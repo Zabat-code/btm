@@ -1,20 +1,20 @@
 # Desenlace fijo del autor. La victoria libera a Ysolda; no depende de días.
 init 830 python:
     CAMPANA_SPRITES = {
-        "campana_karmilla":"images/enemigos/catalogo120/karmilla_arpia-v1.png",
-        "campana_morwena":"images/enemigos/catalogo120/morwena-v1.png",
-        "campana_lothar":"images/enemigos/catalogo120/lothar-v1.png",
-        "campana_lothar_humano":"images/sprites/lothar1.png",
-        "campana_destigio":"images/enemigos/catalogo120/destigio-v1.png",
-        "campana_lucifer":"images/enemigos/lucyfer-fase3.png",
-        "campana_echidna":"images/enemigos/catalogo120/echidna-v1.png",
+        "campana_karmilla":"images/enemigos/catalogo120/karmilla_arpia-v1.webp",
+        "campana_morwena":"images/enemigos/catalogo120/morwena-v1.webp",
+        "campana_lothar":"images/enemigos/catalogo120/lothar-v1.webp",
+        "campana_lothar_humano":"images/sprites/lothar1.webp",
+        "campana_destigio":"images/enemigos/catalogo120/destigio_ascendido-v1.webp",
+        "campana_lucifer":"images/enemigos/lucyfer-fase3.webp",
+        "campana_echidna":"images/enemigos/catalogo120/echidna-v1.webp",
     }
     for _imagen,_archivo in CAMPANA_SPRITES.items():
         if renpy.loadable(_archivo):
             renpy.image(_imagen,_archivo)
     # Destigio de Extenia usa el cuerpo anterior de aldea aprobado por el autor.
-    if not renpy.has_image("campana_destigio"):
-        renpy.image("campana_destigio","images/enemigos/destigio1.png")
+    if not renpy.loadable(CAMPANA_SPRITES.get("campana_destigio", "")):
+        renpy.image("campana_destigio","images/enemigos/destigio1.webp")
 
     _campana_ia_anterior = ejecutar_ia_enemigo
     _campana_estado_anterior = aplicar_estado_obj

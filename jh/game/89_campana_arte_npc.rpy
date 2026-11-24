@@ -32,9 +32,9 @@ init 990 python:
         _camp_estado = "placeholder_generado"
         _camp_archivo = None
         for _camp_ruta, _camp_tipo in (
-                ("images/sprites/%s1.png" % _camp_pid, "arte_enlazado"),
-                ("images/sprites/%s.png" % _camp_pid, "arte_enlazado"),
-                ("images/dev_placeholders/personajes/dev_ph_%s.png" % _camp_pid, "placeholder_existente")):
+                ("images/sprites/%s1.webp" % _camp_pid, "arte_enlazado"),
+                ("images/sprites/%s.webp" % _camp_pid, "arte_enlazado"),
+                ("images/dev_placeholders/personajes/dev_ph_%s.webp" % _camp_pid, "placeholder_existente")):
             if renpy.loadable(_camp_ruta):
                 _camp_archivo, _camp_estado = _camp_ruta, _camp_tipo
                 break

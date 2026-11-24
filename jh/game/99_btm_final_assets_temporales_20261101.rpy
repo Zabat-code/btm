@@ -2,7 +2,7 @@
 # Urza/Lucyfer and all originals retained.
 init 1299 python:
     BTM_B_TEMPORARY_PRESENTATION = True
-    _btm_temp_coloso_path = "images/enemigos/cierre_temporal_20261101/coloso-recorte-temporal.png"
+    _btm_temp_coloso_path = "images/enemigos/cierre_temporal_20261101/coloso-recorte-temporal.webp"
     if not renpy.loadable(_btm_temp_coloso_path):
         raise Exception("A20 temporary colossus sprite missing")
     renpy.image("btm_b_coloso_temporal", _btm_temp_coloso_path)

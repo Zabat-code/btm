@@ -1,7 +1,7 @@
 # Galerías naturales tras rescatar a Dorian. No dependen del calendario/demo.
 init 890 python:
     from copy import copy as _roca_copia
-    renpy.image("hist_enemy_murcielago_eco", "images/enemigos/catalogo120/murcielago_eco-v1.png")
+    renpy.image("hist_enemy_murcielago_eco", "images/enemigos/catalogo120/murcielago_eco-v1.webp")
     ENEMIGOS_DB["murcielago_eco"] = {
         "nombre":"Murciélago del Eco", "zona":"subsuelo", "job":"mago",
         "elemento":"aire", "arma":"manolimpia", "nivel":14,
@@ -11,8 +11,8 @@ init 890 python:
     }
     ARTE_ENEMIGOS_POSTDEMO["murcielago_eco"] = {
         "alias":"hist_enemy_murcielago_eco",
-        "sprite":"images/enemigos/catalogo120/murcielago_eco-v1.png",
-        "boceto":"game/images/bestiario/bocetos120/murcielago_eco-boceto-v1.png",
+        "sprite":"images/enemigos/catalogo120/murcielago_eco-v1.webp",
+        "boceto":"game/images/bestiario/bocetos120/murcielago_eco-boceto-v1.webp",
     }
     CUEVA_ROCA_PERFILES = {
         "armadillo_ocre": {"nivel":12, "variante":"Placas densas"},

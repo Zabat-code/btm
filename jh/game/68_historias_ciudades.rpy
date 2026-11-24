@@ -17,7 +17,7 @@ init 850 python:
         [k for k,v in vars(store).items() if isinstance(v,renpy.character.ADVCharacter)])
     for _pid, _ficha in PERSONAJES_POSTDEMO.items():
         _color = "#" + _historias_hash.sha256(_pid.encode()).hexdigest()[:6]
-        _sprite = "images/dev_placeholders/personajes/dev_ph_" + _pid + ".png"
+        _sprite = "images/dev_placeholders/personajes/dev_ph_" + _pid + ".webp"
         renpy.image(_pid + "1", _sprite)
         setattr(store,_pid,Character(_ficha["nombre"],color="#eee2cc",
             what_outlines=[(1,_color,0,0)],

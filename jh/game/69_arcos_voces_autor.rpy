@@ -2,7 +2,7 @@
 define oficial_mayor_arcos = Character("Oficial mayor", color="#c6b68a")
 define dueno_apuestas_arcos = Character("Dueño de la casa de apuestas", color="#d8bb87")
 define espiritu_luz_arcos = Character("Espíritu de Luz", color="#eee3ac")
-image bg_apuestas_autor = "images/bg/ciudades_20261011/nuevo_bal_1-dia-v1.png"
+image bg_apuestas_autor = "images/bg/ciudades_20261011/nuevo_bal_1-dia-v1.webp"
 
 init 965 python:
     # Holy se aprende por nivel tardío; la visita conserva el ritual del collar.

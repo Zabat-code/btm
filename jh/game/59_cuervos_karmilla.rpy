@@ -1,5 +1,5 @@
 # Dos cuervos anticipan el refugio; tres oleadas persiguen la huida de Karmilla.
-image cuervo_bosque1 = "images/enemigos/cuervo-bosque-v1.png"
+image cuervo_bosque1 = "images/enemigos/cuervo-bosque-v1.webp"
 
 init 170 python:
     def crear_troll_puente():

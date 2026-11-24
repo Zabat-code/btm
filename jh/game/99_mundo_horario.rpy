@@ -29,7 +29,7 @@ init 1290 python:
         'ciudadela':('lobo_ceniza','murcielago_nocturno','zombi_errante'),
         'extenia':('caballero_zombi',),
     }
-    renpy.image('lobo_ceniza_nocturno','images/enemigos/lobo_salvaje1-nocturno.png')
+    renpy.image('lobo_ceniza_nocturno','images/enemigos/lobo_salvaje1-nocturno.webp')
     _horario_crear_anterior=crear_enemigo_db
     def crear_enemigo_db(eid,nivel_objetivo=None):
         e=_horario_crear_anterior(eid,nivel_objetivo)
