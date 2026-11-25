@@ -8,7 +8,7 @@ label asalto_inicio_ciudadela:
     "Por un momento, parece un día como cualquier otro."
     call ladrones_asalto
     $ asalto_preparar()
-    play sound "audio/sfx/world/campanas_asalto.wav"
+    play sound "audio/sfx/world/campanas_asalto.ogg"
     "Una campanada corta la mañana. Después otra. Y otra, demasiado deprisa."
     soldado "¡A las murallas! ¡Se acercan monstruos por el norte!"
     "Una sombra cruza los tejados. Criaturas aladas sueltan otras bestias dentro de la ciudad. Los gritos empiezan antes de que [player_name!q] pueda contarlas."
@@ -216,7 +216,7 @@ label asalto_holy:
     $ renpy.pause(2.0, hard=True)
     scene white
     $ renpy.pause(.35, hard=True)
-    scene expression im.Scale("images/cg/holy_destigio_aprobada_20261105.webp", 1280, 720)
+    scene expression im.Scale("images/escenas/holy_destigio_aprobada_20261105.webp", 1280, 720)
     with Dissolve(.3)
     $ demo_ocultar_hud = False
     window show
@@ -279,8 +279,6 @@ label demo_despertar_refugiados:
         jump campana_loop
     scene black
     call screen demo_cartel_final
-    if renpy.os.environ.get("BTM_QA") == "asalto":
-        jump qa_asalto_final
     $ renpy.full_restart()
 
 label mision_dragon_ceniza:

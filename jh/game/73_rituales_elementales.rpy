@@ -10,6 +10,18 @@ init 970 python:
     import math as ritual_math
     RITUAL_DIR = 'images/rituales_20261011/'
     RITUAL_CROPS = ritual_json.loads(renpy.file(RITUAL_DIR+'recortes.json').read())
+    # Los atlas están repartidos por tipo; las claves de recortes.json siguen
+    # siendo solo el nombre de archivo, igual que en la entrega original.
+    RITUAL_SUBDIRS = {
+        'enemigos': ('espiritu-agua-v2.webp','espiritu-aire-v2.webp','espiritu-aire-v3.webp','espiritu-fuego-v2.webp','espiritu-luz-v2.webp','espiritu-tierra-v2.webp','sombra-kael-v1.webp'),
+        'bg': ('primordial-agua-v1.webp','primordial-aire-v1.webp','primordial-fuego-v1.webp','primordial-luz-v1.webp','primordial-tierra-v1.webp','sombra-bosque-v1.webp','sombra-cuevas-v1.webp','sombra-continente-v1.webp'),
+        'efectos': ('holy-esfera-fx-20261105.webp','ysolda-conjuro-recorte-20261105.webp','ysolda-conjuro-recorte-v2-20261105.webp'),
+        'ui/rituales': ('estados-v2.webp','materiales-v2.webp'),
+        'sprites/combate/rituales': ('kael-poses-v2.webp','kael-concentracion-v7.webp','kael-liberacion-v7.webp','mira-poses-v2.webp','dorian-poses-v3.webp','theron-poses-v2.webp','wren-poses-v2.webp','wren-liberacion-v3.webp','elyra-poses-v2.webp','ysolda-poses-v2.webp','ysolda-poses-v3.webp','sable-poses-v2.webp','sable-recovery-v3.webp'),
+    }
+    RITUAL_RUTAS = {_nombre:'images/'+_carpeta+'/'+_nombre for _carpeta,_nombres in RITUAL_SUBDIRS.items() for _nombre in _nombres}
+    def ritual_ruta(archivo):
+        return RITUAL_RUTAS.get(archivo, RITUAL_DIR+archivo)
     RITUAL_TEMPLOS = {'templo':'fuego','templo_ballenar':'agua','rov_templo_tierra':'tierra','lum_templo':'aire','ext_templo':'luz'}
     RITUAL_SPIRITS = {e:'espiritu-'+e+'-v'+('3' if e=='aire' else '2')+'.webp' for e in ('fuego','agua','tierra','aire','luz')}
     RITUAL_SPIRITS['sombra']='sombra-kael-v1.webp'
@@ -17,15 +29,15 @@ init 970 python:
     RITUAL_POSES = {'prota':('kael-poses-v2.webp',[0,1,3,3,4,5]),'mira':('mira-poses-v2.webp',[0,0,2,2,3,5]),'dorian':('dorian-poses-v3.webp',[0,0,1,2,3,5]),'theron':('theron-poses-v2.webp',[0,1,2,2,3,5]),'wren':('wren-poses-v2.webp',[0,1,2,2,3,5]),'elyra':('elyra-poses-v2.webp',[5,0,0,0,3,5]),'ysolda':('ysolda-poses-v2.webp',[0,1,2,2,3,5]),'sable':('sable-poses-v2.webp',[0,2,2,3,4,5])}
     RITUAL_ARMAS = {'prota':'corte','mira':'proyectil','dorian':'impacto','theron':'mazas','wren':'punzante','elyra':'proyectil','ysolda':'baculo','sable':'corte'}
     for _el,_archivo in RITUAL_SPIRITS.items():
-        renpy.image('ritual_espiritu_'+_el,RITUAL_DIR+_archivo)
+        renpy.image('ritual_espiritu_'+_el,ritual_ruta(_archivo))
     for _el in ('fuego','agua','tierra','aire','luz'):
-        renpy.image('ritual_bg_'+_el,Transform(RITUAL_DIR+'primordial-'+_el+'-v1.webp',xysize=(1280,720)))
+        renpy.image('ritual_bg_'+_el,Transform(ritual_ruta('primordial-'+_el+'-v1.webp'),xysize=(1280,720)))
     for _fase in ('bosque','cuevas','continente'):
-        renpy.image('ritual_bg_sombra_'+_fase,Transform(RITUAL_DIR+'sombra-'+_fase+'-v1.webp',xysize=(1280,720)))
+        renpy.image('ritual_bg_sombra_'+_fase,Transform(ritual_ruta('sombra-'+_fase+'-v1.webp'),xysize=(1280,720)))
 
     def ritual_recorte(archivo,indice=0,alto=300):
         x,y,w,h=RITUAL_CROPS[archivo][indice]
-        return Transform(im.Crop(RITUAL_DIR+archivo,(x,y,w,h)),zoom=float(alto)/max(1,h))
+        return Transform(im.Crop(ritual_ruta(archivo),(x,y,w,h)),zoom=float(alto)/max(1,h))
 
     def ritual_pose(actor,paso):
         archivo,orden=RITUAL_POSES[actor.pid];indice=orden[paso]
@@ -39,7 +51,7 @@ init 970 python:
             alto_base=renpy.render(base,1280,720,0,0).get_size()[1]
             _,_,_,alto_atlas=RITUAL_CROPS[RITUAL_POSES['mira'][0]][0]
             x,y,w,h=RITUAL_CROPS[archivo][indice]
-            return Transform(im.Crop(RITUAL_DIR+archivo,(x,y,w,h)),zoom=.84*float(alto_base)/max(1,alto_atlas))
+            return Transform(im.Crop(ritual_ruta(archivo),(x,y,w,h)),zoom=.84*float(alto_base)/max(1,alto_atlas))
         # Mantener altura proporcional al arrodillarse, sin estirar a Ysolda.
         alto=290 if actor.pid=='ysolda' and paso in (2,3,4) else 360
         return ritual_recorte(archivo,indice,alto)

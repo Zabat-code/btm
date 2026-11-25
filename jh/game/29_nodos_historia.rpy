@@ -28,14 +28,14 @@ screen nodo_casa_karmilla():
             text {"cena":"Noche · cena", "manana":"Mañana · descanso", "tarde":"Tarde · la tormenta"}[karmilla_tanda] font "gui/battle_serif.ttf" size 17 color "#c9b582"
     imagebutton:
         id "casa-karmilla"
-        idle Transform("karmilla_civil", xysize=(350,570), fit="contain")
-        hover Transform("karmilla_civil", xysize=(350,570), fit="contain")
+        idle Transform("karmilla_civil", zoom=0.38, xysize=(350,570), fit="contain")
+        hover Transform("karmilla_civil", zoom=0.38, xysize=(350,570), fit="contain")
         xpos 890 ypos 720 xanchor .5 yanchor 1.0 action Return("karmilla")
     if not companero_caido_exploracion("mira"):
         imagebutton:
             id "casa-mira"
-            idle Transform("mira1", xysize=(350,570), fit="contain")
-            hover Transform("mira1", xysize=(350,570), fit="contain")
+            idle Transform("mira1", zoom=0.38, xysize=(350,570), fit="contain")
+            hover Transform("mira1", zoom=0.38, xysize=(350,570), fit="contain")
             xpos 380 ypos 720 xanchor .5 yanchor 1.0 action Return("mira")
     use boton_mochila(accion=Return("mochila"))
     textbutton {"cena":"Terminar de cenar y descansar", "manana":"Dejar pasar la mañana", "tarde":"Preparar la salida"}[karmilla_tanda]:

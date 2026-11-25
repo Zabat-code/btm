@@ -2,7 +2,7 @@
 Luz_Amarilla='#ffd23f'
 Negro='#0a0a1a'
 SPRITE_ALIAS='campana_lucifer'
-SPRITE_PATH='images/enemigos/lucyfer-fase3.png'
+SPRITE_PATH='images/enemigos/lucyfer-fase3.webp'
 WING_PAIRS=('paloma','cuervo','murcielago')
 ANIMATIONS=('idle','aleteo','lanza_preparar','lanza_impacto','lanza_recuperar',
             'dano','cubrir_alas','conjuro','unholy_carga','inmersion')

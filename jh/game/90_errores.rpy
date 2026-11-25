@@ -104,9 +104,6 @@ label ataque_aldea:
         return
     $ party_activa[:] = []
     $ agregar_companero("mira")
-    if renpy.os.environ.get("BTM_QA") == "revision":
-        call qa_revision_comprobar_huida
-        return
     jump capitulo_ciudadela
 
 label capitulo_ciudadela:

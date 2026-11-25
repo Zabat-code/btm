@@ -272,6 +272,23 @@ init python:
         "servo_reforzado": "Servo reforzado",
         "lente_precision": "Lente de precisión",
         "cañon_compacto": "Cañón compacto",
+        # Objetos de campaña e inventario que antes caían al nombre automático
+        # y perdían tildes o mayúsculas ("Pocion", "Antidoto", "Brujula...").
+        "pocion": "Poción",
+        "antidoto": "Antídoto",
+        "hierba": "Hierba",
+        "runa_fuego": "Runa de fuego",
+        "brujula_quazelia": "Brújula quazeliana",
+        "ropa_sectaria": "Ropa sectaria",
+        "uniformes_extenia": "Uniformes de Extenia",
+        "mapa_base_secta": "Mapa de la base de la secta",
+        "mapa_reunion_secta": "Mapa de la reunión de la secta",
+        "diario_morwena_1": "Diario de Morwena I",
+        "diario_morwena_2": "Diario de Morwena II",
+        "diario_personal_ysolda": "Diario personal de Ysolda",
+        "diarios_destigio": "Diarios de Destigio",
+        "notas_alindras": "Notas de Alindras",
+        "arma_nivel_10": "Arma de nivel 10",
     }
 
     def nombre_item_visible(item):
@@ -300,7 +317,11 @@ init python:
     def ataque_enemigo_sin_magia(actor,vivos):
         objetivo=renpy.random.choice(vivos)
         dano=calcular_dano(actor,objetivo)
-        real=objetivo.recibir_dano(dano,actor)
+        actor._ataque_normal_drenaje = True
+        try:
+            real=objetivo.recibir_dano(dano,actor)
+        finally:
+            actor._ataque_normal_drenaje = False
         return "%s ataca a %s por %d." % (actor.nombre,objetivo.nombre,real)
 
     def ejecutar_ia_enemigo(actor):
@@ -309,6 +330,14 @@ init python:
         if not vivos:
             return actor.nombre + " no encuentra objetivo."
         actor.ai_turn = getattr(actor, "ai_turn", 0) + 1
+        if actor.ai_turn == 1 and getattr(actor, "habilidad_turno_1", None) == "vulnerabilidad_grupal":
+            afectados = []
+            for h in vivos:
+                if aplicar_estado_obj(h, "vulnerable", 2):
+                    afectados.append(h.nombre)
+            if afectados:
+                return "%s desata un rugido demoledor: ¡aplica vulnerabilidad a %s!" % (actor.nombre, ", ".join(afectados))
+            return "%s ruge con furia salvaje, pero el grupo resiste la vulnerabilidad." % actor.nombre
         profile = getattr(actor, "ai_profile", None)
 
         if profile == "troll":
@@ -427,5 +456,9 @@ init python:
             objetivo = renpy.random.choice(vivos)
 
         d = calcular_dano(actor, objetivo)
-        objetivo.recibir_dano(d, actor)
-        return "%s ataca a %s por %d." % (actor.nombre, objetivo.nombre, d)
+        actor._ataque_normal_drenaje = True
+        try:
+            real = objetivo.recibir_dano(d, actor)
+        finally:
+            actor._ataque_normal_drenaje = False
+        return "%s ataca a %s por %d." % (actor.nombre, objetivo.nombre, real)

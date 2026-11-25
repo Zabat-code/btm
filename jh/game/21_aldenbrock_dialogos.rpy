@@ -12,10 +12,19 @@ label dialogo_bram:
         bram "Hoy no voy a elegir por ti. Ya tienes edad para decidir qué Don quieres perseguir."
         bram "Habla con la gente. Cada portador te va a vender su elemento como si fuera el único que sirve para algo."
         bram "Escúchalos. Después decide por ti mismo."
-    elif player_don is not None:
-        bram "¿Cómo te estás acostumbrando a tu Don, hijo?"
     else:
-        bram "¿Ya decidiste qué camino quieres tomar, hijo?"
+        if flags.get("bram_saludo_dia", -1) != dia:
+            $ flags["bram_saludo_dia"] = dia
+            if bloque == "mañana":
+                bram "Buenos días, hijo. La forja ya está caliente; si necesitas algo, dilo."
+            elif bloque == "tarde":
+                bram "Buenas, [player_name!q]. Día largo, pero todavía queda trabajo útil."
+            else:
+                bram "Buenas noches. A esta hora se baja el ritmo, por fin."
+        elif player_don is not None:
+            bram "¿Cómo te estás acostumbrando a tu Don, hijo?"
+        else:
+            bram "¿Ya decidiste qué camino quieres tomar, hijo?"
     if not flags.get("bram_etapa1", False):
         $ flags["bram_etapa1"] = True
         call bram_etapa1
@@ -46,6 +55,30 @@ label dialogo_bram:
             bram "De paso, habla con la gente. Si vas a elegir un Don, por lo menos entérate de qué estás eligiendo."
             $ agregar_diario("Bram me pidió llevar al soldado la espada que terminamos juntos y me recomendó hablar con los aldeanos antes de elegir un Don.")
     menu:
+        "¿Cómo va el día?" if flags.get("bram_charla_dia", -1) != dia:
+            $ flags["bram_charla_dia"] = dia
+            if bloque == "mañana":
+                bram "Bien. Cuando el hierro responde temprano, el resto del día va más derecho."
+            elif bloque == "tarde":
+                bram "Cansado, pero contento. Las piezas salieron como debían."
+            else:
+                bram "Tranquilo. Ya terminé lo urgente; ahora toca guardar herramientas y descansar."
+            $ modificar_afinidad("bram", 1)
+        "¿Qué es lo que más te gusta de la forja?" if not flags.get("bram_charla_oficio", False):
+            $ flags["bram_charla_oficio"] = True
+            bram "Que las cosas no mienten. Si calientas mal, se nota. Si haces bien el trabajo, también."
+            bram "Me gusta eso: ver el problema, ponerle manos y dejarlo resuelto."
+            p "Suena sencillo."
+            bram "No lo es. Pero es honesto, y con eso me basta."
+            $ modificar_afinidad("bram", 2)
+        "¿Qué haces cuando no estás en la forja?" if flags.get("bram_charla_oficio", False) and not flags.get("bram_charla_gustos", False) and dia != flags.get("bram_charla_oficio_dia", -2):
+            $ flags["bram_charla_gustos"] = True
+            $ flags["bram_charla_oficio_dia"] = dia
+            bram "Comer caliente, sentarme un rato y revisar que en casa no falte nada."
+            bram "No necesito mucho más. Si puedo cerrar el día sabiendo que cumplí, duermo bien."
+            p "¿Nada que hagas por gusto?"
+            bram "A veces arreglar una herramienta vieja solo porque sí. No todo tiene que ser encargo."
+            $ modificar_afinidad("bram", 2)
         "Comprar armas":
             call arsenal_comercio
         "Vender materiales":
@@ -110,7 +143,28 @@ label dialogo_bram:
     return
 
 label dialogo_mira:
-    mira feliz "¡[player_name]! Llegaste justo cuando necesitaba otro par de manos."
+    if not flags.get("encargos_mira_aceptados", False):
+        if dia % 3 == 0:
+            mira feliz "¡[player_name]! Llegaste justo cuando necesitaba otro par de manos."
+        elif dia % 3 == 1:
+            mira "Ah, [player_name]. ¿Vienes a ver si sigo rodeada de frascos o a contarme algo interesante?"
+        else:
+            mira feliz "Hola. Iba a salir un momento a tomar aire, pero puedo quedarme a charlar."
+    elif len(entregas_mira) < 3 and not flags.get("encargos_mira_completados", False):
+        if dia % 2 == 0:
+            mira "¿Cómo van los repartos? Los destinos siguen en tu diario."
+        else:
+            mira "Ah, [player_name]. ¿Sigues con vida y con mis paquetes en su sitio?"
+    elif not flags.get("encargos_mira_completados", False) and len(entregas_mira) >= 3:
+        mira feliz "¡Volviste! Si ya terminaste las entregas, cuéntame antes de que se me ocurra otra cosa."
+    elif dia % 4 == 0:
+        mira "Hola. Hoy el mostrador puede sobrevivir unos minutos sin mí."
+    elif dia % 4 == 1:
+        mira feliz "Mira quién aparece. ¿Vienes a portarte bien o a darme material para contarle a Greta?"
+    elif dia % 4 == 2:
+        mira "¿Qué has visto hoy? Yo solo he visto vendas, frascos y la misma mesa."
+    else:
+        mira "Me alegra verte. Hoy el día se me estaba haciendo largo."
     if not flags.get("mira_etapa1", False):
         $ flags["mira_etapa1"] = True
         call mira_etapa1
@@ -163,6 +217,31 @@ label dialogo_mira:
             mira enojada "Que tengas más ganas de tocarlo no cuenta como ayuda."
             $ agregar_diario("Ayudé a Mira con la botica. El frasco azul sigue siendo una pésima idea.")
             $ modificar_afinidad("mira", 2)
+        "Hablar de dulces":
+            if not flags.get("mira_dulces_hablado", False):
+                $ flags["mira_dulces_hablado"] = True
+                mira feliz "¿Dulces? No debería admitirlo, pero sí. Mucho."
+                mira "Cuando era pequeña intentaba probar un poquito de cada cosa. Greta todavía me acusa de eso."
+                p "¿Greta?"
+                mira "Ella ve todo lo que pasa en el pueblo. Y, por desgracia, también recuerda lo que comes."
+                $ modificar_afinidad("mira", 1)
+            elif dia % 2 == 0:
+                mira "Hoy estaría perfecta una tarta de miel. O cualquier cosa que no huela a hierbas."
+            else:
+                mira feliz "Si Greta consigue algo dulce, no pienso compartirlo contigo. Bueno... quizá un poco."
+        "¿Qué andáis tramando Greta y tú?" if flags.get("mira_dulces_hablado", False) and flags.get("mira_greta_charla_dia", -1) != dia:
+            $ flags["mira_greta_charla_dia"] = dia
+            if dia % 3 == 0:
+                mira "Nada. Greta solo me cuenta cosas que dice que no le interesan. Es su forma de ser amable."
+                p "Eso suena a mucho trabajo."
+                mira "Para ella no. Escuchar es su deporte favorito."
+            elif dia % 3 == 1:
+                mira feliz "Ayer me guardó un dulce antes de que desapareciera. Dice que fue casualidad, pero no le creo."
+            else:
+                mira "Me dijo que parezco más cansada de lo que admito. Le dije que ella parece más curiosa de lo que admite."
+                p "¿Y quién ganó?"
+                mira "Greta. Siempre gana cuando se trata de observar a la gente."
+            $ modificar_afinidad("mira", 1)
         "Mostrarle la página corregida" if inventario.get("pagina_apuntes_aldric", 0) > 0 and not flags.get("mira_recuerdo_escuela", False):
             $ flags["mira_recuerdo_escuela"] = True
             $ devolver_objeto_tutorial("pagina_apuntes_aldric")
@@ -179,7 +258,7 @@ label dialogo_mira:
             call entrenar_con_mira
             return
         "Luego vuelvo":
-            mira "Trae todos los dedos cuando vuelvas."
+            mira "Cuídate. Y si vuelves, intenta no traer solo problemas."
             return
     return
 
@@ -187,7 +266,14 @@ label dialogo_dorian:
     if dia >= 5 and not flags.get("hector_busqueda_aceptada", False) and not flags.get("llegada_ciudadela", False):
         call pedir_busqueda_hector
     show dorian neutral at sprite_dialogo_orientado("dorian")
-    dorian "¿Qué pasa, [player_name]?"
+    if dia % 4 == 0:
+        dorian "¿Qué pasa, [player_name]? ¿Vienes a competir por algo o solo a saludar?"
+    elif dia % 4 == 1:
+        dorian "Llegas a tiempo. Estaba buscando una excusa para dejar de contar repeticiones."
+    elif dia % 4 == 2:
+        dorian feliz "Eh, [player_name]. Si vienes a entrenar, avisa; si vienes a hablar, también."
+    else:
+        dorian "Mi padre ya dio por terminada la lección de hoy. Aprovecha antes de que cambie de idea."
     if not flags.get("dorian_etapa1", False):
         $ flags["dorian_etapa1"] = True
         call dorian_etapa1
@@ -230,6 +316,52 @@ label dialogo_dorian:
             dorian enojado "Eso tengo que ganármelo yo."
             $ agregar_diario("Dorian recibió Tierra de su familia y quiere que su mérito como caballero sea propio.")
             $ modificar_afinidad("dorian", 2)
+        "¿Cómo va el entrenamiento?" if flags.get("dorian_charla_entreno_dia", -1) != dia:
+            $ flags["dorian_charla_entreno_dia"] = dia
+            if dia % 3 == 0:
+                dorian "Hoy trabajé la guardia después de atacar. Mi padre dice que todavía dejo huecos, pero ya son más pequeños."
+            elif dia % 3 == 1:
+                dorian feliz "Bastante bien. Conseguí aguantar el ritmo sin terminar tirado en el suelo. Eso cuenta como victoria."
+            else:
+                dorian "Pesado. Pero prefiero estar cansado por entrenar que por no haber hecho nada."
+            $ modificar_afinidad("dorian", 1)
+        "¿Qué quieres hacer cuando seas caballero?" if not flags.get("dorian_charla_futuro", False):
+            $ flags["dorian_charla_futuro"] = True
+            dorian "Proteger a los míos. Y demostrar que puedo ganarme el título sin que nadie me lo regale."
+            p "¿Y después?"
+            dorian "Después veré qué se puede hacer con una armadura decente y algo de dinero. No tengo todo decidido."
+            dorian feliz "Pero quiero elegir mi camino, no que otro lo elija por mí."
+            $ agregar_diario("Dorian quiere ser caballero para proteger a su gente y ganarse su propio lugar, más allá de la presión de Héctor.")
+            $ modificar_afinidad("dorian", 1)
+        "¿Nos cubrimos las espaldas?" if flags.get("dorian_charla_espalda_dia", -1) != dia and (flags.get("dorian_reclutado", False) or dorian_reto_estado in ("jugador_gana", "dorian_gana") or flags.get("talk_dorian_estado", False)):
+            $ flags["dorian_charla_espalda_dia"] = dia
+            if (flags.get("ultima_batalla_victoria", False) and any(caidos.get(pid, 0) > 0 for pid in caidos)) or not flags.get("ultima_batalla_victoria", True):
+                dorian "La última no salió limpia. Si te ves en apuros, avísame; prefiero cubrirte a recogerte después."
+                p "Lo mismo digo."
+                dorian "Bien. Entonces no hagas tonterías solo."
+            elif flags.get("ultima_batalla_victoria", False):
+                dorian "Salió bien, pero no me gusta confiarme. Tú vigilas un lado y yo el otro."
+                p "Como siempre."
+                dorian feliz "Como siempre."
+            else:
+                dorian "Si te metes en problemas, no mires atrás preguntándote si voy. Voy."
+                p "Yo también te cubro."
+                dorian "Eso ya lo sé. Solo quería decirlo."
+            $ modificar_afinidad("dorian", 1)
+        "Charlamos un rato" if flags.get("dorian_charla_dia", -1) != dia:
+            $ flags["dorian_charla_dia"] = dia
+            if dia % 4 == 0:
+                dorian "Hoy vi a Greta arreglando una silla rota. Juró que la madera estaba mal, pero yo la vi subirse a ella ayer."
+                p "¿Y le dijiste algo?"
+                dorian feliz "¿Para qué? Greta siempre gana esas discusiones."
+            elif dia % 4 == 1:
+                dorian "Mi madre dice que como si mañana fueran a cerrar la taberna. No pienso contradecirla."
+            elif dia % 4 == 2:
+                dorian "Estuve pensando en hacer una apuesta tonta con alguien del pueblo, pero no estabas cerca para perder."
+                p "Qué considerado."
+            else:
+                dorian "A veces entrenar es lo más fácil del día. Lo difícil es no discutir con mi padre después."
+            $ modificar_afinidad("dorian", 1)
         "Enseñarle la manzana golpeada" if inventario.get("manzana_corven", 0) > 0 and not flags.get("dorian_recuerdo_corven", False):
             $ flags["dorian_recuerdo_corven"] = True
             $ devolver_objeto_tutorial("manzana_corven")
@@ -471,8 +603,11 @@ label dialogo_aldric:
             $ sincronizar_rutas_don()
             aldric "Un estimulante alquímico, un antídoto y una poción. Necesito uno de cada, no tres iguales."
             return
-        "Estudiar una tanda (+1 intelecto)" if player_don is not None:
+        "Estudiar una tanda (+1 intelecto)" if player_don is not None and estudios_aldric < 5:
             call estudiar_con_aldric
+            return
+        "Hablar de las runas con Aldric" if player_don is not None and estudios_aldric >= 5:
+            aldric "Ya te enseñé lo que tenía. Lo demás lo aprenderás fuera de esta escuela."
             return
         "Me voy":
             aldric "Milagro."
@@ -543,10 +678,19 @@ label dialogo_ysolda:
         "Terminé la prueba de Luz" if diario_misiones_secundarias.get("don_luz", {}).get("estado") == "activa" and tinte_luz >= 4:
             call don_luz
             return
-        "¿Por qué te gusta ayudar a los niños?":
+        "¿Por qué te gusta ayudar a los niños?" if not flags.get("ysolda_acogida_hablada", False):
             call arcos_ysolda_acogida
-        "¿Qué sueñas para ti?":
+        "¿Qué sueñas para ti?" if flags.get("ysolda_acogida_hablada", False) and not flags.get("ysolda_canto_hablado", False) and dia != flags.get("ysolda_acogida_dia", -1):
             call arcos_ysolda_suenos
+        "Charlar un rato con Ysolda" if flags.get("ysolda_acogida_hablada", False) and (not flags.get("ysolda_canto_hablado", False) or dia == flags.get("ysolda_acogida_dia", -1)) and flags.get("ysolda_ultimo_charla_dia", -1) != dia:
+            $ flags["ysolda_ultimo_charla_dia"] = dia
+            if not flags.get("ysolda_canto_hablado", False):
+                ysolda "Hoy tengo poco tiempo, pero me alegra verte. Si vuelves otro día, te cuento algo más."
+            elif dia % 2 == 0:
+                ysolda "Gracias por pasar. A veces basta con una conversación tranquila para que el día pese menos."
+            else:
+                ysolda "Hoy el templo está más calmado. Es raro, pero se agradece."
+            return
         "¿Jugamos algo?" if oro >= 5 and not any(store.caidos.get(pid, 0) > 0 for pid in store.caidos):
             ysolda "Una partida. Cinco monedas. Y no pongas esa cara; ser sacerdotisa no me obliga a dejarte ganar."
             call apuesta_moneda_ysolda
@@ -760,6 +904,27 @@ label dialogo_granjero:
             $ flags["lobos_recompensa_pagada"] = True
             granjero "Cincuenta monedas, como corresponde. Me devolviste algo más que tres cercas intactas."
             $ agregar_diario("El huerto vuelve a estar tranquilo después de eliminar a los tres lobos.")
+            return
+        "Hablar del río y la pesca" if not flags.get("granjero_rio_hablado", False):
+            $ flags["granjero_rio_hablado"] = True
+            $ renpy.say(granjero, ayuda_idioma("El claro de abajo tiene agua limpia. Las sombras que ves no son el pez: es el sitio donde estuvo hace un instante.", "The clearing below has clean water. The shadows you see aren't the fish: they're where it was a moment ago."))
+            $ renpy.say(granjero, ayuda_idioma("Los chicos del pueblo pescan allí con lanza. Tres clases de sombra: la que se queda, la que cruza y la que casi no se ve. Cuenta antes de lanzar.", "The village kids fish there with spears. Three kinds of shadow: one that lingers, one that crosses, and one you can barely see. Count before you throw."))
+            $ agregar_diario(ayuda_idioma("El granjero me enseñó a leer las sombras del río antes de lanzar la lanza.", "The farmer taught me to read the river shadows before throwing the spear."))
+            return
+        "Aprender a pescar con lanza" if flags.get("granjero_rio_hablado", False):
+            call cabana_act_pescar(None)
+            return
+        "¿Cómo era el huerto antes?" if not flags.get("granjero_huerto_historia", False):
+            $ flags["granjero_huerto_historia"] = True
+            $ renpy.say(granjero, ayuda_idioma("Antes había más cerca de la casa. Mi padre decía que un huerto se cuida como se cuida a alguien que no puede hablar. Yo me reía. Ya no me río.", "It used to be closer to the house. My father said a garden is tended like someone who can't speak. I laughed then. I don't laugh now."))
+            $ renpy.say(granjero, ayuda_idioma("Cuando los lobos llegaron, lo primero que pensé no fue en la cosecha. Fue en quién se quedaría sin comer si yo fallaba.", "When the wolves came, the first thing I thought of wasn't the harvest. It was who would go hungry if I failed."))
+            $ agregar_diario(ayuda_idioma("El granjero me contó cómo era el huerto antes y por qué le importa tanto.", "The farmer told me what the garden used to be like and why it matters so much to him."))
+            return
+        "Probar el escudo en la senda":
+            call cabana_act_escudo(None)
+            return
+        "Echar un pulso":
+            call cabana_act_pulso(None)
             return
         "Adiós":
             granjero "Mmm..."
@@ -1018,21 +1183,39 @@ label entrenar_con_dorian:
 
 label estudiar_con_aldric:
     scene bg_escuela_interior
+    if bloque == "tarde" and not flags.get("estudio_tarde_interrumpido", False):
+        call estudio_interrupcion
+        return
+    if estudios_aldric >= 5:
+        aldric "Ya no me quedan runas que enseñarte. Busca otra forma de aprender."
+        return
     "Dedicas una tanda completa a estudiar con Aldric."
     aldric "Bien. Repasemos las runas."
     $ ganar_exp(10)
     $ intelecto += 1
+    $ estudios_aldric += 1
     $ avanzar_bloque()
     aldric "Bien hecho. Tu intelecto mejora."
+    $ renpy.say(None, ayuda_idioma("Sesiones con Aldric: %d de 5.", "Sessions with Aldric: %d of 5.") % estudios_aldric)
     return
 
 label resucitar_en_templo:
     scene bg_templo
-    if not any(pid in store.caidos for pid in store.caidos if store.caidos[pid] > 0):
-        ysolda "No tienes compañeros caídos."
+    python:
+        _caidos_rev = [pid for pid in list(store.caidos.keys()) if store.caidos.get(pid, 0) and not ("personaje_muerte_definitiva" in globals() and personaje_muerte_definitiva(pid))]
+        _caidos_perm = [pid for pid in list(store.caidos.keys()) if store.caidos.get(pid, 0) and ("personaje_muerte_definitiva" in globals() and personaje_muerte_definitiva(pid))]
+    if not _caidos_rev:
+        if _caidos_perm:
+            ysolda "Hay pérdidas que ni la Luz ni mis manos pueden deshacer."
+        else:
+            ysolda "No tienes compañeros caídos."
         return
     ysolda "En Aldenbrock no voy a cobrarte por devolver a alguien con vida."
-    $ caidos.clear()
+    python:
+        for _pid in _caidos_rev:
+            store.caidos.pop(_pid, None)
+            if hasattr(store, "caidos_tiempo"):
+                store.caidos_tiempo.pop(_pid, None)
     $ restaurar_grupo()
     return
 

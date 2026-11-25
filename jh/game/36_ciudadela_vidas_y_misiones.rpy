@@ -177,9 +177,6 @@ label trueques_lia:
     return
 
 label dialogo_estudiantes_ciudadela(npc):
-    if viajeros_gestiona(npc):
-        call estudiantes_viajeros_visita(npc)
-        return
     if npc == "perrin":
         perrin "Reconozco tu cara entre tanta gente. No sabes cuánto ayuda eso. Trajimos las libretas; lo demás estamos tratando de reconstruirlo."
         menu:
@@ -359,7 +356,7 @@ label dialogo_aprendiz_nerea:
         "¿Por qué aprendes con él?":
             aprendiz_sacerdote "Conoce los ritos, los archivos y las plantas del patio. Estoy aprendiendo eso. También cuándo una regla ayuda y cuándo solo evita que miremos a alguien a los ojos."
         "¿Ysolda trabaja aquí desde hace mucho?":
-            aprendiz_sacerdote "Desde los catorce sirve a la Luz; recibió su Don en Lumensia. Es elfa. El sacerdote respeta lo que ha hecho por los refugiados, aunque le cueste decirlo."
+            aprendiz_sacerdote "Desde los catorce sirve a la Luz; recibió su Don muy joven en Lumensia. El sacerdote respeta lo que ha hecho por los refugiados, aunque le cueste decirlo."
         "¿Llegaron las respuestas?" if flags.get("cartas_refugio_completadas"):
             aprendiz_sacerdote "Una. Dos líneas: estamos bien, hay sitio. Celia la leyó cuatro veces antes de terminar el desayuno."
         "Nos vemos":

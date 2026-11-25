@@ -124,8 +124,21 @@ label dialogo_showman_coliseo:
             else:
                 showman_coliseo "La viajera está aquí. Hace tiempo participaba en mis eventos. Nos hicimos amigos cuando todavía podía perder un combate sin perder su nombre."
                 showman_coliseo "Habla con ella. Antes de salir, necesitas saber a quién llevas."
-        "¿Cómo conociste a Gorrak?":
+        "¿Cómo conociste a Gorrak?" if not flags.get("bastian_habla_gorrak"):
             showman_coliseo "Me rompió un banco para mostrar cuánto levantaba. Lo contraté con una condición: que pagara el banco. Todavía discute si la madera ya estaba mala."
+            $ flags["bastian_habla_gorrak"] = True
+        "¿Cómo funciona el Coliseo?":
+            showman_coliseo "Piensa en esto como una liga de club. Empiezas abajo, haces tu nombre y, si peleas bien, te consigo rivales mejores."
+            showman_coliseo "A nadie le sirve ver siempre la misma pelea. El público quiere progresos, y yo quiero combates que valgan la entrada."
+        "Sobre tu victoria contra Gorrak" if ("gorrak" in coliseo_pruebas_ganadas or victorias_gorrak() >= 1) and not flags.get("bastian_habla_bestias"):
+            showman_coliseo "Contra Gorrak peleaste muy bien. No muchos aguantan su ritmo y encima salen de pie con estilo."
+            showman_coliseo "Si quieres algo más serio, puedo dejarte pelear con bestias que estamos entrenando en el Coliseo. Es más peligroso, pero el precio es razonable."
+            $ flags["bastian_habla_bestias"] = True
+        "Hablar con Bastián" if flags.get("sable_reclutada") and not flags.get("bastian_habla_sable"):
+            showman_coliseo "Le ganaste a Sable. Con eso te has ganado mi respeto: ahora mismo eres de mis mejores luchadores."
+            showman_coliseo "Por el momento no tengo nada más grande que ofrecerte, pero pásate de vez en cuando. A nuestros fans no les conviene olvidarse de ti."
+            $ flags["bastian_habla_sable"] = True
+            $ agregar_diario("Tras vencer a Sable, Bastián me reconoció como uno de sus mejores luchadores y me pidió aparecer de vez en cuando para mantener al público.")
         "Nos vemos":
             pass
     return
@@ -187,7 +200,7 @@ label campamento_fugitivo:
     "Hacen turnos junto al fuego. Nadie llega durante la noche; al clarear se oyen las ruedas de una caravana."
     hide fugitivo_ren1
     $ restaurar_grupo()
-    $ avanzar_hasta_manana()
+    $ dormir_una_tanda()
     $ dia_ciudadela += 1
     $ fugitivo_estado = "acampado"
     $ actualizar_mision("escolta_bastian", objetivo="Recibe a la caravana en el campamento del norte para terminar la escolta.", progreso="Noche de campamento cumplida")

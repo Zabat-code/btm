@@ -18,10 +18,10 @@ init python:
             party_reserva.append(pid)
         if len(party_activa) < MAX_PARTY_SIZE:
             party_activa.append(pid)
-            renpy.notify("Reclutamiento: %s se unió al grupo" % pid.capitalize())
+            renpy.notify("Reclutamiento: %s se unió al grupo" % nombre_personaje(pid))
             renpy.restart_interaction()
             return True
-        renpy.notify("%s quedó disponible en la reserva" % pid.capitalize())
+        renpy.notify("%s quedó disponible en la reserva" % nombre_personaje(pid))
         renpy.restart_interaction()
         return False
 
@@ -30,7 +30,7 @@ init python:
             party_activa.remove(pid)
             if pid not in party_reserva:
                 party_reserva.append(pid)
-            renpy.notify("%s quedó en la reserva" % pid.capitalize())
+            renpy.notify("%s quedó en la reserva" % nombre_personaje(pid))
             renpy.restart_interaction()
             return True
         return False
@@ -42,7 +42,7 @@ init python:
             renpy.notify("La party activa está completa")
             return False
         party_activa.append(pid)
-        renpy.notify("%s se unió a la party activa" % pid.capitalize())
+        renpy.notify("%s se unió a la party activa" % nombre_personaje(pid))
         renpy.restart_interaction()
         return True
 

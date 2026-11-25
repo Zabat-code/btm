@@ -7,9 +7,9 @@ init 1205 python:
         'arena_guerrero':'arena_guerrero_arte27',
     }
     for _arena_id,_arena_alias in ARENA_ARTE_20261027.items():
-        renpy.image(_arena_alias,'images/sprites/revision-coliseo-20261027/'+_arena_id+'.webp')
+        renpy.image(_arena_alias,'images/enemigos/revision_coliseo_20261027/'+_arena_id+'.webp')
         ENEMIGOS_DB[_arena_id]['sprite'] = _arena_alias
-    renpy.image('irene1','images/sprites/revision-coliseo-20261027/irene1.webp')
+    renpy.image('irene1','images/sprites/irene1.webp')
     # Automatic image discovery also sees the basename "irene". The legacy
     # dialogue resolver uses non-exact has_image and could mistake that base
     # image for "irene neutral". Keep Irene on her existing single-image tag.

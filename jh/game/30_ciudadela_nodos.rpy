@@ -30,7 +30,7 @@ init python:
         "avenida_principal":{"bg":"bg_ciudadela_plaza","npcs":[],"npc_pos":{},"conexiones":{"sur":"puertas_ciudadela","norte":"ciudadela_plaza","este":"gremio","oeste":"taberna_marta"}},
         "ciudadela_plaza":{"bg":"bg_ciudadela_plaza","npcs":[],"npc_pos":{},"conexiones":{"sur":"avenida_principal","norte":"muralla","este":"coliseo","oeste":"templo_refugio"}},
         "muralla":{"bg":"bg_muralla_ciudadela","npcs":["elyra","soldado"],"npc_pos":{"elyra":(720,480),"soldado":(360,480)},"conexiones":{"sur":"ciudadela_plaza"}},
-        "gremio":{"bg":"bg_gremio_aventureros","npcs":["irene","wren"],"npc_pos":{"irene":(400,480),"wren":(880,480)},"conexiones":{"oeste":"avenida_principal"}},
+        "gremio":{"bg":"bg_gremio_aventureros","npcs":["irene","wren","greg"],"npc_pos":{"irene":(320,480),"wren":(640,480),"greg":(960,480)},"conexiones":{"oeste":"avenida_principal"}},
         "taberna_marta":{"bg":"bg_taberna","npcs":["marta","tobbin","sable"],"npc_pos":{"marta":(380,480),"tobbin":(650,480),"sable":(930,480)},"conexiones":{"este":"avenida_principal","oeste":"distrito_artesanal","norte":"barrio_refugiados","sur":"muelle_ciudadela"}},
         "barrio_refugiados":{"bg":"bg_barrio_refugiados","npcs":["ysolda","mira","bram","dorian"],"npc_pos":{},"conexiones":{"sur":"taberna_marta"}},
         "distrito_artesanal":{"bg":"bg_ciudadela_plaza","npcs":[],"npc_pos":{},"conexiones":{"este":"taberna_marta","oeste":"herreria_thrain"}},
@@ -38,7 +38,7 @@ init python:
         "templo_refugio":{"bg":"bg_templo_refugio","npcs":["mira","sacerdote_ciudadela"],"npc_pos":{},"conexiones":{"este":"ciudadela_plaza","oeste":"botica_old_nessa","norte":"biblioteca"}},
         "botica_old_nessa":{"bg":"bg_botica","npcs":["old_nessa"],"npc_pos":{"old_nessa":(640,480)},"conexiones":{"este":"templo_refugio"}},
         "biblioteca":{"bg":"bg_biblioteca","npcs":["lyanwe","theron"],"npc_pos":{},"conexiones":{"sur":"templo_refugio","norte":"monasterio_eruditos"},"bloqueados":{"monasterio_eruditos":"acceso_monasterio"}},
-        "monasterio_eruditos":{"bg":"bg_monasterio","npcs":["occam","theron"],"npc_pos":{},"conexiones":{"sur":"biblioteca"}},
+        "monasterio_eruditos":{"bg":"bg_monasterio","npcs":["occam","theron","sargento_dariek"],"npc_pos":{"sargento_dariek":(920,470)},"conexiones":{"sur":"biblioteca"}},
         "coliseo":{"bg":"bg_coliseo","npcs":["gorrak","sable","soldado"],"npc_pos":{"gorrak":(640,480),"sable":(300,480),"soldado":(980,480)},"conexiones":{"oeste":"ciudadela_plaza"}},
         "muelle_ciudadela":{"bg":"bg_muelle_ballenar","npcs":[],"npc_pos":{},"conexiones":{"norte":"taberna_marta"}},
         # Compatibilidad con saves viejos.

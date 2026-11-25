@@ -1,21 +1,21 @@
 BRAVIESTALE — UI ASSETS HOOKS
 
 El código ya busca automáticamente:
-images/recursos/mochila.png
+images/ui/mochila.webp
 
 Flechas de nodos (opcionales):
-images/ui/nodos/flecha_norte.png
-images/ui/nodos/flecha_sur.png
-images/ui/nodos/flecha_este.png
-images/ui/nodos/flecha_oeste.png
-images/ui/nodos/flecha_noreste.png
-images/ui/nodos/flecha_noroeste.png
-images/ui/nodos/flecha_sureste.png
-images/ui/nodos/flecha_suroeste.png
+images/ui/nodos/flecha_norte.webp
+images/ui/nodos/flecha_sur.webp
+images/ui/nodos/flecha_este.webp
+images/ui/nodos/flecha_oeste.webp
+images/ui/nodos/flecha_noreste.webp
+images/ui/nodos/flecha_noroeste.webp
+images/ui/nodos/flecha_sureste.webp
+images/ui/nodos/flecha_suroeste.webp
 
 Estados opcionales:
-..._idle.png
-..._hover.png
-..._locked.png
+..._idle.webp
+..._hover.webp
+..._locked.webp
 
 Si faltan, el juego usa flechas tipográficas de respaldo y sigue funcionando.

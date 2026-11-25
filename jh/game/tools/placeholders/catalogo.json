@@ -1558,6 +1558,7 @@
       },
       "npcs": [
         "cartografo_gremio",
+        "greg",
         "irene",
         "wren"
       ],
@@ -2038,7 +2039,12 @@
       "conexiones": {
         "este": "mina_tunel_2"
       },
-      "npcs": [],
+      "npcs": [
+        "brummel",
+        "grogf",
+        "maura",
+        "torkeyn"
+      ],
       "nota": "Habitación reciclada del sótano, adaptada a descanso y herramientas de minería.",
       "etapa": "Inicio y Ciudadela",
       "salvaje": false,

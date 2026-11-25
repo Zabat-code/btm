@@ -22,7 +22,7 @@ for row in m['assets']:
   with Image.open(src) as im:
    sz=im.size;im.thumbnail((760,1024),Image.Resampling.LANCZOS);im.save(dst,'WEBP',quality=96,method=6,exact=True);ds=im.size
   row.update(bytes_demo=dst.stat().st_size,sha256_demo=sha(dst),modo='WebP Q96, boceto máximo760x1024',tamano_original=sz,tamano_demo=ds)
- elif rel.startswith('images/rituales_20261011/') and ('primordial-' in rel or '/sombra-bosque-' in rel or '/sombra-cuevas-' in rel or '/sombra-continente-' in rel):
+ elif (rel.startswith('images/rituales_20261011/') or rel.startswith('images/bg/')) and ('primordial-' in rel or '/sombra-bosque-' in rel or '/sombra-cuevas-' in rel or '/sombra-continente-' in rel):
   with Image.open(src) as im:
    sz=im.size;im.convert('RGB').save(dst,'WEBP',quality=96,method=6)
   row.update(bytes_demo=dst.stat().st_size,sha256_demo=sha(dst),modo='WebP Q96, fondo ritual resolución original',tamano_original=sz,tamano_demo=sz)

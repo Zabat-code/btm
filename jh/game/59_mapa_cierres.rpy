@@ -143,6 +143,9 @@ label cena_unica_bram:
     return
 
 label aviso_forja_nocturna:
+    if current_node == "forja" and 'kael_emergencia_activa' in globals() and kael_emergencia_activa():
+        "Bram niega con la cabeza. No es momento de entrar a la forja; primero hay que atender al compañero caído."
+        return
     if current_node == "forja" and bloque == "noche" and flags.get("cena_bram"):
         $ _visita_forja = (dia, len(historial_nodos_recorridos))
         if flags.get("forja_silencio_visita") != _visita_forja:

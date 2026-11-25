@@ -7,9 +7,10 @@ label dorian_etapa1:
     show dorian feliz at sprite_dialogo_orientado("dorian")
     dorian "Cuando sea caballero voy a tener dinero, estatus y una armadura que no haya pertenecido a mi abuelo."
     p "¿Y todo eso para qué?"
-    "Dorian mira hacia donde Mira suele entrenar antes de encogerse de hombros."
-    dorian "Para no parecer un campesino con una hombrera prestada. Obvio."
-    "La hombrera que usa perteneció a su abuelo caballero. Dorian lleva años compitiendo con [player_name!q], especialmente cuando Mira mira."
+    dorian "Para que nadie me mire como al hijo del herrero del pueblo. Para elegir adónde voy."
+    p "Eso suena más serio de lo que esperaba."
+    dorian "No te acostumbres. También quiero la armadura porque se ve increíble."
+    "La hombrera que usa perteneció a su abuelo caballero. Dorian lleva años compitiendo con [player_name!q] en casi todo."
     $ arc_stage["dorian"] = max(arc_stage.get("dorian", 0), 1)
     return
 

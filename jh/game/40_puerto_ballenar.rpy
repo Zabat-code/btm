@@ -285,8 +285,8 @@ label dormir_ballenar:
         "Dormir cuesta 1 moneda."
         return
     $ _ok = dormir_pagando(False)
-    if bloque == "mañana":
-        $ dia_ballenar += 1
+    $ dormir_una_tanda()
+    $ dia_ballenar += 1
     $ renpy.save("auto-1")
     return
 

@@ -45,6 +45,7 @@ define loba = Character("Loba", color="#a1887f")
 define thrain = Character("Thrain", color="#795548")
 define lyanwe = Character("Lyanwe", color="#b39ddb")
 define old_nessa = Character("Nessa", color="#a5d6a7")
+define greg = Character("Greg", color="#b7a07a")
 define tobbin = Character("Tobbin", color="#ffcc80")
 define marta = Character("Marta", color="#bcaaa4")
 define ralf = Character("Ralf", color="#aed581")
@@ -105,7 +106,7 @@ image old_nessa1 = "images/sprites/old_nessa1.webp"
 image tobbin1 = "images/sprites/tobbin1.webp"
 image marta1 = "images/sprites/marta1.webp"
 image nadia1 = "images/sprites/nadia1.webp"
-image forastero1 = "images/sprites/forastero1.webp"
+image forastero1 = "images/enemigos/destigio1.webp"
 image ralf1 = "images/sprites/ralf1.webp"
 image alindras1 = "images/sprites/alindras1.webp"
 

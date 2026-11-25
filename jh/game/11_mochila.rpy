@@ -17,8 +17,8 @@ init python:
             quitar_companero(pid)
 
     def _mochila_icon():
-        if renpy.loadable("images/recursos/mochila.webp"):
-            return "images/recursos/mochila.webp"
+        if renpy.loadable("images/ui/mochila.webp"):
+            return "images/ui/mochila.webp"
         return Text("M", size=42, color="#d8c39a", outlines=[(2, "#2a2117", 0, 0)])
 
     MOCHILA_TABS = [
@@ -244,12 +244,16 @@ screen mochila_magia(tema="magia"):
         spacing 10
         text "MAGIA FUERA DE COMBATE" size 26 color tinta_mochila(tema,"titulo")
         text "Solo magia curativa. Los buffs se usan durante batalla." size 14 color tinta_mochila(tema,"texto")
-        for _pid in ["prota"] + list(party_activa):
-            $ _lista = magia_curativa_fuera(_pid)
-            if _lista:
-                text _pid.capitalize() size 20 color tinta_mochila(tema,"titulo")
-                for _m in _lista:
-                    textbutton (_m["nombre"] + "  PM:" + str(_m.get("mp",0))) text_color "#17212c" text_hover_color "#101720" background Solid("#f4f7fabd") hover_background Solid("#ffffff") action Return(("usar_magia_fuera", _pid, _m["id"]))
+        viewport:
+            xsize 690 ysize 430 scrollbars "vertical" mousewheel True
+            vbox:
+                spacing 8 xfill True
+                for _pid in ["prota"] + list(party_activa):
+                    $ _lista = magia_curativa_fuera(_pid)
+                    if _lista:
+                        text nombre_personaje(_pid) size 20 color tinta_mochila(tema,"titulo")
+                        for _m in _lista:
+                            textbutton (_m["nombre"] + "  PM:" + str(_m.get("mp",0))) text_color "#17212c" text_hover_color "#101720" background Solid("#f4f7fabd") hover_background Solid("#ffffff") action Return(("usar_magia_fuera", _pid, _m["id"]))
 
 screen mochila_manual(tema="manual"):
     style_prefix "mochila"
@@ -322,14 +326,18 @@ screen mochila_party(tema="party"):
             xsize 690 ysize 430 scrollbars "vertical" mousewheel True
             vbox:
                 spacing 9 xfill True
-                for _pid in ["prota"] + list(party_activa):
+                $ _miembros = []
+                for _p in ["prota"] + list(party_activa):
+                    if _p not in _miembros:
+                        $ _miembros.append(_p)
+                for _pid in _miembros:
                     $ _r, _hm, _mm = asegurar_recursos(_pid)
                     frame:
                         xfill True background Solid(fondo_tarjeta_mochila(tema)) padding (10,8)
                         hbox:
                             spacing 12
                             vbox:
-                                xsize 580
+                                xsize 560
                                 spacing 5
                                 textbutton (("▼ " if abierto == _pid else "▶ ") + nombre_personaje(_pid)) text_size 20 text_color tinta_mochila(tema) action SetLocalVariable("abierto", None if abierto == _pid else _pid)
                                 text ("HP %d/%d · PM %d/%d" % (_r["hp"],_hm,_r["mp"],_mm)) size 16 color tinta_mochila(tema,"texto")
@@ -347,7 +355,12 @@ screen mochila_party(tema="party"):
                                         textbutton "Atributos" text_size 15 action Return(("party_stats", _pid))
                                         textbutton "Quitar" text_size 15 sensitive (not (_pid == "wren" and flags.get("wren_combates_restantes",0))) action Function(cambiar_grupo_mochila, _pid, False)
                             if retrato_grupo_activo(_pid):
-                                add retrato_grupo_activo(_pid) id ("retrato-"+_pid) xysize (64,64) yalign 0.0
+                                frame:
+                                    xalign 1.0 yalign 0.0
+                                    xsize 85 ysize 85
+                                    padding (2, 2)
+                                    background Solid(fondo_tarjeta_mochila(tema))
+                                    add retrato_grupo_activo(_pid) xysize (81, 81) xalign 0.5 yalign 0.5
                 text "Disponibles" size 20 color tinta_mochila(tema,"texto")
                 $ _reservas = [pid for pid in party_reserva if pid not in party_activa]
                 for _inicio in range(0, len(_reservas), 3):
@@ -490,7 +503,7 @@ screen mochila_bestiario(detalle_inicial=False, tema="bestiario"):
     style_prefix "mochila"
     default pagina = 0
     default ver_indice = not detalle_inicial
-    $ _ids = sorted([bid for bid in BESTIARIO_DB if bid not in ("goblin", "lobo", "troll") and entrada_bestiario_visible(bid)], key=lambda bid: BESTIARIO_DB[bid].get("nombre", bid))
+    $ _ids = sorted([bid for bid in BESTIARIO_DB if bid not in ("goblin", "lobo", "troll", "destigio", "destigio_ascendido") and entrada_bestiario_visible(bid)], key=lambda bid: BESTIARIO_DB[bid].get("nombre", bid))
     $ _pagina = min(pagina, max(0, len(_ids) - 1))
     vbox:
         spacing 8

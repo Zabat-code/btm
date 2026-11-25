@@ -4,7 +4,10 @@ init 50 python:
         return store.player_name if pid == "prota" else pid.capitalize()
 
     def fondo_combate(bg):
-        return {"bg_coliseo":"bg_combate_coliseo", "bg_plaza_aldenbrock":"bg_combate_ciudadela", "bg_ciudadela_plaza":"bg_combate_ciudadela"}.get(bg, bg)
+        # El combate ocurre en el mismo lugar que se está explorando: no se
+        # cambia la plaza por un patio genérico de otra ciudad. El coliseo sí
+        # conserva su versión de arena pintada.
+        return {"bg_coliseo":"bg_combate_coliseo"}.get(bg, bg)
 
     def enemigo_humano(e):
         return e.img in ("soldado1", "sable1", "gorrak1", "destigio1", "occam1", "hector1") or getattr(e, "job", "") in ("guerrero", "arquero", "mago", "monje", "ladron")

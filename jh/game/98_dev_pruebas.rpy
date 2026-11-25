@@ -173,9 +173,9 @@ label probar_expresiones_bram:
 label qa_exportar_expresiones:
     python:
         from pathlib import Path
-        raiz = Path(config.gamedir) / "images/sprites/expresiones_corregidas"
+        raiz = Path(config.gamedir) / "images/sprites/personajes"
         for _pid in COMPOSICION_GESTOS:
-            _carpeta = raiz / _pid
+            _carpeta = raiz / _pid / "expresiones"
             _carpeta.mkdir(parents=True, exist_ok=True)
             for _expr in ("neutral", "feliz", "triste", "enojado", "sorprendido"):
                 _composicion = expresion_compuesta(_pid, _expr)

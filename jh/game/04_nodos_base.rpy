@@ -85,9 +85,11 @@ init python:
             x = int(round(margen + (paso * indice)))
         return x, escala
 
-screen flecha_nodo(direccion, destino, nodo_id, accion=None):
+screen flecha_nodo(direccion, destino, nodo_id, accion=None, habilitada=None):
     $ fx, fy = FLECHA_POS[direccion]
-    $ habilitada = nodo_destino_disponible(nodo_id, destino)
+    # El asalto usa las mismas flechas aprobadas, pero decide la disponibilidad
+    # con sus propias reglas (todos los nodos del asalto están abiertos).
+    $ habilitada = nodo_destino_disponible(nodo_id, destino) if habilitada is None else habilitada
     $ idle_img = flecha_nodo_asset(direccion, "idle")
     $ hover_img = flecha_nodo_asset(direccion, "hover")
     $ locked_img = flecha_nodo_asset(direccion, "locked")
@@ -121,22 +123,23 @@ screen flecha_nodo(direccion, destino, nodo_id, accion=None):
 
 
 
-screen hud_exploracion():
+screen hud_exploracion(etiqueta="Exploración", dia_mostrado=None):
     zorder 14
+    $ _dia_hud = dia if dia_mostrado is None else dia_mostrado
     frame:
         xpos 18 ypos 18 xsize 430 ysize 82
         background marco_combate_don(430, 82) padding (34, 10)
         vbox:
             spacing 1
-            text "Exploración" size 13 color "#b9a982"
+            text etiqueta size 13 color "#b9a982"
             text MAPA_NOMBRE.get(current_node, current_node.replace('_',' ').title()) size 22 color "#f1e5c8"
-            text ("Día %d — %s" % (dia, bloque.title())) size 14 color "#c9b582"
+            text ("Día %d — %s" % (_dia_hud, bloque.title())) size 14 color "#c9b582"
     frame:
         xpos 770 ypos 18 xsize 390 ysize 82
         background marco_combate_don(390, 82) padding (26, 12)
         hbox:
             spacing 10
-            for _pid in ["prota"] + list(party_activa):
+            for _pid in list(dict.fromkeys(["prota"] + list(party_activa))):
                 $ _rec, _maxhp, _maxmp = asegurar_recursos(_pid)
                 $ _nombre = nombre_personaje(_pid)
                 vbox:
@@ -162,6 +165,9 @@ screen nodo_screen(nodo_id):
             $ sprite_name = dev_sprite_npc(npc_id) if config.developer and hasattr(store, "dev_sprite_npc") else npc_id + "1"
             $ sprite_name = guardias_sprite_nodo(nodo_id, npc_id, sprite_name)
             $ sprite_zoom *= .78 if npc_id in ("thrain", "artesano_enano", "aprendiz_distrito", "cliente_nessa_frascos", "ayudante_thrain", "cuidador_coliseo", "barquero_muelle") else 1.0
+            # Ajuste por personaje: el arte de algunos NPC usa un lienzo más
+            # corto y, con el zoom común, se verían más pequeños que el resto.
+            $ sprite_zoom *= getattr(store, "ESCALA_NPC_NODO", {}).get(npc_id, 1.0)
             if renpy.has_image(sprite_name):
                 imagebutton:
                     idle Transform(sprite_name, zoom=sprite_zoom, xzoom=giro_sprite(npc_id, "derecha" if pos_x <= 640 else "izquierda"))
@@ -401,7 +407,7 @@ label mostrar_stats_party(pid):
     return
 
 label guardia_check:
-    if gameshark_bypass_locks:
+    if getattr(store, "gameshark_bypass_locks", False):
         return True
     if flags.get("guardia_superado", False):
         return True
@@ -461,14 +467,14 @@ label dialogo_guardia_bloqueo_don:
     return
 
 label dormir:
-    # Dormir recupera al grupo y lleva a la mañana siguiente.
+    # Dormir recupera al grupo y consume exactamente una tanda.
     if current_node == "habitacion_kael":
         $ restaurar_grupo()
         call convivencia_momento(convivencia_contexto_noche(current_node), nocturno=True)
         $ audio_sfx("sleep", .48)
-        $ avanzar_hasta_manana()
+        $ dormir_una_tanda()
         $ renpy.save("auto-1")
-        "Descansaste en casa. Cuando abres los ojos ya es de mañana. La partida se guardó automáticamente."
+        "Descansaste en casa una tanda. La partida se guardó automáticamente."
         return
     if oro < 1:
         "Necesitas 1 moneda para descansar aquí."
@@ -478,9 +484,9 @@ label dormir:
     $ audio_sfx("sleep", .48)
     $ _audio_play("music", AUDIO_MUSIC["rest"], False, .20, .05, .55)
     $ renpy.pause(0.35, hard=False)
-    $ avanzar_hasta_manana()
+    $ dormir_una_tanda()
     $ renpy.save("auto-1")
-    "Descansaste, recuperaste energía y gastaste 1 moneda. Cuando despiertas ya es de mañana. La partida se guardó automáticamente."
+    "Descansaste una tanda, recuperaste energía y gastaste 1 moneda. La partida se guardó automáticamente."
     $ audio_sync_world()
     return
 
@@ -544,6 +550,12 @@ label interactuar_npc(npc):
         call dialogo_elric
     elif npc == "soldado":
         call dialogo_soldado
+    elif npc == "guardia_mina_entrada":
+        call dialogo_guardia_mina_entrada
+    elif npc == "guardia_mina_galeria":
+        call dialogo_guardia_mina_galeria
+    elif npc in ("grogf", "maura_mina", "brummel", "torkeyn"):
+        call dialogo_mineros_refugio(npc)
     elif npc == "granjero":
         call dialogo_granjero
     elif npc == "hector":

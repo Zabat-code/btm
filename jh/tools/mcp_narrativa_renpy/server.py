@@ -22,9 +22,17 @@ import re
 import sys
 from collections import defaultdict
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+try:
+    import auditoria  # módulo hermano, solo lectura
+    _AUDITORIA_ERROR = None
+except Exception as _exc:  # noqa: BLE001
+    auditoria = None
+    _AUDITORIA_ERROR = str(_exc)
+
 DEFAULT_PROJECT = os.environ.get("RENPY_PROJECT", "/home/gerardo/Desktop/btm/jh")
 SERVER_NAME = "renpy-narrativa"
-SERVER_VERSION = "1.0.0"
+SERVER_VERSION = "1.1.0"
 PROTOCOL_VERSION = "2025-06-18"
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -35,6 +43,38 @@ PROTOCOL_VERSION = "2025-06-18"
 def _leer(path):
     with open(path, "r", encoding="utf-8-sig", errors="replace") as fh:
         return fh.read()
+
+
+def _sin_comentario(linea):
+    """Quita un ``#`` que no esté dentro de comillas."""
+    salida = []
+    comilla = None
+    i = 0
+    while i < len(linea):
+        c = linea[i]
+        if comilla:
+            salida.append(c)
+            if c == "\\" and i + 1 < len(linea):
+                salida.append(linea[i + 1])
+                i += 2
+                continue
+            if c == comilla:
+                comilla = None
+        else:
+            if c in "\"'":
+                comilla = c
+                salida.append(c)
+            elif c == "#":
+                break
+            else:
+                salida.append(c)
+        i += 1
+    return "".join(salida)
+
+
+def _sin_texto(linea):
+    """Sustituye literales de cadena por ``""`` para no confundirlos con código."""
+    return re.sub(r'"(?:[^"\\]|\\.)*"|\'(?:[^\'\\]|\\.)*\'', '""', linea)
 
 
 def cargar_scripts(raiz):
@@ -143,8 +183,11 @@ def indexar(raiz):
             labels.setdefault(nombre, []).append((archivo, ini))
             labels_span.append((archivo, nombre, ini, fin, span))
         for i, ln in enumerate(lineas, 1):
+            # Ignorar comentarios y cadenas: "call sites." en un comentario no es
+            # un salto, y un diálogo puede contener la palabra call/jump.
+            codigo = _sin_texto(_sin_comentario(ln))
             for rx, tipo in ((RE_JUMP, "jump"), (RE_CALL, "call")):
-                for m in rx.finditer(ln):
+                for m in rx.finditer(codigo):
                     dest = m.group(1)
                     if dest in ("screen", "expression", "label"):
                         continue
@@ -273,17 +316,42 @@ def t_personajes_sin_lineas(raiz, _args):
 
 
 def t_banderas_huerfanas(raiz, _args):
+    """Banderas leídas sin escribirse y escritas sin leerse.
+
+    Delega en ``auditoria.auditar_flags``, que resuelve prefijos, sufijos,
+    patrones %s/{...} y ``flags.update(clave=...)``. Si el módulo no está
+    disponible, usa el índice local con un filtro conservador.
+    """
+    if auditoria is not None:
+        r = auditoria.auditar_flags(raiz, {"incluir_listas": False})
+        return {
+            "leidas_sin_escribir": [x["bandera"] for x in r["solo_lectura"]],
+            "total_leidas_sin_escribir": r["resumen"]["solo_lectura"],
+            "escritas_sin_leer": [x["bandera"] for x in r["solo_escritura"]],
+            "total_escritas_sin_leer": r["resumen"]["solo_escritura"],
+            "nota": "Filtra claves construidas (prefijo/sufijo/patrón), `default flags`, "
+                    "mapas 'flag': '...' y flags.update(clave=...). Aun así puede haber "
+                    "escrituras desde JSON, persistent o saves: verificar antes de marcar bug.",
+        }
+
     ix = indexar(raiz)
     escritas = set(ix["flags_w"])
     leidas = set(ix["flags_r"])
-    dynamicos = ix["fragmentos"] | ix["declaradas"]
+    fragmentos = ix["fragmentos"] | ix["declaradas"]
+    prefijos = {f for f in fragmentos if f.endswith("_")}
+    sufijos = {f for f in fragmentos if f.startswith("_") and not f.endswith("_")}
+    patrones = []
+    for f in fragmentos:
+        if "%" in f or "{" in f:
+            partes = re.split(r"%[sd]|\{[^}]*\}", f)
+            patrones.append((partes[0], partes[-1]))
 
     def es_dinamica(k):
-        if k in dynamicos:
-            return True
-        if k.endswith("_") or "%" in k:
-            return True
-        return False
+        return (k in fragmentos
+                or any(k.startswith(p) for p in prefijos)
+                or any(k.endswith(s) for s in sufijos)
+                or any(k.startswith(p) and k.endswith(s) for p, s in patrones)
+                or "%" in k)
 
     leidas_sin_escribir = sorted(k for k in leidas if not es_dinamica(k) and k not in escritas)
     escritas_sin_leer = sorted(k for k in escritas if not es_dinamica(k) and k not in leidas)
@@ -432,6 +500,36 @@ def t_propuestas(raiz, _args):
     return {"resumen": {p["tipo"]: p["detalle"] for p in propuestas}, "propuestas": propuestas}
 
 
+# ─────────────────────────────────────────────────────────────────────────────
+# Auditorías de integridad (delegadas a auditoria.py)
+# ─────────────────────────────────────────────────────────────────────────────
+
+
+def _requiere_auditoria():
+    if auditoria is None:
+        raise RuntimeError("auditoria.py no está disponible: %s" % _AUDITORIA_ERROR)
+
+
+def t_auditar_sprites(raiz, args):
+    _requiere_auditoria()
+    return auditoria.auditar_sprites(raiz, args)
+
+
+def t_auditar_flags(raiz, args):
+    _requiere_auditoria()
+    return auditoria.auditar_flags(raiz, args)
+
+
+def t_auditar_combate(raiz, args):
+    _requiere_auditoria()
+    return auditoria.auditar_combate(raiz, args)
+
+
+def t_auditar_todo(raiz, args):
+    _requiere_auditoria()
+    return auditoria.auditar_todo(raiz, args)
+
+
 HERRAMIENTAS = [
     ("resumen_proyecto", "Conteo general del proyecto Ren'Py: archivos, etiquetas, personajes, menús, diálogo.",
      {}, lambda r, a: t_resumen(r, a)),
@@ -465,6 +563,27 @@ HERRAMIENTAS = [
      lambda r, a: t_revelacion_nombres(r, a)),
     ("propuestas_mejora", "Informe agregado de propuestas (P0/P1/P2) para la narrativa del proyecto.",
      {}, lambda r, a: t_propuestas(r, a)),
+    ("auditar_sprites", "Integridad de imágenes: definidas vs. usadas vs. presentes en disco, "
+     "rutas rotas, plantillas dinámicas y sprites sin uso. Solo lectura.",
+     {"incluir_auto": {"type": "boolean",
+                       "description": "Incluir conteo de imágenes auto-derivadas por nombre de archivo."}},
+     lambda r, a: t_auditar_sprites(r, a)),
+    ("auditar_flags", "Grafo real de banderas: lecturas, escrituras, defaults, claves dinámicas "
+     "(prefijo/sufijo y patrones %s/{...}) y banderas solo-lectura. Solo lectura.",
+     {"incluir_listas": {"type": "boolean",
+                         "description": "Incluir las listas de banderas en uso y declaradas."}},
+     lambda r, a: t_auditar_flags(r, a)),
+    ("auditar_combate", "Cadena de overrides de las fórmulas de combate, riesgos estáticos, "
+     "simulación con actores falsos y validación de fichas de enemigo. Solo lectura.",
+     {"simular": {"type": "boolean",
+                  "description": "Ejecutar la simulación de calcular_dano/dano_magico (por defecto sí)."}},
+     lambda r, a: t_auditar_combate(r, a)),
+    ("auditar_todo", "Informe agregado de integridad: sprites, banderas, combate y enemigos, "
+     "con propuestas priorizadas P0/P1/P2. Solo lectura.",
+     {"incluir_auto": {"type": "boolean"},
+      "incluir_listas": {"type": "boolean"},
+      "simular": {"type": "boolean"}},
+     lambda r, a: t_auditar_todo(r, a)),
 ]
 
 TOOL_MAP = {nombre: (desc, schema, fn) for nombre, desc, schema, fn in HERRAMIENTAS}
@@ -512,9 +631,10 @@ def manejar(msg):
             "capabilities": {"tools": {"listChanged": False}, "resources": {"listChanged": False}},
             "serverInfo": {"name": SERVER_NAME, "version": SERVER_VERSION},
             "instructions": (
-                "Revisión narrativa de proyectos Ren'Py (JH/Braviestale), solo lectura. "
-                "Usa `propuestas_mejora` para un informe agregado y las herramientas "
-                "específicas para profundizar. No modifica ningún archivo."
+                "Revisión narrativa e integridad de proyectos Ren'Py (JH/Braviestale), "
+                "solo lectura. Usa `propuestas_mejora` para narrativa y `auditar_todo` "
+                "para sprites, banderas y combate. Las herramientas específicas permiten "
+                "profundizar. No modifica ningún archivo ni arranca el juego."
             ),
         })
     if metodo in ("notifications/initialized", "initialized"):

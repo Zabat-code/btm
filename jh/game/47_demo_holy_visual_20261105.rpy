@@ -1,7 +1,7 @@
 # Puesta de Holy para la demo; el arte original de la lámina se conserva intacto.
 default demo_ocultar_hud = False
-image demo_ysolda_conjuro = "images/rituales_20261011/ysolda-conjuro-recorte-v2-20261105.webp"
-image demo_holy_esfera = "images/rituales_20261011/holy-esfera-fx-20261105.webp"
+image demo_ysolda_conjuro = "images/efectos/ysolda-conjuro-recorte-v2-20261105.webp"
+image demo_holy_esfera = "images/efectos/holy-esfera-fx-20261105.webp"
 
 transform demo_ysolda_entrada:
     xanchor 0.0 yanchor 0.0 xpos 1300 ypos 140 zoom 1.05

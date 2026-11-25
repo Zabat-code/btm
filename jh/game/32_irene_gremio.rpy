@@ -7,6 +7,10 @@ init python:
         "goblins": {"titulo": "Limpiar el sendero de goblins", "descripcion": "Derrota a diez goblins que asaltan los caminos de Ciudadela.", "nodo": "sendero_karmilla", "oro": 20, "objetos": {"pocion": 1}, "previo": None},
         "escolta": {"titulo": "Escoltar al comerciante", "descripcion": "Silvan espera en las puertas de Ciudadela. Quiere una escolta hasta una cueva para extraer rocas y regresar con su cargamento.", "nodo": "puertas_ciudadela", "oro": 25, "objetos": {}, "previo": "goblins"},
         "objeto": {"titulo": "Recuperar el registro robado", "descripcion": "Un goblin se llevó un registro del gremio. Lo vieron cerca del puente derrumbado.", "nodo": "llegada_puente_ciudadela", "oro": 30, "objetos": {"pocion": 1}, "previo": "escolta"},
+        "mina_herramientas": {"titulo": "Herramientas para la mina", "descripcion": "Grogf y su cuadrilla reabrieron la mina tras la caída del dragón. Thrain tiene un cargamento de picos y herramientas listo para ellos.", "nodo": "mina_entrada", "oro": 35, "objetos": {"pocion": 1}, "label": "encargo_mina_herramientas", "flag": "mina_herramientas_entregada", "previo": "objeto", "requiere": "mina_rehabitada"},
+        "mina_caceria": {"titulo": "Cacería en la cueva", "descripcion": "Las bestias de la roca viva siguen saliendo a la galería y frenan el trabajo de los mineros.", "nodo": "subsuelo_tramo_2", "oro": 40, "objetos": {"eter": 1}, "label": "encargo_mina_caceria", "flag": "mina_caza_completa", "previo": "mina_herramientas"},
+        "mina_san_jorsten": {"titulo": "El Día de San Jorsten", "descripcion": "Los mineros deben descansar por tradición. Grogf quiere pasar el feriado en la Ciudadela con su gente.", "nodo": "ciudadela_plaza", "oro": 30, "objetos": {"pocion": 1}, "label": "encargo_mina_san_jorsten", "flag": "mina_san_jorsten_completado", "previo": "mina_caceria"},
+        "mina_regreso_dragon": {"titulo": "El regreso del dragón", "descripcion": "El Dragón de la Falla volvió a la mina. Los mineros lo están conteniendo dentro de las galerías.", "nodo": "subsuelo_tramo_5", "oro": 80, "objetos": {"pocion": 2}, "label": "mina_regreso_dragon", "flag": "dragon_falla_regreso_derrotado", "previo": "mina_san_jorsten"},
         "manticora": {"titulo": "Mantícora Alfa", "descripcion": "Encargo especial para grupos experimentados: localizar y derrotar a la Mantícora Alfa.", "nodo": "sendero_karmilla", "oro": 80, "objetos": {"aguijon_manticora": 2}, "label": "miniboss_manticora", "flag": "gremio_manticora"},
         "ciclope": {"titulo": "Cíclope Acorazado", "descripcion": "Encargo especial para grupos experimentados: derrotar al Cíclope Acorazado.", "nodo": "sendero_karmilla", "oro": 100, "objetos": {"mineral_miasma": 1}, "label": "miniboss_ciclope", "flag": "gremio_ciclope"},
         "sirena": {"titulo": "Sirena Matriarca", "descripcion": "Encargo especial para grupos experimentados: seguir el rastro de la Sirena Matriarca desde el camino exterior.", "nodo": "camino_exterior_ciudadela", "oro": 90, "objetos": {"cristal_marino": 2}, "label": "miniboss_sirena", "flag": "gremio_sirena"},
@@ -56,6 +60,34 @@ init python:
             "cierre": "La Sirena Matriarca fue derrotada. Irene registró el informe de la cacería y entregó el pago y los cristales acordados.",
             "respuesta": "Voy a adjuntar su informe a los avisos del camino exterior. Saber cómo actúa una amenaza ayuda incluso después de derrotarla: los viajeros deben reconocer las señales.",
         },
+        "mina_herramientas": {
+            "contexto": "Tras la caída del dragón, Grogf y su cuadrilla volvieron a la mina. Thrain preparó un cargamento de picos, cuñas y herramientas para ellos, pero nadie ha podido llevarlo hasta la entrada de la cueva.",
+            "condiciones": "Recoge el cargamento en la forja de Thrain y llévalo a la entrada de la mina. Los mineros quieren revisar la carga ellos mismos antes de firmar la entrega.",
+            "objetivo": "Lleva el cargamento de Thrain a la entrada de la mina y habla con Grogf y Maura.",
+            "cierre": "El cargamento llegó a la mina. Grogf, Maura, Brummel y Torkeyn recibieron las herramientas y compartieron su mesa con el grupo.",
+            "respuesta": "Herramientas que llegan enteras son una semana de trabajo que no se pierde. Anotaré la entrega y hablaré con Thrain del siguiente pedido.",
+        },
+        "mina_caceria": {
+            "contexto": "El ruido de la labor atrae bestias de la roca viva. No son un ejército, pero cada día que salen obligan a los mineros a dejar el frente y perder turnos.",
+            "condiciones": "Grogf quiere el paso limpio antes de abrir la galería profunda: cinco armadillos ocres, cinco murciélagos de eco, cinco arañas de pedernal y cinco escarabajos de cuarzo. Brummel lleva la cuenta.",
+            "objetivo": "Caza cinco ejemplares de cada bestia de la cueva (armadillo ocre, murciélago de eco, araña de pedernal y escarabajo de cuarzo) y vuelve con Irene.",
+            "cierre": "La cueva quedó despejada de las bestias que frenaban la labor. Los mineros retomaron el turno completo.",
+            "respuesta": "Brummel trajo la cuenta y cuadra. Con la galería despejada puedo cerrar el aviso; si vuelven a salir, ya sabemos por dónde.",
+        },
+        "mina_san_jorsten": {
+            "contexto": "El Día de San Jorsten Vardjord es jornada de descanso obligatorio para los mineros. Grogf no negocia la tradición, y su gente lleva meses sin ver nada que no sea roca.",
+            "condiciones": "Acompáñalos durante el feriado: el duelo de exhibición en el Coliseo por la mañana, el mercado artesanal por la tarde y la taberna de noche. No hay combate previsto.",
+            "objetivo": "Pasa el Día de San Jorsten con Grogf, Maura, Brummel y Torkeyn en la Ciudadela.",
+            "cierre": "Los mineros pasaron el feriado en la Ciudadela. Volvieron a la mina con historias y con la sensación de que la superficie también puede ser su casa.",
+            "respuesta": "Un día sin picos también es parte del oficio. Gracias por acompañarlos; mañana rendirán el doble y lo saben.",
+        },
+        "mina_regreso_dragon": {
+            "contexto": "El Dragón de la Falla volvió por la grieta y alcanzó al guardia de la entrada. Grogf, Maura, Brummel y Torkeyn lo están conteniendo dentro de las galerías, sin refuerzos y sin salida clara.",
+            "condiciones": "Entra por la cámara profunda (quinto tramo) y ayuda a los mineros. La bestia ya conoce la mina y golpea más fuerte que la primera vez: lleva curas y no entres solo.",
+            "objetivo": "Defiende la mina del regreso del Dragón de la Falla y vuelve con Irene.",
+            "cierre": "El Dragón de la Falla cayó por segunda vez. La mina quedó a salvo y los mineros siguieron en pie.",
+            "respuesta": "La mina respira otra vez. El gremio no paga milagros, pero sí paga lo que se cumple: aquí tienes la bolsa y los suministros.",
+        },
     }
     for _mid, _relato in RELATOS_ENCARGOS_GREMIO.items():
         ENCARGOS_GREMIO[_mid].update(_relato)
@@ -73,19 +105,38 @@ init python:
     def encargo_gremio_disponible(mid):
         if estado_encargo_gremio(mid) != "disponible":
             return False
-        if mid not in ENCARGOS_INICIALES:
-            return encargos_iniciales_cobrados()
-        previo = ENCARGOS_GREMIO[mid].get("previo")
-        return previo is None or estado_encargo_gremio(previo) == "cobrado"
+        d = ENCARGOS_GREMIO[mid]
+        previo = d.get("previo")
+        if mid not in ENCARGOS_INICIALES and not encargos_iniciales_cobrados():
+            return False
+        if previo is not None and estado_encargo_gremio(previo) != "cobrado":
+            return False
+        # Algunos encargos dependen del estado de la historia (por ejemplo, el
+        # arco de la mina solo empieza cuando los enanos vuelven tras el dragón).
+        requiere = d.get("requiere")
+        if requiere:
+            condicion = globals().get(requiere)
+            if condicion is not None and not condicion():
+                return False
+        return True
 
     def aceptar_encargo_gremio(mid):
         if not encargo_gremio_disponible(mid):
+            return False
+        # Emergencia por KO de Kael: no se aceptan misiones hasta atenderlo.
+        if 'kael_emergencia_puede_aceptar_misiones' in globals() and not kael_emergencia_puede_aceptar_misiones():
             return False
         d = ENCARGOS_GREMIO[mid]
         store.gremio_encargos[mid] = "aceptado"
         iniciar_mision("gremio_" + mid, d["titulo"], d["descripcion"] + " " + d["contexto"], d["objetivo"], "Aceptado")
         if mid == "goblins":
             actualizar_progreso_goblins()
+        if mid == "mina_herramientas":
+            store.flags["mina_herramientas_contacto_plaza"] = False
+            store.flags["mina_herramientas_cargamento"] = True
+        if mid == "mina_caceria":
+            store.flags["mina_caza_activa"] = True
+            store.mina_caza_conteo = {"armadillo_ocre": 0, "murcielago_eco": 0, "arana_pedernal": 0, "escarabajo_cuarzo": 0}
         return True
 
     def resolver_encargo_gremio(mid):
@@ -200,8 +251,11 @@ label irene_tablon:
             irene "La paga es de [_irene_oro] monedas. Primero debes realizar el encargo y después volver conmigo."
             menu:
                 "Aceptar el encargo":
-                    $ aceptar_encargo_gremio(_irene_mid)
-                    irene "Queda registrado. La ubicación y el objetivo están en tu diario."
+                    $ _aceptado = aceptar_encargo_gremio(_irene_mid)
+                    if _aceptado:
+                        irene "Queda registrado. La ubicación y el objetivo están en tu diario."
+                    else:
+                        irene "No puedo asignarte más trabajo ahora. Atiende a tu compañero herido; cuando esté estable, vuelve."
                 "Ahora no":
                     pass
         elif _irene_accion == "estado":

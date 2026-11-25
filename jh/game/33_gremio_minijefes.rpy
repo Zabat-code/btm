@@ -16,6 +16,7 @@ label gremio_minijefes:
 label miniboss_manticora:
     $ qsave_prejefe("Mantícora Alfa")
     $ _e = crear_enemigo_db("manticora_alfa")
+    $ setattr(_e, "habilidad_turno_1", "vulnerabilidad_grupal")
     $ _fondo_encargo = fondo_objetivo_encargo("manticora")
     call iniciar_batalla([_e], _fondo_encargo)
     if _return:

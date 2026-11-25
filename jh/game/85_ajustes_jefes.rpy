@@ -14,10 +14,25 @@ init 980 python:
         if dano > 0:
             dano = max(1, int(dano * getattr(atacante, "mult_dano_jefes", 1.0)))
         probabilidad = getattr(atacante, "prob_critico_jefes", 0.0)
+        # Espalda expuesta al huir: crítico forzado a 60% (tope solicitado)
+        if getattr(self, "huyendo", False) and not self.es_enemigo and dano > 0:
+            probabilidad = 0.60
         if dano > 0 and probabilidad and renpy.random.random() < probabilidad:
             dano = max(1, int(dano * 1.5))
             self.impacto_critico = True
         real = _jefes_recibir_dano_base(self, dano, atacante)
+        # Drenaje de MP en ataques normales (Greg, murciélagos de cueva, etc.)
+        _cfg = getattr(atacante, "drenaje_mp_ataque", None) if atacante else None
+        if real > 0 and _cfg and getattr(atacante, "_ataque_normal_drenaje", False):
+            _prob, _pct = _cfg
+            if (not self.es_enemigo) and self.vivo and getattr(self, "mp", 0) > 0 and renpy.random.random() < _prob:
+                _perdido = max(1, int(self.mp_max * _pct)) if _pct < 1 else int(_pct)
+                _perdido = min(_perdido, self.mp)
+                if _perdido > 0:
+                    self.mp -= _perdido
+                    b = getattr(store, "combate_actual", None)
+                    if b:
+                        b.mensaje = (b.mensaje or "") + " %s pierde %d PM." % (self.nombre, _perdido)
         if (getattr(self, "gorrak_fases", False) and not getattr(self, "gorrak_fase_dos", False)
                 and self.vivo and self.hp * 2 <= self.hp_max):
             self.gorrak_fase_dos = True

@@ -36,11 +36,11 @@ CANVAS_UI = (1920, 1080)
 SPRITE_SIZE = (600, 1000)
 
 KNOWN_ENEMY_FILES = {
-    "alraune1.png": ("ALRAUNE", "planta"),
-    "goblin1.png": ("GOBLIN", "goblin"),
-    "goblin_arquero1.png": ("GOBLIN ARQUERO", "goblin"),
-    "lobo_salvaje1.png": ("LOBO SALVAJE", "bestia"),
-    "troll1.png": ("TROLL", "troll"),
+    "alraune1.webp": ("ALRAUNE", "planta"),
+    "goblin1.webp": ("GOBLIN", "goblin"),
+    "goblin_arquero1.webp": ("GOBLIN ARQUERO", "goblin"),
+    "lobo_salvaje1.webp": ("LOBO SALVAJE", "bestia"),
+    "troll1.webp": ("TROLL", "troll"),
 }
 
 ENEMY_KEYWORDS = (
@@ -274,7 +274,7 @@ def mochila_icon(size=(512,512)):
     return im
 
 
-PNG_LITERAL_RE = re.compile(r"[\"']([^\"']+\.png)[\"']", re.IGNORECASE)
+PNG_LITERAL_RE = re.compile(r"[\"']([^\"']+\.webp)[\"']", re.IGNORECASE)
 
 
 def scan_png_refs(root: Path):
@@ -296,21 +296,21 @@ def is_enemy_path(rel: str):
 
 
 def create_ui(root: Path, made: list[Path]):
-    save_if_missing(root/"gui/textbox.png", make_textbox(), made)
-    save_if_missing(root/"gui/namebox.png", make_namebox(), made)
-    save_if_missing(root/"gui/main_menu.png", make_main_menu(), made)
-    save_if_missing(root/"gui/overlay/confirm.png", make_confirm(), made)
-    save_if_missing(root/"images/recursos/mochila.png", mochila_icon(), made)
+    save_if_missing(root/"gui/textbox.webp", make_textbox(), made)
+    save_if_missing(root/"gui/namebox.webp", make_namebox(), made)
+    save_if_missing(root/"gui/main_menu.webp", make_main_menu(), made)
+    save_if_missing(root/"gui/overlay/confirm.webp", make_confirm(), made)
+    save_if_missing(root/"images/ui/mochila.webp", mochila_icon(), made)
 
     dirs=["norte","sur","este","oeste","noreste","noroeste","sureste","suroeste"]
     for direction in dirs:
         for state in ("idle","hover","locked"):
             suffix="" if state=="idle" else "_"+state
-            path=root/f"images/ui/nodos/flecha_{direction}{suffix}.png"
+            path=root/f"images/ui/nodos/flecha_{direction}{suffix}.webp"
             save_if_missing(path, arrow_icon(direction,state), made)
 
     for alias,direction in {"n":"norte","s":"sur","e":"este","o":"oeste"}.items():
-        path=root/f"images/ui/flecha_{alias}.png"
+        path=root/f"images/ui/flecha_{alias}.webp"
         save_if_missing(path, arrow_icon(direction,"idle"), made)
 
 

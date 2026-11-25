@@ -157,18 +157,35 @@ init 870 python:
 
     def ejecutar_ia_enemigo(actor):
         perfil=getattr(actor,"ai_profile","") or ""
-        if perfil=="dragon_falla":
+        if perfil in ("dragon_falla", "dragon_falla_revancha"):
             vivos=heroes_vivos()
             if not vivos: return "El dragón golpea la roca vacía."
             actor.ai_turn=getattr(actor,"ai_turn",0)+1
+            revancha = getattr(actor, "dragon_revancha", False) or perfil == "dragon_falla_revancha"
             if getattr(actor,"cargando_ataque",False):
                 actor.cargando_ataque=False
                 objetivo=min(vivos,key=lambda h:h.hp)
                 dano=max(1,int(calcular_dano(actor,objetivo)*1.45));objetivo.recibir_dano(dano, actor)
                 return "El Dragón de la Falla descarga su acometida contra %s por %d." % (objetivo.nombre,dano)
+            if revancha and actor.ai_turn % 4 == 0 and actor.usar_mp(6):
+                total = 0
+                for h in list(vivos):
+                    d = max(1, int(actor.mag * 0.95 - h.mdef * 0.25))
+                    h.recibir_dano(d, actor)
+                    aplicar_estado_obj(h, "quemadura", 2)
+                    total += d
+                return "El Dragón de la Falla exhala una llamarada en área (%d daño total)." % total
             if actor.ai_turn%3==0:
                 actor.cargando_ataque=True
                 return "El dragón apoya las garras y baja la cabeza. Prepara una acometida; defender permite resistirla."
+            if revancha and len(vivos) >= 2:
+                objetivos = renpy.random.sample(vivos, 2)
+                partes = []
+                for obj in objetivos:
+                    dano = calcular_dano(actor, obj)
+                    real = obj.recibir_dano(dano, actor)
+                    partes.append("%s (%d)" % (obj.nombre, real))
+                return "El Dragón de la Falla azota con sus garras a %s." % " y ".join(partes)
             objetivo=renpy.random.choice(vivos);dano=calcular_dano(actor,objetivo);objetivo.recibir_dano(dano, actor)
             return "El dragón golpea a %s por %d." % (objetivo.nombre,dano)
         if not perfil.startswith("trio_"): return _trio_ia_anterior(actor)

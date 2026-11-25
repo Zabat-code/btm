@@ -50,6 +50,9 @@ init 997 python:
         if pid!='prota' and asalto_muerto(pid):return 'Una muerte definitiva no puede revertirse con este objeto.'
         if item=='bateria' and not tiene_desfibrilador():return 'Necesitas un desfibrilador propio o a Wren en el equipo para usar la batería.'
         store.inventario[item]-=1;store.caidos.pop(pid,None);store.estados_party[pid]={}
+        if hasattr(store,'caidos_tiempo'): store.caidos_tiempo.pop(pid,None)
+        if pid == 'prota' and 'kael_ko_limpiar' in globals():
+            kael_ko_limpiar('revivido')
         datos['hp']=1 if item=='estimulante' else min(hm,recuperacion_objeto('pocion',hm))
         return '%s vuelve en sí con %d/%d PV.'%(nombre_personaje(pid),datos['hp'],hm)
 
@@ -62,6 +65,9 @@ init 997 python:
         if item=='bateria' and not tiene_desfibrilador():return False,'Necesitas un desfibrilador propio o a Wren en el equipo.'
         objetivo.hp=1 if item=='estimulante' else min(objetivo.hp_max,recuperacion_objeto('pocion',objetivo.hp_max))
         objetivo.vivo=True;store.caidos.pop(objetivo.pid,None);reprogramar_reanimado(objetivo)
+        if hasattr(store,'caidos_tiempo'): store.caidos_tiempo.pop(objetivo.pid,None)
+        if objetivo.pid == 'prota' and 'kael_ko_limpiar' in globals():
+            kael_ko_limpiar('revivido')
         store.inventario[item]-=1;audio_sfx('potion',.55)
         return True,'%s reanimado: PV %d/%d.'%(objetivo.nombre,objetivo.hp,objetivo.hp_max)
 

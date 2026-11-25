@@ -306,8 +306,8 @@ translate english strings:
     old "Aceptar el encargo"
     new "Accept the job"
 
-    old "Aceptar el tratamiento y descansar dos días"
-    new "Accept the treatment and rest for two days"
+    old "Aceptar el tratamiento y descansar una tanda"
+    new "Accept the treatment and rest for one time block"
 
     old "Aceptar esta petición"
     new "Accept this request"
@@ -334,7 +334,7 @@ translate english strings:
     new "I accept. You coordinate; I'll flag when a decision contradicts basic evidence."
 
     old "Acero Incandescente aumenta la fuerza del grupo."
-    new "Acero Incandescente aumenta la fuerza del grupo."
+    new "Glowing Steel increases the party's strength."
 
     old "Acero y Magia: Kael causa %d y Theron %d de daño neto. Un turno de ambos."
     new "Acero y Magia: [player_name!q] inflige %d y Theron %d de daño neto. Un turno para ambos."
@@ -516,8 +516,8 @@ translate english strings:
     old "Al alejarse de la casa, los mismos graznidos vuelven a rodearlos. Dos cuervos bajan de las ramas directamente hacia sus caras."
     new "As they move away from the house, the same cawing surrounds them again. Two crows descend from the branches straight toward their faces."
 
-    old "Al amanecer, el grupo recoge sus cosas."
-    new "At dawn, the group gathers their things."
+    old "Al despertar, el grupo recoge sus cosas."
+    new "When the group wakes, it gathers its things."
 
     old "Al despertar apoyará las garras antes de su acometida. Puedes revisar equipo y retirarte antes de acercarte."
     new "Upon waking, it will brace its claws before its charge. You can check equipment and retreat before approaching."
@@ -2214,11 +2214,11 @@ translate english strings:
     old "Descansa cuando puedas. Ayudar agotado sigue siendo estar agotado."
     new "Rest when you can. Helping while exhausted is still being exhausted."
 
-    old "Descansar en nuestra casa hasta mañana"
-    new "Rest at our house until tomorrow"
+    old "Descansar en nuestra casa una tanda"
+    new "Rest at our house for one time block"
 
-    old "Descansar hasta la mañana siguiente"
-    new "Rest until the next morning"
+    old "Descansar una tanda"
+    new "Rest for one time block"
 
     old "Descansar hasta mañana · 1 moneda"
     new "Rest until tomorrow · 1 coin"
@@ -2226,17 +2226,17 @@ translate english strings:
     old "Descansar y revisar suministros antes de entrar"
     new "Rest and check supplies before entering"
 
-    old "Descansaste en casa. Cuando abres los ojos ya es de mañana. La partida se guardó automáticamente."
-    new "You rested at home. When you open your eyes it's already morning. The game saved automatically."
+    old "Descansaste en casa una tanda. La partida se guardó automáticamente."
+    new "You rested at home for one time block. The game saved automatically."
 
-    old "Descansaste hasta la mañana. Partida guardada."
-    new "You rested until morning. Game saved."
+    old "Descansaste una tanda. Partida guardada."
+    new "You rested for one time block. Game saved."
 
-    old "Descansaste, recuperaste energía y gastaste 1 moneda. Cuando despiertas ya es de mañana. La partida se guardó automáticamente."
-    new "You rested, recovered energy and spent 1 coin. When you wake up it's already morning. The game saved automatically."
+    old "Descansaste una tanda, recuperaste energía y gastaste 1 moneda. La partida se guardó automáticamente."
+    new "You rested for one time block, recovered energy and spent 1 coin. The game saved automatically."
 
-    old "Descansaste. La Ciudadela ya está despierta cuando vuelves a abrir los ojos."
-    new "You rested. The Citadel is already awake when you open your eyes again."
+    old "Descansaste una tanda. La Ciudadela sigue adelante cuando vuelves a abrir los ojos."
+    new "You rested for one time block. The Citadel carries on when you open your eyes again."
 
     old "Descansáis por turnos. Recuperáis vida y magia antes de volver a salir."
     new "You take turns resting. You recover health and magic before going out again."
@@ -2617,7 +2617,7 @@ translate english strings:
     new "Dorian looks at the bridge. Then, at the two of them. He grips the axe handle."
 
     old "Dorian mira hacia donde Mira suele entrenar antes de encogerse de hombros."
-    new "Dorian looks toward where Mira usually trains before shrugging."
+    new "Dorian glances aside for a moment before shrugging."
 
     old "Dorian mira hacia el refugio."
     new "Dorian looks toward the shelter."
@@ -2757,8 +2757,8 @@ translate english strings:
     old "Duelo de equipo · Sin muertes ni consumo de suministros"
     new "Team duel · No deaths or supply consumption"
 
-    old "Duermes entre los refugiados. Cuando abres los ojos, ya es de mañana."
-    new "You sleep among the refugees. When you open your eyes, it's already morning."
+    old "Duermes entre los refugiados. Al despertar, ya pasó una tanda."
+    new "You sleep among the refugees. When you wake, one time block has passed."
 
     old "Dueño de la casa de apuestas"
     new "Owner of the betting house"
@@ -6252,8 +6252,8 @@ translate english strings:
     old "Las insignias tienen que quedar igual que las suyas. Entramos juntos."
     new "The badges have to match theirs. We go in together."
 
-    old "Las jornadas pasan entre vendas, caldo y sueño. Los heridos graves siguen bajo atención; los compañeros que pueden viajar vuelven a reunirse."
-    new "The days pass between bandages, broth, and sleep. The seriously wounded remain under care; the companions who can travel regroup."
+    old "La tanda pasa entre vendas, caldo y sueño. Los heridos graves siguen bajo atención; los compañeros que pueden viajar vuelven a reunirse."
+    new "The time block passes between bandages, broth, and sleep. The seriously wounded remain under care; the companions who can travel regroup."
 
     old "Las llaves cuelgan junto a una lista de tratamientos. No hay permiso de salida anotado para ninguno de los pacientes."
     new "The keys hang beside a list of treatments. No permission to leave is recorded for any of the patients."
@@ -9219,8 +9219,8 @@ translate english strings:
     old "Quedarme un rato contigo"
     new "Stay with you for a while"
 
-    old "Quedarnos hasta la mañana"
-    new "Stay until morning"
+    old "Quedarnos una tanda"
+    new "Stay for one time block"
 
     old "Quedarse aquí"
     new "Stay here"
@@ -13809,8 +13809,8 @@ translate english strings:
     old "¿Ya decidiste qué camino quieres tomar, hijo?"
     new "Have you decided which path you want to take, son?"
 
-    old "¿Ya es mañana?"
-    new "Is it tomorrow already?"
+    old "¿Ya pasó una tanda?"
+    new "Has one time block passed?"
 
     old "¿Ya no quieres ser caballero?"
     new "You don't want to be a knight anymore?"
@@ -14333,3 +14333,1620 @@ translate english strings:
 
     old "El Forastero confirmó que Ysolda vive y aún no realizó el cambio de cuerpo. Recuperamos sus registros y el diario personal de Ysolda. Una nota señala el Continente Olvidado como su destino. Podemos revisar los cuadernos sin detener la persecución."
     new "The Stranger confirmed that Ysolda is alive and has not yet changed bodies. We recovered his records and Ysolda’s personal diary. A note points to the Forgotten Continent as his destination. We can review the notebooks without stopping the pursuit."
+
+
+translate english strings:
+    old "Para que nadie me mire como al hijo del herrero del pueblo. Para elegir adónde voy."
+    new "So no one looks at me as the blacksmith's son from the village. So I can choose where I go."
+
+translate english strings:
+    old "Eso suena más serio de lo que esperaba."
+    new "That sounds more serious than I expected."
+
+translate english strings:
+    old "No te acostumbres. También quiero la armadura porque se ve increíble."
+    new "Don't get used to it. I also want the armor because it looks amazing."
+
+translate english strings:
+    old "La hombrera que usa perteneció a su abuelo caballero. Dorian lleva años compitiendo con [player_name!q] en casi todo."
+    new "The pauldron he wears belonged to his knight grandfather. Dorian has spent years competing with [player_name!q] at almost everything."
+
+translate english strings:
+    old "Ah, [player_name]. ¿Vienes a ver si sigo rodeada de frascos o a contarme algo interesante?"
+    new "Ah, [player_name]. Did you come to see if I'm still surrounded by bottles, or to tell me something interesting?"
+
+translate english strings:
+    old "Hola. Iba a salir un momento a tomar aire, pero puedo quedarme a charlar."
+    new "Hi. I was about to step out for some air, but I can stay and chat."
+
+translate english strings:
+    old "¿Cómo van los repartos? Los destinos siguen en tu diario."
+    new "How are the deliveries going? The destinations are still in your journal."
+
+translate english strings:
+    old "Ah, [player_name]. ¿Sigues con vida y con mis paquetes en su sitio?"
+    new "Ah, [player_name]. Still alive and with my packages where they belong?"
+
+translate english strings:
+    old "¡Volviste! Si ya terminaste las entregas, cuéntame antes de que se me ocurra otra cosa."
+    new "You're back! If you've finished the deliveries, tell me before I think of something else."
+
+translate english strings:
+    old "Hola. Hoy el mostrador puede sobrevivir unos minutos sin mí."
+    new "Hi. The counter can survive a few minutes without me today."
+
+translate english strings:
+    old "Mira quién aparece. ¿Vienes a portarte bien o a darme material para contarle a Greta?"
+    new "Look who showed up. Are you here to behave, or to give me something to tell Greta?"
+
+translate english strings:
+    old "¿Qué has visto hoy? Yo solo he visto vendas, frascos y la misma mesa."
+    new "What have you seen today? I've only seen bandages, bottles, and the same table."
+
+translate english strings:
+    old "Me alegra verte. Hoy el día se me estaba haciendo largo."
+    new "I'm glad to see you. Today was starting to feel long."
+
+translate english strings:
+    old "Hablar de dulces"
+    new "Talk about sweets"
+
+translate english strings:
+    old "¿Dulces? No debería admitirlo, pero sí. Mucho."
+    new "Sweets? I shouldn't admit it, but yes. A lot."
+
+translate english strings:
+    old "Cuando era pequeña intentaba probar un poquito de cada cosa. Greta todavía me acusa de eso."
+    new "When I was little I tried to have a little bit of everything. Greta still accuses me of that."
+
+translate english strings:
+    old "¿Greta?"
+    new "Greta?"
+
+translate english strings:
+    old "Ella ve todo lo que pasa en el pueblo. Y, por desgracia, también recuerda lo que comes."
+    new "She sees everything that happens in the village. And, unfortunately, she also remembers what you eat."
+
+translate english strings:
+    old "Hoy estaría perfecta una tarta de miel. O cualquier cosa que no huela a hierbas."
+    new "A honey tart would be perfect today. Or anything that doesn't smell like herbs."
+
+translate english strings:
+    old "Si Greta consigue algo dulce, no pienso compartirlo contigo. Bueno... quizá un poco."
+    new "If Greta gets something sweet, I'm not sharing it with you. Well... maybe a little."
+
+translate english strings:
+    old "¿Qué andáis tramando Greta y tú?"
+    new "What are you and Greta plotting?"
+
+translate english strings:
+    old "Nada. Greta solo me cuenta cosas que dice que no le interesan. Es su forma de ser amable."
+    new "Nothing. Greta just tells me things she claims don't interest her. It's her way of being kind."
+
+translate english strings:
+    old "Eso suena a mucho trabajo."
+    new "That sounds like a lot of work."
+
+translate english strings:
+    old "Para ella no. Escuchar es su deporte favorito."
+    new "Not for her. Listening is her favorite sport."
+
+translate english strings:
+    old "Ayer me guardó un dulce antes de que desapareciera. Dice que fue casualidad, pero no le creo."
+    new "Yesterday she saved me a sweet before it disappeared. She says it was a coincidence, but I don't believe her."
+
+translate english strings:
+    old "Me dijo que parezco más cansada de lo que admito. Le dije que ella parece más curiosa de lo que admite."
+    new "She told me I look more tired than I admit. I told her she looks more curious than she admits."
+
+translate english strings:
+    old "¿Y quién ganó?"
+    new "And who won?"
+
+translate english strings:
+    old "Greta. Siempre gana cuando se trata de observar a la gente."
+    new "Greta. She always wins when it comes to watching people."
+
+translate english strings:
+    old "Cuídate. Y si vuelves, intenta no traer solo problemas."
+    new "Take care. And if you come back, try not to bring only problems."
+
+translate english strings:
+    old "¿Qué pasa, [player_name]? ¿Vienes a competir por algo o solo a saludar?"
+    new "What's up, [player_name]? Here to compete over something, or just to say hi?"
+
+translate english strings:
+    old "Llegas a tiempo. Estaba buscando una excusa para dejar de contar repeticiones."
+    new "You got here in time. I was looking for an excuse to stop counting reps."
+
+translate english strings:
+    old "Eh, [player_name]. Si vienes a entrenar, avisa; si vienes a hablar, también."
+    new "Hey, [player_name]. If you're here to train, let me know; if you're here to talk, that too."
+
+translate english strings:
+    old "Mi padre ya dio por terminada la lección de hoy. Aprovecha antes de que cambie de idea."
+    new "My father already called today's lesson over. Make the most of it before he changes his mind."
+
+translate english strings:
+    old "¿Cómo va el entrenamiento?"
+    new "How's training going?"
+
+translate english strings:
+    old "Hoy trabajé la guardia después de atacar. Mi padre dice que todavía dejo huecos, pero ya son más pequeños."
+    new "Today I worked on my guard after attacking. My father says I still leave openings, but they're smaller now."
+
+translate english strings:
+    old "Bastante bien. Conseguí aguantar el ritmo sin terminar tirado en el suelo. Eso cuenta como victoria."
+    new "Pretty well. I managed to keep up without ending up on the ground. That counts as a win."
+
+translate english strings:
+    old "Pesado. Pero prefiero estar cansado por entrenar que por no haber hecho nada."
+    new "Tough. But I'd rather be tired from training than from doing nothing."
+
+translate english strings:
+    old "¿Qué quieres hacer cuando seas caballero?"
+    new "What do you want to do when you're a knight?"
+
+translate english strings:
+    old "Proteger a los míos. Y demostrar que puedo ganarme el título sin que nadie me lo regale."
+    new "Protect my people. And prove I can earn the title without anyone handing it to me."
+
+translate english strings:
+    old "¿Y después?"
+    new "And after that?"
+
+translate english strings:
+    old "Después veré qué se puede hacer con una armadura decente y algo de dinero. No tengo todo decidido."
+    new "After that I'll see what can be done with decent armor and some money. I don't have everything figured out."
+
+translate english strings:
+    old "Pero quiero elegir mi camino, no que otro lo elija por mí."
+    new "But I want to choose my own path, not have someone else choose it for me."
+
+translate english strings:
+    old "Dorian quiere ser caballero para proteger a su gente y ganarse su propio lugar, más allá de la presión de Héctor."
+    new "Dorian wants to become a knight to protect his people and earn his own place, beyond Héctor's pressure."
+
+translate english strings:
+    old "¿Nos cubrimos las espaldas?"
+    new "We've got each other's backs?"
+
+translate english strings:
+    old "La última no salió limpia. Si te ves en apuros, avísame; prefiero cubrirte a recogerte después."
+    new "Last time didn't go smoothly. If you're in trouble, let me know; I'd rather cover you than pick you up afterward."
+
+translate english strings:
+    old "Lo mismo digo."
+    new "Same here."
+
+translate english strings:
+    old "Bien. Entonces no hagas tonterías solo."
+    new "Good. Then don't do anything stupid alone."
+
+translate english strings:
+    old "Salió bien, pero no me gusta confiarme. Tú vigilas un lado y yo el otro."
+    new "It went well, but I don't like getting overconfident. You watch one side and I'll watch the other."
+
+translate english strings:
+    old "Como siempre."
+    new "Like always."
+
+translate english strings:
+    old "Si te metes en problemas, no mires atrás preguntándote si voy. Voy."
+    new "If you get into trouble, don't look back wondering if I'm coming. I am."
+
+translate english strings:
+    old "Yo también te cubro."
+    new "I've got your back too."
+
+translate english strings:
+    old "Eso ya lo sé. Solo quería decirlo."
+    new "I know that already. I just wanted to say it."
+
+translate english strings:
+    old "Charlamos un rato"
+    new "Chat for a bit"
+
+translate english strings:
+    old "Hoy vi a Greta arreglando una silla rota. Juró que la madera estaba mal, pero yo la vi subirse a ella ayer."
+    new "Today I saw Greta fixing a broken chair. She swore the wood was bad, but I saw her climbing on it yesterday."
+
+translate english strings:
+    old "¿Y le dijiste algo?"
+    new "And did you say anything?"
+
+translate english strings:
+    old "¿Para qué? Greta siempre gana esas discusiones."
+    new "What for? Greta always wins those arguments."
+
+translate english strings:
+    old "Mi madre dice que como si mañana fueran a cerrar la taberna. No pienso contradecirla."
+    new "My mother says I eat as if they're closing the tavern tomorrow. I'm not about to argue with her."
+
+translate english strings:
+    old "Estuve pensando en hacer una apuesta tonta con alguien del pueblo, pero no estabas cerca para perder."
+    new "I was thinking about making a silly bet with someone in the village, but you weren't around to lose."
+
+translate english strings:
+    old "Qué considerado."
+    new "How thoughtful."
+
+translate english strings:
+    old "A veces entrenar es lo más fácil del día. Lo difícil es no discutir con mi padre después."
+    new "Sometimes training is the easiest part of the day. The hard part is not arguing with my father afterward."
+
+translate english strings:
+    old "¿Cómo funciona el Coliseo?"
+    new "How does the Colosseum work?"
+
+translate english strings:
+    old "Piensa en esto como una liga de club. Empiezas abajo, haces tu nombre y, si peleas bien, te consigo rivales mejores."
+    new "Think of this as a club league. You start at the bottom, make a name for yourself, and if you fight well, I'll get you better opponents."
+
+translate english strings:
+    old "A nadie le sirve ver siempre la misma pelea. El público quiere progresos, y yo quiero combates que valgan la entrada."
+    new "Nobody benefits from seeing the same fight every time. The crowd wants progress, and I want bouts worth the ticket."
+
+translate english strings:
+    old "Sobre tu victoria contra Gorrak"
+    new "About your victory over Gorrak"
+
+translate english strings:
+    old "Contra Gorrak peleaste muy bien. No muchos aguantan su ritmo y encima salen de pie con estilo."
+    new "You fought very well against Gorrak. Not many can keep up with his pace and still walk out on their feet with style."
+
+translate english strings:
+    old "Si quieres algo más serio, puedo dejarte pelear con bestias que estamos entrenando en el Coliseo. Es más peligroso, pero el precio es razonable."
+    new "If you want something more serious, I can let you fight beasts we're training in the Colosseum. It's more dangerous, but the price is fair."
+
+translate english strings:
+    old "Hablar con Bastián"
+    new "Talk to Bastián"
+
+translate english strings:
+    old "Le ganaste a Sable. Con eso te has ganado mi respeto: ahora mismo eres de mis mejores luchadores."
+    new "You beat Sable. You've earned my respect for that: right now you're one of my best fighters."
+
+translate english strings:
+    old "Por el momento no tengo nada más grande que ofrecerte, pero pásate de vez en cuando. A nuestros fans no les conviene olvidarse de ti."
+    new "For now I don't have anything bigger to offer you, but drop by from time to time. Our fans shouldn't forget about you."
+
+translate english strings:
+    old "Tras vencer a Sable, Bastián me reconoció como uno de sus mejores luchadores y me pidió aparecer de vez en cuando para mantener al público."
+    new "After defeating Sable, Bastián recognized me as one of his best fighters and asked me to show up from time to time to keep the crowd engaged."
+
+translate english strings:
+    old "Charlar un rato con Ysolda"
+    new "Chat with Ysolda for a while"
+
+translate english strings:
+    old "¿La casa de acogida? Sigo pensando en ella. Una mesa larga, sopa caliente y nombres que nadie olvide."
+    new "The foster home? I still think about it. A long table, hot soup, and names no one forgets."
+
+translate english strings:
+    old "Hoy me acuerdo más de la dueña del orfanato. Tenía paciencia incluso cuando yo no la merecía."
+    new "Today I remember the orphanage matron more. She was patient even when I didn't deserve it."
+
+translate english strings:
+    old "Hoy imagino el ruido de los niños corriendo por el pasillo. No me asusta; me hace sonreír."
+    new "Today I imagine the noise of children running down the hall. It doesn't scare me; it makes me smile."
+
+translate english strings:
+    old "¿El teatro? Sigue siendo mi sueño. Una noche, mi nombre, el telón levantándose."
+    new "The theater? It's still my dream. One night, my name, the curtain rising."
+
+translate english strings:
+    old "A veces practico en voz baja para no despertar a nadie. Todavía me da vergüenza que me escuchen."
+    new "Sometimes I practice quietly so I don't wake anyone. I'm still embarrassed to be heard."
+
+translate english strings:
+    old "Hoy me imagino los aplausos. Suena vanidoso, pero quiero ganármelos."
+    new "Today I imagine the applause. It sounds vain, but I want to earn it."
+
+translate english strings:
+    old "¿Las apuestas? Me recuerdan a aquel amigo del orfanato. Nos hacía reír con cualquier cosa."
+    new "Betting? It reminds me of that friend from the orphanage. He made us laugh with anything."
+
+translate english strings:
+    old "Sigo diciendo que juego por compañía, pero perder todavía me fastidia bastante."
+    new "I still say I play for company, but losing still bothers me quite a bit."
+
+translate english strings:
+    old "A veces lanzo una moneda solo para ver si la suerte quiere hablar conmigo."
+    new "Sometimes I flip a coin just to see if luck wants to talk to me."
+
+translate english strings:
+    old "Hoy tengo poco tiempo, pero me alegra verte. Si vuelves otro día, te cuento algo más."
+    new "I have little time today, but I'm glad to see you. If you come back another day, I'll tell you more."
+
+translate english strings:
+    old "Gracias por pasar. A veces basta con una conversación tranquila para que el día pese menos."
+    new "Thanks for stopping by. Sometimes a quiet conversation is enough to make the day feel lighter."
+
+translate english strings:
+    old "Hoy el templo está más calmado. Es raro, pero se agradece."
+    new "The temple is calmer today. It's unusual, but welcome."
+
+translate english strings:
+    old "Hoy hay demasiado trabajo. Si vuelves otro día con más calma, te cuento algo que casi nunca digo en voz alta."
+    new "There's too much work today. If you come back another day when things are calmer, I'll tell you something I almost never say out loud."
+
+translate english strings:
+    old "Prometo contarte más otro día. Ahora mismo los refugiados me necesitan despierta."
+    new "I promise to tell you more another day. Right now the refugees need me awake."
+
+translate english strings:
+    old "Gracias por quedarte un momento. Entre tanto ruido, una charla breve ayuda."
+    new "Thanks for staying a moment. Amid all this noise, a brief chat helps."
+
+translate english strings:
+    old "Hoy he visto a los niños reír un poco. Con eso me basta para seguir."
+    new "Today I saw the children laugh a little. That's enough to keep me going."
+# TODO: Translation updated at 2026-11-20 03:39
+
+translate english strings:
+
+    # renpy/common/000statements.rpy:28
+    old "Click to play the video."
+    new "Click to play the video."
+
+    # renpy/common/00accessibility.rpy:28
+    old "Self-voicing disabled."
+    new "Self-voicing disabled."
+
+    # renpy/common/00accessibility.rpy:29
+    old "Clipboard voicing enabled. "
+    new "Clipboard voicing enabled. "
+
+    # renpy/common/00accessibility.rpy:30
+    old "Self-voicing enabled. "
+    new "Self-voicing enabled. "
+
+    # renpy/common/00accessibility.rpy:32
+    old "bar"
+    new "bar"
+
+    # renpy/common/00accessibility.rpy:33
+    old "selected"
+    new "selected"
+
+    # renpy/common/00accessibility.rpy:34
+    old "viewport"
+    new "viewport"
+
+    # renpy/common/00accessibility.rpy:35
+    old "horizontal scroll"
+    new "horizontal scroll"
+
+    # renpy/common/00accessibility.rpy:36
+    old "vertical scroll"
+    new "vertical scroll"
+
+    # renpy/common/00accessibility.rpy:37
+    old "activate"
+    new "activate"
+
+    # renpy/common/00accessibility.rpy:38
+    old "deactivate"
+    new "deactivate"
+
+    # renpy/common/00accessibility.rpy:39
+    old "increase"
+    new "increase"
+
+    # renpy/common/00accessibility.rpy:40
+    old "decrease"
+    new "decrease"
+
+    # renpy/common/00accessibility.rpy:134
+    old "Self-Voicing"
+    new "Self-Voicing"
+
+    # renpy/common/00accessibility.rpy:137
+    old "Self-voicing support is limited when using a touch screen."
+    new "Self-voicing support is limited when using a touch screen."
+
+    # renpy/common/00accessibility.rpy:139
+    old "Off"
+    new "Off"
+
+    # renpy/common/00accessibility.rpy:143
+    old "Text-to-speech"
+    new "Text-to-speech"
+
+    # renpy/common/00accessibility.rpy:147
+    old "Clipboard"
+    new "Clipboard"
+
+    # renpy/common/00accessibility.rpy:151
+    old "Debug"
+    new "Debug"
+
+    # renpy/common/00accessibility.rpy:155
+    old "Voice Volume"
+    new "Voice Volume"
+
+    # renpy/common/00accessibility.rpy:163
+    old "Reset"
+    new "Reset"
+
+    # renpy/common/00accessibility.rpy:167
+    old "Self-Voicing Volume Drop"
+    new "Self-Voicing Volume Drop"
+
+    # renpy/common/00accessibility.rpy:180
+    old "Mono Audio"
+    new "Mono Audio"
+
+    # renpy/common/00accessibility.rpy:182
+    old "Enable"
+    new "Enable"
+
+    # renpy/common/00accessibility.rpy:186
+    old "Disable"
+    new "Disable"
+
+    # renpy/common/00accessibility.rpy:198
+    old "Font Override"
+    new "Font Override"
+
+    # renpy/common/00accessibility.rpy:200
+    old "Default"
+    new "Default"
+
+    # renpy/common/00accessibility.rpy:204
+    old "DejaVu Sans"
+    new "DejaVu Sans"
+
+    # renpy/common/00accessibility.rpy:208
+    old "Opendyslexic"
+    new "Opendyslexic"
+
+    # renpy/common/00accessibility.rpy:212
+    old "High Contrast Text"
+    new "High Contrast Text"
+
+    # renpy/common/00accessibility.rpy:224
+    old "Text Size Scaling"
+    new "Text Size Scaling"
+
+    # renpy/common/00accessibility.rpy:235
+    old "Line Spacing Scaling"
+    new "Line Spacing Scaling"
+
+    # renpy/common/00accessibility.rpy:246
+    old "Kerning"
+    new "Kerning"
+
+    # renpy/common/00accessibility.rpy:267
+    old "Accessibility Menu. Use up and down arrows to navigate, and enter to activate buttons and bars."
+    new "Accessibility Menu. Use up and down arrows to navigate, and enter to activate buttons and bars."
+
+    # renpy/common/00accessibility.rpy:288
+    old "Self-Voicing and Audio"
+    new "Self-Voicing and Audio"
+
+    # renpy/common/00accessibility.rpy:292
+    old "Text"
+    new "Text"
+
+    # renpy/common/00accessibility.rpy:296
+    old "Return"
+    new "Return"
+
+    # renpy/common/00accessibility.rpy:306
+    old "The options on this menu are intended to improve accessibility. They may not work with all games, and some combinations of options may render the game unplayable. This is not an issue with the game or engine. For the best results when changing fonts, try to keep the text size the same as it originally was."
+    new "The options on this menu are intended to improve accessibility. They may not work with all games, and some combinations of options may render the game unplayable. This is not an issue with the game or engine. For the best results when changing fonts, try to keep the text size the same as it originally was."
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Monday"
+    new "{#weekday}Monday"
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Tuesday"
+    new "{#weekday}Tuesday"
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Wednesday"
+    new "{#weekday}Wednesday"
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Thursday"
+    new "{#weekday}Thursday"
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Friday"
+    new "{#weekday}Friday"
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Saturday"
+    new "{#weekday}Saturday"
+
+    # renpy/common/00action_file.rpy:26
+    old "{#weekday}Sunday"
+    new "{#weekday}Sunday"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Mon"
+    new "{#weekday_short}Mon"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Tue"
+    new "{#weekday_short}Tue"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Wed"
+    new "{#weekday_short}Wed"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Thu"
+    new "{#weekday_short}Thu"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Fri"
+    new "{#weekday_short}Fri"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Sat"
+    new "{#weekday_short}Sat"
+
+    # renpy/common/00action_file.rpy:37
+    old "{#weekday_short}Sun"
+    new "{#weekday_short}Sun"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}January"
+    new "{#month}January"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}February"
+    new "{#month}February"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}March"
+    new "{#month}March"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}April"
+    new "{#month}April"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}May"
+    new "{#month}May"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}June"
+    new "{#month}June"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}July"
+    new "{#month}July"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}August"
+    new "{#month}August"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}September"
+    new "{#month}September"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}October"
+    new "{#month}October"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}November"
+    new "{#month}November"
+
+    # renpy/common/00action_file.rpy:47
+    old "{#month}December"
+    new "{#month}December"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Jan"
+    new "{#month_short}Jan"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Feb"
+    new "{#month_short}Feb"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Mar"
+    new "{#month_short}Mar"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Apr"
+    new "{#month_short}Apr"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}May"
+    new "{#month_short}May"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Jun"
+    new "{#month_short}Jun"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Jul"
+    new "{#month_short}Jul"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Aug"
+    new "{#month_short}Aug"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Sep"
+    new "{#month_short}Sep"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Oct"
+    new "{#month_short}Oct"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Nov"
+    new "{#month_short}Nov"
+
+    # renpy/common/00action_file.rpy:63
+    old "{#month_short}Dec"
+    new "{#month_short}Dec"
+
+    # renpy/common/00action_file.rpy:258
+    old "%b %d, %H:%M"
+    new "%b %d, %H:%M"
+
+    # renpy/common/00action_file.rpy:395
+    old "Save slot %s: [text]"
+    new "Save slot %s: [text]"
+
+    # renpy/common/00action_file.rpy:481
+    old "Load slot %s: [text]"
+    new "Load slot %s: [text]"
+
+    # renpy/common/00action_file.rpy:534
+    old "Delete slot [text]"
+    new "Delete slot [text]"
+
+    # renpy/common/00action_file.rpy:613
+    old "File page auto"
+    new "File page auto"
+
+    # renpy/common/00action_file.rpy:615
+    old "File page quick"
+    new "File page quick"
+
+    # renpy/common/00action_file.rpy:617
+    old "File page [text]"
+    new "File page [text]"
+
+    # renpy/common/00action_file.rpy:675
+    old "Page {}"
+    new "Page {}"
+
+    # renpy/common/00action_file.rpy:675
+    old "Automatic saves"
+    new "Automatic saves"
+
+    # renpy/common/00action_file.rpy:675
+    old "Quick saves"
+    new "Quick saves"
+
+    # renpy/common/00action_file.rpy:816
+    old "Next file page."
+    new "Next file page."
+
+    # renpy/common/00action_file.rpy:888
+    old "Previous file page."
+    new "Previous file page."
+
+    # renpy/common/00action_file.rpy:949
+    old "Quick save complete."
+    new "Quick save complete."
+
+    # renpy/common/00action_file.rpy:964
+    old "Quick save."
+    new "Quick save."
+
+    # renpy/common/00action_file.rpy:983
+    old "Quick load."
+    new "Quick load."
+
+    # renpy/common/00action_other.rpy:416
+    old "Language [text]"
+    new "Language [text]"
+
+    # renpy/common/00action_other.rpy:786
+    old "Open [text] directory."
+    new "Open [text] directory."
+
+    # renpy/common/00director.rpy:712
+    old "The interactive director is not enabled here."
+    new "The interactive director is not enabled here."
+
+    # renpy/common/00director.rpy:1512
+    old "⬆"
+    new "⬆"
+
+    # renpy/common/00director.rpy:1518
+    old "⬇"
+    new "⬇"
+
+    # renpy/common/00director.rpy:1582
+    old "Done"
+    new "Done"
+
+    # renpy/common/00director.rpy:1592
+    old "(statement)"
+    new "(statement)"
+
+    # renpy/common/00director.rpy:1593
+    old "(tag)"
+    new "(tag)"
+
+    # renpy/common/00director.rpy:1594
+    old "(attributes)"
+    new "(attributes)"
+
+    # renpy/common/00director.rpy:1595
+    old "(transform)"
+    new "(transform)"
+
+    # renpy/common/00director.rpy:1620
+    old "(transition)"
+    new "(transition)"
+
+    # renpy/common/00director.rpy:1632
+    old "(channel)"
+    new "(channel)"
+
+    # renpy/common/00director.rpy:1633
+    old "(filename)"
+    new "(filename)"
+
+    # renpy/common/00director.rpy:1662
+    old "Change"
+    new "Change"
+
+    # renpy/common/00director.rpy:1664
+    old "Add"
+    new "Add"
+
+    # renpy/common/00director.rpy:1667
+    old "Cancel"
+    new "Cancel"
+
+    # renpy/common/00director.rpy:1670
+    old "Remove"
+    new "Remove"
+
+    # renpy/common/00director.rpy:1705
+    old "Statement:"
+    new "Statement:"
+
+    # renpy/common/00director.rpy:1726
+    old "Tag:"
+    new "Tag:"
+
+    # renpy/common/00director.rpy:1742
+    old "Attributes:"
+    new "Attributes:"
+
+    # renpy/common/00director.rpy:1753
+    old "Click to toggle attribute, right click to toggle negative attribute."
+    new "Click to toggle attribute, right click to toggle negative attribute."
+
+    # renpy/common/00director.rpy:1765
+    old "Transforms:"
+    new "Transforms:"
+
+    # renpy/common/00director.rpy:1776
+    old "Click to set transform, right click to add to transform list."
+    new "Click to set transform, right click to add to transform list."
+
+    # renpy/common/00director.rpy:1777
+    old "Customize director.transforms to add more transforms."
+    new "Customize director.transforms to add more transforms."
+
+    # renpy/common/00director.rpy:1789
+    old "Behind:"
+    new "Behind:"
+
+    # renpy/common/00director.rpy:1800
+    old "Click to set, right click to add to behind list."
+    new "Click to set, right click to add to behind list."
+
+    # renpy/common/00director.rpy:1812
+    old "Transition:"
+    new "Transition:"
+
+    # renpy/common/00director.rpy:1822
+    old "Click to set."
+    new "Click to set."
+
+    # renpy/common/00director.rpy:1823
+    old "Customize director.transitions to add more transitions."
+    new "Customize director.transitions to add more transitions."
+
+    # renpy/common/00director.rpy:1835
+    old "Channel:"
+    new "Channel:"
+
+    # renpy/common/00director.rpy:1846
+    old "Customize director.audio_channels to add more channels."
+    new "Customize director.audio_channels to add more channels."
+
+    # renpy/common/00director.rpy:1858
+    old "Audio Filename:"
+    new "Audio Filename:"
+
+    # renpy/common/00gui.rpy:448
+    old "Are you sure?"
+    new "Are you sure?"
+
+    # renpy/common/00gui.rpy:449
+    old "Are you sure you want to delete this save?"
+    new "Are you sure you want to delete this save?"
+
+    # renpy/common/00gui.rpy:450
+    old "Are you sure you want to overwrite your save?"
+    new "Are you sure you want to overwrite your save?"
+
+    # renpy/common/00gui.rpy:451
+    old "Loading will lose unsaved progress.\nAre you sure you want to do this?"
+    new "Loading will lose unsaved progress.\nAre you sure you want to do this?"
+
+    # renpy/common/00gui.rpy:452
+    old "Are you sure you want to quit?"
+    new "Are you sure you want to quit?"
+
+    # renpy/common/00gui.rpy:453
+    old "Are you sure you want to return to the main menu?\nThis will lose unsaved progress."
+    new "Are you sure you want to return to the main menu?\nThis will lose unsaved progress."
+
+    # renpy/common/00gui.rpy:454
+    old "Are you sure you want to continue where you left off?"
+    new "Are you sure you want to continue where you left off?"
+
+    # renpy/common/00gui.rpy:455
+    old "Are you sure you want to end the replay?"
+    new "Are you sure you want to end the replay?"
+
+    # renpy/common/00gui.rpy:456
+    old "Are you sure you want to begin skipping?"
+    new "Are you sure you want to begin skipping?"
+
+    # renpy/common/00gui.rpy:457
+    old "Are you sure you want to skip to the next choice?"
+    new "Are you sure you want to skip to the next choice?"
+
+    # renpy/common/00gui.rpy:458
+    old "Are you sure you want to skip unseen dialogue to the next choice?"
+    new "Are you sure you want to skip unseen dialogue to the next choice?"
+
+    # renpy/common/00gui.rpy:459
+    old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
+    new "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
+
+    # renpy/common/00gui.rpy:460
+    old "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
+    new "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
+
+    # renpy/common/00keymap.rpy:325
+    old "Failed to save screenshot as %s."
+    new "Failed to save screenshot as %s."
+
+    # renpy/common/00keymap.rpy:346
+    old "Saved screenshot as %s."
+    new "Saved screenshot as %s."
+
+    # renpy/common/00library.rpy:257
+    old "Skip Mode"
+    new "Skip Mode"
+
+    # renpy/common/00library.rpy:344
+    old "This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}."
+    new "This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}."
+
+    # renpy/common/00preferences.rpy:295
+    old "display"
+    new "display"
+
+    # renpy/common/00preferences.rpy:315
+    old "transitions"
+    new "transitions"
+
+    # renpy/common/00preferences.rpy:324
+    old "skip transitions"
+    new "skip transitions"
+
+    # renpy/common/00preferences.rpy:326
+    old "video sprites"
+    new "video sprites"
+
+    # renpy/common/00preferences.rpy:335
+    old "show empty window"
+    new "show empty window"
+
+    # renpy/common/00preferences.rpy:344
+    old "text speed"
+    new "text speed"
+
+    # renpy/common/00preferences.rpy:352
+    old "joystick"
+    new "joystick"
+
+    # renpy/common/00preferences.rpy:352
+    old "joystick..."
+    new "joystick..."
+
+    # renpy/common/00preferences.rpy:359
+    old "skip"
+    new "skip"
+
+    # renpy/common/00preferences.rpy:362
+    old "skip unseen [text]"
+    new "skip unseen [text]"
+
+    # renpy/common/00preferences.rpy:367
+    old "skip unseen text"
+    new "skip unseen text"
+
+    # renpy/common/00preferences.rpy:369
+    old "begin skipping"
+    new "begin skipping"
+
+    # renpy/common/00preferences.rpy:373
+    old "after choices"
+    new "after choices"
+
+    # renpy/common/00preferences.rpy:380
+    old "skip after choices"
+    new "skip after choices"
+
+    # renpy/common/00preferences.rpy:382
+    old "auto-forward time"
+    new "auto-forward time"
+
+    # renpy/common/00preferences.rpy:396
+    old "auto-forward"
+    new "auto-forward"
+
+    # renpy/common/00preferences.rpy:403
+    old "Auto forward"
+    new "Auto forward"
+
+    # renpy/common/00preferences.rpy:406
+    old "auto-forward after click"
+    new "auto-forward after click"
+
+    # renpy/common/00preferences.rpy:415
+    old "automatic move"
+    new "automatic move"
+
+    # renpy/common/00preferences.rpy:424
+    old "wait for voice"
+    new "wait for voice"
+
+    # renpy/common/00preferences.rpy:433
+    old "voice sustain"
+    new "voice sustain"
+
+    # renpy/common/00preferences.rpy:442
+    old "self voicing"
+    new "self voicing"
+
+    # renpy/common/00preferences.rpy:445
+    old "self voicing enable"
+    new "self voicing enable"
+
+    # renpy/common/00preferences.rpy:447
+    old "self voicing disable"
+    new "self voicing disable"
+
+    # renpy/common/00preferences.rpy:451
+    old "self voicing volume drop"
+    new "self voicing volume drop"
+
+    # renpy/common/00preferences.rpy:459
+    old "clipboard voicing"
+    new "clipboard voicing"
+
+    # renpy/common/00preferences.rpy:462
+    old "clipboard voicing enable"
+    new "clipboard voicing enable"
+
+    # renpy/common/00preferences.rpy:464
+    old "clipboard voicing disable"
+    new "clipboard voicing disable"
+
+    # renpy/common/00preferences.rpy:468
+    old "debug voicing"
+    new "debug voicing"
+
+    # renpy/common/00preferences.rpy:471
+    old "debug voicing enable"
+    new "debug voicing enable"
+
+    # renpy/common/00preferences.rpy:473
+    old "debug voicing disable"
+    new "debug voicing disable"
+
+    # renpy/common/00preferences.rpy:477
+    old "emphasize audio"
+    new "emphasize audio"
+
+    # renpy/common/00preferences.rpy:486
+    old "rollback side"
+    new "rollback side"
+
+    # renpy/common/00preferences.rpy:496
+    old "gl powersave"
+    new "gl powersave"
+
+    # renpy/common/00preferences.rpy:502
+    old "gl framerate"
+    new "gl framerate"
+
+    # renpy/common/00preferences.rpy:505
+    old "gl tearing"
+    new "gl tearing"
+
+    # renpy/common/00preferences.rpy:508
+    old "font transform"
+    new "font transform"
+
+    # renpy/common/00preferences.rpy:511
+    old "font size"
+    new "font size"
+
+    # renpy/common/00preferences.rpy:519
+    old "font line spacing"
+    new "font line spacing"
+
+    # renpy/common/00preferences.rpy:527
+    old "system cursor"
+    new "system cursor"
+
+    # renpy/common/00preferences.rpy:536
+    old "renderer menu"
+    new "renderer menu"
+
+    # renpy/common/00preferences.rpy:539
+    old "accessibility menu"
+    new "accessibility menu"
+
+    # renpy/common/00preferences.rpy:542
+    old "high contrast text"
+    new "high contrast text"
+
+    # renpy/common/00preferences.rpy:551
+    old "audio when minimized"
+    new "audio when minimized"
+
+    # renpy/common/00preferences.rpy:560
+    old "audio when unfocused"
+    new "audio when unfocused"
+
+    # renpy/common/00preferences.rpy:569
+    old "web cache preload"
+    new "web cache preload"
+
+    # renpy/common/00preferences.rpy:584
+    old "voice after game menu"
+    new "voice after game menu"
+
+    # renpy/common/00preferences.rpy:593
+    old "restore window position"
+    new "restore window position"
+
+    # renpy/common/00preferences.rpy:602
+    old "mono audio"
+    new "mono audio"
+
+    # renpy/common/00preferences.rpy:611
+    old "font kerning"
+    new "font kerning"
+
+    # renpy/common/00preferences.rpy:619
+    old "reset"
+    new "reset"
+
+    # renpy/common/00preferences.rpy:632
+    old "main volume"
+    new "main volume"
+
+    # renpy/common/00preferences.rpy:633
+    old "music volume"
+    new "music volume"
+
+    # renpy/common/00preferences.rpy:634
+    old "sound volume"
+    new "sound volume"
+
+    # renpy/common/00preferences.rpy:635
+    old "voice volume"
+    new "voice volume"
+
+    # renpy/common/00preferences.rpy:636
+    old "mute main"
+    new "mute main"
+
+    # renpy/common/00preferences.rpy:637
+    old "mute music"
+    new "mute music"
+
+    # renpy/common/00preferences.rpy:638
+    old "mute sound"
+    new "mute sound"
+
+    # renpy/common/00preferences.rpy:639
+    old "mute voice"
+    new "mute voice"
+
+    # renpy/common/00preferences.rpy:640
+    old "mute all"
+    new "mute all"
+
+    # renpy/common/00preferences.rpy:723
+    old "Clipboard voicing enabled. Press 'shift+C' to disable."
+    new "Clipboard voicing enabled. Press 'shift+C' to disable."
+
+    # renpy/common/00preferences.rpy:725
+    old "Self-voicing would say \"[renpy.display.tts.last]\". Press 'alt+shift+V' to disable."
+    new "Self-voicing would say \"[renpy.display.tts.last]\". Press 'alt+shift+V' to disable."
+
+    # renpy/common/00preferences.rpy:727
+    old "Self-voicing enabled. Press 'v' to disable."
+    new "Self-voicing enabled. Press 'v' to disable."
+
+    # renpy/common/00speechbubble.rpy:420
+    old "Speech Bubble Editor"
+    new "Speech Bubble Editor"
+
+    # renpy/common/00speechbubble.rpy:425
+    old "(hide)"
+    new "(hide)"
+
+    # renpy/common/00speechbubble.rpy:436
+    old "(clear retained bubbles)"
+    new "(clear retained bubbles)"
+
+    # renpy/common/00sync.rpy:70
+    old "Sync downloaded."
+    new "Sync downloaded."
+
+    # renpy/common/00sync.rpy:184
+    old "Could not connect to the Ren'Py Sync server."
+    new "Could not connect to the Ren'Py Sync server."
+
+    # renpy/common/00sync.rpy:186
+    old "The Ren'Py Sync server timed out."
+    new "The Ren'Py Sync server timed out."
+
+    # renpy/common/00sync.rpy:188
+    old "An unknown error occurred while connecting to the Ren'Py Sync server."
+    new "An unknown error occurred while connecting to the Ren'Py Sync server."
+
+    # renpy/common/00sync.rpy:204
+    old "The Ren'Py Sync server does not have a copy of this sync. The sync ID may be invalid, or it may have timed out."
+    new "The Ren'Py Sync server does not have a copy of this sync. The sync ID may be invalid, or it may have timed out."
+
+    # renpy/common/00sync.rpy:305
+    old "Please enter the sync ID you generated.\nNever enter a sync ID you didn't create yourself."
+    new "Please enter the sync ID you generated.\nNever enter a sync ID you didn't create yourself."
+
+    # renpy/common/00sync.rpy:324
+    old "The sync ID is not in the correct format."
+    new "The sync ID is not in the correct format."
+
+    # renpy/common/00sync.rpy:344
+    old "The sync could not be decrypted."
+    new "The sync could not be decrypted."
+
+    # renpy/common/00sync.rpy:367
+    old "The sync belongs to a different game."
+    new "The sync belongs to a different game."
+
+    # renpy/common/00sync.rpy:372
+    old "The sync contains a file with an invalid name."
+    new "The sync contains a file with an invalid name."
+
+    # renpy/common/00sync.rpy:425
+    old "This will upload your saves to the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}.\nDo you want to continue?"
+    new "This will upload your saves to the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}.\nDo you want to continue?"
+
+    # renpy/common/00sync.rpy:433
+    old "Yes"
+    new "Yes"
+
+    # renpy/common/00sync.rpy:457
+    old "Enter Sync ID"
+    new "Enter Sync ID"
+
+    # renpy/common/00sync.rpy:468
+    old "This will contact the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}."
+    new "This will contact the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}."
+
+    # renpy/common/00sync.rpy:498
+    old "Sync Success"
+    new "Sync Success"
+
+    # renpy/common/00sync.rpy:501
+    old "The Sync ID is:"
+    new "The Sync ID is:"
+
+    # renpy/common/00sync.rpy:507
+    old "You can use this ID to download your save on another device.\nThis sync will expire in an hour.\nRen'Py Sync is supported by {a=https://www.renpy.org/sponsors.html}Ren'Py's Sponsors{/a}."
+    new "You can use this ID to download your save on another device.\nThis sync will expire in an hour.\nRen'Py Sync is supported by {a=https://www.renpy.org/sponsors.html}Ren'Py's Sponsors{/a}."
+
+    # renpy/common/00sync.rpy:511
+    old "Continue"
+    new "Continue"
+
+    # renpy/common/00sync.rpy:536
+    old "Sync Error"
+    new "Sync Error"
+
+    # renpy/common/00translation.rpy:63
+    old "Translation identifier: [identifier]"
+    new "Translation identifier: [identifier]"
+
+    # renpy/common/00translation.rpy:84
+    old " translates [tl.filename]:[tl.linenumber]"
+    new " translates [tl.filename]:[tl.linenumber]"
+
+    # renpy/common/00translation.rpy:101
+    old "\n{color=#fff}Copied to clipboard.{/color}"
+    new "\n{color=#fff}Copied to clipboard.{/color}"
+
+    # renpy/common/00iap.rpy:231
+    old "Contacting App Store\nPlease Wait..."
+    new "Contacting App Store\nPlease Wait..."
+
+    # renpy/common/00updater.rpy:415
+    old "No update methods found."
+    new "No update methods found."
+
+    # renpy/common/00updater.rpy:462
+    old "Could not download file list: "
+    new "Could not download file list: "
+
+    # renpy/common/00updater.rpy:465
+    old "File list digest does not match."
+    new "File list digest does not match."
+
+    # renpy/common/00updater.rpy:675
+    old "An error is being simulated."
+    new "An error is being simulated."
+
+    # renpy/common/00updater.rpy:863
+    old "Either this project does not support updating, or the update status file was deleted."
+    new "Either this project does not support updating, or the update status file was deleted."
+
+    # renpy/common/00updater.rpy:877
+    old "This account does not have permission to perform an update."
+    new "This account does not have permission to perform an update."
+
+    # renpy/common/00updater.rpy:880
+    old "This account does not have permission to write the update log."
+    new "This account does not have permission to write the update log."
+
+    # renpy/common/00updater.rpy:966
+    old "Could not verify update signature."
+    new "Could not verify update signature."
+
+    # renpy/common/00updater.rpy:1289
+    old "The update file was not downloaded."
+    new "The update file was not downloaded."
+
+    # renpy/common/00updater.rpy:1307
+    old "The update file does not have the correct digest - it may have been corrupted."
+    new "The update file does not have the correct digest - it may have been corrupted."
+
+    # renpy/common/00updater.rpy:1457
+    old "While unpacking {}, unknown type {}."
+    new "While unpacking {}, unknown type {}."
+
+    # renpy/common/00updater.rpy:1928
+    old "Updater"
+    new "Updater"
+
+    # renpy/common/00updater.rpy:1935
+    old "An error has occurred:"
+    new "An error has occurred:"
+
+    # renpy/common/00updater.rpy:1937
+    old "Checking for updates."
+    new "Checking for updates."
+
+    # renpy/common/00updater.rpy:1939
+    old "This program is up to date."
+    new "This program is up to date."
+
+    # renpy/common/00updater.rpy:1941
+    old "[u.version] is available. Do you want to install it?"
+    new "[u.version] is available. Do you want to install it?"
+
+    # renpy/common/00updater.rpy:1943
+    old "Preparing to download the updates."
+    new "Preparing to download the updates."
+
+    # renpy/common/00updater.rpy:1945
+    old "Downloading the updates."
+    new "Downloading the updates."
+
+    # renpy/common/00updater.rpy:1947
+    old "Unpacking the updates."
+    new "Unpacking the updates."
+
+    # renpy/common/00updater.rpy:1949
+    old "Finishing up."
+    new "Finishing up."
+
+    # renpy/common/00updater.rpy:1951
+    old "The updates have been installed. The program will restart."
+    new "The updates have been installed. The program will restart."
+
+    # renpy/common/00updater.rpy:1953
+    old "The updates have been installed."
+    new "The updates have been installed."
+
+    # renpy/common/00updater.rpy:1955
+    old "The updates were cancelled."
+    new "The updates were cancelled."
+
+    # renpy/common/00updater.rpy:1970
+    old "Proceed"
+    new "Proceed"
+
+    # renpy/common/00updater.rpy:1986
+    old "Preparing to download the game data."
+    new "Preparing to download the game data."
+
+    # renpy/common/00updater.rpy:1988
+    old "Downloading the game data."
+    new "Downloading the game data."
+
+    # renpy/common/00updater.rpy:1990
+    old "The game data has been downloaded."
+    new "The game data has been downloaded."
+
+    # renpy/common/00updater.rpy:1992
+    old "An error occurred when trying to download game data:"
+    new "An error occurred when trying to download game data:"
+
+    # renpy/common/00updater.rpy:1997
+    old "This game cannot be run until the game data has been downloaded."
+    new "This game cannot be run until the game data has been downloaded."
+
+    # renpy/common/00updater.rpy:2004
+    old "Retry"
+    new "Retry"
+
+    # renpy/common/00compat.rpy:467
+    old "Fullscreen"
+    new "Fullscreen"
+
+    # renpy/common/00gallery.rpy:676
+    old "Image [index] of [count] locked."
+    new "Image [index] of [count] locked."
+
+    # renpy/common/00gallery.rpy:696
+    old "prev"
+    new "prev"
+
+    # renpy/common/00gallery.rpy:697
+    old "next"
+    new "next"
+
+    # renpy/common/00gallery.rpy:698
+    old "slideshow"
+    new "slideshow"
+
+    # renpy/common/00gallery.rpy:699
+    old "return"
+    new "return"
+
+    # renpy/common/00gltest.rpy:89
+    old "Renderer"
+    new "Renderer"
+
+    # renpy/common/00gltest.rpy:91
+    old "Automatically Choose"
+    new "Automatically Choose"
+
+    # renpy/common/00gltest.rpy:96
+    old "Force GL2 Renderer"
+    new "Force GL2 Renderer"
+
+    # renpy/common/00gltest.rpy:101
+    old "Force ANGLE2 Renderer"
+    new "Force ANGLE2 Renderer"
+
+    # renpy/common/00gltest.rpy:106
+    old "Force GLES2 Renderer"
+    new "Force GLES2 Renderer"
+
+    # renpy/common/00gltest.rpy:110
+    old "Gamepad"
+    new "Gamepad"
+
+    # renpy/common/00gltest.rpy:112
+    old "Enable (No Blocklist)"
+    new "Enable (No Blocklist)"
+
+    # renpy/common/00gltest.rpy:126
+    old "Calibrate"
+    new "Calibrate"
+
+    # renpy/common/00gltest.rpy:135
+    old "Powersave"
+    new "Powersave"
+
+    # renpy/common/00gltest.rpy:145
+    old "Framerate"
+    new "Framerate"
+
+    # renpy/common/00gltest.rpy:147
+    old "Screen"
+    new "Screen"
+
+    # renpy/common/00gltest.rpy:151
+    old "60"
+    new "60"
+
+    # renpy/common/00gltest.rpy:155
+    old "30"
+    new "30"
+
+    # renpy/common/00gltest.rpy:159
+    old "Tearing"
+    new "Tearing"
+
+    # renpy/common/00gltest.rpy:171
+    old "Changes will take effect the next time this program is run."
+    new "Changes will take effect the next time this program is run."
+
+    # renpy/common/00gltest.rpy:178
+    old "Quit"
+    new "Quit"
+
+    # renpy/common/00gltest.rpy:207
+    old "Performance Warning"
+    new "Performance Warning"
+
+    # renpy/common/00gltest.rpy:212
+    old "This computer is using software rendering."
+    new "This computer is using software rendering."
+
+    # renpy/common/00gltest.rpy:214
+    old "This game requires use of GL2 that can't be initialised."
+    new "This game requires use of GL2 that can't be initialised."
+
+    # renpy/common/00gltest.rpy:216
+    old "This computer has a problem displaying graphics: [problem]."
+    new "This computer has a problem displaying graphics: [problem]."
+
+    # renpy/common/00gltest.rpy:220
+    old "Its graphics drivers may be out of date or not operating correctly. This can lead to slow or incorrect graphics display."
+    new "Its graphics drivers may be out of date or not operating correctly. This can lead to slow or incorrect graphics display."
+
+    # renpy/common/00gltest.rpy:224
+    old "The {a=edit:1:log.txt}log.txt{/a} file may contain information to help you determine what is wrong with your computer."
+    new "The {a=edit:1:log.txt}log.txt{/a} file may contain information to help you determine what is wrong with your computer."
+
+    # renpy/common/00gltest.rpy:229
+    old "More details on how to fix this can be found in the {a=[url]}documentation{/a}."
+    new "More details on how to fix this can be found in the {a=[url]}documentation{/a}."
+
+    # renpy/common/00gltest.rpy:234
+    old "Continue, Show this warning again"
+    new "Continue, Show this warning again"
+
+    # renpy/common/00gltest.rpy:238
+    old "Continue, Don't show warning again"
+    new "Continue, Don't show warning again"
+
+    # renpy/common/00gltest.rpy:246
+    old "Change render options"
+    new "Change render options"
+
+    # renpy/common/00gamepad.rpy:33
+    old "Select Gamepad to Calibrate"
+    new "Select Gamepad to Calibrate"
+
+    # renpy/common/00gamepad.rpy:36
+    old "No Gamepads Available"
+    new "No Gamepads Available"
+
+    # renpy/common/00gamepad.rpy:56
+    old "Calibrating [name] ([i]/[total])"
+    new "Calibrating [name] ([i]/[total])"
+
+    # renpy/common/00gamepad.rpy:60
+    old "Press or move the '[control!s]' [kind]."
+    new "Press or move the '[control!s]' [kind]."
+
+    # renpy/common/00gamepad.rpy:70
+    old "Skip (A)"
+    new "Skip (A)"
+
+    # renpy/common/00gamepad.rpy:73
+    old "Back (B)"
+    new "Back (B)"
+
+    # renpy/common/_errorhandling.rpym:764
+    old "Open"
+    new "Open"
+
+    # renpy/common/_errorhandling.rpym:766
+    old "Opens the traceback.txt file in a text editor."
+    new "Opens the traceback.txt file in a text editor."
+
+    # renpy/common/_errorhandling.rpym:768
+    old "Copy BBCode"
+    new "Copy BBCode"
+
+    # renpy/common/_errorhandling.rpym:770
+    old "Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/."
+    new "Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/."
+
+    # renpy/common/_errorhandling.rpym:772
+    old "Copy Markdown"
+    new "Copy Markdown"
+
+    # renpy/common/_errorhandling.rpym:774
+    old "Copies the traceback.txt file to the clipboard as Markdown for Discord."
+    new "Copies the traceback.txt file to the clipboard as Markdown for Discord."
+
+    # renpy/common/_errorhandling.rpym:806
+    old "An exception has occurred."
+    new "An exception has occurred."
+
+    # renpy/common/_errorhandling.rpym:835
+    old "Rollback"
+    new "Rollback"
+
+    # renpy/common/_errorhandling.rpym:837
+    old "Attempts a roll back to a prior time, allowing you to save or choose a different choice."
+    new "Attempts a roll back to a prior time, allowing you to save or choose a different choice."
+
+    # renpy/common/_errorhandling.rpym:840
+    old "Ignore"
+    new "Ignore"
+
+    # renpy/common/_errorhandling.rpym:844
+    old "Ignores the exception, allowing you to continue."
+    new "Ignores the exception, allowing you to continue."
+
+    # renpy/common/_errorhandling.rpym:846
+    old "Ignores the exception, allowing you to continue. This often leads to additional errors."
+    new "Ignores the exception, allowing you to continue. This often leads to additional errors."
+
+    # renpy/common/_errorhandling.rpym:850
+    old "Reload"
+    new "Reload"
+
+    # renpy/common/_errorhandling.rpym:852
+    old "Reloads the game from disk, saving and restoring game state if possible."
+    new "Reloads the game from disk, saving and restoring game state if possible."
+
+    # renpy/common/_errorhandling.rpym:855
+    old "Console"
+    new "Console"
+
+    # renpy/common/_errorhandling.rpym:857
+    old "Opens a console to allow debugging the problem."
+    new "Opens a console to allow debugging the problem."
+
+    # renpy/common/_errorhandling.rpym:870
+    old "Quits the game."
+    new "Quits the game."
+
+    # renpy/common/_errorhandling.rpym:892
+    old "Parsing the script failed."
+    new "Parsing the script failed."
+
+    # game/screens.rpy:461
+    old "Elige el nombre de tu protagonista. Si lo dejas vacío, se usará Kael."
+    new "Choose your protagonist's name. If you leave it blank, Kael will be used."
+

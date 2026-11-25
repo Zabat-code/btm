@@ -1,254 +1,254 @@
 {
   "bg_avenida_comercial": {
-    "dia": "images/bg/bg_avenida_comercial-v2.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_avenida_comercial-tarde.png",
-    "noche": "images/bg/bg_avenida_comercial-noche-v1.png",
+    "dia": "images/bg/bg_avenida_comercial-v2.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_avenida_comercial-tarde.webp",
+    "noche": "images/bg/bg_avenida_comercial-noche-v1.webp",
     "source_sha256": "4f5de9e5b26ab47ee4f04fbe14f0fda7bd98f42a6d30028c48e88bdbc9db3daa"
   },
   "bg_avenida_principal": {
-    "dia": "images/bg/bg_avenida_principal-acuarela-dia-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_avenida_principal-tarde.png",
-    "noche": "images/bg/bg_avenida_principal-acuarela-noche-v1.png",
+    "dia": "images/bg/bg_avenida_principal-acuarela-dia-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_avenida_principal-tarde.webp",
+    "noche": "images/bg/bg_avenida_principal-acuarela-noche-v1.webp",
     "source_sha256": "c5d7a4d9c78222d049b46e482eb0e27423f7b337c8973960c1b2114baae7988f"
   },
   "bg_bahia_wyndmere": {
-    "dia": "images/bg/bg_bahia_wyndmere.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_bahia_wyndmere-tarde.png",
-    "noche": "images/bg/bg_bahia_wyndmere-noche-v1.png",
+    "dia": "images/bg/bg_bahia_wyndmere.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_bahia_wyndmere-tarde.webp",
+    "noche": "images/bg/bg_bahia_wyndmere-noche-v1.webp",
     "source_sha256": "c7fde610cb761f005c43d9cd52e01dd314be3181c9509dbdfd348008accc9127"
   },
   "bg_barco_combate": {
-    "dia": "images/bg/bg_barco_combate-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_barco_combate-tarde.png",
-    "noche": "images/bg/bg_barco_combate-noche-v1.png",
+    "dia": "images/bg/bg_barco_combate-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_barco_combate-tarde.webp",
+    "noche": "images/bg/bg_barco_combate-noche-v1.webp",
     "source_sha256": "c964a786536cd55379336ba57f87b7ba03e8caeda5520a0dad1d45991054c076"
   },
   "bg_barco_proa": {
-    "dia": "images/bg/bg_barco_proa-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_barco_proa-tarde.png",
-    "noche": "images/bg/bg_barco_proa-noche-v1.png",
+    "dia": "images/bg/bg_barco_proa-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_barco_proa-tarde.webp",
+    "noche": "images/bg/bg_barco_proa-noche-v1.webp",
     "source_sha256": "de452b09b0e280c571812084ab9ab1e06a980a8dbb96ef892164fe9a12b8352f"
   },
   "bg_barrio_refugiados": {
-    "dia": "images/bg/bg_barrio_refugiados-acuarela-dia-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_barrio_refugiados-tarde.png",
-    "noche": "images/bg/bg_barrio_refugiados-acuarela-noche-v1.png",
+    "dia": "images/bg/bg_barrio_refugiados-acuarela-dia-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_barrio_refugiados-tarde.webp",
+    "noche": "images/bg/bg_barrio_refugiados-acuarela-noche-v1.webp",
     "source_sha256": "4d4cd7b9f4d55b7f87f450777c1b094dc5dec1230481d866bb90b81c62d33777"
   },
   "bg_bosque_gris": {
-    "dia": "images/bg/bg_bosque_gris.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_bosque_gris-tarde.png",
-    "noche": "images/bg/bg_bosque_gris-noche-v1.png",
+    "dia": "images/bg/bg_bosque_gris.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_bosque_gris-tarde.webp",
+    "noche": "images/bg/bg_bosque_gris-noche-v1.webp",
     "source_sha256": "10dd58a203de00839ab4901a350d71702ce229f341a12eaca4f4ad0f641378f0"
   },
   "bg_caleta_rovena": {
-    "dia": "images/bg/bg_caleta_rovena.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_caleta_rovena-tarde.png",
-    "noche": "images/bg/bg_caleta_rovena-noche-v1.png",
+    "dia": "images/bg/bg_caleta_rovena.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_caleta_rovena-tarde.webp",
+    "noche": "images/bg/bg_caleta_rovena-noche-v1.webp",
     "source_sha256": "bbad706976332c7d968847874bfc2cdb87ea1dc5c710e992b3a9f4ae3af8ee32"
   },
   "bg_camino_ciudadela": {
-    "dia": "images/bg/bg_camino_ciudadela-acuarela-dia-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_camino_ciudadela-tarde.png",
-    "noche": "images/bg/bg_camino_ciudadela-acuarela-noche-v1.png",
+    "dia": "images/bg/bg_camino_ciudadela-acuarela-dia-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_camino_ciudadela-tarde.webp",
+    "noche": "images/bg/bg_camino_ciudadela-acuarela-noche-v1.webp",
     "source_sha256": "4dc1f286a8ccfbe34742c050318c60200086e44ad66029349908ff8837a0a771"
   },
   "bg_casa_karmilla_exterior": {
-    "dia": "images/bg/bg_casa_karmilla_exterior-acuarela-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_casa_karmilla_exterior-tarde.png",
-    "noche": "images/bg/bg_casa_karmilla_exterior-acuarela-noche-v1.png",
+    "dia": "images/bg/bg_casa_karmilla_exterior-acuarela-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_casa_karmilla_exterior-tarde.webp",
+    "noche": "images/bg/bg_casa_karmilla_exterior-acuarela-noche-v1.webp",
     "source_sha256": "822d3f72501ff03525d9f6570ca092797b2d37d40b03dbc5b15f29c5b38dbcc0"
   },
   "bg_ciudadela_plaza": {
-    "dia": "images/bg/bg_ciudadela_plaza-sin-banderas-dia-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_ciudadela_plaza-tarde.png",
-    "noche": "images/bg/bg_ciudadela_plaza-sin-banderas-noche-v1.png",
+    "dia": "images/bg/bg_ciudadela_plaza-sin-banderas-dia-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_ciudadela_plaza-tarde.webp",
+    "noche": "images/bg/bg_ciudadela_plaza-sin-banderas-noche-v1.webp",
     "source_sha256": "593ed3a6cc400b45b4cb81048f8dce247f2884ff69ba816701d27722f356d6f7"
   },
   "bg_claro_entrenamiento": {
-    "dia": "images/bg/bg_claro_entrenamiento.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_claro_entrenamiento-tarde.png",
-    "noche": "images/bg/bg_claro_entrenamiento-noche-v1.png",
+    "dia": "images/bg/bg_claro_entrenamiento.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_claro_entrenamiento-tarde.webp",
+    "noche": "images/bg/bg_claro_entrenamiento-noche-v1.webp",
     "source_sha256": "7a364113b27a7d6a488706e4c7059ffd14efd3347a0ac6790a4aafb0a5035d88"
   },
   "bg_coliseo": {
-    "dia": "images/bg/bg_coliseo-acuarela-dia-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_coliseo-tarde.png",
-    "noche": "images/bg/bg_coliseo-acuarela-noche-v1.png",
+    "dia": "images/bg/bg_coliseo-acuarela-dia-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_coliseo-tarde.webp",
+    "noche": "images/bg/bg_coliseo-acuarela-noche-v1.webp",
     "source_sha256": "9d9b8a0fca20ea21399f7512cfa7e4858933f5bef4c074a8f0df79c2673ec57a"
   },
   "bg_coliseo_exterior": {
-    "dia": "images/bg/bg_coliseo_exterior-v2.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_coliseo_exterior-tarde.png",
-    "noche": "images/bg/bg_coliseo_exterior-noche-v1.png",
+    "dia": "images/bg/bg_coliseo_exterior-v2.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_coliseo_exterior-tarde.webp",
+    "noche": "images/bg/bg_coliseo_exterior-noche-v1.webp",
     "source_sha256": "7d93188caeb0289ac16418c9cd8f7a6a419e56e6a4d04c87ef0e26a4b15e1b49"
   },
   "bg_combate_bosque": {
-    "dia": "images/bg/bg_combate_bosque.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_combate_bosque-tarde.png",
-    "noche": "images/bg/horarios_preprocesados/bg_combate_bosque-noche.png",
+    "dia": "images/bg/bg_combate_bosque.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_combate_bosque-tarde.webp",
+    "noche": "images/bg/horarios_preprocesados/bg_combate_bosque-noche.webp",
     "source_sha256": "dd29d9bbfe14b15da5f6554179de9eb5bc9591f66548fa799a98665f458c2dc9"
   },
   "bg_combate_ciudadela": {
-    "dia": "images/bg/bg_combate_ciudadela.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_combate_ciudadela-tarde.png",
-    "noche": "images/bg/horarios_preprocesados/bg_combate_ciudadela-noche.png",
+    "dia": "images/bg/bg_combate_ciudadela.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_combate_ciudadela-tarde.webp",
+    "noche": "images/bg/horarios_preprocesados/bg_combate_ciudadela-noche.webp",
     "source_sha256": "04168fca5eb2fc6afc3189b35b76c0fffb796c74d12e470bb96a20aa26a7e385"
   },
   "bg_combate_final": {
-    "dia": "images/bg/bg_combate_final.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_combate_final-tarde.png",
-    "noche": "images/bg/horarios_preprocesados/bg_combate_final-noche.png",
+    "dia": "images/bg/bg_combate_final.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_combate_final-tarde.webp",
+    "noche": "images/bg/horarios_preprocesados/bg_combate_final-noche.webp",
     "source_sha256": "b3f712e52674ab9bddc0cfa5620fa544a68f9d4c82397b095ca8d47a4505db49"
   },
   "bg_costa_barranco": {
-    "dia": "images/bg/bg_costa_barranco-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_costa_barranco-tarde.png",
-    "noche": "images/bg/bg_costa_barranco-noche-v1.png",
+    "dia": "images/bg/bg_costa_barranco-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_costa_barranco-tarde.webp",
+    "noche": "images/bg/bg_costa_barranco-noche-v1.webp",
     "source_sha256": "7ad266d24ad89d803fa4fc56205006d29464cd12d043924333c579f44555428c"
   },
   "bg_costa_cabana": {
-    "dia": "images/bg/bg_costa_cabana-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_costa_cabana-tarde.png",
-    "noche": "images/bg/bg_costa_cabana-noche-v1.png",
+    "dia": "images/bg/bg_costa_cabana-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_costa_cabana-tarde.webp",
+    "noche": "images/bg/bg_costa_cabana-noche-v1.webp",
     "source_sha256": "d8c2c87b99a18509f607161f5e33c895293dafb20597d7cca33dfe4b234b242a"
   },
   "bg_costa_claro": {
-    "dia": "images/bg/bg_costa_claro-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_costa_claro-tarde.png",
-    "noche": "images/bg/bg_costa_claro-noche-v1.png",
+    "dia": "images/bg/bg_costa_claro-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_costa_claro-tarde.webp",
+    "noche": "images/bg/bg_costa_claro-noche-v1.webp",
     "source_sha256": "56837eabf8c117430597c12700774ef773fa417948324f7027b3a23fe1d20738"
   },
   "bg_extenia": {
-    "dia": "images/bg/bg_extenia.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_extenia-tarde.png",
-    "noche": "images/bg/bg_extenia-noche-v1.png",
+    "dia": "images/bg/bg_extenia.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_extenia-tarde.webp",
+    "noche": "images/bg/bg_extenia-noche-v1.webp",
     "source_sha256": "d9da409865d158e10778ca13301c0b4c2cadc0f1fd383e1b295e27dbda308b9d"
   },
   "bg_huerto_plantacion": {
-    "dia": "images/bg/bg_huerto_plantacion.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_huerto_plantacion-tarde.png",
-    "noche": "images/bg/bg_huerto_plantacion-noche-v1.png",
+    "dia": "images/bg/bg_huerto_plantacion.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_huerto_plantacion-tarde.webp",
+    "noche": "images/bg/bg_huerto_plantacion-noche-v1.webp",
     "source_sha256": "9c706000dc97f09e0708f4f9e221ae46d75a8a0e77b4f10c99fa5466ddd4acbf"
   },
   "bg_lumenia": {
-    "dia": "images/bg/bg_lumenia.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_lumenia-tarde.png",
-    "noche": "images/bg/bg_lumenia-noche-v1.png",
+    "dia": "images/bg/bg_lumenia.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_lumenia-tarde.webp",
+    "noche": "images/bg/bg_lumenia-noche-v1.webp",
     "source_sha256": "85505b6b15dd66cf1311b022f5bb13f6b149c7733866cfe09b6d9397d1077100"
   },
   "bg_mercado_ballenar": {
-    "dia": "images/bg/bg_mercado_ballenar.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_mercado_ballenar-tarde.png",
-    "noche": "images/bg/bg_mercado_ballenar-noche-v1.png",
+    "dia": "images/bg/bg_mercado_ballenar.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_mercado_ballenar-tarde.webp",
+    "noche": "images/bg/bg_mercado_ballenar-noche-v1.webp",
     "source_sha256": "ab13f70ea2768b280180eb825d2ad70ea0dc189dc741ad21ec4439d42c7e5836"
   },
   "bg_mina_entrada": {
-    "dia": "images/bg/bg_mina_entrada-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_mina_entrada-tarde.png",
-    "noche": "images/bg/bg_mina_entrada-noche-v1.png",
+    "dia": "images/bg/bg_mina_entrada-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_mina_entrada-tarde.webp",
+    "noche": "images/bg/bg_mina_entrada-noche-v1.webp",
     "source_sha256": "0270d85e426f9ba08ab87888cf83bd176a8d095205baf5921bfdd2c7811d828c"
   },
   "bg_montana_cantera": {
-    "dia": "images/bg/bg_montana_cantera-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_montana_cantera-tarde.png",
-    "noche": "images/bg/bg_montana_cantera-noche-v1.png",
+    "dia": "images/bg/bg_montana_cantera-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_montana_cantera-tarde.webp",
+    "noche": "images/bg/bg_montana_cantera-noche-v1.webp",
     "source_sha256": "8460756a75aedb9a8ffd476608b0f5bb7a87df4aacc1cb0c3ad8b72ccb571876"
   },
   "bg_muelle_ballenar": {
-    "dia": "images/bg/bg_muelle_ballenar-acuarela-dia-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_muelle_ballenar-tarde.png",
-    "noche": "images/bg/bg_muelle_ballenar-acuarela-noche-v1.png",
+    "dia": "images/bg/bg_muelle_ballenar-acuarela-dia-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_muelle_ballenar-tarde.webp",
+    "noche": "images/bg/bg_muelle_ballenar-acuarela-noche-v1.webp",
     "source_sha256": "f2789bfa4eaa31543ed0040ab0e73031e08c36c48eed9ac886b866941f20c217"
   },
   "bg_muralla_ciudadela": {
-    "dia": "images/bg/bg_muralla_ciudadela-acuarela-dia-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_muralla_ciudadela-tarde.png",
-    "noche": "images/bg/bg_muralla_ciudadela-acuarela-noche-v1.png",
+    "dia": "images/bg/bg_muralla_ciudadela-acuarela-dia-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_muralla_ciudadela-tarde.webp",
+    "noche": "images/bg/bg_muralla_ciudadela-acuarela-noche-v1.webp",
     "source_sha256": "1d7097fed5e04d512f3c7b573fb44b8da065b59eae9e1ac05124ba6b77265360"
   },
   "bg_norte_bosque_rocas": {
-    "dia": "images/bg/bg_norte_bosque_rocas-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_norte_bosque_rocas-tarde.png",
-    "noche": "images/bg/bg_norte_bosque_rocas-noche-v1.png",
+    "dia": "images/bg/bg_norte_bosque_rocas-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_norte_bosque_rocas-tarde.webp",
+    "noche": "images/bg/bg_norte_bosque_rocas-noche-v1.webp",
     "source_sha256": "82181be6d864c870700fe11ee52fa4bd753de1ee0fcfef8620c09319e0ba7d6b"
   },
   "bg_norte_campamento": {
-    "dia": "images/bg/bg_norte_campamento-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_norte_campamento-tarde.png",
-    "noche": "images/bg/bg_norte_campamento-noche-v1.png",
+    "dia": "images/bg/bg_norte_campamento-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_norte_campamento-tarde.webp",
+    "noche": "images/bg/bg_norte_campamento-noche-v1.webp",
     "source_sha256": "3e86d04d2f62973559d95f18e4edff1576b19e99b1ac0bb10c79a5fe257b6653"
   },
   "bg_norte_cresta": {
-    "dia": "images/bg/bg_norte_cresta-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_norte_cresta-tarde.png",
-    "noche": "images/bg/bg_norte_cresta-noche-v1.png",
+    "dia": "images/bg/bg_norte_cresta-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_norte_cresta-tarde.webp",
+    "noche": "images/bg/bg_norte_cresta-noche-v1.webp",
     "source_sha256": "0d85cd6dc428542226055999d5c89a01e84844ae9a1fcd2596a1e46b9ba8997a"
   },
   "bg_norte_desfiladero": {
-    "dia": "images/bg/bg_norte_desfiladero-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_norte_desfiladero-tarde.png",
-    "noche": "images/bg/bg_norte_desfiladero-noche-v1.png",
+    "dia": "images/bg/bg_norte_desfiladero-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_norte_desfiladero-tarde.webp",
+    "noche": "images/bg/bg_norte_desfiladero-noche-v1.webp",
     "source_sha256": "c427815988b4c29b0871348f156f001854841f91a0bfba72898cb24c5afec647"
   },
   "bg_norte_ladera_alta": {
-    "dia": "images/bg/bg_norte_ladera_alta-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_norte_ladera_alta-tarde.png",
-    "noche": "images/bg/bg_norte_ladera_alta-noche-v1.png",
+    "dia": "images/bg/bg_norte_ladera_alta-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_norte_ladera_alta-tarde.webp",
+    "noche": "images/bg/bg_norte_ladera_alta-noche-v1.webp",
     "source_sha256": "4ea5a0f684d8ed0c0b3c2a9b572117828d3e252a6fe56221b9333caaae877ef2"
   },
   "bg_norte_senderos": {
-    "dia": "images/bg/bg_norte_senderos-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_norte_senderos-tarde.png",
-    "noche": "images/bg/bg_norte_senderos-noche-v1.png",
+    "dia": "images/bg/bg_norte_senderos-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_norte_senderos-tarde.webp",
+    "noche": "images/bg/bg_norte_senderos-noche-v1.webp",
     "source_sha256": "6b628e68301c2367b736e2e6ca0e882b831b4b4e480826934b734b1745e73923"
   },
   "bg_playa_ballenar": {
-    "dia": "images/bg/bg_playa_ballenar.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_playa_ballenar-tarde.png",
-    "noche": "images/bg/bg_playa_ballenar-noche-v1.png",
+    "dia": "images/bg/bg_playa_ballenar.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_playa_ballenar-tarde.webp",
+    "noche": "images/bg/bg_playa_ballenar-noche-v1.webp",
     "source_sha256": "e70da345dbcec36633bb1e2a438389af80b87388650a3c2c4c7b080c1ab38596"
   },
   "bg_plaza_aldenbrock": {
-    "dia": "images/bg/bg_plaza_aldenbrock.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_plaza_aldenbrock-tarde.png",
-    "noche": "images/bg/bg_plaza_aldenbrock-noche-v1.png",
+    "dia": "images/bg/bg_plaza_aldenbrock.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_plaza_aldenbrock-tarde.webp",
+    "noche": "images/bg/bg_plaza_aldenbrock-noche-v1.webp",
     "source_sha256": "78128c8c741e53cc3a741f92cc6a153413559e518c064649371341c7cfcc4fd7"
   },
   "bg_puente_troll": {
-    "dia": "images/bg/bg_puente_troll.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_puente_troll-tarde.png",
-    "noche": "images/bg/bg_puente_troll-noche-v1.png",
+    "dia": "images/bg/bg_puente_troll.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_puente_troll-tarde.webp",
+    "noche": "images/bg/bg_puente_troll-noche-v1.webp",
     "source_sha256": "b37ba36414f2f5962dd5202ec1b118a9ca2dd40dd1633c985474b523a3f7f1d5"
   },
   "bg_puerta_norte": {
-    "dia": "images/bg/bg_puerta_norte-acuarela-dia-v1.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_puerta_norte-tarde.png",
-    "noche": "images/bg/bg_puerta_norte-acuarela-noche-v1.png",
+    "dia": "images/bg/bg_puerta_norte-acuarela-dia-v1.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_puerta_norte-tarde.webp",
+    "noche": "images/bg/bg_puerta_norte-acuarela-noche-v1.webp",
     "source_sha256": "3c51f05840c48b7a105d44dea44e140afdc647f67f27d1797f54c02603afad06"
   },
   "bg_puerto_ballenar": {
-    "dia": "images/bg/bg_puerto_ballenar.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_puerto_ballenar-tarde.png",
-    "noche": "images/bg/bg_puerto_ballenar-noche-v1.png",
+    "dia": "images/bg/bg_puerto_ballenar.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_puerto_ballenar-tarde.webp",
+    "noche": "images/bg/bg_puerto_ballenar-noche-v1.webp",
     "source_sha256": "f780b139f4850d8c2fb1fc0f35c389d987120161b6fe8273130cac4e604a1a0c"
   },
   "bg_quazelia": {
-    "dia": "images/bg/bg_quazelia.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_quazelia-tarde.png",
-    "noche": "images/bg/horarios_preprocesados/bg_quazelia-noche.png",
+    "dia": "images/bg/bg_quazelia.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_quazelia-tarde.webp",
+    "noche": "images/bg/horarios_preprocesados/bg_quazelia-noche.webp",
     "source_sha256": "7deb7afd2b2dfbc6ed7e9146f90f55a1ddc0c4f41a3d126a370247608835fcc4"
   },
   "bg_quazelia_bunker_entrada": {
-    "dia": "images/bg/bg_quazelia_bunker_entrada.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_quazelia_bunker_entrada-tarde.png",
-    "noche": "images/bg/horarios_preprocesados/bg_quazelia_bunker_entrada-noche.png",
+    "dia": "images/bg/bg_quazelia_bunker_entrada.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_quazelia_bunker_entrada-tarde.webp",
+    "noche": "images/bg/horarios_preprocesados/bg_quazelia_bunker_entrada-noche.webp",
     "source_sha256": "ba5bb69e968dc64de10d76d6040e6fe7808f297049b3425aa2f386cee57b1778"
   },
   "bg_slevferia": {
-    "dia": "images/bg/bg_slevferia.png",
-    "tarde": "images/bg/horarios_preprocesados/bg_slevferia-tarde.png",
-    "noche": "images/bg/bg_slevferia-noche-v1.png",
+    "dia": "images/bg/bg_slevferia.webp",
+    "tarde": "images/bg/horarios_preprocesados/bg_slevferia-tarde.webp",
+    "noche": "images/bg/bg_slevferia-noche-v1.webp",
     "source_sha256": "8790e2cd1d0490ab1dd1aa8ef57b6d54f30617a44a39cdbcd53fb551b59e8589"
   }
 }

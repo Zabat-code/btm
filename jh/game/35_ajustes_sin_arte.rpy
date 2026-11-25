@@ -40,7 +40,7 @@ init 60 python:
         return "bebida", "Recuperaste %d HP y gastaste %d PM. Salud %d/%d · PM %d/%d." % (datos["hp"]-antes, costo, datos["hp"], hm, datos["mp"], mm)
 
     def probabilidad_encuentro_nodo(nodo):
-        return .85 if nodo == "bosque_gris" else prob_encuentro(.38)
+        return prob_encuentro(.65)
 
     def contratar_wren():
         if store.oro < 50 or store.flags.get("wren_combates_restantes", 0) or store.flags.get("wren_reclutada") or store.caidos.get("wren",0):
@@ -87,8 +87,94 @@ init 60 python:
         store.party_reserva[:] = list(dict.fromkeys(store.reserva_antes_wren + [p for p in store.party_reserva if p != "wren"]))
         return "reclutar" if store.flags["wren_contrataciones"] >= 3 else "retirada"
 
+    def personaje_muerte_definitiva(pid):
+        if not pid:
+            return False
+        if pid == "prota":
+            return False
+        return bool(
+            store.flags.get(pid + "_muerto")
+            or store.flags.get(pid + "_muerta")
+            or store.flags.get(pid + "_muerte_definitiva")
+            or pid in getattr(store, "personajes_muertos", [])
+        )
+
+    def marcar_muerte_definitiva(pid, causa="ko_expirado"):
+        if not pid or pid == "prota" or personaje_muerte_definitiva(pid):
+            return False
+        store.flags[pid + "_muerte_definitiva"] = True
+        store.flags[pid + "_muerto"] = True
+        muertos = list(getattr(store, "personajes_muertos", []))
+        if pid not in muertos:
+            muertos.append(pid)
+            store.personajes_muertos = muertos
+        store.caidos.pop(pid, None)
+        if hasattr(store, "caidos_tiempo"):
+            store.caidos_tiempo.pop(pid, None)
+        if hasattr(store, "recursos_party") and pid in store.recursos_party:
+            store.recursos_party[pid]["hp"] = 0
+        if hasattr(store, "estados_party"):
+            store.estados_party[pid] = {}
+        for grupo in (getattr(store, "party_activa", []), getattr(store, "party_reserva", [])):
+            while pid in grupo:
+                grupo.remove(pid)
+        store.flags[pid + "_muerte_definitiva_causa"] = causa
+        return True
+
+    def companero_reclutado_estado(pid):
+        if pid == "prota":
+            return True
+        return bool(
+            store.flags.get(pid + "_reclutado")
+            or store.flags.get(pid + "_reclutada")
+            or pid in getattr(store, "party_activa", [])
+            or pid in getattr(store, "party_reserva", [])
+        )
+
+    def companero_disponible_historia(pid):
+        if personaje_muerte_definitiva(pid):
+            return False
+        if pid != "prota" and not companero_reclutado_estado(pid):
+            return False
+        return True
+
+    def sincronizar_disponibilidad_grupo():
+        for grupo in (getattr(store, "party_activa", []), getattr(store, "party_reserva", [])):
+            grupo[:] = [p for p in grupo if companero_disponible_historia(p)]
+            # protagonista siempre presente en activa si corresponde
+        if hasattr(store, "party_activa") and "prota" not in store.party_activa:
+            store.party_activa.insert(0, "prota")
+
     def companeros_reclutados():
-        return set(store.party_activa + store.party_reserva) - {"prota"} - ({"wren"} if store.flags.get("wren_combates_restantes", 0) else set())
+        vivos = set(store.party_activa + store.party_reserva) - {"prota"} - ({"wren"} if store.flags.get("wren_combates_restantes", 0) else set())
+        return {p for p in vivos if companero_disponible_historia(p)}
+
+    def dificultad_caidos_permanentes():
+        return getattr(store, "dificultad", "normal") == "dificil"
+
+    def comprobar_muertes_definitivas_dificil():
+        if not dificultad_caidos_permanentes():
+            return False
+        tiempos = getattr(store, "caidos_tiempo", {}) or {}
+        dia = getattr(store, "dia", getattr(store, "dia_ciudadela", 1)) or 1
+        bloque = getattr(store, "bloque", "mañana") or "mañana"
+        ahora = _tanda_valor(dia, bloque) if "_tanda_valor" in globals() else (int(dia) * 10)
+        cambiado = False
+        for pid, info in list(tiempos.items()):
+            if pid == "prota" or personaje_muerte_definitiva(pid):
+                continue
+            if not (store.caidos.get(pid, 0) or asegurar_recursos(pid)[0].get("hp", 1) <= 0):
+                tiempos.pop(pid, None)
+                continue
+            inicio_dia = int(info.get("dia", dia) or dia)
+            inicio_bloque = info.get("bloque", bloque) or bloque
+            limite = (_tanda_valor(inicio_dia, inicio_bloque) if "_tanda_valor" in globals() else (inicio_dia * 10)) + 10
+            if ahora >= limite:
+                marcar_muerte_definitiva(pid)
+                cambiado = True
+        if cambiado:
+            sincronizar_disponibilidad_grupo()
+        return cambiado
 
     def victorias_gorrak():
         return store.flags.get("gorrak_victorias", 1 if store.flags.get("gorrak_derrotado") else 0)
@@ -133,13 +219,13 @@ screen tinte_mundo():
 label despertar_por_alcohol:
     $ current_node = "barrio_refugiados"
     $ restaurar_grupo()
-    $ avanzar_hasta_manana()
+    $ dormir_una_tanda()
     $ dia_ciudadela += 1
     $ flags["tragos_cantidad"] = 0
     scene bg_barrio_refugiados
     show mira neutral at sprite_dialogo
     mira "La gente del bar te trajo anoche. Marta dijo que antes de otra ronda necesitabas una cama."
-    p "¿Ya es mañana?"
+    p "¿Ya pasó una tanda?"
     mira "Sí. Agua, comida y nada de competir con una botella."
     hide mira
     call evento_dia_ciudadela
@@ -294,3 +380,12 @@ init 95 python:
             store.bolsa_ingredientes_wren["planta_alraune"] -= 1
         else:
             store.inventario["planta_alraune"] -= 1
+
+init 996 python:
+    config.interact_callbacks.append(sincronizar_disponibilidad_grupo)
+    config.after_load_callbacks.append(sincronizar_disponibilidad_grupo)
+    config.after_default_callbacks.append(sincronizar_disponibilidad_grupo)
+    def _mantener_muertes_dificil():
+        if "comprobar_muertes_definitivas_dificil" in globals():
+            comprobar_muertes_definitivas_dificil()
+    config.interact_callbacks.append(_mantener_muertes_dificil)

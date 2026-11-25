@@ -232,21 +232,25 @@ init 280 python:
 
     def actualizar_rutas_diario_norte():
         # Modificar únicamente objetivos aún activos, sin premios ni estados nuevos.
-        if not store.flags.get("llegada_ciudadela"):
+        # Este callback también se ejecuta en el menú, antes de que los `default`
+        # inicialicen estas variables; no asumir que ya existen en el store.
+        flags = getattr(store, "flags", None)
+        diario = getattr(store, "diario_misiones_secundarias", None)
+        if not flags or not diario or not flags.get("llegada_ciudadela"):
             return
         objetivos = {"flores_rebeca":"Desde la plaza sube por la muralla y la puerta de las montañas. En el cruce de la ladera gira al este al mirador; lleva las flores a Rebeca en el muelle.",
                      "buscar_dorian":"Desde la puerta principal baja al camino exterior. Avanza al oeste por el sendero hasta Adela y continúa al oeste a la cueva.",
                      "gremio_ciclope":ENCARGOS_GREMIO["ciclope"]["objetivo"]}
-        if store.fugitivo_estado == "en_ruta":
+        if getattr(store, "fugitivo_estado", None) == "en_ruta":
             objetivos["escolta_bastian"] = "Desde la muralla sube por la puerta de las montañas y la ladera hasta el paso; gira al este y luego al norte al campamento. Acampa y espera la caravana; también puedes denunciarlo a la guardia del Coliseo."
-        if not store.flags.get("ysolda_libros_en_mochila") and not store.flags.get("ysolda_libros_recuperados"):
+        if not flags.get("ysolda_libros_en_mochila") and not flags.get("ysolda_libros_recuperados"):
             objetivos["ysolda_libros"] = "Desde el camino exterior entra al sur en la cueva del refugio. Recupera los libros y entrégalos a Ysolda."
         for mid, objetivo in objetivos.items():
-            if mid == "flores_rebeca" and store.flags.get("viuda_flores_recogidas"):
+            if mid == "flores_rebeca" and flags.get("viuda_flores_recogidas"):
                 continue
-            if mid == "buscar_dorian" and store.flags.get("dorian_recuperado"):
+            if mid == "buscar_dorian" and flags.get("dorian_recuperado"):
                 continue
-            m = store.diario_misiones_secundarias.get(mid, {})
+            m = diario.get(mid, {})
             if m.get("estado") == "activa" and (mid != "gremio_ciclope" or estado_encargo_gremio("ciclope") == "aceptado"):
                 # Callback idempotente, sin notificaciones ni reiniciar interacción.
                 if m.get("objetivo") != objetivo:

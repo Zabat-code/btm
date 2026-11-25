@@ -98,7 +98,7 @@ label revisar_eventos_aldenbrock:
     return
 
 label dormir_aldenbrock:
-    $ avanzar_hasta_manana()
+    $ dormir_una_tanda()
     $ dia_aldenbrock += 1
     return
 

@@ -61,14 +61,14 @@ init 1270 python:
             if not (a['command'][0]=='encargo_gremio' and a['command'][1] in OBJETIVOS_ENCARGO_UNICOS)]
 
     def tandas_hasta_manana():
-        return len(('mañana','tarde','noche'))-('mañana','tarde','noche').index(store.bloque)
+        # Compatibilidad: todo descanso cuesta una sola tanda.
+        return 1
 
     def texto_dormir_actual():
-        n=tandas_hasta_manana()
-        return ayuda_idioma('Dormir hasta mañana · %d tanda%s','Sleep until tomorrow · %d time block%s') % (n,'' if n==1 else 's')
+        return ayuda_idioma('Dormir · 1 tanda','Sleep · 1 time block')
 
-    MANUAL_SECCIONES.append(('Descanso hasta la mañana',
-        'Dormir mantiene la regla de despertar a la mañana siguiente, no en la siguiente tanda: desde la mañana pasan tres tandas, desde la tarde dos y desde la noche una. Esperar avanza una tanda. Cada diez peleas terminadas cuentan una tanda y los pasos nuevos de arco conservan su coste; caminar, comprar y revisar la mochila no consumen tandas. El precio de la cama depende del alojamiento. Las charlas nocturnas son ocasionales: un 35% cuando hay una escena elegible, con al menos dos días entre ellas. Dependen de los personajes disponibles y sus historias; no se garantiza una charla cada vez que duermes.'))
+    MANUAL_SECCIONES.append(('Descanso · una tanda',
+        'Dormir siempre consume una tanda, sea cual sea la franja en la que empieces: de mañana a tarde, de tarde a noche y de noche a mañana (ese es el único caso en el que cambia el día). Esperar también avanza una tanda. Cada diez peleas terminadas cuentan una tanda y los pasos nuevos de arco conservan su coste; caminar, comprar y revisar la mochila no consumen tandas. El precio de la cama depende del alojamiento. Las charlas nocturnas son ocasionales: un 35% cuando hay una escena elegible, con al menos dos días entre ellas. Dependen de los personajes disponibles y sus historias; no se garantiza una charla cada vez que duermes.'))
 
 screen objetivos_encargo(nodo, interactivo=True, solo=None):
     $ _objetivos=objetivos_encargo_unicos(nodo)

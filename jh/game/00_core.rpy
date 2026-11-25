@@ -95,6 +95,9 @@ style mochila_text is text:
 style mochila_button is button:
     background Solid('#ffffff40')
     hover_background Solid('#ffffffb0')
+    selected_background Solid('#ffffffa0')
+    selected_hover_background Solid('#ffffffd0')
+    insensitive_background Solid('#ffffff20')
     padding (10,7)
 style mochila_button_text is button_text:
     color '#342c23'
@@ -195,6 +198,8 @@ default arc_stage = {
 
 # Caídos (sistema de muerte)
 default caidos = {}
+default caidos_tiempo = {}
+default caidos_definitivos = []
 
 # Diario
 default DIARIO_EVENTOS = []
@@ -339,18 +344,6 @@ default flags = {
 # ════════════════════════════════════════════════════════════════
 
 label start:
-    if renpy.os.environ.get("BTM_QA") == "revision06":
-        jump qa_playtest_start
-    if renpy.os.environ.get("BTM_QA") == "asalto":
-        jump qa_asalto_ciudadela
-    if renpy.os.environ.get("BTM_QA") == "pendientes":
-        jump qa_pendientes_sin_arte
-    if renpy.os.environ.get("BTM_QA") == "wren_gorrak":
-        jump qa_wren_gorrak
-    if renpy.os.environ.get("BTM_QA") == "revision":
-        jump qa_revision_octubre
-    if renpy.os.environ.get("BTM_QA") == "1":
-        jump qa_regresion_aldea
     call screen elegir_idioma
     call screen elegir_dificultad
     call screen elegir_nombre

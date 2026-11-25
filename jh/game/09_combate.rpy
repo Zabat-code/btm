@@ -47,6 +47,8 @@ init python:
             self.evasion_bonus = 0.0
             self.afinidades_elementales = {}
             self.defendiendo = False
+            self.huyendo = False
+            self.intento_huir_turno = False
             self.vivo = True
             self.dano_flotante = 0
             self.ctb = 0
@@ -70,6 +72,10 @@ init python:
                     nombre = self.pid
                     if nombre not in store.caidos:
                         store.caidos[nombre] = 1
+                    _tiempos = getattr(store, "caidos_tiempo", None)
+                    if _tiempos is not None and nombre not in _tiempos:
+                        _tiempos[nombre] = {"dia": getattr(store, "dia", getattr(store, "dia_ciudadela", 1)),
+                                            "bloque": getattr(store, "bloque", "mañana")}
             if self.es_enemigo and not self.vivo:
                 registrar_baja_personaje(atacante, self)
                 registrar_baja_prueba_bram(atacante, self)
@@ -131,6 +137,10 @@ init python:
             self.exp_ganada = 0
             self.bg_combate = "bg_combate_bosque"
             self.auto = False
+            self.intentos_huir = set()
+            self._intro_anim = False
+            self._escape_anim = False
+            self._victoria_anim = False
 
     def ctb_delay(actor, accion="atacar"):
         # AGI importa, pero con rendimientos controlados para evitar romper el juego.
@@ -194,6 +204,7 @@ init python:
         for c in b.heroes + b.enemies:
             c.ctb = ctb_inicial(c)
 
+        b._intro_anim = True
         store.combate_actual = b
         return b
 
@@ -337,7 +348,14 @@ screen battle_hud():
             if (h.vivo or reaccion_activa(h)) and h.img and h not in combo_actores_activos and not (ritual_actor_activo is h and (ritual_pose_disponible(h) or ritual_punos_activo)):
                 # A stable layout boundary prevents Transform state from the previous
                 # pose (fit dimensions) being merged with the next pose's crop zoom.
-                add Fixed(imagen_combate(sprite_pose_combate(h), 205, 395), fit_first=True) at transform_reaccion(h) xpos posicion_heroe_combate(i, b) ypos 540 xanchor 0.5 yanchor 1.0 id ("combate-heroe-%d" % i)
+                $ _hzoom = -1.0 if getattr(h, "huyendo", False) else 1.0
+                $ _hbase = posicion_heroe_combate(i, b)
+                $ _hx = _hbase
+                if getattr(b, "_escape_anim", False) and getattr(h, "huyendo", False):
+                    $ _hx = _hbase + 620
+                elif getattr(b, "_victoria_anim", False):
+                    $ _hx = _hbase - 320
+                add Fixed(imagen_combate(sprite_pose_combate(h), 205, 395), fit_first=True) at transform_reaccion(h) xpos _hx ypos 540 xanchor 0.5 yanchor 1.0 xzoom _hzoom id ("combate-heroe-%d" % i)
 
         add marco_combate_don(580, 126) xpos 16 ypos 540
 
@@ -577,6 +595,34 @@ label iniciar_batalla(lista_enemigos, bg="bg_combate_bosque", nonlethal=False, d
                 $ actor = None
 
         if actor is not None and actor in b.heroes:
+            # Resolución de huida en el turno acelerado del personaje
+            if getattr(actor, "intento_huir_turno", False):
+                $ actor.intento_huir_turno = False
+                $ actor.huyendo = False
+                if any(e.es_jefe and e.vivo for e in b.enemies):
+                    $ b.mensaje = "No puedes huir de una batalla contra un jefe."
+                    $ renpy.pause(0.35, hard=True)
+                else:
+                    $ b.intentos_huir.add(getattr(actor, "pid", actor.nombre))
+                    $ _prob_huir = min(60, 20 * len(b.intentos_huir))
+                    if random.randint(1, 100) <= _prob_huir:
+                        $ b.mensaje = "Escapaste"
+                        $ renpy.pause(0.2, hard=True)
+                        # Animación: vivos se retiran a la derecha y salen
+                        $ b._escape_anim = True
+                        python:
+                            for _hh in b.heroes:
+                                if _hh.vivo:
+                                    _hh.huyendo = True
+                        $ renpy.pause(0.35, hard=True)
+                        $ b.fase = "ended"
+                        $ b.ganada = False
+                        $ b.perdida = False
+                        jump battle_end
+                    else:
+                        $ b.mensaje = "Intento de huida fallido (%d%%)." % _prob_huir
+                        $ renpy.pause(0.35, hard=True)
+
             label elegir_accion_combate:
             $ accion = comando_auto(actor) if getattr(b, "auto", False) else renpy.call_screen("teatro_menu_batalla" if getattr(b, "teatro_audicion", False) else "battle_menu", actor=actor)
 
@@ -595,7 +641,9 @@ label iniciar_batalla(lista_enemigos, bg="bg_combate_bosque", nonlethal=False, d
                     $ audio_weapon_attack(actor.arma)
                     $ d = calcular_dano(actor, b.target)
                     $ actor._golpe_directo = True
+                    $ actor._ataque_normal_drenaje = True
                     $ d = b.target.recibir_dano(d, actor)
+                    $ actor._ataque_normal_drenaje = False
                     $ actor._golpe_directo = False
                     if d > 0:
                         $ b.target.estados.pop("sueno", None)
@@ -616,11 +664,14 @@ label iniciar_batalla(lista_enemigos, bg="bg_combate_bosque", nonlethal=False, d
                 $ consumir_turno(actor, "defender")
 
             elif accion == "huir":
-                $ b.mensaje = "Escapaste"
-                $ b.fase = "ended"
-                $ b.ganada = False
-                $ b.perdida = False
-                jump battle_end
+                $ recordar_comando(actor, "huir")
+                $ actor.huyendo = True
+                $ actor.intento_huir_turno = True
+                if any(e.es_jefe and e.vivo for e in b.enemies):
+                    $ b.mensaje = "%s intenta huir, pero no hay escapatoria ante un jefe." % actor.nombre
+                else:
+                    $ b.mensaje = "%s se prepara para huir." % actor.nombre
+                $ consumir_turno(actor, "huir")
 
             elif accion == "objeto":
                 $ _item = getattr(actor, "ultimo_comando", {}).get("detalle") if getattr(b, "auto", False) else renpy.call_screen("battle_item_menu", actor=actor)
@@ -729,9 +780,12 @@ label battle_end:
     $ ritual_actor_activo = None
     $ ritual_bg_activo = None
     hide screen impacto_combate
-    $ ultima_batalla_huida = not b.ganada and not b.perdida
-    hide screen notify
+    if store.combate_actual and store.combate_actual.ganada and not getattr(store.combate_actual, "perdida", False):
+        $ store.combate_actual._victoria_anim = True
+        $ renpy.pause(0.22, hard=True)
     $ b = store.combate_actual
+    $ ultima_batalla_huida = b is not None and not b.ganada and not b.perdida
+    hide screen notify
     hide screen battle_hud
 
     $ tiempo_contar_pelea(b)
@@ -748,6 +802,7 @@ label battle_end:
 
     $ contar_goblins_encargo(b)
     $ confirmar_prueba_bram(b)
+    $ kael_ko_sincronizar() if "kael_ko_sincronizar" in globals() else None
     if b.ganada:
         $ _batalla_narrativa = bool(b.enemies) and all(getattr(_e, "sin_recompensa", False) for _e in b.enemies)
         if not _batalla_narrativa:
@@ -814,7 +869,7 @@ label battle_end:
             python:
                 for _h in b.heroes:
                     _h.vivo = True
-                    _h.hp = max(1, int(_h.hp_max * .25))
+                    _h.hp = 1
                     store.caidos.pop(_h.pid, None)
                     guardar_recursos_combate(_h)
             $ _wren_evento = cerrar_combate_wren(b)

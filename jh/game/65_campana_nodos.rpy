@@ -190,15 +190,14 @@ label campana_descansar:
         "No tienes una moneda. La plaza y los caminos seguros siguen abiertos; en el templo puedes pedir atención de urgencia."
         return
     menu:
-        "Descansar hasta la mañana siguiente":
+        "Descansar una tanda":
             if current_node != "barco_camarotes":
                 $ oro -= 1
-            $ bloque = "noche"
             call convivencia_momento(convivencia_contexto_noche(current_node), nocturno=True)
             $ restaurar_grupo()
-            $ avanzar_hasta_manana()
+            $ dormir_una_tanda()
             $ renpy.save("auto-1")
-            "Descansaste hasta la mañana. Partida guardada."
+            "Descansaste una tanda. Partida guardada."
         "Volver":
             pass
     return

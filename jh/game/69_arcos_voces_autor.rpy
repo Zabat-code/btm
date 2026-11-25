@@ -141,15 +141,30 @@ label arcos_mira_compania:
     return
 
 label arcos_ysolda_acogida:
+    if flags.get("ysolda_acogida_hablada"):
+        ysolda "¿La casa de acogida? Sigo pensando en ella. Una mesa larga, sopa caliente y nombres que nadie olvide."
+        if dia % 2 == 0:
+            ysolda "Hoy me acuerdo más de la dueña del orfanato. Tenía paciencia incluso cuando yo no la merecía."
+        else:
+            ysolda "Hoy imagino el ruido de los niños corriendo por el pasillo. No me asusta; me hace sonreír."
+        return
     ysolda "Cuando llegué al orfanato había perdido todo lo que sabía llamar hogar. La dueña me guardó un lugar en la mesa."
     ysolda "No esperaba que yo supiera agradecerlo. Me cuidó igual cuando fui insoportable. Hubo días bastante largos."
     ysolda "Quiero darles eso a otros. Una casa de acogida, alguien que recuerde cómo les gusta la sopa."
     p "¿Y una familia?"
     ysolda "Grande. Con niños, ruido y gente que se quede porque quiere. Me gusta imaginar esa mesa."
     $ flags["ysolda_acogida_hablada"] = True
+    $ flags["ysolda_acogida_dia"] = getattr(store, "dia_ciudadela", dia)
     return
 
 label arcos_ysolda_suenos:
+    if flags.get("ysolda_canto_hablado"):
+        ysolda "¿El teatro? Sigue siendo mi sueño. Una noche, mi nombre, el telón levantándose."
+        if dia % 2 == 0:
+            ysolda "A veces practico en voz baja para no despertar a nadie. Todavía me da vergüenza que me escuchen."
+        else:
+            ysolda "Hoy me imagino los aplausos. Suena vanidoso, pero quiero ganármelos."
+        return
     ysolda "Quiero abrir esa casa. Pero también hay una cosa que me cuesta decir sin sentirme vanidosa."
     ysolda "Canto cuando tengo tiempo. He practicado mucho más de lo que parece."
     p "Podrías cantar en el teatro."
@@ -157,15 +172,24 @@ label arcos_ysolda_suenos:
     ysolda "Todavía me da vergüenza que me escuchen ensayar. Es bastante absurdo, considerando que quiero llenar una sala."
     ysolda "Y quiero que aplaudan. Ahí está; ya lo dije."
     $ flags["ysolda_canto_hablado"] = True
+    $ flags["ysolda_suenos_dia"] = getattr(store, "dia_ciudadela", dia)
     return
 
 label arcos_ysolda_apuestas:
+    if flags.get("ysolda_apuestas_recuerdo"):
+        ysolda "¿Las apuestas? Me recuerdan a aquel amigo del orfanato. Nos hacía reír con cualquier cosa."
+        if dia % 2 == 0:
+            ysolda "Sigo diciendo que juego por compañía, pero perder todavía me fastidia bastante."
+        else:
+            ysolda "A veces lanzo una moneda solo para ver si la suerte quiere hablar conmigo."
+        return
     ysolda "Un amigo del orfanato apostaba por cualquier cosa. Quién llegaba primero al patio, a quién le tocaba lavar los platos..."
     ysolda "Nos hacía reír incluso en los días en que nadie tenía ganas. Lo adoptaron y nunca volvimos a vernos."
     ysolda "Cuando una moneda gira me acuerdo de él. Y también me gusta ganar, aunque a veces diga que solo juego para hacer compañía."
     p "¿No te da vergüenza?"
     ysolda "Recordarlo, ninguna. Entretener la mente también hace falta. Lo que me cuesta admitir es cuánto me fastidia perder."
     $ flags["ysolda_apuestas_recuerdo"] = True
+    $ flags["ysolda_apuestas_dia"] = getattr(store, "dia_ciudadela", dia)
     return
 
 label arcos_casa_apuestas:

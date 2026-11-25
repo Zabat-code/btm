@@ -39,12 +39,23 @@ label dialogo_ysolda_ciudadela:
         "¿Perdiste algo durante la huida?" if not flags.get("ysolda_libros_recuperados", False):
             call ysolda_mision_libros_cueva
             return
-        "¿Por qué te gusta ayudar a los niños?":
+        "¿Por qué te gusta ayudar a los niños?" if not flags.get("ysolda_acogida_hablada", False):
             call arcos_ysolda_acogida
-        "¿Qué sueñas para ti?":
+        "¿Qué sueñas para ti?" if flags.get("ysolda_acogida_hablada", False) and not flags.get("ysolda_canto_hablado", False) and dia_ciudadela != flags.get("ysolda_acogida_dia", -1):
             call arcos_ysolda_suenos
-        "¿De dónde viene tu afición a apostar?":
+        "¿De dónde viene tu afición a apostar?" if flags.get("ysolda_canto_hablado", False) and not flags.get("ysolda_apuestas_recuerdo", False) and dia_ciudadela != flags.get("ysolda_suenos_dia", -1):
             call arcos_ysolda_apuestas
+        "Charlar un rato con Ysolda" if flags.get("ysolda_acogida_hablada", False) and flags.get("ysolda_ultimo_charla_dia_c", -1) != dia_ciudadela and (not flags.get("ysolda_canto_hablado", False) or not flags.get("ysolda_apuestas_recuerdo", False) or dia_ciudadela == flags.get("ysolda_acogida_dia", -1) or dia_ciudadela == flags.get("ysolda_suenos_dia", -1)):
+            $ flags["ysolda_ultimo_charla_dia_c"] = dia_ciudadela
+            if not flags.get("ysolda_canto_hablado", False):
+                ysolda "Hoy hay demasiado trabajo. Si vuelves otro día con más calma, te cuento algo que casi nunca digo en voz alta."
+            elif not flags.get("ysolda_apuestas_recuerdo", False):
+                ysolda "Prometo contarte más otro día. Ahora mismo los refugiados me necesitan despierta."
+            elif dia_ciudadela % 2 == 0:
+                ysolda "Gracias por quedarte un momento. Entre tanto ruido, una charla breve ayuda."
+            else:
+                ysolda "Hoy he visto a los niños reír un poco. Con eso me basta para seguir."
+            return
         "¿Jugamos algo?":
             ysolda "Me gustaría, de verdad. Pero estoy demasiado ocupada con los refugiados."
             ysolda "Cuando esto se calme, te gano dos veces para compensar."
@@ -64,13 +75,13 @@ label dialogo_ysolda_ciudadela:
 
 label dormir_refugio_ysolda:
     $ restaurar_grupo()
-    $ avanzar_hasta_manana()
+    $ dormir_una_tanda()
     $ dia_ciudadela += 1
     call evento_dia_ciudadela
     $ renpy.save("auto-1")
     "Ysolda encuentra un catre libre y te entrega una manta doblada."
     ysolda "No es cómodo, pero está seco. Si alguien llega herido durante la noche, quizá tenga que despertarte."
-    "Duermes entre los refugiados. Cuando abres los ojos, ya es de mañana."
+    "Duermes entre los refugiados. Al despertar, ya pasó una tanda."
     return
 
 label evento_sacerdote_clasista:
@@ -124,8 +135,14 @@ label dialogo_sacerdote_ciudadela:
     return
 
 label resucitar_en_templo_ciudadela:
-    if not any(pid in store.caidos for pid in store.caidos if store.caidos[pid] > 0):
-        ysolda "No tienes compañeros caídos."
+    python:
+        _caidos_rev = [pid for pid in list(store.caidos.keys()) if store.caidos.get(pid, 0) and not ("personaje_muerte_definitiva" in globals() and personaje_muerte_definitiva(pid))]
+        _caidos_perm = [pid for pid in list(store.caidos.keys()) if store.caidos.get(pid, 0) and ("personaje_muerte_definitiva" in globals() and personaje_muerte_definitiva(pid))]
+    if not _caidos_rev:
+        if _caidos_perm:
+            ysolda "Hay pérdidas que ni la Luz ni mis manos pueden deshacer."
+        else:
+            ysolda "No tienes compañeros caídos."
         return
     if oro < 60:
         ysolda "Necesitas 60 monedas para la resurrección."
@@ -133,7 +150,11 @@ label resucitar_en_templo_ciudadela:
     $ oro -= 60
     ysolda "El templo oficial cobra más. Yo solo pido lo necesario para comida, vendas y refugio."
     ysolda "Que la Luz los devuelva."
-    $ caidos.clear()
+    python:
+        for _pid in _caidos_rev:
+            store.caidos.pop(_pid, None)
+            if hasattr(store, "caidos_tiempo"):
+                store.caidos_tiempo.pop(_pid, None)
     $ restaurar_grupo()
     return
 
@@ -398,14 +419,54 @@ label dialogo_thrain:
 
 label dialogo_bram_ciudadela:
     if flags.get("bram_trabajo_thrain", False):
-        if bloque == "noche":
+        if flags.get("bram_ciudadela_saludo_dia", -1) != dia_ciudadela:
+            $ flags["bram_ciudadela_saludo_dia"] = dia_ciudadela
+            if bloque == "mañana":
+                bram "Buenos días, [player_name!q]. Ya empecé temprano; Thrain no cree mucho en perder la mañana."
+            elif bloque == "tarde":
+                bram "Buenas. Día pesado, pero sacar trabajo adelante sienta bien."
+            else:
+                bram "Buenas noches. Ya cerré lo del día. Mañana se sigue."
+        elif bloque == "noche":
             bram "Thrain trabaja como si quisiera ganarle una discusión al metal. Me cae bien."
         else:
             bram "No pensé que acabaría trabajando en otra forja tan pronto. Pero las manos ocupadas piensan menos tonterías."
-        if forja_bram_ofertas():
-            call forja_bram_ayuda
+        menu:
+            "¿Cómo va el día?" if flags.get("bram_ciudadela_charla_dia", -1) != dia_ciudadela:
+                $ flags["bram_ciudadela_charla_dia"] = dia_ciudadela
+                if bloque == "mañana":
+                    bram "Va bien. Mejor tener algo que hacer desde temprano."
+                elif bloque == "tarde":
+                    bram "Duro, pero útil. Si al final del día hay comida y techo para los nuestros, compensa."
+                else:
+                    bram "Más tranquilo. Ya era hora de aflojar un poco."
+                $ modificar_afinidad("bram", 1)
+            "¿Qué tal con Thrain?" if not flags.get("bram_charla_thrain", False):
+                $ flags["bram_charla_thrain"] = True
+                bram "Trabaja fuerte y habla claro. No hace falta adivinarle nada, y eso se agradece."
+                bram "No es lo mismo que mi forja, pero se aprende rápido cuando el otro sabe lo que hace."
+                $ modificar_afinidad("bram", 2)
+            "¿Cómo llevas estar lejos de casa?" if flags.get("bram_charla_thrain", False) and not flags.get("bram_charla_ciudadela", False) and dia_ciudadela != flags.get("bram_charla_thrain_dia", -2):
+                $ flags["bram_charla_ciudadela"] = True
+                bram "Se extraña, claro. Pero quedarse de brazos cruzados no ayuda a nadie."
+                bram "Mientras pueda trabajar y traer algo de vuelta, sé para qué estoy aquí."
+                $ modificar_afinidad("bram", 2)
+            "[forja_titulo_ayuda()]" if forja_bram_ofertas():
+                call forja_bram_ayuda
+            "Luego hablamos":
+                return
+        $ if flags.get("bram_charla_thrain", False) and flags.get("bram_charla_thrain_dia", -1) == -1: flags["bram_charla_thrain_dia"] = dia_ciudadela
         return
-    bram "No te preocupes por mí. Hay gente que perdió más que una casa."
+    if flags.get("bram_ciudadela_saludo_dia", -1) != dia_ciudadela:
+        $ flags["bram_ciudadela_saludo_dia"] = dia_ciudadela
+        if bloque == "mañana":
+            bram "Buenos días, hijo. Dormí lo que se pudo. ¿Tú cómo estás?"
+        elif bloque == "tarde":
+            bram "Buenas. Día pesado para todos, pero aquí seguimos."
+        else:
+            bram "Buenas noches. Mejor hablar ahora; mañana habrá que moverse otra vez."
+    else:
+        bram "No te preocupes por mí. Hay gente que perdió más que una casa."
     menu:
         "Thrain vio mi espada y elogió tu trabajo" if flags.get("thrain_reconoce_bram", False):
             p "El herrero de la Ciudadela vio la espada. Dijo que conocía una buena mano cuando la veía."
@@ -420,6 +481,22 @@ label dialogo_bram_ciudadela:
             return
         "¿Cómo estás?":
             bram "Cansado. Pero entero. Por ahora alcanza."
+        "¿Cómo va el día?" if flags.get("bram_ciudadela_charla_dia", -1) != dia_ciudadela:
+            $ flags["bram_ciudadela_charla_dia"] = dia_ciudadela
+            if bloque == "mañana":
+                bram "Lento, pero vamos saliendo adelante. Eso ya es algo."
+            elif bloque == "tarde":
+                bram "Pesado. Hay mucho que arreglar y poca calma, pero no me voy a quedar quieto."
+            else:
+                bram "Mejor ahora que hace unas horas. Al menos pude sentarme un rato."
+            $ modificar_afinidad("bram", 1)
+        "¿En qué piensas cuando todo se complica?" if not flags.get("bram_charla_resiste", False):
+            $ flags["bram_charla_resiste"] = True
+            bram "En hacer lo siguiente que haga falta. Comer, arreglar, cuidar. Una cosa detrás de otra."
+            bram "No sirve de mucho darle vueltas a lo que no puedo cambiar hoy."
+            p "Eso suena duro."
+            bram "Lo es. Pero también es lo que nos mantiene en pie."
+            $ modificar_afinidad("bram", 2)
         "[forja_titulo_ayuda()]" if forja_bram_ofertas():
             call forja_bram_ayuda
         "Luego hablamos":
@@ -555,7 +632,7 @@ label lyanwe_estudiar:
 
 label dialogo_theron:
     if flags.get("theron_desbloqueado", False) and not flags.get("theron_reclutado", False):
-        theron "El trabajo con el diario terminó. Si necesitas un compañero que analice antes de improvisar, podemos hablar."
+        theron "Ya terminé con el diario. Si quieres a alguien que piense las cosas antes de lanzarse, podemos hablar."
         menu:
             "¿Quieres unirte al equipo?":
                 call reclutar_theron
@@ -563,104 +640,118 @@ label dialogo_theron:
                 return
         return
     if flags.get("theron_reclutado", False):
-        theron "[player_name!q]. Si cambiamos el itinerario, prefiero que me lo digas tú."
-        theron "No es devoción al liderazgo. Es eficiencia: seis personas recibiendo seis versiones del plan producen una catástrofe estadísticamente predecible."
+        if flags.get("theron_saludo_dia", -1) != dia_ciudadela:
+            $ flags["theron_saludo_dia"] = dia_ciudadela
+            if bloque == "mañana":
+                theron "Buenos días, [player_name!q]. Dormí lo justo, pero el plan de hoy ya está más claro."
+            elif bloque == "tarde":
+                theron "Buenas, [player_name!q]. Si vas a cambiar algo del recorrido, mejor dime ahora y lo ajustamos."
+            else:
+                theron "Buenas noches. A esta hora prefiero revisar lo hecho y dejar listo lo de mañana."
+        elif bloque == "mañana":
+            theron "Todavía estoy poniendo orden en mis notas. Dime."
+        elif bloque == "tarde":
+            theron "Tengo un rato. Si necesitas algo práctico, adelante."
+        else:
+            theron "Noche tranquila, por fin. ¿Qué necesitas?"
+
         menu:
-            "[[INT 7] ¿Y si tu premisa está mal?" if intelecto >= 7 and not flags.get("theron_discusion_metodo", False):
-                $ flags["theron_discusion_metodo"] = True
-                p "Tu cálculo supone que todos interpretan el plan de forma independiente. Dorian directamente me pregunta qué hacer."
-                "Theron abre la boca. La cierra."
-                theron sorprendido "Eso reduce variables."
-                p "Entonces tu catástrofe estaba inflada."
-                theron neutral "Mi formulación era conservadora."
-                p "Estaba mal."
-                "Theron acomoda sus papeles con demasiada precisión."
-                theron enojado "...parcialmente mal. No abuses del momento."
+            "¿Cómo va el día?" if flags.get("theron_charla_dia", -1) != dia_ciudadela:
+                $ flags["theron_charla_dia"] = dia_ciudadela
+                if bloque == "mañana":
+                    theron "Bien, dentro de lo que cabe. Un té caliente, unas notas claras y ya arranca mejor."
+                elif bloque == "tarde":
+                    theron "Avanzando. No todo sale a la primera, pero al menos sé qué ajustar."
+                else:
+                    theron "Cansado, pero en paz. A veces cerrar el cuaderno a tiempo también cuenta."
+                $ modificar_afinidad("theron", 1)
+            "¿Qué haces para despejarte?" if not flags.get("theron_charla_habitos", False):
+                $ flags["theron_charla_habitos"] = True
+                theron "Caminar un rato, si el sitio es seguro. O reparar cosas pequeñas que tengan arreglo."
+                p "¿Cosas pequeñas?"
+                theron "Bisagras, cierres, herramientas desalineadas. Ayuda pensar en algo que responda cuando lo arreglas bien."
+                "Hace una pausa breve."
+                theron "También me gusta el frío. Donde crecí, el aire despejado te obliga a ir al punto."
                 $ modificar_afinidad("theron", 2)
             "¿Te acostumbraste al grupo?" if not flags.get("theron_grupo_costumbre", False):
                 $ flags["theron_grupo_costumbre"] = True
-                theron "A 'acostumbrarse' se le concede demasiado valor."
-                theron "Sé quién interrumpe, quién improvisa, quién necesita que una instrucción se repita y quién finge no necesitarla."
+                $ flags["theron_grupo_costumbre_dia"] = dia_ciudadela
+                theron "Me llevó un tiempo. Ustedes improvisan más de lo que yo haría, pero también se cuidan."
+                theron "Ya sé a quién avisarle antes, quién necesita un empujón y quién solo necesita que le hablen claro."
                 p "Eso suena bastante a conocernos."
-                theron feliz "Suena a supervivencia logística."
-                "No niega la sonrisa mínima que se le escapa."
-                $ modificar_afinidad("theron", 1)
+                theron feliz "Suena a trabajar juntos sin tropezar tanto. Que ya es bastante."
+                $ modificar_afinidad("theron", 2)
+            "¿Cómo manejas estar equivocado?" if flags.get("theron_grupo_costumbre", False) and not flags.get("theron_equivocado", False) and dia_ciudadela != flags.get("theron_grupo_costumbre_dia", -2):
+                $ flags["theron_equivocado"] = True
+                $ flags["theron_equivocado_dia"] = dia_ciudadela
+                theron "Mal, al principio. Luego intento entender en qué me equivoqué y arreglarlo."
+                theron "A veces el fallo está en los datos, a veces en el método... y a veces en que yo quería tener razón."
+                p "¿Y eso último cómo se corrige?"
+                theron "Con tiempo y con gente que te lo diga sin rodeos. No es cómodo, pero ayuda."
+                $ modificar_afinidad("theron", 3)
+            "[[INT 7] ¿Y si tu premisa está mal?" if intelecto >= 7 and not flags.get("theron_discusion_metodo", False):
+                $ flags["theron_discusion_metodo"] = True
+                p "Tu plan asume que todos entenderán lo mismo. Dorian suele preguntar antes de actuar."
+                "Theron se queda pensando un momento."
+                theron sorprendido "Eso cambia las cosas. Si pregunta, hay menos margen de error."
+                p "Entonces tu cálculo era un poco pesimista."
+                theron neutral "Conservador. Pero sí, puedo ajustarlo."
+                "Anota algo al margen con una sonrisa pequeña."
+                $ modificar_afinidad("theron", 2)
             "Ayudarte a hablar con Lyanwe" if not flags.get("mision_theron_lyanwe", False) and check_descubrimiento("car", 9, "theron_lyanwe"):
-                theron triste "Necesito... ayuda para decirle algo."
+                theron triste "Sí. Me vendría bien ayuda con eso. No es mi terreno más cómodo."
                 $ flags["mision_theron_lyanwe"] = True
                 $ agregar_diario("Theron pidió ayuda para hablar con Lyanwe.")
                 call theron_lyanwe_rechazo
-            "¿Qué te molestó más de la expulsión?" if not flags.get("theron_expulsion_dolor", False):
+            "¿Qué te molestó más de la expulsión?" if flags.get("theron_equivocado", False) and not flags.get("theron_expulsion_dolor", False) and dia_ciudadela != flags.get("theron_equivocado_dia", -2):
                 $ flags["theron_expulsion_dolor"] = True
-                "Theron se detiene. Sus dedos dejan de moverse sobre los papeles."
-                theron "La expulsión fue un procedimiento. Doloroso, pero predecible."
-                theron "Lo que no fue predecible es que nadie cuestionara su versión. Ni una sola persona."
-                p "¿Ni siquiera los que te conocían?"
-                theron "Especialmente los que me conocían. Eso fue... estadísticamente inesperado."
-                "Vuelve a sus papeles. Los alinea con demasiada precisión."
-                theron "Pero eso ya pasó. Y yo sigo aquí. Los dos hechos coexisten."
+                "Theron deja de mover los papeles."
+                theron "Que nadie se detuviera a revisar. No esperaba que todos estuvieran de acuerdo conmigo, pero sí que alguien preguntara."
+                p "Eso pesa."
+                theron "Sí. Mucho. Pero seguir adelante también es una forma de responder."
+                "Vuelve a ordenar sus notas con calma."
                 $ modificar_afinidad("theron", 3)
-            "¿Cómo manejas estar equivocado?" if not flags.get("theron_equivocado", False):
-                $ flags["theron_equivocado"] = True
-                "Theron abre la boca. La cierra. La vuelve a abrir."
-                theron "Esa pregunta asume que tengo un método. No lo tengo."
-                theron "Cuando descubro que estaba mal, primero busco el error en los datos. Después en el método. Después en mis premisas."
-                p "¿Y si el error está en ti?"
-                theron "Entonces... tengo un problema."
-                "Se acomoda las gafas. No las necesita; es un gesto."
-                theron "Pero descubrir que mis premisas eran incorrectas también es progreso. Un tipo de progreso incómodo, pero progreso."
-                p "¿Incómodo?"
-                theron "Es como... caerse del caballo y descubrir que el caballo también se equivocaba."
-                $ modificar_afinidad("theron", 3)
-            "¿Qué significa ser erudito para ti?" if not flags.get("theron_erudito_significado", False):
-                $ flags["theron_erudito_significado"] = True
-                theron "Un erudito es alguien que no acepta 'porque sí' como respuesta."
-                theron "Cada afirmación debe tener una fuente. Cada fuente debe tener un contexto. Cada contexto debe ser verificable."
-                p "¿Y si no encuentras la fuente?"
-                theron "Entonces tienes una hipótesis. Y una hipótesis no es un hecho. Es una pregunta con ambiciones."
-                "Sonríe apenas."
-                theron "Occam decía que mis ambiciones no estaban documentadas. Tenía razón en eso."
-                $ modificar_afinidad("theron", 3)
-            "Te ves incómodo con el grupo" if not flags.get("theron_incomodo_grupo", False):
-                $ flags["theron_incomodo_grupo"] = True
-                theron "¿Incómodo? No. El grupo es... ruidoso. Impredecible. Emocional."
-                theron "Pero he observado que el ruido produce resultados. Solo que no puedo predecirlos con antelación."
-                p "¿Y eso te molesta?"
-                theron "Me obliga a ajustar mis modelos. Constantemente."
-                "Pausa."
-                theron "A veces... el caos es más eficiente que mi planificación. No sé si eso es admirable o aterrador."
-                p "¿Las dos cosas?"
-                theron "Las dos cosas."
-                $ modificar_afinidad("theron", 3)
+            "¿Cómo ves el camino que queda?" if not flags.get("theron_charla_futuro", False):
+                $ flags["theron_charla_futuro"] = True
+                theron "Complicado, pero no imposible. Prefiero ir paso a paso: saber dónde estamos, qué falta y qué podemos resolver hoy."
+                p "Suena práctico."
+                theron "Es lo que mejor me funciona. Si puedo ayudar a que el grupo llegue entero, ya es bastante."
+                $ modificar_afinidad("theron", 2)
             "Seguir viaje":
                 return
         return
 
     if current_node == "monasterio_eruditos":
-        theron "Si Occam te dijo que mi teoría era incompleta, recuerda que 'incompleta' y 'equivocada' no son sinónimos."
+        if bloque == "mañana":
+            theron "Buenos días. Si vienes por Occam, mejor tener las ideas claras antes de hablar con él."
+        else:
+            theron "Buenas. Si Occam te dijo que mi teoría estaba incompleta, recuerda: incompleta no es lo mismo que equivocada."
+    elif bloque == "mañana":
+        theron "Buenos días. Estoy intentando que este índice coincida con los estantes. No va tan rápido como quisiera."
+    elif bloque == "tarde":
+        theron "Buenas. Si buscas el catálogo, está en la mesa de Lyanwe. Yo sigo con mis referencias."
     else:
-        theron "Buenas. Si buscas el catálogo, está en la mesa de Lyanwe. Yo llevo media mañana intentando que este índice coincida con los estantes."
+        theron "Buenas noches. A esta hora la biblioteca al menos deja pensar."
     menu:
         "¿Qué buscas?":
-            theron "Un diccionario antiguo para comprobar la traducción de unos apuntes. Soy Theron; trabajo con textos y experimentos de magia."
+            theron "Un diccionario antiguo para revisar unos apuntes. Soy Theron; trabajo con textos y magia."
             p "[player_name!q]. ¿Los apuntes son tuyos?"
-            theron "La investigación sí. Pero Occam la presentó como suya. Antes de acusarlo necesito contrastar las fechas de su diario con mis registros."
-            theron "Los originales están en el monasterio. Aquí puedo preparar la solicitud de consulta, pero no recuperar el documento."
+            theron "La investigación sí. Occam la presentó como suya. Antes de acusarlo quiero contrastar fechas y registros."
+            theron "Los originales están en el monasterio. Aquí puedo preparar la consulta, pero no sacarlos."
             $ agregar_diario("Theron busca el diario de Occam.")
         "[[INT 6] ¿Qué prueba demostraría que el hallazgo era tuyo?" if intelecto >= 6 and not flags.get("theron_prueba_autoria", False):
             $ flags["theron_prueba_autoria"] = True
-            "Theron deja de hojear el libro. Por primera vez parece que la pregunta le interesa más que su propia respuesta."
-            theron "Fecha, metodología y una anotación que solo tiene sentido si conoces el experimento original."
-            p "Entonces no necesitas ganar una discusión. Necesitas una cadena de evidencia."
-            theron "Exactamente."
-            "Te mira con una consideración nueva."
+            "Theron levanta la vista. Esta vez la pregunta le interesa de verdad."
+            theron "Fechas, método y una nota que solo tiene sentido si conoces el experimento original."
+            p "Entonces no necesitas una discusión. Necesitas pruebas claras."
+            theron "Exacto. Gracias por decirlo así."
             $ modificar_afinidad("theron", 2)
         "¿Qué necesitas?":
-            theron "El diario de Occam está en el archivo del monasterio. Necesito ayuda para solicitar acceso y encontrar la entrada del experimento."
-            theron "Si te interesa, empecemos por revisar mis referencias. Después podremos hablar de trabajar juntos."
+            theron "Acceder al diario de Occam en el archivo del monasterio. Si me ayudas, empezamos por mis referencias y luego vamos allá."
+            theron "Me vendría bien trabajar con alguien que vaya al punto."
             $ iniciar_mision_theron()
         "Nos vemos":
-            theron "Cuando quieras."
+            theron "Claro. Cuando quieras."
             return
     return
 
@@ -674,114 +765,187 @@ label contratos_wren:
 
 label dialogo_elyra:
     if flags.get("elyra_reclutada", False):
-        elyra "Estaba mirando el camino. Hay algo tranquilizador en saber que siempre lleva a otro sitio."
+        if flags.get("elyra_saludo_dia", -1) != dia_ciudadela:
+            $ flags["elyra_saludo_dia"] = dia_ciudadela
+            if bloque == "mañana":
+                elyra "Buenos días. El sol está decente y nadie me ha pedido nada solemne. Buen comienzo."
+            elif bloque == "tarde":
+                elyra "Buenas. Si el plan es caminar sin discutir el sentido del universo, me apunto."
+            else:
+                elyra "Buenas noches. Hora ideal para pensar tonterías importantes, como dónde se come bien."
+        elif bloque == "mañana":
+            elyra "Todavía estoy decidiendo si el día merece mi entusiasmo. De momento va ganando."
+        elif bloque == "tarde":
+            elyra "¿Sí? Dime que vienes con algo interesante o al menos con un sitio a donde ir."
+        else:
+            elyra "A estas horas todo suena más profundo. No te fíes."
+
         menu:
-            "¿Siempre viajaste así?":
-                elyra "No. Al principio esperaba que alguien me dijera cuándo irme. Después descubrí que esa persona también estaba esperando."
-                p "¿Y empezaste a caminar?"
-                elyra "Con una mochila demasiado pesada. Aprendí ambas lecciones en el mismo viaje."
-            "Hablar de la carta" if current_node in ("lumenia", "lumensia", "plaza_lumenia") or flags.get("llegada_lumensia", False):
+            "¿Cómo va el día?" if flags.get("elyra_charla_dia", -1) != dia_ciudadela:
+                $ flags["elyra_charla_dia"] = dia_ciudadela
+                if bloque == "mañana":
+                    elyra "Bastante bien. Vi a alguien tropezar con dignidad y desde entonces todo me parece prometedor."
+                elif bloque == "tarde":
+                    elyra "Vivo, libre y con hambre. Tres buenas noticias."
+                else:
+                    elyra "Tranquilo. Me gusta la noche: nadie espera que corras, solo que no te caigas."
+                $ modificar_afinidad("elyra", 1)
+            "¿En qué piensas cuando miras el camino?" if not flags.get("elyra_charla_camino", False):
+                $ flags["elyra_charla_camino"] = True
+                elyra "En comida, en camas decentes y en si esa nube tiene forma de pan o de dragón borracho."
+                p "Muy filosófico."
+                elyra "Claro. Un sabio dijo que la vida es corta. No recuerdo quién, pero tenía toda la razón."
+                "Se encoge de hombros, contenta."
+                elyra "Prefiero preguntarme qué hay a la vuelta que quedarme quieta esperando la respuesta perfecta."
+                $ modificar_afinidad("elyra", 2)
+            "¿Qué te gusta hacer por placer?" if flags.get("elyra_charla_camino", False) and not flags.get("elyra_charla_gustos", False) and dia_ciudadela != flags.get("elyra_charla_camino_dia", -2):
+                $ flags["elyra_charla_gustos"] = True
+                elyra "Bañarme cuando el agua está rica, probar fruta nueva y escuchar historias malas contadas con mucha pasión."
+                p "¿Historias malas?"
+                elyra "Las buenas te enseñan algo. Las malas te hacen reír. Yo necesito las dos para sobrevivir."
+                "Piensa un segundo."
+                elyra "Ah, y caminar sin que nadie me explique por qué no debería. Eso también me gusta mucho."
+                $ modificar_afinidad("elyra", 2)
+            "¿Siempre viajaste así?" if not flags.get("elyra_charla_viaje", False):
+                $ flags["elyra_charla_viaje"] = True
+                elyra "No. Antes esperaba permiso para irme, como si el mundo fuera a firmarme un papel."
+                p "¿Y qué cambió?"
+                elyra "Me cansé de esperar. Hice la mochila, me equivoqué con media ruta y aun así llegué a sitios bonitos."
+                elyra "Desde entonces, si algo me llama, voy. Y si sale mal, al menos tengo una anécdota."
+                $ modificar_afinidad("elyra", 2)
+            "¿Extrañas tu casa?" if flags.get("elyra_charla_viaje", False) and not flags.get("elyra_charla_casa", False) and dia_ciudadela != flags.get("elyra_charla_viaje_dia", -2):
+                $ flags["elyra_charla_casa"] = True
+                elyra "A veces. Echo de menos algunas voces, alguna comida, alguna sombra buena para dormir."
+                elyra "Pero no extraño sentir que cada paso mío tenía que tener permiso. Eso se lo quedó otro."
+                p "¿Y ahora?"
+                elyra "Ahora me quedo porque quiero. Y si mañana quiero irme a ver qué hay detrás de una colina, también."
+                $ modificar_afinidad("elyra", 2)
+            "Hablar de la carta" if (current_node in ("lumenia", "lumensia", "plaza_lumenia") or flags.get("llegada_lumensia", False)):
                 call elyra_carta_lumensia
             "Luego hablamos":
-                pass
+                elyra "Vale. Si ves algo curioso, me avisas."
+                return
+        $ if flags.get("elyra_charla_camino", False) and flags.get("elyra_charla_camino_dia", -1) == -1: flags["elyra_charla_camino_dia"] = dia_ciudadela
+        $ if flags.get("elyra_charla_viaje", False) and flags.get("elyra_charla_viaje_dia", -1) == -1: flags["elyra_charla_viaje_dia"] = dia_ciudadela
         return
     if not flags.get("elyra_presentada", False):
         "Una mujer en la muralla señala una correa desatada de tu mochila."
-        elyra "Antes de que pierdas algo: llevas eso abierto. Los guardias ya encontraron tres bolsas iguales esta semana."
+        elyra "Eso se te va a caer. Y por la cara que tienes, dentro hay algo que te dolería perder."
         p "Gracias. Soy [player_name!q]."
-        elyra "Elyra. Si necesitas ayuda con el paso, pregunta a la guardia de la puerta. Yo solo estoy aprovechando la vista."
+        elyra "Elyra. Vine a mirar el camino. A veces es más interesante que la gente."
         $ flags["elyra_presentada"] = True
     elif flags.get("encuentro_local_elyra", False):
-        elyra "[player_name!q]. ¿Ya te orientas un poco mejor por la ciudad?"
+        elyra "[player_name!q]. ¿Ya te perdiste menos hoy?"
     else:
-        elyra "[player_name!q]. ¿La mochila sigue entera?"
+        if bloque == "mañana":
+            elyra "Buenos días, [player_name!q]. ¿La mochila sigue viva?"
+        elif bloque == "tarde":
+            elyra "[player_name!q]. Buen momento para no hacer nada urgente."
+        else:
+            elyra "[player_name!q]. Noche bonita para caminar sin prisa."
     menu:
         "¿Qué miras desde aquí?":
-            elyra "Los caminos. Cada carro viene de algún sitio y alguien cree que al llegar va a empezar de nuevo."
-            p "¿Funciona?"
-            elyra "A veces. Otras veces solo cambia la vista. Pero vale la pena mirar."
+            elyra "Los caminos. Me gusta pensar que cada uno lleva a una cena distinta."
+            p "¿Y a algo más?"
+            elyra "Seguro. Pero empecemos por lo importante."
         "[[PER 6] Pareces reconocer a alguien" if percepcion >= 6 and not flags.get("elyra_lectura_ambiente",False):
             $ flags["elyra_lectura_ambiente"] = True
-            elyra "Un gesto tuyo me recordó a alguien. Es una historia larga. No hace falta que cargues con ella para saludarme."
+            elyra "No, era otra cara. Pero me recordó que el mundo es pequeño y raro."
+            p "¿Eso te alegra o te preocupa?"
+            elyra "Me entretiene. Que ya es bastante."
         "¿Viajarías con nosotros?" if elyra_grupo_completo():
-            elyra "Ya reuniste a Mira, Dorian, Theron, Wren y hasta Sable. Bien: me estaba guardando el último sitio."
-            elyra "Puedo ir. Me interesa conocer el camino con ustedes."
+            elyra "Ya reuniste a los demás. Bien, así no me pierdo el espectáculo."
+            elyra "Voy. Suena más divertido que quedarme mirando pasar carros."
             $ flags["elyra_reclutada"] = True
             $ agregar_companero("elyra")
             $ modificar_afinidad("elyra",10)
             $ agregar_diario("Elyra decidió viajar con nosotros después de conocer al grupo. Sus asuntos personales pueden esperar hasta Lumensia.")
         "¿Qué hace falta para organizar un viaje?" if not elyra_grupo_completo():
-            elyra "Primero reúne a Mira, Dorian, Theron, Wren y Sable. Yo me uno al final; alguien tiene que comprobar que no dejaste a nadie atrás."
+            elyra "Reúne a Mira, Dorian, Theron, Wren y Sable. Yo llego al final, como el postre."
         "Nos vemos":
+            if bloque == "noche":
+                elyra "Que duermas. O que encuentres algo mejor que dormir."
+            else:
+                elyra "Nos vemos. No hagas nada demasiado sensato sin mí."
             pass
     return
 
 label dialogo_sable:
     if flags.get("sable_reclutada", False):
-        sable "¿Listo para la próxima pelea?"
+        if flags.get("sable_saludo_dia", -1) != dia_ciudadela:
+            $ flags["sable_saludo_dia"] = dia_ciudadela
+            if bloque == "mañana":
+                sable "Buenos días. Ya calenté un poco las manos. Si hay que moverse, estoy lista."
+            elif bloque == "tarde":
+                sable "Buenas. El día sigue en pie, y nosotros también. Eso ya es algo."
+            else:
+                sable "Buenas noches. A esta hora prefiero un sitio tranquilo y una bebida sin prisas."
+        elif bloque == "mañana":
+            sable "Mañana tranquila. Mejor aprovecharla."
+        elif bloque == "tarde":
+            sable "Sigo aquí. ¿Necesitas algo?"
+        else:
+            sable "Noche larga. Habla si quieres."
+
         menu:
-            "Tomar algo sin hablar de trabajo" if current_node in ("taberna_marta", "posada_marta") and not flags.get("sable_copa_sin_agenda", False) and oro >= 2:
-                $ oro -= 2
-                $ flags["sable_copa_sin_agenda"] = True
-                "Pides dos bebidas. Sable espera la pregunta que no llega."
-                sable "¿Nada?"
-                p "Nada."
-                sable "Raro."
-                "Bebe. Pasan unos segundos."
-                sable "Me gusta raro."
+            "¿Cómo va el día?" if flags.get("sable_charla_dia", -1) != dia_ciudadela:
+                $ flags["sable_charla_dia"] = dia_ciudadela
+                if bloque == "mañana":
+                    sable "Bien. Nada como empezar con el cuerpo despierto y la cabeza en su sitio."
+                elif bloque == "tarde":
+                    sable "Sin sorpresas grandes. A veces eso es lo mejor que puede pasar."
+                else:
+                    sable "Calma, por ahora. La noche se lleva mejor cuando no hay que correr."
+                $ modificar_afinidad("sable", 1)
+            "¿Qué cuidas de tu técnica?" if not flags.get("sable_charla_oficio", False):
+                $ flags["sable_charla_oficio"] = True
+                sable "Las manos, la respiración y el ritmo. Si eso falla, la fuerza no sirve de mucho."
+                "Flexiona los dedos despacio, como quien revisa una herramienta conocida."
+                sable "También cuido mis vendas. Es un hábito tonto, pero me recuerda que cada golpe tiene su preparación."
+                p "¿Un ritual?"
+                sable "Llámalo como quieras. A mí me ayuda a empezar bien."
                 $ modificar_afinidad("sable", 2)
-            "¿Gorrak siempre es así?" if not flags.get("sable_gorrak_show", False):
-                $ flags["sable_gorrak_show"] = True
-                sable "No. A veces tiene público. Entonces es peor."
-                p "Son amigos."
-                sable "Eso no invalida el diagnóstico."
-            "¿Por qué perdiste tu Don?" if flags.get("sable_copas", False) and not flags.get("sable_don_perdido", False):
-                $ flags["sable_don_perdido"] = True
-                "Sable se sirve otra copa. No te ofrece."
-                sable "No es una bonita historia."
-                "Bebe antes de continuar."
-                sable "Tenía un Don. Lo perdí. Ahora no lo tengo."
-                p "¿Y ahora?"
-                sable "Ahora me las arreglo sin él."
-                "No dice cómo. No lo necesita."
-                $ modificar_afinidad("sable", 3)
-            "¿Extrañas tu vida como samurái?" if flags.get("sable_don_perdido", False) and not flags.get("sable_extraña_samurai", False):
+            "¿Extrañas ser samurái?" if not flags.get("sable_extraña_samurai", False):
                 $ flags["sable_extraña_samurai"] = True
-                "Sable no responde de inmediato. Mira la copa."
-                sable "No sé si 'extrañas' es la palabra correcta."
-                sable "Hay cosas que haría de nuevo. Otras que jamás."
-                "Señala tu copa, no la tuya."
-                sable "Eso que haces tú, preguntar, dudar, elegir... yo lo hago cada día. Y pesa más que cualquier armadura."
+                $ flags["sable_extraña_samurai_dia"] = dia_ciudadela
+                "Sable mira su copa un momento antes de responder."
+                sable "No sé si lo extraño. Hay cosas que haría otra vez y otras que no."
+                sable "Ahora elijo yo. Eso pesa, pero también es mío."
                 p "¿Elegir es más difícil que obedecer?"
-                sable "No es más difícil. Es más tuyo."
-                "Vuelve a mirar la copa."
-                sable "A veces echo de menos no tener que elegir. Pero no lo suficiente como para volver atrás."
+                sable "A veces sí. Pero prefiero cargar con eso."
                 $ modificar_afinidad("sable", 3)
-            "¿Qué te trae a la Ciudadela?" if not flags.get("sable_ciudadela_motivo", False):
-                $ flags["sable_ciudadela_motivo"] = True
-                "Sable mira por la ventana. La plaza está abajo, con gente que vuelve a casa."
-                sable "Es un sitio donde nadie hace preguntas que no quiere responder."
-                p "¿Y tú?"
-                sable "Yo tengo las mías. Pero aquí las dejo en la puerta."
-                "Vuelve a mirar la plaza."
-                sable "La gente aquí tiene miedo. Pero camina igual. Eso... lo entiendo."
+            "¿Qué te gusta hacer cuando no peleas?" if flags.get("sable_extraña_samurai", False) and not flags.get("sable_charla_gustos", False) and dia_ciudadela != flags.get("sable_extraña_samurai_dia", -2):
+                $ flags["sable_charla_gustos"] = True
+                sable "Comer bien, si se puede. Y escuchar música desde lejos, sin tener que bailar."
+                p "¿No bailas?"
+                sable "No si puedo evitarlo. Pero reconocer una buena canción sí sé."
+                "Sonríe apenas."
+                sable "Y me gusta ver trabajar a los artesanos. Hay peleas que se ganan antes, en cómo preparas lo tuyo."
                 $ modificar_afinidad("sable", 2)
-            "¿Quieres pelear un rato?" if not flags.get("sable_entrenar", False):
+            "¿Quieres entrenar un rato?" if not flags.get("sable_entrenar", False):
                 $ flags["sable_entrenar"] = True
-                sable "No en la posada. Rompería los muebles y después me tocaría pagar."
-                "Sable se levanta, coge una silla y la mueve para despejar un espacio."
-                sable "Con los puños. Si duele, es que estás haciendo algo mal."
-                "Está en reto. No bromea."
-                "Cuando terminas, Sable se sienta. Bebe agua, no alcohol."
-                sable "Pelear no es lo mismo que beber. Pelear es... honesto. No esconde nada."
-                sable "¿Sabes por qué sigo aquí? Porque mientras peleo, no pienso en lo que perdí."
+                $ flags["sable_entrenar_dia"] = dia_ciudadela
+                sable "Aquí no. Si rompemos algo, Marta me mira feo una semana."
+                "Se levanta, aparta una silla y marca un espacio pequeño con el pie."
+                sable "Solo técnica, sin golpes fuertes. Si algo duele, paramos y lo corregimos."
+                "Después vuelve a sentarse y bebe agua con calma."
+                sable "Así está mejor. Moverse limpia la cabeza."
+                $ modificar_afinidad("sable", 2)
+            "¿Qué te trae a la Ciudadela?" if flags.get("sable_entrenar", False) and not flags.get("sable_ciudadela_motivo", False) and dia_ciudadela != flags.get("sable_entrenar_dia", -2):
+                $ flags["sable_ciudadela_motivo"] = True
+                sable "Un sitio donde trabajar y pasar desapercibida. Eso ya vale bastante."
+                sable "La gente aquí tiene miedo, pero sigue con su día. Me resulta... familiar."
                 $ modificar_afinidad("sable", 2)
             "Nos vemos":
+                sable "Cuídate."
                 return
         return
 
     if current_node in ("taberna_marta", "posada_marta") and not flags.get("sable_copas", False):
-        sable "Si vas a quedarte mirando, lo normal es invitar un trago. Esto es un bar. Puedes pedir uno para ti y otro para mí."
+        if bloque == "noche":
+            sable "Si vas a quedarte ahí, lo normal es invitar un trago. Puedes pedir uno para ti y otro para mí."
+        else:
+            sable "Si vas a sentarte, invita algo de beber. Hablar en seco es más aburrido."
         $ _sable_precio, _sable_costo_mp = condiciones_trago()
         $ _sable_dos = _sable_precio * 2
         menu:
@@ -795,51 +959,190 @@ label dialogo_sable:
                 if _sable_bebida == "desmayo":
                     call despertar_por_alcohol
                     return
-                sable "Así comienza una conversación. ¿Qué te trae por aquí?"
-                p "Buscaba un sitio donde sentarme sin hacer una fila."
-                sable "Eso ya es un buen motivo."
+                sable "Así está mejor. ¿Qué te trae por aquí?"
+                p "Buscaba un sitio donde sentarme un rato."
+                sable "Buen motivo. Siéntate."
                 $ modificar_afinidad("sable",2)
             "Esta noche no voy a beber":
-                sable "Qué aburrido. Entonces déjame beber en paz."
+                sable "Está bien. Entonces déjame tranquila con mi copa."
                 return
     else:
-        sable "¿Qué quieres?"
+        if bloque == "mañana":
+            sable "¿Qué quieres tan temprano?"
+        elif bloque == "tarde":
+            sable "¿Qué necesitas?"
+        else:
+            sable "Habla."
     menu:
         "Invitarle un par de copas" if current_node in ("taberna_marta", "posada_marta") and not flags.get("sable_copas", False) and oro >= 4:
             $ oro -= 4
             $ flags["sable_copas"] = True
-            "La primera copa compra silencio. La segunda consigue que Sable deje de mirar la puerta cada vez que alguien entra."
-            sable "Bien. Eres menos aburrido de lo que parecías desde la otra mesa."
+            "La primera copa afloja el silencio. La segunda hace que Sable deje de vigilar la puerta."
+            sable "Bien. Eres menos aburrido de lo que parecías."
             p "¿Eso es un cumplido?"
-            sable "No te emociones. Apenas es una evaluación preliminar."
+            sable "Casi. No te acostumbres."
             $ modificar_afinidad("sable", 2)
         "[[VOL 6] No apartar la mirada" if voluntad >= 6 and flags.get("sable_copas", False) and not flags.get("sable_voluntad_mirada", False):
             $ flags["sable_voluntad_mirada"] = True
-            "Sable sostiene tu mirada un segundo demasiado largo, como si esperara que fueras tú quien rompa primero."
+            "Sable sostiene tu mirada un segundo de más, esperando que apartes la vista."
             "No lo haces."
-            sable "Hm."
-            p "¿Qué?"
-            sable "Nada. Actualicé la evaluación."
+            sable "Hm. Bien."
             $ modificar_afinidad("sable", 2)
         "¿Quién eres?":
             p "Soy [player_name!q]. Todavía me pierdo entre estas calles."
-            sable "Sable. La plaza sirve para orientarse. Y para encontrar a todo el que también se perdió."
+            sable "Sable. La plaza ayuda a orientarse. Y a ver quién pasa más de una vez."
         "¿Conoces a Gorrak?" if not flags.get("sable_habla_gorrak", False):
             $ flags["sable_habla_gorrak"] = True
-            sable "Claro. Gorrak es incapaz de entrar en una habitación si puede hacer una entrada."
-            sable "Hicimos exhibiciones juntos. Él entretiene al público; yo intento que recuerde que una actuación sigue doliendo si te golpean de verdad."
-            sable "Es ruidoso, insoportable y buen amigo. No se lo repitas."
+            sable "Sí. Gorrak no sabe entrar sin hacer ruido."
+            sable "Hicimos exhibiciones juntos. Él calienta al público; yo intento que no olvide que los golpes duelen de verdad."
+            sable "Es pesado, pero es buen amigo. No se lo digas."
             $ agregar_diario("Sable y Gorrak son amigos y han participado juntos en combates de exhibición del Coliseo.")
         "¿Por qué peleas en el Coliseo?":
-            sable "Por dinero. Por costumbre. Y porque una buena pelea dice más de alguien que diez conversaciones."
+            sable "Por dinero, por práctica y porque en una pelea la gente se muestra tal cual."
             if flags.get("sable_copas", False):
-                sable "Ya comprobé que puedes sentarte y escuchar. Falta ver si puedes mantenerte en pie."
-            sable "Ganale dos veces a Gorrak. Después podemos medirnos tú y yo."
+                sable "Ya vi que sabes escuchar. Ahora falta ver cómo te mueves."
+            sable "Gánale dos veces a Gorrak. Después hablamos de pelear tú y yo."
             $ flags["mision_coliseo"] = True
         "Nos vemos":
             sable "Cuando quieras."
             return
     return
+
+label dialogo_sargento_dariek:
+    if not flags.get("dariek_presentado", False):
+        $ flags["dariek_presentado"] = True
+        sargento_dariek "Soy el sargento Dariek. Estoy al mando de los soldados destacados aquí y respondo por ellos ante el monasterio."
+        if "elyra" in party_activa and not flags.get("dariek_elyra_excusa", False):
+            $ flags["dariek_elyra_excusa"] = True
+            sargento_dariek "¿No estabas asignada a la muralla?"
+            show elyra neutral at sprite_dialogo
+            elyra "Estaba escoltando a [player_name!q]. Se pierde hasta en los pasillos y alguien tenía que evitar que pidiera direcciones a una estatua."
+            p "Eso solo pasó una vez."
+            elyra "Una vez que yo viera."
+            hide elyra
+        sargento_dariek "Si buscas trabajo, nos vendría bien más gente. Últimamente los problemas aumentan en número y dificultad."
+    else:
+        sargento_dariek "[player_name!q]. Si quieres servir como soldado, puedo hablarlo contigo. Hacen falta manos firmes."
+    menu:
+        "¿Qué necesitan los soldados?":
+            sargento_dariek "Refuerzos, sobre todo. Patrullas, vigilancia y apoyo cuando las cosas se complican."
+            sargento_dariek "No prometo que sea tranquilo, pero el trabajo es necesario."
+        "Me lo pensaré":
+            sargento_dariek "Bien. Si decides ayudar, aquí me encuentras."
+        "Nos vemos":
+            return
+    return
+
+
+label dialogo_greg:
+    if not flags.get("greg_presentado", False):
+        $ flags["greg_presentado"] = True
+        greg "Greg. Aventurero de rango alto, si eso te tranquiliza. Llevo tiempo tomando encargos grandes y, cuando no hay nada que merezca la pena, me quedo aquí vagueando."
+        greg "Irene lleva el tablón; yo llevo los golpes y las lecciones. Si vas empezando, pregunta antes de cobrar por heroísmo."
+
+    if flags.get("greg_saludo_dia", -1) != dia_ciudadela:
+        $ flags["greg_saludo_dia"] = dia_ciudadela
+        if bloque == "mañana":
+            greg "Mañana tranquila. Aprovecha para preparar equipo; mis trabajos serios suelo hacerlos de noche."
+        else:
+            greg "Buenas. Si buscas pelea fácil, no la tengo. Si buscas no morir en una difícil, puedo contarte algo."
+
+    menu:
+        "¿Algún consejo para una misión?" if estado_encargo_gremio("manticora") == "aceptado" or estado_encargo_gremio("sirena") == "aceptado" or estado_encargo_gremio("ciclope") == "aceptado":
+            if estado_encargo_gremio("manticora") == "aceptado" and not flags.get("greg_consejo_manticora", False):
+                $ flags["greg_consejo_manticora"] = True
+                greg "La Mantícora Alfa no avisa dos veces. Una vez peleé con una y repitió el mismo truco varias veces seguidas: pega duro al principio y castiga a quien se descuida."
+                greg "Mi consejo: estrategia rápida. No alargues el combate buscando el golpe perfecto; entra preparado, golpea con cabeza y ten curas a mano."
+            elif estado_encargo_gremio("sirena") == "aceptado" and not flags.get("greg_consejo_sirena", False):
+                $ flags["greg_consejo_sirena"] = True
+                greg "La Sirena Matriarca suele curarse. No es una pelea de lucirse, es una batalla de resistencia: a ver quién se cansa primero."
+                greg "Lleva recursos, mantén el ritmo y no te desesperes si ves que recupera fuerzas. Paciencia y aguante."
+            elif estado_encargo_gremio("ciclope") == "aceptado" and not flags.get("greg_consejo_ciclope", False):
+                $ flags["greg_consejo_ciclope"] = True
+                greg "Al Cíclope Acorazado no lo tumbas repitiendo el mismo golpe como si nada. Su armadura está ahí por algo."
+                greg "Observa sus defensas, cambia el plan si hace falta y no gastes todo en los primeros turnos."
+            else:
+                greg "Ya te dije lo importante. Prepara equipo, cura a tiempo y no subestimes el encargo que aceptaste."
+        "¿Diez goblins? ¿En serio?" if estado_encargo_gremio("goblins") != "disponible" and not flags.get("greg_consejo_goblins", False):
+            $ flags["greg_consejo_goblins"] = True
+            greg "Diez goblins. Diez. El gremio antes pagaba por docenas y aun así no alcanzaba para las curas."
+            greg "No te confíes: son bajitos, ruidosos y siempre traen amigos. Como los clientes."
+            greg "Pero es un buen primer trabajo. Si no puedes con diez goblins, mejor dedícate a contar cestas."
+        "¿Qué opinas de Silvan?" if estado_encargo_gremio("escolta") != "disponible" and not flags.get("greg_consejo_silvan", False):
+            $ flags["greg_consejo_silvan"] = True
+            greg "Silvan es un buen hombre de negocios. El problema es que los animales lo odian."
+            greg "Y eso dice mucho. Quien se lleva mal con los animales no puede ser del todo buena persona."
+            greg "A mí un caballo me mordió una vez. El caballo tenía razón."
+        "Odio las misiones de escolta" if estado_encargo_gremio("escolta") != "disponible" and not flags.get("greg_consejo_escolta", False):
+            $ flags["greg_consejo_escolta"] = True
+            greg "Bienvenido al club. Nadie las quiere: caminas lento, el cliente se mete donde no debe y si se muere a mitad de camino, el papeleo es un caos."
+            greg "Y siempre son gente encantadora. El otro día uno me pidió que le cargara el equipaje y también su opinión."
+            greg "Pero pagan. Y de vez en cuando el cliente resulta ser decente. De vez en cuando."
+        "Lo del registro robado" if estado_encargo_gremio("objeto") != "disponible" and not flags.get("greg_consejo_objeto", False):
+            $ flags["greg_consejo_objeto"] = True
+            greg "Un goblin se llevó el libro donde apuntamos quién cobra qué. Es el robo más peligroso que ha habido aquí en meses."
+            greg "Olvídate de la espada un rato: si ese cuaderno no vuelve, Irene nos cobra a todos."
+        "¿Crees que encontremos algo en la mina?" if estado_encargo_gremio("mina_herramientas") != "disponible" and not flags.get("greg_consejo_mina_herramientas", False):
+            $ flags["greg_consejo_mina_herramientas"] = True
+            greg "Herramientas para los enanos. Trabajo honesto: pesado, sucio y sin canciones épicas."
+            greg "Aunque dicen que hace siglos los dioses bendijeron unas armas de poder inmenso y las dejaron tiradas por el mundo."
+            greg "Si en uno de esos encargos que parecen rutina te encuentras un mapa roto, no lo tires. Podría llevar a una de esas armas de poder inmenso."
+            greg "Y si no, siempre te queda un pico. También sirve para matar."
+        "La cacería de la cueva" if estado_encargo_gremio("mina_caceria") == "aceptado" and not flags.get("greg_consejo_mina_caceria", False):
+            $ flags["greg_consejo_mina_caceria"] = True
+            greg "Cinco de cada bicho. Eso no es una cacería, es hacer inventario."
+            greg "Lleva curas, veneno y paciencia. Y no te metas en un túnel estrecho con algo que tenga más patas que sentido común."
+        "El Día de San Jorsten" if estado_encargo_gremio("mina_san_jorsten") != "disponible" and not flags.get("greg_consejo_mina_san_jorsten", False):
+            $ flags["greg_consejo_mina_san_jorsten"] = True
+            greg "Un día libre obligatorio para los mineros. El único gremio donde la tradición sirve para que nadie trabaje."
+            greg "Acompáñalos y no discutas con Grogf por la cerveza. Lo hice una vez. Aprendí a hablar enano y a pedir disculpas en el mismo idioma."
+        "El dragón volvió" if estado_encargo_gremio("mina_regreso_dragon") == "aceptado" and not flags.get("greg_consejo_mina_dragon", False):
+            $ flags["greg_consejo_mina_dragon"] = True
+            greg "¿Otra vez? Ese dragón tiene menos dignidad que un goblin con peluca."
+            greg "En serio: si vuelve, entra con todo. No es una exhibición del Coliseo; ahí no hay público que te aplauda si pierdes."
+            greg "Y si ganas, que Irene te pague doble. O al menos que te pague."
+        "Sobre el Dragón de la Falla" if flags.get("dragon_subsuelo_derrotado") and not flags.get("greg_habla_dragon", False):
+            $ flags["greg_habla_dragon"] = True
+            greg "¿En serio tumbaste al Dragón de la Falla? ...Vale. Me sorprende."
+            greg "No voy a llamarte novato por ahora. Quien sale vivo de eso se ha ganado algo más que una paga."
+        "Sobre Wren" if flags.get("wren_reclutada") and not flags.get("greg_habla_wren", False):
+            $ flags["greg_habla_wren"] = True
+            greg "Te acabas de llevar a la mejor sanadora que hemos conocido por aquí. Cuídenla."
+            greg "Lo digo en serio: si le pasa algo por descuido, más de uno en el gremio querrá vengarla."
+        "Recluté a Sable" if flags.get("sable_reclutada") and not flags.get("greg_sable_reclutada_hablada", False):
+            $ flags["greg_sable_reclutada_hablada"] = True
+            greg "¿Convenciste a Sable para viajar contigo? ...Entonces sí que tienes agallas."
+            greg "Si aguantaste su filo y su carácter, no eres un novato afortunado. Eres fuerte."
+            greg "Ven a verme al Coliseo cuando quieras. Te reto a un combate de verdad."
+            $ flags["greg_desafio_disponible"] = True
+        "Hablemos de lo que pasó" if (flags.get("wren_muerte_definitiva") or flags.get("sable_muerte_definitiva")) and not flags.get("greg_venganza_resuelta", False):
+            $ _greg_ira = "Wren" if flags.get("wren_muerte_definitiva") else "Sable"
+            greg "No vuelvo a ver a [_greg_ira]. Y tú sigues aquí."
+            menu:
+                "No pude evitarlo":
+                    greg "..."
+                    greg "Quizá. Pero no me pidas que me quede tranquilo. Vete, antes de que diga algo de lo que me arrepienta."
+                    $ flags["greg_venganza_resuelta"] = True
+                "Si quieres desquitarte, aquí estoy":
+                    greg "No digas eso si no lo dices en serio."
+                    # Placeholder: combate de venganza se activará con sistema de muerte definitiva
+                    greg "Hoy no. Pero no lo olvido."
+                    $ flags["greg_venganza_resuelta"] = True
+        "¿Qué haces cuando no hay trabajo interesante?" if not flags.get("greg_charla_vagueo", False):
+            $ flags["greg_charla_vagueo"] = True
+            greg "Vaguear con dignidad. Afilar las tomahawks, escuchar rumores y dejar que Irene se pelee con el papeleo."
+            greg "Salgo de noche, cuando el encargo vale la pena. De día prefiero no gastar energía en cosas aburridas."
+        "¿Cómo va el gremio?" if flags.get("greg_charla_dia", -1) != dia_ciudadela:
+            $ flags["greg_charla_dia"] = dia_ciudadela
+            greg "Igual que siempre: gente que entra con ganas y sale con moretones. Los que escuchan, vuelven."
+            if bloque == "mañana":
+                greg "A esta hora todo parece posible. Espera a la tarde."
+            else:
+                greg "A esta hora ya se sabe quién preparó bien el día."
+        "Nos vemos":
+            greg "Cuídate ahí fuera. Los novatos valientes llenan demasiadas historias tristes."
+            return
+    jump dialogo_greg
 
 
 label dialogo_occam_monasterio:
@@ -992,6 +1295,10 @@ label temas_npc_ciudadela(npc):
         call dialogo_bram_ciudadela
     elif npc == "sacerdote_ciudadela":
         call dialogo_sacerdote_ciudadela
+    elif npc == "sargento_dariek":
+        call dialogo_sargento_dariek
+    elif npc == "greg":
+        call dialogo_greg
     elif npc == "occam":
         call dialogo_occam_monasterio
     elif npc in ("perrin", "lia"):
@@ -1037,12 +1344,12 @@ label dormir_ciudadela:
     else:
         $ restaurar_grupo()
     call convivencia_momento(convivencia_contexto_noche(current_node), nocturno=True)
-    $ avanzar_hasta_manana()
+    $ dormir_una_tanda()
     $ dia_ciudadela += 1
     call evento_dia_ciudadela
     $ renpy.save("auto-1")
     $ _audio_play("music", AUDIO_MUSIC["rest"], False, .2, .05, .55)
-    "Descansaste. La Ciudadela ya está despierta cuando vuelves a abrir los ojos."
+    "Descansaste una tanda. La Ciudadela sigue adelante cuando vuelves a abrir los ojos."
     $ audio_restore_world()
     return
 

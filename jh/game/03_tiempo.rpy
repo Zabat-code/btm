@@ -33,6 +33,7 @@ init python:
         "elyra":     ["tarde", "noche"],
         "sable":     ["mañana", "tarde", "noche"],
         "sacerdote_ciudadela": ["mañana", "tarde"],
+        "greg": ["mañana", "tarde"],
         "occam": ["mañana", "tarde", "noche"],
         "gorrak":   ["tarde", "noche"],
     }
@@ -65,6 +66,7 @@ init python:
         "elyra":     "templo_refugio",
         "sable":     "taberna_marta",
         "sacerdote_ciudadela": "templo_refugio",
+        "greg": "gremio",
         "occam": "monasterio_eruditos",
         "gorrak": "coliseo",
     }
@@ -152,6 +154,10 @@ init python:
         store.bloque = "mañana"
         actualizar_fatiga()
         return store.bloque
+
+    def dormir_una_tanda():
+        """Todo descanso cuesta una tanda: nunca un día completo ni cero."""
+        return avanzar_bloque()
 
     def nombre_tanda():
         return "Día %d — %s"%(store.dia,store.bloque.capitalize())

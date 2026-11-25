@@ -1,30 +1,45 @@
 # Ajustes de combate y disponibilidad tras prueba de Gerardo.
 init 180 python:
+    _companero_disponible_historia_base = globals().get("companero_disponible_historia", lambda pid: True)
     def companero_disponible_historia(pid):
+        if "personaje_muerte_definitiva" in globals() and personaje_muerte_definitiva(pid):
+            return False
+        if not _companero_disponible_historia_base(pid):
+            return False
         return not (pid == "dorian" and store.flags.get("dorian_perdido") and not store.flags.get("dorian_recuperado"))
 
     def sincronizar_ausentes():
         for grupo in (store.party_activa, store.party_reserva):
             grupo[:] = [p for p in grupo if companero_disponible_historia(p)]
 
-    _activar_pre_playtest = activar_companero
+    _activar_pre_playtest = globals().get("activar_companero")
     def activar_companero(pid):
         if not companero_disponible_historia(pid):
             sincronizar_ausentes()
             renpy.notify("Ese compañero todavía no ha regresado.")
             return False
+        if _activar_pre_playtest is None:
+            return False
         return _activar_pre_playtest(pid)
 
-    _agregar_pre_playtest = agregar_companero
+    _agregar_pre_playtest = globals().get("agregar_companero")
     def agregar_companero(pid):
-        if not companero_disponible_historia(pid):
-            sincronizar_ausentes()
+        # Reclutar es precisamente lo que aún no ha ocurrido: la puerta no puede
+        # exigir que el personaje ya esté en el grupo. Solo impide sumar a quien
+        # está muerto o perdido; el resto de filtros (retenido, caído) siguen en
+        # sus propias capas y `sincronizar_ausentes` conserva la limpieza.
+        if "personaje_muerte_definitiva" in globals() and personaje_muerte_definitiva(pid):
+            return False
+        if pid == "dorian" and store.flags.get("dorian_perdido") and not store.flags.get("dorian_recuperado"):
+            return False
+        if _agregar_pre_playtest is None:
             return False
         return _agregar_pre_playtest(pid)
 
-    _reclutados_pre_playtest = companeros_reclutados
+    _reclutados_pre_playtest = globals().get("companeros_reclutados")
     def companeros_reclutados():
-        return {p for p in _reclutados_pre_playtest() if companero_disponible_historia(p)}
+        base = _reclutados_pre_playtest() if _reclutados_pre_playtest is not None else set()
+        return {p for p in base if companero_disponible_historia(p)}
 
     def mantener_ausentes():
         if hasattr(store, "party_activa") and hasattr(store, "flags"):

@@ -54,6 +54,8 @@ init 890 python:
             e.hp_max = max(1, int(e.hp_max * 5.0))
             e.hp = e.hp_max
             e.atk = max(1, int(e.atk * 1.60))
+        if eid == "murcielago_eco" or getattr(e, "db_id", None) == "murcielago_eco":
+            e.drenaje_mp_ataque = (0.10, 0.35)
         return e
 
     def crear_variante_cueva(eid, reforzado=False):

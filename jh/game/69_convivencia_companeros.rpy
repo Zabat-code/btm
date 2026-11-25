@@ -101,15 +101,15 @@ label convivencia_descansar_casa:
     if not campana_activa() or _conv_contexto_casa not in ("casa_elyra","casa_wren","refugio_aldea"):
         return
     menu:
-        "Quedarnos hasta la mañana":
+        "Quedarnos una tanda":
             if _conv_contexto_casa == "refugio_aldea":
                 "El grupo aparta un rincón de la escuela abandonada y extiende sus mantas para pasar la noche."
             $ bloque = "noche"
             call convivencia_momento(_conv_contexto_casa, nocturno=True)
             $ restaurar_grupo()
-            $ avanzar_hasta_manana()
+            $ dormir_una_tanda()
             $ renpy.save("auto-1")
-            "Al amanecer, el grupo recoge sus cosas."
+            "Al despertar, el grupo recoge sus cosas."
         "Seguir el camino":
             pass
     return

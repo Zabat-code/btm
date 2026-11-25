@@ -30,9 +30,8 @@ label campana_recuperarse:
     p "Ysolda está ahí fuera."
     aprendiz_sacerdote "Lo sé. Y te necesitará de pie. Hoy descansas aquí."
     menu:
-        "Aceptar el tratamiento y descansar dos días":
-            $ avanzar_hasta_manana()
-            $ avanzar_hasta_manana()
+        "Aceptar el tratamiento y descansar una tanda":
+            $ dormir_una_tanda()
             python:
                 for _pid in ["prota"] + campana_roster():
                     if campana_vivo(_pid):
@@ -44,7 +43,7 @@ label campana_recuperarse:
                 flags["kael_herido_tras_asalto"] = False
                 flags["campana_recuperado"] = True
                 flags["puente_reparado"] = True
-            "Las jornadas pasan entre vendas, caldo y sueño. Los heridos graves siguen bajo atención; los compañeros que pueden viajar vuelven a reunirse."
+            "La tanda pasa entre vendas, caldo y sueño. Los heridos graves siguen bajo atención; los compañeros que pueden viajar vuelven a reunirse."
         "Volver más tarde":
             hide aprendiz_sacerdote1
             return

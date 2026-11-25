@@ -49,11 +49,11 @@ init python:
         "lobo":                 "Depredador rápido de caminos y bosques. Velocidad alta, defensa baja.",
         "troll":                "Gigante resistente, lento y brutal. Aguanta lo que le tiren.",
         "sable":                "Combatiente humana extremadamente rápida. Perdió su Don de Sombra y sigue peleando igual.",
-        "karmilla":             "Una ermitaña del bosque rodeada de cuervos. Su presencia inquieta más de lo que explica.",
-        "karmilla_arpia":       "Una arpía que acecha la zona boscosa. Ataca desde el aire y se retira con rapidez.",
-        "morwena":              "Una bruja peligrosa vinculada a la secta. Domina venenos, invocaciones y rituales oscuros.",
-        "destigio":             "Un hechicero encapuchado que altera su brujería entre asaltos. Su identidad sigue siendo un misterio.",
-        "destigio_ascendido":   "Una forma desatada del hechicero encapuchado. Ya no oculta su poder.",
+        "karmilla":             "Alma oscura que se prende de los que llegan. Ayuda y luego persigue.",
+        "karmilla_arpia":       "Forma mayor de Karmilla. Sus alas ya responden solas.",
+        "morwena":              "Predicadora de los límites. Ataca desde arriba y rompe los límites del grupo.",
+        "destigio":             "El hombre detrás de la secta. Cambia de brujería con cada ronda.",
+        "destigio_ascendido":   "La segunda forma de Destigio. Ya no disimula.",
         "gorrak":               "Campeón del coliseo. Carga una fuerza que se prepara un turno antes de golpear.",
         "echidna":              "Capturadora. Lo que atrapa no vuelve a la aldea por su cuenta.",
         "lothar":               "La quimera del laboratorio. Tiene fragmentos de varias criaturas y ataca al grupo entero.",
@@ -259,7 +259,6 @@ init python:
         "karmilla arpia":        "karmilla_arpia",
         "destigio ascendido":    "destigio_ascendido",
         "lobo lider del huerto": "lobo_lider_huerto",
-        "troll de las rocas":    "troll_bosque",  # Identidad del encuentro de rescate.
         "cuervo de karmilla":    "cuervo_karmilla",
         "lothar quimera":        "lothar",
         "quimera del laboratorio": "quimera_laboratorio",
@@ -368,6 +367,13 @@ init python:
     def nombre_zona_bestiario(bid):
         return ZONA_BESTIARIO.get(BESTIARIO_DB.get(bid, {}).get("tipo"), "Sin zona")
 
+
+
+
+    def entrada_bestiario_visible(bid):
+        if bid in ("destigio", "destigio_ascendido"):
+            return bool(store.flags.get("campana_derrotado", False) or store.flags.get("destigio_derrotado", False) or store.flags.get("bestiario_spoilers", False))
+        return True
 
 init 1 python:
     construir_bestiario()

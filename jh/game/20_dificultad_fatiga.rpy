@@ -43,7 +43,7 @@ init python:
         if store.oro < costo:
             return False
         store.oro -= costo
-        # Dormir recupera al grupo, pero no consume una tanda ni cambia el día.
+        # Solo recupera al grupo; cada punto de descanso aplica su tanda con dormir_una_tanda().
         store.ultima_noche_dormida = store.dia
         store.dias_sin_dormir = 0
         store.fatiga_nivel = 0

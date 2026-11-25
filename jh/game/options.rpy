@@ -1,19 +1,38 @@
 define config.name = "Braviestale"
-define config.version = "0.1.7"
+define config.version = "1.8.5"
 define build.name = "Braviestale"
 
 # Distribución autocontenida para testers: solo motor y recursos del juego.
 init python:
-    build.directory_name = "Braviestale-demo-20261007-v013"
+    build.directory_name = "Braviestale-demo-1.8.5"
     build.executable_name = "Braviestale"
     build.include_old_themes = False
-    build.package("linux64", "tar.bz2", "linux renpy all", "Linux x86_64")
+    build.package("pc", "zip", "windows linux renpy all", "Windows/Linux")
+    build.package("linux", "tar.bz2", "linux renpy all", "Linux")
+    build.package("mac", "app-zip", "mac renpy all", "macOS")
+    build.package("win", "zip", "windows renpy all", "Windows")
+    build.package("market", "bare-zip", "windows linux mac renpy all", "All Desktop")
+    build.package("web", "zip", "web renpy all", "Web")
+    build.package("android", "directory", "android renpy all", description="Android")
     build.archive("jh", "all")
-    for patron in ("game/*_qa_*.rpyc", "game/97_regresion_aldea.rpyc", "game/98_battle_lab.rpyc", "game/98_dev_*.rpyc", "game/99_dev_*.rpyc", "game/99_gameshark.rpyc",
-                   "game/saves/**", "game/cache/**", "game/docs_audio/**", "game/tools/**",
-                   "**.md", "**.xlsx", "**.xls", "**.doc", "**.docx", "**.pdf", "game/images/design_refs/**", "game/images/dev_placeholders/**", "**.bak*", "**.rpy"):
+    for patron in ("game/*_qa_*.rpyc", "game/97_regresion_aldea.rpyc", "game/98_battle_lab.rpyc", "game/98_dev_*.rpyc", "game/99_dev_*.rpyc", "game/99_gameshark.rpyc", "game/99_qa_*.rpyc", "game/99_revision_recorrido.rpyc", "game/99_continuidad*.rpyc",
+                   "game/00_dev_flags.rpyc", "game/98_*.rpyc", "game/99_examen_aldric.rpyc", "game/99_bestiario.rpyc",
+                   "game/saves/**", "game/cache/**", "game/docs_audio/**", "game/tools/**", "game/docs/**",
+                   "**.md", "**.xlsx", "**.xls", "**.doc", "**.docx", "**.pdf", "**.txt", "**.psd", "**.blend", "**.kra", "**.xcf",
+                   "game/images/design_refs/**", "game/images/dev_placeholders/**", "game/images/bestiario/bocetos*/**", "game/images/**/wip/**", "game/images/**/ref/**",
+                   "**.bak*", "**.rpy", "**.rpy.bak*", "**/.git/**", "**/.vscode/**", "**/__pycache__/**"):
+        build.classify(patron, None)
+    # Las traducciones de los scripts QA también deben quedar fuera del build.
+    for patron in ("game/tl/**/*_qa_*.rpyc", "game/tl/**/97_regresion_aldea.rpyc",
+                   "game/tl/**/98_battle_lab.rpyc", "game/tl/**/98_dev_*.rpyc",
+                   "game/tl/**/99_dev_*.rpyc", "game/tl/**/99_gameshark.rpyc",
+                   "game/tl/**/99_qa_*.rpyc", "game/tl/**/99_revision_recorrido.rpyc",
+                   "game/tl/**/99_continuidad*.rpyc", "game/tl/**/00_dev_flags.rpyc",
+                   "game/tl/**/98_*.rpyc", "game/tl/**/99_examen_aldric.rpyc",
+                   "game/tl/**/99_bestiario.rpyc"):
         build.classify(patron, None)
     build.classify("game/python-packages/**.py", "jh")
+    build.classify("game/localization_runtime.py", "jh")
     for extension in ("rpyc", "png", "jpg", "jpeg", "webp", "ogg", "opus", "mp3", "wav", "ttf", "otf", "json"):
         build.classify("game/**." + extension, "jh")
     build.classify("game/", "all")

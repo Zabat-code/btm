@@ -2199,6 +2199,70 @@
       "nota": "",
       "nodos_extra": [],
       "humo": false
+    },
+    "brummel": {
+      "nombre": "Brummel",
+      "color": "#90a4ae",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "greg": {
+      "nombre": "Greg",
+      "color": "#b7a07a",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "grogf": {
+      "nombre": "Grogf",
+      "color": "#8d6e63",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "guardia_mina_entrada": {
+      "nombre": "Guardia de la entrada",
+      "color": "#b0bec5",
+      "fuente": "game/84_encargos_enanos_cueva.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "guardia_mina_galeria": {
+      "nombre": "Guardia de la galería",
+      "color": "#b0bec5",
+      "fuente": "game/84_encargos_enanos_cueva.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "maura": {
+      "nombre": "Maura",
+      "color": "#30a64a",
+      "fuente": "Reparto declarado del nodo",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "maura_mina": {
+      "nombre": "Maura",
+      "color": "#a1887f",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
+    },
+    "torkeyn": {
+      "nombre": "Torkeyn",
+      "color": "#b0bec5",
+      "fuente": "game/02_personajes.rpy",
+      "nota": "",
+      "nodos_extra": [],
+      "humo": false
     }
   },
   "fondos": {

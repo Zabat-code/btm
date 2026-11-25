@@ -69,6 +69,12 @@ for name in ('data/historias_postdemo.json','data/bocetos_iniciales.json'):
 paths.update(x.removeprefix('game/') for x in re.findall(r'(?:game/)?'+pattern,json.dumps(post['arte'])))
 for folder in ('gui','images/sprites/expresiones_corregidas','images/sprites/combate/armas','images/sprites/expresiones_kael','images/rituales_20261011','images/estados_iconos_20261012','images/combos_20261012'):
  paths.update(str(p.relative_to(S)) for p in (S/folder).rglob('*') if p.is_file() and p.suffix in ('.png','.webp','.jpg','.json','.ttf','.otf','.LICENSE'))
+# Los atlas de rituales ya no están junto a recortes.json: se localizan por clave.
+ritual_crops=json.loads((S/'images/rituales_20261011/recortes.json').read_text())
+for nombre in ritual_crops:
+ for carpeta in ('enemigos','bg','efectos','ui/rituales','sprites/combate/rituales'):
+  rel='images/'+carpeta+'/'+nombre
+  if (S/rel).is_file(): paths.add(rel)
 paths.update('audio/ampliacion_20261011/music/v3/'+key+'-v3.ogg' for key in ('cavern_depths','battle_dragon'))
 paths.update(data)
 paths={x for x in paths if (S/x).is_file()}

@@ -12,8 +12,10 @@ init 999 python:
             x0, y0, x1, y1 = datos["bbox"]
             w, h = x1-x0, y1-y0
             # Recorte alfa y zoom uniforme: no estirar anatomía ni reservar márgenes vacíos.
-            escala = min(float(ancho)/w, float(alto)/h, 315.0/datos["body"])
-            return Transform(im.Crop(datos["file"], (x0,y0,w,h)), zoom=escala)
+            if w > 0 and h > 0 and datos.get("body"):
+                escala = min(float(ancho)/w, float(alto)/h, 315.0/datos["body"])
+                return Transform(im.Crop(datos["file"], (x0,y0,w,h)), zoom=escala)
+            return Transform(datos["file"])
         return _revision_imagen_anterior(img, ancho, alto)
 
     _revision_pose_anterior = sprite_pose_combate

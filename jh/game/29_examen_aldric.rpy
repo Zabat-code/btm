@@ -132,7 +132,7 @@ label examen_pista_miranda:
 label examen_pista_soldado:
     soldado "La fatiga no es una medalla. Dormir te devuelve HP y PM y te permite descansar antes de otra pelea. Agotar tus recursos y seguir por orgullo no es una estrategia."
     soldado "Mira el orden de turnos: la Agilidad influye en cuándo vuelves a actuar. Usar un objeto también consume el turno. No esperes a estar a un golpe de caer para pensar a quién curar."
-    soldado "Defender reduce a la mitad el siguiente golpe. No te protege para siempre: después tienes que volver a decidir."
+    soldado "Defender reduce a la mitad el siguiente golpe y adelanta tu próximo turno. No te protege para siempre: después tienes que volver a decidir. Huir funciona parecido: te preparas, adelantas turno y en el siguiente se resuelve el intento; si fallas, aún puedes actuar, pero huir deja la espalda expuesta y te vuelve muy vulnerable a críticos."
     soldado "No confundas cansancio con estar caído: dormir o beber una poción no reanima a un compañero. Primero consigue ayuda o un objeto de reanimación."
     $ agregar_diario("Apuntes del examen: dormir recupera HP y PM de los vivos; descanso y reanimación son cuidados diferentes.")
     return

@@ -238,7 +238,7 @@ label batalla_prueba_forastero:
         $ _turno_forastero += 1
     return
 
-image forastero_combate = Transform("images/sprites/forastero1.webp", xzoom=-1)
+image forastero_combate = Transform("images/enemigos/destigio1.webp", xzoom=-1)
 
 label finalizar_interfaz_prueba:
     hide screen battle_hud

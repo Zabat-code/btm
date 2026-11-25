@@ -690,7 +690,7 @@
         "Reparto lo que el personal prepara. No cambio una dosis porque el frasco pese poco.",
         "Guiomar me enseñó a preguntar dos veces por el nombre."
       ],
-      "arte": "images/sprites/vecinos_20261031/vec_rov_len.png",
+      "arte": "images/dev_placeholders/personajes/dev_ph_vec_rov_len.webp",
       "autoridad": "Nuevo enlace para revisión de Gerardo"
     },
     "vec_rov_resta": {

@@ -11,16 +11,17 @@ IMPORTANTE:
 
 Decisiones respetadas:
 - Sable/Roselia conserva piel morena.
-- Nadia humana usa nadia1.png.
-- Nadia transformada/werewolf usa loba1.png.
+- Nadia humana usa nadia1.webp.
+- Nadia transformada/werewolf usa loba1.webp.
 - El Forastero corresponde a Destigio encapuchado.
 - Thomas usa la versión de flashback aprobada más tarde.
-- Bram adulto usa bram1.png; Bram joven se añadió como bram_joven1.png.
+- Bram adulto usa bram1.webp; Bram joven se añadió como bram_joven1.webp.
 - Las demás transformaciones del último lote fueron descartadas y NO se incluyeron.
 
 Carpetas:
 - images/sprites/              recortes incorporados al juego
-- images/design_refs/approved hojas grupales originales aprobadas
+- 03-recursos/WebP-JH/game/images/design_refs/approved hojas grupales aprobadas (vistas previas WebP)
+- 03-recursos/PNG-originales-JH/game/images/design_refs/approved hojas originales PNG a tamaño completo
 - 02_personajes.rpy            actualizado con declaraciones faltantes
 
 No se incluyeron como aprobadas las generaciones accidentales con personajes inventados.

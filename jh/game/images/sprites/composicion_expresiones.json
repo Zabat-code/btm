@@ -1,6 +1,6 @@
 {
   "sable": {
-    "base": "images/sprites/sable_capas/base.png",
+    "base": "images/sprites/personajes/sable/base.webp",
     "rect": [
       370,
       100,
@@ -9,7 +9,7 @@
     ],
     "gestos": {
       "feliz": {
-        "fuente": "images/sprites/sable_capas/fuentes/feliz.png",
+        "fuente": "images/sprites/personajes/sable/fuentes/feliz.webp",
         "desplazamiento": [
           1,
           -1
@@ -27,7 +27,7 @@
         ]
       },
       "triste": {
-        "fuente": "images/sprites/sable_capas/fuentes/triste.png",
+        "fuente": "images/sprites/personajes/sable/fuentes/triste.webp",
         "desplazamiento": [
           1,
           0
@@ -45,7 +45,7 @@
         ]
       },
       "enojado": {
-        "fuente": "images/sprites/sable_capas/fuentes/enojado.png",
+        "fuente": "images/sprites/personajes/sable/fuentes/enojado.webp",
         "desplazamiento": [
           1,
           0
@@ -63,7 +63,7 @@
         ]
       },
       "sorprendido": {
-        "fuente": "images/sprites/sable_capas/fuentes/sorprendido.png",
+        "fuente": "images/sprites/personajes/sable/fuentes/sorprendido.webp",
         "desplazamiento": [
           0,
           -2
@@ -118,7 +118,7 @@
         -18
       ]
     ],
-    "mascara": "images/sprites/sable_capas/mascara.svg",
+    "mascara": "images/sprites/personajes/sable/mascara.svg",
     "contorno_piel": [
       [
         400,
@@ -195,7 +195,7 @@
     ]
   },
   "theron": {
-    "base": "images/sprites/theron_capas/base.png",
+    "base": "images/sprites/personajes/theron/base.webp",
     "rect": [
       460,
       95,
@@ -204,7 +204,7 @@
     ],
     "gestos": {
       "feliz": {
-        "fuente": "images/sprites/theron_capas/fuentes/feliz.png",
+        "fuente": "images/sprites/personajes/theron/fuentes/feliz.webp",
         "desplazamiento": [
           3,
           -12
@@ -222,7 +222,7 @@
         ]
       },
       "triste": {
-        "fuente": "images/sprites/theron_capas/fuentes/triste.png",
+        "fuente": "images/sprites/personajes/theron/fuentes/triste.webp",
         "desplazamiento": [
           3,
           -5
@@ -240,7 +240,7 @@
         ]
       },
       "enojado": {
-        "fuente": "images/sprites/theron_capas/fuentes/enojado.png",
+        "fuente": "images/sprites/personajes/theron/fuentes/enojado.webp",
         "desplazamiento": [
           -2,
           -12
@@ -258,7 +258,7 @@
         ]
       },
       "sorprendido": {
-        "fuente": "images/sprites/theron_capas/fuentes/sorprendido.png",
+        "fuente": "images/sprites/personajes/theron/fuentes/sorprendido.webp",
         "desplazamiento": [
           0,
           -2
@@ -313,7 +313,7 @@
         12
       ]
     ],
-    "mascara": "images/sprites/theron_capas/mascara.svg",
+    "mascara": "images/sprites/personajes/theron/mascara.svg",
     "contorno_piel": [
       [
         490,
@@ -378,7 +378,7 @@
     ]
   },
   "wren": {
-    "base": "images/sprites/wren_capas/base.png",
+    "base": "images/sprites/personajes/wren/base.webp",
     "rect": [
       405,
       95,
@@ -387,7 +387,7 @@
     ],
     "gestos": {
       "feliz": {
-        "fuente": "images/sprites/wren_capas/fuentes/feliz.png",
+        "fuente": "images/sprites/personajes/wren/fuentes/feliz.webp",
         "desplazamiento": [
           -1,
           0
@@ -405,7 +405,7 @@
         ]
       },
       "triste": {
-        "fuente": "images/sprites/wren_capas/fuentes/triste.png",
+        "fuente": "images/sprites/personajes/wren/fuentes/triste.webp",
         "desplazamiento": [
           5,
           7
@@ -423,7 +423,7 @@
         ]
       },
       "enojado": {
-        "fuente": "images/sprites/wren_capas/fuentes/enojado.png",
+        "fuente": "images/sprites/personajes/wren/fuentes/enojado.webp",
         "desplazamiento": [
           0,
           -2
@@ -441,7 +441,7 @@
         ]
       },
       "sorprendido": {
-        "fuente": "images/sprites/wren_capas/fuentes/sorprendido.png",
+        "fuente": "images/sprites/personajes/wren/fuentes/sorprendido.webp",
         "desplazamiento": [
           3,
           -4
@@ -496,7 +496,7 @@
         -23
       ]
     ],
-    "mascara": "images/sprites/wren_capas/mascara.svg",
+    "mascara": "images/sprites/personajes/wren/mascara.svg",
     "contorno_piel": [
       [
         432,
@@ -589,7 +589,7 @@
     ]
   },
   "elyra": {
-    "base": "images/sprites/elyra_capas/base.png",
+    "base": "images/sprites/personajes/elyra/base.webp",
     "rect": [
       475,
       95,
@@ -598,7 +598,7 @@
     ],
     "gestos": {
       "feliz": {
-        "fuente": "images/sprites/elyra_capas/fuentes/feliz.png",
+        "fuente": "images/sprites/personajes/elyra/fuentes/feliz.webp",
         "desplazamiento": [
           0,
           0
@@ -616,7 +616,7 @@
         ]
       },
       "triste": {
-        "fuente": "images/sprites/elyra_capas/fuentes/triste.png",
+        "fuente": "images/sprites/personajes/elyra/fuentes/triste.webp",
         "desplazamiento": [
           1,
           -9
@@ -634,7 +634,7 @@
         ]
       },
       "enojado": {
-        "fuente": "images/sprites/elyra_capas/fuentes/enojado.png",
+        "fuente": "images/sprites/personajes/elyra/fuentes/enojado.webp",
         "desplazamiento": [
           -1,
           1
@@ -652,7 +652,7 @@
         ]
       },
       "sorprendido": {
-        "fuente": "images/sprites/elyra_capas/fuentes/sorprendido.png",
+        "fuente": "images/sprites/personajes/elyra/fuentes/sorprendido.webp",
         "desplazamiento": [
           1,
           -15
@@ -707,7 +707,7 @@
         12
       ]
     ],
-    "mascara": "images/sprites/elyra_capas/mascara.svg",
+    "mascara": "images/sprites/personajes/elyra/mascara.svg",
     "contorno_piel": [
       [
         503,
@@ -776,7 +776,7 @@
     ]
   },
   "bram": {
-    "base": "images/sprites/bram_capas/base.png",
+    "base": "images/sprites/personajes/bram/base.webp",
     "rect": [
       405,
       60,
@@ -785,7 +785,7 @@
     ],
     "gestos": {
       "feliz": {
-        "fuente": "images/sprites/bram_capas/fuentes/feliz.png",
+        "fuente": "images/sprites/personajes/bram/fuentes/feliz.webp",
         "desplazamiento": [
           -1,
           -1
@@ -803,7 +803,7 @@
         ]
       },
       "triste": {
-        "fuente": "images/sprites/bram_capas/fuentes/triste.png",
+        "fuente": "images/sprites/personajes/bram/fuentes/triste.webp",
         "desplazamiento": [
           -1,
           2
@@ -821,7 +821,7 @@
         ]
       },
       "enojado": {
-        "fuente": "images/sprites/bram_capas/fuentes/enojado.png",
+        "fuente": "images/sprites/personajes/bram/fuentes/enojado.webp",
         "desplazamiento": [
           0,
           0
@@ -839,7 +839,7 @@
         ]
       },
       "sorprendido": {
-        "fuente": "images/sprites/bram_capas/fuentes/sorprendido.png",
+        "fuente": "images/sprites/personajes/bram/fuentes/sorprendido.webp",
         "desplazamiento": [
           0,
           -3
@@ -894,7 +894,7 @@
         -4
       ]
     ],
-    "mascara": "images/sprites/bram_capas/mascara.svg",
+    "mascara": "images/sprites/personajes/bram/mascara.svg",
     "contorno_piel": [
       [
         430,
@@ -963,7 +963,7 @@
     ]
   },
   "dorian": {
-    "base": "images/sprites/dorian_capas/base.png",
+    "base": "images/sprites/personajes/dorian/base.webp",
     "rect": [
       380,
       90,
@@ -972,7 +972,7 @@
     ],
     "gestos": {
       "feliz": {
-        "fuente": "images/sprites/dorian_capas/fuentes/feliz.png",
+        "fuente": "images/sprites/personajes/dorian/fuentes/feliz.webp",
         "desplazamiento": [
           1,
           0
@@ -990,7 +990,7 @@
         ]
       },
       "triste": {
-        "fuente": "images/sprites/dorian_capas/fuentes/triste.png",
+        "fuente": "images/sprites/personajes/dorian/fuentes/triste.webp",
         "desplazamiento": [
           1,
           0
@@ -1008,7 +1008,7 @@
         ]
       },
       "enojado": {
-        "fuente": "images/sprites/dorian_capas/fuentes/enojado.png",
+        "fuente": "images/sprites/personajes/dorian/fuentes/enojado.webp",
         "desplazamiento": [
           1,
           0
@@ -1026,7 +1026,7 @@
         ]
       },
       "sorprendido": {
-        "fuente": "images/sprites/dorian_capas/fuentes/sorprendido.png",
+        "fuente": "images/sprites/personajes/dorian/fuentes/sorprendido.webp",
         "desplazamiento": [
           1,
           -1
@@ -1081,7 +1081,7 @@
         -8
       ]
     ],
-    "mascara": "images/sprites/dorian_capas/mascara.svg",
+    "mascara": "images/sprites/personajes/dorian/mascara.svg",
     "contorno_piel": [
       [
         405,
@@ -1162,7 +1162,7 @@
     ]
   },
   "mira": {
-    "base": "images/sprites/mira_capas/base.png",
+    "base": "images/sprites/personajes/mira/base.webp",
     "rect": [
       465,
       135,
@@ -1171,7 +1171,7 @@
     ],
     "gestos": {
       "feliz": {
-        "fuente": "images/sprites/mira_capas/fuentes/feliz.png",
+        "fuente": "images/sprites/personajes/mira/fuentes/feliz.webp",
         "desplazamiento": [
           3,
           -45
@@ -1189,7 +1189,7 @@
         ]
       },
       "triste": {
-        "fuente": "images/sprites/mira_capas/fuentes/triste.png",
+        "fuente": "images/sprites/personajes/mira/fuentes/triste.webp",
         "desplazamiento": [
           3,
           -25
@@ -1207,7 +1207,7 @@
         ]
       },
       "enojado": {
-        "fuente": "images/sprites/mira_capas/fuentes/enojado.png",
+        "fuente": "images/sprites/personajes/mira/fuentes/enojado.webp",
         "desplazamiento": [
           2,
           -14
@@ -1225,7 +1225,7 @@
         ]
       },
       "sorprendido": {
-        "fuente": "images/sprites/mira_capas/fuentes/sorprendido.png",
+        "fuente": "images/sprites/personajes/mira/fuentes/sorprendido.webp",
         "desplazamiento": [
           3,
           -22
@@ -1280,7 +1280,7 @@
         8
       ]
     ],
-    "mascara": "images/sprites/mira_capas/mascara.svg",
+    "mascara": "images/sprites/personajes/mira/mascara.svg",
     "contorno_piel": [
       [
         490,

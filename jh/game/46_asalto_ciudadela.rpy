@@ -22,6 +22,8 @@ init 120 python:
 
     def asalto_muerto(pid):
         # Caído/reanimable no equivale a muerte permanente por guion.
+        if "personaje_muerte_definitiva" in globals() and personaje_muerte_definitiva(pid):
+            return True
         return bool(store.flags.get(pid+"_muerto") or store.flags.get(pid+"_muerta") or pid in getattr(store,"personajes_muertos", []))
 
     def asalto_capaz(pid):
@@ -377,8 +379,8 @@ screen asalto_reloj():
     if asalto_en_curso() and not main_menu:
         timer .1 repeat True modal True action Function(asalto_reloj_tick)
         frame:
-            xalign 1.0 ypos (70 if combate_actual is not None else 185)
-            background marco_combate_don(220, 90) padding (12,8)
+            xalign 1.0 ypos 185
+            background marco_interfaz_don() padding (14,10)
             vbox:
                 text ("RESCATE · " + asalto_reloj_texto()) size 20 color ("#ff7777" if asalto.get("restante",0)<60 else "#fff0ce")
                 text ("A salvo: %d personas/grupos" % asalto_evacuados()) size 14 color "#ddcfb5"
@@ -405,39 +407,36 @@ screen asalto_pausa():
 screen asalto_nodo(nodo):
     $ info = NODOS[nodo]
     $ bloqueado = nodo in ASALTO_GUARDIANES and nodo not in asalto.get("despejados",[])
-    for i,pid in enumerate(asalto_figuras_nodo(nodo)):
+    $ _personas_nodo = asalto_personas_nodo(nodo)
+    # Los que están en el lugar; si no hay nadie, el grupo activo ocupa la
+    # escena para que el nodo no se vea vacío (mismo lenguaje que exploración).
+    $ _figuras_nodo = asalto_figuras_nodo(nodo) or [pid for pid in party_activa if renpy.has_image(pid+"1")][:2]
+    use hud_exploracion("Asalto", dia_ciudadela)
+    for i,pid in enumerate(_figuras_nodo):
         if renpy.has_image(pid+"1"):
-            add imagen_combate(pid+"1",190,390) xpos (650+i*185) ypos 620 xanchor .5 yanchor 1.0
+            add imagen_combate(pid+"1",190,390) xpos (780+i*180) ypos 620 xanchor .5 yanchor 1.0
     for direccion,destino in info.get("conexiones",{}).items():
         if destino in ASALTO_NODOS:
-            $ fx,fy = FLECHA_POS[direccion]
-            textbutton FLECHA_GLYPH[direccion]:
-                pos (fx,fy) anchor (.5,.5) text_size 40
-                action Return(("move",destino))
+            use flecha_nodo(direccion, destino, nodo, habilitada=True)
     frame:
-        xpos 90 ypos 20 padding (12,8) background marco_combate_don(220, 80)
-        vbox:
-            text MAPA_NOMBRE.get(nodo,nodo.replace("_"," ").capitalize()) size 22 color "#fff1ce"
-            text ("Zona segura" if nodo in ASALTO_SEGUROS else "Ciudad bajo ataque") size 16 color "#e3b88b"
-    frame:
-        xpos 100 ypos 280 xsize 460 padding (18,14) background marco_combate_don(460, 250)
+        xpos 100 ypos 280 xsize 460 padding (18,14) background marco_interfaz_don()
         vbox:
             spacing 8
             if bloqueado:
                 text "Una criatura impide evacuar este lugar." color "#f2c4b2"
                 textbutton ("Ayudar a Gorrak y al público" if nodo=="coliseo" else "Ayudar a Elyra y la defensa" if nodo=="muralla" and asalto.get("companeros",{}).get("elyra")=="separado" else "Abrir paso y rescatar a los atrapados") action Return(("rescatar",nodo))
-            viewport:
-                ymaximum 190 mousewheel True scrollbars "vertical"
-                vbox:
-                    for pid in asalto_personas_nodo(nodo):
-                        textbutton ("Hablar: " + asalto_nombre(pid)) action Return(("evacuar",pid))
-            if not bloqueado and not asalto_personas_nodo(nodo):
+            if _personas_nodo:
+                viewport:
+                    ymaximum 190 mousewheel True scrollbars "vertical"
+                    vbox:
+                        for pid in _personas_nodo:
+                            textbutton ("Hablar: " + asalto_nombre(pid)) action Return(("evacuar",pid))
+            elif not bloqueado:
                 text "Aquí ya no queda nadie esperando evacuación." size 17 color "#d4c8b6"
     hbox:
-        xpos 120 ypos 640 spacing 20
+        xpos 120 ypos 596 spacing 20
         textbutton "Elegir equipo" action Return(("equipo",None))
         textbutton "Suministros" action Return(("suministros",None))
-        textbutton "Pausa" action Show("asalto_pausa")
 
 screen asalto_equipo(limite=2):
     modal True

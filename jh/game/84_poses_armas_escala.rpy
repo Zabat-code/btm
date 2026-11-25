@@ -16,7 +16,7 @@ init 990 python:
     RITUAL_MASCARAS = _poses_json.loads(renpy.file(RITUAL_DIR+"mascaras_actores.json").read())
     def recorte_ritual_actor(archivo, indice):
         x,y,w,h = RITUAL_CROPS[archivo][indice]
-        recorte = im.Crop(RITUAL_DIR+archivo,(x,y,w,h))
+        recorte = im.Crop(ritual_ruta(archivo),(x,y,w,h))
         if archivo in RITUAL_MASCARAS:
             recorte = AlphaMask(recorte, MascaraPoseArma(RITUAL_MASCARAS[archivo][indice],w,h))
         return recorte

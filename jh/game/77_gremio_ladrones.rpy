@@ -43,8 +43,27 @@ init 987 python:
         return renpy.displayable(imagen_interlocutor(pid) if pid else "images/sprites/civil_artesano-v2.webp"),.2
     renpy.image("ld_companero1",DynamicDisplayable(ld_imagen_companero))
 
+    _ld_estado_predeterminado = {
+        "version": 1,
+        "fase": "cerrada",
+        "rehen": None,
+        "salieron": [],
+        "plan": None,
+        "limite": None,
+        "entrada": False,
+        "base": False,
+        "oleadas": 0,
+        "piratas": False,
+        "encuentros_mar": 0,
+        "ultimo_viaje": -1,
+        "ultimo_nodo": None,
+        "aviso": None,
+        "premios": [],
+        "grupo_antes": [],
+    }
+
     def ld_estado():
-        return store.ladrones_historia
+        return getattr(store, "ladrones_historia", None) or _ld_estado_predeterminado
 
     def ld_reloj():
         return store.dia*3 + ("mañana","tarde","noche").index(store.bloque)
@@ -64,6 +83,8 @@ init 987 python:
 
     _ld_historia_antes = companero_disponible_historia
     def companero_disponible_historia(pid):
+        if "personaje_muerte_definitiva" in globals() and personaje_muerte_definitiva(pid):
+            return False
         return not ld_rehen(pid) and _ld_historia_antes(pid)
 
     def ld_comitiva():
@@ -598,16 +619,24 @@ label ladrones_base:
     if not ladrones_historia["base"]:
         return
     menu:
-        "Descansar en nuestra casa hasta mañana":
+        "Descansar en nuestra casa una tanda":
             $ current_node="ladrones_dormitorio"
             scene bg_ladrones_dormitorio
             $ bloque="noche"
             call ladrones_noche_casa
             $ restaurar_grupo()
-            $ avanzar_hasta_manana()
+            $ dormir_una_tanda()
             if not campana_activa():
                 $ dia_ciudadela+=1
             "La mesa ya no sirve para decidir quién queda encerrado. El grupo descansa en la casa."
+        "Ampliar la casa con Bram" if not cabana_todas_mejoras():
+            call cabana_ampliacion
+        "Elegir una actividad":
+            call cabana_actividades
+        "Dormir en la habitación de los hombres" if flags.get("cabana_mejora_hombres") and bloque == "noche":
+            call cabana_habitacion_hombres
+        "Dormir en la habitación de las mujeres" if flags.get("cabana_mejora_mujeres") and bloque == "noche":
+            call cabana_habitacion_mujeres
         "Visitar el dormitorio":
             $ current_node="ladrones_dormitorio"
         "Visitar la sala de la base":

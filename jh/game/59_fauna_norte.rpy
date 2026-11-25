@@ -47,7 +47,13 @@ init 880 python:
     def fauna_norte_golpe(actor, objetivo, factor=1.0):
         # Respeta evasión, defensa, dificultad y caídos del combate normal.
         dano = max(0, int(calcular_dano(actor, objetivo) * factor))
-        return objetivo.recibir_dano(dano, actor) if dano else 0
+        if dano:
+            actor._ataque_normal_drenaje = True
+            try:
+                return objetivo.recibir_dano(dano, actor)
+            finally:
+                actor._ataque_normal_drenaje = False
+        return 0
 
     _fauna_norte_ia_anterior = ejecutar_ia_enemigo
     def ejecutar_ia_enemigo(actor):

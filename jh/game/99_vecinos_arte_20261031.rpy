@@ -10,4 +10,4 @@ init 1308 python:
     for _vpid31, _vfile31 in VECINOS_ARTE_31.items():
         renpy.image(_vpid31+"1", ConditionSwitch(
             "dev_placeholders_activados()", "dev_placeholder_"+_vpid31,
-            "True", "images/sprites/vecinos_20261031/"+_vfile31, predict_all=False))
+            "True", "images/sprites/"+_vfile31, predict_all=False))

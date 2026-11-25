@@ -78,7 +78,7 @@ label karmilla_noche_casa:
             "Karmilla guarda la sopa que sobra y os prepara dos camas cerca del fuego."
             $ restaurar_grupo()
             $ karmilla_tanda = "manana"
-            $ avanzar_hasta_manana()
+            $ dormir_una_tanda()
             $ flags["karmilla_confianza_inicial"] = True
         elif karmilla_tanda == "manana":
             "Entre una gotera, el desayuno y unas vendas limpias, la mañana pasa sin exigir que nadie vuelva a correr."

@@ -14,8 +14,10 @@ from __future__ import annotations
 import argparse
 import ast
 import colorsys
+import functools
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import textwrap
@@ -183,10 +185,76 @@ def save_image(game, relative, kind, entry, previous):
         raise ValueError(f"El destino generado no debe ser un enlace: {target}")
     if previous.get(relative) != signature or not target.is_file():
         target.parent.mkdir(parents=True, exist_ok=True)
-        temporary = target.with_suffix(".tmp.png")
-        rectangle_image(kind, entry).save(temporary, optimize=True)
+        temporary = target.with_suffix(".tmp.webp")
+        rectangle_image(kind, entry).save(temporary, format="WEBP", lossless=True, method=6)
         temporary.replace(target)
     return signature
+
+
+IMAGE_EXTS = (".webp", ".png")
+
+
+@functools.lru_cache(maxsize=None)
+def _image_files(game):
+    images = game / "images"
+    return tuple(p.relative_to(images).as_posix() for p in images.rglob("*")
+                 if p.is_file() and "dev_placeholders" not in p.relative_to(images).as_posix())
+
+
+@functools.lru_cache(maxsize=None)
+def _declared_image(game, name):
+    for script in sorted(game.glob("*.rpy")):
+        text = script.read_text(encoding="utf-8", errors="ignore")
+        for pattern in (rf'image\s+{re.escape(name)}\s*=\s*[\'"]([^\'"]+)',
+                        rf'renpy\.image\([\'"]{re.escape(name)}[\'"]\s*,\s*[\'"]([^\'"]+)'):
+            match = re.search(pattern, text)
+            if match and (game / match.group(1)).is_file():
+                return match.group(1)
+    return None
+
+
+def _version_suffix(relative):
+    match = re.search(r"-v(\d+)$", Path(relative).stem)
+    return int(match.group(1)) if match else 0
+
+
+def arte_fondo(game, alias):
+    """Arte real del alias de escena; None si solo existe el marcador."""
+    declared = _declared_image(game, alias)
+    if declared:
+        return declared
+    candidates = [f for f in _image_files(game)
+                  if f.startswith("bg/") and Path(f).suffix.lower() in IMAGE_EXTS
+                  and (Path(f).stem == alias or Path(f).stem.startswith(alias + "-"))]
+    if not candidates:
+        return None
+    candidates.sort(key=lambda f: (Path(f).stem != alias, "noche" in f,
+                                   "destruida" in f, "dia" not in f, len(f), f))
+    return "images/" + candidates[0]
+
+
+def arte_personaje(game, pid):
+    """Arte real del personaje; None si solo existe el marcador."""
+    prefer = (f"sprites/{pid}1.webp", f"sprites/{pid}.webp",
+              f"enemigos/{pid}.webp", f"enemigos/{pid}1.webp",
+              f"sprites/personajes/{pid}/base.webp")
+    direct = [f for f in prefer if (game / "images" / f).is_file()]
+    if direct:
+        return "images/" + direct[0]
+    candidates = [f for f in _image_files(game)
+                  if f.startswith(("sprites/", "enemigos/"))
+                  and "/" not in f.split("/", 1)[1]
+                  and Path(f).suffix.lower() in IMAGE_EXTS
+                  and (Path(f).stem.startswith(pid + "-") or Path(f).stem.startswith(pid + "_"))]
+    if not candidates:
+        return None
+    return "images/" + sorted(candidates, key=lambda f: (_version_suffix(f), len(f), f))[-1]
+
+
+def viewer_asset(game, out, relative):
+    if relative.startswith("images/"):
+        return "imagenes/" + relative.removeprefix("images/")
+    return os.path.relpath(game / relative, out).replace(os.sep, "/")
 
 
 def load_catalog(path):
@@ -265,6 +333,8 @@ def generate(project, catalog_path, viewer=None):
     previous = old.get("huellas", {})
     manifest = {"version": VERSION, "tipo": "Marcadores de desarrollo; arte pendiente", "mapas": catalog["mapas"], "nodos": {}, "personajes": {}, "fondos_alias": {}, "huellas": {}}
     region_names = {m["id"]: m["nombre"] for m in catalog["mapas"]}
+    repointed = set()
+    repointed_escenas = repointed_nodos = repointed_personajes = 0
     for pid, profile in sorted(profiles["personajes"].items()):
         valid_id(pid)
         valid_color(profile["color"])
@@ -277,9 +347,15 @@ def generate(project, catalog_path, viewer=None):
                 catalog["nodos"][nid]["npcs"].append(pid)
         # Ren'Py registra automáticamente por basename: el prefijo evita que
         # un marcador se confunda con un sprite real cuando el modo está apagado.
-        relative = f"images/dev_placeholders/personajes/dev_ph_{pid}.png"
         entry = dict(profile, id=pid)
-        manifest["huellas"][relative] = save_image(game, relative, "personaje", entry, previous)
+        marker = f"images/dev_placeholders/personajes/dev_ph_{pid}.webp"
+        relative = arte_personaje(game, pid)
+        if relative:
+            repointed.add(marker)
+            repointed_personajes += 1
+        else:
+            relative = marker
+            manifest["huellas"][relative] = save_image(game, relative, "personaje", entry, previous)
         manifest["personajes"][pid] = dict(entry, archivo=relative)
     for nid, node in sorted(catalog["nodos"].items()):
         valid_id(nid)
@@ -288,24 +364,52 @@ def generate(project, catalog_path, viewer=None):
         places = node.get("lugares") or [m["id"] for m in catalog["mapas"] if nid in m["posiciones"]]
         region = " · ".join(region_names.get(p, p) for p in places if p != "CID_TODO")
         entry = dict(profile, id=nid, region=region)
-        relative = f"images/dev_placeholders/fondos/dev_ph_nodo_{nid}.png"
-        manifest["huellas"][relative] = save_image(game, relative, "fondo", entry, previous)
+        marker = f"images/dev_placeholders/fondos/dev_ph_nodo_{nid}.webp"
+        final = arte_fondo(game, node["bg"]) if node.get("bg") else None
+        if final:
+            relative = final
+            repointed.add(marker)
+            repointed_nodos += 1
+        else:
+            relative = marker
+            manifest["huellas"][relative] = save_image(game, relative, "fondo", entry, previous)
         manifest["nodos"][nid] = dict(node, nombre=profile["nombre"], color=profile["color"], nota_autor=profile.get("nota", ""), archivo=relative, lugares=places)
     for bg, entry in sorted(aliases.items()):
         valid_id(bg)
-        relative = f"images/dev_placeholders/escenas/dev_ph_escena_{bg}.png"
-        manifest["huellas"][relative] = save_image(game, relative, "fondo", entry, previous)
+        marker = f"images/dev_placeholders/escenas/dev_ph_escena_{bg}.webp"
+        final = arte_fondo(game, bg)
+        if final:
+            relative = final
+            repointed.add(marker)
+            repointed_escenas += 1
+        else:
+            relative = marker
+            manifest["huellas"][relative] = save_image(game, relative, "fondo", entry, previous)
         manifest["fondos_alias"][bg] = dict(entry, archivo=relative)
     for pid, entry in manifest["personajes"].items():
         entry["nodos"] = [nid for nid, node in manifest["nodos"].items() if pid in node["npcs"]]
-    manifest["resumen"] = {"mapas": len(manifest["mapas"]), "nodos": len(manifest["nodos"]), "personajes": len(manifest["personajes"]), "escenas": len(manifest["fondos_alias"])}
-    # Archivar únicamente PNG de una ejecución anterior inventariada. Sacarlos
-    # de images/ también impide que el escaneo automático conserve sus alias.
-    for relative in previous.keys() - manifest["huellas"].keys():
+    manifest["resumen"] = {
+        "mapas": len(manifest["mapas"]), "nodos": len(manifest["nodos"]),
+        "personajes": len(manifest["personajes"]), "escenas": len(manifest["fondos_alias"]),
+        "repointed_a_arte": len(repointed),
+        "repointed_escenas": repointed_escenas, "repointed_nodos": repointed_nodos,
+        "repointed_personajes": repointed_personajes,
+        "marcadores_con_arte_pendiente": sum(
+            1 for section in ("personajes", "nodos", "fondos_alias")
+            for entry in manifest[section].values()
+            if entry["archivo"].startswith("images/dev_placeholders/")),
+    }
+    # Los marcadores con arte real se borran; los restantes de una ejecución
+    # anterior se archivan fuera de images/ para no conservar sus alias.
+    for relative in (previous.keys() | repointed) - manifest["huellas"].keys():
         target = game / relative
         if not relative.startswith("images/dev_placeholders/") or target.is_symlink():
             raise ValueError(f"Ruta anterior ajena al generador: {relative}")
-        if target.is_file():
+        if not target.is_file():
+            continue
+        if relative in repointed:
+            target.unlink()
+        else:
             archive = work / "anteriores" / previous[relative][:12] / Path(relative).relative_to("images/dev_placeholders")
             archive.parent.mkdir(parents=True, exist_ok=True)
             target.replace(archive)
@@ -316,17 +420,23 @@ def generate(project, catalog_path, viewer=None):
 
 
 def export_viewer(game, out, manifest):
-    """Una página liviana; usa enlaces a los PNG generados y datos portables."""
+    """Página liviana; enlaza todo images/ para ver marcadores y arte real."""
     out.mkdir(parents=True, exist_ok=True)
     assets = out / "imagenes"
-    source = game / "images/dev_placeholders"
+    source = game / "images"
     if not assets.exists():
         assets.symlink_to(source, target_is_directory=True)
-    elif not assets.is_symlink() or assets.resolve() != source.resolve():
+    elif assets.is_symlink() and assets.resolve() != source.resolve():
+        if assets.resolve() == (game / "images/dev_placeholders").resolve():
+            assets.unlink()
+            assets.symlink_to(source, target_is_directory=True)
+        else:
+            raise ValueError(f"El visor ya tiene otro destino de imágenes: {assets}")
+    elif not assets.is_symlink():
         raise ValueError(f"El visor ya tiene otro destino de imágenes: {assets}")
     public = {k: v for k, v in manifest.items() if k != "huellas"}
     for kind in ("personajes", "nodos", "fondos_alias"):
-        public[kind] = {k: dict(v, archivo="imagenes/" + v["archivo"].removeprefix("images/dev_placeholders/")) for k, v in manifest[kind].items()}
+        public[kind] = {k: dict(v, archivo=viewer_asset(game, out, v["archivo"])) for k, v in manifest[kind].items()}
     (out / "datos.js").write_text("const PLACEHOLDERS = " + json.dumps(public, ensure_ascii=False).replace("</", "<\\/") + ";\n", encoding="utf-8")
     templates = Path(__file__).parent / "placeholders_web"
     for name in ("index.html", "visor.js", "visor.css"):

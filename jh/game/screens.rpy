@@ -145,11 +145,6 @@ screen main_menu():
     tag menu
     if config.developer and renpy.has_screen("dev_herramientas"):
         key "K_F10" action Show("dev_herramientas")
-        textbutton "Pruebas · F10":
-            xpos 1000 ypos 650
-            action Show("dev_herramientas")
-    if renpy.os.environ.get("BTM_QA") in ("1", "revision", "wren_gorrak", "pendientes", "asalto", "revision06", "silvan07", "ren07", "duelos07", "troll07", "bosque07", "tonicos07", "irene07", "puesta07", "ajustes08", "orfanato08"):
-        timer .2 action Start()
     on "show" action Function(audio_main_menu)
     add "bta_main_menu_slideshow" xysize (1280, 720)
     add Solid("#07101966")
@@ -416,7 +411,7 @@ screen elegir_dificultad():
                 spacing 12
                 textbutton "FÁCIL" text_size 24 action [SetVariable("dificultad", "facil"), SetVariable("exp_multiplicador", 2.0), SetVariable("oro_multiplicador", 2.0), Return()] xsize 220 ysize 60
                 textbutton "NORMAL" text_size 24 action [SetVariable("dificultad", "normal"), SetVariable("exp_multiplicador", 1.5), SetVariable("oro_multiplicador", 1.5), Return()] xsize 220 ysize 60
-                textbutton "DIFÍCIL" text_size 24 action [SetVariable("dificultad", "dificil"), SetVariable("exp_multiplicador", 1.0), SetVariable("oro_multiplicador", 1.0), Return()] xsize 220 ysize 60
+                textbutton "DIFÍCIL" text_size 24 action [SetVariable("dificultad", "dificil"), SetVariable("exp_multiplicador", 0.7), SetVariable("oro_multiplicador", 0.7), Return()] xsize 220 ysize 60
 
 screen elegir_idioma():
     modal True
