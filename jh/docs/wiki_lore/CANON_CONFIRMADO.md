@@ -1,5 +1,9 @@
 # Canon confirmado en esta sesión
 
+## Actualización vigente del 28 de noviembre de 2026
+
+El [registro autoral del 28-11](registro_autoral_20261128_deidades_ciclo_y_fases.md) confirma las cinco deidades y sus dones (Luz, Fuego, Agua, Tierra y Viento), precisa el ciclo de las almas, establece que «deidad» es un título y que solo la deidad de la Luz ha sido siempre la misma, y fija el orden vigente de la batalla final en tres fases: **Destigio → Lucifer → coloso de Miasma**. La salamandra con magma y joyas es solo inspiración visual, no canon narrativo. Las secciones de fases del 29 y del 31 se conservan debajo para trazabilidad; la del 31 coincide con el orden vigente y la del 29 es histórica.
+
 ## Actualización vigente del 31 de octubre de 2026
 
 El [registro autoral del cierre](analisis/registro_autoral_20261031.md) separa lo confirmado, lo pendiente de desarrollar y las propuestas. **La asignación de fases anterior que situaba Lucyfer en tercera queda superada:** ahora el recorrido confirmado es Destigio humano → inmersión con Ysolda y Lucyfer aéreo sobre el lago, grupo en tierra → nueva inmersión, derrumbe y forma colosal. No son cuatro batallas. BG y monstruo se producen separados, sin el puente erróneo del mockup y sin acabado hiperrealista. Lucyfer base ya terminado se conserva.
@@ -193,3 +197,8 @@ Autoridad: ampliación expresa de encargo del 31-10-2026 (`AMPLIACION-FORJAS-PRO
 - Condicionar Elric y su epílogo con Ysolda a sus estados reales. No fabricar muertes de Bram ni resolver el padre de Maddy sin autoridad adicional.
 
 Estado: dirección confirmada; implementación/CG y matriz de rutas todavía pendientes de cotejo. La gran fiesta sigue dependiendo de completitud por arcos, no del simple paso de días ni de Ysolda viva; aniversarios y edad se reconocen según el tiempo real.
+
+
+## Decisión autoral 27-11-2026 · origen de Ysolda y Sombra sin deidad
+
+El autor confirmó en la sesión del 27-11-2026 que Ysolda es humana, originaria de Lumensia, huérfana sin padres ni hermanos de sangre, criada en un orfanato a cargo de una sacerdotisa de la Luz (elfa disfrazada de humana). La deidad de la Luz le dio su bendición en persona al recordarle a Radia; de ahí su sacerdocio desde joven, Holy y el interés de Destigio. También confirmó que en el reino élfico hay un templo por cada deidad de los cinco elementos y un erudito de la Sombra, pero que la Sombra no tiene deidad porque sus cúmulos de espíritus se destruyen entre sí; Destigio es lo más cercano a una deidad de oscuridad. Registro completo y alcance: [registro autoral 27-11-2026](registro_autoral_20261127_ysolda_sombra.md).

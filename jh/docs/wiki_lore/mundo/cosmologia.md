@@ -8,7 +8,7 @@
 
 Toda forma de vida tiene alma. Al morir pasa al mundo espiritual con conciencia y recuerdos. Con el tiempo pierde recuerdos y ataduras hasta dejar de ser el antiguo yo; entonces reencarna como planta, animal u otra forma de vida. No se garantiza conservar identidad entre encarnaciones.
 
-Almas afines pueden agruparse como un banco de peces. Un vínculo profundo permite unificarse en una conciencia colectiva. Esa unión prolonga su permanencia espiritual, pero también acaba regresando al ciclo. Los dioses son grandes comunidades de almas unificadas alrededor de afinidades elementales; no son creadores ajenos al ciclo.
+Almas afines pueden agruparse como un banco de peces. Un vínculo profundo permite unificarse en una conciencia colectiva. Esa unión prolonga su permanencia espiritual, pero también acaba regresando al ciclo. Los dioses son grandes comunidades de almas unificadas alrededor de afinidades elementales; no son creadores ajenos al ciclo. Confirmado el 28-11-2026: «deidad» es un título más que una entidad fija; las deidades se alimentan de almas y energía y, al perder identidad y forma, vuelven a ser energía al ciclo. Solamente la deidad de la Luz ha sido la misma desde el principio de los tiempos. Cada una de las cinco deidades representa un don: Luz, Fuego, Agua, Tierra y Viento. Fuente y alcance: [registro autoral del 28-11](../registro_autoral_20261128_deidades_ciclo_y_fases.md).
 
 Antes de la Gran Guerra, la energía espiritual era débil en el mundo humano. Se percibía sobre todo en puntos de conexión entre mundos o donde había fuertes emociones y almas aferradas.
 
